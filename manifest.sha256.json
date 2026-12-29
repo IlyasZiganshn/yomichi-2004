@@ -1,5 +1,5 @@
 {
-  "build": "Aki · courtyards 01",
+  "build": "Aki 3 · Северный переулок",
   "entry": "index.html",
   "files": {
     ".nojekyll": {
@@ -174,21 +174,29 @@
       "bytes": 1772,
       "sha256": "08fa1a4dcda3e0c0853a68544e2a226b88751c6789dc72ab2ad985149910cb71"
     },
+    "dc-ggx.bin.gz": {
+      "bytes": 29986,
+      "sha256": "769d922ed9a43c0536e9a58a98a539530cb3d4c4000aa9b1d26993c071529f90"
+    },
+    "ground-sun.bin.gz": {
+      "bytes": 290391,
+      "sha256": "46212efb5f55dc7cbf22376dad8cd74a0c3586711367ee655a341f7d60d3b1a7"
+    },
     "index.html": {
       "bytes": 2850,
       "sha256": "32480806b7642c517638814c8e84736d16357213739e6fc8a9ce098c790d0df5"
     },
     "leaf-back.bin.gz": {
-      "bytes": 472524,
-      "sha256": "d1674c462dfbffd020be0981ee1714be369c9f98c698e1ef6d7f262ee745ac39"
+      "bytes": 472712,
+      "sha256": "1849010f99ad10731bb68f1ca0ff0176944d93b6154583f359dc0f82c86c2e91"
     },
     "light.bin.gz": {
-      "bytes": 2290462,
-      "sha256": "1a60196bf065874cf161c6a32bc7c0d51c9ef4ed79f479a7588b05d7fbbb43bd"
+      "bytes": 2582984,
+      "sha256": "2ae653e4005a47fa35b975a52896a0cc93650963171842e13a2092a2c48bfdfb"
     },
     "main.js": {
-      "bytes": 8980,
-      "sha256": "32907fa377512bc124363d08ce62e59600625a94514ee75e2a694ba3c0bc924c"
+      "bytes": 9310,
+      "sha256": "9781f55e01ab78b2d0d9b980db1703403aefe831483497d5119da9783e840219"
     },
     "maps/0-c.webp": {
       "bytes": 528,
@@ -375,20 +383,28 @@
       "sha256": "42f0d851da9f33b3410caf6316ff8bbc6d1153f03297b9eb5e37508c25507260"
     },
     "probe.bin.gz": {
-      "bytes": 720191,
-      "sha256": "8a4757dd20787beb2f5cd462f3d350c720a7c783cc8bbf16379de2873531c379"
+      "bytes": 1411677,
+      "sha256": "347bd96b2a82b8092af1a1d1f21dfc933756af162b410f859918265cfc50de05"
     },
     "probe.json": {
-      "bytes": 325,
-      "sha256": "9ee61d9cc5d0d3ccaed4dcc5a3b3fc5cbb63490c7428a6aea34c0822c1d5ff17"
+      "bytes": 597,
+      "sha256": "802901e1363020af151ec5a6a8c16b55819369838d7bd06436994fe545421b29"
     },
     "render.js": {
-      "bytes": 13846,
-      "sha256": "f37d26b30c9bbaac8b6256b7e67fca89e2c366c139923e27a80aa3f61089bdeb"
+      "bytes": 15695,
+      "sha256": "da0c2c49575e67317734fe64d827a617d506ac1b6bddff7ed616a766af8438ca"
+    },
+    "rough-ibl.bin.gz": {
+      "bytes": 626370,
+      "sha256": "8ba452edc5d4e9a33f4eabf2d5b351af4afe2f223913df4163ca3507193f866e"
+    },
+    "rough-ibl.mjs": {
+      "bytes": 3803,
+      "sha256": "f07bfc97894483323e3eb493b622efc95d107a3c67ed4fce8f45b572270dc8b5"
     },
     "scene.bin.gz": {
-      "bytes": 3722325,
-      "sha256": "4e1109e9244d5b77c85f5ac85e4a2e85d4b7c3aa1d8e6d33b3968c4ded80db7e"
+      "bytes": 4153019,
+      "sha256": "5fde4326649a3b3e3c903b4adc70d56b55c965eb2338e64aaa055a4cc1485875"
     },
     "sky-angular.bin.gz": {
       "bytes": 24203,
@@ -399,8 +415,8 @@
       "sha256": "eb3ea8a40d5c0243c918d6a1dc07c1475b11e015ad72108023d9d62187bf4f7f"
     },
     "world.json": {
-      "bytes": 12508,
-      "sha256": "2152d48da700adee81d6ebe9788086fce597fbea5f33b67c29d1d747556d4585"
+      "bytes": 21705,
+      "sha256": "b2ded071dfc4368c9025e2366ee4280ffd80d709bce33aff1cb33395f41d3312"
     }
   },
   "schema": 1
