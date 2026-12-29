@@ -231,8 +231,8 @@
       "sha256": "f35711867f489fdff253cf4c0115552e6328431bf4b0d542e17a51d0a5e6503f"
     },
     "chunks.js": {
-      "bytes": 1772,
-      "sha256": "08fa1a4dcda3e0c0853a68544e2a226b88751c6789dc72ab2ad985149910cb71"
+      "bytes": 2555,
+      "sha256": "9f177409795e749bfe481353b77a97d9bf328472b45879e1c08327a43d68e352"
     },
     "crossing-render.js": {
       "bytes": 17041,
@@ -462,6 +462,14 @@
       "bytes": 844,
       "sha256": "9bfbceb2c74155e966258e04a6db0ff31836c56736d6ab456c8c9259826859a3"
     },
+    "occluders.mjs": {
+      "bytes": 1912,
+      "sha256": "40d87376ca7291f659723a7eaa670c7a39249a208307257659ce3c96f36c4c0b"
+    },
+    "opaque-rects.json": {
+      "bytes": 10616,
+      "sha256": "2fb93769609cd2ab22a2b97c17d523d0f7c85b5f115d4423400b7e4a127b90e4"
+    },
     "optical-module.js": {
       "bytes": 7679,
       "sha256": "5da9d3edc7d1298ed68ff3d152fd6570086767b5a69219c8d58aa05bb57a998c"
@@ -495,8 +503,8 @@
       "sha256": "061ed4ae7f8682ee7ff4fcf593f24da50f99afa6e665c7bef26a41cda6031d60"
     },
     "render.js": {
-      "bytes": 17932,
-      "sha256": "5f94c056f86705cf2af053ef5d3c27da5802933ddc0c2027008e7732f53ac750"
+      "bytes": 18131,
+      "sha256": "9e4940935265c17c214a8a9a59a0cefc857abff96c0b7b954944be25129ac630"
     },
     "rolling/rail-field.bin.gz": {
       "bytes": 2805641,
