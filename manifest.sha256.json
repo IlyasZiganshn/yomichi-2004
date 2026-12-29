@@ -1,5 +1,5 @@
 {
-  "build": "Aki 3 · Северный переулок",
+  "build": "Aki 4b · Свет жилого квартала",
   "entry": "index.html",
   "files": {
     ".nojekyll": {
@@ -7,8 +7,8 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "CREDITS.txt": {
-      "bytes": 1536,
-      "sha256": "b293de1bd8ba09ad51ba81910d64066a5a6d96a346d9547cf649b49815a32359"
+      "bytes": 1743,
+      "sha256": "6119e690dccae1eeaaeb5d3802090463137b156e606170cca94fdd3536c3779f"
     },
     "audio/assets/CREDITS.txt": {
       "bytes": 2240,
@@ -179,24 +179,24 @@
       "sha256": "769d922ed9a43c0536e9a58a98a539530cb3d4c4000aa9b1d26993c071529f90"
     },
     "ground-sun.bin.gz": {
-      "bytes": 290391,
-      "sha256": "46212efb5f55dc7cbf22376dad8cd74a0c3586711367ee655a341f7d60d3b1a7"
+      "bytes": 479411,
+      "sha256": "817dc1b790365a7a8396ed42251ea0a34b1d50316b185b5756a1fcaf78facff2"
     },
     "index.html": {
       "bytes": 2850,
       "sha256": "32480806b7642c517638814c8e84736d16357213739e6fc8a9ce098c790d0df5"
     },
     "leaf-back.bin.gz": {
-      "bytes": 472712,
-      "sha256": "1849010f99ad10731bb68f1ca0ff0176944d93b6154583f359dc0f82c86c2e91"
+      "bytes": 573516,
+      "sha256": "e1600ece0d590664fd4a872dadaae3a2edd5a015d439df3c4c6880ad3eee0c15"
     },
     "light.bin.gz": {
-      "bytes": 2582984,
-      "sha256": "2ae653e4005a47fa35b975a52896a0cc93650963171842e13a2092a2c48bfdfb"
+      "bytes": 3793264,
+      "sha256": "a4a55dfd12b60f7c22cce2e4c7193fb9d904eae0f910b658b16b6515178146b3"
     },
     "main.js": {
-      "bytes": 9310,
-      "sha256": "9781f55e01ab78b2d0d9b980db1703403aefe831483497d5119da9783e840219"
+      "bytes": 9644,
+      "sha256": "f6a22beee0a8f641dc7e0e6687e7db17ceecffe4d9e25ba89926601d74860603"
     },
     "maps/0-c.webp": {
       "bytes": 528,
@@ -310,6 +310,30 @@
       "bytes": 100484,
       "sha256": "6a1e7f6cbeafab99963cc0ee082d4f3efcfa7d44155754e9c2aceaa65b8a6e65"
     },
+    "maps/21-c.webp": {
+      "bytes": 80052,
+      "sha256": "4771daefa223d54bf05c7c5b232f6f367ac3cd5f33f34457d2aeef3e1525479e"
+    },
+    "maps/21-n.webp": {
+      "bytes": 62998,
+      "sha256": "f13928519d6593a9d4a2001d36e96a2c4081a66720da9d15d57ef7b268646e49"
+    },
+    "maps/22-c.webp": {
+      "bytes": 38610,
+      "sha256": "1093e328cddb0dba9ac9ace385d17367393ada4d88d4c322c652b7fa72168d10"
+    },
+    "maps/22-n.webp": {
+      "bytes": 75690,
+      "sha256": "bf0906db357176f7d45579561b2bf58a161a10a1475f67c1dbfc4213e78a4454"
+    },
+    "maps/23-c.webp": {
+      "bytes": 154022,
+      "sha256": "96f4c0aeca261a80be7fbb56f31fd4538947279bd45811133743e9c729193892"
+    },
+    "maps/23-n.webp": {
+      "bytes": 23512,
+      "sha256": "cbe19f1a9bbea0666ada5d959e9dc94078b5969c92893f7465f4a7c57681ba15"
+    },
     "maps/3-c.webp": {
       "bytes": 29204,
       "sha256": "6b7e3e922b81df9030f325d73fd869076a88bbae46aa9235a347e436866e7688"
@@ -371,8 +395,8 @@
       "sha256": "9bfbceb2c74155e966258e04a6db0ff31836c56736d6ab456c8c9259826859a3"
     },
     "optical-module.js": {
-      "bytes": 5707,
-      "sha256": "91cee5b5f0770d0165afc4e83e403281d4ddd5f9379dbb65eb87b6a0de2fd472"
+      "bytes": 7679,
+      "sha256": "5da9d3edc7d1298ed68ff3d152fd6570086767b5a69219c8d58aa05bb57a998c"
     },
     "photographic.mjs": {
       "bytes": 764,
@@ -383,28 +407,28 @@
       "sha256": "42f0d851da9f33b3410caf6316ff8bbc6d1153f03297b9eb5e37508c25507260"
     },
     "probe.bin.gz": {
-      "bytes": 1411677,
-      "sha256": "347bd96b2a82b8092af1a1d1f21dfc933756af162b410f859918265cfc50de05"
+      "bytes": 1552903,
+      "sha256": "06178f61ff467b5271c930d5ed00e2a75072a2c31f7a6f2ad01c234f79ba9e4c"
     },
     "probe.json": {
-      "bytes": 597,
-      "sha256": "802901e1363020af151ec5a6a8c16b55819369838d7bd06436994fe545421b29"
+      "bytes": 657,
+      "sha256": "ce83625ba60d979c389f9491f678abef9e9b5ead6ad671155c10834dd2dabc94"
     },
     "render.js": {
-      "bytes": 15695,
-      "sha256": "da0c2c49575e67317734fe64d827a617d506ac1b6bddff7ed616a766af8438ca"
+      "bytes": 17102,
+      "sha256": "a92dc8f767a3901d6cb414129f13256ca82310633cfad7736dbe31cec5ebfb39"
     },
     "rough-ibl.bin.gz": {
-      "bytes": 626370,
-      "sha256": "8ba452edc5d4e9a33f4eabf2d5b351af4afe2f223913df4163ca3507193f866e"
+      "bytes": 753648,
+      "sha256": "c1033d85e5337fa00718b954bf0b7d8a5aeb080e9a658e575d455d9feae16f81"
     },
     "rough-ibl.mjs": {
-      "bytes": 3803,
-      "sha256": "f07bfc97894483323e3eb493b622efc95d107a3c67ed4fce8f45b572270dc8b5"
+      "bytes": 4504,
+      "sha256": "b7b23dd213ab735fa59b51c19a86bfa214033d7f4e2a94f968bacf65a7e613a5"
     },
     "scene.bin.gz": {
-      "bytes": 4153019,
-      "sha256": "5fde4326649a3b3e3c903b4adc70d56b55c965eb2338e64aaa055a4cc1485875"
+      "bytes": 6391470,
+      "sha256": "a46e524b5600abf4650cb20ac63a1fdfcc4dcf44e7b93e9d33aa1dc2e40fd830"
     },
     "sky-angular.bin.gz": {
       "bytes": 24203,
@@ -414,9 +438,13 @@
       "bytes": 3321,
       "sha256": "eb3ea8a40d5c0243c918d6a1dc07c1475b11e015ad72108023d9d62187bf4f7f"
     },
+    "surface-field.bin.gz": {
+      "bytes": 1512552,
+      "sha256": "441eb168ade561db28e4a119a5aaa6bd90517091d4bdc82486f61935dffcf4f7"
+    },
     "world.json": {
-      "bytes": 21705,
-      "sha256": "b2ded071dfc4368c9025e2366ee4280ffd80d709bce33aff1cb33395f41d3312"
+      "bytes": 35428,
+      "sha256": "73407d3b3ffadb6e93d48eb29da689b09b9c2813de9d6de498d71147827851ce"
     }
   },
   "schema": 1
