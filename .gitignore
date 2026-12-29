@@ -1,0 +1,5 @@
+build/
+.bake/
+__pycache__/
+native/transport
+*.blend1

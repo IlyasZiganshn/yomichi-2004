@@ -1,2 +1,24 @@
-# yomichi-2004
-YOMICHĪ 2004 — a Japanese walking experience
+# 夜道 · Yomichi 2004
+An original first-person walking game set in a fictional, quiet Japanese neighbourhood in August 2004. This repository is independent of TŌGE 2004. The old Site and private version 1.4 were not replaced. The format used is a new native lighting / WebGL pipeline; playable builds are served from the gh-pages branch.
+
+**Play:** https://ilyasziganshn.github.io/yomichi-2004/  
+**Controls:** Start, WASD and mouse, Shift to jog, C to crouch, E to inspect, P to save your actual frame, Escape to pause. Touch: left joystick and drag the right side to look. The opening menu has FOV and resolution settings. Some browsers require an explicit click to enable spatial audio. No trackers or runtime external asset requests.
+
+## What is in the street
+The first test street is the unit of reconstruction, not a complete simulated city. A walk passes Hoshino's film counter, a ramen counter beneath a house, a woodworker's courtyard, and a small coin laundry with a drink machine. Interior props and signs are geometry and original artwork, not projected photographs. Seven distinct deciduous trees retain their original trunk positions. Side channels, shop approaches, city bicycles, transformer, suspended utility cables and a narrow-gauge crossing are metrically authored. The street has local field recordings and optional object interactions; there are no mandatory quests.
+
+## Rebuild
+Under Python 3.10+ / C++17, install the small build dependencies in requirements.txt. Run `python build.py`. Then `python -m http.server --bind 127.0.0.1 --directory build 8000` and open http://127.0.0.1:8000/ . The portable distribution includes a Windows starter and a localhost Python launcher. Normal game files load over HTTP(S), not file://.
+
+- `src/`: the actual browser application, optional spatial sound and interactions, shaders, optical passes installed from native sources, touch and desktop input.
+- `native/`: deterministic BVH sky/solar/multibounce light solver and camera/path reference, actual alpha coverage, thin two-sided leaf and dielectric transport, local angular radiance probes and self-tests. Build calibrations are in the code and native README.
+- `sources/`: editable geometry (metres, +Y up), compressed JSON; original material images, maps and signs. Included source is enough to rebuild without rediscovering a previous runtime.
+- `tools/`: scene compiler, road & urban fixture model generators, native light packing, portable packaging.
+- `authoring/`: editable sources for the reconstructed assets, Blender scenes, source attribution, and field-recording preparation.
+- `qa/`: measurements/real screenshots with documented environment and limitations, where available. Captured frames are evidence, not game backgrounds.
+- `portable/`: offline-launch helper.
+
+## What this release does **not** certify
+Photorealistic parity with Afterlight is not claimed. Performance captured on a cloud CPU renderer is not evidence of 1080p/60 on the owner's computer or phone. HDR means a linear floating-point render target where supported, not certification for an HDR display. The city-wide expansion, moving train/working barriers, pedestrians, road traffic, all eight season/weather states, and full-district lighting remain separate requirements until feature and visual tests pass. No unlicensed, existing shop music is bundled. The sound recordings have independent verifiable licences (src/audio/assets/CREDITS.txt). Comparison photographs and Afterlight were used for visual study only. No reference assets are redistributed.
+
+Editable Blender scenes are stored gzip-compressed. Unpack a .blend.gz file before opening it in Blender; all textures are packed. The scene interchange plus authoring scripts also allow independent editing and replay.
