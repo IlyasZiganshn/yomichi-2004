@@ -1,0 +1,31 @@
+name: Assemble verified portable archive
+on:
+  push:
+    branches: [release-tmp/portable-5b-26e2ea6e]
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Reassemble verified bytes into a Git blob; do not alter a branch
+        env:
+          TEMP_REPO_TOKEN: ${{ github.token }}
+        shell: python
+        run: |
+          import base64, hashlib, json, os, urllib.request
+          assert os.environ['GITHUB_REPOSITORY'].lower()=='ilyasziganshn/yomichi-2004'
+          assert os.environ['GITHUB_REF']=='refs/heads/release-tmp/portable-5b-26e2ea6e'
+          base='https://api.github.com/repos/IlyasZiganshn/yomichi-2004/git/blobs'
+          headers={'Authorization':'Bearer '+os.environ['TEMP_REPO_TOKEN'],'Accept':'application/vnd.github+json','Content-Type':'application/json','User-Agent':'Yomichi-verified-blob'}
+          def call(url,payload=None):
+              with urllib.request.urlopen(urllib.request.Request(url,headers=headers,data=payload),timeout=75) as res:return json.load(res)
+          def git(d):return hashlib.sha1(('blob '+str(len(d))+'\0').encode()+d).hexdigest()
+          raw=b''
+          for sha,n in [('cee43ec52914855c3bccf42085fc77ac8073ef1a', 9000000), ('1e4b90a5ab48916ee9f05a21d466d81208a8a85b', 9000000), ('fb3d6b1e55baf839ef7f63dbd003d213091498e9', 5032712)]:
+              j=call(base+'/'+sha);assert j['encoding']=='base64';d=base64.b64decode(j['content'])
+              assert len(d)==n and git(d)==sha;raw+=d
+          assert len(raw)==23032712 and hashlib.sha256(raw).hexdigest()=='4921f211d1821f6d6d45814bc3d9cb32823d36fb323a53134976f090ef3fcf51' and git(raw)=='11a486228383b96f96861131086aa244f0950264'
+          assert call(base,json.dumps({'content':base64.b64encode(raw).decode(),'encoding':'base64'}).encode())['sha']=='11a486228383b96f96861131086aa244f0950264'
+          print('Verified',len(raw),'bytes; SHA-256','4921f211d1821f6d6d45814bc3d9cb32823d36fb323a53134976f090ef3fcf51','Git','11a486228383b96f96861131086aa244f0950264')
