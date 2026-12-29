@@ -32,6 +32,18 @@ def collect(build,credit):
   if magic!=b'YFS2' or n!=world['tris'] or not 0<k<=n or (r,c)!=(14,64) or len(buf)!=20+4*k+8*r*r*c*((k+c-1)//c):raise ValueError('Invalid spatial illumination field')
   ids=struct.unpack_from('<'+str(k)+'I',buf,20)
   if len(set(ids))!=k or max(ids)>=n:raise ValueError('Out-of-range or duplicate physical receivers')
+ if './pump-repair.mjs' in runtime:
+  require(['pump-repair.mjs'])
+ if './resident-render.mjs' in runtime or './district-life.mjs' in runtime:
+  require(['district-life.mjs','gltf-skin.mjs','resident-render.mjs','actors/Sato.glb','actors/Mizuno.glb','actors/actors-contract.json','actors/ACTOR-LICENSE.json','actors/district-light.json','actors/footing.json','actors/footing.bin.gz'])
+  for fn in ['Sato','Mizuno']:
+   model=out['actors/'+fn+'.glb'];hdr,version,total,ln,typ=struct.unpack_from('<4sIII4s',model);meta=json.loads(model[20:20+ln])
+   if hdr!=b'glTF' or version!=2 or total!=len(model) or typ!=b'JSON' or meta.get('asset',{}).get('version')!='2.0' or not meta.get('skins') or not meta.get('animations'):raise ValueError('Broken skinned character: '+fn)
+   if any('uri' in sub for sub in meta.get('images',[])+meta.get('buffers',[])):raise ValueError('Character data must be embedded, not linked')
+   if re.search(r'(?:/(?:tmp|workspace|home|Users)/|[A-Za-z]:[\\/])',json.dumps(meta)):raise ValueError('Nonportable or local model metadata')
+  if not json.loads(out['actors/ACTOR-LICENSE.json']).get('primaryLicense'):raise ValueError('Missing character licence')
+  ft=json.loads(out['actors/footing.json']);pixels=gzip.decompress(out['actors/footing.bin.gz'])
+  if ft['scene']!=world.get('sourceSha') or len(pixels)!=2*ft['w']*ft['h']:raise ValueError('Character footing built for wrong playfield')
  if './crossing.js' in runtime or './crossing-render.js' in runtime:
   require(['crossing.js','crossing-render.js','rail-pose.mjs','rail-light.mjs','rolling/yomichi-local-car.json','rolling/yomichi-local-car.bin.gz','rolling/rail-field.bin.gz','rolling/rail-sun-volume.bin.gz'])
   car=json.loads(out['rolling/yomichi-local-car.json']);mesh=gzip.decompress(out['rolling/yomichi-local-car.bin.gz'])

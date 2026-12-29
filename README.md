@@ -19,8 +19,12 @@ Under Python 3.10+ / C++17, install the small build dependencies in requirements
 - `portable/`: offline-launch helper.
 
 ## What this release does **not** certify
-Photorealistic parity with Afterlight is not claimed. Performance captured on a cloud CPU renderer is not evidence of 1080p/60 on the owner's computer or phone. HDR means a linear floating-point render target where supported, not certification for an HDR display. The city-wide expansion, moving train/working barriers, pedestrians, road traffic, all eight season/weather states, and full-district lighting remain separate requirements until feature and visual tests pass. No unlicensed, existing shop music is bundled. The sound recordings have independent verifiable licences (src/audio/assets/CREDITS.txt). Comparison photographs and Afterlight were used for visual study only. No reference assets are redistributed.
+Photorealistic parity with Afterlight is not claimed. Performance captured on a cloud CPU renderer is not evidence of 1080p/60 on the owner's computer or phone. HDR means a linear floating-point render target where supported, not certification for an HDR display. The city-wide expansion, pedestrians, road traffic, all eight season/weather states, and full-district lighting remain separate requirements until feature and visual tests pass. No unlicensed, existing shop music is bundled. The sound recordings have independent verifiable licences (src/audio/assets/CREDITS.txt). Comparison photographs and Afterlight were used for visual study only. No reference assets are redistributed.
 
 Editable Blender scenes are stored gzip-compressed. Unpack a .blend.gz file before opening it in Blender; all textures are packed. The scene interchange plus authoring scripts also allow independent editing and replay.
 
 The day release adds spatial indirect light on 1,497 receiving triangles, an exposure meter running on foreground frame time, the Moriyama rooflight, two newly occupied northern facades and a productive neighbourhood garden. See [the measured daylight note](qa/AKI4B.md).
+
+The full build now needs scipy in addition to numpy/Pillow and a C++17 compiler. The curved rail geometry, moving EMU, field recording provenance and editable contact/clearance tools are under authoring/train. Tests do not certify performance on the visitor’s device.
+
+The two-car local service operates at the level crossing. Its moving wheelsets, illuminated signals, gates, exterior/interior glass, ambient light along the track and recorded sounds all follow the same route and time. The foot pump at Moriyama can now be worked with repeated E.

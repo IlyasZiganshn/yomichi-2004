@@ -1,0 +1,8 @@
+// Original spatial regression, compiled with -I<public Yomichi native source dir>.
+#define main yomichi_reference_cli
+#include "transport.cpp"
+#undef main
+#include <cstdio>
+#include <mutex>
+int main(int argc,char**argv){if(argc!=5)return 2;World w;w.load(argv[1],argv[2],argv[3]);std::ifstream eyes(argv[4]);std::vector<V> e;float x,y,z;while(eyes>>x>>y>>z)e.push_back({x,y,z});std::atomic<long long> clear{0},total{0};const int q=ceil(35.08/2.5);std::array<int,2> miss{};std::mutex lock;std::vector<std::string> details;
+for(int side:{-1,1}){parallel(e.size(),5,[&](int i){for(int j=0;j<=q;j++){float s=side*(138.f+35.08f*j/q),t=abs(s)-34,R=150,amax=55.f*PI/180,a=std::min(t/R,amax),b=std::max(0.f,t-R*amax),X=side*(34+R*std::sin(a)+b*std::cos(a)),Z=-29.95f+side*(R*(1-std::cos(a))+b*std::sin(a));for(float n:{-1.59f,0.f,1.59f}) for(float h:{.139f,1.4f,2.8f,4.3f,5.55f}){V target={X-std::sin(a)*n,h,Z+std::cos(a)*n},ray=target-e[i];float limit=std::sqrt(dot(ray,ray));V d=ray*(1.f/limit),o=e[i];bool opaque=false;float distance=0;for(int it=0;it<128;it++){auto k=w.intersect(o,d);if(k.id<0||k.t+distance>limit)break;if(w.tri[k.id].kind==0){opaque=true;break;}o=o+d*(k.t+.001f);distance+=k.t+.001f;}total++;if(!opaque){clear++;std::lock_guard<std::mutex> guard(lock);++miss[(side+1)/2];if(details.size()<8){char buf[160];std::snprintf(buf,160,"eye %.2f, %.2f, %.2f to s %.2f n %.2f h %.2f",e[i].x,e[i].y,e[i].z,s,n,h);details.emplace_back(buf);}}}}});}std::cout<<"{\"eyeSamples\":"<<e.size()<<",\"testRays\":"<<total<<",\"visibleWest\":"<<miss[0]<<",\"visibleEast\":"<<miss[1]<<",\"opaqueOnly\":true,\"unsafe\":[";bool first=true;for(auto&d:details){if(!first)std::cout<<",";first=false;std::cout<<"\""<<d<<"\"";}std::cout<<"]}\n";return clear.load()?1:0;}

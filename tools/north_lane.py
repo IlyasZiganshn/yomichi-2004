@@ -152,13 +152,18 @@ roadstrip(loop,2.88,.033,217,'Continuous trade lane')
 for sx,sz,ww,dd in [(-2.25,-62.95,7.9,1.85),(-11.0,-64.6,6.3,2.5)]:
  box(sx,.019,sz,ww,.025,dd,218,'individual shop approach')
 # Large real ground and modest irregular slope, never a sky-coloured ground plane behind the lanes.
-X=[-220,-145,-88,-53,-33,-18,0,17,35,55,87,144,220];Z=[-226,-161,-122,-90,-75,-68,-56,-48,-39,-34,-32,-31.55,-28.35,-27,-24,-10,8,29,52,83,143,220]
-def height(x,z):
- t=max(0.,min(1.,(-z-65)/132));ss=t*t*(3-2*t);side=max(0.,min(1.,(abs(x)-35)/98));railDist=abs(z+29.95); blend=min(1., max(0.,(railDist-1.66)/3.6));return -.146+blend*( ss*(8.4+2.4*math.sin(.027*x+.28)+1.32*math.sin(.048*x-1.1)) +side*(1.9+.73*math.sin(.086*z)))
+X=sorted(set([-220,-145,-88,-53,-33,-18,0,17,35,55,87,144,220]+[j for j in range(-210,211,5)if abs(j)>29]))
+Z=[-226,-161,-122,-90,-75,-68,-56,-48,-39,-34,-32,-31.55,-28.35,-27,-24,-10,8,29,52,83,143,220]
+def shift(x):
+ axis=max(0.,abs(x)-34.);R=150.;ang=math.radians(55);q=R*math.sin(ang);z=(R*(1-math.cos(ang))+(axis-q)*math.tan(ang) if axis>q else R*(1-math.sqrt(max(0.,1-(axis/R)**2))))
+ return math.copysign(z,x)
+def terrain_point(x,z0):
+ d=shift(x);fade=min(1.,max(0.,(z0+207)/165.),max(0.,(168-z0)/185.));z=z0+fade*d
+ t=max(0.,min(1.,(-z-65)/132));ss=t*t*(3-2*t);side=max(0.,min(1.,(abs(x)-35)/98));railDist=abs(z0+29.95); blend=min(1.,max(0.,(railDist-1.66)/3.6))
+ return (x,-.146+blend*(ss*(8.4+2.4*math.sin(.027*x+.28)+1.32*math.sin(.048*x-1.1))+side*(1.9+.73*math.sin(.086*z))),z)
 for i in range(len(X)-1):
  for j in range(len(Z)-1):
-  x0,x1=X[i:i+2];z0,z1=Z[j:j+2]
-  q([(x,height(x,z),z)for x,z in ((x0,z0),(x0,z1),(x1,z1),(x1,z0))],225,'Far land | unbroken ground rising behind houses')
+  x0,x1=X[i:i+2];z0,z1=Z[j:j+2];q([terrain_point(x,z)for x,z in ((x0,z0),(x0,z1),(x1,z1),(x1,z0))],225,'Far land | unbroken ground rising behind houses')
 # Rear traditional screens and raised vegetable beds: change enclosure and block gaps without painting a vista.
 for x,z,w in [(3.75,-67.75,4.58),(-8.6,-72.33,7.28),(-15.40,-64.19,3.17),(6.35,-48.65,2.87)]:
  box(x,.144,z,w,.30,.20,218,'Stone base of back-lane cedar screen',True)

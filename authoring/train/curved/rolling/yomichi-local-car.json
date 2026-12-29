@@ -1,0 +1,44 @@
+{
+  "vertexCount": 45264,
+  "stride": 24,
+  "triangles": 15088,
+  "length": 17.3,
+  "railGauge": 1.067,
+  "wheelRadius": 0.43,
+  "wheelX": [
+    -6.12,
+    -4.22,
+    4.22,
+    6.12
+  ],
+  "bogieX": [
+    -5.17,
+    5.17
+  ],
+  "jointABI": {
+    "body": 0,
+    "rotatingAxles": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "nonRotatingSteeringTrucks": [
+      5,
+      6
+    ]
+  },
+  "groups": {
+    "stainless ribbed side underframe and floor": 24,
+    "crowned roof": 22,
+    "express entry doors and visitor windows": 5616,
+    "longitudinal moquette benches interior handrails and straps": 3808,
+    "separate driver headwall and operating stand": 48,
+    "sloped cab face and destination box": 1038,
+    "sealed gangway end": 36,
+    "bogie suspension and wheelsets": 3756,
+    "roof-mounted equipment and sprung collector": 740
+  },
+  "origin": "railhead under longitudinal centre, X longitudinal, Y vertical",
+  "licence": "Original fictional Yomichi local service. No copied brands, photos or external models."
+}

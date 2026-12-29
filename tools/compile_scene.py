@@ -15,7 +15,7 @@ physical=['neutral','clean_asphalt','beige_wall_001','japanese_cedar_planks','gr
 scale=[1,2.0,2.6,2.0,1.6,1.9,2.0,2,1,1,1]
 solids=s['cut'];acts=s['acts'];mats={};rec=list(s['geo']);del s
 allnew=[];remove=set(); boxcuts=[]; plantinst=[]; additives=[]; removeCuts=set(); corridor=[]; extraWalk=[]
-for k in ['street','gardens','streetprops','pavement','southturn','rail-court','northlane','occupied-court','cycle-repair','rail-gardens','upper-floor-fix','practicals','daylight-fronts','north-side-gardens']:
+for k in ['street','gardens','streetprops','pavement','southturn','rail-court','northlane','occupied-court','cycle-repair','rail-gardens','upper-floor-fix','practicals','daylight-fronts','north-side-gardens','rail-service','rail-verges']:
  p=BASE/f'sources/{k}.json.gz';q=BASE/f'sources/{k}.json'
  if not (p.exists() or q.exists()):continue
  h=load(p if p.exists() else q);overrides=set(h.get('removeObjects',[]));allnew=[g for g in allnew if g[3] not in overrides];solids=[g for g in solids if g[-1] not in overrides and g[-1] not in h.get('removeCuts',[])];corridor+=h.get('walkLoop',[]);extraWalk+=h.get('extraWalk',[]);mats.update({int(k):v for k,v in h.get('materials',{}).items()});remove.update(h.get('removeObjects',[]));removeCuts.update(h.get('removeCuts',[]));boxcuts+=h.get('replacementAABB',[]);allnew+=h.get('geo',[]);plantinst+=h.get('instances',[]);solids+=h.get('cut',[]);acts+=h.get('actions',h.get('acts',[]));additives.append(k)
@@ -146,6 +146,6 @@ Image.merge('RGB',(normal.getchannel('R'),normal.getchannel('G'),rough)).save(OU
 alpha_data.extend(mask.resize((256,256),Image.Resampling.LANCZOS).tobytes());(OUT/'bake-input.f32.alpha.u8').write_bytes(alpha_data)
 # Tabletop bodies added after complete district furnishing; preserve public world ABI order.
 solids.sort(key=lambda row: row[-1].endswith('outdoor stepped display top'))
-meta={'walkLoop':corridor,'extraWalk':extraWalk,'build':'Aki 4b · Свет жилого квартала','tris':ntri,'stride':28,'vertexBytes':len(geom),'matrix':'right-handed metres Y up','solids':solids,'actions':acts,'glassCount':glassCount,'materials':physical[:8]+extra,'averages':avg,'sourceSha':hashlib.sha256(soup.tobytes()).hexdigest(),'replacements':additives,'objectCount':len(names),'removed':len(remove)}
+meta={'walkLoop':corridor,'extraWalk':extraWalk,'build':'Aki 5 · Местная линия','tris':ntri,'stride':28,'vertexBytes':len(geom),'matrix':'right-handed metres Y up','solids':solids,'actions':acts,'glassCount':glassCount,'materials':physical[:8]+extra,'averages':avg,'sourceSha':hashlib.sha256(soup.tobytes()).hexdigest(),'replacements':additives,'objectCount':len(names),'removed':len(remove)}
 (OUT/'world.json').write_text(json.dumps(meta,ensure_ascii=False,separators=(',',':')))
 print('Export:',ntri,'triangles,',len(names),'objects,',len(geom),'bytes,',additives,flush=True)
