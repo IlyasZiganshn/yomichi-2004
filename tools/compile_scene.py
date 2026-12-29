@@ -14,11 +14,11 @@ s=load(BASE/'sources/r21-scene.json.gz')
 physical=['neutral','clean_asphalt','beige_wall_001','japanese_cedar_planks','grey_roof_tiles','japanese_wooden_wall','brown_mud_03','concrete_floor_02','forest_floor','bark','leaf']
 scale=[1,2.0,2.6,2.0,1.6,1.9,2.0,2,1,1,1]
 solids=s['cut'];acts=s['acts'];mats={};rec=list(s['geo']);del s
-allnew=[];remove=set(); boxcuts=[]; plantinst=[]; additives=[]; removeCuts=set()
-for k in ['street','gardens','streetprops','pavement','southturn']:
+allnew=[];remove=set(); boxcuts=[]; plantinst=[]; additives=[]; removeCuts=set(); corridor=[]; extraWalk=[]
+for k in ['street','gardens','streetprops','pavement','southturn','rail-court','northlane']:
  p=BASE/f'sources/{k}.json.gz';q=BASE/f'sources/{k}.json'
  if not (p.exists() or q.exists()):continue
- h=load(p if p.exists() else q);mats.update({int(k):v for k,v in h.get('materials',{}).items()});remove.update(h.get('removeObjects',[]));removeCuts.update(h.get('removeCuts',[]));boxcuts+=h.get('replacementAABB',[]);allnew+=h.get('geo',[]);plantinst+=h.get('instances',[]);solids+=h.get('cut',[]);acts+=h.get('actions',h.get('acts',[]));additives.append(k)
+ h=load(p if p.exists() else q);corridor+=h.get('walkLoop',[]);extraWalk+=h.get('extraWalk',[]);mats.update({int(k):v for k,v in h.get('materials',{}).items()});remove.update(h.get('removeObjects',[]));removeCuts.update(h.get('removeCuts',[]));boxcuts+=h.get('replacementAABB',[]);allnew+=h.get('geo',[]);plantinst+=h.get('instances',[]);solids+=h.get('cut',[]);acts+=h.get('actions',h.get('acts',[]));additives.append(k)
 remove.add('Context real crown mass placeholder')
 rec=[q for q in rec if q[3] not in remove]+allnew;solids=[q for q in solids if q[-1] not in remove and q[-1] not in removeCuts]
 names={};geom=bytearray();soup=array('f');opt=bytearray();hdr=array('f');ntri=0;glassCount=0; alpha=array('f')
@@ -55,6 +55,7 @@ for v,n,c,name,uv,r,*extra in rec:
   pass
  if r==0 or r in (210,215,217):
   rgb=[69,70,70] if r!=215 else [62,64,64]
+ if r==226:rgb=[60,62,62]
  if r in (211,216):
   rgb=[112,111,105]if r==211 else [116,112,104]
  if 'vulcanized rubber' in mt.get('name','') or 'tyre' in name.lower():rgb=[51,51,48];fl=0;tc=0
@@ -67,6 +68,10 @@ for v,n,c,name,uv,r,*extra in rec:
  norm=[max(-127,min(127,round(x*127)))for x in n]
  def pu(i):
   p=v[i];
+  # A single physically continuous road-scale chart: the road twists and the roller direction changes along the lane.
+  # This prevents the aggregate scan from forming a Cartesian grid aligned with the player's viewpoint.
+  if r in (210,217):
+   x,y,z=p;return [(x+.35*math.sin(z*.219)+.07*math.sin(z*.463+x*.41))/1.87,(-z+.51*math.sin(x*.53+z*.119)+.13*math.sin(z*.31-x*.21))/1.89]
   if r==54:return ([0,0],[1,0],[1,1],[0,1])[i]
   ab=[abs(x)for x in n];h=ab.index(max(ab))
   if 166<=r<=171:return [uv[i][0],1-uv[i][1]]
@@ -124,6 +129,6 @@ bf=BASE/'sources/foliage-materials';bn=bf/'sakura_bark_Diffuse.jpg'
 if bn.exists():
  im=Image.open(bn).convert('RGB').resize((512,512));avg.append([float(x)/255 for x in ImageStat.Stat(im).mean]);im.save(OUT/'maps/20-c.webp',quality=90,method=4)
  normal=Image.open(bf/'sakura_bark_nor_gl.jpg').convert('RGB').resize((512,512));rough=Image.open(bf/'sakura_bark_arm.jpg').convert('RGB').resize((512,512)).getchannel('G');Image.merge('RGB',(normal.getchannel('R'),normal.getchannel('G'),rough)).save(OUT/'maps/20-n.webp',quality=90,method=4);extra.append('Sakura bark (CC0)')
-meta={'build':'Aki · courtyards 01','tris':ntri,'stride':28,'vertexBytes':len(geom),'matrix':'right-handed metres Y up','solids':solids,'actions':acts,'glassCount':glassCount,'materials':physical[:8]+extra,'averages':avg,'sourceSha':hashlib.sha256(soup.tobytes()).hexdigest(),'replacements':additives,'objectCount':len(names),'removed':len(remove)}
+meta={'walkLoop':corridor,'extraWalk':extraWalk,'build':'Aki 3 · Северный переулок','tris':ntri,'stride':28,'vertexBytes':len(geom),'matrix':'right-handed metres Y up','solids':solids,'actions':acts,'glassCount':glassCount,'materials':physical[:8]+extra,'averages':avg,'sourceSha':hashlib.sha256(soup.tobytes()).hexdigest(),'replacements':additives,'objectCount':len(names),'removed':len(remove)}
 (OUT/'world.json').write_text(json.dumps(meta,ensure_ascii=False,separators=(',',':')))
 print('Export:',ntri,'triangles,',len(names),'objects,',len(geom),'bytes,',additives,flush=True)

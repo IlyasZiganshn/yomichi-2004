@@ -20,7 +20,7 @@ def cable(a,b,sag,rad,col,name):
  for i in range(1,15):
   t=i/14;pt=a+(b-a)*t;pt[1]-=sag*4*t*(1-t);bar(p,pt,rad,col,name,207,5);p=pt
 # Ground anchors off the paved carriageway, 8.5-9.8 m spun reinforced concrete.
-poles=[(-3.30,12.45,8.9),(-2.94,-9.15,9.16),(-3.74,-30.7,8.94)]
+poles=[(-3.30,12.45,8.9),(-2.94,-9.15,9.16),(-4.14,-26.58,8.94)]
 for idx,(x,z,h)in enumerate(poles):
  nm='Utility %s '%idx;tube((x,0,z),(x+.035,h,z+.03),.165,.098,0x9e9d90,nm+'hollow spun concrete tapered mast',205,16);C.append([x,z,.33,.33,h,0,nm+'mast'])
  for y in [1.08,1.22,3.5,5.92,h-1.18,h-.5]:tube((x,y,z),(x,y+.033,z),.15-(y/h)*.048,.15-(y/h)*.048,0x777b76,nm+'zinc climbing band',206,14)

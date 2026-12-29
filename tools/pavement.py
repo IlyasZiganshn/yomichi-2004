@@ -52,4 +52,14 @@ for x,z,r in [(-.78,6.6,.27),(.91,-9.4,.22)]:
   for i in range(32):
    a=i*math.tau/32;b=(i+1)*math.tau/32
    q([[x+t*math.cos(m),y+.003,z+t*math.sin(m)] for t,m in [(radius,a),(radius,b),(radius+.006,b),(radius+.006,a)]],0x63645d,'Raised casting pattern on cover',214,[0,1,0])
+# A local reinstated utility repair uses independent paving direction and a low crown matching the live road.
+# This is not a strip extending across the whole road, and it casts no fake blob shadows.
+mats[226]={'name':'dense bituminous hand-compacted utility reinstatement','texture':'clean_asphalt','roughness':.80}
+outline=[(-1.96,11.91),(-1.04,11.86),(-.99,12.34),(-.92,13.40),(-.99,13.96),(-1.89,14.02),(-2.06,13.54),(-2.07,12.35)]
+cx=sum(x for x,z in outline)/len(outline);cz=sum(z for x,z in outline)/len(outline)
+def ground(p):
+ x,z=p;s=2*(x-edge(z,-1))/(edge(z,1)-edge(z,-1))-1;return [x,h(s,z)+.0035,z]
+def chart(p):x,y,z=p;return [(x*.63-z*.78)/1.57+.23,(x*.78+z*.63)/1.57+.71]
+for i,a in enumerate(outline):
+ b=outline[(i+1)%len(outline)];pts=[ground((cx,cz)),ground(b),ground(a),ground((cx,cz))];q(pts,0x3c3e3e,'Local 2004 utility deck road reinstatement',226,n=[0,1,0],uv=[chart(v)for v in pts])
 p=D/'sources/pavement.json';p.write_text(json.dumps({'geo':G,'cut':[],'removeObjects':[old,'Unequal verge depth, crowns tied to plots','Unequal verge depth, crowns tied to plots.001'],'materials':mats},separators=(',',':')));print(len(G),'metric pavement faces')

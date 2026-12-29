@@ -1,0 +1,9 @@
+# Connected district: verified daytime release
+Walk from the original street past the railway into the new residential lane and market. This is the milestone formerly tested as Aki3d, not a final city or photorealism claim. Dry August, 14:30. No photographic backdrop.
+
+- Default Start, forward key, pause and resume on an ordinary URL: 36.59 s; 0.488 m in the short input interval. Chromium WebGL 2, SwiftShader, not a hardware benchmark.
+- Actual interaction at the greengrocer, no synthetic menu command: E showed the information about nashi pears and August peaches. Normal view at 1.58 m with an 800 × 450 buffer is attached. The two fruit groups and price cards read as objects. Repetition and limited shape fidelity remain.
+- From z=-41.8, ordinary WASD crossed the former dead end at -44 and reached z=-46.618. In the previous otherwise identical street/collision-layout test, 24.97 m of keyboard movement traversed the new lane to the shop. The entire 70.51 m loop was verified for capsule clearance offline, not claimed to have been walked in a single end-to-end browser run.
+- In this scene, 220,333 triangles and 29 + 43 local illumination probes. 215-layer texture upload observed, GL error 0 during the successful smoke. One separate high-load software capture lost its tab; not a guarantee of stability or frame rate on a user's hardware.
+- Rejected earlier candidates: a roof hung over the track and below-horizon rays missed the ground; subsequently corrected. In the first version of the shop, the boxes obscured the fruit and it was nearly black in daylight. Final geometry moves the model to the edge of the daylight, provides open low shelves and physical side windows. The world exposure wasn't raised.
+- Published payload manifest SHA-256: 87af7aa9fa20679f4b4f357b08037cb3d73b0d2df56413ee1a0d79cffcdce900. Stable user entry: https://ilyasziganshn.github.io/yomichi-2004/

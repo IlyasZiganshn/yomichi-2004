@@ -13,7 +13,7 @@ This is a scope register, not a compliance certificate. The original 18 sections
 11. Walk: WASD/mouse and touch, run, crouch, inspection, persistence of acquired objects, FOV, fullscreen, photo export and pause. Rail signal/gate is physical static scenery only until time-linked moving operation is implemented.
 12. Living district: ambient wind and working local props; public moving crowds, bicycles/cars and trains remain open.
 13. Sound: author-credited field recordings, stereo/spatial emitters, footsteps and device interactions. Never claim the owner heard them, or that shop music exists.
-14. Method: 30–35m control street before world expansion. A larger district is not complete.
+14. Method: 30–35m control street before world expansion. The railway now leads to an original court and an additional connected 70.51 m residential and greengrocer lane. This is real expansion and still not a complete large district.
 15. Visual QA: real ordinary start, multiple natural viewpoints, dry 14:30, continuous walk, object interaction, independent C++ rendered reference. See actual test records and remaining defects.
 16. Performance: compiled geometry, compact textures, spatial draw packets and offline lighting; CPU browser testimony is not hardware 1080p certification.
 17. Iteration: first candidate explicitly rejected for washed road, thin canopy, unreadable sign and front edge; revisions must address the frame, not model counts.

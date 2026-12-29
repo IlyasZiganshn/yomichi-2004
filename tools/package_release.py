@@ -6,7 +6,7 @@ from urllib.parse import urlsplit,unquote
 from html.parser import HTMLParser
 from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 import argparse, hashlib, json, sys, re, gzip, os
-TOP={'index.html','main.js','math.js','render.js','style.css','world.json','light.bin.gz','scene.bin.gz','chunks.js','optical-module.js','probe.bin.gz','probe.json','sky-angular.bin.gz','leaf-back.bin.gz','photographic.mjs','planars.mjs'}
+TOP={'index.html','main.js','math.js','render.js','style.css','world.json','light.bin.gz','scene.bin.gz','chunks.js','optical-module.js','probe.bin.gz','probe.json','sky-angular.bin.gz','leaf-back.bin.gz','photographic.mjs','planars.mjs','ground-sun.bin.gz','rough-ibl.bin.gz','dc-ggx.bin.gz','rough-ibl.mjs'}
 DIRS={'maps','audio'}
 EXT={'.webp','.png','.jpg','.jpeg','.ogg','.opus','.wav','.mp3','.js','.mjs','.css','.json','.txt','.md','.woff','.woff2','.svg'}
 FG='manifest.sha256.json'
