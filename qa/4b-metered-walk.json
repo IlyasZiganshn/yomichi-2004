@@ -1,0 +1,59 @@
+{
+  "display": "software WebGL2 via Chromium/SwiftShader",
+  "input": "normal game render loop; QA selects documented camera points; real elapsed time",
+  "scope": "not an FPS or hardware certification",
+  "records": [
+    {
+      "name": "outdoor",
+      "camera": [
+        0.1,
+        -60.014,
+        -0.24,
+        -0.135
+      ],
+      "gain": 0.8456448495631006,
+      "relativeEV": 1.775880226019809,
+      "targetEV": -0.21176470588235308,
+      "sampledFrames": 3
+    },
+    {
+      "name": "shade",
+      "camera": [
+        -0.35,
+        -12.24,
+        3.16,
+        0.064
+      ],
+      "gain": 1.8632137049129105,
+      "relativeEV": 2.915549583959063,
+      "targetEV": 0.8666666666666663,
+      "sampledFrames": 3
+    },
+    {
+      "name": "repair",
+      "camera": [
+        -14.65,
+        -59.67,
+        -1.5707963267948966,
+        -0.08
+      ],
+      "gain": 1.7403032457766971,
+      "relativeEV": 2.8170951433592935,
+      "targetEV": 0.780392156862745,
+      "sampledFrames": 3
+    },
+    {
+      "name": "back",
+      "camera": [
+        0.1,
+        -60.014,
+        -0.24,
+        -0.135
+      ],
+      "gain": 0.8537148742774524,
+      "relativeEV": 1.7895826481651378,
+      "targetEV": -0.21176470588235308,
+      "sampledFrames": 3
+    }
+  ]
+}

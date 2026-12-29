@@ -6,10 +6,10 @@ This is a scope register, not a compliance certificate. The original 18 sections
 4. Physical materials: photographic CC0 maps for asphalt, concrete, earth, walls, ceramic tile, cedar and bark; original leaf/surface art. Complete film-level quality and every material class remain open.
 5. Japan 2004: fictional researched August neighbourhood, analogue camera shop, ramen, raised timber house, laundry, vending and utility structures. Not a survey of an exact place.
 6. Summer warmth: physical direct/sky response and natural material colour, not an orange filter. Artistic assessment remains scene-dependent.
-7. Vegetation: seven new broadleaf trees and two groups of courtyard plantings; real silhouette masks with two-sided light and wind. No spring blossom pass yet.
+7. Vegetation: seven detailed original street trees, seventeen individual eastern, western and crossing plantings, and two additional north-side garden trees with crops, shrubs and low verge grasses; real silhouette masks with two-sided light and wind. No spring blossom pass yet.
 8. Lighting: exact whole shipped geometry enters native direct/indirect illumination; verification includes numerical tests and independently sampled camera images. No claims for unbuilt areas.
-9. Interiors: three walk-in establishments + physical shelves/counter + optional object interactions. The home/workshop is for exterior inspection.
-10. Weather and seasons: dry sunny 14:30 is implemented in the presented slice. Evening, blue hour, night, overcast, rain, post-rain and spring remain open.
+9. Interiors: the photo lab, laundry and ramen shop retain their interiors, the open produce stand is reachable along the residential loop, and the player can step into the Moriyama bicycle repair shop under its real glazed rooflight. Houses have physical entries and galleries; not every home has a complete interior or accessible living space.
+10. Weather and seasons: dry sunny 14:30 is implemented over the connected district. Evening, blue hour, night, overcast, rain, post-rain and spring remain open.
 11. Walk: WASD/mouse and touch, run, crouch, inspection, persistence of acquired objects, FOV, fullscreen, photo export and pause. Rail signal/gate is physical static scenery only until time-linked moving operation is implemented.
 12. Living district: ambient wind and working local props; public moving crowds, bicycles/cars and trains remain open.
 13. Sound: author-credited field recordings, stereo/spatial emitters, footsteps and device interactions. Never claim the owner heard them, or that shop music exists.
@@ -18,3 +18,7 @@ This is a scope register, not a compliance certificate. The original 18 sections
 16. Performance: compiled geometry, compact textures, spatial draw packets and offline lighting; CPU browser testimony is not hardware 1080p certification.
 17. Iteration: first candidate explicitly rejected for washed road, thin canopy, unreadable sign and front edge; revisions must address the frame, not model counts.
 18. Deliverables: code, source art, deterministic tools, web build, offline launcher, screenshots and measurements. This milestone is not the full aspirational goal.
+
+Aki 4 is the connected, inhabited-looking district in daylight; a functioning passenger train, animated residents and time/weather transitions are not part of this milestone.
+
+Aki 4b brings a rooflight which cuts through both the roof and the suspended ceiling at Moriyama, recessed occupied northern facades, and a planted vegetable garden on the walk to Komatsu. The default camera meters the actual HDR view and adapts using elapsed foreground time; the matched-camera reference intentionally locks the exposure, so it is not a proxy for normal interior visibility. The daylight solar position and scattering do not change across rooms.

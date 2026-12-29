@@ -152,9 +152,9 @@ roadstrip(loop,2.88,.033,217,'Continuous trade lane')
 for sx,sz,ww,dd in [(-2.25,-62.95,7.9,1.85),(-11.0,-64.6,6.3,2.5)]:
  box(sx,.019,sz,ww,.025,dd,218,'individual shop approach')
 # Large real ground and modest irregular slope, never a sky-coloured ground plane behind the lanes.
-X=[-220,-145,-88,-53,-33,-18,0,17,35,55,87,144,220];Z=[-226,-161,-122,-90,-75,-68,-56,-48,-39,-32,-24,-10,8,29,52,83,143,220]
+X=[-220,-145,-88,-53,-33,-18,0,17,35,55,87,144,220];Z=[-226,-161,-122,-90,-75,-68,-56,-48,-39,-34,-32,-31.55,-28.35,-27,-24,-10,8,29,52,83,143,220]
 def height(x,z):
- t=max(0.,min(1.,(-z-65)/132));ss=t*t*(3-2*t);side=max(0.,min(1.,(abs(x)-35)/98));return -.146+ss*(8.4+2.4*math.sin(.027*x+.28)+1.32*math.sin(.048*x-1.1)) +side*(1.9+.73*math.sin(.086*z))
+ t=max(0.,min(1.,(-z-65)/132));ss=t*t*(3-2*t);side=max(0.,min(1.,(abs(x)-35)/98));railDist=abs(z+29.95); blend=min(1., max(0.,(railDist-1.66)/3.6));return -.146+blend*( ss*(8.4+2.4*math.sin(.027*x+.28)+1.32*math.sin(.048*x-1.1)) +side*(1.9+.73*math.sin(.086*z)))
 for i in range(len(X)-1):
  for j in range(len(Z)-1):
   x0,x1=X[i:i+2];z0,z1=Z[j:j+2]
@@ -175,6 +175,13 @@ for s in [-1,1]:
  for off in [-.5335,.5335]:
   box(s*45,.097,-29.95+off,62,.083,.072,222,'Continuous narrow gauge rail to bend')
  for j in range(49):box(s*(14.19+.63*j),.009,-29.95,.19,.065,1.99,220,'Timber sleepers east and west of crossing')
+# Track-specific catenary in 2004: cantilever roots clear the train envelope; the collector contacts the actual wire.
+for x in range(-74,77,25):
+ box(x,2.96,-26.50,.17,6.13,.18,222,'Rail electrification contact mast clear of running envelope')
+ box(x,5.85,-28.25,.055,.078,3.66,222,'Catenary cantilever steel horizontal')
+ box(x,5.67,-29.95,.037,.22,.039,222,'Catenary registration arm')
+for x in range(-74,76):
+ box(x+.50,5.388,-29.95,1.006,.018,.018,222,'Hard drawn copper contact conductor')
 R=Path(__file__).resolve().parents[1]
 # Colliders are emitted after scene construction to preserve interchange order.
 for jj in range(2):

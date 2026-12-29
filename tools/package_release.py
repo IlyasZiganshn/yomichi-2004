@@ -5,7 +5,7 @@ from pathlib import Path, PurePosixPath
 from urllib.parse import urlsplit,unquote
 from html.parser import HTMLParser
 from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
-import argparse, hashlib, json, sys, re, gzip, os
+import argparse, hashlib, json, sys, re, gzip, os, struct
 TOP={'index.html','main.js','math.js','render.js','style.css','world.json','light.bin.gz','scene.bin.gz','chunks.js','optical-module.js','probe.bin.gz','probe.json','sky-angular.bin.gz','leaf-back.bin.gz','photographic.mjs','planars.mjs','ground-sun.bin.gz','rough-ibl.bin.gz','dc-ggx.bin.gz','rough-ibl.mjs'}
 DIRS={'maps','audio'}
 EXT={'.webp','.png','.jpg','.jpeg','.ogg','.opus','.wav','.mp3','.js','.mjs','.css','.json','.txt','.md','.woff','.woff2','.svg'}
@@ -20,6 +20,25 @@ def collect(build,credit):
   if not path.is_file():raise FileNotFoundError(name)
   if path.is_symlink():raise ValueError('Symlink '+name)
   out[name]=path.read_bytes()
+ # Sealed optional features: take only runtime files the ordinary modules actually request.
+ runtime=(out['main.js']+out['render.js']).decode()
+ def require(paths):
+  for n in paths:
+   f=build/n
+   if any(x.is_symlink() for x in [f,*f.parents] if x!=build.parent) or not f.is_file():raise ValueError('Missing/linked '+n)
+   out[n]=f.read_bytes()
+ if "surface-field.bin.gz" in runtime:
+  require(['surface-field.bin.gz']);buf=gzip.decompress(out['surface-field.bin.gz']);magic,n,k,r,c=struct.unpack_from('<4s4I',buf)
+  if magic!=b'YFS2' or n!=world['tris'] or not 0<k<=n or (r,c)!=(14,64) or len(buf)!=20+4*k+8*r*r*c*((k+c-1)//c):raise ValueError('Invalid spatial illumination field')
+  ids=struct.unpack_from('<'+str(k)+'I',buf,20)
+  if len(set(ids))!=k or max(ids)>=n:raise ValueError('Out-of-range or duplicate physical receivers')
+ if './crossing.js' in runtime or './crossing-render.js' in runtime:
+  require(['crossing.js','crossing-render.js','rail-pose.mjs','rail-light.mjs','rolling/yomichi-local-car.json','rolling/yomichi-local-car.bin.gz','rolling/rail-field.bin.gz','rolling/rail-sun-volume.bin.gz'])
+  car=json.loads(out['rolling/yomichi-local-car.json']);mesh=gzip.decompress(out['rolling/yomichi-local-car.bin.gz'])
+  if car['stride']!=24 or car['vertexCount']!=car['triangles']*3 or len(mesh)!=car['vertexCount']*car['stride'] or not car.get('licence'):raise ValueError('Invalid/broken car geometry or provenance')
+  f=gzip.decompress(out['rolling/rail-field.bin.gz']);v=gzip.decompress(out['rolling/rail-sun-volume.bin.gz'])
+  tag,w,h,k=struct.unpack_from('<4s3I',f);tag2,x,y,z=struct.unpack_from('<4s3I',v)
+  if (tag,w,h,k)!=(b'YRL1',64,32,40) or len(f)!=16+4*k+w*h*k*6*8 or (tag2,x,y,z)!=(b'YRV1',701,11,13) or len(v)!=16+x*y*z:raise ValueError('Invalid rail irradiance field')
  for d in DIRS:
   dr=build/d
   if not dr.exists():raise ValueError('Missing required directory '+d)

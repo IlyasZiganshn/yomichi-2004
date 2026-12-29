@@ -30,11 +30,20 @@ vec3 yRoughLight(vec3 P,vec3 N,vec3 V,float nv,float rough,vec3 F0){
  // Two actual nearby lane probes plus the base street transition; distances use metres.
  float k=exp(-.12*max(0.,d1-dd));vec3 a=yLayer(i0+34,t,uv),b=yLayer(i1+34,t,uv);Li=mix(Li,(a+b*k)/(1.+k),edge);}
  }
+ if(yNrough==51){
+ if(P.y<3.12&&P.x> -20.12&&P.x< -15.53&&P.z> -62.39&&P.z< -56.93)Li=mix(yLayer(43,t,uv),yLayer(44,t,uv),smoothstep(-60.95,-57.9,P.z));
+ if(P.y<2.94&&P.x> -5.43&&P.x<.93&&P.z> -70.65&&P.z< -64.67)Li=yLayer(45,t,uv);
+ if(P.y>=2.82&&P.y<4.78&&P.x> -8.70&&P.x< -4.09&&P.z> -5.485&&P.z<.675)Li=yLayer(46,t,uv);
+ if(P.y>=3.22&&P.y<5.04&&P.x> -8.75&&P.x< -6.11&&P.z>4.375&&P.z<11.045)Li=yLayer(47,t,uv);
+ if(P.y>=2.97&&P.y<5.24&&P.x> -10.36&&P.x< -6.51&&P.z> -37.78&&P.z< -32.16)Li=yLayer(48,t,uv);
+ if(P.y>=2.91&&P.y<5.2&&P.x> -4.37&&P.x<.96&&P.z> -48.46&&P.z< -43.23)Li=yLayer(49,t,uv);
+ if(P.y>=2.9&&P.y<5.1&&P.x> -9.18&&P.x< -5.33&&P.z> -10.&&P.z< -6.46)Li=yLayer(50,t,uv);
+ }
  vec2 ab=texture(yDFG,vec2(nv,rough)).rg;return Li*(F0*ab.x+ab.y);
 }`;
 export async function loadRough(g,bytes){let [s,t]=await Promise.all([bytes('rough-ibl.bin.gz'),bytes('dc-ggx.bin.gz')]);
 let q=new DataView(s),q2=new DataView(t),w=q.getUint32(4,true),h=q.getUint32(8,true),l=q.getUint32(12,true),n=q2.getUint32(4,true);
-if(q.getUint32(0,true)!==0x31474959||q2.getUint32(0,true)!==0x31434759||(l!==110&&l!==170&&l!==215)||s.byteLength!==16+w*h*l*8||t.byteLength!==12+n*n*4)throw Error('Неверные данные отражений GGX');
+if(q.getUint32(0,true)!==0x31474959||q2.getUint32(0,true)!==0x31434759||(l!==110&&l!==170&&l!==215&&l!==255)||s.byteLength!==16+w*h*l*8||t.byteLength!==12+n*n*4)throw Error('Неверные данные отражений GGX');
 let lin=(tar,wrap)=>{for(let[k,v]of [[g.TEXTURE_MIN_FILTER,g.LINEAR],[g.TEXTURE_MAG_FILTER,g.LINEAR],[g.TEXTURE_WRAP_S,wrap],[g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE]])g.texParameteri(tar,k,v);};
 let env=g.createTexture();g.bindTexture(g.TEXTURE_2D_ARRAY,env);g.texImage3D(g.TEXTURE_2D_ARRAY,0,g.RGBA16F,w,h,l,0,g.RGBA,g.HALF_FLOAT,new Uint16Array(s,16));lin(g.TEXTURE_2D_ARRAY,g.REPEAT);
 let lut=g.createTexture();g.bindTexture(g.TEXTURE_2D,lut);g.texImage2D(g.TEXTURE_2D,0,g.RG16F,n,n,0,g.RG,g.HALF_FLOAT,new Uint16Array(t,12));lin(g.TEXTURE_2D,g.CLAMP_TO_EDGE);

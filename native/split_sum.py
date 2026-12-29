@@ -4,7 +4,7 @@ The HDR environment contains NO direct solar disk; direct sun is treated separat
 import argparse,gzip,math,struct,pathlib,numpy as np
 ap=argparse.ArgumentParser();ap.add_argument('source');ap.add_argument('output');ap.add_argument('--samples',type=int,default=96);a=ap.parse_args()
 D=pathlib.Path(a.output); D.mkdir(parents=True,exist_ok=True)
-E=np.fromfile(a.source,'<f4').reshape(-1,64,128,4)[...,:3]; assert len(E) in (22,34,43) and np.isfinite(E).all() and (E>=0).all()
+E=np.fromfile(a.source,'<f4').reshape(-1,64,128,4)[...,:3]; assert len(E) in (22,34,43,51) and np.isfinite(E).all() and (E>=0).all()
 W,H=32,16; n=a.samples; levels=np.linspace(.32,.98,5); LUT=96
 def lowdisc(n):
  k=np.arange(n,dtype='u4'); rev=np.zeros(n,dtype='u4')

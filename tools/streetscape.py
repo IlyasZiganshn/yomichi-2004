@@ -36,7 +36,7 @@ for idx,(x,z,h)in enumerate(poles):
   x2,z2,h2=poles[idx+1]
   for d in [-.90,.02,.89]:cable((x+d,h-.18,z),(x2+d,h2-.18,z2),.40,.012,0x343830,nm+'distribution conductor')
   for dz in [-.065,.065]:cable((x-.14,5.54,z+dz),(x2-.14,5.60,z2+dz),.53,.018,0x373b35,nm+'telephone messenger pair')
- cable((x,5.7,z),(x+6.6,3.51,z-3.05),.46,.013,0x41443d,nm+'service drop')
+ cable((x,5.7,z),(x+6.6,3.51,z+(2.20 if idx==2 else -3.05)),.46,.013,0x41443d,nm+'service drop')
 # two 26-inch city bicycles: physical tangential spokes, low curved step-thru tube, integrated rear rack/fender, handlebars and basket.
 def bike(x,z,ang,col,label):
  cs,sn=math.cos(ang),math.sin(ang)
