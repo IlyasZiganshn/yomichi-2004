@@ -1,0 +1,30 @@
+{
+  "title": "Air Pump.wav",
+  "author": "BrendanSound12",
+  "source": "https://freesound.org/people/BrendanSound12/sounds/445136/",
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source_file": "https://cdn.freesound.org/previews/445/445136_8418796-hq.mp3",
+  "source_sha256": "566e17e69cd65c67053e5c6df80681610a3e77208df790423b2ade7021d2297b",
+  "outputs": {
+    "repair-pump0.mp3": {
+      "start": 0.48,
+      "duration": 0.69,
+      "sha256": "bff48832ae03b2e05797a702d9e60d95fc5053134be47cc67ce0c70accbce65f"
+    },
+    "repair-pump1.mp3": {
+      "start": 2.345,
+      "duration": 0.69,
+      "sha256": "800711203df5c6ec723774a5f3cfc1eafff3e0eb969594e62ba9fd0982e653d7"
+    },
+    "repair-pump2.mp3": {
+      "start": 4.265,
+      "duration": 0.69,
+      "sha256": "ae5f7029b65146bc6c7411a8f63c24b0d2135b89c118473ee1f66353eb8d1f28"
+    },
+    "repair-pump3.mp3": {
+      "start": 5.85,
+      "duration": 0.68996875,
+      "sha256": "35c628a9d2be87cd26e6ff35aa723c34adf810f44baa704b83840bec1c468094"
+    }
+  }
+}

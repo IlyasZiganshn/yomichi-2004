@@ -1,5 +1,5 @@
 {
-  "build": "Aki 4b · Свет жилого квартала",
+  "build": "Aki 5 · Квартал и местная линия",
   "entry": "index.html",
   "files": {
     ".nojekyll": {
@@ -7,12 +7,28 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "CREDITS.txt": {
-      "bytes": 1743,
-      "sha256": "6119e690dccae1eeaaeb5d3802090463137b156e606170cca94fdd3536c3779f"
+      "bytes": 1883,
+      "sha256": "05a25bc98edbd04cb2d9c8f38a313f1d3a98bea76604d9b7cd6e326d6cf2c1c8"
     },
     "audio/assets/CREDITS.txt": {
       "bytes": 2240,
       "sha256": "71d13f8583d7c4ad5cc10658f12b0c6db1edf2a65601dbb957b62e25b1cfcfd3"
+    },
+    "audio/assets/REPAIR-CREDITS.json": {
+      "bytes": 1039,
+      "sha256": "dafed182c9f28542013c085a5cc81eca3f695e563079aaaa9820db66892f7762"
+    },
+    "audio/assets/REPAIR-CREDITS.txt": {
+      "bytes": 306,
+      "sha256": "dbc9eae34928b3186ee74424821ee4923c43c6b5aa5626d20eac551d157d47c6"
+    },
+    "audio/assets/TRAIN-CREDITS.json": {
+      "bytes": 2527,
+      "sha256": "2676e4bb3413d74760a4c7c793341ac24772f094e45eff2adc0a5e5d66e4123d"
+    },
+    "audio/assets/TRAIN-CREDITS.txt": {
+      "bytes": 523,
+      "sha256": "78af8c4da719642fce3b5ffc4f604d82daadf0811404736f86f5741c8d4523ea"
     },
     "audio/assets/ac.mp3": {
       "bytes": 118412,
@@ -49,6 +65,34 @@
     "audio/assets/credits.json": {
       "bytes": 13049,
       "sha256": "b5422153aa363ceebc9f800e1522b6a41678512a34fbd2c228a1c939f6fa7fe1"
+    },
+    "audio/assets/crossing-pass.mp3": {
+      "bytes": 219932,
+      "sha256": "169e334e53b4849d32aa99196460e0e3a467cd6a9c010e3786d6c7e634fb2e7d"
+    },
+    "audio/assets/crossing-pulse0.mp3": {
+      "bytes": 6524,
+      "sha256": "a3f232979b0eb882922ba719e761d8ff70f28ba5f1f4b07b5dd3f07286da1da8"
+    },
+    "audio/assets/crossing-pulse1.mp3": {
+      "bytes": 6524,
+      "sha256": "0db8ccf6844a7a8c80e4bbd7b9347fc34396c0b0dc4ac0a87c479456ff52d876"
+    },
+    "audio/assets/crossing-pulse2.mp3": {
+      "bytes": 6524,
+      "sha256": "8f70117484020a869b2a2717ebb060ecf0a1de8d59e51c96cd00aef2b2870e5b"
+    },
+    "audio/assets/crossing-pulse3.mp3": {
+      "bytes": 6524,
+      "sha256": "4b2f72c52aa50a57590cc64cf654e19b22f8e34e55c5dd316d26a2dfc99c2a31"
+    },
+    "audio/assets/crossing-pulse4.mp3": {
+      "bytes": 6524,
+      "sha256": "2de26ece1cb30c16401d46845393beb5ef950d9c714de31fd893e6bbc27a61e6"
+    },
+    "audio/assets/crossing-pulse5.mp3": {
+      "bytes": 6524,
+      "sha256": "4a271d4a8a49cdfb876a8ccd65e3a16bd066ccc3589460d6e4f454461571758a"
     },
     "audio/assets/door0.mp3": {
       "bytes": 6956,
@@ -114,6 +158,22 @@
       "bytes": 126476,
       "sha256": "63856f9139a76443264d78402521b93d8b859a7302fe956ee3dc28fed807bb7d"
     },
+    "audio/assets/repair-pump0.mp3": {
+      "bytes": 6380,
+      "sha256": "bff48832ae03b2e05797a702d9e60d95fc5053134be47cc67ce0c70accbce65f"
+    },
+    "audio/assets/repair-pump1.mp3": {
+      "bytes": 6380,
+      "sha256": "800711203df5c6ec723774a5f3cfc1eafff3e0eb969594e62ba9fd0982e653d7"
+    },
+    "audio/assets/repair-pump2.mp3": {
+      "bytes": 6380,
+      "sha256": "ae5f7029b65146bc6c7411a8f63c24b0d2135b89c118473ee1f66353eb8d1f28"
+    },
+    "audio/assets/repair-pump3.mp3": {
+      "bytes": 6380,
+      "sha256": "35c628a9d2be87cd26e6ff35aa723c34adf810f44baa704b83840bec1c468094"
+    },
     "audio/assets/tile0.mp3": {
       "bytes": 4364,
       "sha256": "8570f3120776932057165a93aab363fec26710e8964c3e67c7bebe5c623a88f6"
@@ -163,8 +223,8 @@
       "sha256": "3d334619ce18e412f2df47d895f801c6161d541fbadb4d1fc26469ac5e54ffca"
     },
     "audio/game-audio.js": {
-      "bytes": 9696,
-      "sha256": "eaaa69566170bf44dbb307bf20bcbf6db694b376436f9ec90d9cc0841c64e1e9"
+      "bytes": 16704,
+      "sha256": "a67b0063a924d2779d3b68436eb3ac1dd19f2d8a9cd142ebb81c69ee618075cd"
     },
     "audio/street-interactions.js": {
       "bytes": 9048,
@@ -174,29 +234,37 @@
       "bytes": 1772,
       "sha256": "08fa1a4dcda3e0c0853a68544e2a226b88751c6789dc72ab2ad985149910cb71"
     },
+    "crossing-render.js": {
+      "bytes": 17041,
+      "sha256": "9208fb53999800c5cd8633b38af6771354417140204fbbac0c187fe2ecc62b3c"
+    },
+    "crossing.js": {
+      "bytes": 8640,
+      "sha256": "eb058e3b73ca57e17fe939ca4c8e9f23411c09e2ff28dea52296ec055f220416"
+    },
     "dc-ggx.bin.gz": {
       "bytes": 29986,
       "sha256": "769d922ed9a43c0536e9a58a98a539530cb3d4c4000aa9b1d26993c071529f90"
     },
     "ground-sun.bin.gz": {
-      "bytes": 479411,
-      "sha256": "817dc1b790365a7a8396ed42251ea0a34b1d50316b185b5756a1fcaf78facff2"
+      "bytes": 477523,
+      "sha256": "6f98f8717a64eba31a4626c05b0798b77ca23dfe005640b73fadb3c1f4a5795d"
     },
     "index.html": {
-      "bytes": 2850,
-      "sha256": "32480806b7642c517638814c8e84736d16357213739e6fc8a9ce098c790d0df5"
+      "bytes": 3077,
+      "sha256": "e743586d8175f3330972cd5e7a181c7c5c2a0984a1a2a550cb7bb3e4c641d0d7"
     },
     "leaf-back.bin.gz": {
-      "bytes": 573516,
-      "sha256": "e1600ece0d590664fd4a872dadaae3a2edd5a015d439df3c4c6880ad3eee0c15"
+      "bytes": 715976,
+      "sha256": "e576920fd0b8750d31e351fec8bbd923fe6632fd7ede79d213f576f89b716c0e"
     },
     "light.bin.gz": {
-      "bytes": 3793264,
-      "sha256": "a4a55dfd12b60f7c22cce2e4c7193fb9d904eae0f910b658b16b6515178146b3"
+      "bytes": 4792176,
+      "sha256": "be0aab8bbebedfe364611fa8dc9ca579eaac747737af6b4de43cef5878c0c07d"
     },
     "main.js": {
-      "bytes": 9644,
-      "sha256": "f6a22beee0a8f641dc7e0e6687e7db17ceecffe4d9e25ba89926601d74860603"
+      "bytes": 10794,
+      "sha256": "01f3244da4c1e2e0cda2089efd93e6849d14b745fc7abd0767d4567e47764c4f"
     },
     "maps/0-c.webp": {
       "bytes": 528,
@@ -407,28 +475,56 @@
       "sha256": "42f0d851da9f33b3410caf6316ff8bbc6d1153f03297b9eb5e37508c25507260"
     },
     "probe.bin.gz": {
-      "bytes": 1552903,
-      "sha256": "06178f61ff467b5271c930d5ed00e2a75072a2c31f7a6f2ad01c234f79ba9e4c"
+      "bytes": 1552469,
+      "sha256": "5bfb529b08facbf52f97f3ef3f2f66cd18e48adbe3f0fdf083789301b45d9a55"
     },
     "probe.json": {
       "bytes": 657,
       "sha256": "ce83625ba60d979c389f9491f678abef9e9b5ead6ad671155c10834dd2dabc94"
     },
+    "pump-repair.mjs": {
+      "bytes": 2924,
+      "sha256": "7afce12f409cee24bf2d525511941063b7d994759ac24fb49ae2b0c90dd74743"
+    },
+    "rail-light.mjs": {
+      "bytes": 3496,
+      "sha256": "25f85de2ec4471d352e8002843310c0ea1b8f702b777652d001bd5f821710151"
+    },
+    "rail-pose.mjs": {
+      "bytes": 531,
+      "sha256": "061ed4ae7f8682ee7ff4fcf593f24da50f99afa6e665c7bef26a41cda6031d60"
+    },
     "render.js": {
-      "bytes": 17102,
-      "sha256": "a92dc8f767a3901d6cb414129f13256ca82310633cfad7736dbe31cec5ebfb39"
+      "bytes": 17932,
+      "sha256": "5f94c056f86705cf2af053ef5d3c27da5802933ddc0c2027008e7732f53ac750"
+    },
+    "rolling/rail-field.bin.gz": {
+      "bytes": 2805641,
+      "sha256": "763fb99272833c438133812cc2d25091e75135236d951a99a5340324a9cc3e96"
+    },
+    "rolling/rail-sun-volume.bin.gz": {
+      "bytes": 1791,
+      "sha256": "ef28cac878939467dd422f67ee2523a521a3b1bd15d0a1e311041195adba7fd4"
+    },
+    "rolling/yomichi-local-car.bin.gz": {
+      "bytes": 120935,
+      "sha256": "add633ac982d45d76132c97618100abd2d8f2f834a2f04872670f68eb45bd0f9"
+    },
+    "rolling/yomichi-local-car.json": {
+      "bytes": 1023,
+      "sha256": "185bd2d74f7d33c5de07ceb0246d7430151910c9086621f8bbc11a9a6b956a51"
     },
     "rough-ibl.bin.gz": {
-      "bytes": 753648,
-      "sha256": "c1033d85e5337fa00718b954bf0b7d8a5aeb080e9a658e575d455d9feae16f81"
+      "bytes": 753659,
+      "sha256": "ec826b3308a26dfa9e04af19e1446cef570c0d461ba12db551565844ac725ef7"
     },
     "rough-ibl.mjs": {
       "bytes": 4504,
       "sha256": "b7b23dd213ab735fa59b51c19a86bfa214033d7f4e2a94f968bacf65a7e613a5"
     },
     "scene.bin.gz": {
-      "bytes": 6391470,
-      "sha256": "a46e524b5600abf4650cb20ac63a1fdfcc4dcf44e7b93e9d33aa1dc2e40fd830"
+      "bytes": 8105334,
+      "sha256": "aa54c4967cd44636486bd12e17b4d9ebf9321ac49c3b452d11fee2ddd2301795"
     },
     "sky-angular.bin.gz": {
       "bytes": 24203,
@@ -439,12 +535,12 @@
       "sha256": "eb3ea8a40d5c0243c918d6a1dc07c1475b11e015ad72108023d9d62187bf4f7f"
     },
     "surface-field.bin.gz": {
-      "bytes": 1512552,
-      "sha256": "441eb168ade561db28e4a119a5aaa6bd90517091d4bdc82486f61935dffcf4f7"
+      "bytes": 1532710,
+      "sha256": "ba42dd80bc9df46171ec9b5ae86a080e810e185ca6e8aad0173d759ce0e23bd4"
     },
     "world.json": {
-      "bytes": 35428,
-      "sha256": "73407d3b3ffadb6e93d48eb29da689b09b9c2813de9d6de498d71147827851ce"
+      "bytes": 35451,
+      "sha256": "11d41652f99b451e6227f9a06481bcd3b07d600778a603654e4ae1f5bb39a583"
     }
   },
   "schema": 1
