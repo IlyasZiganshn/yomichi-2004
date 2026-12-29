@@ -1,0 +1,41 @@
+name: Assemble verified portable archive
+on:
+  push:
+    branches: [release-tmp/portable-4b-30073bc0]
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Reassemble exact approved bytes into an unreferenced Git blob
+        env:
+          TEMPORARY_REPO_TOKEN: ${{ github.token }}
+        shell: python
+        run: |
+          import base64, hashlib, json, os, urllib.request
+          assert os.environ["GITHUB_REPOSITORY"].lower() == "ilyasziganshn/yomichi-2004"
+          assert os.environ["GITHUB_REF"] == "refs/heads/release-tmp/portable-4b-30073bc0"
+          base = "https://api.github.com/repos/IlyasZiganshn/yomichi-2004/git/blobs"
+          headers = {"Authorization":"Bearer "+os.environ["TEMPORARY_REPO_TOKEN"],"Accept":"application/vnd.github+json","Content-Type":"application/json","User-Agent":"yomichi-portable-verifier"}
+          def api(url, data=None):
+              req=urllib.request.Request(url,headers=headers,data=data)
+              with urllib.request.urlopen(req,timeout=75) as handle:
+                  return json.load(handle)
+          def gitblob(buf):
+              return hashlib.sha1(("blob "+str(len(buf))+"\0").encode()+buf).hexdigest()
+          raw=b""
+          for expected,count in [("39c4cad85431bd2166e49f59b93a0ebe3ee7a715",9000000),("9ba48c4007ace7e48cc6db94c598a5495575055d",8328277)]:
+              obj=api(base+"/"+expected)
+              assert obj["encoding"]=="base64"
+              buf=base64.b64decode(obj["content"])
+              assert len(buf)==count and gitblob(buf)==expected
+              raw+=buf
+          digest=hashlib.sha256(raw).hexdigest()
+          assert len(raw)==17328277 and digest=="49423ee7948e027026d1678fa601472a1361a3bdd313cd6fec2bc9fe8b6eea9e"
+          expected="fc4a7e14889fa1ea4ef9fc5dd962e7a74c97aa66"
+          assert gitblob(raw)==expected
+          obj=api(base,json.dumps({"encoding":"base64","content":base64.b64encode(raw).decode()}).encode())
+          assert obj["sha"]==expected
+          print("Verified portable archive:",len(raw),"bytes, SHA256",digest,"Git blob",expected)
