@@ -32,6 +32,26 @@ def collect(build,credit):
   if magic!=b'YFS2' or n!=world['tris'] or not 0<k<=n or (r,c)!=(14,64) or len(buf)!=20+4*k+8*r*r*c*((k+c-1)//c):raise ValueError('Invalid spatial illumination field')
   ids=struct.unpack_from('<'+str(k)+'I',buf,20)
   if len(set(ids))!=k or max(ids)>=n:raise ValueError('Out-of-range or duplicate physical receivers')
+ if './trade-actions.mjs' in runtime:require(['trade-actions.mjs'])
+ if './arcade-glass.mjs' in runtime:
+  require(['arcade-glass.mjs'])
+  if world['materials'][28:32]!=['phosphor-0','phosphor-1','phosphor-2','phosphor-3']:raise ValueError('Physical CRT screen shader/material indices differ')
+ if './local-optics.mjs' in runtime:
+  require(['local-optics.mjs'])
+  if not isinstance(world.get('localOptics'),list) or not world['localOptics']:raise ValueError('Empty local optics index')
+  for d in world['localOptics']:
+   folder=d['path'].rstrip('/')
+   if not re.fullmatch('optics/[a-z][a-z0-9-]{0,24}',folder):raise ValueError('Invalid regional bank folder')
+   names=[folder+'/'+n for n in ['bank.json','probe.bin.gz','rough-ibl.bin.gz']];require(names)
+   info=json.loads(out[names[0]]);nb=len(info['points']);sharp=gzip.decompress(out[names[1]]);rough=gzip.decompress(out[names[2]]);magic,rw,rh,layers=struct.unpack_from('<4s3I',rough)
+   if any(info.get('hashes',{}).get(Path(key).name)!=sha(out[key]) for key in names[1:]):raise ValueError('Local bank sample digests do not match')
+   if info['geometrySha256']!=world.get('sourceSha') or not 2<=nb<=32 or len(sharp)!=info['width']*info['height']*nb*8 or magic!=b'YIG1' or layers!=5*nb or len(rough)!=16+rw*rh*layers*8:raise ValueError('Different district or invalid reflection cubature layers')
+ if 'opaque-rects.json' in runtime:
+  require(['occluders.mjs','opaque-rects.json']);rects=json.loads(out['opaque-rects.json']);rs=rects['rectangles']
+  if rects.get('source')!=world.get('sourceSha') or len(rs)!=rects['count'] or not rs:raise ValueError('Physical occluder table does not belong to this scene')
+  for row in rs:
+   if len(row)!=7 or row[0] not in (0,1,2) or not all(isinstance(v,(int,float)) and abs(v)<1.e5 for v in row):raise ValueError('Invalid opaque rectangle')
+   if abs(row[1+row[0]]-row[4+row[0]])>.00002 or any(row[1+j]>=row[4+j] for j in range(3) if j!=row[0]):raise ValueError('Occluder must match a bounded planar surface')
  if './pump-repair.mjs' in runtime:
   require(['pump-repair.mjs'])
  if './resident-render.mjs' in runtime or './district-life.mjs' in runtime:
@@ -44,6 +64,9 @@ def collect(build,credit):
   if not json.loads(out['actors/ACTOR-LICENSE.json']).get('primaryLicense'):raise ValueError('Missing character licence')
   ft=json.loads(out['actors/footing.json']);pixels=gzip.decompress(out['actors/footing.bin.gz'])
   if ft['scene']!=world.get('sourceSha') or len(pixels)!=2*ft['w']*ft['h']:raise ValueError('Character footing built for wrong playfield')
+  if 'actors/contact-materials.bin.gz' in runtime+out['district-life.mjs'].decode():
+   require(['actors/contact-materials.bin.gz']);contact=gzip.decompress(out['actors/contact-materials.bin.gz'])
+   if len(contact)!=ft['w']*ft['h']:raise ValueError('Character R8 heel surface/material map has wrong size')
  if './crossing.js' in runtime or './crossing-render.js' in runtime:
   require(['crossing.js','crossing-render.js','rail-pose.mjs','rail-light.mjs','rolling/yomichi-local-car.json','rolling/yomichi-local-car.bin.gz','rolling/rail-field.bin.gz','rolling/rail-sun-volume.bin.gz'])
   car=json.loads(out['rolling/yomichi-local-car.json']);mesh=gzip.decompress(out['rolling/yomichi-local-car.bin.gz'])
@@ -51,6 +74,37 @@ def collect(build,credit):
   f=gzip.decompress(out['rolling/rail-field.bin.gz']);v=gzip.decompress(out['rolling/rail-sun-volume.bin.gz'])
   tag,w,h,k=struct.unpack_from('<4s3I',f);tag2,x,y,z=struct.unpack_from('<4s3I',v)
   if (tag,w,h,k)!=(b'YRL1',64,32,40) or len(f)!=16+4*k+w*h*k*6*8 or (tag2,x,y,z)!=(b'YRV1',701,11,13) or len(v)!=16+x*y*z:raise ValueError('Invalid rail irradiance field')
+ # Frozen weather module declares a closed per-state map as literal JSON. Do not
+ # copy whole state directories: they can also contain unpublished bake inputs.
+ if './light-state.mjs' in runtime:
+  require(['light-state.mjs'])
+  for name in ['wet-contact.mjs','rain-effect.mjs']:
+   if './'+name in runtime:require([name])
+  code=out['light-state.mjs'].decode();decoder=json.JSONDecoder()
+  configs=decoder.raw_decode(code.split('const configs=',1)[1])[0]
+  sets=decoder.raw_decode(code.split(',sets=',1)[1])[0]
+  if 'day' not in configs or not set(sets)<=set(configs):raise ValueError('Invalid weather-state index')
+  rawcache={}
+  for state,files in sets.items():
+   if not re.fullmatch('[a-z][a-z0-9-]{0,24}',state):raise ValueError('Unexpected state name')
+   sub=configs[state].get('sharedState') or state
+   if not re.fullmatch('[a-z][a-z0-9-]{0,24}',sub):raise ValueError('Untrusted weather directory')
+   allowed={'light.bin.gz','leaf-back.bin.gz','emission.bin.gz','probe.bin.gz','sky-angular.bin.gz','rough-ibl.bin.gz','surface-field.bin.gz','ground-sun.bin.gz','rolling/rail-field.bin.gz','rolling/rail-sun-volume.bin.gz'}
+   if not isinstance(files,list) or not files or len(files)!=len(set(files)) or not set(files)<=allowed:raise ValueError('Invalid weather optical resource: '+state)
+   if 'light.bin.gz' not in files:raise ValueError('Missing physical state irradiance: '+state)
+   for name in files:
+    rel='states/'+sub+'/'+name
+    require([rel]);buf=gzip.decompress(out[rel])
+    if name=='emission.bin.gz':
+     if len(buf)!=world['tris']*8:raise ValueError('Physical emitter arrays do not match geometry')
+    else:
+     if name not in out:raise ValueError('Missing day/base for '+name)
+     if name not in rawcache:rawcache[name]=gzip.decompress(out[name])
+     day=rawcache[name]
+     if len(day)!=len(buf):raise ValueError('Lighting size inconsistent with district: '+rel)
+     prefix={'surface-field.bin.gz':20,'ground-sun.bin.gz':12,'rough-ibl.bin.gz':16,'rolling/rail-field.bin.gz':176,'rolling/rail-sun-volume.bin.gz':16}.get(name,0)
+     if name=='surface-field.bin.gz':prefix+=4*struct.unpack_from('<I',day,8)[0]
+     if buf[:prefix]!=day[:prefix]:raise ValueError('Lighting atlas/deck/surface indices do not match: '+rel)
  for d in DIRS:
   dr=build/d
   if not dr.exists():raise ValueError('Missing required directory '+d)
@@ -69,6 +123,21 @@ def collect(build,credit):
  geom=gzip.decompress(out['scene.bin.gz']);light=gzip.decompress(out['light.bin.gz'])
  if len(geom)!=world['vertexBytes'] or len(geom)!=world['tris']*3*world['stride']:raise ValueError('Triangle buffer and manifest disagree')
  if len(light)!=world['tris']*16:raise ValueError('Per-triangle lighting and geometry do not agree')
+ if re.search(r'href=["\']spring/["\']',out['index.html'].decode()):
+  require(['spring/spring-manifest.json']);sm=json.loads(out['spring/spring-manifest.json']);spring=sm['files']
+  if sm.get('sharedAugustGeometrySha256')!=world['sourceSha']:raise ValueError('Seasonal side route belongs to different August district')
+  winterAllowed=TOP|{'pump-repair.mjs','crossing.js','crossing-render.js','rail-light.mjs','rail-pose.mjs','CREDITS.txt','surface-field.bin.gz','state.json','rolling/rail-field.bin.gz','rolling/rail-sun-volume.bin.gz','rolling/clearance-report.json','rolling/rail-light-report.json','audio/game-audio.js','audio/street-interactions.js'}
+  for rel,info in spring.items():
+   if rel not in winterAllowed and not re.fullmatch(r'maps/[0-9]{1,3}-[cn]\.webp',rel):raise ValueError('Unexpected seasonal file '+rel)
+   key='spring/'+rel;require([key]);data=out[key]
+   if info['bytes']!=len(data) or info['sha256']!=sha(data):raise ValueError('Seasonal file outside signed inventory '+rel)
+  sw=json.loads(out['spring/world.json'])
+  if sm['geometrySha256']!=sw['sourceSha'] or sm.get('railModelSha256')!=sha(out['rolling/yomichi-local-car.bin.gz']):raise ValueError('Seasonal geometry/rail mismatch')
+  raw=gzip.decompress(out['spring/scene.bin.gz'])
+  if len(raw)!=sw['vertexBytes'] or len(raw)!=sw['tris']*3*sw['stride'] or len(gzip.decompress(out['spring/light.bin.gz']))!=sw['tris']*16 or len(gzip.decompress(out['spring/leaf-back.bin.gz']))!=sw['tris']*8:raise ValueError('Seasonal light does not match geometry')
+  actions=lambda w:{a['placeId']:a.get('action') for a in w['actions'] if 'placeId' in a}
+  if actions(sw)!=actions(world):raise ValueError('Seasonal route dropped or changed accepted interactive mechanisms')
+  if len(sw['materials'])!=len(world['materials']):raise ValueError('Seasonal inherited material index mismatch')
  def url(k,u):
   p=urlsplit(u);t=unquote(p.path)
   if not u or u.startswith(('data:','blob:','#')):return
@@ -76,13 +145,16 @@ def collect(build,credit):
   r=(build/k).parent/t
   try:resolved=r.resolve().relative_to(build.resolve()).as_posix()
   except ValueError:errors.append((k,'outside',u));return
-  if resolved not in out:errors.append((k,'missing',u))
+  if resolved=='.' and 'index.html' in out:resolved='index.html'
+  if resolved not in out and resolved.rstrip('/')+'/index.html' in out:resolved=resolved.rstrip('/')+'/index.html'
+  if resolved not in out and resolved!='CREDITS.txt':errors.append((k,'missing',u))
  class HTML(HTMLParser):
   def handle_starttag(self,tag,attrs):
    a=dict(attrs)
-   if 'src' in a:url('index.html',a['src'])
-   if tag=='link' and 'href' in a:url('index.html',a['href'])
- HTML().feed(out['index.html'].decode('utf8'))
+   if 'src' in a:url(self.file,a['src'])
+   if tag in ('link','a') and 'href' in a:url(self.file,a['href'])
+ for name in ['index.html','spring/index.html']:
+  if name in out:parser=HTML();parser.file=name;parser.feed(out[name].decode('utf8'))
  for k,b in out.items():
   if not k.endswith(('.js','.mjs','.css','.html','.json')):continue
   s=b.decode()

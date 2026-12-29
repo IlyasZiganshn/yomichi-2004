@@ -18,11 +18,12 @@ for f in ['bake-input.f32','optics.bin','bake-input.f32.alpha.u8','bake-input.f3
  p=B/f
  if p.exists():p.replace(D/f)
 # Distinct base/intermediate directories keep editable inputs untouched. Rebuilds may replace only generated staging under .bake.
-for q in ['static-stage','train-stage','final-stage']:
+for q in ['static-stage','train-stage','final-stage','ordered-stage']:
  tmp=D/q
  if tmp.exists():shutil.rmtree(tmp)
 B.rename(D/'static-stage')
 run(P,T/'curved/patch_curved.py',D/'static-stage',D/'train-stage','--rail-dir',D/'rail','--clearance',D/'clearance.json','--model-dir',T/'curved/rolling')
 run(P,T/'repair/patch_repair.py',D/'train-stage',D/'final-stage',D/'clearance.json')
-(D/'final-stage').rename(B)
+run(P,root/'authoring/visibility/patch_static.py',D/'final-stage',D/'ordered-stage','--exact-order')
+(D/'ordered-stage').rename(B)
 print('Open http://127.0.0.1:8000/ after python -m http.server --bind 127.0.0.1 --directory build 8000')

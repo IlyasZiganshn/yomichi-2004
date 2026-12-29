@@ -28,3 +28,5 @@ The day release adds spatial indirect light on 1,497 receiving triangles, an exp
 The full build now needs scipy in addition to numpy/Pillow and a C++17 compiler. The curved rail geometry, moving EMU, field recording provenance and editable contact/clearance tools are under authoring/train. Tests do not certify performance on the visitor’s device.
 
 The two-car local service operates at the level crossing. Its moving wheelsets, illuminated signals, gates, exterior/interior glass, ambient light along the track and recorded sounds all follow the same route and time. The foot pump at Moriyama can now be worked with repeated E.
+
+The optional WebGL multi-draw extension submits consecutive geometry in the original face order. Entire padded packets may be rejected only behind opaque geometry verified in the source mesh; mirrors keep their original projection and triangle IDs. Standard WebGL2 remains supported when the extension is absent. Four matched 416×234 views compared byte-identically; this is not a 60 FPS or device-performance claim.
