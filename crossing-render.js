@@ -25,12 +25,19 @@ export const dynamicShadowGLSL=`
 uniform highp sampler2DShadow crossingSM;
 uniform mat4 crossingLM;
 uniform float crossingSRes;
-uniform int crossingShadowOn;
+uniform int crossingShadowOn;uniform mat4 residentSunMatrix;uniform int residentShadowOn;
+// Rolling stock and animated pedestrian occupy disjoint depth-atlas tiles.
+// Existing train precision/resolution is unchanged; pedestrian covers only 2.9 m.
+float residentVisibility(vec3 P,vec3 N){
+ if(residentShadowOn==0)return 1.;vec3 p=(residentSunMatrix*vec4(P+N*.002,1.)).xyz*.5+.5;
+ if(min(min(p.x,p.y),p.z)<.006||max(max(p.x,p.y),p.z)>.994)return 1.;
+ vec2 uv=vec2(.8+.2*p.x,.25*p.y),e=1./vec2(crossingSRes*1.25,crossingSRes);float z=p.z-.00038;
+ return .25*(texture(crossingSM,vec3(uv+e*vec2(-.75,-.35),z))+texture(crossingSM,vec3(uv+e*vec2(.35,-.75),z))+texture(crossingSM,vec3(uv+e*vec2(.75,.35),z))+texture(crossingSM,vec3(uv+e*vec2(-.35,.75),z)));}
 float crossingVisibility(vec3 P,vec3 N){
- if(crossingShadowOn==0)return 1.;
+ float person=residentVisibility(P,N);if(crossingShadowOn==0)return person;
  vec4 d=crossingLM*vec4(P+N*.017,1.);vec3 p=d.xyz*.5+.5;
- if(p.x<=.002||p.y<=.002||p.x>=.998||p.y>=.998||p.z<=0.||p.z>=1.)return 1.;
- float s=0.;for(int x=-1;x<=1;x++)for(int y=-1;y<=1;y++)s+=texture(crossingSM,vec3(p.xy+vec2(x,y)/crossingSRes,p.z-.0005));return s/9.;
+ if(p.x<=.002||p.y<=.002||p.x>=.998||p.y>=.998||p.z<=0.||p.z>=1.)return person;
+ float s=0.;for(int x=-1;x<=1;x++)for(int y=-1;y<=1;y++)s+=texture(crossingSM,vec3((p.xy+vec2(x,y)/crossingSRes)*vec2(.8,1.),p.z-.0005));return person*s/9.;
 }
 `;
 function fragment(probe,sky,rough){return HEAD+probe+sky+rough+railLightGLSL+dynamicShadowGLSL+`
@@ -103,7 +110,7 @@ export async function createCrossingRenderer(g,{bytes,program,U,probeGLSL,skyGLS
  let src=new Uint8Array(raw),opaque=[],trans=[];for(let k=0;k<src.length;k+=72){(src[k+19]<128?trans:opaque).push(src.subarray(k,k+72))}
  function join(rows){let b=new Uint8Array(rows.length*72);rows.forEach((v,i)=>b.set(v,i*72));return b.buffer}
  let car=mesh(join(opaque)),carGlass=mesh(join(trans)),a=apparatus(),objects=Object.fromEntries(Object.entries(a).map(([k,v])=>[k,mesh(v)]));const pr=program(g,VS,fragment(probeGLSL,skyGLSL,roughGLSL)),dp=program(g,VS,DEPTH);
- const N=Math.min(g.getParameter(g.MAX_TEXTURE_SIZE),1024),shadow=g.createTexture(),sf=g.createFramebuffer();g.bindTexture(g.TEXTURE_2D,shadow);g.texStorage2D(g.TEXTURE_2D,1,g.DEPTH_COMPONENT24,N,N);for(let [k,v]of [[g.TEXTURE_MIN_FILTER,g.LINEAR],[g.TEXTURE_MAG_FILTER,g.LINEAR],[g.TEXTURE_WRAP_S,g.CLAMP_TO_EDGE],[g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE],[g.TEXTURE_COMPARE_MODE,g.COMPARE_REF_TO_TEXTURE],[g.TEXTURE_COMPARE_FUNC,g.LEQUAL]])g.texParameteri(g.TEXTURE_2D,k,v);g.bindFramebuffer(g.FRAMEBUFFER,sf);g.framebufferTexture2D(g.FRAMEBUFFER,g.DEPTH_ATTACHMENT,g.TEXTURE_2D,shadow,0);g.drawBuffers([g.NONE]);g.readBuffer(g.NONE);if(g.checkFramebufferStatus(g.FRAMEBUFFER)!==g.FRAMEBUFFER_COMPLETE)throw Error('Crossing moving shadow framebuffer incomplete');g.bindFramebuffer(g.FRAMEBUFFER,null);
+ const N=Math.min(g.getParameter(g.MAX_TEXTURE_SIZE),1024),shadow=g.createTexture(),sf=g.createFramebuffer();g.bindTexture(g.TEXTURE_2D,shadow);g.texStorage2D(g.TEXTURE_2D,1,g.DEPTH_COMPONENT24,N+N/4,N);for(let [k,v]of [[g.TEXTURE_MIN_FILTER,g.LINEAR],[g.TEXTURE_MAG_FILTER,g.LINEAR],[g.TEXTURE_WRAP_S,g.CLAMP_TO_EDGE],[g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE],[g.TEXTURE_COMPARE_MODE,g.COMPARE_REF_TO_TEXTURE],[g.TEXTURE_COMPARE_FUNC,g.LEQUAL]])g.texParameteri(g.TEXTURE_2D,k,v);g.bindFramebuffer(g.FRAMEBUFFER,sf);g.framebufferTexture2D(g.FRAMEBUFFER,g.DEPTH_ATTACHMENT,g.TEXTURE_2D,shadow,0);g.drawBuffers([g.NONE]);g.readBuffer(g.NONE);if(g.checkFramebufferStatus(g.FRAMEBUFFER)!==g.FRAMEBUFFER_COMPLETE)throw Error('Crossing moving shadow framebuffer incomplete');g.bindFramebuffer(g.FRAMEBUFFER,null);
  const target=[0,2.4,-29.95],sunCamera=target.map((v,i)=>v+85*SUN[i]),dynLM=mul(ortho(27,18,10,140),look(sunCamera,SUN.map(v=>-v)));let fences=new Map();
  function fenceMesh(length){let id=length.toFixed(3);if(fences.has(id))return fences.get(id);let b=meshBuilder(),f=b.material(103,113,103,.70,.45);
   let posts=Math.max(2,Math.ceil(length/1.30));for(let i=0;i<=posts;i++){let x=-length/2+length*i/posts;b.box(x,.60,0,.058,1.10,.058,f);b.box(x,.105,0,.11,.05,.095,f);}
@@ -154,11 +161,11 @@ export async function createCrossingRenderer(g,{bytes,program,U,probeGLSL,skyGLS
   vec(p,'origin',i.O);set(p,'heading',i.heading);let axis=i.axis||[i.heading,0],au=loc(p,'axis');if(au!==null)g.uniform2fv(au,axis);
  if(i.mode===1){set(p,'carS',i.carS);set(p,'pathHeading',i.pathHeading);let j=loc(p,'jointPos[0]'),a=loc(p,'jointAxis[0]');if(j!==null)g.uniform3fv(j,i.joints.flatMap(v=>v.pos));if(a!==null)g.uniform2fv(a,i.joints.flatMap(v=>v.axis));}set(p,'hinge',i.hinge||0);set(p,'roll',i.roll||0);flag(p,'mode',i.mode);flag(p,'headOn',i.headOn||0);flag(p,'tailOn',i.tailOn||0);flag(p,'signalOn',i.signalOn||0);let u=loc(p,'dynamicProbes');if(u!==null)g.uniform2iv(u,pair(i.O));let obj=pass==='glass'&&i.kind==='train'?carGlass:i.obj;g.bindVertexArray(obj.v);g.drawArrays(g.TRIANGLES,0,obj.n);number+=obj.n/3
  }return number}
- function bindShadow(p){g.activeTexture(g.TEXTURE13);g.bindTexture(g.TEXTURE_2D,shadow);flag(p,'crossingSM',13);mat(p,'crossingLM',dynLM);set(p,'crossingSRes',N);flag(p,'crossingShadowOn',1)}
- return{renderShadow(s){
+ let residentLM=null;function bindShadow(p){flag(p,'residentShadowOn',residentLM?1:0);if(residentLM)mat(p,'residentSunMatrix',residentLM);g.activeTexture(g.TEXTURE13);g.bindTexture(g.TEXTURE_2D,shadow);flag(p,'crossingSM',13);mat(p,'crossingLM',dynLM);set(p,'crossingSRes',N);flag(p,'crossingShadowOn',1)}
+ return{residentShadow(matrix,submitPose){residentLM=matrix;g.bindFramebuffer(g.FRAMEBUFFER,sf);g.viewport(N,0,N/4,N/4);g.enable(g.SCISSOR_TEST);g.scissor(N,0,N/4,N/4);g.depthMask(true);g.clear(g.DEPTH_BUFFER_BIT);submitPose();g.disable(g.SCISSOR_TEST);},renderShadow(s){
    if(!s)return;const I=createInstances(s);const path=JSON.stringify([s.barriers,I.filter(i=>i.kind==='train'&&intersectsClip(i,dynLM)).map(i=>[i.O,i.axis,i.roll])]);
    if(lastShadow===path)return;lastShadow=path;
-   g.bindFramebuffer(g.FRAMEBUFFER,sf);g.viewport(0,0,N,N);g.disable(g.BLEND);g.enable(g.DEPTH_TEST);g.depthMask(true);g.clear(g.DEPTH_BUFFER_BIT);st.shadow=submit(dp,I,dynLM,'shadow');st.frames++;
+   g.bindFramebuffer(g.FRAMEBUFFER,sf);g.viewport(0,0,N,N);g.disable(g.BLEND);g.enable(g.DEPTH_TEST);g.depthMask(true);g.enable(g.SCISSOR_TEST);g.scissor(0,0,N,N);g.clear(g.DEPTH_BUFFER_BIT);g.disable(g.SCISSOR_TEST);st.shadow=submit(dp,I,dynLM,'shadow');st.frames++;
   },bindShadow,draw(s,vM,P,clip){
    if(!s)return;
    let I=createInstances(s);g.useProgram(pr);optics.bind(pr);dielectric.bind(pr);rail.bind(pr);bindShadow(pr);g.activeTexture(g.TEXTURE2);g.bindTexture(g.TEXTURE_2D,sm);flag(pr,'sm',2);mat(pr,'lm',lm);set(pr,'sRes',sRes);vec(pr,'sunDir',SUN);vec(pr,'sunRGB',WHITE);vec(pr,'eye',P);g.uniform4fv(U(pr,'yClip'),clip);

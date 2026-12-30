@@ -1,0 +1,16 @@
+{
+  "files": {
+    "README-RU.txt": {
+      "bytes": 728,
+      "sha256": "6a6301a68b0f3e433740ac49d33ccc5b4aa6865d1eb7dbc7c8d67589b536408b"
+    },
+    "START.cmd": {
+      "bytes": 169,
+      "sha256": "22a2005298233a15f88e474a773a637e4193f503361d60ebc1e6e952cc9b0633"
+    },
+    "start_yomichi.py": {
+      "bytes": 1974,
+      "sha256": "a2e541f73ecf94106a163f950f10a0aea771495f8cdae180e2dace1ea66bd415"
+    }
+  }
+}

@@ -26,13 +26,13 @@ vec3 yReflection(vec3 P,vec3 R,float rough){int a=0,b=0;float d0=1e15,d1=1e15;
 vec3 yWindowReflection(vec3 p,vec3 v,vec3 n,float r){return yReflection(p,reflect(-v,n),r);}
 `;
 export const meterFS=`// Equal scene radiance, not an artistic time-of-day filter. 15x11 positions, weighted around the eye, a robust distribution rather than one texel.
-in vec2 uv;out vec4 outEV;uniform sampler2D scene;uniform sampler2D lastEV;uniform float dt;uniform int firstReading;
+in vec2 uv;out vec4 outEV;uniform sampler2D scene;uniform sampler2D lastEV;uniform float dt;uniform int firstReading;uniform vec2 viewUV;
 const float baseEV=-2.01775643; // log2(1/4.049535482169402)
 const float lo=-12.,hi=5.;const int NB=68;
 void main(){
  float hist[NB],mom[NB];for(int i=0;i<NB;i++){hist[i]=0.;mom[i]=0.;}float total=0.;
  for(int y=0;y<11;y++)for(int x=0;x<15;x++){vec2 q=(vec2(float(x),float(y))+.5)/vec2(15.,11.);vec2 d=(q-.5)*2.;float w=.14+.86*exp(-1.9*dot(d,d));
-  float l=log2(clamp(dot(max(vec3(0.),texture(scene,q).rgb),vec3(.2126,.7152,.0722)),exp2(lo),exp2(hi)));int b=int(clamp(floor((l-lo)*4.),0.,67.));hist[b]+=w;mom[b]+=l*w;total+=w;}
+  float l=log2(clamp(dot(max(vec3(0.),texture(scene,q*viewUV).rgb),vec3(.2126,.7152,.0722)),exp2(lo),exp2(hi)));int b=int(clamp(floor((l-lo)*4.),0.,67.));hist[b]+=w;mom[b]+=l*w;total+=w;}
  // 15..82% trimmed log-luminance: a single lamp, sun disk, crevice, or black window frame is not an exposure meter.
  float cum=0.,rw=0.,sum=0.,q92=hi,q99=hi;bool first92=true,first99=true;
  for(int b=0;b<NB;b++){float a=cum;cum+=hist[b];float v=hist[b]>0.?mom[b]/hist[b]:lo+(float(b)+.5)*.25;float w=max(0.,min(cum,total*.82)-max(a,total*.15));rw+=w;sum+=v*w;
@@ -61,7 +61,7 @@ export async function loadOptics(g,bytes,program,II,full){
  let e=(Math.log2(.24694190)+5)/11,q=Math.floor(e*255);
  for(let i=0;i<2;i++){let t=g.createTexture();g.bindTexture(g.TEXTURE_2D,t);g.texImage2D(g.TEXTURE_2D,0,g.RGBA8,1,1,0,g.RGBA,g.UNSIGNED_BYTE,new Uint8Array([q,Math.round((e*255-q)*255),0,255]));for(let p of [g.TEXTURE_MIN_FILTER,g.TEXTURE_MAG_FILTER])g.texParameteri(g.TEXTURE_2D,p,g.NEAREST);rt.push(t);}
  return {bindSky(p){g.activeTexture(g.TEXTURE7);g.bindTexture(g.TEXTURE_2D,skyTex);g.uniform1i(g.getUniformLocation(p,'yAngularSky'),7);},bind(p){this.bindSky(p);g.activeTexture(g.TEXTURE6);g.bindTexture(g.TEXTURE_2D_ARRAY,probe);g.uniform1i(g.getUniformLocation(p,'yProbe'),6);g.uniform3fv(g.getUniformLocation(p,'yPrPos[0]'),j.positions.flat());g.uniform1i(g.getUniformLocation(p,'yPrCount'),j.positions.length);},
- meter(scene,dt){g.disable(g.BLEND);g.disable(g.DEPTH_TEST);g.bindVertexArray(null);g.bindFramebuffer(g.FRAMEBUFFER,ft);g.framebufferTexture2D(g.FRAMEBUFFER,g.COLOR_ATTACHMENT0,g.TEXTURE_2D,rt[1-idx],0);g.viewport(0,0,1,1);g.useProgram(m);g.activeTexture(g.TEXTURE4);g.bindTexture(g.TEXTURE_2D,scene);g.uniform1i(g.getUniformLocation(m,'scene'),4);g.activeTexture(g.TEXTURE5);g.bindTexture(g.TEXTURE_2D,rt[idx]);g.uniform1i(g.getUniformLocation(m,'lastEV'),5);eyeLast=Math.min(4,Math.max(0,dt));eyeSeconds+=eyeLast;eyeFrames++;g.uniform1f(g.getUniformLocation(m,'dt'),dt);g.uniform1i(g.getUniformLocation(m,'firstReading'),firstReading?1:0);firstReading=false;g.drawArrays(g.TRIANGLES,0,3);idx=1-idx;g.bindFramebuffer(g.FRAMEBUFFER,null);},
+ meter(scene,dt,viewUV=[1,1]){g.disable(g.BLEND);g.disable(g.DEPTH_TEST);g.bindVertexArray(null);g.bindFramebuffer(g.FRAMEBUFFER,ft);g.framebufferTexture2D(g.FRAMEBUFFER,g.COLOR_ATTACHMENT0,g.TEXTURE_2D,rt[1-idx],0);g.viewport(0,0,1,1);g.useProgram(m);g.activeTexture(g.TEXTURE4);g.bindTexture(g.TEXTURE_2D,scene);g.uniform1i(g.getUniformLocation(m,'scene'),4);g.uniform2fv(g.getUniformLocation(m,'viewUV'),viewUV);g.activeTexture(g.TEXTURE5);g.bindTexture(g.TEXTURE_2D,rt[idx]);g.uniform1i(g.getUniformLocation(m,'lastEV'),5);eyeLast=Math.min(4,Math.max(0,dt));eyeSeconds+=eyeLast;eyeFrames++;g.uniform1f(g.getUniformLocation(m,'dt'),dt);g.uniform1i(g.getUniformLocation(m,'firstReading'),firstReading?1:0);firstReading=false;g.drawArrays(g.TRIANGLES,0,3);idx=1-idx;g.bindFramebuffer(g.FRAMEBUFFER,null);},
  // Explicit diagnostics only: never block a regular frame or download HDR pixels.
  readMeter(){let prev=g.getParameter(g.FRAMEBUFFER_BINDING),v=new Uint8Array(4);g.bindFramebuffer(g.FRAMEBUFFER,ft);g.framebufferTexture2D(g.FRAMEBUFFER,g.COLOR_ATTACHMENT0,g.TEXTURE_2D,rt[idx],0);g.readPixels(0,0,1,1,g.RGBA,g.UNSIGNED_BYTE,v);g.bindFramebuffer(g.FRAMEBUFFER,prev);let ev=(v[0]/255+v[1]/65025)*11-5;return {eyeSeconds,eyeFrames,eyeLast,ev,relativeEV:ev-Math.log2(.24694190344),targetEV:v[2]/255*11-5,sceneMeanY:Math.pow(2,v[3]/255*17-12),absoluteGain:Math.pow(2,ev)};},
  bindMeter(p){g.activeTexture(g.TEXTURE5);g.bindTexture(g.TEXTURE_2D,rt[idx]);g.uniform1i(g.getUniformLocation(p,'meter'),5);}};
