@@ -1,0 +1,29 @@
+{
+  "url": "https://assets.cms.plateau.reearth.io/assets/89/762da6-8d40-490a-b9a9-20decdab2486/26100_kyoto-shi_city_2025_citygml_1_op_tran_mvt_lod1/16/57485/25957.mvt",
+  "file": "16/57485/25957.mvt",
+  "base": {
+    "id": "26100_tran_lod1",
+    "name": "交通（道路）モデル（京都市）",
+    "pref": "京都府",
+    "pref_code": "26",
+    "city": "京都市",
+    "city_code": "26100",
+    "ward": null,
+    "ward_code": null,
+    "type": "交通（道路）モデル",
+    "type_en": "tran",
+    "url": "https://assets.cms.plateau.reearth.io/assets/89/762da6-8d40-490a-b9a9-20decdab2486/26100_kyoto-shi_city_2025_citygml_1_op_tran_mvt_lod1/{z}/{x}/{y}.mvt",
+    "file_size": 39709640,
+    "composite_url": "https://api.plateauview.mlit.go.jp/datacatalog/mvt/26100-tran-lod1-2025/tilejson.json",
+    "layers": [
+      "Road"
+    ],
+    "year": 2025,
+    "registration_year": 2025,
+    "spec": "5.0",
+    "format": "MVT",
+    "lod": "1",
+    "texture": null,
+    "crs": "JGD2011"
+  }
+}

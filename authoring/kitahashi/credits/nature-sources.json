@@ -81,7 +81,13 @@
       "buna-far",
       "temple-oak"
     ],
-    "modifications": "Blender transform/metric anchoring, selected objects, geometry and texture optimization, cutout and physically-based material adaptation. No author endorsement."
+    "modifications": "Blender transform/metric anchoring, selected objects, geometry and texture optimization, cutout and physically-based material adaptation. No author endorsement.",
+    "localVisibilityModels": [
+      "buna",
+      "buna-far",
+      "temple-oak"
+    ],
+    "localVisibilityModifications": "The original upstream file hash above remains unchanged. Alpha-aware indirect hemisphere visibility baked into a separate UV1/AO lookup; source color, normals, UV0, indices and direct sun remain unchanged."
   },
   {
     "name": "Town Street Tree Kit",
@@ -100,7 +106,14 @@
       "ginkgo-far",
       "pit"
     ],
-    "modifications": "Blender transform/metric anchoring, selected objects, geometry and texture optimization, cutout and physically-based material adaptation. No author endorsement."
+    "modifications": "Blender transform/metric anchoring, selected objects, geometry and texture optimization, cutout and physically-based material adaptation. No author endorsement.",
+    "localVisibilityModels": [
+      "dogwood",
+      "dogwood-far",
+      "ginkgo",
+      "ginkgo-far"
+    ],
+    "localVisibilityModifications": "The original upstream file hash above remains unchanged. Alpha-aware indirect hemisphere visibility baked into a separate UV1/AO lookup; source color, normals, UV0, indices and direct sun remain unchanged."
   },
   {
     "name": "Nature Flower Kit",
@@ -129,7 +142,11 @@
     "modelIds": [
       "kuro-matsu"
     ],
-    "modifications": "Blender transform/metric anchoring, selected objects, geometry and texture optimization, cutout and physically-based material adaptation. No author endorsement."
+    "modifications": "Blender transform/metric anchoring, selected objects, geometry and texture optimization, cutout and physically-based material adaptation. No author endorsement.",
+    "localVisibilityModels": [
+      "kuro-matsu"
+    ],
+    "localVisibilityModifications": "The original upstream file hash above remains unchanged. Alpha-aware indirect hemisphere visibility baked into a separate UV1/AO lookup; source color, normals, UV0, indices and direct sun remain unchanged."
   },
   {
     "name": "Japanese Red Maple",
@@ -143,7 +160,11 @@
     "modelIds": [
       "momiji"
     ],
-    "modifications": "Blender transform/metric anchoring, selected objects, geometry and texture optimization, cutout and physically-based material adaptation. No author endorsement. Original cultivar leaf channels adapted to green summer pigment; retained authored leaf silhouettes/UVs and trunk."
+    "modifications": "Blender transform/metric anchoring, selected objects, geometry and texture optimization, cutout and physically-based material adaptation. No author endorsement. Original cultivar leaf channels adapted to green summer pigment; retained authored leaf silhouettes/UVs and trunk.",
+    "localVisibilityModels": [
+      "momiji"
+    ],
+    "localVisibilityModifications": "The original upstream file hash above remains unchanged. Alpha-aware indirect hemisphere visibility baked into a separate UV1/AO lookup; source color, normals, UV0, indices and direct sun remain unchanged."
   },
   {
     "name": "nature-tree-seasonal-kit",
@@ -160,7 +181,14 @@
       "yamazakura-far",
       "yanagi"
     ],
-    "modifications": "Blender transform/metric anchoring, selected objects, geometry and texture optimization, cutout and physically-based material adaptation. No author endorsement."
+    "modifications": "Blender transform/metric anchoring, selected objects, geometry and texture optimization, cutout and physically-based material adaptation. No author endorsement.",
+    "localVisibilityModels": [
+      "momiji-court",
+      "yamazakura",
+      "yamazakura-far",
+      "yanagi"
+    ],
+    "localVisibilityModifications": "The original upstream file hash above remains unchanged. Alpha-aware indirect hemisphere visibility baked into a separate UV1/AO lookup; source color, normals, UV0, indices and direct sun remain unchanged."
   },
   {
     "name": "Rock Moss Set 01",

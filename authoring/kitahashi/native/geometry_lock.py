@@ -13,7 +13,11 @@ def optical_lock(d):
  d=Path(d);p=json.loads((d/'imports/placements.json').read_text());w=json.loads((d/'world.json').read_text());models={m['id']:sha(data(d/'imports'/m['url']))for m in p['models']};rows=[]
  for q in p['instances']:
   a={k:q[k] for k in ['model','position','scale','yaw','quaternion','matrix']if k in q};rows.append(sha(enc(a)))
- ij={'staticGLBs':models,'placedTransforms':sha(enc(sorted(rows))),'legacyTriangles':sha(data(d/'scene.bin.gz')),'legacyMaps':{q.name:sha(data(q))for q in sorted((d/'maps').glob('*.webp'))},'baseCalibration':sha(enc(w['averages'])),'sky':sha(data(d/'sky-angular.bin.gz'))};return {'canonicalGeometry':sha(enc(ij)),'instances':len(rows),'types':len(models),'components':ij}
+ ij={'staticGLBs':models,'placedTransforms':sha(enc(sorted(rows))),'legacyTriangles':sha(data(d/'scene.bin.gz')),'legacyMaps':{q.name:sha(data(q))for q in sorted((d/'maps').glob('*.webp'))},'baseCalibration':sha(enc(w['averages'])),'sky':sha(data(d/'sky-angular.bin.gz'))}
+ # Measured optional display sky is versioned with its matching physical radiance.
+ if (d/'sky-display.json').exists():
+  q=json.loads((d/'sky-display.json').read_text());ij['skyDisplay']=sha(data(d/q['bin']));ij['skyDisplayLayout']=sha(enc(q))
+ return {'canonicalGeometry':sha(enc(ij)),'instances':len(rows),'types':len(models),'components':ij}
 if __name__=='__main__':
  now=optical_lock(sys.argv[1]);
  if sys.argv[2]=='--check':

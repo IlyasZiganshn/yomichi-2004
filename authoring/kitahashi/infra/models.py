@@ -46,6 +46,10 @@ def graphic(typ):
  roads=[[(0,24),(60,24)],[(0,24),(0,-36),(3,-44),(2,-56),(0,-62),(-8,-63),(-13,-60),(-13,-44),(-10,-39),(0,-39)]]
  for path in roads:
   pp=[pt(*v)for v in path];d.line(pp, fill='#878878',width=17);d.line(pp,fill='#f0ead1',width=13)
+ garden_path=HERE.parent/'courtyard/contact-samples.json'
+ if garden_path.is_file():
+  gp=json.loads(garden_path.read_text());gg=[pt(gp[0][0],24)]+[pt(x,z) for x,z,r in gp]+[pt(gp[-1][0],24)];d.line(gg,fill='#667d4d',width=11);d.line(gg,fill='#c3d29c',width=6);a,b=pt(20.2,8.75);d.text((a+25,b-17),'花の庭',font=font(18,True),fill='#455d3c')
+  a,b=pt(57.16,20.95);d.rectangle((a-4,b-4,a+4,b+4),fill='#607566');d.text((a-40,b-29),'旧商家',font=font(18),fill='#3a453f')
  for o in [-2,2]:d.line([pt(-17,-29+o*.28),pt(62,-29+o*.28)],fill='#5c6360',width=2)
  for x in range(-16,61,2):d.line([pt(x,-29.65),pt(x,-28.35)],fill='#626763',width=2)
  for x,z,jp,where in [(2,7,'星野写真館',(10,-22)),(-4,-2,'菊屋',(-64,-6)),(-3,-63,'小松青果',(2,-27)),(-16,-60,'自転車店',(-47,14)),(32,21,'北橋商店街',(5,-30))]:

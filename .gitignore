@@ -3,3 +3,6 @@ build/
 __pycache__/
 native/transport
 *.blend1
+
+# Hydrated, exact-byte source GLB stored gzip-compressed in source-archive/.
+authoring/kitahashi/assets/architecture/chuo-open.glb

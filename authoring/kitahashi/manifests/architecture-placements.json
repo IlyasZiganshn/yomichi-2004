@@ -99,6 +99,22 @@
     {
       "id": "arch-kyoto-exchange-south",
       "url": "architecture/kyoto-exchange-south.glb"
+    },
+    {
+      "id": "horizon-west",
+      "url": "architecture/higashi-west.glb"
+    },
+    {
+      "id": "horizon-north",
+      "url": "architecture/higashi-north.glb"
+    },
+    {
+      "id": "horizon-southwest",
+      "url": "architecture/higashi-southwest.glb"
+    },
+    {
+      "id": "horizon-southeast",
+      "url": "architecture/higashi-southeast.glb"
     }
   ],
   "instances": [
@@ -521,6 +537,66 @@
         1
       ],
       "label": "exchange-south surveyed Kyoto neighbourhood"
+    },
+    {
+      "model": "horizon-west",
+      "position": [
+        -66.0,
+        0.0,
+        23.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "yaw": 0,
+      "label": "Surveyed west block: 17 constructions"
+    },
+    {
+      "model": "horizon-north",
+      "position": [
+        0.0,
+        0.0,
+        -108.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "yaw": 0,
+      "label": "Surveyed north block: 18 constructions"
+    },
+    {
+      "model": "horizon-southwest",
+      "position": [
+        1.0,
+        0.0,
+        71.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "yaw": 0,
+      "label": "Surveyed southwest block: 12 constructions"
+    },
+    {
+      "model": "horizon-southeast",
+      "position": [
+        65.0,
+        0.0,
+        72.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "yaw": 0,
+      "label": "Surveyed southeast block: 14 constructions"
     }
   ],
   "solids": [
@@ -1063,6 +1139,15 @@
       7.44,
       0.035,
       "Kyoto adapted parcel: Southern timber duplex"
+    ],
+    [
+      58.7,
+      18.59,
+      0.726,
+      1.047,
+      0.373,
+      0.126,
+      "Merchant room low tea table"
     ]
   ],
   "extraWalk": [

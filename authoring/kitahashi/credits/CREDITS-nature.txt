@@ -59,3 +59,5 @@ food-vegetable-kit — Free Game 3D Assets
 https://3d.freegameui.net/models/food-vegetable-kit
 CC0-1.0 (https://3d.freegameui.net/license)
 Blender transform/metric anchoring, selected objects, geometry and texture optimization, cutout and physically-based material adaptation. No author endorsement.
+
+Local canopy visibility: baked from the credited original meshes with transparent leaf intersections. See canopy-visibility.json for input-to-final hashes; see nature-sources.json for creators and licenses.

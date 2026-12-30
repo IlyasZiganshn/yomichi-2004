@@ -1,0 +1,128 @@
+{
+  "geometry": [
+    {
+      "id": "8e035f13ca384363b3e6ae577839ec0a",
+      "name": "A Japanese tobacco shop scans with iPhone_02",
+      "author": "seirogan",
+      "source": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-013/8e035f13ca384363b3e6ae577839ec0a.glb",
+      "source_sha256": "9b08df591a0b0377e4c9001bd8bfbe56423ec7f3031ec207520015d47fb1b145",
+      "source_bytes": 24089772,
+      "license": {
+        "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+        "label": "CC Attribution",
+        "fullName": "Creative Commons Attribution",
+        "requirements": "Author must be credited. Commercial use is allowed.",
+        "url": "http://creativecommons.org/licenses/by/4.0/",
+        "slug": "by"
+      },
+      "page": "https://sketchfab.com/3d-models/a-japanese-tobacco-shop-scans-with-iphone-02-8e035f13ca384363b3e6ae577839ec0a"
+    },
+    {
+      "id": "c2331a21c84445c0bf347a01dd1772d5",
+      "name": "Main entrance in an old house",
+      "author": "seirogan",
+      "source": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-071/c2331a21c84445c0bf347a01dd1772d5.glb",
+      "source_sha256": "3d0cad83a314f0b29db472a66cbd0c8fe9be11190a76801ab1e6c0ebe3d8876b",
+      "source_bytes": 55800516,
+      "license": {
+        "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+        "label": "CC Attribution",
+        "fullName": "Creative Commons Attribution",
+        "requirements": "Author must be credited. Commercial use is allowed.",
+        "url": "http://creativecommons.org/licenses/by/4.0/",
+        "slug": "by"
+      },
+      "page": "https://sketchfab.com/3d-models/main-entrance-in-an-old-house-c2331a21c84445c0bf347a01dd1772d5"
+    }
+  ],
+  "survey": [
+    {
+      "key": "kyoh_data_data71",
+      "uri": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data71.b3dm",
+      "sha256": "03381c7cdebd6ac0fe4f5e9640ca0aa73ce57754542f1bfd0e842f3bcb33139b",
+      "bytes": 3783788,
+      "lat": 35.00705255508005,
+      "lon": 135.77425956112683
+    },
+    {
+      "key": "kyoh_data_data72",
+      "uri": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data72.b3dm",
+      "sha256": "560ceed84f479f866fe036c51dbb4dca962f1bbd2fa10f1e6e0bd3a111b40b9d",
+      "bytes": 2911320,
+      "lat": 35.006980277890165,
+      "lon": 135.7730102340095
+    },
+    {
+      "key": "kyoh_data_data75",
+      "uri": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data75.b3dm",
+      "sha256": "e7758fe846352ce5db9babd8e7e56f468fdf941167cf8d8d7904e0d2a0251717",
+      "bytes": 4007416,
+      "lat": 35.004439280812505,
+      "lon": 135.77590736429363
+    },
+    {
+      "key": "kyoh_data_data79",
+      "uri": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data79.b3dm",
+      "sha256": "f5f0edb1f57e9b51af07df634c0ce4be1eb1b21a136ba9d0a25c8522b9d24822",
+      "bytes": 8077568,
+      "lat": 35.00443442659846,
+      "lon": 135.7742746979584
+    },
+    {
+      "key": "kyoh_data_data80",
+      "uri": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data80.b3dm",
+      "sha256": "f55a8778879f837ac6a5c3c842dc99b83071f7f45844a6ab9b3cf1467e37bce3",
+      "bytes": 4310676,
+      "lat": 35.00447320997227,
+      "lon": 135.77272375171682
+    }
+  ],
+  "woodwork": {
+    "id": "782403f71c8b48bc878e28c19dd8d20d",
+    "name": "Japanese low poly building",
+    "author": "NemerionRae",
+    "author_url": "https://sketchfab.com/NemerionRae",
+    "page": "https://sketchfab.com/3d-models/japanese-low-poly-building-782403f71c8b48bc878e28c19dd8d20d",
+    "license": {
+      "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+      "label": "CC Attribution",
+      "fullName": "Creative Commons Attribution",
+      "requirements": "Author must be credited. Commercial use is allowed.",
+      "url": "http://creativecommons.org/licenses/by/4.0/",
+      "slug": "by"
+    },
+    "source": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-119/782403f71c8b48bc878e28c19dd8d20d.glb",
+    "desc": "Low poly japanese building that I created while studying Blender.",
+    "createdAt": "2022-03-27T12:20:05.654879",
+    "tags": [
+      "japan",
+      "store",
+      "archetecture",
+      "diorama",
+      "traditional",
+      "wooden-house",
+      "low-poly",
+      "blender",
+      "lowpoly",
+      "low",
+      "poly",
+      "house",
+      "building",
+      "street",
+      "shop",
+      "japanese"
+    ],
+    "isDownloadable": true,
+    "source_sha256": "6fa5f57e2666dd244a137c4512b9d4d5af5f70cd8c3287d6c0c108096051fe26",
+    "source_bytes": 12278052,
+    "source_metadata_url": "https://api.sketchfab.com/v3/models/782403f71c8b48bc878e28c19dd8d20d"
+  },
+  "roads": {
+    "source": "road-lock.json",
+    "derived_sha256": "2383a921776b59594a1bffdfb253ef1bca7f2ac78cf708d29e2c3b156878a852"
+  },
+  "terrain": {
+    "sha256": "4797fc8bd3828fcdec9649ea8e64bcf30b2a42d3a8768be2c6f17ce540d10564",
+    "origin": "World-space triangles of Far land | unbroken ground rising behind houses, from the existing native Yomichi world. Only this terrain surface is stored, for reproducible placement altitudes."
+  }
+}

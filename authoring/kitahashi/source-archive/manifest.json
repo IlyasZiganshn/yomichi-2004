@@ -1,0 +1,12 @@
+{
+  "sources": [
+    {
+      "target": "assets/architecture/chuo-open.glb",
+      "archive": "source-archive/chuo-open.glb.gz",
+      "bytes": 16806092,
+      "sha256": "35905fceb9b350e84eab864b35f992fab7fc18592eab2c04049c47622ed21873",
+      "archiveBytes": 11438796,
+      "archiveSHA256": "dd040e15746c2fa3131a24ce2b00a55c4a17828c76719b740f732545a835d42c"
+    }
+  ]
+}

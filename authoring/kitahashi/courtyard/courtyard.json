@@ -1,0 +1,1926 @@
+{
+  "models": [
+    {
+      "id": "garden-bamboo-lattice",
+      "url": "courtyard/bamboo-lattice.glb"
+    },
+    {
+      "id": "garden-bamboo-screen",
+      "url": "courtyard/bamboo-screen.glb"
+    },
+    {
+      "id": "garden-climbing-ivy",
+      "url": "courtyard/climbing-ivy.glb"
+    },
+    {
+      "id": "garden-ground",
+      "url": "courtyard/ground.glb"
+    },
+    {
+      "id": "garden-notice-inside",
+      "url": "courtyard/notice-inside.glb"
+    },
+    {
+      "id": "garden-notice-outside",
+      "url": "courtyard/notice-outside.glb"
+    },
+    {
+      "id": "garden-pergola",
+      "url": "courtyard/pergola.glb"
+    },
+    {
+      "id": "garden-slatted-bench",
+      "url": "courtyard/slatted-bench.glb"
+    },
+    {
+      "id": "garden-stone-basin",
+      "url": "courtyard/stone-basin.glb"
+    },
+    {
+      "id": "garden-street-board",
+      "url": "courtyard/street-board.glb"
+    },
+    {
+      "id": "garden-summer-wisteria",
+      "url": "courtyard/summer-wisteria.glb"
+    }
+  ],
+  "instances": [
+    {
+      "model": "garden-summer-wisteria",
+      "position": [
+        16.11,
+        0.052,
+        8.75
+      ],
+      "yaw": 0,
+      "scale": 1,
+      "landmark": "藤棚 | authentic summer Wisteria floribunda, shade grown onto licensed trellis"
+    },
+    {
+      "model": "garden-climbing-ivy",
+      "position": [
+        13.716,
+        0.065,
+        17.82
+      ],
+      "yaw": -1.5708,
+      "scale": [
+        0.95,
+        0.91,
+        0.34
+      ],
+      "landmark": "Climbing ivy at the western alley, leaves kept outside the swept player."
+    },
+    {
+      "model": "garden-climbing-ivy",
+      "position": [
+        17.8,
+        0.052,
+        11.09
+      ],
+      "yaw": 3.14159,
+      "scale": [
+        1.12,
+        1.13,
+        0.91
+      ],
+      "landmark": "Photographed climbing ivy up the back plaster wall"
+    },
+    {
+      "model": "nature-potted-broadleaf",
+      "position": [
+        11.06,
+        0.063,
+        20.85
+      ],
+      "yaw": 1.88,
+      "scale": 0.81,
+      "landmark": "Flower shop veranda | terracotta beside the open entrance"
+    },
+    {
+      "model": "nature-potted-grass",
+      "position": [
+        11.32,
+        0.065,
+        21.04
+      ],
+      "yaw": -0.48,
+      "scale": 0.72,
+      "landmark": "Flower shop | a small August street herb pot"
+    },
+    {
+      "model": "garden-ground",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "scale": 1,
+      "landmark": "Kitahashi courtyard | ground"
+    },
+    {
+      "model": "garden-bamboo-screen",
+      "position": [
+        11.705,
+        0.018,
+        5.87
+      ],
+      "yaw": -0.0,
+      "scale": [
+        0.8505,
+        0.89,
+        1.0
+      ],
+      "landmark": "Kitahashi courtyard | bamboo-screen"
+    },
+    {
+      "model": "garden-bamboo-screen",
+      "position": [
+        13.275,
+        0.018,
+        5.87
+      ],
+      "yaw": -0.0,
+      "scale": [
+        0.8505,
+        0.89,
+        1.0
+      ],
+      "landmark": "Kitahashi courtyard | bamboo-screen"
+    },
+    {
+      "model": "garden-bamboo-screen",
+      "position": [
+        14.845,
+        0.018,
+        5.87
+      ],
+      "yaw": -0.0,
+      "scale": [
+        0.8505,
+        0.89,
+        1.0
+      ],
+      "landmark": "Kitahashi courtyard | bamboo-screen"
+    },
+    {
+      "model": "garden-bamboo-screen",
+      "position": [
+        16.415,
+        0.018,
+        5.87
+      ],
+      "yaw": -0.0,
+      "scale": [
+        0.8505,
+        0.89,
+        1.0
+      ],
+      "landmark": "Kitahashi courtyard | bamboo-screen"
+    },
+    {
+      "model": "garden-bamboo-lattice",
+      "position": [
+        18.12,
+        0.018,
+        5.87
+      ],
+      "yaw": -0.0,
+      "scale": [
+        0.9967,
+        1.03,
+        1.0
+      ],
+      "landmark": "Kitahashi courtyard | bamboo-lattice"
+    },
+    {
+      "model": "garden-bamboo-lattice",
+      "position": [
+        19.96,
+        0.018,
+        5.87
+      ],
+      "yaw": -0.0,
+      "scale": [
+        0.9967,
+        1.03,
+        1.0
+      ],
+      "landmark": "Kitahashi courtyard | bamboo-lattice"
+    },
+    {
+      "model": "garden-bamboo-lattice",
+      "position": [
+        21.8,
+        0.018,
+        5.87
+      ],
+      "yaw": -0.0,
+      "scale": [
+        0.9967,
+        1.03,
+        1.0
+      ],
+      "landmark": "Kitahashi courtyard | bamboo-lattice"
+    },
+    {
+      "model": "garden-bamboo-screen",
+      "position": [
+        22.72,
+        0.018,
+        6.7125
+      ],
+      "yaw": -1.5708,
+      "scale": [
+        0.9128,
+        0.86,
+        1.0
+      ],
+      "landmark": "Kitahashi courtyard | bamboo-screen"
+    },
+    {
+      "model": "garden-bamboo-screen",
+      "position": [
+        22.72,
+        0.018,
+        8.3975
+      ],
+      "yaw": -1.5708,
+      "scale": [
+        0.9128,
+        0.86,
+        1.0
+      ],
+      "landmark": "Kitahashi courtyard | bamboo-screen"
+    },
+    {
+      "model": "garden-bamboo-screen",
+      "position": [
+        22.72,
+        0.018,
+        10.0825
+      ],
+      "yaw": -1.5708,
+      "scale": [
+        0.9128,
+        0.86,
+        1.0
+      ],
+      "landmark": "Kitahashi courtyard | bamboo-screen"
+    },
+    {
+      "model": "garden-bamboo-screen",
+      "position": [
+        22.72,
+        0.018,
+        11.7675
+      ],
+      "yaw": -1.5708,
+      "scale": [
+        0.9128,
+        0.86,
+        1.0
+      ],
+      "landmark": "Kitahashi courtyard | bamboo-screen"
+    },
+    {
+      "model": "garden-bamboo-lattice",
+      "position": [
+        10.92,
+        0.018,
+        6.725
+      ],
+      "yaw": -1.5708,
+      "scale": [
+        0.9263,
+        0.96,
+        1.0
+      ],
+      "landmark": "Kitahashi courtyard | bamboo-lattice"
+    },
+    {
+      "model": "garden-bamboo-lattice",
+      "position": [
+        10.92,
+        0.018,
+        8.435
+      ],
+      "yaw": -1.5708,
+      "scale": [
+        0.9263,
+        0.96,
+        1.0
+      ],
+      "landmark": "Kitahashi courtyard | bamboo-lattice"
+    },
+    {
+      "model": "garden-bamboo-lattice",
+      "position": [
+        10.92,
+        0.018,
+        10.145
+      ],
+      "yaw": -1.5708,
+      "scale": [
+        0.9263,
+        0.96,
+        1.0
+      ],
+      "landmark": "Kitahashi courtyard | bamboo-lattice"
+    },
+    {
+      "model": "garden-bamboo-lattice",
+      "position": [
+        10.92,
+        0.018,
+        11.855
+      ],
+      "yaw": -1.5708,
+      "scale": [
+        0.9263,
+        0.96,
+        1.0
+      ],
+      "landmark": "Kitahashi courtyard | bamboo-lattice"
+    },
+    {
+      "model": "garden-bamboo-lattice",
+      "position": [
+        11.02,
+        0.018,
+        13.355
+      ],
+      "yaw": -1.41698,
+      "scale": [
+        0.7072,
+        0.85,
+        1.0
+      ],
+      "landmark": "Kitahashi courtyard | bamboo-lattice"
+    },
+    {
+      "model": "garden-pergola",
+      "position": [
+        16.11,
+        0.053,
+        8.75
+      ],
+      "yaw": 0,
+      "scale": [
+        0.7,
+        0.93,
+        0.72
+      ],
+      "landmark": "町内の休憩棚 | actual slatted shade house and two benches"
+    },
+    {
+      "model": "garden-slatted-bench",
+      "position": [
+        21.84,
+        0.048,
+        8.12
+      ],
+      "yaw": -1.5708,
+      "scale": 0.83,
+      "landmark": "Facing the summer herb garden"
+    },
+    {
+      "model": "garden-stone-basin",
+      "position": [
+        18.73,
+        0.048,
+        6.61
+      ],
+      "yaw": -0.32,
+      "scale": 0.88,
+      "landmark": "Old machiya stone washing basin, turned into a small water garden"
+    },
+    {
+      "model": "garden-street-board",
+      "position": [
+        11.8,
+        0.025,
+        20.74
+      ],
+      "yaw": 0.23,
+      "scale": 0.63,
+      "landmark": "花みち入口 | community garden wayfinding"
+    },
+    {
+      "model": "garden-street-board",
+      "position": [
+        20.97,
+        0.052,
+        10.54
+      ],
+      "yaw": -1.58,
+      "scale": 0.82,
+      "landmark": "北橋花壇 | actual neighbourhood notice"
+    },
+    {
+      "model": "garden-notice-outside",
+      "position": [
+        11.8,
+        0.025,
+        20.74
+      ],
+      "yaw": 0.23,
+      "scale": 0.63,
+      "landmark": "Framed 2004 garden directions"
+    },
+    {
+      "model": "garden-notice-inside",
+      "position": [
+        20.97,
+        0.052,
+        10.54
+      ],
+      "yaw": -1.58,
+      "scale": 0.82,
+      "landmark": "August handwritten watering rota"
+    },
+    {
+      "model": "nature-momiji-court",
+      "position": [
+        12.03,
+        0.036,
+        7.1
+      ],
+      "yaw": 2.4,
+      "scale": [
+        0.59,
+        0.77,
+        0.66
+      ],
+      "landmark": "Community garden western maple"
+    },
+    {
+      "model": "nature-stone-round",
+      "position": [
+        11.42,
+        0.008,
+        8.06
+      ],
+      "yaw": 0.65,
+      "scale": 0.62,
+      "landmark": "Grounded basalt garden edging 0"
+    },
+    {
+      "model": "nature-stone-flat",
+      "position": [
+        11.79,
+        0.008,
+        8.25
+      ],
+      "yaw": 1.62,
+      "scale": 0.49,
+      "landmark": "Grounded basalt garden edging 1"
+    },
+    {
+      "model": "nature-stone-round",
+      "position": [
+        11.73,
+        0.008,
+        7.84
+      ],
+      "yaw": -0.7,
+      "scale": 0.78,
+      "landmark": "Grounded basalt garden edging 2"
+    },
+    {
+      "model": "nature-stone-flat",
+      "position": [
+        20.65,
+        0.008,
+        6.72
+      ],
+      "yaw": 2.46,
+      "scale": 0.76,
+      "landmark": "Grounded basalt garden edging 3"
+    },
+    {
+      "model": "nature-stone-round",
+      "position": [
+        19.61,
+        0.008,
+        6.63
+      ],
+      "yaw": 0.2,
+      "scale": 0.69,
+      "landmark": "Grounded basalt garden edging 4"
+    },
+    {
+      "model": "nature-stone-flat",
+      "position": [
+        20.11,
+        0.008,
+        6.26
+      ],
+      "yaw": 1.11,
+      "scale": 0.3,
+      "landmark": "Grounded basalt garden edging 5"
+    },
+    {
+      "model": "nature-stone-round",
+      "position": [
+        21.94,
+        0.008,
+        10.91
+      ],
+      "yaw": 0.97,
+      "scale": 0.54,
+      "landmark": "Grounded basalt garden edging 6"
+    },
+    {
+      "model": "nature-stone-flat",
+      "position": [
+        21.78,
+        0.008,
+        11.45
+      ],
+      "yaw": 1.89,
+      "scale": 0.6,
+      "landmark": "Grounded basalt garden edging 7"
+    },
+    {
+      "model": "nature-stone-round",
+      "position": [
+        12.02,
+        0.008,
+        13.04
+      ],
+      "yaw": -1.26,
+      "scale": 0.41,
+      "landmark": "Grounded basalt garden edging 8"
+    },
+    {
+      "model": "nature-stone-flat",
+      "position": [
+        11.85,
+        0.008,
+        12.68
+      ],
+      "yaw": -0.2,
+      "scale": 0.39,
+      "landmark": "Grounded basalt garden edging 9"
+    },
+    {
+      "model": "nature-ladyfern",
+      "position": [
+        11.31,
+        0.048,
+        9.09
+      ],
+      "yaw": 0.0,
+      "scale": 0.53,
+      "landmark": "Garden understory 0"
+    },
+    {
+      "model": "nature-bracken",
+      "position": [
+        11.66,
+        0.048,
+        10.04
+      ],
+      "yaw": 1.718,
+      "scale": 0.605,
+      "landmark": "Garden understory 1"
+    },
+    {
+      "model": "nature-hosta",
+      "position": [
+        11.49,
+        0.048,
+        10.96
+      ],
+      "yaw": 3.436,
+      "scale": 0.68,
+      "landmark": "Garden understory 2"
+    },
+    {
+      "model": "nature-shrub",
+      "position": [
+        12,
+        0.048,
+        6.44
+      ],
+      "yaw": 5.154,
+      "scale": 0.755,
+      "landmark": "Garden understory 3"
+    },
+    {
+      "model": "nature-broadplantain",
+      "position": [
+        12.11,
+        0.048,
+        6.97
+      ],
+      "yaw": 6.872,
+      "scale": 0.8300000000000001,
+      "landmark": "Garden understory 4"
+    },
+    {
+      "model": "nature-turf",
+      "position": [
+        13.35,
+        0.048,
+        6.27
+      ],
+      "yaw": 8.59,
+      "scale": 0.53,
+      "landmark": "Garden understory 5"
+    },
+    {
+      "model": "nature-ladyfern",
+      "position": [
+        14.64,
+        0.048,
+        6.35
+      ],
+      "yaw": 10.308,
+      "scale": 0.605,
+      "landmark": "Garden understory 6"
+    },
+    {
+      "model": "nature-bracken",
+      "position": [
+        16.41,
+        0.048,
+        6.42
+      ],
+      "yaw": 12.026,
+      "scale": 0.68,
+      "landmark": "Garden understory 7"
+    },
+    {
+      "model": "nature-hosta",
+      "position": [
+        18.09,
+        0.048,
+        6.66
+      ],
+      "yaw": 13.744,
+      "scale": 0.755,
+      "landmark": "Garden understory 8"
+    },
+    {
+      "model": "nature-shrub",
+      "position": [
+        20.23,
+        0.048,
+        7.06
+      ],
+      "yaw": 15.462,
+      "scale": 0.8300000000000001,
+      "landmark": "Garden understory 9"
+    },
+    {
+      "model": "nature-broadplantain",
+      "position": [
+        21.43,
+        0.048,
+        6.47
+      ],
+      "yaw": 17.18,
+      "scale": 0.53,
+      "landmark": "Garden understory 10"
+    },
+    {
+      "model": "nature-turf",
+      "position": [
+        22.11,
+        0.048,
+        10.82
+      ],
+      "yaw": 18.898,
+      "scale": 0.605,
+      "landmark": "Garden understory 11"
+    },
+    {
+      "model": "nature-ladyfern",
+      "position": [
+        21.0,
+        0.048,
+        11.73
+      ],
+      "yaw": 20.616,
+      "scale": 0.68,
+      "landmark": "Garden understory 12"
+    },
+    {
+      "model": "nature-bracken",
+      "position": [
+        22,
+        0.048,
+        9.71
+      ],
+      "yaw": 22.334,
+      "scale": 0.755,
+      "landmark": "Garden understory 13"
+    },
+    {
+      "model": "nature-hosta",
+      "position": [
+        20.98,
+        0.048,
+        12.07
+      ],
+      "yaw": 24.052,
+      "scale": 0.8300000000000001,
+      "landmark": "Garden understory 14"
+    },
+    {
+      "model": "nature-shrub",
+      "position": [
+        12.0,
+        0.048,
+        13.56
+      ],
+      "yaw": 25.77,
+      "scale": 0.53,
+      "landmark": "Garden understory 15"
+    },
+    {
+      "model": "nature-broadplantain",
+      "position": [
+        11.72,
+        0.048,
+        12.3
+      ],
+      "yaw": 27.488,
+      "scale": 0.605,
+      "landmark": "Garden understory 16"
+    },
+    {
+      "model": "nature-turf",
+      "position": [
+        13.32,
+        0.048,
+        10.51
+      ],
+      "yaw": 29.206,
+      "scale": 0.68,
+      "landmark": "Garden understory 17"
+    },
+    {
+      "model": "nature-echinacea",
+      "position": [
+        14.07,
+        0.064,
+        6.37
+      ],
+      "yaw": -0.1,
+      "scale": 0.66,
+      "landmark": "Families’ summer flowers 0"
+    },
+    {
+      "model": "nature-sunflower",
+      "position": [
+        14.2,
+        0.064,
+        6.61
+      ],
+      "yaw": 1.53,
+      "scale": 0.74,
+      "landmark": "Families’ summer flowers 1"
+    },
+    {
+      "model": "nature-echinacea",
+      "position": [
+        14.63,
+        0.064,
+        6.39
+      ],
+      "yaw": 3.16,
+      "scale": 0.8200000000000001,
+      "landmark": "Families’ summer flowers 2"
+    },
+    {
+      "model": "nature-echinacea",
+      "position": [
+        14.79,
+        0.064,
+        6.66
+      ],
+      "yaw": 4.79,
+      "scale": 0.9,
+      "landmark": "Families’ summer flowers 3"
+    },
+    {
+      "model": "nature-sunflower",
+      "position": [
+        15.2,
+        0.064,
+        6.47
+      ],
+      "yaw": 6.42,
+      "scale": 0.66,
+      "landmark": "Families’ summer flowers 4"
+    },
+    {
+      "model": "nature-echinacea",
+      "position": [
+        15.49,
+        0.064,
+        6.62
+      ],
+      "yaw": 8.05,
+      "scale": 0.74,
+      "landmark": "Families’ summer flowers 5"
+    },
+    {
+      "model": "nature-echinacea",
+      "position": [
+        17.5,
+        0.064,
+        6.59
+      ],
+      "yaw": 9.68,
+      "scale": 0.8200000000000001,
+      "landmark": "Families’ summer flowers 6"
+    },
+    {
+      "model": "nature-echinacea",
+      "position": [
+        18.14,
+        0.064,
+        6.32
+      ],
+      "yaw": 11.31,
+      "scale": 0.9,
+      "landmark": "Families’ summer flowers 7"
+    },
+    {
+      "model": "nature-sunflower",
+      "position": [
+        21.51,
+        0.064,
+        11.33
+      ],
+      "yaw": 12.94,
+      "scale": 0.66,
+      "landmark": "Families’ summer flowers 8"
+    },
+    {
+      "model": "nature-echinacea",
+      "position": [
+        21.36,
+        0.064,
+        11.77
+      ],
+      "yaw": 14.57,
+      "scale": 0.74,
+      "landmark": "Families’ summer flowers 9"
+    },
+    {
+      "model": "nature-echinacea",
+      "position": [
+        21.89,
+        0.064,
+        11.46
+      ],
+      "yaw": 16.2,
+      "scale": 0.8200000000000001,
+      "landmark": "Families’ summer flowers 10"
+    }
+  ],
+  "solids": [
+    [
+      11.705,
+      5.87,
+      1.655,
+      0.085,
+      1.6289,
+      0.018,
+      "Community flower plot | physical tied bamboo edge"
+    ],
+    [
+      13.275,
+      5.87,
+      1.655,
+      0.085,
+      1.6289,
+      0.018,
+      "Community flower plot | physical tied bamboo edge"
+    ],
+    [
+      14.845,
+      5.87,
+      1.655,
+      0.085,
+      1.6289,
+      0.018,
+      "Community flower plot | physical tied bamboo edge"
+    ],
+    [
+      16.415,
+      5.87,
+      1.655,
+      0.085,
+      1.6289,
+      0.018,
+      "Community flower plot | physical tied bamboo edge"
+    ],
+    [
+      18.12,
+      5.87,
+      1.925,
+      0.085,
+      1.0892,
+      0.018,
+      "Community flower plot | physical tied bamboo edge"
+    ],
+    [
+      19.96,
+      5.87,
+      1.925,
+      0.085,
+      1.0892,
+      0.018,
+      "Community flower plot | physical tied bamboo edge"
+    ],
+    [
+      21.8,
+      5.87,
+      1.925,
+      0.085,
+      1.0892,
+      0.018,
+      "Community flower plot | physical tied bamboo edge"
+    ],
+    [
+      22.72,
+      6.7125,
+      0.085,
+      1.77,
+      1.5746,
+      0.018,
+      "Community flower plot | physical tied bamboo edge"
+    ],
+    [
+      22.72,
+      8.3975,
+      0.085,
+      1.77,
+      1.5746,
+      0.018,
+      "Community flower plot | physical tied bamboo edge"
+    ],
+    [
+      22.72,
+      10.0825,
+      0.085,
+      1.77,
+      1.5746,
+      0.018,
+      "Community flower plot | physical tied bamboo edge"
+    ],
+    [
+      22.72,
+      11.7675,
+      0.085,
+      1.77,
+      1.5746,
+      0.018,
+      "Community flower plot | physical tied bamboo edge"
+    ],
+    [
+      10.92,
+      6.725,
+      0.085,
+      1.795,
+      1.0164,
+      0.018,
+      "Community flower plot | physical tied bamboo edge"
+    ],
+    [
+      10.92,
+      8.435,
+      0.085,
+      1.795,
+      1.0164,
+      0.018,
+      "Community flower plot | physical tied bamboo edge"
+    ],
+    [
+      10.92,
+      10.145,
+      0.085,
+      1.795,
+      1.0164,
+      0.018,
+      "Community flower plot | physical tied bamboo edge"
+    ],
+    [
+      10.92,
+      11.855,
+      0.085,
+      1.795,
+      1.0164,
+      0.018,
+      "Community flower plot | physical tied bamboo edge"
+    ],
+    [
+      11.02,
+      13.355,
+      0.285,
+      1.375,
+      0.902,
+      0.018,
+      "Community flower plot | physical tied bamboo edge"
+    ],
+    [
+      14.43,
+      7.778,
+      0.168,
+      0.1728,
+      2.285,
+      0.053,
+      "休憩棚 | fluted physical support"
+    ],
+    [
+      14.43,
+      9.722,
+      0.168,
+      0.1728,
+      2.285,
+      0.053,
+      "休憩棚 | fluted physical support"
+    ],
+    [
+      16.11,
+      7.778,
+      0.168,
+      0.1728,
+      2.285,
+      0.053,
+      "休憩棚 | fluted physical support"
+    ],
+    [
+      16.11,
+      9.722,
+      0.168,
+      0.1728,
+      2.285,
+      0.053,
+      "休憩棚 | fluted physical support"
+    ],
+    [
+      17.79,
+      7.778,
+      0.168,
+      0.1728,
+      2.285,
+      0.053,
+      "休憩棚 | fluted physical support"
+    ],
+    [
+      17.79,
+      9.722,
+      0.168,
+      0.1728,
+      2.285,
+      0.053,
+      "休憩棚 | fluted physical support"
+    ],
+    [
+      15.27,
+      8.138,
+      1.26,
+      0.2952,
+      0.444,
+      0.053,
+      "休憩棚 | solid slatted seat bank"
+    ],
+    [
+      15.27,
+      9.362,
+      1.26,
+      0.2952,
+      0.444,
+      0.053,
+      "休憩棚 | solid slatted seat bank"
+    ],
+    [
+      16.95,
+      8.138,
+      1.26,
+      0.2952,
+      0.444,
+      0.053,
+      "休憩棚 | solid slatted seat bank"
+    ],
+    [
+      16.95,
+      9.362,
+      1.26,
+      0.2952,
+      0.444,
+      0.053,
+      "休憩棚 | solid slatted seat bank"
+    ],
+    [
+      21.84,
+      8.12,
+      0.53,
+      1.48,
+      0.72,
+      0.04,
+      "Community courtyard | bench"
+    ],
+    [
+      18.73,
+      6.61,
+      1.13,
+      0.83,
+      0.625,
+      0.047,
+      "Community courtyard | actual cistern"
+    ],
+    [
+      11.8,
+      20.74,
+      0.59,
+      0.14,
+      1.26,
+      0.025,
+      "Community garden | street sign"
+    ],
+    [
+      20.97,
+      10.54,
+      0.17,
+      0.756,
+      1.68,
+      0.052,
+      "Community garden | notice board"
+    ],
+    [
+      12.03,
+      7.1,
+      0.215,
+      0.215,
+      2.1,
+      0.035,
+      "Community garden maple | root"
+    ]
+  ],
+  "extraWalk": [
+    [
+      12.29,
+      23.62,
+      0.57
+    ],
+    [
+      12.374,
+      23.127,
+      0.57
+    ],
+    [
+      12.459,
+      22.634,
+      0.57
+    ],
+    [
+      12.53,
+      22.22,
+      0.57
+    ],
+    [
+      12.49,
+      21.722,
+      0.57
+    ],
+    [
+      12.46,
+      21.34,
+      0.57
+    ],
+    [
+      12.872,
+      21.057,
+      0.57
+    ],
+    [
+      13.13,
+      20.88,
+      0.57
+    ],
+    [
+      13.15,
+      20.38,
+      0.57
+    ],
+    [
+      13.169,
+      19.881,
+      0.57
+    ],
+    [
+      13.17,
+      19.86,
+      0.57
+    ],
+    [
+      13.173,
+      19.36,
+      0.57
+    ],
+    [
+      13.177,
+      18.86,
+      0.57
+    ],
+    [
+      13.18,
+      18.36,
+      0.57
+    ],
+    [
+      13.18,
+      18.35,
+      0.57
+    ],
+    [
+      13.18,
+      17.85,
+      0.57
+    ],
+    [
+      13.18,
+      17.35,
+      0.57
+    ],
+    [
+      13.18,
+      16.85,
+      0.57
+    ],
+    [
+      13.18,
+      16.35,
+      0.57
+    ],
+    [
+      13.18,
+      15.85,
+      0.57
+    ],
+    [
+      13.18,
+      15.35,
+      0.57
+    ],
+    [
+      13.18,
+      15.22,
+      0.57
+    ],
+    [
+      13.111,
+      14.725,
+      0.88
+    ],
+    [
+      13.041,
+      14.23,
+      0.88
+    ],
+    [
+      13.04,
+      14.22,
+      0.88
+    ],
+    [
+      12.908,
+      13.738,
+      0.88
+    ],
+    [
+      12.775,
+      13.256,
+      0.88
+    ],
+    [
+      12.65,
+      12.8,
+      0.88
+    ],
+    [
+      12.64,
+      12.3,
+      0.88
+    ],
+    [
+      12.629,
+      11.8,
+      0.88
+    ],
+    [
+      12.62,
+      11.36,
+      0.88
+    ],
+    [
+      12.616,
+      10.86,
+      1.3
+    ],
+    [
+      12.611,
+      10.36,
+      1.3
+    ],
+    [
+      12.61,
+      10.23,
+      1.3
+    ],
+    [
+      12.801,
+      9.768,
+      1.3
+    ],
+    [
+      12.97,
+      9.36,
+      1.3
+    ],
+    [
+      13.4,
+      9.105,
+      1.3
+    ],
+    [
+      13.83,
+      8.85,
+      1.3
+    ],
+    [
+      14.0,
+      8.75,
+      1.3
+    ],
+    [
+      14.5,
+      8.75,
+      1.3
+    ],
+    [
+      15.0,
+      8.75,
+      1.3
+    ],
+    [
+      15.5,
+      8.75,
+      1.3
+    ],
+    [
+      16.0,
+      8.75,
+      1.3
+    ],
+    [
+      16.12,
+      8.75,
+      1.3
+    ],
+    [
+      16.62,
+      8.75,
+      1.3
+    ],
+    [
+      17.12,
+      8.75,
+      1.3
+    ],
+    [
+      17.62,
+      8.75,
+      1.3
+    ],
+    [
+      18.02,
+      8.75,
+      1.3
+    ],
+    [
+      18.503,
+      8.877,
+      1.3
+    ],
+    [
+      18.987,
+      9.005,
+      1.3
+    ],
+    [
+      19.12,
+      9.04,
+      1.3
+    ],
+    [
+      19.454,
+      9.412,
+      1.3
+    ],
+    [
+      19.789,
+      9.783,
+      1.3
+    ],
+    [
+      20.02,
+      10.04,
+      1.3
+    ],
+    [
+      20.158,
+      10.521,
+      1.3
+    ],
+    [
+      20.296,
+      11.001,
+      0.88
+    ],
+    [
+      20.435,
+      11.482,
+      0.88
+    ],
+    [
+      20.44,
+      11.5,
+      0.88
+    ],
+    [
+      20.442,
+      12.0,
+      0.88
+    ],
+    [
+      20.443,
+      12.5,
+      0.88
+    ],
+    [
+      20.445,
+      13.0,
+      0.88
+    ],
+    [
+      20.446,
+      13.5,
+      0.88
+    ],
+    [
+      20.448,
+      14.0,
+      0.88
+    ],
+    [
+      20.45,
+      14.5,
+      0.88
+    ],
+    [
+      20.45,
+      14.59,
+      0.88
+    ],
+    [
+      20.341,
+      15.078,
+      0.57
+    ],
+    [
+      20.232,
+      15.566,
+      0.57
+    ],
+    [
+      20.13,
+      16.02,
+      0.57
+    ],
+    [
+      20.127,
+      16.52,
+      0.57
+    ],
+    [
+      20.124,
+      17.02,
+      0.57
+    ],
+    [
+      20.121,
+      17.52,
+      0.57
+    ],
+    [
+      20.12,
+      17.64,
+      0.57
+    ],
+    [
+      20.207,
+      18.132,
+      0.57
+    ],
+    [
+      20.294,
+      18.625,
+      0.57
+    ],
+    [
+      20.381,
+      19.117,
+      0.57
+    ],
+    [
+      20.42,
+      19.34,
+      0.57
+    ],
+    [
+      20.651,
+      19.783,
+      0.57
+    ],
+    [
+      20.882,
+      20.227,
+      0.57
+    ],
+    [
+      20.92,
+      20.3,
+      0.57
+    ],
+    [
+      21.127,
+      20.755,
+      0.57
+    ],
+    [
+      21.333,
+      21.211,
+      0.57
+    ],
+    [
+      21.41,
+      21.38,
+      0.57
+    ],
+    [
+      21.433,
+      21.879,
+      0.57
+    ],
+    [
+      21.456,
+      22.379,
+      0.57
+    ],
+    [
+      21.479,
+      22.878,
+      0.57
+    ],
+    [
+      21.502,
+      23.378,
+      0.57
+    ],
+    [
+      16.1,
+      8.74,
+      1.22
+    ],
+    [
+      20.45,
+      8.44,
+      1.45
+    ],
+    [
+      20.55,
+      10.38,
+      1.13
+    ],
+    [
+      18.8,
+      7.22,
+      1.0
+    ],
+    [
+      12.86,
+      7.73,
+      1.1
+    ]
+  ],
+  "moves": [
+    {
+      "label": "South east garden | mature asymmetrical keyaki over fence",
+      "to": [
+        21.05,
+        0.035,
+        6.95
+      ],
+      "old": [
+        16.55,
+        0.014,
+        31.18
+      ],
+      "collider": "South east garden | mature asymmetrical keyaki over fence root physical contact"
+    },
+    {
+      "label": "Kosen low aoki boundary group 26",
+      "to": [
+        20.81,
+        0.041,
+        6.56
+      ]
+    },
+    {
+      "label": "Kosen low aoki boundary group 27",
+      "to": [
+        21.81,
+        0.033,
+        6.62
+      ]
+    },
+    {
+      "label": "Kosen low aoki boundary group 28",
+      "to": [
+        19.59,
+        0.04,
+        6.23
+      ]
+    },
+    {
+      "label": "Kosen yatsude shade plant 16",
+      "to": [
+        12.18,
+        0.039,
+        6.68
+      ]
+    },
+    {
+      "label": "Kosen yatsude shade plant 17",
+      "to": [
+        11.55,
+        0.033,
+        7.47
+      ]
+    },
+    {
+      "label": "Shophouse doorstep planted border 4",
+      "to": [
+        41.2,
+        0.035,
+        26.98
+      ]
+    },
+    {
+      "label": "Pocket orchard by the lane entrance, old cherry",
+      "dx": 0.32,
+      "dz": -2.86,
+      "optional": false,
+      "collider": "Pocket orchard by the lane entrance, old cherry | trunk only"
+    },
+    {
+      "label": "Orchard | source soil and granite edging",
+      "dx": 0.32,
+      "dz": -2.86,
+      "optional": false
+    },
+    {
+      "label": "Orchard planted border 0",
+      "dx": 0.32,
+      "dz": -2.86,
+      "optional": true
+    },
+    {
+      "label": "Orchard planted border 1",
+      "dx": 0.32,
+      "dz": -2.86,
+      "optional": true
+    },
+    {
+      "label": "Orchard planted border 2",
+      "dx": 0.32,
+      "dz": -2.86,
+      "optional": true
+    },
+    {
+      "label": "Orchard planted border 3",
+      "dx": 0.32,
+      "dz": -2.86,
+      "optional": true
+    },
+    {
+      "label": "Orchard planted border 4",
+      "dx": 0.32,
+      "dz": -2.86,
+      "optional": true
+    },
+    {
+      "label": "Orchard planted border 5",
+      "dx": 0.32,
+      "dz": -2.86,
+      "optional": true
+    },
+    {
+      "label": "Orchard planted border 6",
+      "dx": 0.32,
+      "dz": -2.86,
+      "optional": true
+    },
+    {
+      "label": "Orchard planted border 7",
+      "dx": 0.32,
+      "dz": -2.86,
+      "optional": true
+    }
+  ],
+  "actions": [
+    {
+      "action": "read",
+      "label": "Прочесть указатель в цветочный двор",
+      "text": "Двор Кита-хаси открыт до заката. Проход между домами ведёт к бамбуковой ограде и скамейкам; через вторую калитку можно вернуться на торговую улицу.",
+      "range": 1.3,
+      "pos": [
+        11.97,
+        0.93,
+        21.06
+      ],
+      "front": [
+        0.11,
+        0,
+        1
+      ]
+    },
+    {
+      "action": "read",
+      "label": "Посмотреть расписание полива",
+      "text": "На августовском листке: «Вторник: семья Мори. Среда: Ито. Подсолнухи у ворот поливаем после четырёх». Внизу кто-то приписал карандашом: «Скамейки в тени, отдыхайте».",
+      "range": 1.4,
+      "pos": [
+        20.7,
+        1.15,
+        10.54
+      ],
+      "front": [
+        -1,
+        0,
+        0
+      ]
+    }
+  ],
+  "route": [
+    [
+      12.29,
+      23.62
+    ],
+    [
+      12.53,
+      22.22
+    ],
+    [
+      12.46,
+      21.34
+    ],
+    [
+      13.13,
+      20.88
+    ],
+    [
+      13.17,
+      19.86
+    ],
+    [
+      13.18,
+      18.35
+    ],
+    [
+      13.18,
+      15.22
+    ],
+    [
+      13.04,
+      14.22
+    ],
+    [
+      12.65,
+      12.8
+    ],
+    [
+      12.62,
+      11.36
+    ],
+    [
+      12.61,
+      10.23
+    ],
+    [
+      12.97,
+      9.36
+    ],
+    [
+      14.0,
+      8.75
+    ],
+    [
+      16.12,
+      8.75
+    ],
+    [
+      18.02,
+      8.75
+    ],
+    [
+      19.12,
+      9.04
+    ],
+    [
+      20.02,
+      10.04
+    ],
+    [
+      20.44,
+      11.5
+    ],
+    [
+      20.45,
+      14.59
+    ],
+    [
+      20.13,
+      16.02
+    ],
+    [
+      20.12,
+      17.64
+    ],
+    [
+      20.42,
+      19.34
+    ],
+    [
+      20.92,
+      20.3
+    ],
+    [
+      21.41,
+      21.38
+    ],
+    [
+      21.52,
+      23.77
+    ]
+  ],
+  "gardenExtent": [
+    [
+      10.91,
+      5.87
+    ],
+    [
+      22.74,
+      5.87
+    ],
+    [
+      22.74,
+      12.63
+    ],
+    [
+      20.03,
+      13.23
+    ],
+    [
+      19.45,
+      11.0
+    ],
+    [
+      13.67,
+      11.0
+    ],
+    [
+      13.57,
+      14.02
+    ],
+    [
+      11.11,
+      14.02
+    ],
+    [
+      10.91,
+      12.6
+    ]
+  ]
+}
