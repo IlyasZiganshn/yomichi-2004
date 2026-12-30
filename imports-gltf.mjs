@@ -3,6 +3,7 @@
 // accessors, both texture coordinate sets, vertex colors and samplers survive.
 // No network origins are allowed for runtime dependencies; ship licensed source.
 import {mul} from './math.js';
+import {prepareRigidGeometry} from './visibility.mjs';
 export const I=()=>new Float32Array([1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1]);
 export function trs(t=[0,0,0],r=[0,0,0,1],s=[1,1,1]){
  const [x,y,z,w]=r,m=I();m[0]=1-2*(y*y+z*z);m[1]=2*(x*y+z*w);m[2]=2*(x*z-y*w);
@@ -29,12 +30,13 @@ function split(raw){const v=new DataView(raw),td=new TextDecoder();if(v.byteLeng
  if(v.getUint32(4,true)!==2||v.getUint32(8,true)!==raw.byteLength)throw Error('Invalid GLB2 header');
  let d,bin;for(let off=12;off<raw.byteLength;){let n=v.getUint32(off,true),tag=v.getUint32(off+4,true);off+=8;if(off+n>raw.byteLength)throw Error('Invalid GLB chunk length');if(tag===0x4e4f534a)d=JSON.parse(td.decode(new Uint8Array(raw,off,n)).replace(/\0+$/,''));if(tag===0x004e4942)bin=raw.slice(off,off+n);off+=n;}
  if(!d)throw Error('Missing glTF JSON');return {d,bin};}
-export async function loadGLTF(g,modelURL,surfaces){
+export async function loadGLTF(g,modelURL,surfaces,precalc=null){
  let raw=await(await get(modelURL)).arrayBuffer();const transportBytes=raw.byteLength;
  // Some servers transparently decode Content-Encoding:gzip, others (Pages
  // application/gzip) deliver compressed bytes. Detect bytes, not URL/headers.
  let head=new Uint8Array(raw,0,Math.min(2,raw.byteLength));
  if(head[0]===0x1f&&head[1]===0x8b)raw=await new Response(new Blob([raw]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+ if(precalc){const hash=globalThis.crypto?.subtle?Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',raw))).map(v=>v.toString(16).padStart(2,'0')).join(''):'invalid';if(hash!==precalc.sha256)precalc=null;}
  const {d,bin}=split(raw);
  if(String(d.asset?.version)!=='2.0')throw Error('Expected glTF 2.0: '+modelURL);
  const requiredOK=new Set(['KHR_mesh_quantization','KHR_texture_transform','EXT_texture_webp','KHR_materials_emissive_strength','KHR_materials_ior','KHR_materials_unlit']);
@@ -94,7 +96,15 @@ export async function loadGLTF(g,modelURL,surfaces){
   const positions=d.accessors[a.POSITION];let box=positions.min&&positions.max?[positions.min,positions.max]:null;
   if(!box||!at[1]||positions.normalized){const pos=readAccessor(a.POSITION);if(!box||positions.normalized){box=[[Infinity,Infinity,Infinity],[-Infinity,-Infinity,-Infinity]];for(let i=0;i<pos.length;i++){let j=i%3;box[0][j]=Math.min(box[0][j],pos[i]);box[1][j]=Math.max(box[1][j],pos[i]);}}if(!at[1])at[1]={buf:createBuffer(autoNormals(pos,v.indices===undefined?null:readAccessor(v.indices,false),mode),g.ARRAY_BUFFER),size:3,type:g.FLOAT,norm:false,off:0,stride:0};}
   const ind=v.indices===undefined?null:attr(v.indices,g.ELEMENT_ARRAY_BUFFER),n=ind?ind.count:at[0].count;
-  let out={attrs:at,mat:mats[v.material??mats.length-1],mode,ind,count:n,tri:mode===4?n/3:n-2,box};cache.set(key,out);return out;
+  let out={attrs:at,mat:mats[v.material??mats.length-1],mode,ind,count:n,tri:mode===4?n/3:n-2,box};const frozen=out.mat.label!=='Kitahashi | physical rotary grip',occluder=frozen&&out.mat.mode==='OPAQUE',part=frozen&&out.mat.mode!=='BLEND'&&out.tri>=3000;
+  let saved=precalc?.primitives?.[key];
+  if(saved?.tri!==out.tri)saved=null;
+  if(saved){let next=0,valid=Array.isArray(saved.packets)&&Array.isArray(saved.polygons);
+   if(valid)for(const p of saved.packets){if(!Number.isInteger(p.count)||p.count<3||p.count%3!==0||p.first!==next||!Array.isArray(p.box)||p.box.length!==2||!p.box.every(v=>v.length===3&&v.every(Number.isFinite))){valid=false;break;}next+=p.count;}
+   if(!valid||(next!==0&&next!==out.count)||saved.polygons.some(p=>!(p.length===3||p.length===4)||p.some(v=>v.length!==3||!v.every(Number.isFinite))))saved=null;
+  }
+  out.prepared=mode===4&&(occluder||part)?(saved||prepareRigidGeometry(readAccessor(a.POSITION),v.indices===undefined?null:readAccessor(v.indices,false),out.tri,occluder,part)):{packets:[],polygons:[]};
+  cache.set(key,out);return out;
  }
  function walk(i,parent){const nd=d.nodes[i],mt=mul(parent,nd.matrix||trs(nd.translation,nd.rotation,nd.scale));if(nd.skin!==undefined)throw Error('Skinned model requires a posed static export');
   if(nd.mesh!==undefined)for(let j=0;j<d.meshes[nd.mesh].primitives.length;j++)nodes.push({geom:primitive(nd.mesh,j),matrix:mt});

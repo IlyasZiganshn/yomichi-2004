@@ -1,5 +1,5 @@
 {
-  "build": "Аки и Кита-хаси · Август 2004",
+  "build": "Аки и Кита-хаси · Август 2004 · Летний двор",
   "entry": "index.html",
   "files": {
     ".nojekyll": {
@@ -7,8 +7,8 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "CREDITS.txt": {
-      "bytes": 2549,
-      "sha256": "080f47943f56c6a7191d9de1331b3e79592bf07782a92a18e1f0e343c01e2e6c"
+      "bytes": 2810,
+      "sha256": "dc1662db19767293478fa0167f6754ece34495e1f630e8bbb48b065f2e8440d8"
     },
     "audio/assets/CREDITS.txt": {
       "bytes": 2240,
@@ -230,9 +230,13 @@
       "bytes": 9048,
       "sha256": "f35711867f489fdff253cf4c0115552e6328431bf4b0d542e17a51d0a5e6503f"
     },
+    "cascade-shadow.mjs": {
+      "bytes": 2450,
+      "sha256": "c99d15bd8313443ec65fd0d550aed764e4f6268af5db79a9a7229144e0ae2657"
+    },
     "chunks.js": {
-      "bytes": 2596,
-      "sha256": "65f1abd14b5c7a9d7966053fcd389f52c4305da2bb05ddb18c4a922b54effbb3"
+      "bytes": 2794,
+      "sha256": "a438762f5cc62e23ee19f16836a92468c39ff537745f3ae968d679a884c042a7"
     },
     "crossing-render.js": {
       "bytes": 18265,
@@ -250,6 +254,14 @@
       "bytes": 29986,
       "sha256": "769d922ed9a43c0536e9a58a98a539530cb3d4c4000aa9b1d26993c071529f90"
     },
+    "frame-timing.mjs": {
+      "bytes": 1593,
+      "sha256": "81613977b82bbf49769e479a80d378e5fc34e712a55784293f8e22bb7b68127f"
+    },
+    "garden-ground.mjs": {
+      "bytes": 2621,
+      "sha256": "566af216d94437c9456e628b18205daa002d826d1bc5b740f1fcdcba7e9612d0"
+    },
     "gpu-surfaces.mjs": {
       "bytes": 3926,
       "sha256": "bbac74bd18ee6063bec22dab66ad205774a58743261bd0460a8bee84097d600b"
@@ -259,20 +271,20 @@
       "sha256": "6f98f8717a64eba31a4626c05b0798b77ca23dfe005640b73fadb3c1f4a5795d"
     },
     "imports-gltf.mjs": {
-      "bytes": 11685,
-      "sha256": "2d81fb52988d8807f11cb16bf21b202c6c563bdf917065487d39e3d55ff14eb4"
+      "bytes": 12915,
+      "sha256": "e42c8c387f08bd98425c82b0d7c0fa5cf69f2ca3d8525b6f901af8dc64ebcc2b"
     },
     "imports-render.mjs": {
-      "bytes": 19491,
-      "sha256": "46b472916a9a46bb9652ecfe8f6d854256c7df8df2e567f7fc029141cba4c80d"
+      "bytes": 25090,
+      "sha256": "49cc6a412dbb79d8411539df131d51f2f02956b12609a156ea66c796bb100409"
     },
     "imports/architecture/apartments.glb.gz": {
       "bytes": 97974,
       "sha256": "1064cd6ccac9e87fbae512ad81fd65390337f4dc0bba98cc3084c2017cc18446"
     },
     "imports/architecture/chuo-open.glb.gz": {
-      "bytes": 2883425,
-      "sha256": "849cfc3901320a9ddbd101a4d6b11e4c2659dac83af57fd3c9c801587ca29584"
+      "bytes": 3326195,
+      "sha256": "27c5156361ef7392b7138c452f3d6737ac640ada26fa43bf8bf9785890e80076"
     },
     "imports/architecture/flowers.glb.gz": {
       "bytes": 234478,
@@ -281,6 +293,22 @@
     "imports/architecture/heiwa.glb.gz": {
       "bytes": 1169086,
       "sha256": "f8f3c29be815c7e3e523c5b2d81f5ad261adaa20dcfe7939bd38861037bf8248"
+    },
+    "imports/architecture/higashi-north.glb.gz": {
+      "bytes": 244456,
+      "sha256": "97c84e674f0ebf7b9fc7306e8f7c1f410f9ac3ea9b38a40e1e1f29f54c646fea"
+    },
+    "imports/architecture/higashi-southeast.glb.gz": {
+      "bytes": 235120,
+      "sha256": "66da0e3f60530870c9a8a63cd56537a9edbbd628bfe93ed1532baa262bfa9e86"
+    },
+    "imports/architecture/higashi-southwest.glb.gz": {
+      "bytes": 228791,
+      "sha256": "1439cebb0b57c3d5453cea3293c003f514bbb1109a0300941d1b591a7ae850fc"
+    },
+    "imports/architecture/higashi-west.glb.gz": {
+      "bytes": 255391,
+      "sha256": "49bc759d56ccbcba81615f908eda0e8325773100e8ba72419b0a22046df5cea8"
     },
     "imports/architecture/house1.glb.gz": {
       "bytes": 120303,
@@ -323,8 +351,8 @@
       "sha256": "4ed7f0d25c446f3af50bda4fa0fbfbae596a09a004d39b03d46b61a6854d0a3a"
     },
     "imports/architecture/kyoto-gate.glb.gz": {
-      "bytes": 155388,
-      "sha256": "a2090fb53b39f37c4410c7421fc318b1f81e9c2625956d8c65d733d376428310"
+      "bytes": 2741709,
+      "sha256": "4420a3c165f076746fca9d939d321bb71992a538e5d189df2c5c3a022b054ba2"
     },
     "imports/architecture/kyoto-north.glb.gz": {
       "bytes": 212199,
@@ -366,6 +394,58 @@
       "bytes": 3354819,
       "sha256": "f7d26da818149d47288e73a4b29a772bae7c9662d840c614a980624784221c10"
     },
+    "imports/courtyard/bamboo-lattice.glb.gz": {
+      "bytes": 117185,
+      "sha256": "fc636b586d4175f18e7aa96c2e4061abfa6562ca6cd175d9a73eb45e8e95733b"
+    },
+    "imports/courtyard/bamboo-screen.glb.gz": {
+      "bytes": 131514,
+      "sha256": "63fdc74183572d06e8e741084e89a5460462df61a1e94b94daa533e5ff4dd0c8"
+    },
+    "imports/courtyard/climbing-ivy.glb.gz": {
+      "bytes": 78141,
+      "sha256": "a10cf4e5beef2290c2635cda9722d4437f84299264db95ba227cafe5d791c6e8"
+    },
+    "imports/courtyard/ground.glb.gz": {
+      "bytes": 467160,
+      "sha256": "0994d8d5b8b6a094c77c56915fc8ad90b6a854341138fc5ceea8d7900dcf5819"
+    },
+    "imports/courtyard/notice-inside.glb.gz": {
+      "bytes": 23322,
+      "sha256": "855afd123d53fc9fd6cb2095c9bb0201f6c6a87fcd9c5c157fb71b1493366263"
+    },
+    "imports/courtyard/notice-outside.glb.gz": {
+      "bytes": 22013,
+      "sha256": "6aa0db1e064909b5f363ea10875853410749d5f0013e1bde08bc9556c6c8c0e9"
+    },
+    "imports/courtyard/pergola.glb.gz": {
+      "bytes": 145612,
+      "sha256": "6d696b6fa4168214eba01f2cc75d34bba215a6916be7682aaa179af090140012"
+    },
+    "imports/courtyard/slatted-bench.glb.gz": {
+      "bytes": 88616,
+      "sha256": "ccf3e9d119f26958532f0d7d3080ad312733805afcdce070d5251a8238a5ceed"
+    },
+    "imports/courtyard/stone-basin.glb.gz": {
+      "bytes": 65038,
+      "sha256": "a81abc552716029e8bc6930ea71003eb8b1ea6d1696640063f3bbfee296497de"
+    },
+    "imports/courtyard/street-board.glb.gz": {
+      "bytes": 63233,
+      "sha256": "d453a899919daa4e3c336e2e2fb986021047cacdae906b1e29055c1e10f4b188"
+    },
+    "imports/courtyard/summer-wisteria.glb.gz": {
+      "bytes": 1020490,
+      "sha256": "65a501721b426c7bd55873aaf45549f026b629a887ca5b706cee6cfd5af9ee03"
+    },
+    "imports/credits/AKI-MARKET-CREDITS.txt": {
+      "bytes": 2862,
+      "sha256": "6087e964f0f3df4b72a746be754598a4a68a8538526427dfad549d010014a414"
+    },
+    "imports/credits/AKI-SEDAN-CREDITS.txt": {
+      "bytes": 636,
+      "sha256": "76dd732ecde346dae23ae6a4a4a79c7e814c4776ed6e0d86a679538f29228599"
+    },
     "imports/credits/ARCHITECTURE-CREDITS.txt": {
       "bytes": 4975,
       "sha256": "abc7a0303005d92617ee9d3a3d257bee71d9dc65aa28c3d130d2e99f5ec44f6c"
@@ -375,16 +455,48 @@
       "sha256": "04a077064036d79facbba7528af33b94c3fc293734adf9c051fd2faf00f3ae04"
     },
     "imports/credits/ARCHITECTURE-provenance.json": {
-      "bytes": 73105,
-      "sha256": "38248f1179b88beafe90679de588f7b7f97977b0ab9c0ad3a7a030b348dabf23"
+      "bytes": 73465,
+      "sha256": "21e434f64c2937c5541f5a89d51b8e63acb83702a084535aa0d48f48ebb37dbd"
+    },
+    "imports/credits/COURTYARD-CREDITS.txt": {
+      "bytes": 2268,
+      "sha256": "c8e02d84a4a26f48b432e36c8b9962e3e67d7236cce0439d82217fe5fb54690a"
+    },
+    "imports/credits/CREDITS-SKY.txt": {
+      "bytes": 447,
+      "sha256": "f158c80e7d318292621c841c705ce3afd1fbd90025868db4d1e0ce37a35a2ad0"
     },
     "imports/credits/CREDITS-nature.txt": {
-      "bytes": 3906,
-      "sha256": "f380cdca45f721b058428fdc8c161207da33914f2579e90bcf2442f0dfb0fa6c"
+      "bytes": 4114,
+      "sha256": "1bc0b2a23cfe8a4d716c422af97d223deed6b4070996e87ec99a1cdbde736425"
+    },
+    "imports/credits/EXTERIOR-CREDITS.txt": {
+      "bytes": 1778,
+      "sha256": "9258bef6803f6fa86814d6be83f750fa22e2442ccae6b5c67fd8cac56bad9583"
+    },
+    "imports/credits/GATE-provenance.json": {
+      "bytes": 13170,
+      "sha256": "86ab228313e973a4bd4082a37fe2b700bf7f4195c2309618acd6f0748138a895"
+    },
+    "imports/credits/HORIZON-provenance.json": {
+      "bytes": 80912,
+      "sha256": "bae1b4282b7bd94e5210528c6a9c7a2a9fef70072b01e94b6230158d9c2dfef4"
     },
     "imports/credits/INFRA-CREDITS.txt": {
       "bytes": 1853,
       "sha256": "0a6c06eaa943323e5d157718b2ce94bd6e8ba52e8c4c5397963fd8572d80a219"
+    },
+    "imports/credits/MAMACHARI-CREDITS.txt": {
+      "bytes": 493,
+      "sha256": "2155a302baa14a74a9dc2a54d25f42be8eb890bf283dae9e146c9bec049d46db"
+    },
+    "imports/credits/MERCHANT-CREDITS.txt": {
+      "bytes": 2568,
+      "sha256": "43aea9d35c2cbfe16a0e898c93dcd51f99f289eca43778337e8ea7d1a2469e60"
+    },
+    "imports/credits/MERCHANT-provenance.json": {
+      "bytes": 8215,
+      "sha256": "02abea837d43726f9b1a93c9cc93b0626eb6b9095b02d0e805dacdebea99fe7d"
     },
     "imports/credits/PROP-CREDITS.txt": {
       "bytes": 2995,
@@ -394,17 +506,41 @@
       "bytes": 902,
       "sha256": "1dd4c4dcbdc80a98330bd30f38532c535fa072642478354ea64942f83e6dd76b"
     },
+    "imports/credits/aki-sedan-provenance.json": {
+      "bytes": 1132,
+      "sha256": "d6cfccb88a90646c86d25312ec3df649884753ca06400bc75f05d6ed0ea3c063"
+    },
+    "imports/credits/canopy-visibility.json": {
+      "bytes": 13084,
+      "sha256": "69fc85c0ddfd79822302495eb7dd746d7ccb45d503954bf14fb0c707493895f6"
+    },
     "imports/credits/capsule-kinetic.json": {
       "bytes": 897,
       "sha256": "96170936fe3dc8ddac9a03627610644ba5f0cd419603d142e93ebb206cdfe995"
     },
+    "imports/credits/courtyard-asset-facts.json": {
+      "bytes": 2107,
+      "sha256": "196a96d97ed3fb6f10cb8170a5f05e4fb9e62b534789ceb8e42a79dae5137633"
+    },
+    "imports/credits/courtyard-provenance.json": {
+      "bytes": 4988,
+      "sha256": "aaecf097c36818027c2af220431eb2cbcf5025c848acfec20925431795db8499"
+    },
+    "imports/credits/mamachari-provenance.json": {
+      "bytes": 2646,
+      "sha256": "4112633a294d6f8a04d91bc40a23cb10e1a2b411010f662011cf798c29348c8b"
+    },
+    "imports/credits/market-provenance.json": {
+      "bytes": 7642,
+      "sha256": "95ff359ea8a787286e2ca8e65cb119b4d3a4e8a326889b1c37a75ae14972d061"
+    },
     "imports/credits/nature-asset-facts.json": {
-      "bytes": 17464,
-      "sha256": "754655e0f2dbc0eae9d34bdc5eea10800b181be71643a63010363721d666f2f8"
+      "bytes": 19324,
+      "sha256": "f2dd661ccfc5ef853843d9f0ca2ed2825102d411ec8ffc00e218c4fd8069dfaf"
     },
     "imports/credits/nature-sources.json": {
-      "bytes": 9833,
-      "sha256": "00a32c0328b11a65f87467b1e31f63d68e9ac9f61ff38144b6ed04c99ae6cd92"
+      "bytes": 11487,
+      "sha256": "9acbbd8ae0974afd32bed9abc319172bad171e6af1a2de5ec0816eecca591a59"
     },
     "imports/credits/prop-provenance.json": {
       "bytes": 7106,
@@ -414,9 +550,21 @@
       "bytes": 1575,
       "sha256": "250f0ba6ca80e4ada0e3d502d208ced5676ed4383e1f2e21a348412471de37eb"
     },
+    "imports/credits/sky-radiance.json": {
+      "bytes": 3641,
+      "sha256": "dd50b0e1016275dc4c36eb2b1f19c6d83b70ecc29cc5d1992671491958c2b8e5"
+    },
+    "imports/credits/source-materials.json": {
+      "bytes": 9891,
+      "sha256": "5261a5715580590aacc5cc935d01d814b816aba48ca323690643e5ab1e76625a"
+    },
     "imports/district-specular.bin.gz": {
-      "bytes": 2429422,
-      "sha256": "de80dc026c21e9bbe7370f4bf88b9252c65b3ae170b5ff4ef7979f708bce5995"
+      "bytes": 2622275,
+      "sha256": "1b82dd22d2ea9012a5b4564960e762c41ef39d02215d3d91e5e88025242dd69f"
+    },
+    "imports/district/aki-sedan.glb.gz": {
+      "bytes": 730839,
+      "sha256": "5ab85d2c7b98868dcd47106d81362eecddce67d48d507cf4a59b4003eea2ab72"
     },
     "imports/district/capsule.glb.gz": {
       "bytes": 363508,
@@ -425,6 +573,38 @@
     "imports/district/delivery.glb.gz": {
       "bytes": 649802,
       "sha256": "220df2f3d6890e6059b67b587f00a8304f83fee6041c09a9bfa807567fe6ee37"
+    },
+    "imports/district/mamachari-carrier.glb.gz": {
+      "bytes": 402992,
+      "sha256": "d5f1a9a8e65f62c487792732aa7c3ed40c83f1b13a0604e9f13b07f76b839fa8"
+    },
+    "imports/district/mamachari-child.glb.gz": {
+      "bytes": 451843,
+      "sha256": "2988e530b9b68f20834445d5244881e47c0118d80044c8839481c0f7649ffc01"
+    },
+    "imports/district/market-bento.glb.gz": {
+      "bytes": 142183,
+      "sha256": "58aea957d1aee6913aab59aa7f2435723424ca1047b80bf81ef790e97e457bdb"
+    },
+    "imports/district/market-goya.glb.gz": {
+      "bytes": 112421,
+      "sha256": "e535f8b776c0b76da026b98f2296730a178e5c996086d4464340dfe745144182"
+    },
+    "imports/district/market-kosui.glb.gz": {
+      "bytes": 66191,
+      "sha256": "a3dfce74fae7a301fd26f432fa683b674ba594d29fc820388f9f32e6034c1134"
+    },
+    "imports/district/market-lanterns.glb.gz": {
+      "bytes": 102564,
+      "sha256": "072538c71c9cf7a434c92d05079174a680150d21a358c2145c56f54465ef4e10"
+    },
+    "imports/district/market-momo.glb.gz": {
+      "bytes": 64915,
+      "sha256": "f50b8b1c9f76944c4884169b3ea0bb172937740637b052df04b691c584421f15"
+    },
+    "imports/district/market-onigiri.glb.gz": {
+      "bytes": 135284,
+      "sha256": "a143a120793a078ba2421195159fe6c9e8ea9ec209c02a15e128d9332ea2f6d6"
     },
     "imports/district/motocompo.glb.gz": {
       "bytes": 187649,
@@ -443,8 +623,8 @@
       "sha256": "21cb5107acceaa967f78782a9e618ec9a461bfd54d74c02e8e3096e27590a0fe"
     },
     "imports/ground-receivers.bin.gz": {
-      "bytes": 202900,
-      "sha256": "93e72b883d04face64731981b1b8cbe5debca3cc8435ac1d723ed04f1e11b1ad"
+      "bytes": 459534,
+      "sha256": "9877c53796cfc1ce48d50d3e40c3a3421db29c6072c1dbfebf99d81eb4276f71"
     },
     "imports/infra/arcade-entry.glb.gz": {
       "bytes": 838553,
@@ -471,12 +651,12 @@
       "sha256": "2dc99fa0faa58e77aeb7ef60babf8a7888e940992a96bfac02d176299fef4882"
     },
     "imports/infra/kitahashi-map.glb.gz": {
-      "bytes": 164729,
-      "sha256": "9ff760e31315eea46561cad00f46c3e457ffbe2d0cf232c67174b46995136e5e"
+      "bytes": 166412,
+      "sha256": "0a6d663cc8049608c31fc929d7a522f677f698f17e91620332abebea0c0eeb4c"
     },
     "imports/infra/map-art.jpg": {
-      "bytes": 58240,
-      "sha256": "653bae4183de3402f171177794df264fffc7d7be41b58fd7f25918adfb4be67f"
+      "bytes": 81910,
+      "sha256": "5e11e0bbe485fa07c2b1178a0b16785b1c9c2164f5d7221fc6d755c4149b7bbf"
     },
     "imports/infra/municipal-pole.glb.gz": {
       "bytes": 69332,
@@ -491,8 +671,12 @@
       "sha256": "4ca87222d72a2ff5318e5f639f36398bb86b82f931e80008dc49d940c14d599d"
     },
     "imports/irradiance.json": {
-      "bytes": 38941,
-      "sha256": "d9270602f35275b9135ed8b2a7599f79bde508e57dce83e13ee0cee5615fe42d"
+      "bytes": 40607,
+      "sha256": "86da2029fc61230c305a6be46ce6ea2d3e03a3c7a854181ab090d256646a774c"
+    },
+    "imports/mixed-ground-report.json": {
+      "bytes": 2468,
+      "sha256": "d5b1c1a237ab5a02afbd19f0ca3bf0b12fbc7e4ec04437248a9fd68beb5b1fe0"
     },
     "imports/nature/bonsai.glb.gz": {
       "bytes": 466240,
@@ -511,20 +695,20 @@
       "sha256": "8bc01b55c2b9594cad31b597a3eff7b6ddb20c1b9f45ecfbe1d4286e23b749fd"
     },
     "imports/nature/buna-far.glb.gz": {
-      "bytes": 265331,
-      "sha256": "a4480174dd7d0be3be13916a570a14ecf86838283c026c1948e68f73792162e6"
+      "bytes": 283499,
+      "sha256": "fe66689268b5a1a00a015294e77a366cda97ab9b593b238fbf103c7bc57979cf"
     },
     "imports/nature/buna.glb.gz": {
-      "bytes": 757149,
-      "sha256": "0e60e54779da143dc7974d13983043546c2a09d8a523d75306bea86119abd27e"
+      "bytes": 805463,
+      "sha256": "7640c4b6376f89a5b55214405b32532c8a015832ff4d5c65a7b06625a85b65f4"
     },
     "imports/nature/dogwood-far.glb.gz": {
-      "bytes": 367464,
-      "sha256": "62c21622ce37239b3d00a1d0ac770b3600580b85d53ea17255448fbb0d70954d"
+      "bytes": 382190,
+      "sha256": "e9564a5822d2a4e2c8c2de3ac4f0124aee4ee4d8f185391ec67ee1dfc55c77d5"
     },
     "imports/nature/dogwood.glb.gz": {
-      "bytes": 880114,
-      "sha256": "ef962d0c550edb533c4f268b12398751565af3cfce689afb24df7adb4df3440e"
+      "bytes": 912775,
+      "sha256": "9e0d4cdad55a5f4d7dc00da1f548ea42cf46bd1deee6a551145d03a474a1be45"
     },
     "imports/nature/earth-bed.glb.gz": {
       "bytes": 43757,
@@ -543,12 +727,12 @@
       "sha256": "d1240e66e899924d249ec2ee396fac39da2d03541a1c36d85cf89a001afd04e1"
     },
     "imports/nature/ginkgo-far.glb.gz": {
-      "bytes": 339804,
-      "sha256": "d2fdf7ea9805cc86c9b81746fa0a7f79df5a49eba7e66d69f7204dcb13c81b39"
+      "bytes": 353890,
+      "sha256": "86985d2b59043ade06318024d0732f652ed22361c260c26493f437e5e1ae5188"
     },
     "imports/nature/ginkgo.glb.gz": {
-      "bytes": 833992,
-      "sha256": "d4919ed6eb0f208debac14e9eaee39def73f28b8bb359682da09cc02e844b3bc"
+      "bytes": 865647,
+      "sha256": "d0d5b8159ac07099fb9136f170a6bad9cf5b28457da6bbc8e4c968143ba07b2f"
     },
     "imports/nature/grass.glb.gz": {
       "bytes": 114251,
@@ -559,20 +743,20 @@
       "sha256": "9bc3b42b7f17e26a08ce313e7f921e1914d09239a30a8b09f5c7d255bf272347"
     },
     "imports/nature/kuro-matsu.glb.gz": {
-      "bytes": 929775,
-      "sha256": "a3d8050d388f2af59949e38e4d1eb8c76f851abb6691e6438a01d7af269bde7b"
+      "bytes": 976501,
+      "sha256": "631b7e20d6a0be8f6ff8dc9f61078d3d2ac2b93203cf36144a571a24bef49acb"
     },
     "imports/nature/ladyfern.glb.gz": {
       "bytes": 205440,
       "sha256": "71282eb52351e94844ce694014480da8f5dbc7bfe1d73d30fe8d78bc6c2a332f"
     },
     "imports/nature/momiji-court.glb.gz": {
-      "bytes": 726914,
-      "sha256": "7d45076100284cb3b601cc6f3cd612e40c157c65c3e9cfb599260e39df6f59fb"
+      "bytes": 740603,
+      "sha256": "fdb0985b8501783ea5e9fc8837142a01b2f01885f19eec758fb75f19571f3c4e"
     },
     "imports/nature/momiji.glb.gz": {
-      "bytes": 1098044,
-      "sha256": "b700d1c9d516842b91953d5e8218b9b32743bb65ecb3d5a9cf307790fc870778"
+      "bytes": 1202033,
+      "sha256": "67f43417503a96277bd49015fb4c0ee69b31340714f923ef8d0d2dde3d9ce17c"
     },
     "imports/nature/pit.glb.gz": {
       "bytes": 69790,
@@ -619,28 +803,28 @@
       "sha256": "e5bc571463a977b49aa04aaad18497fe15e75f5fff17bbc1b672a835dc8a472c"
     },
     "imports/nature/temple-oak.glb.gz": {
-      "bytes": 806231,
-      "sha256": "cd57d34bc2e6f68956eb085fa4274e403cf7b180db24f492c91e50f5c604f227"
+      "bytes": 820900,
+      "sha256": "14a6b49591ae3613165462b3d29ed2f05b0926bc3bdd4b1a8150d067a1c78feb"
     },
     "imports/nature/turf.glb.gz": {
       "bytes": 138456,
       "sha256": "9e6a5e59cf110eb6a47317a9ae6c547853a07112367dd9e617a982fb385f36f4"
     },
     "imports/nature/yamazakura-far.glb.gz": {
-      "bytes": 329906,
-      "sha256": "66fac87cb3ab2eabaf461c628e40140bba81d8db63c741e1fd908bdef0025a3e"
+      "bytes": 343613,
+      "sha256": "53635977e33f9639f1619c50f53193452441c7e3e82694638f0245c4aebd1507"
     },
     "imports/nature/yamazakura.glb.gz": {
-      "bytes": 918664,
-      "sha256": "2ea29b8a4eeeb9774829004487d15d9b4e696a1b13b4b2ade28f655f1307c16a"
+      "bytes": 957670,
+      "sha256": "03db153676b4beff75db79d0f1e20d5c5c62ccbd32d340b5d3eb45d5ee09cd49"
     },
     "imports/nature/yanagi.glb.gz": {
-      "bytes": 636379,
-      "sha256": "f9ca7dedf602d267919213c123d8aa22d4bbcab99d0eb15154bbfb15cf999041"
+      "bytes": 652544,
+      "sha256": "726243a90b2ddeed84db8b4eb4fb80fe388531ac0a59451cdb3cd59caf1f4a63"
     },
     "imports/placements.json": {
-      "bytes": 82577,
-      "sha256": "164cc9dd5405e3daea4fb83956d14d5cc0fec83fdcc49a3b30aa4b0bbe9a8730"
+      "bytes": 111166,
+      "sha256": "a8394c0bd37c4b421ccdc5bbed9ee6c2e0f741e1cf66c0ff15c63fa18f2977ef"
     },
     "imports/residents/kana.glb": {
       "bytes": 652236,
@@ -655,148 +839,248 @@
       "sha256": "6f8a3dc58bdbbcf8ca41fdd2bd20700d6ab73c85cc660e417e5f05a71bab7915"
     },
     "imports/texture-pages/index.json": {
-      "bytes": 143866,
-      "sha256": "85c1a8b7f80f61ab8b0c29eebc6d7f3831b6528c47da589ef7958abe7f9b27d9"
+      "bytes": 182131,
+      "sha256": "fd07905cf149d15a6383b3d5642af716bde2a1fd2ac325f00e6a68a360c2e9ea"
     },
     "imports/texture-pages/tier-0-00.bin.gz": {
-      "bytes": 2208038,
-      "sha256": "e8c4c6d377b1a408cb3d10050dc0ad35553d750b9908a0bb7a213f5adcba95c6"
+      "bytes": 2250760,
+      "sha256": "f76f4f86f63e77d1176b1e6552e6970f407c3823110e1332655f33d26a71a6d5"
     },
     "imports/texture-pages/tier-0-01.bin.gz": {
-      "bytes": 2699709,
-      "sha256": "4d6aef89c3eeb248b150f2191ca04669176e936008dfd297e02186573dbdf5b4"
+      "bytes": 2861050,
+      "sha256": "30e7ad80426717b6afbcce0861efa07d6fd704ecdc805b04c56a74da8f513c1e"
     },
     "imports/texture-pages/tier-0-02.bin.gz": {
-      "bytes": 2441143,
-      "sha256": "7503a09d1ff612c291ad0569bb60d4f35c2f084258adcaf6ff8c2cb78217634c"
+      "bytes": 2416753,
+      "sha256": "b0aeb053358390b7bf42355ab8d6312414209b58c87d803dda3c10fd4b562c02"
     },
     "imports/texture-pages/tier-0-03.bin.gz": {
-      "bytes": 2507371,
-      "sha256": "bda9c7a44add21fc907e06478f9945a765e7a37e20899c700423f7f24ee47415"
+      "bytes": 2311462,
+      "sha256": "ef802ab6902bf89ea6c5a74fd646e03ad25f257a3b83cc22a2dfd2a5bc9ae108"
     },
     "imports/texture-pages/tier-0-04.bin.gz": {
-      "bytes": 2388962,
-      "sha256": "0fb8a42a7c8ed8f7fdbca45ae4b97b54ef553b5f4b6ef65e52822f6566c6adfb"
+      "bytes": 2697467,
+      "sha256": "5a85c7eb3be92d2789cb01146ccd5f33527cbd6d57d91de08d9e48f896704bc7"
     },
     "imports/texture-pages/tier-0-05.bin.gz": {
-      "bytes": 2551477,
-      "sha256": "9c8eaf6db62fbfabfcd8fc38fc60497bd290464476c2c15d6b8999c676570497"
+      "bytes": 2338178,
+      "sha256": "a2db93cb3288bf71921b5feb1532b607d63fd74fd27798d613230e668c9296dd"
     },
     "imports/texture-pages/tier-0-06.bin.gz": {
-      "bytes": 2378768,
-      "sha256": "26524316f8ffca890b34d834281434d06d30c70ffbabe9b203e92a5031dc5823"
+      "bytes": 2593799,
+      "sha256": "7efdb00e8765481e74c7f96b5177f100a8a5daaffd3d7a503a73e71046a58f96"
     },
     "imports/texture-pages/tier-0-07.bin.gz": {
-      "bytes": 2534897,
-      "sha256": "009a123c65e9a2fe1089189fa5814bd634d9002d3fbd573697bd1c3073f10cd8"
+      "bytes": 2359898,
+      "sha256": "6e110cbd2a5d931a50f23efcc6b68c06e134b7bcea514775f28678312b83f971"
     },
     "imports/texture-pages/tier-0-08.bin.gz": {
-      "bytes": 1017183,
-      "sha256": "cb9d90e906d26682ee44d68257407242fa3efe458e8be986846c5105229358a5"
+      "bytes": 2640857,
+      "sha256": "ce07cd3d252eba84f0315d0af16d4c3c86d2cc6ae40c28cb1dcc5adc03406e84"
+    },
+    "imports/texture-pages/tier-0-09.bin.gz": {
+      "bytes": 1930690,
+      "sha256": "7f3aec27d300c8da9ff5bab4c9d5861d2b2ab644d521b473d8f77ae7d805276a"
     },
     "imports/texture-pages/tier-1-00.bin.gz": {
-      "bytes": 2023377,
-      "sha256": "3f50b9731a9812995907b2332c8ff2f3508053f4cc1d8197f3a2cf30efdea2d4"
+      "bytes": 2078021,
+      "sha256": "db7cac1aab39d21793a931acfff995af6b72aff0bc7ef774a95c80b59d1c478c"
     },
     "imports/texture-pages/tier-1-01.bin.gz": {
-      "bytes": 2128200,
-      "sha256": "19a308da1e5942713c9ba1f08a199f0a5fb46e1a0099fe260a3dcd42fd485bd8"
+      "bytes": 2309179,
+      "sha256": "d5da80f2a290e5a732ef2e7e83e224accc94bec52e0eb0e5e2ec8a67986a3e6d"
     },
     "imports/texture-pages/tier-1-02.bin.gz": {
-      "bytes": 2187013,
-      "sha256": "cf338990772fbbe4f91908b1e8acfb5d73fc25eb20b9a05876ba26d6009dcd99"
+      "bytes": 2461217,
+      "sha256": "ba1e577b4513cc8bbe886c15e23c6aef231ae39e82330c3d653a96f932c32567"
     },
     "imports/texture-pages/tier-1-03.bin.gz": {
-      "bytes": 2072126,
-      "sha256": "fc7e4433ceddad2daafe8c7d326a80f9bbbf7a03ceafe8bcd33c2a1166bec341"
+      "bytes": 2046397,
+      "sha256": "bd8fabe4664c7e4578eab06422a1b09030e02d3ddb9407b1e956902e1223edc8"
     },
     "imports/texture-pages/tier-1-04.bin.gz": {
-      "bytes": 2495598,
-      "sha256": "a9c2cb46645a2a6108ce8687bbb308617ec448fb630e2e7b836b71883c9a41fe"
+      "bytes": 2358276,
+      "sha256": "fa816e13b4ca929bb79cdc7c1b764b2c614f550ccfabee2ce17998a2ae121a12"
     },
     "imports/texture-pages/tier-1-05.bin.gz": {
-      "bytes": 2283853,
-      "sha256": "b13740937347885d3172508f6f9b1f9702bb7aec6b2473a2a4df1f9a6211ab1d"
+      "bytes": 1772160,
+      "sha256": "992b01444ca78446ae47253fdbba502a75e16dc09671aca9038c848738386d00"
     },
     "imports/texture-pages/tier-1-06.bin.gz": {
-      "bytes": 2263189,
-      "sha256": "ad569869e3cf45812bb08813b3bf2d8fa42bb55f7f59bc2f9c61c8f6f37cd232"
+      "bytes": 2623189,
+      "sha256": "6eba572cf1ba4f4bbb023e50ef00a3e318a869a393ee31b861cbe3ef38bcc615"
     },
     "imports/texture-pages/tier-1-07.bin.gz": {
-      "bytes": 2066475,
-      "sha256": "d96af13ef893bdd01c09780c95937bb87d72c14b55143cf74883af0f6a5ef8e7"
+      "bytes": 2295030,
+      "sha256": "32bf944857ea504c309a19d9950f62819a6d1fc186a6a16e2bbd2061d124c37e"
     },
     "imports/texture-pages/tier-1-08.bin.gz": {
-      "bytes": 2305522,
-      "sha256": "5123309a6d3bbc8fdef5e69b01e852a24c5554c8fcd18590b0e85aaf8de74570"
+      "bytes": 2063108,
+      "sha256": "9cdc0a497cde9b5fd3e06216f79900e59d5f4a2456b7817db47c264cc52493c7"
     },
     "imports/texture-pages/tier-1-09.bin.gz": {
-      "bytes": 104869,
-      "sha256": "3f8d0739cd2674fb668a46112cff146d2ba2e3145bf4a3d8da8b0bbe164a1849"
+      "bytes": 2399216,
+      "sha256": "178997d84dd0fa7864d1596069a7f633dec5c88281049759313757c1f4969ff9"
+    },
+    "imports/texture-pages/tier-1-10.bin.gz": {
+      "bytes": 2043675,
+      "sha256": "3766bdb52bc094afa26d2edf07a93403c2887badcc9dd6c7f87f0d3bb27538fc"
+    },
+    "imports/texture-pages/tier-1-11.bin.gz": {
+      "bytes": 2295915,
+      "sha256": "e0165df3ca9c4d540e1a6c35ada5b9bb0fe55d65547785cd33ca73281fecab31"
+    },
+    "imports/texture-pages/tier-1-12.bin.gz": {
+      "bytes": 2305060,
+      "sha256": "6f98924b9daf51d29c700ff2992207e181d7c9cf64eaedc68dcceb8507b29430"
+    },
+    "imports/texture-pages/tier-1-13.bin.gz": {
+      "bytes": 1431205,
+      "sha256": "94ec09369790858501aaf68ff44145e8f52c91561332863b0043815ed470dd1d"
     },
     "imports/texture-pages/tier-2-00.bin.gz": {
-      "bytes": 2573300,
-      "sha256": "6f1cdd9403c21ab1ff072fb55460015918aeadd1d3015c55835bad9a9a3c5a9f"
+      "bytes": 2068545,
+      "sha256": "d855d3ea55c17dc856b0d72f5d4feef9fe3adb47fad3951b53f1a83938dd3ec1"
     },
     "imports/texture-pages/tier-2-01.bin.gz": {
-      "bytes": 1238411,
-      "sha256": "c8ae3502fa9f087ef0b7a6d3ffbb97ddebcbecc1bcda32f0be6685f6f61729e6"
+      "bytes": 2037279,
+      "sha256": "46599df7025bbda599560de0ebce4b3d8dfe882267ca41ffa2a0f4f79a736a5e"
     },
     "imports/texture-pages/tier-2-02.bin.gz": {
-      "bytes": 1838516,
-      "sha256": "cb69b719d7a8336c33e3ff2f3a0f0863d2626a8b5d881bc12f1e85e83dac43ed"
+      "bytes": 1711090,
+      "sha256": "5a98205f92579a5bf37f7705c1cffe8a9b288add0733f25815d07e51423ff7f6"
     },
     "imports/texture-pages/tier-2-03.bin.gz": {
-      "bytes": 2287053,
-      "sha256": "d16c5371b5d58cd0bbdb06b95d7bfbf42ca1f4ab5242cda5b4d89a51d742ee09"
+      "bytes": 2232447,
+      "sha256": "7c23be4000dc4d71e89548cbb57da7da1008769c49bc2ee76e64ba1857d5cfc3"
     },
     "imports/texture-pages/tier-2-04.bin.gz": {
-      "bytes": 2566236,
-      "sha256": "a7444a55b134a6d2e778af216682954ac43c304fd027d0082283ff5e94f7e360"
+      "bytes": 2512025,
+      "sha256": "bcfb893a456209c8b7a3f4b8ec91e78e0abe53824179d982da11c68a66731299"
     },
     "imports/texture-pages/tier-2-05.bin.gz": {
-      "bytes": 2536193,
-      "sha256": "3e455b5adcd4d724c80edb7c343779cd8a5045e63b37334a696d210159cd377a"
+      "bytes": 2027384,
+      "sha256": "d2f9dbec2c66e90f8ee5b67493d2819b07147996a67b1cb872114a67d6e621dc"
     },
     "imports/texture-pages/tier-2-06.bin.gz": {
-      "bytes": 1798065,
-      "sha256": "c84db7b43e62f63227d95262f4e5af42fa8b4378b299227d815ed6b6c234a1bb"
+      "bytes": 1512014,
+      "sha256": "cd69e941dbc99e2bd29e28ee5f0e7bf6ff4dea14e5cfceb6ab24a266120549f0"
     },
     "imports/texture-pages/tier-2-07.bin.gz": {
-      "bytes": 1991801,
-      "sha256": "66fc502c94462266b1d49177434c74191e3fd6af891d7510c7bc1943d6ff745e"
+      "bytes": 1098565,
+      "sha256": "9b4013e14b5593272c2560bc28e4d4c2f9e74e89ada2b0285738f93776f0413a"
     },
     "imports/texture-pages/tier-2-08.bin.gz": {
-      "bytes": 1159316,
-      "sha256": "39f8089b678c338a8d43093dcaf77f02b45a67e65400eb2cd7d974e33abb562f"
+      "bytes": 320487,
+      "sha256": "29d1a84e65c30678590dd9ee3e879ae07c81630ebbcb4cc18f6b50731c28f55e"
     },
     "imports/texture-pages/tier-2-09.bin.gz": {
-      "bytes": 2162285,
-      "sha256": "3810bfb2a0fcc3f0a09266032136c2e6c875db802f011f4fe77fe94d4271c51d"
+      "bytes": 813656,
+      "sha256": "92a2d16be27a3b1b5b1fc0e96e458006eac2dd102b21568422d42f05c3d71295"
     },
     "imports/texture-pages/tier-2-10.bin.gz": {
-      "bytes": 1276718,
-      "sha256": "0581e3629df1fc9dcc642ca6d508a1d4afaf11103de962ebff41cf6d65220cdd"
+      "bytes": 1959616,
+      "sha256": "4e2bb20c3e6ab88668c649377d5e680dcea54ed3411100a01c3289fee050e7ef"
     },
     "imports/texture-pages/tier-2-11.bin.gz": {
-      "bytes": 1116497,
-      "sha256": "29a767e65505c9d75ec58a7ddaae50070232685521147eb48797b2c0442a0c0d"
+      "bytes": 4206453,
+      "sha256": "d39e809dac84cca2faefccc33517e74def5ad7af58bf5548289b76ee54eac197"
     },
     "imports/texture-pages/tier-2-12.bin.gz": {
-      "bytes": 1495317,
-      "sha256": "be06d9a2f767c388aebe1a1bd749d227bee69ff54097874777b952417b6271b7"
+      "bytes": 2843050,
+      "sha256": "89d2e9650e8263adede51e9fb71dd168871fc9c511d9d07da027da3ae6a592d7"
     },
     "imports/texture-pages/tier-2-13.bin.gz": {
-      "bytes": 2459667,
-      "sha256": "b25dc039cf7162610c44bbb6c321fc6df39183a4efc59d8105db174db87afb65"
+      "bytes": 2120062,
+      "sha256": "6d40f817e8e34fe00130c77c8513ea9ba885e6f3ae5a5c27a9df76c54d8db487"
     },
     "imports/texture-pages/tier-2-14.bin.gz": {
-      "bytes": 1755850,
-      "sha256": "3ddd3f3b167da05b0daf6c5b26ecf18eab7204a25fc93a4c8ae10266225f5577"
+      "bytes": 106065,
+      "sha256": "99dbc3628aea5ef92a3328dab7f165a505b792fbab83b64b10a64683ecb441e6"
     },
     "imports/texture-pages/tier-2-15.bin.gz": {
-      "bytes": 1369402,
-      "sha256": "cb98f07722e2a4715f78433b4b117ff6fb56ee772ca674ca514fb07798a1aac9"
+      "bytes": 836525,
+      "sha256": "d3713affa5b9f93320934598268c9ff3da239560fa2ae4f0bdbf4b6c8c41113e"
+    },
+    "imports/texture-pages/tier-2-16.bin.gz": {
+      "bytes": 1971778,
+      "sha256": "614560d096ef3f999be6fc681fba5f1807a3a9888f4d9b64a0469cf8dab3bb2b"
+    },
+    "imports/texture-pages/tier-2-17.bin.gz": {
+      "bytes": 514645,
+      "sha256": "54648369217d594cacf77b536bea52ed7692308e6cd89174035d5b3d0678eecc"
+    },
+    "imports/texture-pages/tier-2-18.bin.gz": {
+      "bytes": 2875522,
+      "sha256": "aa741c008bcea3e10adcb6c4adda91c1fe7edbbe4ee81594d0f58ccd3e4adb62"
+    },
+    "imports/texture-pages/tier-2-19.bin.gz": {
+      "bytes": 2287220,
+      "sha256": "d30c44ff5d33abf3a928ee36140f82096f0d5e9245b018b62323298f0a8be8ee"
+    },
+    "imports/texture-pages/tier-2-20.bin.gz": {
+      "bytes": 1996346,
+      "sha256": "ee0234caa620b45aebe19b8b6d27824ae9c06f1d5ca9121d4941aa4747d181b3"
+    },
+    "imports/texture-pages/tier-2-21.bin.gz": {
+      "bytes": 1672868,
+      "sha256": "c2de15563d56c65e07160ba1f19dc3bfd0d5c73bb8f124400d376c5e5720e704"
+    },
+    "imports/texture-pages/tier-2-22.bin.gz": {
+      "bytes": 457247,
+      "sha256": "bddb7182afe661bba84e35fe0a2be3b82e250eb743340e666b22a3e1fbfb92cf"
+    },
+    "imports/texture-pages/tier-2-23.bin.gz": {
+      "bytes": 1923857,
+      "sha256": "e6ba33d6f6e4928a2b970c064e4574e6f10ba1e50581a8e6c23ef36447641612"
+    },
+    "imports/texture-pages/tier-2-24.bin.gz": {
+      "bytes": 2929402,
+      "sha256": "f57781092da81bc86fce8e9dc5aaea90824a59f11580627c37c5b21b0c49a6e5"
+    },
+    "imports/texture-pages/tier-2-25.bin.gz": {
+      "bytes": 2040694,
+      "sha256": "b03aa16730489387ed92c19244d7c620e95fb8922d2e5806130a70d5a74060cc"
+    },
+    "imports/texture-pages/tier-2-26.bin.gz": {
+      "bytes": 468607,
+      "sha256": "b21980bb9cd9778c2017f979610d8c3d65d4ac3d38e6a284e2bbfad9b79da32e"
+    },
+    "imports/texture-pages/tier-2-27.bin.gz": {
+      "bytes": 1712682,
+      "sha256": "9a71069010f7bb2d06e15a3e40b056eac5be9eb9d057c13f29a8bd48d060c390"
+    },
+    "imports/texture-pages/tier-2-28.bin.gz": {
+      "bytes": 1813842,
+      "sha256": "21d2e7bab5c29be9f7745d2cc119dba64704344fac6b5cb1ae7926185388094e"
+    },
+    "imports/texture-pages/tier-2-29.bin.gz": {
+      "bytes": 1473827,
+      "sha256": "2c6e1ef4f641e789b9cba809b01b61ff1a370f005763caf87fdbf6c74d7f9b00"
+    },
+    "imports/texture-pages/tier-2-30.bin.gz": {
+      "bytes": 3161174,
+      "sha256": "a0eaf888a22860223a2430230732a95192c8d3e75e30d09868f45b5a4e274674"
+    },
+    "imports/texture-pages/tier-2-31.bin.gz": {
+      "bytes": 2330038,
+      "sha256": "2bef52db7c52590f6acdae3df759fb79cbf2ad2cdeebbe7bb3cd911c7b791982"
+    },
+    "imports/texture-pages/tier-2-32.bin.gz": {
+      "bytes": 1554784,
+      "sha256": "2a69391be3478c89c1ed24aaba9a4220bceb70ed237543e842f72ccc8c99f911"
+    },
+    "imports/texture-pages/tier-2-33.bin.gz": {
+      "bytes": 2543880,
+      "sha256": "de3db9e2a264e4798d92cf2f488fe267402df74ec008804b396af6b816b1a91b"
+    },
+    "imports/texture-pages/tier-2-34.bin.gz": {
+      "bytes": 1052430,
+      "sha256": "bc9d71da7ae33c65eeaa34f73744915f918b3b703ae9a0d268121a24821734e4"
+    },
+    "imports/visibility-index.json.gz": {
+      "bytes": 257035,
+      "sha256": "ba596fd515d2562c2181fb41192fc5668227e78a73797b733036421cb0f47c0f"
     },
     "index.html": {
       "bytes": 3533,
@@ -807,20 +1091,20 @@
       "sha256": "7973fcd3f06283e6e47fd9ee409d446e8019eaf73da775ac26cbc5ba30790324"
     },
     "kitahashi.mjs": {
-      "bytes": 9609,
-      "sha256": "a88f5060561b0f8529541c6d49da983ec1f4b8424a8d10ff692381a32d964cc9"
+      "bytes": 9827,
+      "sha256": "166a72d91415f04537eee74fb632555b0b1319cd158f7e9fbd38eb87121c963e"
     },
     "leaf-back.bin.gz": {
-      "bytes": 716297,
-      "sha256": "6886a45c9034576d44c77a2bc7cf147a0e0404b235a5102c57f2da0466ac36fe"
+      "bytes": 716427,
+      "sha256": "7d629d72440135fa043e2f85ab6dddc3776653f55e7f6f7a1c820b453b8abeca"
     },
     "light.bin.gz": {
-      "bytes": 4562852,
-      "sha256": "c7b99f09ec747aa18166954915f31ddac97561800c8c2802bb3c7a54c2819444"
+      "bytes": 4567213,
+      "sha256": "bd68fdbfe3c0e40c3fced5ff6a79d662490c90ddf6224ef8e95cecb8441346dd"
     },
     "main.js": {
-      "bytes": 12812,
-      "sha256": "5c6588b68a694822e8bc9c42284c7171719d213e65bdc9578b8477acafeb17c9"
+      "bytes": 13534,
+      "sha256": "42ffbc15b6b7bc25e11dc28a86186708d8df09ed0482191cb4d067aab07b3bf7"
     },
     "maps/0-c.webp": {
       "bytes": 528,
@@ -1042,6 +1326,14 @@
       "bytes": 844,
       "sha256": "9bfbceb2c74155e966258e04a6db0ff31836c56736d6ab456c8c9259826859a3"
     },
+    "mirror-window.mjs": {
+      "bytes": 1913,
+      "sha256": "fb65679fdd4a79da6ea39ada49c7a3df28a3812a71e58d3e4f8a013c03c7b910"
+    },
+    "mixed-sun.mjs": {
+      "bytes": 1932,
+      "sha256": "211a3b6b160a319bc814a75445e47d499fba776a59d2d74506a3320caa5d3183"
+    },
     "occluders.mjs": {
       "bytes": 1912,
       "sha256": "40d87376ca7291f659723a7eaa670c7a39249a208307257659ce3c96f36c4c0b"
@@ -1051,24 +1343,24 @@
       "sha256": "717ad02ae3b20dcae086c14ff71402a022d3d660bf3047b8578fad62ee57e26c"
     },
     "optical-module.js": {
-      "bytes": 7773,
-      "sha256": "91966f536e3d4d0cb1d76699a7fb83befeaebc9ba5ebc14fd9fd58bd0ff3c7f7"
+      "bytes": 8822,
+      "sha256": "eead803338e8c381940508f6cf7618837537448d009725ef0fb65f25c6d1f330"
     },
     "photographic.mjs": {
       "bytes": 764,
       "sha256": "c031684c00d905c7ee296a57c9f17730fb117a5236939af36dccf5a08f1b4d42"
     },
     "planars.mjs": {
-      "bytes": 5061,
-      "sha256": "42f0d851da9f33b3410caf6316ff8bbc6d1153f03297b9eb5e37508c25507260"
+      "bytes": 5820,
+      "sha256": "376248143d95e4b069ba36066faeccce5aa8b034a410dfc41c2e56479d0ff8a5"
     },
     "probe.bin.gz": {
-      "bytes": 1552469,
-      "sha256": "5bfb529b08facbf52f97f3ef3f2f66cd18e48adbe3f0fdf083789301b45d9a55"
+      "bytes": 1661158,
+      "sha256": "39fd0630e5f60abde91a8a3d616cf5045b897303d1069e6556cc4c35a5e92308"
     },
     "probe.json": {
-      "bytes": 657,
-      "sha256": "ce83625ba60d979c389f9491f678abef9e9b5ead6ad671155c10834dd2dabc94"
+      "bytes": 704,
+      "sha256": "b61e46a35312cddd26fb7ecf5fa6cb44e3f5f60376ae785b1759ff79481079f3"
     },
     "pump-repair.mjs": {
       "bytes": 2924,
@@ -1083,8 +1375,8 @@
       "sha256": "061ed4ae7f8682ee7ff4fcf593f24da50f99afa6e665c7bef26a41cda6031d60"
     },
     "render.js": {
-      "bytes": 21736,
-      "sha256": "5c0ddfdc4371225868c57d5e96360e9faab2bc5e22c2d00561fe9ee8820d4c75"
+      "bytes": 22767,
+      "sha256": "64b8b7d41583a53a67fe0ba8b38f79e7bc1a5c52cc916b757639bcdc1bc1af0b"
     },
     "resident-life.mjs": {
       "bytes": 3934,
@@ -1095,12 +1387,12 @@
       "sha256": "4938b13a3e68ea92f3a103c98dfd7c53c0d6e8b7f9fa0e4ea4fa0686dea85081"
     },
     "rolling/rail-field.bin.gz": {
-      "bytes": 2805641,
-      "sha256": "763fb99272833c438133812cc2d25091e75135236d951a99a5340324a9cc3e96"
+      "bytes": 2811155,
+      "sha256": "26540527b06b132d6f86619a52cf1d1a6957940f8d8dfd8338de89e8071327b3"
     },
     "rolling/rail-sun-volume.bin.gz": {
-      "bytes": 1791,
-      "sha256": "ef28cac878939467dd422f67ee2523a521a3b1bd15d0a1e311041195adba7fd4"
+      "bytes": 1776,
+      "sha256": "6887066d874bf4d4600041e31c0e01af2a7bf877b46837cad5bcfa618775a105"
     },
     "rolling/yomichi-local-car.bin.gz": {
       "bytes": 120935,
@@ -1111,20 +1403,32 @@
       "sha256": "185bd2d74f7d33c5de07ceb0246d7430151910c9086621f8bbc11a9a6b956a51"
     },
     "rough-ibl.bin.gz": {
-      "bytes": 753659,
-      "sha256": "ec826b3308a26dfa9e04af19e1446cef570c0d461ba12db551565844ac725ef7"
+      "bytes": 764041,
+      "sha256": "f1471cb66bbc827fd30100aeb3539c1212f4d6655c65207997a66a2fc8a04b54"
     },
     "rough-ibl.mjs": {
       "bytes": 4504,
       "sha256": "b7b23dd213ab735fa59b51c19a86bfa214033d7f4e2a94f968bacf65a7e613a5"
     },
     "scene.bin.gz": {
-      "bytes": 4970951,
-      "sha256": "6c5cc9841044e31cae5caaee7a509f8b92d366d6530629f74f78f1cd7e206d5f"
+      "bytes": 4789087,
+      "sha256": "2513d867d3603850806d66031bc67f10da2fe30715434cd9032d2a31a6756de0"
     },
     "sky-angular.bin.gz": {
-      "bytes": 24203,
-      "sha256": "5ef3c3b409379c01bfb801bc9a8807858c63db2d92ab544a4ad94f3485da0a69"
+      "bytes": 26275,
+      "sha256": "fd261ba2928a3cef7e5893105d492d4984244625e5125b78e705f7b4d068e539"
+    },
+    "sky-display.bin.gz": {
+      "bytes": 6122398,
+      "sha256": "b57bcfc9a4d536daa19a889cbd886b87304159721cfd0bad9dafb3edf2e99c67"
+    },
+    "sky-display.json": {
+      "bytes": 206,
+      "sha256": "806d302a08249b66d6d0feaa660d24a70436ed8f120b8fedeac63d1a4685c59a"
+    },
+    "sky-radiance.json": {
+      "bytes": 3641,
+      "sha256": "dd50b0e1016275dc4c36eb2b1f19c6d83b70ecc29cc5d1992671491958c2b8e5"
     },
     "street-machines.mjs": {
       "bytes": 2593,
@@ -1135,16 +1439,24 @@
       "sha256": "eb3ea8a40d5c0243c918d6a1dc07c1475b11e015ad72108023d9d62187bf4f7f"
     },
     "surface-field.bin.gz": {
-      "bytes": 1068927,
-      "sha256": "74fad44c1c7266d8c257c019e066175551d1b5b6904c19f39e170a411ecf1566"
+      "bytes": 1068733,
+      "sha256": "2899223b8a2e5e0c5c8024528fb30efa1c39206f8b1995d8c2833304922fe16b"
+    },
+    "touch-hud.mjs": {
+      "bytes": 2266,
+      "sha256": "b21af2620715ea10381c6b6692405888f94396a841de1e7287e1249fd41d9fad"
     },
     "town-field.mjs": {
       "bytes": 5776,
       "sha256": "4d9470ba72de2dbfbe2f4156a905f440b7feede949d4a72d89aed42cb43f6d5a"
     },
+    "visibility.mjs": {
+      "bytes": 10056,
+      "sha256": "c043167cf0dea09f6b64e34dea127394f6c51234b655d5f7ed617e568b804fbe"
+    },
     "world.json": {
-      "bytes": 42211,
-      "sha256": "37b932a6e722730d076abec44351700ae13921c89d9df40f824a1a7301778654"
+      "bytes": 53970,
+      "sha256": "08dd6ea91859e8c4d6bed1c29e2edce84af508a401eff86cd469413d3911300b"
     }
   },
   "schema": 1

@@ -96,8 +96,10 @@
     ],
     "tris": 11222,
     "scale": 1.0,
-    "runtimeBytes": 1092380,
-    "runtimeSHA256": "cf3ae85969a1384eb2ca9690ec989747c527cfcb4b0346fe1278d09f9d3a82db"
+    "runtimeBytes": 1156768,
+    "runtimeSHA256": "41c94ceb87a6aa2027e36ec99e4c7195ba1ee5d154a865889c3ea6044d67d999",
+    "authoredBeforeVisibilitySHA256": "cf3ae85969a1384eb2ca9690ec989747c527cfcb4b0346fe1278d09f9d3a82db",
+    "visibilitySamplesPerPoint": 80
   },
   "buna-far": {
     "id": "buna-far",
@@ -116,8 +118,10 @@
     ],
     "tris": 3714,
     "scale": 1.0,
-    "runtimeBytes": 402064,
-    "runtimeSHA256": "6df8b17f262a8d626e3a8a2691297a57c9eb704a1f5ab76edbe5160421f11dca"
+    "runtimeBytes": 428000,
+    "runtimeSHA256": "2ba16591364a64eaf8140477666ad83f497bc5065001c511ed5568ac0375f849",
+    "authoredBeforeVisibilitySHA256": "6df8b17f262a8d626e3a8a2691297a57c9eb704a1f5ab76edbe5160421f11dca",
+    "visibilitySamplesPerPoint": 80
   },
   "dogwood": {
     "id": "dogwood",
@@ -136,8 +140,10 @@
     ],
     "tris": 8139,
     "scale": 1.0,
-    "runtimeBytes": 1126524,
-    "runtimeSHA256": "1a1fcd4acf64816393cbad9419faa0c65ed7392966f47b0d8fa25b02a79b8f0c"
+    "runtimeBytes": 1169524,
+    "runtimeSHA256": "6e8c6a0d129fc251e822bfe8180804ee22c8fa95708f12f1a4db4e78e21ff428",
+    "authoredBeforeVisibilitySHA256": "1a1fcd4acf64816393cbad9419faa0c65ed7392966f47b0d8fa25b02a79b8f0c",
+    "visibilitySamplesPerPoint": 80
   },
   "dogwood-far": {
     "id": "dogwood-far",
@@ -156,8 +162,10 @@
     ],
     "tris": 2708,
     "scale": 1.0,
-    "runtimeBytes": 465132,
-    "runtimeSHA256": "fc77981c59fb4fa2a5f9181b0b4321c78831ebd4a4daeaed3c31619bf8b3c028"
+    "runtimeBytes": 484932,
+    "runtimeSHA256": "43bb8eb22fc5fc0a7023f3e708d31803a8f6e3fbd09e15429b04370b518c2de3",
+    "authoredBeforeVisibilitySHA256": "fc77981c59fb4fa2a5f9181b0b4321c78831ebd4a4daeaed3c31619bf8b3c028",
+    "visibilitySamplesPerPoint": 80
   },
   "earth-bed": {
     "id": "earth-bed",
@@ -256,8 +264,10 @@
     ],
     "tris": 8041,
     "scale": 1.0,
-    "runtimeBytes": 1062028,
-    "runtimeSHA256": "194c5f32f2cba5dde5d77df8e4041e0678809a8fecf166fe4060a325385b1806"
+    "runtimeBytes": 1104528,
+    "runtimeSHA256": "c8c9d1f30b9f3373a4861d42f4f378ae00de9176d35566297b0c5bd3c7f2e843",
+    "authoredBeforeVisibilitySHA256": "194c5f32f2cba5dde5d77df8e4041e0678809a8fecf166fe4060a325385b1806",
+    "visibilitySamplesPerPoint": 80
   },
   "ginkgo-far": {
     "id": "ginkgo-far",
@@ -276,8 +286,10 @@
     ],
     "tris": 2539,
     "scale": 1.0,
-    "runtimeBytes": 428240,
-    "runtimeSHA256": "4a6cb33b89aab39737b1fecc8216e28ba0351b82953f0220b3c27ff1197594b0"
+    "runtimeBytes": 446452,
+    "runtimeSHA256": "901be095a773d5fdf642f9c91139c5b860508198eb31ea9f6b22eef2c570156b",
+    "authoredBeforeVisibilitySHA256": "4a6cb33b89aab39737b1fecc8216e28ba0351b82953f0220b3c27ff1197594b0",
+    "visibilitySamplesPerPoint": 80
   },
   "grass": {
     "id": "grass",
@@ -336,8 +348,10 @@
     ],
     "tris": 13362,
     "scale": 1.0,
-    "runtimeBytes": 1302424,
-    "runtimeSHA256": "39a4d580f4b5bd3dff3648cc98e41392262d4f28b8e0e9e1f3407f6e8fb0af41"
+    "runtimeBytes": 1356580,
+    "runtimeSHA256": "04021583b9eb21300030858abe43da12998b9361c1ae2640e0273913c858d24c",
+    "authoredBeforeVisibilitySHA256": "39a4d580f4b5bd3dff3648cc98e41392262d4f28b8e0e9e1f3407f6e8fb0af41",
+    "visibilitySamplesPerPoint": 80
   },
   "ladyfern": {
     "id": "ladyfern",
@@ -376,8 +390,10 @@
     ],
     "tris": 19799,
     "scale": 0.026132073253393173,
-    "runtimeBytes": 1755592,
-    "runtimeSHA256": "8c9273d68a75ea294a37b7a7d631fb666298cdb2785c9f96dc668bb4601d5980"
+    "runtimeBytes": 1954704,
+    "runtimeSHA256": "3300fe3486a71e13c4bd489149071cb7b0621e1547b5ab4c6f86112b8125f06f",
+    "authoredBeforeVisibilitySHA256": "8c9273d68a75ea294a37b7a7d631fb666298cdb2785c9f96dc668bb4601d5980",
+    "visibilitySamplesPerPoint": 80
   },
   "momiji-court": {
     "id": "momiji-court",
@@ -396,8 +412,10 @@
     ],
     "tris": 2508,
     "scale": 1.0,
-    "runtimeBytes": 791512,
-    "runtimeSHA256": "3c6142b315296341acc5c0a729214d3b8fcbf3bf2e0e126b9f3e95ea83e3779f"
+    "runtimeBytes": 810612,
+    "runtimeSHA256": "788b6c5bfdade3b9969aea3fc7ca4b88cb39f66228ccd46a39172427c6d6aaa7",
+    "authoredBeforeVisibilitySHA256": "3c6142b315296341acc5c0a729214d3b8fcbf3bf2e0e126b9f3e95ea83e3779f",
+    "visibilitySamplesPerPoint": 80
   },
   "pit": {
     "id": "pit",
@@ -636,8 +654,10 @@
     ],
     "tris": 3234,
     "scale": 1.0,
-    "runtimeBytes": 903632,
-    "runtimeSHA256": "d8d2aa5c86066d246d1ff40968608c58d8d391767325e9bcaafe8ab1db9ecba6"
+    "runtimeBytes": 924188,
+    "runtimeSHA256": "7cf117ae2a7c4021b8b2ad276faa8c5b016df871505e60ffa874fe778539c7d7",
+    "authoredBeforeVisibilitySHA256": "d8d2aa5c86066d246d1ff40968608c58d8d391767325e9bcaafe8ab1db9ecba6",
+    "visibilitySamplesPerPoint": 80
   },
   "turf": {
     "id": "turf",
@@ -676,8 +696,10 @@
     ],
     "tris": 8948,
     "scale": 1.0,
-    "runtimeBytes": 1230136,
-    "runtimeSHA256": "783d47390b50fab752212e324e752c6ec820f1010ed13a58ed867679a33750b6"
+    "runtimeBytes": 1283172,
+    "runtimeSHA256": "48ee10b4b4411d86991d095ca130046aa187947055b00337c8f0716f8a7a7989",
+    "authoredBeforeVisibilitySHA256": "783d47390b50fab752212e324e752c6ec820f1010ed13a58ed867679a33750b6",
+    "visibilitySamplesPerPoint": 80
   },
   "yamazakura-far": {
     "id": "yamazakura-far",
@@ -696,8 +718,10 @@
     ],
     "tris": 2847,
     "scale": 1.0,
-    "runtimeBytes": 418904,
-    "runtimeSHA256": "88be9bb98404a52121c45b90c88fa34c08253e3ed456bf1ba30dbd53f04ba6dc"
+    "runtimeBytes": 436800,
+    "runtimeSHA256": "4dfd7691ebce6a2a8a6ab246ed3504083eab1ed28b1a6ac41396e7526185f5fe",
+    "authoredBeforeVisibilitySHA256": "88be9bb98404a52121c45b90c88fa34c08253e3ed456bf1ba30dbd53f04ba6dc",
+    "visibilitySamplesPerPoint": 80
   },
   "yanagi": {
     "id": "yanagi",
@@ -716,7 +740,9 @@
     ],
     "tris": 2952,
     "scale": 1.0,
-    "runtimeBytes": 807332,
-    "runtimeSHA256": "fc79866517f6e16527680e705a607a83eb82a0bf2ec77d6850fbdd53a9da6304"
+    "runtimeBytes": 828248,
+    "runtimeSHA256": "48f33a999b36417582ab62cd55aef5f7293f9d39181498aaa6a611aca4d3709d",
+    "authoredBeforeVisibilitySHA256": "fc79866517f6e16527680e705a607a83eb82a0bf2ec77d6850fbdd53a9da6304",
+    "visibilitySamplesPerPoint": 80
   }
 }

@@ -1,36 +1,15 @@
+import {mixedSunGLSL} from './mixed-sun.mjs';
 // Integrated licensed-model forward pass. One WebGL2 context, camera and linear
 // HDR target. A sun-depth receiver in the native stage preserves already baked
 // soft penumbrae and permits the *new* geometry to shadow the *old* road.
 import {prepareGpuSurfaces} from './gpu-surfaces.mjs';
 import {townGLSL,createTownField} from './town-field.mjs';
+import {worldPolygons,preparedBounds,createVisibility,spans} from './visibility.mjs';
 import {loadGLTF,trs,nmatrix,corners,transform,I} from './imports-gltf.mjs';
 import {mul,look,ortho,normalize} from './math.js';
 const head='#version 300 es\nprecision highp float;precision highp int;\n';
-export const importedShadowGLSL=`
-uniform highp sampler2DShadow iShadow;
-uniform mat4 iLM;
-uniform float iTexel;uniform int iHasThin;
-float iOpaque(vec2 u,float z){return texture(iShadow,vec3(clamp(u,vec2(.0001),vec2(.9999))*vec2(1.,.8),z));}
-float importedVisibility(vec3 wp,vec3 n){
- vec4 q=iLM*vec4(wp+n*.006,1.);vec3 p=q.xyz*.5+.5;
- if(min(min(p.x,p.y),p.z)<0.||max(max(p.x,p.y),p.z)>1.)return 1.;
- vec2 uv=p.xy,dx=vec2(iTexel,0.),dy=dx.yx;
- // Evaluate the receiving plane at each PCF tap, not all four against the
- // centre depth. A fixed normal offset alone produces broad self-shadow
- // moire on the sunlit apron when the whole district shares the atlas.
- vec3 gx=dFdx(p),gy=dFdy(p);float det=gx.x*gy.y-gy.x*gx.y;
- vec2 dz=abs(det)>1e-12?vec2(gx.z*gy.y-gy.z*gx.y,gx.x*gy.z-gy.x*gx.z)/det:vec2(0.);
- dz=clamp(dz,vec2(-5.),vec2(5.));
- vec2 o0=-.8*dx-.32*dy,o1=.32*dx-.8*dy,o2=.8*dx+.32*dy,o3=-.32*dx+.8*dy;
- float z=p.z-.000025;
- float opaque=.25*(iOpaque(uv+o0,z+dot(dz,o0))+iOpaque(uv+o1,z+dot(dz,o1))+iOpaque(uv+o2,z+dot(dz,o2))+iOpaque(uv+o3,z+dot(dz,o3)));
- if(iHasThin==0||opaque<.001)return opaque;
- // Four depth bands: an imported 40% opacity opal sheet blocks two, not all
- // four bands. This is regular filtered visibility, not screen-door noise.
- vec2 t=clamp(uv,vec2(.001),vec2(.999))*vec2(.25,.2)+vec2(0.,.8);
- float pass=0.;for(int i=0;i<4;i++)pass+=texture(iShadow,vec3(t+vec2(.25*float(i),0.),p.z-.00032));
- return opaque*pass*.25;
-}`;
+import {cascadeShadowGLSL,shadowAtlasLayout,PLAYABLE_SHADOW_RECEIVERS} from './cascade-shadow.mjs';
+export const importedShadowGLSL=cascadeShadowGLSL;
 const vertex=head+`
 layout(location=0)in vec3 pos;layout(location=1)in vec3 nrm;
 layout(location=2)in vec2 uvA;layout(location=3)in vec2 uvB;
@@ -54,7 +33,7 @@ vec2 tx(int i,int u){return (uvX[i]*vec3(u==0?uv0:uv1,1.)).xy;}
 vec4 baseColour(){return texture(baseTex,tx(0,uvSet.x))*baseFactor*col;}
 `;
 const shadow=head+sampling+`uniform float thinLevel;void main(){if((alphaThreshold>=0.||thinLevel>0.)&&baseColour().a<max(alphaThreshold,thinLevel))discard;}`;
-function makeFS(probeGLSL,skyGLSL,roughGLSL,dyn){return head+sampling+probeGLSL+skyGLSL+roughGLSL+dyn+importedShadowGLSL+townGLSL+`
+function makeFS(probeGLSL,skyGLSL,roughGLSL,dyn){return head+sampling+probeGLSL+skyGLSL+roughGLSL+dyn+importedShadowGLSL+townGLSL+mixedSunGLSL('mixedSunAtlas',true)+`
 uniform mat4 oldLM;uniform highp sampler2DShadow oldShadow;uniform highp sampler2DArray diffuseSH;
 uniform vec4 clip;uniform vec3 eye,sunDir,sunRGB,emFactor;
 uniform vec4 material; // roughness factor, metalness factor, normal scale, occlusion strength
@@ -80,7 +59,9 @@ void main(){if(dot(clip,vec4(wp,1.))<0.)discard;
  float a=r*r,a2=a*a,d=nh*nh*(a2-1.)+1.,D=a2/max(3.141593*d*d,.0000001);
  float Vis=.5/max(.0001,nl*sqrt(nv*nv*(1.-a2)+a2)+nv*sqrt(nl*nl*(1.-a2)+a2));
  vec3 F=f0+(1.-f0)*pow(1.-vh,5.);
- float sh=oldVisible(wp,Ng)*importedVisibility(wp,Ng)*crossingVisibility(wp,Ng);
+ vec2 disk=(alphaBlend!=0||isFoliage!=0)?vec2(1.,0.):yMixedSun(wp,Ng);
+ float sunFraction=disk.y>.999?disk.x:mix(oldVisible(wp,Ng)*importedVisibility(wp,Ng),disk.x,disk.y);
+ float sh=sunFraction*crossingVisibility(wp,Ng);
  vec3 direct=sunRGB*nl*sh*((1.-F)*(1.-metal)*C.rgb+3.141593*D*Vis*F);
  ivec4 ids=ivec4(0);vec4 weights=vec4(1.,0.,0.,0.);if(iTownActive)weights=iWeights(wp+Ng*.08,Ng,ids);
  vec2 nUV=yLatlong(N);vec3 E=iTownActive?iDiffuse(diffuseSH,ids,weights,N):mix(texture(diffuseSH,vec3(nUV,field.x)).rgb,texture(diffuseSH,vec3(nUV,field.y)).rgb,field.z);
@@ -96,12 +77,12 @@ void main(){if(dot(clip,vec4(wp,1.))<0.)discard;
  outColour=vec4(mix(max(vec3(0.),L),ySky(normalize(wp-eye)),1.-exp(-length(wp-eye)*.00085)),alphaBlend==0?1.:C.a);
 }`;}
 const slots=[0,1,4,8,9],mat3Identity=[1,0,0,0,1,0,0,0,1];
-function shadowProjection(bounds,sun){
+function shadowProjection(bounds,sun,fit=bounds){
  const [lo,hi]=bounds,c=lo.map((a,i)=>(a+hi[i])*.5),diam=Math.hypot(...hi.map((a,i)=>a-lo[i])),toSun=sun.map(a=>a*(diam+15));
- const view=look(c.map((x,i)=>x+toSun[i]),sun.map(x=>-x));const [a,b]=corners(bounds,view);
+ const view=look(c.map((x,i)=>x+toSun[i]),sun.map(x=>-x));const [a,b]=corners(fit,view),[da,db]=corners(bounds,view);
  // Use actual bounds of the imported cast volume. Add margins to cover
  // receiving pavement below tree canopies; fixed transform = no shimmering.
- const sx=b[0]-a[0]+3,sy=b[1]-a[1]+3,near=Math.max(.05,-b[2]-12),far=-a[2]+22;
+ const sx=b[0]-a[0]+3,sy=b[1]-a[1]+3,near=Math.max(.05,-Math.max(b[2],db[2])-12),far=-Math.min(a[2],da[2])+22;
  const o=ortho(sx/2,sy/2,near,far);o[12]=-(a[0]+b[0])/sx;o[13]=-(a[1]+b[1])/sy;return mul(o,view);
 }
 function planes(m){return [[0,1],[0,-1],[1,1],[1,-1],[2,1],[2,-1]].map(([r,s])=>[0,1,2,3].map(i=>m[i*4+3]+s*m[i*4+r]));}
@@ -114,29 +95,54 @@ function shTexture(g,doc){
  let t=g.createTexture();g.bindTexture(g.TEXTURE_2D_ARRAY,t);g.texImage3D(g.TEXTURE_2D_ARRAY,0,g.RGBA16F,w,h,doc.sh9.length,0,g.RGBA,g.FLOAT,colors);
  for(let [name,v]of [[g.TEXTURE_MIN_FILTER,g.LINEAR],[g.TEXTURE_MAG_FILTER,g.LINEAR],[g.TEXTURE_WRAP_S,g.REPEAT],[g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE]])g.texParameteri(g.TEXTURE_2D_ARRAY,name,v);return t;
 }
-export async function createImportsRenderer(g,{program,probeGLSL,skyGLSL,roughGLSL,dynamicShadowGLSL,optics,dielectric,moving,SUN,WHITE,lm,sm,sRes}){
+export async function createImportsRenderer(g,{program,measuredSun,blockerField,probeGLSL,skyGLSL,roughGLSL,dynamicShadowGLSL,optics,dielectric,moving,SUN,WHITE,lm,sm,sRes}){
  const base=new URL('./imports/placements.json',location.href);
  const json=async url=>{let r=await fetch(url);if(!r.ok)throw Error('Missing imported-model metadata '+url);return r.json();};
  const [doc,irr]=await Promise.all([json(base),json(new URL('./irradiance.json',base))]);
+ let precalc=null;
+ if(doc.visibilityIndex&&globalThis.crypto?.subtle){const m=doc.visibilityIndex;if(m.url==='visibility-index.json.gz'){
+  try{let r=await fetch(new URL(m.url,base));if(r.ok){let a=await r.arrayBuffer(),h=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',a))).map(v=>v.toString(16).padStart(2,'0')).join('');
+   if(h===m.sha256){if(new Uint8Array(a)[0]===31)a=await new Response(new Blob([a]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();let v=JSON.parse(new TextDecoder().decode(a));if(v.version===1)precalc=v.models;}}
+  }catch(e){console.warn('Visibility metadata unavailable; exact runtime preparation used.');}
+ }}
  const gpu=await prepareGpuSurfaces(g,doc,base);const table=new Map(),queue=[...doc.models];const started=performance.now();let inFlight=0,peakLoads=0;
  // Avoid decoding fifty GLBs/textures concurrently on a phone. Duplicate
  // placements reuse the single, fully uploaded resource for that model.
  async function worker(){while(queue.length){const row=queue.shift();let u=new URL(row.url,base);if(u.origin!==location.origin)throw Error('Models must be bundled');
-  inFlight++;peakLoads=Math.max(peakLoads,inFlight);try{table.set(row.id,await loadGLTF(g,u.href,gpu));}finally{inFlight--;}}}
+  inFlight++;peakLoads=Math.max(peakLoads,inFlight);try{table.set(row.id,await loadGLTF(g,u.href,gpu,precalc&&precalc[row.id]?.sha256===row.sourceSha256?precalc[row.id]:null));}finally{inFlight--;}}}
  await Promise.all(Array.from({length:Math.min(4,queue.length)},worker));const loadMs=performance.now()-started;
- const meshProgram=program(g,vertex,makeFS(probeGLSL,skyGLSL,roughGLSL,dynamicShadowGLSL)),depthProgram=program(g,vertex,shadow);
- const mU=new Map(),dU=new Map(),mainU=n=>{if(!mU.has(n))mU.set(n,g.getUniformLocation(meshProgram,n));return mU.get(n);},zU=n=>{if(!dU.has(n))dU.set(n,g.getUniformLocation(depthProgram,n));return dU.get(n);};
+ const flags=new URL(location.href).searchParams,exactBaseline=flags.has('exactBaseline'),disableVis=exactBaseline||flags.has('noOcclusion'),active=!!irr.radiance,fullFragment=makeFS(probeGLSL,skyGLSL,roughGLSL,dynamicShadowGLSL);
+ // Explicit source specialization, not a driver-dependent promise that dead
+ // code frees old sampler uniforms. Reuse identical GGX/lat-long formulas.
+ const lat=probeGLSL.match(/vec2 yLatlong\(vec3 d\)\{[^}]+\}/)?.[0];
+ let activeFragment=fullFragment;
+ if(active){if(!lat)throw Error('Missing angular lookup ABI');
+  activeFragment=makeFS(lat+'\n',skyGLSL,'uniform highp sampler2D yDFG;\n',dynamicShadowGLSL).replace('uniform bool iTownActive;','const bool iTownActive=true;');
+  const fallback='else{sp=yRoughLight(wp,N,V,nv,max(.32,r),f0);\n  if(r<.32){vec2 ab=texture(yDFG,vec2(nv,r)).rg;vec3 sharp=yReflection(wp,reflect(-V,N),r)*(f0*ab.x+ab.y);sp=mix(sharp,sp,smoothstep(.1,.32,r));}}';
+  if(!activeFragment.includes(fallback))throw Error('Legacy glossy fallback changed');
+  activeFragment=activeFragment.replace(fallback,'');
+ }
+ if(!active)throw Error('Mixed solar map requires matched district radiance');const fragment=activeFragment;
+ const meshProgram=program(g,vertex,fragment),depthProgram=program(g,vertex,shadow);
+ // Opaque primary camera pass has no possible discard. Avoid the deferred
+ // depth test caused by uniform branches and alpha testing in the usual program.
+ // Keep a universal exact shader for masked foliage, reflection clip + blend.
+ const opaqueProgram=exactBaseline||flags.has('noOpaqueFast')?meshProgram:program(g,vertex,fragment.replace('if(dot(clip,vec4(wp,1.))<0.)discard;','').replace('if(alphaThreshold>=0.&&C.a<alphaThreshold)discard;',''));
+ const mU=new Map(),oU=new Map(),dU=new Map(),mainU=n=>{if(!mU.has(n))mU.set(n,g.getUniformLocation(meshProgram,n));return mU.get(n);},opaqueU=n=>{if(!oU.has(n))oU.set(n,g.getUniformLocation(opaqueProgram,n));return oU.get(n);},zU=n=>{if(!dU.has(n))dU.set(n,g.getUniformLocation(depthProgram,n));return dU.get(n);};
  const pixel=(rgba)=>{let t=g.createTexture();g.bindTexture(g.TEXTURE_2D,t);g.texImage2D(g.TEXTURE_2D,0,g.RGBA8,1,1,0,g.RGBA,g.UNSIGNED_BYTE,new Uint8Array(rgba));g.texParameteri(g.TEXTURE_2D,g.TEXTURE_MIN_FILTER,g.NEAREST);return t;};
  const white=pixel([255,255,255,255]),neutral=pixel([128,128,255,255]),fallback=[white,white,neutral,white,white];
  const env=shTexture(g,irr),pfield=irr.positions,town=await createTownField(g,base,irr);
- const batches=[],byMesh=new Map(),bounds=[[Infinity,Infinity,Infinity],[-Infinity,-Infinity,-Infinity]];let triangles=0;
+ const batches=[],byMesh=new Map(),polygons=[],bounds=[[Infinity,Infinity,Infinity],[-Infinity,-Infinity,-Infinity]];let triangles=0;
  function batch(geom,sign){if(!byMesh.has(geom))byMesh.set(geom,new Map());const m=byMesh.get(geom);if(m.has(sign))return m.get(sign);
   let v={geom,sign,rows:[],vao:g.createVertexArray(),ib:g.createBuffer()};m.set(sign,v);batches.push(v);return v;}
  for(const ob of doc.instances){let model=table.get(ob.model);if(!model)throw Error('Missing model id: '+ob.model);
   let y=ob.yaw||0,sc=ob.scale??1,world=ob.matrix||trs(ob.position||[0,0,0],ob.quaternion||[0,Math.sin(y/2),0,Math.cos(y/2)],Array.isArray(sc)?sc:[sc,sc,sc]);
   for(let node of model.nodes){let m=mul(world,node.matrix),{n,sign}=nmatrix(m),box=corners(node.geom.box,m),center=box[0].map((a,i)=>(a+box[1][i])/2);
    let near=pfield.map((q,i)=>[i,(q[0]-center[0])**2+(q[2]-center[2])**2+(.7*(q[1]-center[1]))**2]).sort((a,b)=>a[1]-b[1]);let b=near[1]||near[0],k=1/(1+Math.exp(Math.min(32,.16*(b[1]-near[0][1]))));
-   let row={data:new Float32Array([...m,...n,near[0][0],b[0],k,sign]),box,center};batch(node.geom,sign).rows.push(row);triangles+=node.geom.tri;
+   let row={data:new Float32Array([...m,...n,near[0][0],b[0],k,sign]),box,center,
+   packets:node.geom.prepared.packets.map(q=>({...q,box:preparedBounds(q.box,m)}))};
+   row.dynamic=node.geom.mat.label==='Kitahashi | physical rotary grip';
+   if(!row.dynamic)polygons.push(...worldPolygons(node.geom.prepared.polygons,m,node.geom.mat.double,sign));batch(node.geom,sign).rows.push(row);triangles+=node.geom.tri;
    for(let j=0;j<3;j++){bounds[0][j]=Math.min(bounds[0][j],box[0][j]);bounds[1][j]=Math.max(bounds[1][j],box[1][j]);}
   }}
  for(let b of batches){
@@ -146,8 +152,13 @@ export async function createImportsRenderer(g,{program,probeGLSL,skyGLSL,roughGL
   for(let i=6;i<=13;i++){let size=i<10||i===13?4:3,off=i<10?(i-6)*4:i<13?16+(i-10)*3:25;g.enableVertexAttribArray(i);g.vertexAttribPointer(i,size,g.FLOAT,false,116,off*4);g.vertexAttribDivisor(i,1);}
   b.last=[];b.restoreDefault=()=>{if(!geom.attrs[2])g.vertexAttrib2f(2,0,0);if(!geom.attrs[3])g.vertexAttrib2f(3,0,0);if(!geom.attrs[4])g.vertexAttrib4f(4,1,1,1,1);if(!geom.attrs[5])g.vertexAttrib4f(5,0,0,0,1);};
  }g.bindVertexArray(null);
- const shadowSize=g.getParameter(g.MAX_TEXTURE_SIZE)>=2560?2048:1536,iLM=shadowProjection(bounds,SUN),is=g.createTexture(),sf=g.createFramebuffer();
- g.bindTexture(g.TEXTURE_2D,is);g.texStorage2D(g.TEXTURE_2D,1,g.DEPTH_COMPONENT24,shadowSize,shadowSize*5/4);
+ const visibility=createVisibility(polygons,blockerField?.rectangles??[]);
+ const multi=g.getExtension('WEBGL_multi_draw');
+ let counts=new Int32Array(32),offsets=new Int32Array(32),instances=new Int32Array(32).fill(1),visStats={};
+ const atlas=shadowAtlasLayout(g.getParameter(g.MAX_TEXTURE_SIZE)),shadowSize=atlas.near[2],iLM=shadowProjection(bounds,SUN,PLAYABLE_SHADOW_RECEIVERS),iFarLM=shadowProjection(bounds,SUN),is=g.createTexture(),sf=g.createFramebuffer();
+ let nearPlanes=planes(iLM),farPlanes=planes(iFarLM),shadowNearTriangles=0,shadowFarTriangles=0,shadowNearDraws=0,shadowFarDraws=0;
+ const uvRect=r=>[r[0]/atlas.width,r[1]/atlas.height,r[2]/atlas.width,r[3]/atlas.height],nearRect=uvRect(atlas.near),farRect=uvRect(atlas.far),thinRects=atlas.thin.flatMap(uvRect);
+ g.bindTexture(g.TEXTURE_2D,is);g.texStorage2D(g.TEXTURE_2D,1,g.DEPTH_COMPONENT24,atlas.width,atlas.height);
  for(let [p,v] of [[g.TEXTURE_COMPARE_MODE,g.COMPARE_REF_TO_TEXTURE],[g.TEXTURE_COMPARE_FUNC,g.LEQUAL],[g.TEXTURE_MIN_FILTER,g.LINEAR],[g.TEXTURE_MAG_FILTER,g.LINEAR],[g.TEXTURE_WRAP_S,g.CLAMP_TO_EDGE],[g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE]])g.texParameteri(g.TEXTURE_2D,p,v);
  g.bindFramebuffer(g.FRAMEBUFFER,sf);g.framebufferTexture2D(g.FRAMEBUFFER,g.DEPTH_ATTACHMENT,g.TEXTURE_2D,is,0);g.drawBuffers([g.NONE]);g.readBuffer(g.NONE);if(g.checkFramebufferStatus(g.FRAMEBUFFER)!==g.FRAMEBUFFER_COMPLETE)throw Error('Import shadow framebuffer incomplete');
  function bind(i,type,t){g.activeTexture(g.TEXTURE0+i);g.bindTexture(type,t);}
@@ -162,32 +173,78 @@ export async function createImportsRenderer(g,{program,probeGLSL,skyGLSL,roughGL
   g.uniform1i(U('alphaBlend'),m.mode==='BLEND'?1:0);g.uniform1i(U('isFoliage'),m.mode==='MASK'&&m.double&&m.metal<.25?1:0);
  }
  let lastTris=0,lastDraws=0,shadowDraws=0;
- function issue(b,rows,mirror){if(!rows.length)return 0;g.bindVertexArray(b.vao);b.restoreDefault();
+ function issue(b,rows,mirror,sub=null){if(!rows.length)return 0;g.bindVertexArray(b.vao);b.restoreDefault();
   if(rows.length!==b.last.length||rows.some((x,i)=>x!==b.last[i])){for(let j=0;j<rows.length;j++)b.staging.set(rows[j].data,j*29);
    g.bindBuffer(g.ARRAY_BUFFER,b.ib);g.bufferSubData(g.ARRAY_BUFFER,0,b.staging,0,rows.length*29);b.last=rows.slice();}
   g.frontFace((b.sign<0)!==mirror?g.CW:g.CCW);if(b.geom.mat.double)g.disable(g.CULL_FACE);else{g.enable(g.CULL_FACE);g.cullFace(g.BACK);}
-  let h=b.geom;if(h.ind)g.drawElementsInstanced(h.mode,h.count,h.ind.type,h.ind.off,rows.length);else g.drawArraysInstanced(h.mode,0,h.count,rows.length);return rows.length*h.tri;
+  let h=b.geom;
+  if(sub&&rows.length===1&&sub.count<h.count){
+   let stride=h.ind?(h.ind.type===g.UNSIGNED_BYTE?1:h.ind.type===g.UNSIGNED_SHORT?2:4):1;
+   if(multi&&sub.ranges.length>1){
+    for(let j=0;j<sub.ranges.length;j++){const p=sub.ranges[j];counts[j]=p.count;offsets[j]=h.ind?h.ind.off+p.first*stride:p.first;}
+    if(h.ind)multi.multiDrawElementsInstancedWEBGL(h.mode,counts,0,h.ind.type,offsets,0,instances,0,sub.ranges.length);
+    else multi.multiDrawArraysInstancedWEBGL(h.mode,offsets,0,counts,0,instances,0,sub.ranges.length);
+   }else{for(const p of sub.ranges){if(h.ind)g.drawElementsInstanced(h.mode,p.count,h.ind.type,h.ind.off+p.first*stride,1);else g.drawArraysInstanced(h.mode,p.first,p.count,1);}}
+   return sub.count/3;
+  }
+  if(h.ind)g.drawElementsInstanced(h.mode,h.count,h.ind.type,h.ind.off,rows.length);else g.drawArraysInstanced(h.mode,0,h.count,rows.length);return rows.length*h.tri;
  }
- g.viewport(0,0,shadowSize,shadowSize);g.clear(g.DEPTH_BUFFER_BIT);g.enable(g.DEPTH_TEST);g.depthMask(true);g.disable(g.BLEND);g.enable(g.POLYGON_OFFSET_FILL);g.polygonOffset(1.4,2.);g.useProgram(depthProgram);g.uniform1f(zU('thinLevel'),-1.);g.uniformMatrix4fv(zU('vM'),false,iLM);
- for(let b of batches){if(b.geom.mat.mode==='BLEND')continue;material(b.geom.mat,zU,true,false);issue(b,b.rows,false);shadowDraws++;}
- const thin=batches.filter(b=>b.geom.mat.mode==='BLEND'&&b.geom.mat.base[3]>.01);
- for(let i=0;i<4&&thin.length;i++){g.viewport(i*shadowSize/4,shadowSize,shadowSize/4,shadowSize/4);g.uniform1f(zU('thinLevel'),(i+.5)*.25);
- for(const b of thin){material(b.geom.mat,zU,true,false);issue(b,b.rows,false);shadowDraws++;}}
+ g.viewport(0,0,atlas.width,atlas.height);g.disable(g.SCISSOR_TEST);g.depthMask(true);g.clear(g.DEPTH_BUFFER_BIT);g.enable(g.DEPTH_TEST);g.disable(g.BLEND);g.enable(g.POLYGON_OFFSET_FILL);g.polygonOffset(1.4,2.);g.useProgram(depthProgram);g.uniform1f(zU('thinLevel'),-1.);
+ // Caster row clipped against the receiver's *sun* volume, not camera distance.
+ // Any triangle which could cast onto a near receiver has overlapping projected
+ // XY and is retained even when its actual building is far from the route.
+ const cast=(tile,lm,plane,rows,threshold,near)=>{
+  g.viewport(...tile);g.uniformMatrix4fv(zU('vM'),false,lm);g.uniform1f(zU('thinLevel'),threshold);
+  for(const b of rows){let r=b.rows.filter(x=>visible(x.box,plane,null));if(!r.length)continue;material(b.geom.mat,zU,true,false);let n=issue(b,r,false);shadowDraws++;if(near){shadowNearTriangles+=n;shadowNearDraws++;}else{shadowFarTriangles+=n;shadowFarDraws++;}}
+ };
+ const solid=batches.filter(b=>b.geom.mat.mode!=='BLEND'),thin=batches.filter(b=>b.geom.mat.mode==='BLEND'&&b.geom.mat.base[3]>.01);
+ cast(atlas.near,iLM,nearPlanes,solid,-1,true);cast(atlas.far,iFarLM,farPlanes,solid,-1,false);
+ for(let i=0;i<4&&thin.length;i++)cast(atlas.thin[i],iLM,nearPlanes,thin,(i+.5)*.25,true);
  g.disable(g.POLYGON_OFFSET_FILL);g.frontFace(g.CCW);g.disable(g.CULL_FACE);g.bindVertexArray(null);g.bindFramebuffer(g.FRAMEBUFFER,null);
  const shadowUniform=new Map();
- function bindShadow(p){let l=shadowUniform.get(p);if(!l){l=['iShadow','iLM','iTexel','iHasThin'].map(n=>g.getUniformLocation(p,n));shadowUniform.set(p,l);}bind(5,g.TEXTURE_2D,is);g.uniform1i(l[0],5);g.uniformMatrix4fv(l[1],false,iLM);g.uniform1f(l[2],1/shadowSize);g.uniform1i(l[3],thin.length>0?1:0);}
+ function bindShadow(p){let l=shadowUniform.get(p);if(!l){l=['iShadow','iLM','iFarLM','iNearRect','iFarRect','iThinRects[0]','iTexel','iHasThin'].map(n=>g.getUniformLocation(p,n));shadowUniform.set(p,l);}
+  bind(5,g.TEXTURE_2D,is);g.uniform1i(l[0],5);g.uniformMatrix4fv(l[1],false,iLM);g.uniformMatrix4fv(l[2],false,iFarLM);
+  g.uniform4fv(l[3],nearRect);g.uniform4fv(l[4],farRect);g.uniform4fv(l[5],thinRects);g.uniform2f(l[6],1/atlas.near[2],1/atlas.far[2]);g.uniform1i(l[7],thin.length>0?1:0);}
+
  const hasBlend=batches.some(b=>b.geom.mat.mode==='BLEND');
- function draw(vM,eye,clip,blend,mirror){if(blend&&!hasBlend)return;
-  let f=planes(vM),ordered=[];for(let b of batches){if((b.geom.mat.mode==='BLEND')!==blend)continue;let rows=b.rows.filter(r=>visible(r.box,f,clip));if(rows.length)ordered.push([b,rows]);}
-  if(!mirror&&!blend){lastTris=0;lastDraws=0;}if(!ordered.length)return;
-  g.useProgram(meshProgram);g.enable(g.DEPTH_TEST);g.depthMask(!blend);if(blend){g.enable(g.BLEND);g.blendFunc(g.SRC_ALPHA,g.ONE_MINUS_SRC_ALPHA);}else g.disable(g.BLEND);
-  optics.bind(meshProgram);dielectric.bind(meshProgram);moving.bindShadow(meshProgram);town.bind(mainU);bindShadow(meshProgram);bind(2,g.TEXTURE_2D,sm);g.uniform1i(mainU('oldShadow'),2);g.uniformMatrix4fv(mainU('oldLM'),false,lm);
-  bind(15,g.TEXTURE_2D_ARRAY,env);g.uniform1i(mainU('diffuseSH'),15);g.uniform3fv(mainU('sunDir'),SUN);g.uniform3fv(mainU('sunRGB'),WHITE);g.uniform3fv(mainU('eye'),eye);g.uniform4fv(mainU('clip'),clip);g.uniformMatrix4fv(mainU('vM'),false,vM);
-  // Transparent primitives, including instances of reused windows, are sorted as primitives.
-  if(blend){const list=[];for(let [b,rows]of ordered)for(let r of rows)list.push([b,[r],(r.center[0]-eye[0])**2+(r.center[1]-eye[1])**2+(r.center[2]-eye[2])**2]);ordered=list.sort((a,b)=>b[2]-a[2]);}
-  for(let [b,rows]of ordered){material(b.geom.mat,mainU,false,!!b.geom.attrs[5]);let n=issue(b,rows,mirror);if(!mirror){lastTris+=n;lastDraws++;}}
-  g.frontFace(g.CCW);g.disable(g.CULL_FACE);g.disable(g.BLEND);g.depthMask(true);g.bindVertexArray(null);
+ function draw(vM,eye,clip,blend,mirror,cullM=vM){if(blend&&!hasBlend)return;
+  let f=planes(cullM),ordered=[],frustum=0,rejected=0,packetRejected=0;
+  if(!disableVis&&!blend)visibility.prepare(cullM,eye,clip,mirror);
+  for(let b of batches){
+   if((b.geom.mat.mode==='BLEND')!==blend)continue;
+   let rows=b.rows.filter(r=>visible(r.box,f,clip));if(!rows.length)continue;
+   frustum+=rows.length*b.geom.tri;
+   if(!disableVis&&!blend){
+    const n=rows.length;rows=rows.filter(r=>r.dynamic||!visibility.hidden(r.box));rejected+=(n-rows.length)*b.geom.tri;
+   }
+   if(!rows.length)continue;
+   let sub=null;
+   if(!disableVis&&!blend&&b.rows.length===1&&rows[0].packets.length&&!rows[0].dynamic){
+    sub=spans(rows[0].packets,f,clip,visibility);
+    if(!sub.count){packetRejected+=b.geom.tri;continue;}
+    if(!multi&&sub.ranges.length>3&&sub.count>b.geom.count*.55)sub=null;
+    if(sub)packetRejected+=b.geom.tri-sub.count/3;
+   }
+   ordered.push([b,rows,sub]);
+  }
+  if(!mirror&&!blend){lastTris=0;lastDraws=0;visStats={...visibility.stats(),frustum,rejected,packetRejected,packCalls:0};}
+  if(!ordered.length)return;
+  g.enable(g.DEPTH_TEST);g.depthMask(!blend);if(blend){g.enable(g.BLEND);g.blendFunc(g.SRC_ALPHA,g.ONE_MINUS_SRC_ALPHA);}else g.disable(g.BLEND);
+  function use(pr,U){
+   g.useProgram(pr);optics.bind(pr);dielectric.bind(pr);moving.bindShadow(pr);town.bind(U);bindShadow(pr);bind(11,g.TEXTURE_2D_ARRAY,measuredSun);g.uniform1i(U('mixedSunAtlas'),11);bind(2,g.TEXTURE_2D,sm);g.uniform1i(U('oldShadow'),2);g.uniformMatrix4fv(U('oldLM'),false,lm);
+   bind(15,g.TEXTURE_2D_ARRAY,env);g.uniform1i(U('diffuseSH'),15);g.uniform3fv(U('sunDir'),SUN);g.uniform3fv(U('sunRGB'),WHITE);g.uniform3fv(U('eye'),eye);g.uniform4fv(U('clip'),clip);g.uniformMatrix4fv(U('vM'),false,vM);
+  }
+  if(blend){const list=[];for(let [b,rows]of ordered)for(let r of rows)list.push([b,[r],null,(r.center[0]-eye[0])**2+(r.center[1]-eye[1])**2+(r.center[2]-eye[2])**2]);ordered=list.sort((a,b)=>b[3]-a[3]);}
+  let current=null,U=mainU,initialized=new Set(),lastMaterial=null,lastTangent=false;
+  // Original primitive and instance order stays precisely as authored.
+  for(let [b,rows,sub]of ordered){
+   let pr=opaqueProgram!==meshProgram&&!mirror&&!blend&&b.geom.mat.mode==='OPAQUE'?opaqueProgram:meshProgram;
+   if(pr!==current){current=pr;U=pr===opaqueProgram?opaqueU:mainU;lastMaterial=null;if(initialized.has(pr))g.useProgram(pr);else{initialized.add(pr);use(pr,U);}}
+   let tangent=!!b.geom.attrs[5];if(b.geom.mat!==lastMaterial||tangent!==lastTangent){material(b.geom.mat,U,false,tangent);lastMaterial=b.geom.mat;lastTangent=tangent;}let n=issue(b,rows,mirror,sub);
+   if(!mirror){lastTris+=n;lastDraws++;if(!blend&&sub)visStats.packCalls+=multi?1:sub.ranges.length;}
+  }
+ g.frontFace(g.CCW);g.disable(g.CULL_FACE);g.disable(g.BLEND);g.depthMask(true);g.bindVertexArray(null);
  }
- return {crank:a=>{crankAngle=a},draw,bindShadow,stats:()=>({models:table.size,instances:doc.instances.length,peakLoads,loadMs:Math.round(loadMs),modelDecodedBytes:[...table.values()].reduce((a,m)=>a+m.rawBytes,0),textureStorage:gpu.stats(),primitives:batches.length,totalTriangles:triangles,visibleTriangles:lastTris,drawCalls:lastDraws,shadowDraws,shadowSize,irradianceProbes:pfield.length,rangeAwareGGX:town.active,transmittingPrimitives:thin.length,reflectionCaptures:town.sites,
+ return {crank:a=>{crankAngle=a},draw,bindShadow,occluded:box=>!disableVis&&!flags.has('noNativeOcclusion')&&visibility.hidden(box),stats:()=>({models:table.size,instances:doc.instances.length,peakLoads,loadMs:Math.round(loadMs),modelDecodedBytes:[...table.values()].reduce((a,m)=>a+m.rawBytes,0),textureStorage:gpu.stats(),primitives:batches.length,totalTriangles:triangles,visibleTriangles:lastTris,drawCalls:lastDraws,visibility:{...visStats,enabled:!disableVis,opaqueFast:opaqueProgram!==meshProgram,shaderSpecialized:fragment===activeFragment&&active},shadowDraws,shadowSize,shadowFarSize:atlas.far[2],shadowAtlas:[atlas.width,atlas.height],shadowNearTriangles,shadowFarTriangles,shadowNearDraws,shadowFarDraws,irradianceProbes:pfield.length,rangeAwareGGX:town.active,transmittingPrimitives:thin.length,reflectionCaptures:town.sites,
   textures:[...table.values()].reduce((a,m)=>a+m.textures,0),bounds})};
 }

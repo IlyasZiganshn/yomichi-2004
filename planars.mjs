@@ -1,3 +1,4 @@
+import {mirrorWindow} from './mirror-window.mjs';
 // Screen-prioritised world-geometry mirror captures. Existing irradiance, calibrated sky and
 // actual ray-probe fallback; no recursive glass. The two dominant planes get a true reflected camera.
 export const planarGLSL=`
@@ -19,8 +20,9 @@ function reflect(v,n){let k=2*dot(n,v);return v.map((x,i)=>x-n[i]*k)}
 function coord(m,p){return [0,1,2,3].map(i=>m[i]*p[0]+m[i+4]*p[1]+m[i+8]*p[2]+m[i+12])}
 function mirror(n,d){let s=new Float32Array(16);for(let j=0;j<3;j++)for(let i=0;i<3;i++)s[4*j+i]=(i===j?1:0)-2*n[i]*n[j];for(let i=0;i<3;i++)s[12+i]=2*d*n[i];s[15]=1;return s}
 export function makePlanars(g,geo,mul,U){
- let fac=new Map(),v=new DataView(geo);for(let off=0;off<geo.byteLength;off+=84){
-  if(v.getInt8(off+15)!==1)continue;let n=[0,1,2].map(j=>v.getInt8(off+12+j)/127);let major=n.map(Math.abs).indexOf(Math.max(...n.map(Math.abs)));if(Math.abs(n[major])<.98)continue;
+ let fac=new Map(),glass=[],pixels=0,fullPixels=0,renderedPlanes=0,reusedPlanes=0,v=new DataView(geo);for(let off=0;off<geo.byteLength;off+=84){
+  if(v.getInt8(off+15)!==1)continue;let n=[0,1,2].map(j=>v.getInt8(off+12+j)/127);let major=n.map(Math.abs).indexOf(Math.max(...n.map(Math.abs)));{let pts=[0,28,56].map(o=>[0,4,8].map(a=>v.getFloat32(off+o+a,true)));glass.push({major,points:pts,min:[0,1,2].map(j=>Math.min(...pts.map(p=>p[j]))),max:[0,1,2].map(j=>Math.max(...pts.map(p=>p[j])))});}
+  if(Math.abs(n[major])<.98)continue;
   n=[0,0,0];n[major]=1;let pts=[0,28,56].map(o=>[0,4,8].map(a=>v.getFloat32(off+o+a,true)));let d=dot(n,pts[0]);let id=major+':'+Math.round(d*24);
   if(!fac.has(id))fac.set(id,{id,n,d,points:[]});fac.get(id).points.push(...pts);}
  let slots=[],selected=[],size=[0,0],frame=0;const target=g.createFramebuffer(),dep=g.createRenderbuffer();
@@ -39,14 +41,17 @@ export function makePlanars(g,geo,mul,U){
    selected.sort((a,b)=>b.s-a.s);selected=selected.slice(0,2);frame++;
    for(let i=0;i<selected.length;i++){const {pl}=selected[i],slot=slots[i],n=pl.n,d=pl.d;
     let changed=dirty||slot.id!==pl.id||!slot.eye||Math.hypot(...P.map((x,j)=>x-slot.eye[j]))>.045||dot(f,slot.f)<.9996;
-    if(!changed)continue;slot.id=pl.id;slot.eye=P.slice();slot.f=f.slice();
+    if(!changed){reusedPlanes++;continue;}slot.id=pl.id;slot.eye=P.slice();slot.f=f.slice();
     let sign=dot(P,n)>d?1:-1;slot.p=[...n,-d];slot.m=mul(mvp,mirror(n,d));let mEye=P.map((x,j)=>x-2*n[j]*(dot(P,n)-d));
     bind(8,null);bind(9,null);g.bindFramebuffer(g.FRAMEBUFFER,target);g.framebufferTexture2D(g.FRAMEBUFFER,g.COLOR_ATTACHMENT0,g.TEXTURE_2D,slot.t,0);g.framebufferRenderbuffer(g.FRAMEBUFFER,g.DEPTH_ATTACHMENT,g.RENDERBUFFER,dep);
     if(g.checkFramebufferStatus(g.FRAMEBUFFER)!==g.FRAMEBUFFER_COMPLETE)throw Error('Неполный буфер отражений');
-    g.viewport(0,0,ww,hh);g.clear(g.DEPTH_BUFFER_BIT);
-    draw({mvp:slot.m,P:mEye,f:reflect(f,n),rt:reflect(rt,n),up:reflect(up,n),clip:[...n.map(x=>x*sign),-d*sign-.012],w:ww,h:hh});
+    const flags=new URL(location.href).searchParams,rect=flags.has('exactBaseline')||flags.has('noMirrorWindow')?{x:0,y:0,w:ww,h:hh,mvp:slot.m}:mirrorWindow(slot.m,pl,glass,ww,hh);
+    g.viewport(0,0,ww,hh);g.enable(g.SCISSOR_TEST);g.scissor(rect.x,rect.y,rect.w,rect.h);
+    pixels+=rect.w*rect.h;fullPixels+=ww*hh;renderedPlanes++;
+    try{draw({mvp:slot.m,cullM:rect.mvp,P:mEye,f:reflect(f,n),rt:reflect(rt,n),up:reflect(up,n),clip:[...n.map(x=>x*sign),-d*sign-.012],w:ww,h:hh});}
+    finally{g.disable(g.SCISSOR_TEST);}
    }},
-  bind(p){g.uniform1i(U(p,'yPlaneCount'),selected.length);let m=new Float32Array(32),pl=new Float32Array(8);
+  stats:()=>({pixels,fullPixels,renderedPlanes,reusedPlanes,selected:selected.length}),bind(p){g.uniform1i(U(p,'yPlaneCount'),selected.length);let m=new Float32Array(32),pl=new Float32Array(8);
     for(let i=0;i<2;i++){m.set(slots[i].m,i*16);pl.set(slots[i].p,i*4);bind(8+i,slots[i].t);}
     g.uniformMatrix4fv(U(p,'yMirrorM[0]'),false,m);g.uniform4fv(U(p,'yPlanes[0]'),pl);g.uniform1i(U(p,'yMirrorA'),8);g.uniform1i(U(p,'yMirrorB'),9);},
   disable(p){bind(8,dummy);bind(9,dummy);g.uniform1i(U(p,'yPlaneCount'),0);g.uniform1i(U(p,'yMirrorA'),8);g.uniform1i(U(p,'yMirrorB'),9);}};

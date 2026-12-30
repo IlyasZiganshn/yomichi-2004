@@ -1025,7 +1025,12 @@
           -1.9201456424866592e-08
         ]
       ],
-      "change": "Actual 1.26m wide opening through ground-floor front mesh and a cropped Japanese tatami room scan, not an overlay or background; metric, recalibrated wood colour, preserved authored geometry and UVs."
+      "change": "Actual 1.26m wide opening through ground-floor front mesh and a cropped Japanese tatami room scan, not an overlay or background; metric, recalibrated wood colour, preserved authored geometry and UVs.",
+      "later_revision": {
+        "provenance": "MERCHANT-provenance.json",
+        "release_sha256": "35905fceb9b350e84eab864b35f992fab7fc18592eab2c04049c47622ed21873",
+        "previous_record_is_source_lineage": true
+      }
     },
     {
       "name": "3D city model of Kyoto (2025), gate parcel adaptation",
@@ -1096,7 +1101,11 @@
           "tile_sha256": "03381c7cdebd6ac0fe4f5e9640ca0aa73ce57754542f1bfd0e842f3bcb33139b"
         }
       ],
-      "modifications": "Selected real construction dates to 2004, converted surveyed geometry from ECEF to level, oriented and fitted houses to fictional lots; re-atlased facade images. Replaced directional roof photographs and untextured party walls with metric CC0 scans. 2025 measurement is not evidence of an unchanged facade since 2004."
+      "modifications": "Selected real construction dates to 2004, converted surveyed geometry from ECEF to level, oriented and fitted houses to fictional lots; re-atlased facade images. Replaced directional roof photographs and untextured party walls with metric CC0 scans. 2025 measurement is not evidence of an unchanged facade since 2004.",
+      "later_revision": {
+        "provenance": "GATE-provenance.json",
+        "previous_record_is_source_lineage": true
+      }
     },
     {
       "name": "3D city model of Kyoto (2025), south parcel adaptation",
