@@ -8,7 +8,7 @@ const BASE=Object.freeze({
   safeNearZ:-27.82,safeFarZ:-32.00,safeMargin:.34, // includes train envelope
   gatePivots:[[-3.5,1.15,-27.82],[3.6,1.15,-32]],
   fences:[[-27.82,-15.95,-3.82],[-27.82,3.82,15.95],[-31.65,3.82,15.95],[-31.65,-15.95,-10.80],[-31.65,-4.10,-3.77]],
-  lampPositions:[[-3.5,2.21,-27.741],[3.6,2.21,-32.079]],
+  lampPositions:[[-4.01067,2.48,-27.18649],[4.11067,2.48,-32.62351]] /* source-equipment-lamps */,
   train:{carLength:17.30,gap:.48,speed:8.50,startDistance:138,endDistance:138,wheelRadius:.43,z:-29.95},
   firstWait:[32,52],between:[125,240],retry:[35,70],warn:5.4,lower:3.8,maxHold:24,preTrain:3.8,after:2.4,raise:3.6,pulse:.45,
 });

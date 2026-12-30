@@ -2,7 +2,7 @@
 // GPU textures keep the same width and height, and truly use ~1/8–1/4 the
 // memory of RGBA8. Embedded smaller maps are used only without the extension.
 export async function prepareGpuSurfaces(g,doc,base){
- const etc=g.getExtension('WEBGL_compressed_texture_etc'),an=g.getExtension('EXT_texture_filter_anisotropic'),
+ const diagnostic=new URL(location.href).searchParams,forceFallback=diagnostic.has('qa')&&diagnostic.has('forceFallback');const etc=forceFallback?null:g.getExtension('WEBGL_compressed_texture_etc'),an=g.getExtension('EXT_texture_filter_anisotropic'),
  anMax=an?Math.min(8,g.getParameter(an.MAX_TEXTURE_MAX_ANISOTROPY_EXT)):1,
  map=new Map(),fallback=new Map();
  const dbg=g.getExtension('WEBGL_debug_renderer_info');const renderer=dbg?g.getParameter(dbg.UNMASKED_RENDERER_WEBGL):'';

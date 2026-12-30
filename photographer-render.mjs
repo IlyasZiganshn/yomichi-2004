@@ -1,0 +1,31 @@
+import {clipPlanes,intersects} from './visibility.mjs';import {loadGLTF} from './imports-gltf.mjs';import {mul,ortho,look} from './math.js';import {PHOTO,photoPalette} from './photographer-life.mjs';
+// V4 ABI: do not bind a 2D material to unit3, which belongs to native
+// per-triangle irradiance across ALL draw views (including mirrors).
+const PHOTO_BOX=[[5.62,.10,4.30],[6.73,2.22,5.62]];
+const H='#version 300 es\nprecision highp float;precision highp int;\n';
+const vsrc=H+`
+layout(location=0)in vec3 p;layout(location=1)in vec3 n;layout(location=2)in vec2 uv;layout(location=3)in vec4 j;layout(location=4)in vec4 w;
+uniform vec4 jointRows[27];uniform mat4 vp;uniform vec3 origin;out vec3 wp,wn;out vec2 U;
+void main(){vec4 a=vec4(0.),b=a,c=a;for(int i=0;i<4;i++){int ix=int(j[i]+.25)*3;float f=w[i];a+=f*jointRows[ix];b+=f*jointRows[ix+1];c+=f*jointRows[ix+2];}vec4 Q=vec4(p,1.);vec3 P=vec3(dot(a,Q),dot(b,Q),dot(c,Q)),N=vec3(dot(a.xyz,n),dot(b.xyz,n),dot(c.xyz,n));wp=origin+vec3(-P.z,P.y,P.x);wn=normalize(vec3(-N.z,N.y,N.x));U=uv;gl_Position=vp*vec4(wp,1.);}`;
+const dsrc=H+'void main(){}';
+const fsrc=(dyn,imp)=>H+dyn+imp+`
+in vec3 wp,wn;in vec2 U;out vec4 O;uniform vec4 clip;uniform vec3 eye,sunRGB,sunDir,sh9[9];uniform mat4 nativeLM;uniform highp sampler2DShadow nativeSM;uniform sampler2D colorMap,normalMap,ormMap;
+vec3 irradiance(vec3 N){return max(vec3(.00001),.28209479*sh9[0]+.48860251*(N.y*sh9[1]+N.z*sh9[2]+N.x*sh9[3])+1.09254843*(N.x*N.y*sh9[4]+N.y*N.z*sh9[5]+N.x*N.z*sh9[7])+.31539157*(3.*N.z*N.z-1.)*sh9[6]+.54627422*(N.x*N.x-N.y*N.y)*sh9[8]);}
+void main(){if(dot(clip,vec4(wp,1.))<0.)discard;vec3 V=normalize(eye-wp),Ng=normalize(wn);if(dot(Ng,V)<0.)Ng=-Ng;vec3 N=Ng,dx=dFdx(wp),dy=dFdy(wp);vec2 s=dFdx(U),t=dFdy(U);float det=s.x*t.y-s.y*t.x;
+ if(abs(det)>1e-12){vec3 T=(dx*t.y-dy*s.y)/det,B=(dy*s.x-dx*t.x)/det;T-=Ng*dot(Ng,T);if(dot(T,T)>1e-12&&dot(B,B)>1e-12){T=normalize(T);B=normalize(cross(Ng,T))*sign(dot(cross(Ng,T),B));vec3 Z=texture(normalMap,U).rgb*2.-1.;N=normalize(mat3(T,B,Ng)*Z);}}
+ vec3 base=texture(colorMap,U).rgb,orm=texture(ormMap,U).rgb;vec3 P=(nativeLM*vec4(wp+Ng*.016,1.)).xyz*.5+.5;float vis=crossingVisibility(wp,Ng)*importedVisibility(wp,Ng);if(min(min(P.x,P.y),P.z)>.001&&max(max(P.x,P.y),P.z)<.999)vis*=texture(nativeSM,vec3(P.xy,P.z-.00030));
+ vec3 L=sunDir,H=normalize(L+V);float nv=max(.001,dot(N,V)),nl=max(0.,dot(N,L)),nh=max(0.,dot(N,H)),vh=max(0.,dot(V,H)),r=clamp(sqrt(orm.g*orm.g+min(.16,.18*(dot(dFdx(N),dFdx(N))+dot(dFdy(N),dFdy(N))))),.16,.99),m=orm.b,A=r*r*r*r,d=nh*nh*(A-1.)+1.,D=A/max(.00001,3.141593*d*d);vec3 F0=mix(vec3(.038),base,m),F=F0+(1.-F0)*pow(1.-vh,5.);float G=.5/max(.0001,nl*sqrt(nv*nv*(1.-A)+A)+nv*sqrt(nl*nl*(1.-A)+A));vec3 e=irradiance(N);O=vec4(max(vec3(0.),(1.-m)*base*(1.-F0)*e*orm.r+vis*sunRGB*nl*((1.-m)*base*(1.-F)+3.141593*D*G*F)+F0*irradiance(reflect(-V,N))*mix(.12,.28,1.-r)),1.);
+}`;
+export async function createPhotographer(g,{bytes,program,SUN,WHITE,lm,sm,moving,imports,dyn,imp}){
+ const [model,skin,irr]=await Promise.all([loadGLTF(g,new URL('./imports/residents/hoshino.glb.gz',location.href).href),bytes('imports/residents/hoshino.skin.bin.gz'),fetch('imports/irradiance.json').then(r=>r.json())]);const geo=model.nodes[0].geom,VA=g.createVertexArray();if(geo.tri!==18950||skin.byteLength!==13060*8)throw Error('Hoshino source vertex/skin mismatch');
+ g.bindVertexArray(VA);for(let i=0;i<3;i++){const a=geo.attrs[i];g.bindBuffer(g.ARRAY_BUFFER,a.buf);g.enableVertexAttribArray(i);g.vertexAttribPointer(i,a.size,a.type,a.norm,a.stride,a.off);}
+ const w=g.createBuffer();g.bindBuffer(g.ARRAY_BUFFER,w);g.bufferData(g.ARRAY_BUFFER,skin,g.STATIC_DRAW);for(let i=3;i<=4;i++){g.enableVertexAttribArray(i);g.vertexAttribPointer(i,4,g.UNSIGNED_BYTE,i===4,8,(i-3)*4);}g.bindBuffer(g.ELEMENT_ARRAY_BUFFER,geo.ind.buf);g.bindVertexArray(null);
+ const pr=program(g,vsrc,fsrc(dyn,imp)),dp=program(g,vsrc,dsrc),cache=new Map(),loc=(p,k)=>{let m=cache.get(p);if(!m){m=new Map();cache.set(p,m)}if(!m.has(k))m.set(k,g.getUniformLocation(p,k));return m.get(k)};
+ const target=[PHOTO.x,PHOTO.y+.85,PHOTO.z],orig=[PHOTO.x,PHOTO.y,PHOTO.z],sunM=mul(ortho(1.20,1.24,.1,8),look(target.map((p,i)=>p+4*SUN[i]),SUN.map(v=>-v)));
+ let inside=irr.positions.map((p,i)=>[p,i]).filter(([p])=>p[0]>=4.0&&p[0]<=9.2&&p[2]>3.30&&p[2]<11.30&&p[1]>.55&&p[1]<2.30).map(([p,i])=>[i,Math.hypot(p[0]-PHOTO.x,p[1]-1.40,p[2]-PHOTO.z)]).sort((a,b)=>a[1]-b[1]).slice(0,3);if(!inside.length)throw Error('Missing precomputed Hoshino interior light probes');if(inside[0][1]<.12)inside=inside.slice(0,1);const sh=new Float32Array(27);let total=0;for(const [i,d]of inside){let w=1/(.03+d*d);total+=w;for(let j=0;j<27;j++)sh[j]+=w*irr.sh9[i][j];}for(let j=0;j<27;j++)sh[j]/=total;
+ let pal=new Float32Array(108),last=-1,draws=0,shadows=0,state=null;const stamps=new Map();
+ function issue(p,m){g.useProgram(p);if(stamps.get(p)!==last){g.uniform4fv(loc(p,'jointRows[0]'),pal);stamps.set(p,last);}g.uniform3fv(loc(p,'origin'),orig);g.uniformMatrix4fv(loc(p,'vp'),false,m);g.enable(g.DEPTH_TEST);g.depthMask(true);g.disable(g.BLEND);g.disable(g.CULL_FACE);g.bindVertexArray(VA);g.drawElements(g.TRIANGLES,geo.count,geo.ind.type,geo.ind.off);g.bindVertexArray(null);}
+ function shadow(s){if(!s)return;state=s;if(s.time===last)return;last=s.time;photoPalette(s,pal);moving.photographerShadow(sunM,()=>issue(dp,sunM));shadows++;}
+ function draw(m,P,clip,cullM=m){if(!state||!intersects(PHOTO_BOX,clipPlanes(cullM),clip)||imports.occluded(PHOTO_BOX))return;g.useProgram(pr);moving.bindShadow(pr);imports.bindShadow(pr);g.activeTexture(g.TEXTURE2);g.bindTexture(g.TEXTURE_2D,sm);g.uniform1i(loc(pr,'nativeSM'),2);g.uniformMatrix4fv(loc(pr,'nativeLM'),false,lm);for(let [i,index,name]of [[0,0,'colorMap'],[1,1,'ormMap'],[4,2,'normalMap']]){g.activeTexture(g.TEXTURE0+i);g.bindTexture(g.TEXTURE_2D,geo.mat.maps[index].tex);g.uniform1i(loc(pr,name),i);}
+ g.uniform3fv(loc(pr,'sh9[0]'),sh);g.uniform3fv(loc(pr,'sunRGB'),WHITE);g.uniform3fv(loc(pr,'sunDir'),SUN);g.uniform3fv(loc(pr,'eye'),P);g.uniform4fv(loc(pr,'clip'),clip);issue(pr,m);draws++;}
+ return{shadow,draw,stats:()=>({draws,shadows,joints:9,triangles:18950,probeIds:inside.map(p=>p[0]),...state})};}

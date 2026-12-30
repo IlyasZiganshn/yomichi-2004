@@ -1,3 +1,4 @@
+import {cascadeShadowGLSL} from './cascade-shadow.mjs';
 import {railLightGLSL,loadRailLighting} from './rail-light.mjs';
 // Dynamic rolling stock and four physical gate arms. Same world/view clip,
 // sun spectrum and local probe environment as the main Aki HDR renderer.
@@ -33,14 +34,20 @@ float residentVisibility(vec3 P,vec3 N){
  if(min(min(p.x,p.y),p.z)<.006||max(max(p.x,p.y),p.z)>.994)return 1.;
  vec2 uv=vec2(.8+.2*p.x,.25*p.y),e=1./vec2(crossingSRes*1.25,crossingSRes);float z=p.z-.00038;
  return .25*(texture(crossingSM,vec3(uv+e*vec2(-.75,-.35),z))+texture(crossingSM,vec3(uv+e*vec2(.35,-.75),z))+texture(crossingSM,vec3(uv+e*vec2(.75,.35),z))+texture(crossingSM,vec3(uv+e*vec2(-.35,.75),z)));}
+uniform mat4 photographerLM;uniform int photographerShadowOn;
+float photographerVisibility(vec3 P,vec3 N){
+ if(photographerShadowOn==0||max(abs(P.x-6.17),abs(P.z-4.96))>3.40)return 1.;
+ vec3 p=(photographerLM*vec4(P+N*.003,1.)).xyz*.5+.5;if(min(min(p.x,p.y),p.z)<.006||max(max(p.x,p.y),p.z)>.994)return 1.;
+ vec2 uv=vec2(.8+.2*p.x,.25+.25*p.y),e=1./vec2(crossingSRes*1.25,crossingSRes);float z=p.z-.00048;
+ return .25*(texture(crossingSM,vec3(uv+e*vec2(-.67,-.32),z))+texture(crossingSM,vec3(uv+e*vec2(.32,-.67),z))+texture(crossingSM,vec3(uv+e*vec2(.67,.32),z))+texture(crossingSM,vec3(uv+e*vec2(-.32,.67),z)));}
 float crossingVisibility(vec3 P,vec3 N){
- float person=residentVisibility(P,N);if(crossingShadowOn==0)return person;
+ float person=residentVisibility(P,N)*photographerVisibility(P,N);if(crossingShadowOn==0)return person;
  vec4 d=crossingLM*vec4(P+N*.017,1.);vec3 p=d.xyz*.5+.5;
  if(p.x<=.002||p.y<=.002||p.x>=.998||p.y>=.998||p.z<=0.||p.z>=1.)return person;
  float s=0.;for(int x=-1;x<=1;x++)for(int y=-1;y<=1;y++)s+=texture(crossingSM,vec3((p.xy+vec2(x,y)/crossingSRes)*vec2(.8,1.),p.z-.0005));return person*s/9.;
 }
 `;
-function fragment(probe,sky,rough){return HEAD+probe+sky+rough+railLightGLSL+dynamicShadowGLSL+`
+function fragment(probe,sky,rough){return HEAD+probe+sky+rough+railLightGLSL+dynamicShadowGLSL+cascadeShadowGLSL+`
 in vec3 wP,wN;in vec4 col;in vec2 mr;in float railS;flat in int onRail;flat in int lightType;flat in float transparency;
 uniform vec3 sunDir,sunRGB,eye;uniform mat4 lm;uniform highp sampler2DShadow sm;uniform float sRes;uniform vec4 yClip;
 uniform int transparentOnly,headOn,tailOn,signalOn;uniform ivec2 dynamicProbes;out vec4 o;
@@ -54,9 +61,9 @@ vec3 movingReflection(vec3 P,vec3 R,float rough){
 const float PI=3.14159265;
 vec3 toLin(vec3 c){return mix(c/12.92,pow((c+.055)/1.055,vec3(2.4)),step(vec3(.04045),c));}
 float directVisibility(vec3 p,vec3 n){vec4 v=lm*vec4(p+n*.016,1.);vec3 c=v.xyz*.5+.5;
- float vol=onRail==1?railSunVisibility(railS,p):1.;
+ float vol=onRail==1?railSunVisibility(railS,p):importedVisibility(p,n);
  if(c.x<.002||c.y<.002||c.x>.998||c.y>.998||c.z<0.||c.z>1.)return vol*crossingVisibility(p,n);
- float sum=0.;float bias=.00016+.00032*(1.-clamp(dot(n,sunDir),0.,1.));for(int x=-1;x<=1;x++)for(int y=-1;y<=1;y++)sum+=texture(sm,vec3(c.xy+vec2(x,y)/sRes,c.z-bias));return min(sum/9.,vol)*crossingVisibility(p,n);}
+ float sum=0.;float bias=.00016+.00032*(1.-clamp(dot(n,sunDir),0.,1.));for(int x=-1;x<=1;x++)for(int y=-1;y<=1;y++)sum+=texture(sm,vec3(c.xy+vec2(x,y)/sRes,c.z-bias));return (onRail==1?min(sum/9.,vol):(sum/9.)*vol)*crossingVisibility(p,n);}
 void main(){if(dot(yClip,vec4(wP,1.))<0.)discard;bool glass=transparency<.5;if((glass&&transparentOnly==0)||(!glass&&transparentOnly==1))discard;
  vec3 N=normalize(wN),V=normalize(eye-wP);if(dot(N,V)<0.)N=-N;float nv=max(dot(N,V),.001),nl=max(dot(N,sunDir),0.);vec3 C=toLin(col.rgb),F0=mix(vec3(.038),C,mr.y);
  if(glass){float f=.04258+.95742*pow(1.-nv,5.),R=2.*f/(1.+f);vec3 reflectL=onRail==1?railRadiance(railS,reflect(-V,N),.10):movingReflection(wP,reflect(-V,N),.10);float T=(1.-R)*.986;vec3 tint=mix(vec3(1.),C,.06);o=vec4(reflectL*R/max(1.-T,.001)*tint,1.-T);return;}
@@ -74,7 +81,7 @@ void main(){if(dot(yClip,vec4(wP,1.))<0.)discard;bool glass=transparency<.5;if((
  else{indirectSpec=yRoughLight(wP,N,V,nv,max(r,.32),F0);if(r<.32)indirectSpec+=movingReflection(wP,reflect(-V,N),r)*F0*(1.-r/.32);}
  vec3 L=C*(incoming+direct)*(1.-F0)*(1.-mr.y)+direct*PI*D*G*F/max(.002,4.*nl*nv)+indirectSpec;
  if(lightType==1&&headOn==1)L+=vec3(2.1,1.76,1.16);if(lightType==2&&tailOn==1)L+=vec3(1.8,.045,.018);
- if(lightType==3&&signalOn==1)L+=vec3(4.4,.09,.028);
+ if(lightType==3&&signalOn==1)L+=vec3(4.4,.09,.028);if(lightType==4&&signalOn==1)L+=vec3(3.2,.81,.10);
  L=mix(L,ySky(normalize(wP-eye)),1.-exp(-length(wP-eye)*.00085));o=vec4(max(vec3(0.),L),1.);
 }`}
 const DEPTH=HEAD+`flat in float transparency;void main(){if(transparency<.5)discard;}`;
@@ -86,20 +93,6 @@ function meshBuilder(){const a=[];const material=(r,g,b,rough,metal,flag=0)=>[r,
  function disc(z,r0,r1,h,m,seg=24){let P=(i,r,z)=>[r*Math.cos(i*Math.PI*2/seg),r*Math.sin(i*Math.PI*2/seg),z];for(let i=0;i<seg;i++){let j=i+1;tri([0,0,z],P(i,r0,z),P(j,r0,z),m);quad(P(i,r0,z),P(i,r1,z-h),P(j,r1,z-h),P(j,r0,z),m)}}
  function buffer(){let b=new ArrayBuffer(a.length*24),d=new DataView(b);a.forEach(([p,n,mat],i)=>{let k=i*24;p.forEach((v,j)=>d.setFloat32(k+j*4,v,true));n.forEach((v,j)=>d.setInt8(k+12+j,v));mat.forEach((v,j)=>d.setUint8(k+16+j,v))});return b}
  return {box,disc,material,buffer}}
-function apparatus(){let b=meshBuilder(),m=b.material,y=m(205,161,49,.61,.08),dark=m(45,49,44,.73,.16),steel=m(126,135,130,.46,.58),old=m(144,140,117,.77,.21),red=m(117,39,28,.27,.10,3);
- const stripe=.286,L=3.45;for(let i=0;i<12;i++){let start=i*stripe,len=Math.min(stripe,L-start);b.box(start+len/2,0,0,len+.001,.082-.0025*i,.072-.001*i,i%2?dark:y)}
- b.box(.065,-.009,0,.13,.135,.12,steel);b.box(L-.015,0,0,.034,.052,.060,old);let arm=b.buffer();b=meshBuilder();
- // Dedicated actual motor and pivot supports; not floating pivot endpoints.
- b.box(0,-.53,0,.30,1.00,.32,dark);b.box(0,-.54,.174,.244,.70,.026,old);b.box(0,-.038,0,.32,.16,.29,y);b.box(0,-.013,0,.12,.13,.35,steel);b.box(0,-1.075,0,.47,.095,.46,old);
- b.box(0,-.53,.187,.27,.72,.016,old);b.box(.102,-.46,.204,.044,.14,.028,steel);
- for(let z of [-.18,.18])for(let h of [-.82,-.25])b.box(-.103,h,z,.025,.025,.026,steel);
- for(let i=0;i<5;i++)b.box(-.035,-.73+i*.047,.201,.16,.012,.023,dark);
- // Genuine horizontal pivot/shaft caps on both sides of the gearbox.
- for(let z of [-.183,.183])b.box(0,0,z,.135,.135,.035,steel);
- let cabinet=b.buffer();b=meshBuilder();b.disc(.007,.089,.091,.012,red);let lens=b.buffer();b=meshBuilder();b.disc(.003,.113,.137,.115,dark);let reverseHousing=b.buffer();
- // Low chainage rail fence across the flanks only, not in the crossing deck.
- return {arm,cabinet,lens,reverseHousing}
-}
 export async function createCrossingRenderer(g,{bytes,program,U,probeGLSL,skyGLSL,roughGLSL,optics,dielectric,SUN,WHITE,lm,sm,sRes}){
  const raw=await bytes('rolling/yomichi-local-car.bin.gz'),meta=await fetch('rolling/yomichi-local-car.json').then(r=>r.json()),probes=(await fetch('probe.json').then(r=>r.json())).positions.slice(0,32);if(raw.byteLength!==meta.vertexCount*24)throw Error('Rolling stock mesh size mismatch');
  const rail=await loadRailLighting(g,bytes,program,U);
@@ -109,7 +102,7 @@ export async function createCrossingRenderer(g,{bytes,program,U,probeGLSL,skyGLS
  // in the glass pass. The original vertex bytes are preserved exactly.
  let src=new Uint8Array(raw),opaque=[],trans=[];for(let k=0;k<src.length;k+=72){(src[k+19]<128?trans:opaque).push(src.subarray(k,k+72))}
  function join(rows){let b=new Uint8Array(rows.length*72);rows.forEach((v,i)=>b.set(v,i*72));return b.buffer}
- let car=mesh(join(opaque)),carGlass=mesh(join(trans)),a=apparatus(),objects=Object.fromEntries(Object.entries(a).map(([k,v])=>[k,mesh(v)]));const pr=program(g,VS,fragment(probeGLSL,skyGLSL,roughGLSL)),dp=program(g,VS,DEPTH);
+ let car=mesh(join(opaque)),carGlass=mesh(join(trans)),objects=Object.fromEntries(await Promise.all(Object.entries({arm:'moving-arm',lensLeft:'lens-left',lensRight:'lens-right',arrowLeft:'arrow-left',arrowRight:'arrow-right'}).map(async([k,v])=>[k,mesh(await bytes('rolling/rail-source-'+v+'.bin.gz'))]))) /* source-equipment-v1 */;const pr=program(g,VS,fragment(probeGLSL,skyGLSL,roughGLSL)),dp=program(g,VS,DEPTH);
  const N=Math.min(g.getParameter(g.MAX_TEXTURE_SIZE),1024),shadow=g.createTexture(),sf=g.createFramebuffer();g.bindTexture(g.TEXTURE_2D,shadow);g.texStorage2D(g.TEXTURE_2D,1,g.DEPTH_COMPONENT24,N+N/4,N);for(let [k,v]of [[g.TEXTURE_MIN_FILTER,g.LINEAR],[g.TEXTURE_MAG_FILTER,g.LINEAR],[g.TEXTURE_WRAP_S,g.CLAMP_TO_EDGE],[g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE],[g.TEXTURE_COMPARE_MODE,g.COMPARE_REF_TO_TEXTURE],[g.TEXTURE_COMPARE_FUNC,g.LEQUAL]])g.texParameteri(g.TEXTURE_2D,k,v);g.bindFramebuffer(g.FRAMEBUFFER,sf);g.framebufferTexture2D(g.FRAMEBUFFER,g.DEPTH_ATTACHMENT,g.TEXTURE_2D,shadow,0);g.drawBuffers([g.NONE]);g.readBuffer(g.NONE);if(g.checkFramebufferStatus(g.FRAMEBUFFER)!==g.FRAMEBUFFER_COMPLETE)throw Error('Crossing moving shadow framebuffer incomplete');g.bindFramebuffer(g.FRAMEBUFFER,null);
  const target=[0,2.4,-29.95],sunCamera=target.map((v,i)=>v+85*SUN[i]),dynLM=mul(ortho(27,18,10,140),look(sunCamera,SUN.map(v=>-v)));let fences=new Map();
  function fenceMesh(length){let id=length.toFixed(3);if(fences.has(id))return fences.get(id);let b=meshBuilder(),f=b.material(103,113,103,.70,.45);
@@ -124,14 +117,20 @@ export async function createCrossingRenderer(g,{bytes,program,U,probeGLSL,skyGLS
  function flag(p,k,v){let u=loc(p,k);if(u!==null)g.uniform1i(u,v)}
  function mat(p,k,m){let u=loc(p,k);if(u!==null)g.uniformMatrix4fv(u,false,m)}
  function vec(p,k,v){let u=loc(p,k);if(u!==null)g.uniform3fv(u,v)}
- function createInstances(s){
+ const sourceOptics=Object.freeze({"lens-left":[-0.36,2.48,0.133],"lens-right":[0.36,2.48,0.133],"arrow-left":[0.115,1.855,0.243],"arrow-right":[-0.115,2.025,0.243]});function createInstances(s){
   const instances=[];if(!s)return instances;
   const ratio=s.barriers||[0,0];let p=s.pivot||[[-3.5,1.15,-27.82],[3.6,1.15,-32]];
-  for(let i=0;i<2;i++)for(let j=0;j<2;j++){let O=[...p[i]];if(j)O[0]*=-1;let heading=O[0]<0?1:-1;instances.push({obj:objects.arm,O,heading,hinge:(1-ratio[i])*Math.PI*.5,mode:2,kind:'arm'});let C=[...O];instances.push({obj:objects.cabinet,O:C,heading,mode:0,kind:'cabinet'});}
+  for(let i=0;i<2;i++)for(let j=0;j<2;j++){let O=[...p[i]];if(j)O[0]*=-1;let heading=O[0]<0?1:-1;instances.push({obj:objects.arm,O,heading,hinge:(1-ratio[i])*Math.PI*.5,mode:2,kind:'arm'});/* Source motor and its footing are static GI/shadow casters; only real cranks rotate. */}
   for(let [z,x0,x1]of (s.fences||[])){if(x1>x0)instances.push({obj:fenceMesh(x1-x0),O:[(x0+x1)/2,0,z],heading:1,mode:0,kind:'fence'})}
   // Red lenses are real discs in the legacy pole fixture. Far mast has a
   // housing facing the opposite viewing direction (correct for northbound).
-  for(let i=0;i<2;i++){let P=s.lamps[i],h=i===0?1:-1;for(let j=0;j<2;j++){let O=[P[0]+(j===0?-.21:.21),P[1],P[2]+h*.0005];if(i===1)instances.push({obj:objects.reverseHousing,O,heading:h,mode:0,kind:'lamp-housing'});instances.push({obj:objects.lens,O,heading:h,mode:0,kind:'lens',signalOn:s.lights[j]?1:0});}}
+
+  for(let i=0;i<2;i++){const h=i===0?1:-1,c=.9286646356,t=.3709204694,base=i===0?[-4.06,0,-27.31]:[4.16,0,-32.50];
+   for(let j=0;j<2;j++){const k=j===0?'left':'right',sk=j===0?'Left':'Right';
+    for(let sig of ['lens','arrow']){const p=sourceOptics[sig+'-'+k],obj=objects[sig+sk],z=p[2]+(sig==='arrow'?.003:0),O=[base[0]+h*(p[0]*c+z*t),p[1],base[2]+h*(-p[0]*t+z*c)];
+     const sign=sig==='lens'?s.lights[j]:(s.pulse>=0&&((s.train.heading*h>0)===(j===1)));
+     instances.push({obj,O,axis:[h*c,-h*t],heading:h,mode:0,kind:sig==='lens'?'lens':'direction-indicator',signalOn:sign?1:0});}}
+  }
   let T=s.train;if(T?.visible){for(let k=0;k<2;k++){let c=T.cars[k],O=c.O;
     instances.push({obj:car,O,heading:c.heading,axis:c.axis,hinge:0,mode:1,roll:c.roll,carS:c.s,pathHeading:c.heading,joints:c.joints,
        headOn:k===0?1:0,tailOn:k===1?1:0,kind:'train'});
@@ -154,23 +153,23 @@ export async function createCrossingRenderer(g,{bytes,program,U,probeGLSL,skyGLS
     if(ds<best){second=best;b=a;best=ds;a=i;}else if(ds<second){second=ds;b=i;}
   }return [a,b]
  }
- function submit(p,instances,vM,pass){g.useProgram(p);mat(p,'mvp',vM);let number=0;for(let i of instances){if(pass==='glass'&&i.kind!=='train')continue;if(pass==='shadow'&&i.kind==='lens')continue;
+ function submit(p,instances,vM,pass){g.useProgram(p);mat(p,'mvp',vM);let number=0;for(let i of instances){if(pass==='glass'&&i.kind!=='train')continue;if(pass==='shadow'&&(i.kind==='lens'||i.kind==='direction-indicator'))continue;
   // Physical track and train shadow need only visible crossing-area geometry;
   // whole coaches not affecting this shadow map are clipped by the GPU.
   if(!intersectsClip(i,vM))continue;
   vec(p,'origin',i.O);set(p,'heading',i.heading);let axis=i.axis||[i.heading,0],au=loc(p,'axis');if(au!==null)g.uniform2fv(au,axis);
  if(i.mode===1){set(p,'carS',i.carS);set(p,'pathHeading',i.pathHeading);let j=loc(p,'jointPos[0]'),a=loc(p,'jointAxis[0]');if(j!==null)g.uniform3fv(j,i.joints.flatMap(v=>v.pos));if(a!==null)g.uniform2fv(a,i.joints.flatMap(v=>v.axis));}set(p,'hinge',i.hinge||0);set(p,'roll',i.roll||0);flag(p,'mode',i.mode);flag(p,'headOn',i.headOn||0);flag(p,'tailOn',i.tailOn||0);flag(p,'signalOn',i.signalOn||0);let u=loc(p,'dynamicProbes');if(u!==null)g.uniform2iv(u,pair(i.O));let obj=pass==='glass'&&i.kind==='train'?carGlass:i.obj;g.bindVertexArray(obj.v);g.drawArrays(g.TRIANGLES,0,obj.n);number+=obj.n/3
  }return number}
- let residentLM=null;function bindShadow(p){flag(p,'residentShadowOn',residentLM?1:0);if(residentLM)mat(p,'residentSunMatrix',residentLM);g.activeTexture(g.TEXTURE13);g.bindTexture(g.TEXTURE_2D,shadow);flag(p,'crossingSM',13);mat(p,'crossingLM',dynLM);set(p,'crossingSRes',N);flag(p,'crossingShadowOn',1)}
- return{residentShadow(matrix,submitPose){residentLM=matrix;g.bindFramebuffer(g.FRAMEBUFFER,sf);g.viewport(N,0,N/4,N/4);g.enable(g.SCISSOR_TEST);g.scissor(N,0,N/4,N/4);g.depthMask(true);g.clear(g.DEPTH_BUFFER_BIT);submitPose();g.disable(g.SCISSOR_TEST);},renderShadow(s){
+ let residentLM=null,photoLM=null;function bindShadow(p){flag(p,'photographerShadowOn',photoLM?1:0);if(photoLM)mat(p,'photographerLM',photoLM);flag(p,'residentShadowOn',residentLM?1:0);if(residentLM)mat(p,'residentSunMatrix',residentLM);g.activeTexture(g.TEXTURE13);g.bindTexture(g.TEXTURE_2D,shadow);flag(p,'crossingSM',13);mat(p,'crossingLM',dynLM);set(p,'crossingSRes',N);flag(p,'crossingShadowOn',1)}
+ return{photographerShadow(matrix,submitPose){photoLM=matrix;g.bindFramebuffer(g.FRAMEBUFFER,sf);g.viewport(N,N/4,N/4,N/4);g.enable(g.SCISSOR_TEST);g.scissor(N,N/4,N/4,N/4);g.depthMask(true);g.clear(g.DEPTH_BUFFER_BIT);submitPose();g.disable(g.SCISSOR_TEST);},residentShadow(matrix,submitPose){residentLM=matrix;g.bindFramebuffer(g.FRAMEBUFFER,sf);g.viewport(N,0,N/4,N/4);g.enable(g.SCISSOR_TEST);g.scissor(N,0,N/4,N/4);g.depthMask(true);g.clear(g.DEPTH_BUFFER_BIT);submitPose();g.disable(g.SCISSOR_TEST);},renderShadow(s){
    if(!s)return;const I=createInstances(s);const path=JSON.stringify([s.barriers,I.filter(i=>i.kind==='train'&&intersectsClip(i,dynLM)).map(i=>[i.O,i.axis,i.roll])]);
    if(lastShadow===path)return;lastShadow=path;
    g.bindFramebuffer(g.FRAMEBUFFER,sf);g.viewport(0,0,N,N);g.disable(g.BLEND);g.enable(g.DEPTH_TEST);g.depthMask(true);g.enable(g.SCISSOR_TEST);g.scissor(0,0,N,N);g.clear(g.DEPTH_BUFFER_BIT);g.disable(g.SCISSOR_TEST);st.shadow=submit(dp,I,dynLM,'shadow');st.frames++;
-  },bindShadow,draw(s,vM,P,clip){
+  },bindShadow,draw(s,vM,P,clip,bindImported){
    if(!s)return;
-   let I=createInstances(s);g.useProgram(pr);optics.bind(pr);dielectric.bind(pr);rail.bind(pr);bindShadow(pr);g.activeTexture(g.TEXTURE2);g.bindTexture(g.TEXTURE_2D,sm);flag(pr,'sm',2);mat(pr,'lm',lm);set(pr,'sRes',sRes);vec(pr,'sunDir',SUN);vec(pr,'sunRGB',WHITE);vec(pr,'eye',P);g.uniform4fv(U(pr,'yClip'),clip);
+   let I=createInstances(s);g.useProgram(pr);optics.bind(pr);dielectric.bind(pr);rail.bind(pr);bindShadow(pr);bindImported(pr);g.activeTexture(g.TEXTURE2);g.bindTexture(g.TEXTURE_2D,sm);flag(pr,'sm',2);mat(pr,'lm',lm);set(pr,'sRes',sRes);vec(pr,'sunDir',SUN);vec(pr,'sunRGB',WHITE);vec(pr,'eye',P);g.uniform4fv(U(pr,'yClip'),clip);
    g.enable(g.DEPTH_TEST);g.disable(g.BLEND);g.depthMask(true);flag(pr,'transparentOnly',0);st.opaque=submit(pr,I,vM,'opaque');
    if(s.train.visible){flag(pr,'transparentOnly',1);g.enable(g.BLEND);g.blendFunc(g.SRC_ALPHA,g.ONE_MINUS_SRC_ALPHA);g.depthMask(false);st.glass=submit(pr,I.filter(x=>x.kind==='train').reverse(),vM,'glass');g.depthMask(true);g.disable(g.BLEND)}else st.glass=0;
    st.last=I.filter(x=>x.kind==='train').map(x=>x.O);
-  },diagnostics:()=>({...st})};
+  },diagnostics:()=>({...st,sourceEquipment:{fixedMasts:2,fixedDriveBoxes:4,workingArms:4,warningLenses:4,directionArrows:4}})};
 }

@@ -22,10 +22,19 @@ void measurePavement(vec3 p,vec3 geom,vec3 measuredOverall,vec3 oldC,vec3 oldN,i
  float rough=mix(n4.b,n3.b,age.g);
  vec3 ng=normalize(geom);if(ng.y<0.)ng=-ng;vec3 tangent=normalize(vec3(1.,0.,0.)-ng*ng.x),bitangent=normalize(cross(ng,tangent));
  vec3 asphaltN=normalize(tangent*micro.x+bitangent*micro.y+ng*sqrt(max(.12,1.-dot(micro,micro))));
- // Newer sawn trench aggregate is finer and darker. The finite narrow seam
- // is sealed bitumen, never a painted kilometre-long parallel line.
- float seal=1.-smoothstep(.008,.018+fx,abs(distanceEdge));dry=mix(dry,oldC*.91,cut);dry=mix(dry,dry*.54,seal*.72);
- C=dry;N=normalize(mix(asphaltN,oldN,cut));scalar.b=mix(mix(rough,clamp(scalar.b,.56,.95),cut),.53,seal);
+ // Utility reinstatement is actual scanned aggregate, not a flat legacy
+ // color layer. Independent translated metre-scale samples preserve the local
+ // pair's measured colour, normal/roughness and weathering; the fresh trench
+ // has only a physically modest 12% lower diffuse response. Bitumen is narrow.
+ float seal=1.-smoothstep(.008,.018+fx,abs(distanceEdge));
+ vec2 u4p=u4+vec2(.439,.237),u3p=u3+vec2(.271,.613);
+ vec3 pc4=texture(dayRoadColor,vec3(u4p,0.)).rgb,pc3=texture(dayRoadColor,vec3(u3p,1.)).rgb;
+ vec3 pn4=texture(dayRoadSurface,vec3(u4p,0.)).rgb,pn3=texture(dayRoadSurface,vec3(u3p,1.)).rgb;
+ vec2 pa=pn4.rg*2.-1.,pb=pn3.rg*2.-1.;pb=vec2(.986*pb.x+.167*pb.y,-.167*pb.x+.986*pb.y);vec2 pm=mix(pa,pb,age.g)*.88;
+ vec3 patchN=normalize(tangent*pm.x+bitangent*pm.y+ng*sqrt(max(.12,1.-dot(pm,pm))));
+ vec3 patchDry=mix(pc4*.72,pc3*.95,age.g)*mix(.90,1.10,age.b)*.88;float patchRough=mix(pn4.b,pn3.b,age.g);
+ dry=mix(dry,patchDry,cut);dry=mix(dry,dry*.72,seal*.60);
+ C=dry;N=normalize(mix(asphaltN,patchN,cut));scalar.b=mix(mix(rough,patchRough,cut),.53,seal);
 }`;
 export async function createDayRoad(g){
  const root=new URL('./materials/road/',location.href);

@@ -1,6 +1,6 @@
 {
- "geometryDigest": "f1d42515c0ede3447e782c28036a98530f850555a234e4455a75cfd8bf747eb4",
- "canonicalGeometry": "d81a4c8dbb2c636a605c77e6055012ab9c072819d9d9c19d3168fc579ed7d6cc",
+ "geometryDigest": "9bd6f9a6779d82fd70e8db4cbe8633662688674b7b884a0a0c4021f3b86c9dd8",
+ "canonicalGeometry": "d6790c7c93ab813eab35fd451609b7d9fd41ad26e5eb58d8bc46903d1a5c9b4f",
  "noSkyDependence": "fixed direct-solar disk and physical opacity only; sky retained in input lock to ensure same source build",
  "width": 640,
  "height": 1536,
@@ -109,41 +109,41 @@
  ],
  "nativeStaticAndGltfStaticIncluded": true,
  "dynamicModelsIncluded": false,
- "rawHash": "e0d7705cc4e9cf17a598f6130b25d85f6257ccf91652b446fdac9c2e5df50c7d",
- "sha256": "57c33c25638ab2f41e157a7e006132e4fd97de71cdbd5548ffe36a985506b3e0",
- "bytes": 257324,
- "seconds": 80.67,
+ "rawHash": "d10d1804b0d5f3637ec78d683feacc1918490a771416ae36a447683fa393b79f",
+ "sha256": "eeea1ea08936cc7b5e2f9fe243c5dd1ef8d12150753f15671964c73ed13beb49",
+ "bytes": 265285,
+ "seconds": 87.25,
  "counters": {
-  "validReceivers": 1951900,
-  "partialTransmission": 115302,
-  "nonHorizontalRejected": 9467,
-  "outsideYRejected": 4713,
-  "solarRays": 62460800
+  "validReceivers": 1952025,
+  "partialTransmission": 115103,
+  "nonHorizontalRejected": 10230,
+  "outsideYRejected": 3825,
+  "solarRays": 62464800
  },
  "regionStats": [
   {
    "valid": 974985,
    "total": 983040,
-   "fullSun": 289979,
-   "umbra": 630413,
-   "partial": 54593,
+   "fullSun": 289407,
+   "umbra": 631261,
+   "partial": 54317,
    "heightRange": [
     -0.17874015748031494,
     0.8
    ],
-   "meanVisibility": 0.3231210937684612
+   "meanVisibility": 0.32244517386743105
   },
   {
-   "valid": 976915,
+   "valid": 977040,
    "total": 983040,
-   "fullSun": 426996,
-   "umbra": 489210,
-   "partial": 60709,
+   "fullSun": 423546,
+   "umbra": 492708,
+   "partial": 60786,
    "heightRange": [
     -0.14409448818897636,
     0.8
    ],
-   "meanVisibility": 0.4667087720016583
+   "meanVisibility": 0.46194881137585636
   }
  ],
  "productionABI": true

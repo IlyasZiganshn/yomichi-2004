@@ -1,0 +1,156 @@
+{
+  "source": {
+    "slug": "realistic-young-asian-man",
+    "creator": "Mint Modeler",
+    "page": "https://mint.gg/free-3d-models/realistic-young-asian-man",
+    "url": "https://cdn.mint.gg/owned-artifacts/2b6514faa3208b8467ac367890c1b15d9246a5399dcf2d9813ba639a95f6b8f9",
+    "license": "CC0 1.0",
+    "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "bytes": 1283436,
+    "sha256": "3d2d09d770ea3fdb17705287b9668737debec5d09be61cd610b9be42a19537e9",
+    "triangles": 18950,
+    "images": 3,
+    "skins": 0,
+    "note": "Existing authored AI-generated model downloaded unchanged from publisher; not a physical scan."
+  },
+  "sourceBounds": {
+    "height": 1.907728,
+    "targetHeight": 1.7
+  },
+  "vertexCount": 13060,
+  "sourceTriangles": 18950,
+  "adaptedTriangles": 18950,
+  "textures": [
+    {
+      "kind": "diffuse",
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "targetSize": [
+        1024,
+        1024
+      ],
+      "sourceSHA256": "92dc9748cb434bb2401640bfa442c48931524c845e4148ffaf41c3606fafbbc0",
+      "adaptedSHA256": "ae98e5549292e180ef37a276adcbc7dedd2c941b05d7a3bddb0f28513c7b920a",
+      "bytes": 121568
+    },
+    {
+      "kind": "orm",
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "targetSize": [
+        256,
+        256
+      ],
+      "sourceSHA256": "540c7dc9c3cc58c67b7e24685f56585cc8a591197aa64d26376f998c4067a625",
+      "adaptedSHA256": "c46bcb331b97f8214ba9a8a609614ee8225e5e68dc580148591340fd00653b01",
+      "bytes": 18273
+    },
+    {
+      "kind": "normal",
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "targetSize": [
+        512,
+        512
+      ],
+      "sourceSHA256": "5579fad0a27c0d72f93bf3fb6537ab414f53fe97ae05ba7556eeb780c50af3eb",
+      "adaptedSHA256": "9534479d34c3e71a64fba45cbffa8bb5fc95fd23f75fcc12cdf5e8616a2534a2",
+      "bytes": 25488
+    }
+  ],
+  "storage": {
+    "estimateUncompressedGpuMipsBytes": 7340032,
+    "surfaceColorSpace": [
+      "sRGB",
+      "linear",
+      "linear"
+    ]
+  },
+  "joints": [
+    "fixed sole and hips",
+    "lumbar",
+    "chest",
+    "neck",
+    "head",
+    "right forearm",
+    "right wrist",
+    "left forearm",
+    "left wrist"
+  ],
+  "parent": [
+    -1,
+    0,
+    1,
+    2,
+    3,
+    2,
+    5,
+    2,
+    7
+  ],
+  "pivots": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0.83,
+      -0.046
+    ],
+    [
+      0,
+      1.085,
+      -0.045
+    ],
+    [
+      0,
+      1.375,
+      -0.048
+    ],
+    [
+      0,
+      1.463,
+      -0.038
+    ],
+    [
+      -0.226,
+      1.075,
+      -0.021
+    ],
+    [
+      -0.226,
+      0.869,
+      0.009
+    ],
+    [
+      0.226,
+      1.075,
+      -0.021
+    ],
+    [
+      0.226,
+      0.869,
+      0.009
+    ]
+  ],
+  "sha256": {
+    "hoshino.glb.gz": "0483e9e4e5c670758c5cccd310d6f1f1199a0ae8fae5600a10bc410c8ee343b2",
+    "hoshino.skin.bin.gz": "02d3171d10ead3892fd3d277392524603c00d1553bbb385e8ddd45be95c2cbc6"
+  },
+  "transferBytes": 563962,
+  "position": [
+    6.17,
+    0.145,
+    4.96
+  ],
+  "yaw": -1.570796327,
+  "notes": "Same source indexing/UVs for all 18,950 original triangles; only metric fitting, texture mip budget, nine-joint skin masks, and local character/dialogue. No AI image billboard, no physical scan claim, no source animation."
+}

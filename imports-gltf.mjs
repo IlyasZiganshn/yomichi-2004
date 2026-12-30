@@ -1,3 +1,4 @@
+import {verifiedFallbackImage} from './verified-fallback.mjs';
 // Small offline-first glTF 2 static renderer loader. No remote dependencies.
 // Original scene/mesh hierarchy, normalized integer attributes, sparse
 // accessors, both texture coordinate sets, vertex colors and samplers survive.
@@ -65,7 +66,7 @@ export async function loadGLTF(g,modelURL,surfaces,precalc=null){
     for(let i of [a,b,c])for(let t=0;t<3;t++)n[i+t]+=k[t];}
    for(let i=0;i<n.length;i+=3){let v=Math.hypot(n[i],n[i+1],n[i+2])||1;n[i]/=v;n[i+1]/=v;n[i+2]/=v;}return n;}
  const imgPromises=new Map();
- function imageBlob(i){if(!imgPromises.has(i))imgPromises.set(i,(async()=>{const im=d.images[i];return im.uri?(await get(local(im.uri,modelURL))).blob():new Blob([viewBytes(im.bufferView)],{type:im.mimeType});})());return imgPromises.get(i);}
+ function imageBlob(i){if(!imgPromises.has(i))imgPromises.set(i,(async()=>{const im=d.images[i];return im.uri?(im.extras?.yomichiFallback?verifiedFallbackImage(local(im.uri,modelURL),im.extras.yomichiFallback):(await get(local(im.uri,modelURL))).blob()):new Blob([viewBytes(im.bufferView)],{type:im.mimeType});})());return imgPromises.get(i);}
  async function texture(info,role){
   const isSrgb=role==='s';
   if(!info)return null;const tex=d.textures[info.index],i=tex.extensions?.EXT_texture_webp?.source??tex.source,sam=d.samplers?.[tex.sampler]||{};
@@ -107,7 +108,7 @@ export async function loadGLTF(g,modelURL,surfaces,precalc=null){
   cache.set(key,out);return out;
  }
  function walk(i,parent){const nd=d.nodes[i],mt=mul(parent,nd.matrix||trs(nd.translation,nd.rotation,nd.scale));if(nd.skin!==undefined)throw Error('Skinned model requires a posed static export');
-  if(nd.mesh!==undefined)for(let j=0;j<d.meshes[nd.mesh].primitives.length;j++)nodes.push({geom:primitive(nd.mesh,j),matrix:mt});
+  if(nd.mesh!==undefined)for(let j=0;j<d.meshes[nd.mesh].primitives.length;j++)nodes.push({geom:primitive(nd.mesh,j),matrix:mt,nodeIndex:i,meshIndex:nd.mesh,primitiveIndex:j});
   for(let c of nd.children||[])walk(c,mt);}
  let s=d.scenes?.[d.scene??0];if(!s)throw Error('glTF has no scene');for(let n of s.nodes||[])walk(n,I());if(!nodes.length)throw Error('No playable mesh in '+modelURL);return {nodes,label:modelURL,textures:textureCache.size,rawBytes:raw.byteLength,transportBytes};
 }

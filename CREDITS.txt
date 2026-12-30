@@ -18,19 +18,31 @@ Rolling stock and crossing mechanism: original project models. Real warning and 
 
 
 KITAHASHI: freely licensed external models, attributions and adaptations
+imports/credits/AKI-FRONT-CREDITS.txt
+imports/credits/AKI-HOMES-CREDITS.txt
 imports/credits/AKI-MARKET-CREDITS.txt
+imports/credits/AKI-NORTH-CREDITS.txt
 imports/credits/AKI-SEDAN-CREDITS.txt
 imports/credits/ARCHITECTURE-CREDITS.txt
 imports/credits/COURTYARD-CREDITS.txt
+imports/credits/CREDITS-HOSHINO-WORKROOM.txt
+imports/credits/CREDITS-KOMATSU-CRATES.txt
 imports/credits/CREDITS-nature.txt
+imports/credits/CROSSING-EQUIPMENT-CREDITS.txt
 imports/credits/EXTERIOR-CREDITS.txt
+imports/credits/HOSHINO-CAMERAS-CREDITS.txt
+imports/credits/HOSHINO-REPAIR-CREDITS.txt
 imports/credits/INFRA-CREDITS.txt
 imports/credits/MAMACHARI-CREDITS.txt
 imports/credits/MERCHANT-CREDITS.txt
+imports/credits/NORTH-SIGN-OFL.txt
 imports/credits/PROP-CREDITS.txt
+imports/credits/SURFACE-REFINEMENT-CREDITS.txt
 
 
 imports/credits/CREDITS-SKY.txt
+imports/credits/AVENUE-CLEARANCE.json
 
 Daylight road scans: Asphalt 04 (Jenelle van Heerden, Sergej Majboroda) and Asphalt 02 (Rob Tuytel), Poly Haven, public domain CC0 1.0. https://polyhaven.com/a/asphalt_04 · https://polyhaven.com/a/asphalt_02 . Full sources and transformations: materials/road/MATERIAL-SOURCES.json
 imports/credits/RESIDENT-CREDITS.txt
+imports/credits/HOSHINO-CREDITS.txt
