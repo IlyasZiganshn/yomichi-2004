@@ -1,0 +1,98 @@
+[
+  {
+    "path": "bonsai.glb",
+    "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-011/85a06b2cfe434a4ebed80d932090a75c.glb",
+    "sha256": "112b47a0fc47d9adde5d6102e1c880e6b772bc2ee590db77c2e6ab53f4fc55c6",
+    "bytes": 1798060
+  },
+  {
+    "path": "planters.glb",
+    "url": "https://3d-api.freegameui.net/files/models/town-alley-potted-plant-cluster/462fb7bd1e63/glb.glb?dl=1",
+    "sha256": "462fb7bd1e635cbc1f41c320b75413606b6fc07f9eb3e03bd712aa7758f8e79c",
+    "bytes": 13831004
+  },
+  {
+    "path": "ferns.glb",
+    "url": "https://3d-api.freegameui.net/files/models/nature-fern-kit/7748e3dd845b/glb.glb?dl=1",
+    "sha256": "7748e3dd845bc086a71f50bb16e1f13c7a575f8a1e74146e5a7450ccc2bf6c12",
+    "bytes": 2235960
+  },
+  {
+    "path": "weeds.glb",
+    "url": "https://3d-api.freegameui.net/files/models/nature-terrain-grass-detail-kit/fffcd62c1d24/glb.glb?dl=1",
+    "sha256": "fffcd62c1d24d96724ff808ce8a57b09d3f8ffe739049aa6d8af2107631da23e",
+    "bytes": 2499988
+  },
+  {
+    "path": "broadleaf.glb",
+    "url": "https://3d-api.freegameui.net/files/models/nature-tree-broadleaf-kit/55818cbefb8e/glb.glb?dl=1",
+    "sha256": "55818cbefb8ea685d04d4761d9c52aa43b9a5d85267040507256736a2936676a",
+    "bytes": 52342824
+  },
+  {
+    "path": "street-tree.glb",
+    "url": "https://3d-api.freegameui.net/files/models/town-street-tree-kit/19b2b9ff7c68/glb.glb?dl=1",
+    "sha256": "19b2b9ff7c68e3c3fb76fd9b72a652c32ee77cbb67e6bd9494581d1fa99d4c90",
+    "bytes": 13702684
+  },
+  {
+    "path": "flowers.glb",
+    "url": "https://3d-api.freegameui.net/files/models/nature-flower-kit/290e97414f74/glb.glb?dl=1",
+    "sha256": "290e97414f74f19a561ef7aeb63a1f0abc988ed6406f2a72872d64fb5cfeda35",
+    "bytes": 3182588
+  },
+  {
+    "path": "conifers.glb",
+    "url": "https://3d-api.freegameui.net/files/models/nature-tree-japan-conifer-kit/ab2de44e1b5d/glb.glb?dl=1",
+    "sha256": "ab2de44e1b5d91537f9358e8a30c6886f41c021a7eff2497c8fc0d78e2b55263",
+    "bytes": 63370108
+  },
+  {
+    "path": "tokuwa.glb",
+    "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-080/7593d53e3e954240ad69220da9a6e9ff.glb",
+    "sha256": "e4a34e2bb3483f65c231c19dd13d3775cd872d6fa588e7f9e3dbe60ee0efcbd8",
+    "bytes": 7103788
+  },
+  {
+    "path": "seasonal.glb",
+    "url": "https://3d-api.freegameui.net/files/models/nature-tree-seasonal-kit/578ba5bcfb6c/glb.glb?dl=1",
+    "sha256": "578ba5bcfb6cd7859110441265ca65ff2a91e8a197f2d9219e9fc86964d694d8",
+    "bytes": 56596848
+  },
+  {
+    "path": "rock_moss/rock_moss.gltf",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/rock_moss_set_01/rock_moss_set_01_1k.gltf",
+    "sha256": "c36675aca9c6b2be7785c2534cf413b03ec82a5a2a5407a2b1c0cdb0346c9727",
+    "bytes": 9987
+  },
+  {
+    "path": "rock_moss/textures/rock_moss_set_01_nor_gl_1k.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/rock_moss_set_01/rock_moss_set_01_nor_gl_1k.jpg",
+    "sha256": "eb4aad3f207f1dc5b624d74ae240372171626a66912bd71adf7bd3e518181d6e",
+    "bytes": 209975
+  },
+  {
+    "path": "rock_moss/rock_moss_set_01.bin",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/rock_moss_set_01/rock_moss_set_01.bin",
+    "sha256": "de8360e6175879aaf02c171911069cf5f1852547f9ca7f10e440085dbcc3315e",
+    "bytes": 1466380
+  },
+  {
+    "path": "rock_moss/textures/rock_moss_set_01_rough_1k.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/rock_moss_set_01/rock_moss_set_01_rough_1k.jpg",
+    "sha256": "4d6ec46623abd8e2cdb855f59c7ce31873ad61b36b60e4de579e9e776a497c6b",
+    "bytes": 82624
+  },
+  {
+    "path": "rock_moss/textures/rock_moss_set_01_diff_1k.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/rock_moss_set_01/rock_moss_set_01_diff_1k.jpg",
+    "sha256": "40cea65d8aa4ee73a93b04af19963834d061eee9779c3fc2c1cba76eef812ccc",
+    "bytes": 168099
+  },
+  {
+    "path": "veg.glb",
+    "url": "https://3d-api.freegameui.net/files/models/food-vegetable-kit/db112d6d0eb6/glb.glb?dl=1",
+    "sha256": "db112d6d0eb68718dcf4233ade18a9356255ab2c2e4342a0c4dfc222002ebf2c",
+    "bytes": 39435236
+  }
+]

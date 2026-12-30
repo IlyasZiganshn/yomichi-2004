@@ -1,0 +1,28 @@
+{
+  "id": "58a9edfc71ab4adc869061d4e5e862d1",
+  "name": "[DAE] Final Assignment Milestone: House",
+  "author": "Joan Tieu",
+  "author_url": "https://sketchfab.com/JoanTieu",
+  "page": "https://sketchfab.com/3d-models/dae-final-assignment-milestone-house-58a9edfc71ab4adc869061d4e5e862d1",
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "source": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-159/58a9edfc71ab4adc869061d4e5e862d1.glb",
+  "desc": "For my Endassignment Diorama a japanese traditional House as my Mainbuilding",
+  "createdAt": "2021-12-16T22:52:38.047573",
+  "tags": [
+    "asian",
+    "tradition",
+    "house",
+    "japanese"
+  ],
+  "isDownloadable": true,
+  "source_sha256": "b55036705b646b8f51d931bef67f0378aadb49c328f102c1b0e2d0caf005b690",
+  "source_bytes": 4040756,
+  "source_metadata_url": "https://api.sketchfab.com/v3/models/58a9edfc71ab4adc869061d4e5e862d1"
+}

@@ -1,0 +1,13 @@
+Kitahashi public works and surfacing. Free Game 3D Assets. CC0 1.0.
+Terms: https://3d.freegameui.net/en/license / https://creativecommons.org/publicdomain/zero/1.0/
+Changes: original UVs and surface maps retained; joined materials; adapted dimensions, labels and town map; optimized maps; authored civil surface with sourced PBR.
+tokyo-shotengai-arcade-kit | https://3d.freegameui.net/en/models/tokyo-shotengai-arcade-kit
+town-shotengai-decorative-streetlight | https://3d.freegameui.net/en/models/town-shotengai-decorative-streetlight
+town-area-wayfinding-map-board | https://3d.freegameui.net/en/models/town-area-wayfinding-map-board
+town-concrete-block-wall-kit | https://3d.freegameui.net/en/models/town-concrete-block-wall-kit
+asphalt-weathered-neutral | https://3d.freegameui.net/en/materials/asphalt-weathered-neutral
+concrete-drainage | https://3d.freegameui.net/en/materials/concrete-drainage
+Additional actual photographic CC0 Poly Haven scans, not procedural patterns: clean_asphalt (https://polyhaven.com/a/clean_asphalt), concrete_floor_02 (https://polyhaven.com/a/concrete_floor_02), brown_mud_03 (https://polyhaven.com/a/brown_mud_03). Original albedo, normal and packed roughness from sources/scans; CC0 https://polyhaven.com/license. Adapted to lane surface, repaired apron, drainage and separate soil parcel grades.
+
+Green public telephone booth: https://3d.freegameui.net/en/models/town-public-phone-booth-kit CC0 1.0. Green booth variant extracted; clear glass and telephone controls retained, door held open by transforming the actual source model.
+Concrete pole and ceramic insulator assembly: https://3d.freegameui.net/en/models/japan-town-utility-pole-kit-astra-v001 CC0 1.0. Surface UVs retained, rotations applied, cables modelled to the installed insulator coordinates. No original physical utility/municipal data is implied.

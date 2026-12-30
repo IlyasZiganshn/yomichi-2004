@@ -1,0 +1,142 @@
+[
+  {
+    "id": "ky-shop",
+    "title": "A Japanese tobacco shop scans with iPhone_02",
+    "currentTitle": "A Japanese tobacco shop scans with iPhone_02",
+    "creator": "seirogan (https://sketchfab.com/seirogan)",
+    "page": "https://sketchfab.com/3d-models/a-japanese-tobacco-shop-scans-with-iphone-02-8e035f13ca384363b3e6ae577839ec0a",
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "historicalArchive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-013/8e035f13ca384363b3e6ae577839ec0a.glb",
+    "sourceSHA256": "9b08df591a0b0377e4c9001bd8bfbe56423ec7f3031ec207520015d47fb1b145",
+    "adaptedSHA256": "9c02d8e9307b07accc536dc83e17cecfccaeaecf64b4f44a25df20817f604e6e",
+    "runtimeBytes": 2789456,
+    "dimensionsMeters": [
+      3.111,
+      2.801,
+      2.491
+    ],
+    "triangles": 42007,
+    "changes": "Facade rotated to its measured structural axes; bounded to exclude museum display surround, split triangles clipped and welded, sunlight-enabled diffuse material."
+  },
+  {
+    "id": "ky-delivery",
+    "title": "'90 Light Commercial Truck - Low poly model",
+    "currentTitle": "LCT 3000 '95 - Low poly model",
+    "creator": "Daniel Zhabotinsky (https://sketchfab.com/DanielZhabotinsky)",
+    "page": "https://sketchfab.com/3d-models/lct-3000-95-low-poly-model-663a0953c038434a918cb85725c88ffa",
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "historicalArchive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-119/663a0953c038434a918cb85725c88ffa.glb",
+    "sourceSHA256": "0a1cde10176f7e8e21b58c52a4dd7551c787472fe7f17c23b19aeb359a0f1005",
+    "adaptedSHA256": "9f18eb46bc565e8d88074e9f818f529bf6a07b4053d927998bcf9fb99ce0bab7",
+    "runtimeBytes": 1032156,
+    "dimensionsMeters": [
+      5.1,
+      2.416,
+      2.213
+    ],
+    "triangles": 18500,
+    "changes": "Scaled to 5.1 m length and metric wheel contact; painted freight box, glass and tyres calibrated; original cab, chassis and bumpers retained."
+  },
+  {
+    "id": "ky-payphone",
+    "title": "Japanese Payphone 86'",
+    "currentTitle": "Japanese Payphone 86'",
+    "creator": "Evhen Avramenko (https://sketchfab.com/naprimerjenya)",
+    "page": "https://sketchfab.com/3d-models/japanese-payphone-86-50f9b9982885403396f46d5f46c7b4be",
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "historicalArchive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-084/50f9b9982885403396f46d5f46c7b4be.glb",
+    "sourceSHA256": "a3629b447c913ce325a4d40b7f562eb08eeca4ee0c7409d869dc98fbc7282a7c",
+    "adaptedSHA256": "28fe06499e8169d374c0f42e9b5ac97635a8d9349a2168e422722822900a8813",
+    "runtimeBytes": 1211240,
+    "dimensionsMeters": [
+      0.512,
+      1.76,
+      0.453
+    ],
+    "triangles": 8999,
+    "changes": "Metric 1.76 m booth/pedestal; retained handset, keypad and directory; solid hardware and shell use opaque rendering, pane remains transparent."
+  },
+  {
+    "id": "ky-vending",
+    "title": "Japanese Vending Machine",
+    "currentTitle": "Japanese Vending Machine",
+    "creator": "filadog (https://sketchfab.com/filadog)",
+    "page": "https://sketchfab.com/3d-models/japanese-vending-machine-4768555100004c75b5167d1aa02c683b",
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "historicalArchive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-152/4768555100004c75b5167d1aa02c683b.glb",
+    "sourceSHA256": "10a2aa3f16fd360fe9cb9a4b045ebc13c57a55389842df96eea733eac34bc344",
+    "adaptedSHA256": "0bfd47247c819bbc178e610077bc1bc6a26fa6a116eb9b9ea564caad9e30091d",
+    "runtimeBytes": 1193168,
+    "dimensionsMeters": [
+      1.041,
+      1.84,
+      0.725
+    ],
+    "triangles": 16999,
+    "changes": "Scaled to 1.84 m height. Bottle geometry, coin slot and UVs preserved; clear front panel and powder coat rebalanced to the street lighting."
+  },
+  {
+    "id": "ky-capsule",
+    "title": "Gashapon Japanese Toy Vending Machine",
+    "currentTitle": "Gashapon Japanese Toy Vending Machine",
+    "creator": "mrongs (https://sketchfab.com/mrongs)",
+    "page": "https://sketchfab.com/3d-models/gashapon-japanese-toy-vending-machine-4cb0fd802fda43578cfc96776e4e3795",
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "historicalArchive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-106/4cb0fd802fda43578cfc96776e4e3795.glb",
+    "sourceSHA256": "0604cf32964cd0f8f59cf8b2dd4c4743af90e4af984d52f54e822b9612b39a30",
+    "adaptedSHA256": "7f7f12bed52bf8ed5e79e227f80a9f6686cc014fa1f7171d17d44fc1c61a2053",
+    "runtimeBytes": 717132,
+    "dimensionsMeters": [
+      0.38,
+      1.0,
+      0.699
+    ],
+    "triangles": 16500,
+    "changes": "One-metre mechanical machine, mesh simplified and curved cover preserved; advertisement inserts replaced with original neighbourhood charm cards."
+  },
+  {
+    "id": "ky-motocompo",
+    "title": "Honda Motocompo",
+    "currentTitle": "Honda Motocompo",
+    "creator": "own.guest (https://sketchfab.com/own.guest)",
+    "page": "https://sketchfab.com/3d-models/honda-motocompo-32d1aaae7a564196842888b6bbd19464",
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "historicalArchive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-023/32d1aaae7a564196842888b6bbd19464.glb",
+    "sourceSHA256": "3d1db038d57cb1645c0791b7c3ce731f96722a5878d4cec2bff12933bcfdfe4e",
+    "adaptedSHA256": "8aacc090828a7bd6c843571ba1c9fbe0bbcc0ab5078fad111d61d1af5bce1d2e",
+    "runtimeBytes": 368384,
+    "dimensionsMeters": [
+      1.185,
+      0.928,
+      0.488
+    ],
+    "triangles": 11850,
+    "changes": "Sized to 1.185 m length, 1980s compact delivery scooter and materials preserved."
+  },
+  {
+    "id": "ky-roadster",
+    "title": "Old Bicycle",
+    "currentTitle": "Old Bicycle",
+    "creator": "Tidominer (https://sketchfab.com/tidominer)",
+    "page": "https://sketchfab.com/3d-models/old-bicycle-17ab00cb733443a2b552a2b620a68087",
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "historicalArchive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-039/17ab00cb733443a2b552a2b620a68087.glb",
+    "sourceSHA256": "c847039ac5df3f4b23bce846984b8f5c2a5283bf40802d5f6d713d1acd8a46c9",
+    "adaptedSHA256": "07d34209d1af7166233178f483e20a0679af68c77df3818b010877854c2cfd2d",
+    "runtimeBytes": 739468,
+    "dimensionsMeters": [
+      1.81,
+      0.996,
+      0.436
+    ],
+    "triangles": 18800,
+    "changes": "Sized to 1.81 m overall length; enamel, rubber, steel and saddle recalibrated. Parked with a shallow physical lean, not duplicated from the working repair bike."
+  }
+]

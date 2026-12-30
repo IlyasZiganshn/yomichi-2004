@@ -1,0 +1,117 @@
+{
+  "models": [
+    {
+      "id": "ky-shop",
+      "url": "district/shop.glb"
+    },
+    {
+      "id": "ky-delivery",
+      "url": "district/delivery.glb"
+    },
+    {
+      "id": "ky-payphone",
+      "url": "district/payphone.glb"
+    },
+    {
+      "id": "ky-vending",
+      "url": "district/vending.glb"
+    },
+    {
+      "id": "ky-capsule",
+      "url": "district/capsule.glb"
+    },
+    {
+      "id": "ky-motocompo",
+      "url": "district/motocompo.glb"
+    },
+    {
+      "id": "ky-roadster",
+      "url": "district/roadster.glb"
+    }
+  ],
+  "instances": [
+    {
+      "model": "ky-shop",
+      "position": [
+        31.45,
+        0.025,
+        20.08
+      ],
+      "yaw": 0,
+      "scale": 1,
+      "label": "Hoshikawa | Historic Showa corner counter"
+    },
+    {
+      "model": "ky-delivery",
+      "position": [
+        2.12,
+        0.026,
+        0.5
+      ],
+      "yaw": -1.5707963267948966,
+      "scale": 1,
+      "label": "Commercial delivery LCT | parked kerbside, noon round"
+    },
+    {
+      "model": "ky-payphone",
+      "position": [
+        25.45,
+        0.035,
+        21.9
+      ],
+      "yaw": 0,
+      "scale": 1,
+      "label": "1986 green public telephone"
+    },
+    {
+      "model": "ky-vending",
+      "position": [
+        43.12,
+        0.034,
+        21.83
+      ],
+      "yaw": 0,
+      "scale": 1,
+      "label": "Coin vending machine | cold bottles"
+    },
+    {
+      "model": "ky-capsule",
+      "position": [
+        39.4,
+        0.035,
+        26.02
+      ],
+      "yaw": 3.141592653589793,
+      "scale": 1,
+      "label": "Mechanical capsule machine | neighbourhood charms"
+    },
+    {
+      "model": "ky-motocompo",
+      "position": [
+        49.45,
+        0.035,
+        26.0
+      ],
+      "yaw": -0.17,
+      "scale": 1,
+      "label": "1981 folding scooter | shop delivery"
+    },
+    {
+      "model": "ky-roadster",
+      "position": [
+        34.92,
+        0.036,
+        21.55
+      ],
+      "yaw": 0.015,
+      "scale": 1,
+      "label": "Steel road bicycle | against shutter",
+      "quaternion": [
+        -0.05996231999966776,
+        0.007486433863735965,
+        0.00044972583238848696,
+        0.998172465676617
+      ]
+    }
+  ]
+}

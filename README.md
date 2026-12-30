@@ -7,6 +7,22 @@ An original first-person walking game set in a fictional, quiet Japanese neighbo
 ## What is in the street
 The first test street connects through the railway crossing to a new 70.51 m loop beside homes and a family greengrocer, not a complete simulated city. A walk passes Hoshino's film counter, a ramen counter beneath a house, a woodworker's courtyard, and a small coin laundry with a drink machine. Interior props and signs are geometry and original artwork, not projected photographs. The original seven deciduous trees are joined by seventeen distinct mature trees and garden beds along the occupied court, crossing and residential loop. Moriyama bicycle repair, recessed homes, upper galleries and open dwellings are part of the same walkable map. Some actions are contextual observations. Side channels, shop approaches, city bicycles, transformer, suspended utility cables and a narrow-gauge crossing are metrically authored. The street has local field recordings and optional object interactions; there are no mandatory quests.
 
+
+## Connected Kitahashi district (licensed source-model pipeline)
+
+The original Aki 5c remains the reproducible starting point and rollback; the playable branch now includes a connected shopping street, original merchant-room access, a green phone booth, paper-envelope story and optional district diary (J), alongside the railway crossing, fruit market and bicycle repair. Numerous original Aki fixtures remain; 77 adapted model types and 410 static placements incorporate independently licensed building, botanical, street-prop and public-infrastructure models, plus an independently licensed rigged walking resident and a functioning rotary capsule machine. See `authoring/kitahashi/credits` and runtime `CREDITS.txt` for individual source links, licenses and modifications. A fictional Japanese neighborhood in August 2004, not a historical survey replica. The visual benchmark is Afterlight; equivalence with that benchmark is not claimed.
+
+The old `python build.py` makes the verified native Aki baseline. Then install the offline cook dependency (`pip install etcpak==0.9.15`, beside `requirements.txt`) and use:
+
+```sh
+python build_kitahashi.py ./build ./district-dist ./district-authoring-work --threads 3 --seal ./district-release
+python -m http.server --bind 127.0.0.1 --directory ./district-dist 8000
+```
+
+Preserve the original baseline: `assemble.py` verifies the source vertex ABI and triangle bytes. The new workflow makes a separate mixed-scene capture, legacy receiver bake, static native ground field, exact source-to-cooked texture checks, ETC2/EAC surface pages and independent dynamic inhabitant/interaction patches. `authoring/kitahashi/architecture-pipeline` contains pinned original asset provenance and deterministic architecture rebuild scripts; `nature-authoring` records the vegetation pipeline; `infra` records adapted municipal models, original roads and scanned surface sources. Runtime fetches local packaged assets only; no external music or services are embedded. The web distribution is separate from these editable sources. The offline ZIP can be constructed from the published manifest at the [portable download page](https://ilyasziganshn.github.io/yomichi-2004/downloads/).
+
+The build and native metrics are **not** a claim of a particular owner's hardware FPS or visual parity. 10-minute browser gameplay and release hash evidence are separately measured; physical Safari/iPhone and Acer testing are distinct.
+
 ## Rebuild
 Under Python 3.10+ / C++17, install the small build dependencies in requirements.txt. Run `python build.py`. Then `python -m http.server --bind 127.0.0.1 --directory build 8000` and open http://127.0.0.1:8000/ . The portable distribution includes a Windows starter and a localhost Python launcher. Normal game files load over HTTP(S), not file://.
 

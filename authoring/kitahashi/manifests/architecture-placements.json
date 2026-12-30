@@ -1,0 +1,1080 @@
+{
+  "models": [
+    {
+      "id": "arch-apartments",
+      "url": "architecture/apartments.glb"
+    },
+    {
+      "id": "arch-chuo",
+      "url": "architecture/chuo-open.glb"
+    },
+    {
+      "id": "arch-flowers",
+      "url": "architecture/flowers.glb"
+    },
+    {
+      "id": "arch-heiwa",
+      "url": "architecture/heiwa.glb"
+    },
+    {
+      "id": "arch-house1",
+      "url": "architecture/house1.glb"
+    },
+    {
+      "id": "arch-house2",
+      "url": "architecture/house2.glb"
+    },
+    {
+      "id": "arch-house3",
+      "url": "architecture/house3.glb"
+    },
+    {
+      "id": "arch-inn",
+      "url": "architecture/inn.glb"
+    },
+    {
+      "id": "arch-kyodojo",
+      "url": "architecture/kyodojo.glb"
+    },
+    {
+      "id": "arch-kyomanga",
+      "url": "architecture/kyomanga.glb"
+    },
+    {
+      "id": "arch-kyorest",
+      "url": "architecture/kyorest.glb"
+    },
+    {
+      "id": "arch-machiya",
+      "url": "architecture/machiya.glb"
+    },
+    {
+      "id": "arch-store",
+      "url": "architecture/store.glb"
+    },
+    {
+      "id": "arch-takeout",
+      "url": "architecture/takeout.glb"
+    },
+    {
+      "id": "arch-timber",
+      "url": "architecture/timber.glb"
+    },
+    {
+      "id": "arch-village",
+      "url": "architecture/village.glb"
+    },
+    {
+      "id": "arch-kyoto-gate",
+      "url": "architecture/kyoto-gate.glb"
+    },
+    {
+      "id": "arch-kyoto-south",
+      "url": "architecture/kyoto-south.glb"
+    },
+    {
+      "id": "arch-kyoto-north",
+      "url": "architecture/kyoto-north.glb"
+    },
+    {
+      "id": "arch-kyoto-northwest",
+      "url": "architecture/kyoto-northwest.glb"
+    },
+    {
+      "id": "arch-kyoto-northeast",
+      "url": "architecture/kyoto-northeast.glb"
+    },
+    {
+      "id": "arch-kyoto-west",
+      "url": "architecture/kyoto-west.glb"
+    },
+    {
+      "id": "arch-kyoto-east",
+      "url": "architecture/kyoto-east.glb"
+    },
+    {
+      "id": "arch-kyoto-exchange",
+      "url": "architecture/kyoto-exchange.glb"
+    },
+    {
+      "id": "arch-kyoto-exchange-south",
+      "url": "architecture/kyoto-exchange-south.glb"
+    }
+  ],
+  "instances": [
+    {
+      "model": "arch-house2",
+      "position": [
+        -3.82,
+        0.073,
+        -15.47
+      ],
+      "yaw": 1.5707963267948966,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "label": "W4 two-story lived-in home"
+    },
+    {
+      "model": "arch-house1",
+      "position": [
+        -4.1,
+        0.07,
+        -21.26
+      ],
+      "yaw": 1.5707963267948966,
+      "scale": [
+        0.88,
+        1,
+        0.88
+      ],
+      "label": "W5 family residence"
+    },
+    {
+      "model": "arch-machiya",
+      "position": [
+        4.3,
+        0.08,
+        -13.88
+      ],
+      "yaw": -1.5707963267948966,
+      "scale": [
+        0.92,
+        1,
+        0.95
+      ],
+      "label": "E4 timber residence"
+    },
+    {
+      "model": "arch-house3",
+      "position": [
+        5.17,
+        0.07,
+        -20.955
+      ],
+      "yaw": -1.5707963267948966,
+      "scale": [
+        0.61,
+        1,
+        0.75
+      ],
+      "label": "E5 glass and concrete studio"
+    },
+    {
+      "model": "arch-flowers",
+      "position": [
+        9.85,
+        0.09,
+        20.82
+      ],
+      "yaw": 0.0,
+      "scale": [
+        0.95,
+        0.89,
+        0.93
+      ],
+      "label": "Corner florist below the apartments"
+    },
+    {
+      "model": "arch-store",
+      "position": [
+        22.1,
+        0.075,
+        19.51
+      ],
+      "yaw": -0.8203047484373349,
+      "scale": [
+        1.03,
+        0.93,
+        0.93
+      ],
+      "label": "Narrow Showa street cafe"
+    },
+    {
+      "model": "arch-house1",
+      "position": [
+        31.45,
+        0.075,
+        18.99
+      ],
+      "yaw": 0.0,
+      "scale": [
+        1.04,
+        1,
+        1
+      ],
+      "label": "Residence behind historic tobacco counter"
+    },
+    {
+      "model": "arch-kyorest",
+      "position": [
+        40.47,
+        0.075,
+        21.05
+      ],
+      "yaw": 0.0,
+      "scale": [
+        1.0,
+        1,
+        1
+      ],
+      "label": "Family restaurant and noren"
+    },
+    {
+      "model": "arch-kyomanga",
+      "position": [
+        49.42,
+        0.075,
+        20.97
+      ],
+      "yaw": 0.0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "label": "2004 manga reading cafe"
+    },
+    {
+      "model": "arch-chuo",
+      "position": [
+        57.16,
+        0.075,
+        20.95
+      ],
+      "yaw": 0.0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "label": "Restored merchant house"
+    },
+    {
+      "model": "arch-kyodojo",
+      "position": [
+        25.9,
+        0.075,
+        26.8
+      ],
+      "yaw": 3.141592653589793,
+      "scale": [
+        0.95,
+        1,
+        0.92
+      ],
+      "label": "Neighborhood dojo"
+    },
+    {
+      "model": "arch-heiwa",
+      "position": [
+        35.2,
+        0.075,
+        26.94
+      ],
+      "yaw": 3.141592653589793,
+      "scale": [
+        0.94,
+        0.98,
+        0.89
+      ],
+      "label": "Old shopping arcade food counter"
+    },
+    {
+      "model": "arch-apartments",
+      "position": [
+        35.2,
+        0.075,
+        30.39
+      ],
+      "yaw": 3.141592653589793,
+      "scale": [
+        0.72,
+        1,
+        0.82
+      ],
+      "label": "Rented apartments above and behind the old arcade"
+    },
+    {
+      "model": "arch-timber",
+      "position": [
+        42.47,
+        0.075,
+        26.95
+      ],
+      "yaw": 3.141592653589793,
+      "scale": [
+        1.07,
+        1,
+        0.95
+      ],
+      "label": "Two-storey wooden merchant shop"
+    },
+    {
+      "model": "arch-takeout",
+      "position": [
+        48.72,
+        0.075,
+        26.92
+      ],
+      "yaw": 3.141592653589793,
+      "scale": [
+        1.06,
+        1.12,
+        1
+      ],
+      "label": "Wooden food counter and open lunch window"
+    },
+    {
+      "model": "arch-village",
+      "position": [
+        56.7,
+        0.075,
+        26.82
+      ],
+      "yaw": 3.141592653589793,
+      "scale": [
+        0.91,
+        1,
+        0.95
+      ],
+      "label": "Former timber village workshop"
+    },
+    {
+      "model": "arch-inn",
+      "position": [
+        63.57,
+        0.08,
+        24.18
+      ],
+      "yaw": -1.5707963267948966,
+      "scale": [
+        1.24,
+        1.25,
+        1.15
+      ],
+      "label": "Old inn terminating the eastern street"
+    },
+    {
+      "model": "arch-house2",
+      "position": [
+        -18.1,
+        0.1,
+        24.14
+      ],
+      "yaw": 1.5707963267948966,
+      "scale": [
+        1.18,
+        1.08,
+        1.1
+      ],
+      "label": "Western end view: neighboring lane"
+    },
+    {
+      "model": "arch-apartments",
+      "position": [
+        8.4,
+        0.1,
+        37.2
+      ],
+      "yaw": 3.141592653589793,
+      "scale": [
+        0.8,
+        0.97,
+        0.81
+      ],
+      "label": "Residential silhouette beyond former yards"
+    },
+    {
+      "model": "arch-kyoto-gate",
+      "position": [
+        17.395,
+        0.0,
+        23.74
+      ],
+      "yaw": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "label": "gate surveyed Kyoto neighbourhood"
+    },
+    {
+      "model": "arch-kyoto-south",
+      "position": [
+        4.8100000000000005,
+        0.0,
+        33.825
+      ],
+      "yaw": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "label": "south surveyed Kyoto neighbourhood"
+    },
+    {
+      "model": "arch-kyoto-north",
+      "position": [
+        1.2099999999999997,
+        0.0,
+        -74.12333333333333
+      ],
+      "yaw": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "label": "north surveyed Kyoto neighbourhood"
+    },
+    {
+      "model": "arch-kyoto-northwest",
+      "position": [
+        -29.05,
+        0.0,
+        -52.56
+      ],
+      "yaw": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "label": "northwest surveyed Kyoto neighbourhood"
+    },
+    {
+      "model": "arch-kyoto-northeast",
+      "position": [
+        19.885,
+        0.0,
+        -50.55
+      ],
+      "yaw": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "label": "northeast surveyed Kyoto neighbourhood"
+    },
+    {
+      "model": "arch-kyoto-west",
+      "position": [
+        -21.94666666666667,
+        0.0,
+        -3.8899999999999992
+      ],
+      "yaw": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "label": "west surveyed Kyoto neighbourhood"
+    },
+    {
+      "model": "arch-kyoto-east",
+      "position": [
+        22.535,
+        0.0,
+        -5.365
+      ],
+      "yaw": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "label": "east surveyed Kyoto neighbourhood"
+    },
+    {
+      "model": "arch-kyoto-exchange",
+      "position": [
+        47.95333333333334,
+        0.0,
+        7.109999999999999
+      ],
+      "yaw": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "label": "exchange surveyed Kyoto neighbourhood"
+    },
+    {
+      "model": "arch-kyoto-exchange-south",
+      "position": [
+        42.483333333333334,
+        0.0,
+        43.629999999999995
+      ],
+      "yaw": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "label": "exchange-south surveyed Kyoto neighbourhood"
+    }
+  ],
+  "solids": [
+    [
+      -7.623,
+      -15.47,
+      7.074,
+      5.208,
+      6.549,
+      0.073,
+      "Licensed building: W4 two-story lived-in home"
+    ],
+    [
+      -6.922,
+      -21.26,
+      5.249,
+      4.624,
+      5.679,
+      0.07,
+      "Licensed building: W5 family residence"
+    ],
+    [
+      7.156,
+      -13.88,
+      5.312,
+      5.134,
+      6.352,
+      0.08,
+      "Licensed building: E4 timber residence"
+    ],
+    [
+      8.688,
+      -20.955,
+      6.544,
+      5.162,
+      5.628,
+      0.07,
+      "Licensed building: E5 glass and concrete studio"
+    ],
+    [
+      9.85,
+      17.71,
+      5.065,
+      5.35,
+      6.054,
+      0.09,
+      "Licensed building: Corner florist below the apartments"
+    ],
+    [
+      31.45,
+      15.783,
+      5.465,
+      5.965,
+      5.679,
+      0.075,
+      "Licensed building: Residence behind historic tobacco counter"
+    ],
+    [
+      40.47,
+      17.189,
+      7.348,
+      6.795,
+      6.117,
+      0.075,
+      "Licensed building: Family restaurant and noren"
+    ],
+    [
+      49.42,
+      17.218,
+      5.852,
+      6.603,
+      7.337,
+      0.075,
+      "Licensed building: 2004 manga reading cafe"
+    ],
+    [
+      25.9,
+      30.667,
+      7.482,
+      6.805,
+      5.957,
+      0.075,
+      "Licensed building: Neighborhood dojo"
+    ],
+    [
+      35.2,
+      28.785,
+      4.895,
+      3.431,
+      2.857,
+      0.075,
+      "Licensed building: Old shopping arcade food counter"
+    ],
+    [
+      35.2,
+      34.323,
+      8.136,
+      7.316,
+      5.842,
+      0.075,
+      "Licensed building: Rented apartments above and behind the old arcade"
+    ],
+    [
+      42.47,
+      29.311,
+      4.143,
+      4.155,
+      5.036,
+      0.075,
+      "Licensed building: Two-storey wooden merchant shop"
+    ],
+    [
+      48.72,
+      29.067,
+      5.41,
+      3.779,
+      4.144,
+      0.075,
+      "Licensed building: Wooden food counter and open lunch window"
+    ],
+    [
+      56.7,
+      29.696,
+      7.287,
+      5.062,
+      3.949,
+      0.075,
+      "Licensed building: Former timber village workshop"
+    ],
+    [
+      66.527,
+      24.18,
+      5.205,
+      7.966,
+      4.974,
+      0.08,
+      "Licensed building: Old inn terminating the eastern street"
+    ],
+    [
+      -22.284,
+      24.14,
+      7.781,
+      6.145,
+      7.073,
+      0.1,
+      "Licensed building: Western end view: neighboring lane"
+    ],
+    [
+      8.4,
+      41.086,
+      9.04,
+      7.227,
+      5.666,
+      0.1,
+      "Licensed building: Residential silhouette beyond former yards"
+    ],
+    [
+      21.771,
+      17.433,
+      0.466,
+      0.457,
+      6.22,
+      0.075,
+      "Licensed cafe oriented wall 00"
+    ],
+    [
+      22.227,
+      17.465,
+      0.466,
+      1.37,
+      6.22,
+      0.075,
+      "Licensed cafe oriented wall 01"
+    ],
+    [
+      22.682,
+      17.497,
+      0.466,
+      2.284,
+      6.22,
+      0.075,
+      "Licensed cafe oriented wall 02"
+    ],
+    [
+      23.138,
+      17.529,
+      0.466,
+      3.197,
+      6.22,
+      0.075,
+      "Licensed cafe oriented wall 03"
+    ],
+    [
+      23.594,
+      17.561,
+      0.466,
+      4.11,
+      6.22,
+      0.075,
+      "Licensed cafe oriented wall 04"
+    ],
+    [
+      24.049,
+      17.593,
+      0.466,
+      5.024,
+      6.22,
+      0.075,
+      "Licensed cafe oriented wall 05"
+    ],
+    [
+      24.505,
+      17.274,
+      0.466,
+      5.237,
+      6.22,
+      0.075,
+      "Licensed cafe oriented wall 06"
+    ],
+    [
+      24.96,
+      16.849,
+      0.466,
+      5.237,
+      6.22,
+      0.075,
+      "Licensed cafe oriented wall 07"
+    ],
+    [
+      25.416,
+      16.531,
+      0.466,
+      5.024,
+      6.22,
+      0.075,
+      "Licensed cafe oriented wall 08"
+    ],
+    [
+      25.872,
+      16.563,
+      0.466,
+      4.11,
+      6.22,
+      0.075,
+      "Licensed cafe oriented wall 09"
+    ],
+    [
+      26.327,
+      16.595,
+      0.466,
+      3.197,
+      6.22,
+      0.075,
+      "Licensed cafe oriented wall 10"
+    ],
+    [
+      26.783,
+      16.627,
+      0.466,
+      2.284,
+      6.22,
+      0.075,
+      "Licensed cafe oriented wall 11"
+    ],
+    [
+      27.238,
+      16.658,
+      0.466,
+      1.37,
+      6.22,
+      0.075,
+      "Licensed cafe oriented wall 12"
+    ],
+    [
+      27.694,
+      16.69,
+      0.466,
+      0.457,
+      6.22,
+      0.075,
+      "Licensed cafe oriented wall 13"
+    ],
+    [
+      55.18,
+      20.009999999999998,
+      2.64,
+      0.16,
+      2.38,
+      0.075,
+      "Merchant house front-left"
+    ],
+    [
+      59.129999999999995,
+      20.009999999999998,
+      2.6,
+      0.16,
+      2.38,
+      0.075,
+      "Merchant house front-right"
+    ],
+    [
+      55.056999999999995,
+      18.189999999999998,
+      0.13,
+      3.66,
+      2.38,
+      0.075,
+      "Merchant house tatami-west"
+    ],
+    [
+      59.236999999999995,
+      18.189999999999998,
+      0.13,
+      3.66,
+      2.38,
+      0.075,
+      "Merchant house tatami-east"
+    ],
+    [
+      57.16,
+      16.63,
+      4.24,
+      0.14,
+      2.38,
+      0.075,
+      "Merchant house tatami-back"
+    ],
+    [
+      54.199999999999996,
+      18.15,
+      1.54,
+      3.77,
+      2.38,
+      0.075,
+      "Merchant house unopened-west-wing"
+    ],
+    [
+      60.11,
+      18.15,
+      1.53,
+      3.77,
+      2.38,
+      0.075,
+      "Merchant house unopened-east-wing"
+    ],
+    [
+      16.65,
+      15.65,
+      5.65,
+      7.718,
+      6.45,
+      0.075,
+      "Kyoto adapted parcel: Tobacco-lane neighbour"
+    ],
+    [
+      18.14,
+      31.83,
+      5.315,
+      7.777,
+      6.57,
+      0.075,
+      "Kyoto adapted parcel: Timber arcade residence"
+    ],
+    [
+      -1.77,
+      33.3,
+      7.413,
+      5.652,
+      6.71,
+      0.075,
+      "Kyoto adapted parcel: Residence before the junction"
+    ],
+    [
+      11.39,
+      34.35,
+      6.037,
+      4.607,
+      5.68,
+      0.075,
+      "Kyoto adapted parcel: Small south-corner house"
+    ],
+    [
+      -11.02,
+      -69.37,
+      5.005,
+      5.652,
+      5.26,
+      0.075,
+      "Kyoto adapted parcel: North lane townhouse"
+    ],
+    [
+      1.2,
+      -79,
+      7.886,
+      6.086,
+      6.48,
+      0.075,
+      "Kyoto adapted parcel: Former shop behind the fruit seller"
+    ],
+    [
+      13.45,
+      -74,
+      5.332,
+      6.162,
+      5.83,
+      0.075,
+      "Kyoto adapted parcel: Residence behind the drying lane"
+    ],
+    [
+      -28.35,
+      -58.25,
+      10.363,
+      6.035,
+      7.38,
+      0.035,
+      "Kyoto adapted parcel: Old workshop house beyond the garden"
+    ],
+    [
+      -29.75,
+      -46.87,
+      8.6,
+      7.454,
+      6.01,
+      0.035,
+      "Kyoto adapted parcel: Northern family house toward the tracks"
+    ],
+    [
+      19.6,
+      -56.2,
+      11.438,
+      8.662,
+      7.67,
+      0.035,
+      "Kyoto adapted parcel: Merchant yard to the east"
+    ],
+    [
+      20.17,
+      -44.9,
+      10.337,
+      7.633,
+      8.51,
+      0.035,
+      "Kyoto adapted parcel: Second-floor rooms by the eastern approach"
+    ],
+    [
+      -21.88,
+      -14.5,
+      9.417,
+      6.01,
+      6.91,
+      0.035,
+      "Kyoto adapted parcel: West rear housing"
+    ],
+    [
+      -20.71,
+      -3.9,
+      9.297,
+      6.655,
+      6.35,
+      0.035,
+      "Kyoto adapted parcel: West rear timber home"
+    ],
+    [
+      -23.25,
+      6.73,
+      9.77,
+      5.202,
+      8.74,
+      0.035,
+      "Kyoto adapted parcel: West end apartments"
+    ],
+    [
+      22.27,
+      -12.3,
+      5.882,
+      11.636,
+      7.47,
+      0.035,
+      "Kyoto adapted parcel: Eastern tiled duplex"
+    ],
+    [
+      22.8,
+      1.57,
+      9.34,
+      6.078,
+      7.2,
+      0.035,
+      "Kyoto adapted parcel: Eastern family home and shutter bay"
+    ],
+    [
+      36.27,
+      7.8,
+      9.133,
+      5.312,
+      7.13,
+      0.035,
+      "Kyoto adapted parcel: Tiled house beyond merchants"
+    ],
+    [
+      48.47,
+      7.01,
+      6.338,
+      6.06,
+      7.44,
+      0.035,
+      "Kyoto adapted parcel: Gabled house behind manga cafe"
+    ],
+    [
+      59.12,
+      6.52,
+      6.682,
+      7.038,
+      7.32,
+      0.035,
+      "Kyoto adapted parcel: Eastern rear-store dwelling"
+    ],
+    [
+      26.17,
+      44.99,
+      9.262,
+      7.514,
+      6.76,
+      0.035,
+      "Kyoto adapted parcel: Apartment yard beyond the dojo"
+    ],
+    [
+      43.72,
+      43.1,
+      5.762,
+      8.228,
+      8.14,
+      0.035,
+      "Kyoto adapted parcel: Rear housing in southern lane"
+    ],
+    [
+      57.56,
+      42.8,
+      11.163,
+      9.061,
+      7.44,
+      0.035,
+      "Kyoto adapted parcel: Southern timber duplex"
+    ]
+  ],
+  "extraWalk": [
+    [
+      57.16,
+      20.72,
+      2.1
+    ],
+    [
+      57.16,
+      18.55,
+      2.5
+    ]
+  ]
+}
