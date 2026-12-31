@@ -10,8 +10,10 @@ W.mkdir(parents=True)
 def run(f,*args):subprocess.run([sys.executable,str(f),*map(str,args)],check=True)
 run(K/'prepare_v5.py',D)
 repair=K/'architecture-repair-v6';target=W/'scene-native-v6.bin.gz'
-run(repair/'native_repair_r2.py','apply',D/'scene.bin.gz',repair/'native-repair-r2.json','--out',target)
+run(repair/'native_repair_r3.py','apply',D/'scene.bin.gz',repair/'native-repair-r3.json','--out',target)
 shutil.copy2(target,D/'scene.bin.gz')
+# Source-grounded fitted vegetation package is applied after the exact native repair.
+run(K/'nature-v6/apply.py',D)
 # Keep original 406979 canonical packed triangle IDs, but regenerate
 # actual conservative occlusion metadata from the new physical surfaces.
 run(K.parent/'visibility/prepare_occlusion.py',D,D/'opaque-rects.json')

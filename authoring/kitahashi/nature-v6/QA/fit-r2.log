@@ -1,0 +1,41 @@
+PASS Aki south house trained black pine kuro-matsu-authentic [13.95, -0.069948, 29.87] 1.16 3.417689
+PASS Kosen workshop | low pruned green momiji open-green-beech [4.95, 0.005, -31.38] 0.78 3.588931
+PASS Potted hosta beside western garden terracotta-pothos [-3.36, 0.050882, -8.44] 0.69 3.132119
+PASS Garden understory 0 fern-spreading [11.31, 0.022359, 9.09] 0.72 1.110027
+PASS Garden understory 1 fern-little [11.66, 0.025016, 10.04] 0.88 0.670785
+PASS Garden understory 6 fern-raised [14.74, 0.030645, 6.25] 0.72 2.159571
+PASS Garden understory 7 fern-compact [16.41, 0.020746, 6.42] 0.88 2.103258
+REJECT Garden understory 12 0 0 0
+PASS Garden understory 13 fern-little [22.0, 0.023531, 9.71] 0.88 1.793641
+PASS Kosen yatsude shade plant 0 fern-little [-5.3031, 0.039, -25.022] 0.88 5.035499
+PASS Kosen yatsude shade plant 3 fern-raised [5.7696, 0.039, -27.0145] 0.72 5.486536
+PASS Kosen yatsude shade plant 4 fern-compact [6.6906, 0.027526, -38.6455] 0.88 4.02001
+PASS Kosen yatsude shade plant 5 fern-spreading [6.9123, 0.031226, -39.4873] 0.72 3.890197
+PASS Kosen yatsude shade plant 7 fern-little [-17.5492, 0.017, -42.5239] 0.88 4.624645
+PASS Kosen yatsude shade plant 8 fern-raised [10.7664, 0.103, -35.4014] 0.48 9.380696
+REJECT Kosen yatsude shade plant 9 0 0 0
+REJECT Kosen yatsude shade plant 10 0 0 0
+REJECT Kosen yatsude shade plant 11 0 0 0
+PASS Kosen yatsude shade plant 70 fern-raised [6.2055, 0.017, -53.1203] 0.72 3.873231
+PASS Kosen yatsude shade plant 72 fern-compact [-9.6592, 0.010526, -50.7039] 0.88 3.166081
+PASS Kosen yatsude shade plant 73 fern-spreading [3.4037, 0.017226, -64.9614] 0.72 4.491871
+PASS Kosen yatsude shade plant 74 fern-little [-16.8024, 0.011, -46.1126] 0.88 3.786831
+PASS Orchard planted border 1 fern-raised [21.6894, -0.022174, 14.5413] 0.65 1.041077
+PASS Orchard planted border 5 fern-compact [21.0668, -0.030744, 15.5566] 0.88 0.601185
+PASS Dojo planted border 1 fern-spreading [30.4223, -0.027562, 28.38] 0.65 4.297695
+PASS Dojo planted border 5 fern-little [31.0702, -0.019988, 28.8195] 0.88 4.637102
+PASS Shop side planted border 1 fern-raised [35.3981, -0.020726, 19.2088] 0.72 4.425105
+PASS Garden understory 3 understory-lanceolate [11.81, 0.017774, 6.34] 0.77 3.005092
+PASS Garden understory 9 understory-upright [20.23, 0.019325, 7.06] 0.77 1.996845
+PASS Garden understory 15 understory-lanceolate [12.0, 0.01503, 13.56] 0.77 0.443071
+PASS Kosen low aoki boundary group 0 understory-lanceolate [-5.2601, 0.031677, -26.6134] 0.77 5.077694
+PASS Kosen low aoki boundary group 1 understory-upright [-4.8888, 0.033287, -24.7935] 0.77 4.660679
+PASS Kosen low aoki boundary group 2 understory-lanceolate [-3.9631, 0.080677, -26.9404] 0.77 3.648955
+PASS Kosen low aoki boundary group 3 understory-upright [5.7886, 0.033287, -26.6202] 0.77 5.515644
+PASS Kosen low aoki boundary group 4 understory-lanceolate [5.5137, 0.031677, -24.835] 0.77 5.155616
+PASS Kosen low aoki boundary group 5 understory-upright [4.4813, 0.033287, -26.6249] 0.77 4.376653
+PASS Kosen low aoki boundary group 6 understory-lanceolate [7.1041, 0.028677, -38.5713] 0.77 4.368613
+PASS Kosen low aoki boundary group 7 understory-upright [7.1726, 0.030287, -40.1725] 0.77 4.015324
+PASS Kosen low aoki boundary group 8 understory-lanceolate [6.747, 0.028677, -40.5006] 0.77 3.48627
+PASS Aug04 W1 aoki 1 understory-lanceolate [-3.74, 0.042249, 6.7] 0.8 3.567976
+PASS Aug04 W1 aoki 2 understory-upright [-3.74, 0.043704, 7.9] 0.8 3.490794

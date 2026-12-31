@@ -2,42 +2,61 @@
   "sources": [
     {
       "target": "assets/architecture/chuo-open.glb",
+      "bytes": 26224140,
+      "sha256": "e429964cc2d3f364745a732f0c81505924b50483c68e54148e45551e888416c8",
+      "archiveBytes": 13841550,
+      "archiveSHA256": "6c107edcdba829bc231b260cd85dfe14b9e2fbd9a6d5c5a29170dd75b7fe4303",
       "archiveParts": [
         {
-          "file": "source-archive/61d33ba53a4735a586e8.gz.part01",
+          "file": "source-archive/e429964cc2d3f364745a.gz.part01",
           "bytes": 8388608,
-          "sha256": "33813d027cf270d5677f3c6165b533a1a8806692f95ca4ce01c1e614837a856f"
+          "sha256": "bc5f0e157be20412996863feeb617178bae4cba3b092ab76516ba73dd4090f0e"
         },
         {
-          "file": "source-archive/61d33ba53a4735a586e8.gz.part02",
-          "bytes": 4018556,
-          "sha256": "16c5056c4732b25c36d2a2e35133df04be3a39fd952ac6ddde7b9e3f50451de4"
+          "file": "source-archive/e429964cc2d3f364745a.gz.part02",
+          "bytes": 5452942,
+          "sha256": "0e64f5058d32ef643645fce1d5dbbb5743685fad4126b09a8d48d21c13f4230e"
         }
       ],
-      "bytes": 20974348,
-      "sha256": "61d33ba53a4735a586e81a78ce4a0e2d2a3e4ca0a7db3ae1f3b2da3d258cee27",
-      "archiveBytes": 12407164,
-      "archiveSHA256": "65cf6f1519d2b43c9475d569169f46ec31432571b850b24a5c9347d19dfdaeae",
-      "sourceLineageArchive": "source-archive/chuo-open.glb.gz",
-      "originalIndexCleanupSource": {
+      "sourceBeforeRepeatUVRepair": {
         "target": "assets/architecture/chuo-open.glb",
         "archiveParts": [
           {
-            "file": "source-archive/chuo-open-refined.glb.gz.part01",
+            "file": "source-archive/61d33ba53a4735a586e8.gz.part01",
             "bytes": 8388608,
-            "sha256": "7a2f8b16a340dcfede06c25d257e4000404e9f2b6134b5fa0ea11c8ba560ebd4"
+            "sha256": "33813d027cf270d5677f3c6165b533a1a8806692f95ca4ce01c1e614837a856f"
           },
           {
-            "file": "source-archive/chuo-open-refined.glb.gz.part02",
-            "bytes": 3705777,
-            "sha256": "ce7c5ab9b13aa3cc6d0f4712e070e406b4a34fe611595e98c647e42cd32e1a1f"
+            "file": "source-archive/61d33ba53a4735a586e8.gz.part02",
+            "bytes": 4018556,
+            "sha256": "16c5056c4732b25c36d2a2e35133df04be3a39fd952ac6ddde7b9e3f50451de4"
           }
         ],
-        "bytes": 19875920,
-        "sha256": "7684d67c6e75d049dfe7e271f56483318898dd7d40a5883fc6fd91f3e2435f70",
-        "archiveBytes": 12094385,
-        "archiveSHA256": "5fd8198f40a3aec67887aed09857a788df821b006a7c13cb0597aaae90990adc",
-        "sourceLineageArchive": "source-archive/chuo-open.glb.gz"
+        "bytes": 20974348,
+        "sha256": "61d33ba53a4735a586e81a78ce4a0e2d2a3e4ca0a7db3ae1f3b2da3d258cee27",
+        "archiveBytes": 12407164,
+        "archiveSHA256": "65cf6f1519d2b43c9475d569169f46ec31432571b850b24a5c9347d19dfdaeae",
+        "sourceLineageArchive": "source-archive/chuo-open.glb.gz",
+        "originalIndexCleanupSource": {
+          "target": "assets/architecture/chuo-open.glb",
+          "archiveParts": [
+            {
+              "file": "source-archive/chuo-open-refined.glb.gz.part01",
+              "bytes": 8388608,
+              "sha256": "7a2f8b16a340dcfede06c25d257e4000404e9f2b6134b5fa0ea11c8ba560ebd4"
+            },
+            {
+              "file": "source-archive/chuo-open-refined.glb.gz.part02",
+              "bytes": 3705777,
+              "sha256": "ce7c5ab9b13aa3cc6d0f4712e070e406b4a34fe611595e98c647e42cd32e1a1f"
+            }
+          ],
+          "bytes": 19875920,
+          "sha256": "7684d67c6e75d049dfe7e271f56483318898dd7d40a5883fc6fd91f3e2435f70",
+          "archiveBytes": 12094385,
+          "archiveSHA256": "5fd8198f40a3aec67887aed09857a788df821b006a7c13cb0597aaae90990adc",
+          "sourceLineageArchive": "source-archive/chuo-open.glb.gz"
+        }
       }
     },
     {
@@ -151,44 +170,30 @@
     },
     {
       "target": "assets/architecture/aki-hoshino.glb",
+      "bytes": 12868932,
+      "sha256": "075551e2afe42549c9ab321b33aef6c1b8eb6be7bb87a090918a8484ad184735",
+      "archiveBytes": 8316853,
+      "archiveSHA256": "c6446827c2897ec80165f2c75b540780dac5b42a3bd3254aa4981db208a4cf44",
       "archiveParts": [
         {
-          "file": "source-archive/e61601282a61948787df.gz.part01",
-          "bytes": 8254740,
-          "sha256": "20e278152c88379ebf92dd0f830c967d628b00ec0c5c9d27a5c2ebe4487ddc6f"
+          "file": "source-archive/075551e2afe42549c9ab.gz.part01",
+          "bytes": 8316853,
+          "sha256": "c6446827c2897ec80165f2c75b540780dac5b42a3bd3254aa4981db208a4cf44"
         }
       ],
-      "bytes": 12680680,
-      "sha256": "e61601282a61948787dffbcfce724d7b6347b5eb715351af783bd27767519c12",
-      "archiveBytes": 8254740,
-      "archiveSHA256": "20e278152c88379ebf92dd0f830c967d628b00ec0c5c9d27a5c2ebe4487ddc6f",
-      "originalIndexCleanupSource": {
+      "sourceBeforeRepeatUVRepair": {
         "target": "assets/architecture/aki-hoshino.glb",
         "archiveParts": [
           {
-            "file": "source-archive/c75a632eb3efd72cbdde.gz.part01",
-            "bytes": 8135640,
-            "sha256": "f082bf12891834816b7b3f04cb4654eab5920583e9536c6dfb704e45486721e4"
+            "file": "source-archive/e61601282a61948787df.gz.part01",
+            "bytes": 8254740,
+            "sha256": "20e278152c88379ebf92dd0f830c967d628b00ec0c5c9d27a5c2ebe4487ddc6f"
           }
         ],
-        "bytes": 12445988,
-        "sha256": "c75a632eb3efd72cbddec62aff24449c516368156969d125283d2f102ac0c485",
-        "archiveBytes": 8135640,
-        "archiveSHA256": "f082bf12891834816b7b3f04cb4654eab5920583e9536c6dfb704e45486721e4"
-      },
-      "sourceBeforeHiddenContactRepair": {
-        "target": "assets/architecture/aki-hoshino.glb",
-        "archiveParts": [
-          {
-            "file": "source-archive/f0449b4f59f466ef63fe.gz.part01",
-            "bytes": 8224464,
-            "sha256": "c676e6d7c89591e7d0ee470cbab72aaeb7175ad06ec7333ea7a9333e322cb463"
-          }
-        ],
-        "bytes": 12588284,
-        "sha256": "f0449b4f59f466ef63fed79e6f569301dc97e11db7bc94d3a618f8f0ecd012b9",
-        "archiveBytes": 8224464,
-        "archiveSHA256": "c676e6d7c89591e7d0ee470cbab72aaeb7175ad06ec7333ea7a9333e322cb463",
+        "bytes": 12680680,
+        "sha256": "e61601282a61948787dffbcfce724d7b6347b5eb715351af783bd27767519c12",
+        "archiveBytes": 8254740,
+        "archiveSHA256": "20e278152c88379ebf92dd0f830c967d628b00ec0c5c9d27a5c2ebe4487ddc6f",
         "originalIndexCleanupSource": {
           "target": "assets/architecture/aki-hoshino.glb",
           "archiveParts": [
@@ -202,6 +207,34 @@
           "sha256": "c75a632eb3efd72cbddec62aff24449c516368156969d125283d2f102ac0c485",
           "archiveBytes": 8135640,
           "archiveSHA256": "f082bf12891834816b7b3f04cb4654eab5920583e9536c6dfb704e45486721e4"
+        },
+        "sourceBeforeHiddenContactRepair": {
+          "target": "assets/architecture/aki-hoshino.glb",
+          "archiveParts": [
+            {
+              "file": "source-archive/f0449b4f59f466ef63fe.gz.part01",
+              "bytes": 8224464,
+              "sha256": "c676e6d7c89591e7d0ee470cbab72aaeb7175ad06ec7333ea7a9333e322cb463"
+            }
+          ],
+          "bytes": 12588284,
+          "sha256": "f0449b4f59f466ef63fed79e6f569301dc97e11db7bc94d3a618f8f0ecd012b9",
+          "archiveBytes": 8224464,
+          "archiveSHA256": "c676e6d7c89591e7d0ee470cbab72aaeb7175ad06ec7333ea7a9333e322cb463",
+          "originalIndexCleanupSource": {
+            "target": "assets/architecture/aki-hoshino.glb",
+            "archiveParts": [
+              {
+                "file": "source-archive/c75a632eb3efd72cbdde.gz.part01",
+                "bytes": 8135640,
+                "sha256": "f082bf12891834816b7b3f04cb4654eab5920583e9536c6dfb704e45486721e4"
+              }
+            ],
+            "bytes": 12445988,
+            "sha256": "c75a632eb3efd72cbddec62aff24449c516368156969d125283d2f102ac0c485",
+            "archiveBytes": 8135640,
+            "archiveSHA256": "f082bf12891834816b7b3f04cb4654eab5920583e9536c6dfb704e45486721e4"
+          }
         }
       }
     },

@@ -1,0 +1,41 @@
+{
+  "before": [
+    {
+      "a": "MAT_ARC_arcade-entrance-gate_ivory",
+      "b": "MAT_ARC_arcade-end-span_ivory",
+      "pairs": 116,
+      "area": 0.0293538
+    },
+    {
+      "a": "MAT_ARC_arcade-entrance-gate_red",
+      "b": "MAT_ARC_arcade-end-span_red",
+      "pairs": 2,
+      "area": 0.000271865
+    },
+    {
+      "a": "MAT_ARC_arcade-end-span_galv",
+      "b": "MAT_ARC_arcade-straight-span_galv",
+      "pairs": 112,
+      "area": 0.0318119
+    },
+    {
+      "a": "MAT_ARC_arcade-end-span_ivory",
+      "b": "MAT_ARC_arcade-straight-span_ivory",
+      "pairs": 80,
+      "area": 0.0671913
+    },
+    {
+      "a": "MAT_ARC_arcade-end-span_red",
+      "b": "MAT_ARC_arcade-straight-span_red",
+      "pairs": 56,
+      "area": 0.0596681
+    },
+    {
+      "a": "MAT_ARC_arcade-end-span_alu",
+      "b": "MAT_ARC_arcade-straight-span_alu",
+      "pairs": 82,
+      "area": 0.0596917
+    }
+  ],
+  "after": []
+}

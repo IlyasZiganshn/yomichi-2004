@@ -33,6 +33,8 @@ def apply(stage,profile,receipt,diagnostic=False,compile_only=False):
   if q.get('version')!=1 or q.get('profileSHA256')!=sha(profile/'lighting-profile.json') or q.get('status')!='PASS':raise RuntimeError('native optical profile receipt mismatch')
   required=['light.bin.gz','leaf-back.bin.gz','surface-field.bin.gz','probe.bin.gz','probe.json','rough-ibl.bin.gz','rolling/rail-field.bin.gz','rolling/rail-sun-volume.bin.gz','dc-ggx.bin.gz','imports/ground-receivers.bin.gz','imports/irradiance.json','imports/district-specular.bin.gz']
   if not all((stage/f).is_file() and q.get('files',{}).get(f)==sha(stage/f) for f in required):raise RuntimeError('stale/incomplete native optical resources')
+  doc=json.loads((stage/'imports/placements.json').read_text());assert bool(doc.get('contactAtlas'))==q.get('contactAtlasAccepted',False)
+  if doc.get('contactAtlas'):assert all(q['files'].get(f)==sha(stage/f) for f in ['imports/contact-atlas.json','imports/contact-atlas.bin.gz'])
  # copy only profile JSON, sky was already exact before native bake
  if (stage/'lighting-profile.json').resolve()!=(profile/'lighting-profile.json').resolve():shutil.copyfile(profile/'lighting-profile.json',stage/'lighting-profile.json')
  cam=p['camera']; bEV=cam['baseEV'];
@@ -59,7 +61,7 @@ def apply(stage,profile,receipt,diagnostic=False,compile_only=False):
  ('const float lo=-12.,hi=5.;const int NB=68;',f'const float lo={hl},hi={hh};const int NB={nb};'),
  ('floor((l-lo)*4.),0.,67.',f'floor((l-lo)*{glsl_num(nb/histSpan)}),0.,{glsl_num(nb-1)}'),
  ('lo+(float(b)+.5)*.25',f'lo+(float(b)+.5)*{glsl_num(histSpan/nb)}'),
- ('baseEV-1.25,baseEV+4.5',('baseEV-1.25,baseEV+4.5' if kind=='day' else 'baseEV-8.,baseEV+4.5')),
+ ('baseEV-1.25,baseEV+4.5',('baseEV-1.25,baseEV+4.5' if kind=='day' else (lo+',baseEV+4.5'))),
  ('(b.x+b.y/255.)*11.-5.',f'(b.x+b.y/255.)*{span}+({lo})'),
  ('(current+5.)/11.',f'(current-({lo}))/{span}'),
  ('(target+5.)/11.',f'(target-({lo}))/{span}'),
@@ -73,16 +75,20 @@ def apply(stage,profile,receipt,diagnostic=False,compile_only=False):
   change(stage/'crossing-render.js',[(x,f'{scale}*{x}') for x in ['vec3(2.1,1.76,1.16)','vec3(1.8,.045,.018)','vec3(4.4,.09,.028)','vec3(3.2,.81,.10)']])
  # Source-matched contact charts and true clear sheets. Loader verifies actual cooked GLB bytes.
  change(stage/'imports-gltf.mjs',[
- ('export async function loadGLTF(g,modelURL,surfaces,precalc=null){','export async function loadGLTF(g,modelURL,surfaces,precalc=null,expectedSourceSha256=null){'),
+ ('export async function loadGLTF(g,modelURL,surfaces,precalc=null){','export async function loadGLTF(g,modelURL,surfaces,precalc=null,expectedSourceSha256=null,expectedModelId=null,emissiveOverrides=[]){'),
  ('const {d,bin}=split(raw);',"if(expectedSourceSha256&&(!globalThis.crypto?.subtle||Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',raw)),v=>v.toString(16).padStart(2,'0')).join('')!==expectedSourceSha256))throw Error('Cooked source GLB hash mismatch: '+modelURL);\n const {d,bin}=split(raw);"),
  ("label:m.name||'material',mode:","label:m.name||'material',thinDielectric:m.extras?.yomichiDielectric||null,mode:"),
- ('em:(m.emissiveFactor||[0,0,0]).map(x=>x*(m.extensions?.KHR_materials_emissive_strength?.emissiveStrength??1))',f'em:(m.emissiveFactor||[0,0,0]).map(x=>x*(m.extensions?.KHR_materials_emissive_strength?.emissiveStrength??1)*{scale})'),
+ ('const makeMaterial=async m=>{let p=m.pbrMetallicRoughness||{};', """const localEmissive=emissiveOverrides.filter(e=>e.modelId===expectedModelId),usedEmissive=new Set();
+ const makeMaterial=async m=>{let p=m.pbrMetallicRoughness||{};let rawEmission=m.emissiveFactor||[0,0,0],oldStrength=m.extensions?.KHR_materials_emissive_strength?.emissiveStrength??1,emit=rawEmission.map(x=>x*oldStrength);let e=localEmissive.find(x=>x.materialName===m.name);
+  if(e){if(usedEmissive.has(e.materialName)||e.originalEmissiveStrength!==oldStrength||!rawEmission.every((x,i)=>x===e.originalEmissiveFactor[i])||!Array.isArray(e.emissionRGB)||e.emissionRGB.length!==3||!e.emissionRGB.every(x=>Number.isFinite(x)&&x>=0))throw Error('Actual luminaire source material mismatch: '+expectedModelId+'/'+m.name);usedEmissive.add(e.materialName);emit=e.emissionRGB;}"""),
+ ('em:(m.emissiveFactor||[0,0,0]).map(x=>x*(m.extensions?.KHR_materials_emissive_strength?.emissiveStrength??1))',f'em:emit.map(x=>x*{scale})'),
+ ('const mats=await Promise.all([...(d.materials||[]),{}].map(makeMaterial));g.bindVertexArray(null);',"const mats=await Promise.all([...(d.materials||[]),{}].map(makeMaterial));if(usedEmissive.size!==localEmissive.length)throw Error('Unmatched actual luminaire source: '+expectedModelId);g.bindVertexArray(null);"),
  ('let out={attrs:at,mat:mats[v.material??mats.length-1],mode,ind,count:n,tri:mode===4?n/3:n-2,box};', '''let contactUV=null;if(a._YOMI_LIGHT_UV!==undefined){const i=a._YOMI_LIGHT_UV,ac=d.accessors[i];if(ac.type!=='VEC2'||ac.componentType!==5126||ac.normalized||ac.sparse||ac.count!==at[0].count)throw Error('Invalid measured chart UV accessor');const U=readAccessor(i);for(let k=0;k<U.length;k+=2)if(!((U[k]===-1&&U[k+1]===-1)||(Number.isFinite(U[k])&&Number.isFinite(U[k+1])&&U[k]>=0&&U[k]<=1&&U[k+1]>=0&&U[k+1]<=1)))throw Error('Invalid chart UV bounds');contactUV={...attr(i),accessor:i};}
   let out={attrs:at,mat:mats[v.material??mats.length-1],mode,ind,count:n,tri:mode===4?n/3:n-2,box,contactUV,thinSheets:v.extras?.yomichiDielectricSheets||null};
   if(out.mat.thinDielectric){const t=out.mat.thinDielectric,list=out.thinSheets;if(!['Hoshino fixed display / single actual dielectric surface','Recess glass'].includes(out.mat.label)||t.sheetCount!==(out.mat.label==='Recess glass'?48:4)||t.sourceMaterialName!==out.mat.label||t.sourceTopology!=='single-open-plane'||Math.abs(t.sourceAlpha-out.mat.base[3])>1e-7||t.version!==1||t.kind!=='clear-thin-sheet'||out.mat.mode!=='BLEND'||mode!==4||!out.mat.double||!Number.isFinite(t.ior)||t.ior<1.01||t.ior>2.5||!Array.isArray(t.opticalDepth)||t.opticalDepth.length!==3||!t.opticalDepth.every(x=>Number.isFinite(x)&&x>=0&&Math.abs(x-t.opticalDepth[0])<1e-8)||!Array.isArray(list)||list.length*6!==n||list.length!==t.sheetCount)throw Error('Invalid measured thin sheet metadata');for(let j=0;j<list.length;j++){let q=list[j];if(q.firstIndex!==j*6||q.indexCount!==6||!Array.isArray(q.center)||q.center.length!==3||!q.center.every(Number.isFinite))throw Error('Invalid thin dielectric sheet ranges');}}
   else if(out.thinSheets)throw Error('Thin glass sheet without material tag');''')])
  for f in ['contact-atlas.mjs','thin-dielectric.mjs']:shutil.copyfile(D/f,stage/f)
- s=(stage/'imports-render.mjs').read_text();s=rep(s,"import {loadVertexGI} from './vertex-gi.mjs';","import {loadContactAtlas} from './contact-atlas.mjs';\nimport {thinRT,dielectricGLSL} from './thin-dielectric.mjs';")
+ s=(stage/'imports-render.mjs').read_text();s=rep(s,"import {loadVertexGI} from './vertex-gi.mjs';","import {PROFILE} from './lighting-profile.mjs';\nimport {loadContactAtlas} from './contact-atlas.mjs';\nimport {thinRT,dielectricGLSL} from './thin-dielectric.mjs';")
  a=s.index('const vertex=depthVertex.replace');b=s.index('const sampling=',a)
  s=s[:a]+'''const vertex=depthVertex.replace('layout(location=13)in vec4 pr;','layout(location=13)in vec4 pr;layout(location=14)in vec2 chartUV;layout(location=15)in float chartEnabled;')
  .replace('out vec3 wp,wn;out vec4 wt,col;out vec2 uv0,uv1;flat out vec4 field;',`out vec3 wp,wn;out vec4 wt,col;out vec2 uv0,uv1;flat out vec4 field;out vec2 iChartUV;flat out float iChartEnabled;`)
@@ -105,7 +111,8 @@ def apply(stage,profile,receipt,diagnostic=False,compile_only=False):
  // The measured field uses the actual authored smooth normal; reject extreme mapped normal deviation.
  baked*=smoothstep(.5,.8660254,dot(N,Ng));float measured=clamp(baked.a,0.,1.);E=E*(1.-measured)+baked.rgb;''')
  s=rep(s,'vec3 indirect=(ambient+sp)*ao;if(measured>.00001)indirect=ambient*mix(ao,1.,measured)+sp*ao;', 'vec3 measuredDiffuse=C.rgb*(1.-f0)*(1.-metal)*baked.rgb;vec3 indirect=(ambient-measuredDiffuse+sp)*ao+measuredDiffuse;')
- s=rep(s,'precalc&&precalc[row.id]?.sha256===row.sourceSha256?precalc[row.id]:null)', 'precalc&&precalc[row.id]?.sha256===row.sourceSha256?precalc[row.id]:null,row.sourceSha256||null)')
+ s=rep(s,'precalc&&precalc[row.id]?.sha256===row.sourceSha256?precalc[row.id]:null)', 'precalc&&precalc[row.id]?.sha256===row.sourceSha256?precalc[row.id]:null,row.sourceSha256||null,row.id,PROFILE.emissiveOverrides||[])')
+ s=rep(s,"const [doc,irr]=await Promise.all([json(base),json(new URL('./irradiance.json',base))]);","const [doc,irr]=await Promise.all([json(base),json(new URL('./irradiance.json',base))]);const emKeys=new Set();for(const e of PROFILE.emissiveOverrides||[]){let k=e.modelId+'|'+e.materialName;if(emKeys.has(k)||!doc.models.some(m=>m.id===e.modelId))throw Error('Invalid optical luminaire registry '+k);emKeys.add(k);}")
  s=rep(s,'vertexGI=await loadVertexGI(g,doc,irr,base)','vertexGI=await loadContactAtlas(g,doc,irr,base)')
  s=rep(s,'g.enableVertexAttribArray(14);g.vertexAttribPointer(14,1,g.FLOAT,false,120,116);g.vertexAttribDivisor(14,1);', '''g.enableVertexAttribArray(15);g.vertexAttribPointer(15,1,g.FLOAT,false,120,116);g.vertexAttribDivisor(15,1);
   if(geom.contactUV){let a=geom.contactUV;g.bindBuffer(g.ARRAY_BUFFER,a.buf);g.enableVertexAttribArray(14);g.vertexAttribPointer(14,2,a.type,a.norm,a.stride,a.off);}else g.disableVertexAttribArray(14);''')

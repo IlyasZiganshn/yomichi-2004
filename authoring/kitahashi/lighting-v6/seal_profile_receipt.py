@@ -8,7 +8,7 @@ import argparse,gzip,hashlib,json,struct,sys,math
 D=Path(__file__).resolve().parent
 sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
 load=lambda p:json.loads(p.read_text())
-def receipt(stage,authored,bake,native,contact=None):
+def receipt(stage,authored,bake,native,contact=None,fine=None):
  s,a,b,n=map(Path,[stage,authored,bake,native]);sys.path.insert(0,str(n));from geometry_lock import optical_lock
  q=load(a/'lighting-profile.json');profile=sha(a/'lighting-profile.json');assert q['kind'] in ('day','evening','night') and sha(s/'lighting-profile.json')==profile
  r=load(b/'main/capture-report.json');lock=load(b/'main/optical-lock.json');actual=optical_lock(a)
@@ -21,8 +21,13 @@ def receipt(stage,authored,bake,native,contact=None):
  files={}
  def exact(src,rel,expected):
   assert sha(src)==expected==sha(s/rel),f'profile mismatch: {rel}';files[rel]=expected
- leg=load(b/'legacy/legacy-field-report.json');assert leg['inputDigest']==digest
- for f,h in leg['hashes'].items():exact(b/'legacy'/f,f,h)
+ legacy=b/'legacy'
+ if fine:
+  fine=Path(fine);proof=load(fine/'independent-receipt.json');assert proof['status']=='PASS' and proof['inputDigest']==digest and proof['fineFieldSHA256']==sha(fine/'shipping-legacy/surface-field.bin.gz')
+  legacy=fine/'shipping-legacy'
+ leg=load(legacy/'legacy-field-report.json');assert leg['inputDigest']==digest
+ if fine:assert leg['fineWallAtlas']['acceptedTriangleCount']>0 and proof['acceptedTriangles']==leg['fineWallAtlas']['acceptedTriangleCount']
+ for f,h in leg['hashes'].items():exact(legacy/f,f,h)
  assert {'light.bin.gz','leaf-back.bin.gz','surface-field.bin.gz'}<=files.keys()
  c=load(b/'compat/compat-report.json');assert c['nativeCaptureDigest']==digest and c['captureSkyHash']==r['skyHash'] and c['canonicalGeometry']==r['canonicalGeometry']
  for f,h in c['sha256'].items():exact(b/'compat'/f,f,h)
@@ -42,6 +47,6 @@ def receipt(stage,authored,bake,native,contact=None):
   for f in ['contact-atlas.json','contact-atlas.bin.gz']:exact(contact/f,'imports/'+f,sha(contact/f))
   assert d['contactAtlas']=={'url':'contact-atlas.json','sha256':files['imports/contact-atlas.json']}
  else:assert 'contactAtlas'not in d,'contact atlas requires accepted physical heldout receipt'
- return {'version':1,'status':'PASS','profileSHA256':profile,'kind':q['kind'],'nativeInputDigest':digest,'canonicalGeometry':r['canonicalGeometry'],'contactAtlasAccepted':bool(contact),'nativeReports':{str(f.relative_to(b)):sha(f)for f in [b/'main/capture-report.json',b/'main/optical-lock.json',b/'legacy/legacy-field-report.json',b/'compat/compat-report.json',b/'legacy-sun/ground-report.json',b/'mixed-sun/mixed-ground-report.json']},'files':files}
+ return {'version':1,'status':'PASS','profileSHA256':profile,'kind':q['kind'],'nativeInputDigest':digest,'canonicalGeometry':r['canonicalGeometry'],'contactAtlasAccepted':bool(contact),'nativeFineWallsAccepted':bool(fine),'nativeFineWallsReportSHA256':sha(fine/'native-wall-report.json') if fine else None,'nativeReports':{str(f.relative_to(b)):sha(f)for f in [b/'main/capture-report.json',b/'main/optical-lock.json',b/'legacy/legacy-field-report.json',b/'compat/compat-report.json',b/'legacy-sun/ground-report.json',b/'mixed-sun/mixed-ground-report.json']},'files':files}
 if __name__=='__main__':
- p=argparse.ArgumentParser();p.add_argument('stage',type=Path);p.add_argument('authored',type=Path);p.add_argument('bake',type=Path);p.add_argument('output',type=Path);p.add_argument('--native-dir',type=Path,default=D.parent/'native');p.add_argument('--contact',type=Path);a=p.parse_args();r=receipt(a.stage,a.authored,a.bake,a.native_dir,a.contact);assert not a.output.exists();a.output.write_text(json.dumps(r,indent=2)+'\n');print('Exact physical profile receipt',r['kind'],r['nativeInputDigest'],sha(a.output))
+ p=argparse.ArgumentParser();p.add_argument('stage',type=Path);p.add_argument('authored',type=Path);p.add_argument('bake',type=Path);p.add_argument('output',type=Path);p.add_argument('--native-dir',type=Path,default=D.parent/'native');p.add_argument('--contact',type=Path);p.add_argument('--fine-walls',type=Path);a=p.parse_args();r=receipt(a.stage,a.authored,a.bake,a.native_dir,a.contact,a.fine_walls);assert not a.output.exists();a.output.write_text(json.dumps(r,indent=2)+'\n');print('Exact physical profile receipt',r['kind'],r['nativeInputDigest'],sha(a.output))

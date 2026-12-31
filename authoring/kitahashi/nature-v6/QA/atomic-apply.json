@@ -1,0 +1,70 @@
+{
+  "imports/nature/kuro-matsu-authentic.glb": [
+    null,
+    "1cc7b62623d378f71372dd5b3a2df294d8caa534e3a80e5727f14a7c2057ad21"
+  ],
+  "imports/nature/open-green-beech.glb": [
+    null,
+    "5a1ce87cd6e0f9bb4d0e9ed4b16c54bc4fa8c3a48592d1e9e547175fa391c825"
+  ],
+  "imports/nature/fern-compact.glb": [
+    null,
+    "40727f4a73a7a56e7cefe1c492714aaf5866479e389b62ccdbcbc3bd4486033b"
+  ],
+  "imports/nature/fern-little.glb": [
+    null,
+    "09fecf2ed86a0062049a64a3915b4f761911e30c84a607f2020cbe0a6ca55f4a"
+  ],
+  "imports/nature/fern-raised.glb": [
+    null,
+    "eb057cef63202d3d014a17ed290a14548e8ba6b771c95d622cffd21882a99bcc"
+  ],
+  "imports/nature/fern-spreading.glb": [
+    null,
+    "d4254a739968a661ca47cb25e1531eed386f8494ecc9abbd5e2c40c7c0aaf175"
+  ],
+  "imports/nature/understory-lanceolate.glb": [
+    null,
+    "c4a3603f3625c9a7f5c13bb192baf140b22e5bc34dd614b7e6d835954a53445b"
+  ],
+  "imports/nature/understory-upright.glb": [
+    null,
+    "bb7c37d35f68bdffbea30508e02a975d55e3f1f3e8d3f197f6df85b9f2635cea"
+  ],
+  "imports/nature/terracotta-pothos.glb": [
+    null,
+    "883fe0b039122fb771ae30fecd743f8425fc814e3a4c8a47e4c3651629e13098"
+  ],
+  "imports/placements.json": [
+    "d7a31d3819fa745d7739ef0aa759b707be45c0b63eec7e85867dbdc58ff25290",
+    "c4c1d1e476d3c909e3e4fb70dc85b2be019d85d85db676490aa41bb4dafb49cc"
+  ],
+  "world.json": [
+    "3403ce4bca37e7c62ddfe33a87ea79cdc721b7a10a0d87ae884ca884bccf2265",
+    "0de06211025cb389fd13b2a40fd275cd4392e58bd31bf265d7ab578f70edcccb"
+  ],
+  "imports/credits/nature-sources.json": [
+    "14d075f3be8172d8d63b7781c837b3d8a2aaa57be832825c92b66f760cd8f7e0",
+    "00db310eab1064278578568266720ea5344332896d1d92553f6ee0aaf78929bf"
+  ],
+  "imports/credits/nature-asset-facts.json": [
+    "8dfb788cd6fb3dab8b32373615f88794ebf9790cb35e975d57db2a97b6bd3f4b",
+    "837d25b39401d43400af998a67d9ea4396b6fa22ce51846d16420b252579250f"
+  ],
+  "imports/credits/canopy-visibility.json": [
+    "16dd26aab0ef8ecc81432932a58c03f14a94a4e76462fff5a6629b5bbc4768e2",
+    "c2986c1424ac23b879ce78b628f6367f4b1b26b2ee91513e28dc2c5e19209859"
+  ],
+  "imports/credits/CREDITS-NATURE-V6.txt": [
+    null,
+    "d8143c4f29c8cd69ba3aefcf41104ce349556703d61050dc287855ea9cfe7cb8"
+  ],
+  "imports/credits/nature-v6-source-lock.json": [
+    null,
+    "703aba51846f59ef3ac90c3a9fcc1c98d82f6a29f64ffde9461fb4260b782df0"
+  ],
+  "CREDITS.txt": [
+    "29acf59ad9bef276750fd760c33e9ed4749cab2cd49757c3a24f4aa53a03c3a9",
+    "fa133b20db24db21e6b801cbb58d4eb81c4889a298450dece1e8c17e8e4a6346"
+  ]
+}
