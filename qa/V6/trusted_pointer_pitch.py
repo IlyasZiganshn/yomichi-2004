@@ -7,7 +7,7 @@ import math
 
 # Native observer only: Playwright delivered events still enter the real source
 # `mousemove`/pointer lock handler. Keep actual event movement and trust in QA.
-EVENT_WITNESS="""(()=>{window.__pitchInput=[];document.addEventListener('mousemove',e=>{window.__pitchInput.push({dx:e.movementX,dy:e.movementY,clientX:e.clientX,clientY:e.clientY,screenX:e.screenX,screenY:e.screenY,trusted:e.isTrusted,locked:document.pointerLockElement?.id||null})},true);})();"""
+EVENT_WITNESS="""(()=>{window.__pitchInput=[];for(const type of ['mousemove','pointerdown','pointermove','pointerup','pointercancel','touchstart','touchmove','touchend'])document.addEventListener(type,e=>{if(type==='mousemove'&&!e.movementX&&!e.movementY)return;window.__pitchInput.push({type:e.type,pointerType:e.pointerType||((/^touch/).test(e.type)?'touch':'mouse'),dx:e.movementX||0,dy:e.movementY||0,clientX:e.clientX??e.touches?.[0]?.clientX??null,clientY:e.clientY??e.touches?.[0]?.clientY??null,trusted:e.isTrusted,locked:document.pointerLockElement?.id||null})},true);})();"""
 
 def camera_pitch(s):
     f=s['fw'];assert f is not None and len(f)==3
@@ -17,7 +17,7 @@ class TrustedPitch:
     def __init__(self,page,state,frames):
         self.p=page;self.state=state;self.frames=frames
         self.w=page.viewport_size['width'];self.h=page.viewport_size['height'];self.cx=round(self.w*.5);self.cy=round(self.h*.5)
-        self.x=self.cx;self.y=self.cy;self.synced=False;self.rows=[]
+        self.x=self.cx;self.y=self.cy;self.synced=False;self.rows=[];self.cdp=None;self.dragMode=None
 
     def _lock(self):
         if self.p.evaluate("document.pointerLockElement?.id==='world'"):
@@ -51,7 +51,7 @@ class TrustedPitch:
         self._lock();self._move(self.cx,self.cy)
         self.rows[-1]['ordinaryPointerRecenter']={'escapeReleased':True,'resumeViaVisibleStart':bool(paused),'pitchBeforeRecenter':camera_pitch(before)}
 
-    def aim(self,target,tolerance=.045):
+    def aim_locked(self,target,tolerance=.045):
         target=max(-1.20,min(1.15,float(target)));first=self.state(self.p);begin=len(self.rows)
         if abs(camera_pitch(first)-target)<=tolerance:
             return {'wanted':target,'actual':camera_pitch(first),'passed':True,'events':[],'source':'no input needed; actual camera already framed'}
@@ -75,3 +75,58 @@ class TrustedPitch:
                 if resets>=2:break
                 self._recenter();failed=0;resets+=1;origin='last'
         return {'wanted':target,'actual':camera_pitch(self.state(self.p)),'passed':False,'events':self.rows[begin:],'source':'native pointer aim stalled; no direct camera correction attempted'}
+
+
+    def _release_lock_via_map(self):
+        if not self.p.evaluate("document.pointerLockElement?.id==='world'"):return False
+        # Native headless CDP absolute mouse motion under lock was actually
+        # measured to emit alternating recenter deltas summing to zero. Use an
+        # existing visible ordinary UI action that intentionally releases lock,
+        # then the game's native unlocked pointer drag (pen/touch), not a JS
+        # pointer lock change or hidden camera setter.
+        self.p.keyboard.press('m')
+        self.p.wait_for_function("document.querySelector('dialog[open]')!==null && document.pointerLockElement===null",timeout=20000)
+        self.p.keyboard.press('Escape')
+        self.p.wait_for_function("!document.querySelector('dialog[open]')&&document.querySelector('#cover').hidden&&document.pointerLockElement===null",timeout=20000)
+        self.frames(1)
+        return True
+
+    def _drag(self,dy,mode):
+        before=self.state(self.p);idx=self.p.evaluate('window.__pitchInput.length');cx=self.cx;cy=self.cy;ny=max(7,min(self.h-7,cy+int(dy)))
+        if self.cdp is None:self.cdp=self.p.context.new_cdp_session(self.p)
+        if mode=='pen':
+            common={'x':cx,'y':cy,'pointerType':'pen'};self.cdp.send('Input.dispatchMouseEvent',{'type':'mousePressed','button':'left','buttons':1,'clickCount':1,'force':.65,**common})
+            try:self.cdp.send('Input.dispatchMouseEvent',{'type':'mouseMoved','button':'none','buttons':1,'force':.65,'x':cx,'y':ny,'pointerType':'pen'})
+            finally:self.cdp.send('Input.dispatchMouseEvent',{'type':'mouseReleased','button':'left','buttons':0,'clickCount':1,'x':cx,'y':ny,'pointerType':'pen'})
+        else:
+            def touch(t,px,py):self.cdp.send('Input.dispatchTouchEvent',{'type':t,'touchPoints':[]if t=='touchEnd'else[{'x':px,'y':py,'id':1,'radiusX':2,'radiusY':2,'force':.75}]})
+            touch('touchStart',cx,cy)
+            try:touch('touchMove',cx,ny)
+            finally:touch('touchEnd',cx,ny)
+        self.frames(1);after=self.state(self.p);events=self.p.evaluate('i=>window.__pitchInput.slice(i)',idx)
+        valid=[e for e in events if e.get('pointerType')==mode and e.get('type')in ('pointermove','touchmove')and e['trusted'] and e.get('locked') is None]
+        result={'mode':mode,'actualBefore':camera_pitch(before),'actualAfter':camera_pitch(after),'yawBefore':before['yaw'],'yawAfter':after['yaw'],'dispatchXYfromTo':[[cx,cy],[cx,ny]],'events':events,'actualNativeLookEvents':len(valid),'actualLockEvents':0,'playerXYBefore':[before['x'],before['z']],'playerXYAfter':[after['x'],after['z']]}
+        result['pitchDelta']=result['actualAfter']-result['actualBefore'];assert all(e['trusted']for e in events),'untrusted input event observed'
+        self.rows.append(result);print('trusted native drag',mode,round(result['actualBefore'],4),'->',round(result['actualAfter'],4),'trusted look events',len(valid),flush=True);return result
+
+    def aim(self,target,tolerance=.045):
+        # Cloud ordinary hybrid keyboard + native pen/touch pointer drag. The
+        # separate ordinary keyboard focus/W/P smoke proves desktop controls;
+        # physical mouse on user hardware remains not tested.
+        target=max(-1.20,min(1.15,float(target)));first=self.state(self.p);begin=len(self.rows)
+        if abs(camera_pitch(first)-target)<=tolerance:return {'wanted':target,'actual':camera_pitch(first),'passed':True,'events':[],'source':'actual camera already framed'}
+        released=self._release_lock_via_map();modes=[self.dragMode]if self.dragMode else ['pen','touch']
+        for mode in modes:
+            if not mode:continue
+            stuck=0
+            for _ in range(9):
+                now=camera_pitch(self.state(self.p));err=now-target
+                if abs(err)<=tolerance:self.dragMode=mode;return {'wanted':target,'actual':now,'passed':True,'events':self.rows[begin:],'source':'actual trusted unlocked native '+mode+' drag (ordinary keyboard+pointer, no game writes)','releasedPointerLockByOrdinaryMap':released,'physicalMouseHardwareTested':False}
+                base=.00064*float(self.p.locator('#sens').input_value());dy=round(max(-.38*self.h,min(.38*self.h,err/base)))
+                if not dy:dy=1 if err>0 else -1
+                row=self._drag(dy,mode);progress=abs(row['actualAfter']-target)<abs(now-target)-.005
+                if progress and row['actualNativeLookEvents']>0:stuck=0;self.dragMode=mode
+                else:stuck+=1
+                if stuck>=2:break
+            if self.dragMode==mode:break
+        return {'wanted':target,'actual':camera_pitch(self.state(self.p)),'passed':False,'events':self.rows[begin:],'source':'native pen/touch drag failed in cloud; no direct camera correction attempted','releasedPointerLockByOrdinaryMap':released,'physicalMouseHardwareTested':False}

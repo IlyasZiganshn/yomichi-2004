@@ -13,6 +13,7 @@ import argparse,threading,time,json,math,os,sys,traceback,hashlib,wave,array,tem
 from playwright.sync_api import sync_playwright
 from PIL import Image,ImageStat,ImageDraw
 from walk_nav import Navigator
+from trusted_pointer_pitch import TrustedPitch,camera_pitch,EVENT_WITNESS
 P=argparse.ArgumentParser();P.add_argument('root',type=Path);P.add_argument('out',type=Path);P.add_argument('route',type=Path);P.add_argument('--browser',default=os.environ.get('YOMI_TEST_CHROMIUM') or ('/tmp/chromium' if Path('/tmp/chromium').exists() else None));P.add_argument('--url');P.add_argument('--expect-manifest');P.add_argument('--seconds',type=float,default=600);P.add_argument('--visibility',type=Path);P.add_argument('--mode',choices=['both','desktop','mobile'],default='both');P.add_argument('--w',type=int,default=720);P.add_argument('--h',type=int,default=480);P.add_argument('--risk-limit',type=int,default=0);a=P.parse_args()
 root=a.root.resolve();out=a.out.resolve();out.mkdir(exist_ok=True,parents=True);sha=lambda b:hashlib.sha256(b).hexdigest();world=json.load(open(root/'world.json'));route=json.load(open(a.route));assert route['staticallyConnected'] and len(route['route'])>=74,route.get('blockedGoals');assert route.get('worldSha256',sha((root/'world.json').read_bytes()))==sha((root/'world.json').read_bytes())
 placementDoc=json.load(open(root/'imports/placements.json'));forbidden=[x['id']for x in placementDoc['models']if x['id'] in ('resident','photographer','aki-photographer','kana-resident') or x.get('url','').startswith('residents/')];assert not forbidden,('unexpected placed people models',forbidden)
@@ -26,7 +27,15 @@ class H(SimpleHTTPRequestHandler):
  def log_message(self,*a):pass
 s=ThreadingHTTPServer(('127.0.0.1',0),partial(H,directory=str(root)));threading.Thread(target=s.serve_forever,daemon=True).start();url=a.url or f'http://127.0.0.1:{s.server_port}/';assert '?' not in url and '#'not in url
 def save():R['wallSeconds']=round(time.monotonic()-t0,3);(out/'report.json').write_text(json.dumps(R,ensure_ascii=False,indent=2))
-def ev(name,detail=None):R['events'].append({'name':name,'t':round(time.monotonic()-t0,3),'detail':detail});print(name,str(detail)[:450],flush=True);save()
+def resources():
+ try:
+  m=dict((x.split(':',1)[0],x.split(':',1)[1].strip())for x in Path('/proc/meminfo').read_text().splitlines()if ':'in x)
+  return {'t':round(time.monotonic()-t0,3),'availableMiB':round(int(m['MemAvailable'].split()[0])/1024,1),'cpuCount':os.cpu_count(),'loadAverage':Path('/proc/loadavg').read_text().strip()}
+ except Exception as e:return {'t':round(time.monotonic()-t0,3),'error':str(e)}
+def ev(name,detail=None):
+ R['events'].append({'name':name,'t':round(time.monotonic()-t0,3),'detail':detail});rs=R.setdefault('systemResources',[])
+ if not rs or time.monotonic()-t0-rs[-1]['t']>25:rs.append(resources())
+ print(name,str(detail)[:450],flush=True);save()
 OBS="""(()=>{let ctx=WebGL2RenderingContext.prototype,L=new WeakMap,get=ctx.getUniformLocation,p3=ctx.uniform3fv;
 let W=window.__fieldWitness={p:null,f:null,seq:0,lastSeq:-1,frameCount:0,renderedS:0,unclampedS:0,worstGap:0,movingWorstGap:0,longGaps:[],lastT:null,lastPos:null,distance:0,lo:[1e6,1e6],hi:[-1e6,-1e6],lost:0,input:[],trail:[],cameraSamples:[],blobCreated:[],blobRevoked:[]};
 ctx.getUniformLocation=function(prog,n){let l=get.apply(this,arguments);if(l&&(n==='eye'||n==='fw'))L.set(l,n);return l};ctx.uniform3fv=function(l,v){let n=L.get(l);if(n==='eye')W.p=[v[0],v[1],v[2]];if(n==='fw'){W.f=[v[0],v[1],v[2]];W.seq++}return p3.apply(this,arguments)};
@@ -43,7 +52,7 @@ tmp=tempfile.TemporaryDirectory(prefix='yomichi-field-audio-');tone=Path(tmp.nam
 sr=8000;n=sr*90
 with wave.open(str(tone),'wb')as f:f.setparams((1,2,sr,0,'NONE','not compressed'));f.writeframes(array.array('h',(int(1000*math.sin(2*math.pi*417*i/sr)*min(1,i/(sr*.02),(n-i)/(sr*.02)))for i in range(n))).tobytes())
 def add_context(b,mobile=False):
- ctx=b.new_context(viewport={'width':390 if mobile else a.w,'height':844 if mobile else a.h},device_scale_factor=1,is_mobile=mobile,has_touch=mobile,accept_downloads=True);ctx.add_init_script(OBS);p=ctx.new_page();p.set_default_timeout(30000)
+ ctx=b.new_context(viewport={'width':390 if mobile else a.w,'height':844 if mobile else a.h},device_scale_factor=1,is_mobile=mobile,has_touch=mobile,accept_downloads=True);ctx.add_init_script(OBS);ctx.add_init_script(EVENT_WITNESS);p=ctx.new_page();p.set_default_timeout(30000)
  q={'http':[],'requests':[],'bad':[],'failed':[],'jsErrors':[],'consoleErrors':[],'consoleWarnings':[],'navigation':[],'moduleBytes':{},'downloads':[],'goals':[],'actions':[],'errors':[],'passed':False};R['cases']['mobile'if mobile else 'desktop']=q
  observed={}
  p.on('pageerror',lambda e:q['jsErrors'].append(str(e)));p.on('requestfailed',lambda x:q['failed'].append([x.url,x.failure]));p.on('request',lambda x:q['requests'].append([x.method,x.url]));p.on('download',lambda x:q['downloads'].append(x.suggested_filename))
@@ -96,7 +105,7 @@ def finalize(p,q):
  q['integratedCameraWitness']={'movingSamples':len(moving),'stillSamples':len(still),'movingVerticalDeltaMaxM':max(moving)if moving else None,'stillMedianVerticalDeltaM':sorted(still)[len(still)//2]if still else None,'source':'actual WebGL main eye uniform vs public audio player; reflection camera >.22m away excluded'}
  q['headBobIntegratedPass']=bool(moving and max(moving)>.002) if q.get('headBobEnabled') else None
  q['witness']={k:v for k,v in w.items()if k not in ('trail','cameraSamples')};tag='mobile'if p.viewport_size['width']==390 else 'desktop';(out/(tag+'-actual-trail.json')).write_text(json.dumps(w['trail'],separators=(',',':')));(out/(tag+'-actual-camera.json')).write_text(json.dumps(w['cameraSamples'],separators=(',',':')))
- q['final']=state(p);q['audio']=p.evaluate('__audioRead()');q['allTrusted']=bool(w['input'])and all(e[1]for e in w['input']);q['peopleLoads']=[x for x in q['http']if any(y in x[1]for y in ('resident-render','resident-life','photographer-render','photographer-life','/imports/residents/'))]
+ q['final']=state(p);q['audio']=p.evaluate('__audioRead()');assert q['audio'].get('expected',0)>0 and q['audio'].get('ready')==q['audio']['expected'],('not all declared runtime audio decoded',q['audio']);q['allTrusted']=bool(w['input'])and all(e[1]for e in w['input']);q['peopleLoads']=[x for x in q['http']if any(y in x[1]for y in ('resident-render','resident-life','photographer-render','photographer-life','/imports/residents/'))]
  q['externalRequests']=[x for x in q['requests']if not(x[1].startswith(url)or x[1].startswith('blob:')or x[1].startswith('data:'))];q['writes']=[x for x in q['requests']if x[0]not in ('GET','HEAD')]
  q['expectedRevokedBlobAborts']=[x for x in q['failed']if x[0]in w['blobRevoked']and x[1]=='net::ERR_ABORTED'];unexpected=[x for x in q['failed']if x not in q['expectedRevokedBlobAborts']];q['unexpectedFailures']=unexpected
  assert not(q['bad']or unexpected or q['jsErrors']or q['consoleErrors']or q['actualRenderer']['glError']or q['actualRenderer']['contextLost']or q['final']['lost']or q['peopleLoads']or q['externalRequests']or q['writes']or q['audio']['errors']) and q['allTrusted'],('runtime regressions',q)
@@ -120,6 +129,13 @@ def desktop(b):
    if abs(d)<.11:motion(set());return
    motion({'ArrowRight' if d>0 else 'ArrowLeft'});tick(3 if abs(d)>.8 else 1);motion(set())
   raise RuntimeError('trusted turning stalled '+str((y,state(p))))
+ pointer=TrustedPitch(p,state,frames)
+ def aim_pitch(v):
+  before=state(p);previousKeys=set(held);r=pointer.aim(v);q.setdefault('pitchAims',[]).append(r);save()
+  if not r['passed']:raise RuntimeError('trusted native pitch framing stalled, no hidden camera writes: '+str(r)[:500])
+  if abs((state(p)['yaw']-before['yaw']+math.pi)%(2*math.pi)-math.pi)>.09:
+   aim_yaw(before['yaw']);motion(previousKeys);frames(2)
+  return r
  def toward(x,z):
   st=state(p);aim_yaw(math.atan2(x-st['x'],-(z-st['z'])))
  def walk(x,z,tol=.16,timeout=120):
@@ -144,7 +160,8 @@ def desktop(b):
   path=N.route(cur,goal)
   for i,pt in enumerate(path):walk(*pt,tol=tol if i==len(path)-1 else .105,timeout=180)
   motion(set());return state(p)
- def photo(label,native=True):motion(set());frames(2);return take(p,q,'desktop-'+label,photo=native)
+ def photo(label,native=True,pitch=.055):
+  motion(set());aim_pitch(pitch);frames(1);r=take(p,q,'desktop-'+label,photo=native);r['requestedPitch']=pitch;r['actualPitch']=camera_pitch(r['actualBefore']);assert abs(r['actualPitch']-pitch)<.075,('framing drift at capture',label,r['actualPitch'],pitch);return r
  def read_action(action,at=None):
   hit=next(x for x in world['actions']if x['label']==action);st=state(p);target=[hit['pos'][0],hit['pos'][2]]
   if at is not None:nav(at,.12)
@@ -152,8 +169,8 @@ def desktop(b):
   if math.hypot(target[0]-st['x'],target[1]-st['z'])>hit.get('range',1.7)-.06:
    eye=next(x['eye']for x in route['actionReachability']if x['label']==action);nav(eye,.11)
   toward(*target);motion(set());p.wait_for_function("s=>{let e=document.querySelector('#use');return !e.hidden&&e.textContent.includes(s)}",arg=action,timeout=18000)
-  p.keyboard.press('e');p.wait_for_timeout(200);
-  if hit['action']=='read' and not p.locator('dialog[open]').count() and hit.get('text'):
+  beforeToast=p.locator('#toast').inner_text();p.keyboard.press('e');p.wait_for_function("old=>document.querySelector('dialog[open]')||((document.querySelector('#toast').textContent||'')!==old&&document.querySelector('#toast').textContent.trim())",arg=beforeToast,timeout=16000)
+  if hit['action']=='read' and not p.locator('dialog[open]').count() and hit.get('text') and not hit.get('placeId'):
    p.wait_for_function('t=>document.querySelector("#toast").textContent.includes(t)',arg=hit['text'][:18],timeout=8000)
   q0={'label':action,'actual':state(p),'toast':p.locator('#toast').inner_text(),'dialog':p.locator('dialog[open]').count()}
   if q0['dialog']:
@@ -166,9 +183,20 @@ def desktop(b):
   p.keyboard.press('l');p.wait_for_selector('#pocket-player',state='visible');p.locator('#clear-music').click();p.wait_for_function("document.querySelector('#local-media').getAttribute('src')===null");assert media(p)['paused'] and media(p)['items']==0;p.keyboard.press('Escape')
  try:
   p.locator('#settings summary').click();p.locator('#arrival').focus();p.locator('#arrival').press('End');p.locator('#arrival').press('Enter');assert p.locator('#arrival').input_value()=='aki';assert p.locator('#headbob').is_visible();q['headBobEnabled']=p.locator('#headbob').is_checked();p.locator('#settings summary').click()
-  local_player_before_walk(p,q);p.locator('#start').click(timeout=55000);p.wait_for_function("document.querySelector('#cover').hidden&&__audioRead().state==='running'&&__fieldWitness.frameCount>=2",timeout=90000);assert not media(p)['paused'];ev('ordinary Aki Start',state(p));photo('00-Aki-entry')
+  local_player_before_walk(p,q);p.locator('#start').click(timeout=55000);p.wait_for_function("document.querySelector('#cover').hidden&&__audioRead().state==='running'&&__fieldWitness.frameCount>=2",timeout=90000);assert not media(p)['paused'];ev('ordinary Aki Start',state(p))
+  # Prove native pointer look works in both vertical directions before the long
+  # endurance. This is actual in-game first-person input, not a diagnostic pose.
+  q['pitchCalibration']=[aim_pitch(.28),aim_pitch(-.10),aim_pitch(.055)];assert all(x['passed']for x in q['pitchCalibration']) and any(r.get('actualNativeLookEvents',0)>0 or r.get('actualLockEvents',0)>0 for x in q['pitchCalibration']for r in x['events']);q['cloudLookInputMode']='actual ordinary keyboard plus native trusted unlocked pen/touch drag; physical mouse hardware untested';ev('ordinary trusted native pitch up/down and level',[(x['wanted'],x['actual'])for x in q['pitchCalibration']]);photo('00-Aki-entry')
   first=state(p);nav([-.28,10.5],.3);after=state(p);assert math.hypot(after['x']-first['x'],after['z']-first['z'])>2 and not media(p)['paused']
-  p.keyboard.press('Escape');p.wait_for_function("!document.querySelector('#cover').hidden&&document.querySelector('#local-media').paused");stopped=media(p);p.wait_for_timeout(350);assert media(p)['t']-stopped['t']<.11;p.locator('#start').click();p.wait_for_function("document.querySelector('#cover').hidden&&!document.querySelector('#local-media').paused");q['integratedPlayerPauseResume']=True;clear_player();ev('actual local player + movement + pause/resume passed')
+  p.keyboard.press('Escape');p.wait_for_function("!document.querySelector('#cover').hidden&&document.querySelector('#local-media').paused");stopped=media(p);p.wait_for_timeout(350);assert media(p)['t']-stopped['t']<.11
+  # Actual settings toggle OFF, real walk, then restore ON using visible controls.
+  p.locator('#settings summary').click()
+  if p.locator('#headbob').is_checked():p.locator('#headbob').click()
+  assert not p.locator('#headbob').is_checked();p.locator('#settings summary').click();p.locator('#start').click();p.wait_for_function("document.querySelector('#cover').hidden&&!document.querySelector('#local-media').paused")
+  offStart=p.evaluate('__fieldWitness.cameraSamples.length');nav([-.28,9.3],.3);frames(2);offSamples=p.evaluate("(n)=>__fieldWitness.cameraSamples.slice(n)",offStart)
+  offOffsets=[abs(y[4]-y[1])for y in offSamples if math.sqrt(sum((y[k+3]-y[k])**2 for k in range(3)))<.22]
+  q['cameraMotionOffWitness']={'actualSamples':len(offOffsets),'maxVerticalOffsetM':max(offOffsets)if offOffsets else None};assert offOffsets and max(offOffsets)<.004,q['cameraMotionOffWitness']
+  p.keyboard.press('Escape');p.wait_for_function("!document.querySelector('#cover').hidden");p.locator('#settings summary').click();p.locator('#headbob').click();assert p.locator('#headbob').is_checked();p.locator('#settings summary').click();p.locator('#start').click();p.wait_for_function("document.querySelector('#cover').hidden");q['integratedPlayerPauseResume']=True;q['headBobRestoredOn']=True;clear_player();ev('actual local player + movement + pause/resume + camera off/on passed',q['cameraMotionOffWitness'])
   # A native P on every major risk region, ordinary screenshot on intermediate views.
   screenshots={'Aki old entrance','Old Hoshino studio approach','Aki west residential frontage','Old street laundry / ramen','Northern alley','Crossing northern gate','Kosen workshop approach','North east approach','East residential bend','East lane middle','East neck','Tada porch','North fruit front','Komatsu open shop','North market turn','Moriyama pump apron','Moriyama service room','Moriyama bench bay','West north lane','Weaver engawa','North west bend','West rail approach','North rail forecourt','Aki mixed street','Hoshino actual public counter','Main Aki south junction','Trade market spawn','Kitahashi gate map','East market front','Green public phone booth','Trading alley centre','Second street shop','Trading alley snack machines','Merchant alley door','Merchant actual tatami interior','East trail endpoint','Trade alley reverse','Return central lane'}
   native={'Aki west residential frontage','Old street laundry / ramen','Kosen workshop approach','Tada porch','North fruit front','Moriyama service room','Weaver engawa','Hoshino actual public counter','Trade market spawn','Kitahashi gate map','Green public phone booth','Merchant actual tatami interior','East trail endpoint','Trade alley reverse'}
@@ -176,8 +204,27 @@ def desktop(b):
    label=g['label'];goal=g['walkGoal'];tol=.085 if label.startswith('Flower garden') else .16
    st=nav(goal,tol);d=math.hypot(st['x']-goal[0],st['z']-goal[1]);q['goals'].append({'index':i,'label':label,'goal':goal,'actual':st,'errorM':d});ev('public goal '+label,{'actual':[st['x'],st['z']],'errorM':d,'renderedS':st['rendered']})
    if g['heading']is not None:aim_yaw(g['heading'])
+   extras={
+    'Old Hoshino studio approach':['Осмотреть мастерскую'],
+    'Aki west residential frontage':['Осмотреть жилую улицу'],
+    'Old street laundry / ramen':['Прочесть обеденное меню','Выбрать напиток','Прочесть объявление'],
+    'Northern alley':['Осмотреть переулок'],
+    'Kosen workshop approach':['Заглянуть в мастерскую'],
+    'Hoshino actual public counter':['Забрать отпечатки'],
+    'Trading alley centre':['Заглянуть к хозяйке лавки'],
+   }
+   if label in extras:
+    for keyword in extras[label]:
+     hit=next((z for z in world['actions']if keyword in z['label']),None)
+     # Runtime self-service archive/shop label may differ, preserve actual source place.
+     if hit is None and label=='Hoshino actual public counter':hit=next((z for z in world['actions']if 'отпечатки' in z['label']),None)
+     if hit is None and label=='Trading alley centre':hit=next((z for z in world['actions']if z['action']=='postcard'),None)
+     assert hit is not None,(label,keyword,world['actions'])
+     read_action(hit['label'])
+    nav(goal,tol)
+    if g['heading']is not None:aim_yaw(g['heading'])
    if label=='Crossing southern gate':
-    aim_yaw(0);p.wait_for_function("['warning','lowering','closed','passing'].includes(__audioRead().crossing?.phase)",timeout=180000);p.wait_for_function("['closed','passing','departing'].includes(__audioRead().crossing?.phase)",timeout=60000)
+    aim_yaw(0);aim_pitch(.035);p.wait_for_function("['warning','lowering','closed','passing'].includes(__audioRead().crossing?.phase)",timeout=180000);p.wait_for_function("['closed','passing','departing'].includes(__audioRead().crossing?.phase)",timeout=60000)
     motion({'w','Shift'});phase=[];begin=time.monotonic();centerShot=False;seen=False
     while time.monotonic()-begin<130:
      frames(1);st=state(p);c=st['crossing'];phase.append({'phase':c['phase'],'x':st['x'],'z':st['z'],'sourceX':c.get('sourceX'),'train':c.get('train')});q['railSamples']=phase
@@ -210,6 +257,9 @@ def desktop(b):
    if label=='Merchant actual tatami interior':read_action(next(x['label']for x in world['actions']if 'токонома'in x['label']))
    if label in screenshots:
     photo(f'{i:02d}-{label}',native=label in native)
+    if label=='Old Hoshino studio approach':
+     # Revisit the prior visible seam using genuine player eye + trusted look.
+     aim_yaw(1.471785);photo('01-Hoshino-ordinary-east-sky',native=True,pitch=.603);aim_pitch(.055)
     if label in ('Old street laundry / ramen','East residential bend','North west bend','Hoshino actual public counter','Trade market spawn','Trading alley centre','Merchant actual tatami interior','East trail endpoint'):
      aim_yaw((g['heading'] if g['heading'] is not None else state(p)['yaw'])+math.pi);photo(f'{i:02d}-{label}-opposite',native=False)
    # Keep evidence of progress for slow software rendering, no hidden frame advance.
@@ -221,21 +271,21 @@ def desktop(b):
   q['uvCloseViews']=[]
   for label,goal,target,crouch in visualClose:
    st=state(p);eye,offset=N.closest_reachable(goal,[st['x'],st['z']],max_dist=.8);nav(eye,.13);toward(target[0],target[2]);motion({'c'}if crouch else set());frames(3)
+   st=state(p);eye0=st['eye']or [st['x'],st['y'],st['z']];aim_pitch(math.atan2(target[1]-eye0[1],math.hypot(target[0]-eye0[0],target[2]-eye0[2])));frames(2)
    r=take(p,q,'desktop-uv-close-'+label,photo=True);st=r['actualBefore'];ee=st['eye']or [st['x'],st['y'],st['z']];dv=[x-y for x,y in zip(target,ee)];dl=math.sqrt(sum(x*x for x in dv));a0=math.acos(max(-1,min(1,sum(x*y for x,y in zip(dv,st['fw']or[0,0,1]))/max(dl,1e-10))));q['uvCloseViews'].append({'label':label,'wantedEye':goal,'actualEye':eye,'offsetM':offset,'photo':r['file'],'targetXYZ':target,'actualTargetAngleRad':a0,'framedWithin30Deg':a0<.5236,'actualCrouch':crouch});motion(set())
 
+  assert all(x['framedWithin30Deg']for x in q['uvCloseViews']),q['uvCloseViews']
   # Independent actual co-visible risk witness camera targets, if any remain.
   if a.visibility:
-   vis=json.load(open(a.visibility));assert vis['worldSha256']==R['files']['world.json'];risks=[x for x in vis['groups']if x['classification']=='EXPOSED'];q['riskWitnessesRequested']=len(risks);q['riskWitnesses']=[]
+   vis=json.load(open(a.visibility));assert vis['geometrySceneSha256']==R['files']['scene.bin.gz']
+   if vis['worldSha256']!=R['files']['world.json']:assert route.get('exactCollisionAndActionRangeTopologyIdentical') and route.get('reusedExactGeometryRouteFromWorldSha256')==vis['worldSha256'],'raw visibility proof does not bind to exact runtime topology'
+   risks=[x for x in vis['groups']if x['classification']=='EXPOSED'];q['staticVisibilityReceipt']={'rawWorldSha256':vis['worldSha256'],'actualRuntimeWorldSha256':R['files']['world.json'],'sameSceneCompressedSha256':True,'rawPlacementSha256':vis['placementSha256'],'runtimePlacementSha256':R['files']['imports/placements.json'],'classificationCounts':vis['classificationCounts'],'finiteUnresolvedNotUniversalProof':True};q['riskWitnessesRequested']=len(risks);q['riskWitnesses']=[]
    if a.risk_limit:risks=risks[:a.risk_limit]
    for i,r in enumerate(risks):
     w=r['actualClearRayWitness'];x,y,z=w['ordinaryReachableEyeXYZ'];tx,ty,tz=w['sharedProjectedPatchPointXYZ']
     st=nav([x,z],.11);toward(tx,tz);motion({'c'} if y<1.3 else set());frames(3)
     # Native camera direction through trusted mouse movement; we do not set pitch.
-    before=state(p);targetPitch=math.atan2(ty-before['y'],math.hypot(tx-before['x'],tz-before['z']));current=math.asin(max(-1,min(1,before['fw'][1]))) if before['fw'] else 0
-    # Actual mouse move delta while locked; if unavailable, record rather than fake.
-    try:
-     delta=round(max(-180,min(180,(current-targetPitch)/.0016)));p.mouse.move(a.w/2,a.h/2+delta,steps=3);frames(2)
-    except Exception as e:q['errors'].append('risk trusted look '+str(e))
+    before=state(p);eye0=before['eye']or [before['x'],before['y'],before['z']];targetPitch=math.atan2(ty-eye0[1],math.hypot(tx-eye0[0],tz-eye0[2]));aim_pitch(targetPitch);frames(2)
     shot=take(p,q,f'desktop-risk-{i:03d}',photo=True);st2=shot['actualBefore'];eye=st2['eye'] or [st2['x'],st2['y'],st2['z']];dvec=[tx-eye[0],ty-eye[1],tz-eye[2]];dl=math.sqrt(sum(z*z for z in dvec));align=sum(z*f for z,f in zip(dvec,st2['fw'] or [0,0,1]))/max(1e-10,dl);angle=math.acos(max(-1,min(1,align)));q['riskWitnesses'].append({'group':[r['sourceA']['label'],r['sourceB']['label']],'target':w['sharedProjectedPatchPointXYZ'],'wantedEye':w['ordinaryReachableEyeXYZ'],'shot':shot,'desiredPitch':targetPitch,'actualTargetAngleRad':angle,'framedWithin30Deg':angle<.5236});motion(set())
   # Foreground 600s in the very same ordinary session, continuing actual patrol
   # if the entire tested tour was quicker; cap any renderer wait gap at 2s.
@@ -245,7 +295,7 @@ def desktop(b):
     nav(goal,.35);j+=1;ev('actual endurance continuation',state(p))
     if state(p)['rendered']>=a.seconds:break
   q['endurance']=state(p);assert q['endurance']['rendered']>=a.seconds and q['endurance']['distance']>300 and q['endurance']['frames']>300
-  q['gardenPublicGoalCount']=sum(x['label'].startswith('Flower garden')for x in q['goals']);assert q['gardenPublicGoalCount']==25 and q['pumpPass']and q['railGatePass']and q['crossingAfterOpening']
+  q['actualActionCoverage']=sorted(set(x['label']for x in q['actions']if not x['label'].startswith('pump '))|({next(z['label']for z in world['actions']if z['action']=='pump-tyre')}if q.get('pumpPass')else set()));assert set(q['actualActionCoverage'])==set(z['label']for z in world['actions']),(q['actualActionCoverage'],[z['label']for z in world['actions']]);q['gardenPublicGoalCount']=sum(x['label'].startswith('Flower garden')for x in q['goals']);assert q['gardenPublicGoalCount']==25 and q['pumpPass']and q['railGatePass']and q['crossingAfterOpening']
   p.keyboard.press('m');p.wait_for_selector('.kh-map',state='visible');assert p.locator('.kh-map').evaluate('async e=>{await e.decode();return e.naturalWidth>0}');p.keyboard.press('Escape')
   photo('99-finish');motion(set());finalize(p,q)
  finally:
@@ -273,7 +323,7 @@ try:
    if a.mode!='desktop':mobile(b)
   finally:b.close()
  R['passed']=all(x['passed']for x in R['cases'].values());ev('functional exact browser gate complete',R['passed'])
-except BaseException as e:R['exception']=str(e)[:4000];R['traceback']=traceback.format_exc();save();traceback.print_exc();raise
+except BaseException as e:R['exception']=str(e)[:4000];R.setdefault('systemResources',[]).append(resources());R['traceback']=traceback.format_exc();save();traceback.print_exc();raise
 finally:
  save();s.shutdown();tmp.cleanup()
  # Contact sheet is an index to actual native frame captures, never refaked poses.
