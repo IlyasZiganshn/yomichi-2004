@@ -1,121 +1,38 @@
 {
- "assetId": "kloofendal_48d_partly_cloudy_puresky",
- "source": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
- "license": "CC0-1.0",
- "licenseUrl": "https://polyhaven.com/license",
- "authors": {
-  "Greg Zaal": "Photography",
-  "Jarod Guest": "Sky-only edit"
- },
- "sourceHDR": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/kloofendal_48d_partly_cloudy_puresky_4k.hdr",
- "sourceMD5": "816340c969d2e60d659051d13ac3c4dc",
- "sourceSHA256": "3061c00a16ecae748e84fd6c44c04804f539c118bb66325db858bad87b11bf88",
- "sourceShape": [
-  4096,
-  2048
- ],
- "calibration": "Photo solar excess is subtracted and replaced by fixed 14:30 calibrated solar disk. RGB radiometric gains determined solely by matching direct-solar irradiance in each camera-sensor channel; not a creative color grade.",
- "radiometricSensorGains": [
-  2.756268863337469,
-  2.5229423440540346,
-  2.265211579081378
- ],
- "sourceSolarDirection": [
-  0.5543017298926362,
-  0.7417712367049266,
-  0.37752486624760867
- ],
- "sourceSolarAzimuthDegrees": 34.25806823052191,
- "sourceSolarElevationDegrees": 47.88251712871405,
- "targetSolarDirection": [
-  -0.5919413022675578,
-  0.7631466064581747,
-  0.2592542221857912
- ],
- "targetSolarAzimuthDegrees": 156.34788620035312,
- "targetSolarElevationDegrees": 49.74238656944972,
- "targetSunRGB_EoverPi": [
-  3.791770896,
-  3.4980663,
-  2.849058445
- ],
- "targetSunRadiance": [
-  175923.59060452264,
-  162296.82661414606,
-  132185.35751072917
- ],
- "directRemovedAndCalibrated": [
-  3.791770896,
-  3.4980663,
-  2.849058445
- ],
- "diskExtraction": {
-  "peakRGBE": 74608.84375,
-  "diskRadiusDeg": 0.26599999998252954,
-  "replacementRadiusDeg": 0.98,
-  "coreRadiusDeg": 0.63,
-  "backgroundAnnulusDeg": [
-   0.98,
-   1.1,
-   1.23
+  "source": "clear spherical atmosphere single-scattering Rayleigh+Mie+ozone; actual Earth shadow, no LUT color grade; multiple scatter/clouds omitted",
+  "references": "SKY-SOURCES.md",
+  "detail": {
+    "file": "sky-display.bin.gz",
+    "size": [
+      1536,
+      768
+    ],
+    "sha256": "f60ecd937d25b6068daf05d894b45c0d57c382686f4ec1b25dfbcc149c2a1bd1"
+  },
+  "angular": {
+    "file": "sky-angular.bin.gz",
+    "size": [
+      96,
+      48
+    ],
+    "sha256": "8b51d590b5ab1b1ccaf73add8ebac0c858e1903d62af9249a6c32868ce399432"
+  },
+  "skyHorizontalRGB_EoverPi": [
+    0.06365981407725484,
+    0.07937532950179732,
+    0.09424728976618654
   ],
-  "measuredRemovedEoverPi": [
-   1.375689776290067,
-   1.3865026714717033,
-   1.2577449591509646
+  "solarDirection": [
+    -0.9675468668382452,
+    0.07393104746833012,
+    -0.24163456021796764
   ],
-  "measuredRemovedE_Y": 1.37490754312653,
-  "remainingPeakAfterDisc": 96.6129
- },
- "mapConvention": "y-up azimuth 0 = +X, increases toward +Z; rows uniform sin(elevation), horizon first; lower hemisphere excluded/no objects; 96x48 measured equivalent of 1536x768 solid-angle filtered same data",
- "detail": {
-  "file": "sky-display.bin.gz",
-  "size": [
-   1536,
-   768
+  "solarEoverPi": [
+    2.060895767464486,
+    0.8787999029063165,
+    0.17712872625450188
   ],
-  "sha256": "b57bcfc9a4d536daa19a889cbd886b87304159721cfd0bad9dafb3edf2e99c67"
- },
- "angular": {
-  "file": "sky-angular.bin.gz",
-  "size": [
-   96,
-   48
-  ],
-  "sha256": "fd261ba2928a3cef7e5893105d492d4984244625e5125b78e705f7b4d068e539"
- },
- "skyHorizontalRGB_EoverPi": [
-  1.1862887634173005,
-  1.2511777039521637,
-  1.6134303735734314
- ],
- "detailedHorizontalRGB_EoverPi": [
-  1.1863137362769802,
-  1.2512112611937383,
-  1.6134736379978734
- ],
- "oldSkyHorizontalRGB_EoverPi": [
-  0.9947654097168522,
-  1.3892943660418176,
-  2.257531912238509
- ],
- "skyRadianceMinMax": [
-  0.13039903342723846,
-  236.07772827148438
- ],
- "oldDiffuseY": 1.3681042607625309,
- "newDiffuseY": 1.2635369579411073,
- "diffuseVsDirectHorizontalY": 0.47121763096458164,
- "manualGainNew": 0.25348756602613626,
- "manualGainOld": 0.24694199529226854,
- "neutral18CardCheck": 0.17999999999999997,
- "neutral18CardUnderSkyOnly": 0.05765236344946076,
- "oldNeutral18CardSkyOnly": 0.06081163126569962,
- "downsampleMaxRelativeCosineError": 2.6819804628832396e-05,
- "localFilesSha256": {
-  "day-sky.bin": "077454bfc47efaa10214b67dfa225d5934ae0b589e0861908a678e7fc23cc812",
-  "sky-angular.bin.gz": "fd261ba2928a3cef7e5893105d492d4984244625e5125b78e705f7b4d068e539",
-  "sky-display.bin.gz": "b57bcfc9a4d536daa19a889cbd886b87304159721cfd0bad9dafb3edf2e99c67"
- },
- "baselineAnalyticSkySha256": "5ef3c3b409379c01bfb801bc9a8807858c63db2d92ab544a4ad94f3485da0a69"
+  "radianceScale": 1,
+  "stars": null,
+  "localTime": "2004-08-16T18:20:00+09:00"
 }

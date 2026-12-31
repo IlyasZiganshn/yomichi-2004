@@ -1,24 +1,26 @@
 {
- "geometryDigest": "ea9afb33245f772fe9ec57d74860df0fbfdcd6fece4d4454e780b202f4c6e2a0",
- "canonicalGeometry": "a54527b526373460a9831ea0b1e4cc8842052a755ee88ed276d73863420d755e",
+ "geometryDigest": "e7eb8f6e6fc48b957fcc80e2e1c6d5cd543316e2970653c7a00df418dc7c63dc",
+ "canonicalGeometry": "122a1c6f7f350917b8f6c826597ececaf0b0ba417c7eeadd329c827e0aed925b",
  "lightingProfile": {
-  "sourceSHA256": "4658d2ea090c6d2261b825e6b79baa2d95c9cedf8bbd3a176a1d487d90655a2e",
-  "kind": "day",
+  "sourceSHA256": "42f4b040aab6ffb125fbcafba2f50e54dd32bcad717988eb2f908294c0b0fae0",
+  "kind": "evening",
   "solarDirection": [
-   -0.5919413022675578,
-   0.7631466064581747,
-   0.2592542221857912
+   -0.9675468668382452,
+   0.07393104746833012,
+   -0.24163456021796764
   ],
   "solarEoverPi": [
-   3.791770896,
-   3.4980663,
-   2.849058445
+   2.060895767464486,
+   0.8787999029063165,
+   0.17712872625450188
   ],
   "solarDiskRadiusRad": 0.00464257581,
   "radianceScale": 1,
-  "skyAngularSHA256": "fd261ba2928a3cef7e5893105d492d4984244625e5125b78e705f7b4d068e539",
-  "skyDisplaySHA256": "b57bcfc9a4d536daa19a889cbd886b87304159721cfd0bad9dafb3edf2e99c67",
-  "nativeWireSHA256": "0897719624bdd690f0a6ad4ecc615d41455648fff1edda9aa70d4735aa686a9c"
+  "skyAngularSHA256": "8b51d590b5ab1b1ccaf73add8ebac0c858e1903d62af9249a6c32868ce399432",
+  "skyDisplaySHA256": "f60ecd937d25b6068daf05d894b45c0d57c382686f4ec1b25dfbcc149c2a1bd1",
+  "emissiveOverrideCount": 20,
+  "emissiveOverridesSHA256": "d1d211a6086839c6eac7b578acbf9f8992d9d8e01305a876f9b48f275271ffdf",
+  "nativeWireSHA256": "6d221e41881187ddc308953a8bc82e4008716f8780f7836b9ca590126313e2cc"
  },
  "noSkyDependence": "profile-bound direct-solar disk and physical opacity only; sky retained in exact source lock",
  "width": 640,
@@ -128,13 +130,13 @@
  ],
  "nativeStaticAndGltfStaticIncluded": true,
  "dynamicModelsIncluded": false,
- "rawHash": "5fecd988e3568eebe1713ea9f1a35896a690859283dcbde774508d55465f81a6",
- "sha256": "ce8492d983061bb986a4e4e20b3becc393fad780da8746ebcaf25c285206dcf7",
- "bytes": 264566,
- "seconds": 65.57,
+ "rawHash": "1143bcacafa86347632493f3d65b6946d8ae514df5c9b8beec4e0b09bbabcb64",
+ "sha256": "afdbdc179f61de9764ad96b26e49d7635fbab32b5386cd6f2c9119dd2065c0ba",
+ "bytes": 123694,
+ "seconds": 153.48,
  "counters": {
   "validReceivers": 1951692,
-  "partialTransmission": 116654,
+  "partialTransmission": 34037,
   "nonHorizontalRejected": 10576,
   "outsideYRejected": 3812,
   "solarRays": 62454144
@@ -143,26 +145,26 @@
   {
    "valid": 974665,
    "total": 983040,
-   "fullSun": 286279,
-   "umbra": 632229,
-   "partial": 56157,
+   "fullSun": 0,
+   "umbra": 974665,
+   "partial": 0,
    "heightRange": [
     -0.17874015748031494,
     0.8
    ],
-   "meanVisibility": 0.32008421194089515
+   "meanVisibility": 0.0
   },
   {
    "valid": 977027,
    "total": 983040,
-   "fullSun": 423507,
-   "umbra": 493023,
-   "partial": 60497,
+   "fullSun": 152234,
+   "umbra": 790756,
+   "partial": 34037,
    "heightRange": [
     -0.14409448818897636,
     0.8
    ],
-   "meanVisibility": 0.4618059745353536
+   "meanVisibility": 0.17184464587317383
   }
  ],
  "productionABI": true

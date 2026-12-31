@@ -54,7 +54,7 @@ float depth=length(p-eye);L=mix(L,sky(normalize(p-eye)),1.-exp(-depth*.00085));o
 const full=II+`out vec2 uv;void main(){vec2 p=vec2(float((gl_VertexID<<1)&2),float(gl_VertexID&2));uv=p;gl_Position=vec4(p*2.-1.,0.,1.);}`;
 const atmosphere=II+skyGLSL+`in vec2 uv;out vec4 o;uniform vec3 fw,rt,up,sunDir;uniform float aspect,tanF;void main(){vec2 k=uv*2.-1.;vec3 d=normalize(fw+rt*k.x*tanF*aspect+up*k.y*tanF);float g=max(dot(d,sunDir),0.);
 float antialias=max(.0000004,fwidth(g));float disk=smoothstep(.99998922-antialias,.99998922+antialias,g);
-vec3 s=ySky(d)+disk*vec3(176000.000000000000,162300.000000000000,132170.000000000000);
+vec3 s=ySky(d)+disk*vec3(95618.326645890251,40773.229533997197,8218.150899601620);
 o=vec4(min(vec3(60000.),s),1.);}`;
 const tonemap=II+transferGLSL+`in vec2 uv;out vec4 o;uniform sampler2D scene;uniform sampler2D meter;uniform vec2 viewUV;uniform float exposure;uniform float yScreenAA;
 vec3 mapPixel(vec2 q,float scale){vec2 t=1./vec2(textureSize(scene,0));return yPhotographic(texture(scene,clamp(q,t*.5,viewUV-t*.5)).rgb*scale);}
@@ -84,7 +84,7 @@ vec3 reconstructEdge(vec2 q,float scale){
  vec3 keep=mix(C,edgeAligned,edgeBlend*yScreenAA);
  return mix(keep,neighbourhood,.72*sub*yScreenAA);
 }
-void main(){vec2 m=texture(meter,vec2(.5)).rg;float autoEV=(m.x+m.y/255.)*11.000000000000+(-5.000000000000);float scale=exposure>0.?exposure*0.246941903009:exp2(autoEV);
+void main(){vec2 m=texture(meter,vec2(.5)).rg;float autoEV=(m.x+m.y/255.)*14.000000000000+(-5.328037196394);float scale=exposure>0.?exposure*6.372956456936:exp2(autoEV);
 o=vec4(reconstructEdge(uv*viewUV,scale),1.);}`;
 function program(g,v,f){let p=g.createProgram();for(const [type,src]of [[g.VERTEX_SHADER,v],[g.FRAGMENT_SHADER,f]]){let s=g.createShader(type);g.shaderSource(s,src);g.compileShader(s);if(!g.getShaderParameter(s,g.COMPILE_STATUS))throw Error(g.getShaderInfoLog(s));g.attachShader(p,s);}g.linkProgram(p);if(!g.getProgramParameter(p,g.LINK_STATUS))throw Error(g.getProgramInfoLog(p));return p}
 async function bytes(url){let r=await fetch(url);if(!r.ok)throw Error(r.status+' '+url);let b=await r.arrayBuffer();if(url.endsWith('.gz')&&new Uint8Array(b)[0]==31)b=await new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();return b}
