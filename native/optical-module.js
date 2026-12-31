@@ -2,7 +2,17 @@
 // (2) GPU photographic metering, no CPU readback or framebuffer-dependent JS clock.
 export const skyGLSL = `
 uniform highp sampler2D yAngularSky;
-vec3 ySky(vec3 d){float phi=fract(atan(d.z,d.x)*.1591549431+1.);return texture(yAngularSky,vec2(phi,clamp(d.y,0.,1.))).rgb;}
+vec3 ySky(vec3 d){
+ float phi=fract(atan(d.z,d.x)*.1591549431+1.);
+ vec2 skyUV=vec2(phi,clamp(d.y,0.,1.));
+ // Longitude is periodic. Implicit derivatives of fract/atan jump by a
+ // whole panorama at the wrap seam, selecting a visibly wrong coarse mip.
+ // Shortest circular finite differences exactly preserve derivatives away
+ // from that seam and remain correct at the atan branch and REPEAT border.
+ vec2 gx=dFdx(skyUV),gy=dFdy(skyUV);
+ gx.x-=round(gx.x);gy.x-=round(gy.x);
+ return textureGrad(yAngularSky,skyUV,gx,gy).rgb;
+}
 `;
 export const probeGLSL = `
 uniform highp sampler2DArray yProbe;uniform vec3 yPrPos[32];uniform int yPrCount;

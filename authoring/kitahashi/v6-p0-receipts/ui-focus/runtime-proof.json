@@ -1,0 +1,24 @@
+{
+  "checkOnly": false,
+  "beforeSHA256": {
+    "style.css": "8dff2762f150e416c79663cbc07cdbe4ce5fae3807a855aa589bd2c5bcc0c5b1",
+    "index.html": "024301d54b1a46971061aca3ed5f33cd64cd81369450db2b9e08528168594571"
+  },
+  "afterSHA256": {
+    "style.css": "2dc35e98fcc44a36f9967fabb9ef3d4e27efdebf0dcebdcf280f50b44aada947",
+    "index.html": "1dcb61ad6340b14f4d4965fec2db05d23cda08535818da53294bae9d0eb59023"
+  },
+  "htmlProof": {
+    "unchangedExistingIds": 68,
+    "unchangedNonCanvasFocusableElements": 37,
+    "canvasProgrammaticallyFocusable": true,
+    "canvasRemovedFromCoveredTabOrder": true
+  },
+  "neutralFocusBandsContrastRatio": 13.136644206804979,
+  "focusBandThicknessCSSpx": [
+    2,
+    2
+  ],
+  "fullViewportOutlineRemoved": true,
+  "gameplayChanged": false
+}

@@ -1,0 +1,23 @@
+{
+  "day": {
+    "canonicalProfileGeometry": "a54527b526373460a9831ea0b1e4cc8842052a755ee88ed276d73863420d755e",
+    "staticGeometrySHA256": "8f471dcee4c1f5cfb4bd4612049d6a176113d973b3ecfcb5e5d9e8bfe10d8e55",
+    "assetChainSHA256": "335b9e05192a7576bd751226f8153021c9a54c7c7a299769ba16ee00b4f1f7c3",
+    "profileSHA256": "4658d2ea090c6d2261b825e6b79baa2d95c9cedf8bbd3a176a1d487d90655a2e",
+    "status": "prepared-source-only"
+  },
+  "evening": {
+    "canonicalProfileGeometry": "122a1c6f7f350917b8f6c826597ececaf0b0ba417c7eeadd329c827e0aed925b",
+    "staticGeometrySHA256": "8f471dcee4c1f5cfb4bd4612049d6a176113d973b3ecfcb5e5d9e8bfe10d8e55",
+    "assetChainSHA256": "90e172742ded0080406d64402e79244f7a5c228e0ee3a0c6591ba2468f20eef7",
+    "profileSHA256": "42f4b040aab6ffb125fbcafba2f50e54dd32bcad717988eb2f908294c0b0fae0",
+    "status": "prepared-source-only"
+  },
+  "night": {
+    "canonicalProfileGeometry": "7972754ba1d30546fbded3338e6b967b16707bd129ef2b7c7c2e703d1722cc50",
+    "staticGeometrySHA256": "8f471dcee4c1f5cfb4bd4612049d6a176113d973b3ecfcb5e5d9e8bfe10d8e55",
+    "assetChainSHA256": "6d00edaac9e216a2bb57e9a302591ea72edc0f8da4d7c00fa89ac5fd38648505",
+    "profileSHA256": "1a655d354044a934429a0019b04a0c1f78650a5a9c0abde89c76006a2e7d8f7e",
+    "status": "prepared-source-only"
+  }
+}

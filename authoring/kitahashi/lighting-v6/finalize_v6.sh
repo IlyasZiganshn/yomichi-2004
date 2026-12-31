@@ -79,6 +79,9 @@ for D0 in "$T" "$BACKUP";do
   R0="$C/physical-profile-receipt-$(basename "$D0").json"
   python "$V6/seal_profile_receipt.py" "$D0" "$D" "$B" "$R0" --native-dir "$N" "${CONTACT_ARGS[@]}" "${FINE_ARGS[@]}"
   python "$V6/apply_runtime.py" "$D0" "$P" --native-receipt "$R0"
+  SKYFIX="$C/sky-seam-$(basename "$D0").mjs"
+  python "$V6/patch_sky_seam.py" "$D0/optical-module.js" "$SKYFIX"
+  cp "$SKYFIX" "$D0/optical-module.js"
   if [[ "${#FINE_ARGS[@]}" -gt 0 ]];then python "$V6/apply_native_wall_atlas.py" "$D0";fi
   python "$S/ui-v6/install_ui.py" "$D0"
   python "$S/walk-v6/install_walk.py" "$D0"

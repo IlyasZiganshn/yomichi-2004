@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "status": "PASS",
+  "profileSHA256": "4658d2ea090c6d2261b825e6b79baa2d95c9cedf8bbd3a176a1d487d90655a2e",
+  "kind": "day",
+  "nativeInputDigest": "db097c70134fff0a751a18ade62910c42efe9d12f5dc83c5180c89c34ade94fa",
+  "canonicalGeometry": "eea2f1cf69923ddca351dada85638ab0106e9220d1a8cd72d0a007ece0fb339a",
+  "staticGeometrySHA256": "18475fbd6c32f38e12a7de1b4bacc93cf36785f5a2b619256339eeb0cfcba32f",
+  "contactAtlasAccepted": true,
+  "nativeFineWallsAccepted": true,
+  "nativeFineWallsReportSHA256": "1cfc91ce46562d74a9b47919f9f42022d2f87c8007342ac88b00630e5e8115de",
+  "nativeReports": {
+    "native-solver-report.json": "bb02cac592099662a0392032f5a9b55c86adcaed78036b647c4ecf20dabb840a",
+    "main/capture-report.json": "cb0490f38f0d66413453c7f3ce64912dc49bac56714f8402092bf7dec1f083a0",
+    "main/optical-lock.json": "bb90851f6a39bcaf773d6d50f4f40ffd8ac16931661ca5aad28351463d8e9f07",
+    "legacy/legacy-field-report.json": "e7c5bb33d6a190d753357059a05b36eab68361c147f4a9a1e6aeb66965c4944f",
+    "compat/compat-report.json": "149198a2358aca631c8de9dde78f4c607edb09b1ad6ccf509c1a9b7474cbb5db",
+    "legacy-sun/ground-report.json": "75786c2c0cb4ec3d1533eb530127cc7fd1dab2940eae1a308fe56431a7a32dda",
+    "mixed-sun/mixed-ground-report.json": "a9e921139c6bed1501f9240a41c8a1540a35beb9f09c153d0668210e598d4556"
+  },
+  "files": {
+    "light.bin.gz": "3f79d11bf01af561c86332de48fe1aa4457be7b0f8e037aacee35eac17e0464b",
+    "leaf-back.bin.gz": "065fca8b8e771f936e5ea467f444788fc0ab74d336296b47027eececc5dd1f14",
+    "surface-field.bin.gz": "4ca7d66d0d0dcbd1d41be16a0ddee8e752395d52024f425fe7cb50ee0d71fc98",
+    "probe.json": "b61e46a35312cddd26fb7ecf5fa6cb44e3f5f60376ae785b1759ff79481079f3",
+    "probe.bin.gz": "4d56e6e49e4cbc3da0804191f970b7bed16eaa785362aa30bb33b16598e1fb94",
+    "rough-ibl.bin.gz": "293bb8c31c057b0f7addde67577eb169ca0f19846ec7db1e047993d0535c8adf",
+    "rolling/rail-field.bin.gz": "5eae459baee3a0e229ba3fe182758a0f52340346d3346959db4f893dc2c4c7e7",
+    "rolling/rail-sun-volume.bin.gz": "a810122857a56255695dcc398a8f25cf8f2beb4aebb2b8058bbe163b359731a1",
+    "dc-ggx.bin.gz": "769d922ed9a43c0536e9a58a98a539530cb3d4c4000aa9b1d26993c071529f90",
+    "imports/ground-receivers.bin.gz": "602d4358679dc96b58cc7dd3bf2aac8208dde715707f64270b36f7e712df4bc9",
+    "imports/irradiance.json": "da5a14771aa39fe3db78f2f4f2427e94fc8d53325dbe4a0df6702564bf754ee5",
+    "imports/district-specular.bin.gz": "50627ca18e4f7334523c431e9a242750d6fcc9c32c01ee668509fe7e3250cf94",
+    "imports/contact-atlas.json": "5eca0c259d9d4c2de6a967ad56fcdb2bb5d299aef2d80c24b1eafb4b8bbdc829",
+    "imports/contact-atlas.bin.gz": "9d3a89a6a8ca70bf2d4ceace37ec60ae69401b512ab6f3b5fa8047bf4dc904a1"
+  }
+}

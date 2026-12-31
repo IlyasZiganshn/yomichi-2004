@@ -1,0 +1,44 @@
+{
+  "manifest": "af69c3919f1d2c853f31b99ff671ff86e47d17e8cfcd0e0c39421fad8f9dd2c3",
+  "stoppedByRootInstruction": true,
+  "shellExit": 130,
+  "browserExclusiveSlotReleased": true,
+  "visualAcceptancePassed": false,
+  "functionalAcceptancePassed": false,
+  "reason": "Meaningful observed Hoshino green facade dark stipple and pale blue dashed sky line, current exact day visual candidate rejected pending engineering diagnosis; stop partial ordinary route as directed. Observed camera pitch drift due ordinary pointer-lock click; no hidden camera writes.",
+  "actualLastRecorded": {
+    "wallS": 168.14,
+    "strictForegroundRenderedS": 88.04830000000003,
+    "unclampedS": 146.7109,
+    "renderedFrames": 57,
+    "sampledTravelM": 47.11498420705113,
+    "x": 3.422531828362473,
+    "z": -3.376967275032091,
+    "goalsPassed": 4,
+    "trustedEActions": [
+      "Осмотреть мастерскую",
+      "Осмотреть жилую улицу",
+      "Прочесть обеденное меню",
+      "Выбрать напиток"
+    ],
+    "photos": 4,
+    "jsErrors": [],
+    "badHttp": [],
+    "observedBlobAbort": [
+      [
+        "blob:http://127.0.0.1:41349/22278ee6-21db-43ef-a35b-92f6587f0101",
+        "net::ERR_ABORTED"
+      ]
+    ],
+    "observedContextLoss": 0,
+    "fullFinalGLStatusNotRun": true
+  },
+  "localPlayerActualPauseResume": true,
+  "cameraOffActualMaxYOffset": {
+    "actualSamples": 2,
+    "maxVerticalOffsetM": 0.0
+  },
+  "cameraRestoredOn": true,
+  "physicalSafariNotTested": true,
+  "reportSHA256": "956e9b028f9ae313ea3f871bd9cc9a4afea0cb301783f89d24aca16888bd092e"
+}

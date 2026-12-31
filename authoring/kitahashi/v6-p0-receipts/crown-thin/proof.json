@@ -1,0 +1,86 @@
+{
+  "changedCanonicalFaces": 1006,
+  "verifiedPlateFaces": 1217,
+  "surroundingActualWorldTriangles": 2600,
+  "beforeExactPairs": 0,
+  "afterExactPairs": 0,
+  "newExactPairs": [],
+  "newUnculledExactPairs": [],
+  "increasedUnculledExactPairs": [],
+  "priorExactPairsAreaM2": 0,
+  "afterExactPairsAreaM2": 0,
+  "actualCameraProjection": [
+    {
+      "file": "desktop-00-Aki-entry.png",
+      "before": {
+        "visibleFacingDownLipProjectedAreaPixels": 1054.5140422703482,
+        "downLipProjectedMedianTriangleAreaPx": 6.001787159489204,
+        "frontCapProjectedAreaPx": 4733.392261824485,
+        "allFrontalProjectedAreaPixels": 6140.054527505494,
+        "maxProjectedSilhouetteXYBoundsPx": [
+          [
+            609.4833646464472,
+            74.21307006901765
+          ],
+          [
+            700.0446830370576,
+            220.6478123738573
+          ]
+        ]
+      },
+      "after": {
+        "visibleFacingDownLipProjectedAreaPixels": 305.3347085924736,
+        "downLipProjectedMedianTriangleAreaPx": 1.6968212136023346,
+        "frontCapProjectedAreaPx": 4754.631511971191,
+        "allFrontalProjectedAreaPixels": 5180.908322668611,
+        "maxProjectedSilhouetteXYBoundsPx": [
+          [
+            609.8156536437411,
+            74.21307006901765
+          ],
+          [
+            700.0446830370576,
+            220.6478123738573
+          ]
+        ]
+      },
+      "downFacingLipProjectedAreaReduction": 0.7104498410138818
+    },
+    {
+      "file": "desktop-01-Old-Hoshino-studio-approach.png",
+      "before": {
+        "visibleFacingDownLipProjectedAreaPixels": 2550.658431300144,
+        "downLipProjectedMedianTriangleAreaPx": 15.51321510086655,
+        "frontCapProjectedAreaPx": 10803.693444305347,
+        "allFrontalProjectedAreaPixels": 13648.664659731674,
+        "maxProjectedSilhouetteXYBoundsPx": [
+          [
+            64.68816225060439,
+            99.43553792727059
+          ],
+          [
+            336.2078218520651,
+            167.03797596741276
+          ]
+        ]
+      },
+      "after": {
+        "visibleFacingDownLipProjectedAreaPixels": 734.450069528794,
+        "downLipProjectedMedianTriangleAreaPx": 4.671607721212887,
+        "frontCapProjectedAreaPx": 10785.158829149057,
+        "allFrontalProjectedAreaPixels": 11669.06508531123,
+        "maxProjectedSilhouetteXYBoundsPx": [
+          [
+            65.1166206882395,
+            100.09834260579306
+          ],
+          [
+            336.2078218520651,
+            167.03797596741276
+          ]
+        ]
+      },
+      "downFacingLipProjectedAreaReduction": 0.7120547147685221
+    }
+  ]
+}
