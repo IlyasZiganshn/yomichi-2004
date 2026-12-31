@@ -443,12 +443,12 @@
       "sha256": "fd87b01355ef49d2436d11c43a1355edb0c79beced6da2b59fadbceaefa7f4b2"
     },
     "imports/contact-atlas.bin.gz": {
-      "bytes": 23781,
-      "sha256": "74cec378cbdfcc3005e918171d326be7fd25903d2841e9eb7452db54be62c3df"
+      "bytes": 45858,
+      "sha256": "8e5e88a7c2d32bdb27e7f5d7035dc4cdebc1d9c5302a9b8c8f0c272dd64dd975"
     },
     "imports/contact-atlas.json": {
-      "bytes": 11598,
-      "sha256": "4872e713ab20072662261a345d89de6a0a54b29f548ee483827b1ec0b76908df"
+      "bytes": 11792,
+      "sha256": "26a03773843226c40c4500c718c6a3bd461677794aaf629cd705bd4648df6369"
     },
     "imports/courtyard/bamboo-lattice.glb.gz": {
       "bytes": 65717,
@@ -1164,7 +1164,7 @@
     },
     "imports/placements.json": {
       "bytes": 145964,
-      "sha256": "fdee003f308550735d19162913fb8b6751edbdf25304f3735fd378d275f43888"
+      "sha256": "9ed626d41c2013d3f6a23f69c7caff12791339ec1f54eea6767862a1ca530de8"
     },
     "imports/texture-fallback/03579cbecf3f11b1b2050d109301e64345d5dc3c71caebe22e71698ea152cc05.bin": {
       "bytes": 4181085,
@@ -1676,7 +1676,7 @@
     },
     "lighting-profile.mjs": {
       "bytes": 1118,
-      "sha256": "f0e8995503eae9ff512b17046c0843645e4c00e26c5352c252d9bfd23dbd1480"
+      "sha256": "6d6eac154225d14b905baf9c115be59f6f8c22d870333769b807d97299cfa614"
     },
     "lighting-selector.mjs": {
       "bytes": 4483,
