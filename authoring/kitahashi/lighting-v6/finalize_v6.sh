@@ -87,6 +87,9 @@ for D0 in "$T" "$BACKUP";do
   python "$S/walk-v6/install_walk.py" "$D0"
   if [[ -f "$S/ui-v6/install_lighting_ui.py" ]];then python "$S/ui-v6/install_lighting_ui.py" "$D0";fi
   python "$S/audio-v6/install_soundscape.py" "$D0"
+  AAFIX="$C/screen-aa-$(basename "$D0").mjs"
+  python "$V6/patch_screen_aa.py" "$D0/render.js" "$AAFIX"
+  cp "$AAFIX" "$D0/render.js"
   cp "$V6/SKY-SOURCES.md" "$D0/SKY-SOURCES.md"
   printf "\nPhysical sky provenance, catalogue and attribution: SKY-SOURCES.md\n" >> "$D0/CREDITS.txt"
   node "$F/pack-visibility.mjs" "$D0"

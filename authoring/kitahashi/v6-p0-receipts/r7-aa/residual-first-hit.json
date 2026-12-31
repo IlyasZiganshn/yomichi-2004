@@ -1,0 +1,2105 @@
+{
+  "scope": "Actual new R7 base residual dark crown >25 local 7x7 median luma deficit, exact first visible physical source ray samples calibrated previous camera. This attributes receiver surface material and face, not yet verifies whether lighting/geometry texture is the cause.",
+  "actualDarkVisibleCrownAreaPx": 1063.75,
+  "classAreaPx": [
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "source": "other crown source",
+      "normalType": "down",
+      "areaPx": 460.75
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_dark",
+      "source": "target plate",
+      "normalType": "front",
+      "areaPx": 140.75
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "source": "target plate",
+      "normalType": "front",
+      "areaPx": 134.25
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_dark",
+      "source": "other crown source",
+      "normalType": "down",
+      "areaPx": 70.5
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "source": "other crown source",
+      "normalType": "front",
+      "areaPx": 64.5
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_brown",
+      "source": "target plate",
+      "normalType": "front",
+      "areaPx": 63.5
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_dark",
+      "source": "other crown source",
+      "normalType": "front",
+      "areaPx": 61.5
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "source": "other crown source",
+      "normalType": "other",
+      "areaPx": 49.5
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_brown",
+      "source": "other crown source",
+      "normalType": "front",
+      "areaPx": 6.25
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_dark",
+      "source": "other crown source",
+      "normalType": "other",
+      "areaPx": 5.0
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_brown",
+      "source": "other crown source",
+      "normalType": "down",
+      "areaPx": 4.75
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_dark",
+      "source": "target plate",
+      "normalType": "down",
+      "areaPx": 1.0
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_dark",
+      "source": "target plate",
+      "normalType": "other",
+      "areaPx": 1.0
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "source": "target plate",
+      "normalType": "other",
+      "areaPx": 0.25
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_brown",
+      "source": "target plate",
+      "normalType": "other",
+      "areaPx": 0.25
+    }
+  ],
+  "darkPixelDistanceToVisibleTargetLipP25P50P95": [
+    2.0,
+    4.0,
+    28.071337695236398
+  ],
+  "darkPxBeyond5pxFromVisibleTargetLip": 409.75,
+  "sourceFaceCount": 682,
+  "topActualSourceFaces": [
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1941,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 19.0,
+      "actualMostDarkPixel": [
+        319,
+        104
+      ],
+      "actualLumaR7": 35.6442,
+      "actualLumaOld": 35.6442,
+      "actualLocalDarkDeficit": 33.43039999999999,
+      "sourceHitWorldXYZ": [
+        3.6119892232689623,
+        6.850211101683385,
+        7.437033826121931
+      ],
+      "geometryNormal": [
+        -0.2915767729282379,
+        -0.9549118280410767,
+        -0.05591408908367157
+      ],
+      "distancePxToVisibleThinnedLip": 8.0
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 874,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 17.75,
+      "actualMostDarkPixel": [
+        123,
+        120
+      ],
+      "actualLumaR7": 35.572,
+      "actualLumaOld": 35.572,
+      "actualLocalDarkDeficit": 32.0774,
+      "sourceHitWorldXYZ": [
+        3.6147077460429675,
+        6.8705859729785885,
+        4.035110036626023
+      ],
+      "geometryNormal": [
+        -0.2915768027305603,
+        -0.9549118280410767,
+        0.055913880467414856
+      ],
+      "distancePxToVisibleThinnedLip": 5.0
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 875,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 17.5,
+      "actualMostDarkPixel": [
+        115,
+        121
+      ],
+      "actualLumaR7": 36.069399999999995,
+      "actualLumaOld": 36.069399999999995,
+      "actualLocalDarkDeficit": 32.580000000000005,
+      "sourceHitWorldXYZ": [
+        3.614797054115001,
+        6.86223587406252,
+        3.8929745008080214
+      ],
+      "geometryNormal": [
+        -0.29157376289367676,
+        -0.9549126625061035,
+        0.05591408535838127
+      ],
+      "distancePxToVisibleThinnedLip": 4.123105625617661
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1940,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 15.25,
+      "actualMostDarkPixel": [
+        322,
+        104
+      ],
+      "actualLumaR7": 35.2872,
+      "actualLumaOld": 35.2872,
+      "actualLocalDarkDeficit": 34.5026,
+      "sourceHitWorldXYZ": [
+        3.614330758980081,
+        6.846603511863641,
+        7.486428199452128
+      ],
+      "geometryNormal": [
+        -0.29157328605651855,
+        -0.9549129009246826,
+        -0.05591396987438202
+      ],
+      "distancePxToVisibleThinnedLip": 7.280109889280518
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 895,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 10.0,
+      "actualMostDarkPixel": [
+        113,
+        125
+      ],
+      "actualLumaR7": 34.712399999999995,
+      "actualLumaOld": 35.572,
+      "actualLocalDarkDeficit": 39.724399999999996,
+      "sourceHitWorldXYZ": [
+        3.6565204418785027,
+        6.828919916824304,
+        3.841321177472958
+      ],
+      "geometryNormal": [
+        0.0,
+        -0.9982900619506836,
+        0.05845380574464798
+      ],
+      "distancePxToVisibleThinnedLip": 2.23606797749979
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1961,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 9.5,
+      "actualMostDarkPixel": [
+        305,
+        108
+      ],
+      "actualLumaR7": 34.9972,
+      "actualLumaOld": 91.4236,
+      "actualLocalDarkDeficit": 43.720400000000005,
+      "sourceHitWorldXYZ": [
+        3.6519642047793837,
+        6.833110356227431,
+        7.197115574751678
+      ],
+      "geometryNormal": [
+        -0.0,
+        -0.9982900619506836,
+        -0.05845377966761589
+      ],
+      "distancePxToVisibleThinnedLip": 2.23606797749979
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 870,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 9.25,
+      "actualMostDarkPixel": [
+        111,
+        125
+      ],
+      "actualLumaR7": 38.571999999999996,
+      "actualLumaOld": 86.505,
+      "actualLocalDarkDeficit": 35.864799999999995,
+      "sourceHitWorldXYZ": [
+        3.6517937309945525,
+        6.827025167946951,
+        3.808822547268038
+      ],
+      "geometryNormal": [
+        -0.3216293454170227,
+        -0.9452466368675232,
+        0.055347904562950134
+      ],
+      "distancePxToVisibleThinnedLip": 1.0
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1936,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 8.25,
+      "actualMostDarkPixel": [
+        304,
+        108
+      ],
+      "actualLumaR7": 35.0694,
+      "actualLumaOld": 90.42360000000001,
+      "actualLocalDarkDeficit": 43.6482,
+      "sourceHitWorldXYZ": [
+        3.651176027579632,
+        6.834303326335373,
+        7.18046754394978
+      ],
+      "geometryNormal": [
+        -0.3216368854045868,
+        -0.9452440142631531,
+        -0.05534772574901581
+      ],
+      "distancePxToVisibleThinnedLip": 1.4142135623730951
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 871,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 8.0,
+      "actualMostDarkPixel": [
+        121,
+        123
+      ],
+      "actualLumaR7": 33.069399999999995,
+      "actualLumaOld": 33.069399999999995,
+      "actualLocalDarkDeficit": 33.6522,
+      "sourceHitWorldXYZ": [
+        3.6399809039924156,
+        6.841837194773477,
+        3.9931358617811803
+      ],
+      "geometryNormal": [
+        -0.3216378688812256,
+        -0.9452437162399292,
+        0.05534748360514641
+      ],
+      "distancePxToVisibleThinnedLip": 2.23606797749979
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1960,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 7.25,
+      "actualMostDarkPixel": [
+        305,
+        108
+      ],
+      "actualLumaR7": 34.9972,
+      "actualLumaOld": 91.4236,
+      "actualLocalDarkDeficit": 43.720400000000005,
+      "sourceHitWorldXYZ": [
+        3.661449438967193,
+        6.833235179610641,
+        7.194979542286946
+      ],
+      "geometryNormal": [
+        0.0,
+        -0.9982900619506836,
+        -0.05845377966761589
+      ],
+      "distancePxToVisibleThinnedLip": 2.23606797749979
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1967,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 6.75,
+      "actualMostDarkPixel": [
+        333,
+        103
+      ],
+      "actualLumaR7": 34.7846,
+      "actualLumaOld": 34.7846,
+      "actualLocalDarkDeficit": 45.2178,
+      "sourceHitWorldXYZ": [
+        3.615227386266549,
+        6.835692578209908,
+        7.668091738032813
+      ],
+      "geometryNormal": [
+        -0.29157328605651855,
+        -0.9549129009246826,
+        -0.0559142641723156
+      ],
+      "distancePxToVisibleThinnedLip": 8.246211251235321
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1966,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 6.75,
+      "actualMostDarkPixel": [
+        334,
+        103
+      ],
+      "actualLumaR7": 34.7846,
+      "actualLumaOld": 34.7846,
+      "actualLocalDarkDeficit": 63.929,
+      "sourceHitWorldXYZ": [
+        3.6160044564317197,
+        6.834497817439219,
+        7.6844446774058985
+      ],
+      "geometryNormal": [
+        -0.29157429933547974,
+        -0.9549126029014587,
+        -0.05591437593102455
+      ],
+      "distancePxToVisibleThinnedLip": 8.54400374531753
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 894,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 6.75,
+      "actualMostDarkPixel": [
+        113,
+        125
+      ],
+      "actualLumaR7": 34.712399999999995,
+      "actualLumaOld": 35.572,
+      "actualLocalDarkDeficit": 39.724399999999996,
+      "sourceHitWorldXYZ": [
+        3.666088482944559,
+        6.828543947952046,
+        3.8349014358914726
+      ],
+      "geometryNormal": [
+        0.0,
+        -0.9982900619506836,
+        0.05845380574464798
+      ],
+      "distancePxToVisibleThinnedLip": 2.23606797749979
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1499,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 6.5,
+      "actualMostDarkPixel": [
+        235,
+        96
+      ],
+      "actualLumaR7": 35.572,
+      "actualLumaOld": 35.572,
+      "actualLocalDarkDeficit": 31.077399999999997,
+      "sourceHitWorldXYZ": [
+        3.6104311918130327,
+        7.281556994923498,
+        5.944484098826461
+      ],
+      "geometryNormal": [
+        -0.29434752464294434,
+        -0.9449127912521362,
+        -0.14317628741264343
+      ],
+      "distancePxToVisibleThinnedLip": 8.0
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1937,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 5.5,
+      "actualMostDarkPixel": [
+        300,
+        108
+      ],
+      "actualLumaR7": 35.7846,
+      "actualLumaOld": 35.7846,
+      "actualLocalDarkDeficit": 40.93299999999999,
+      "sourceHitWorldXYZ": [
+        3.6481345357903305,
+        6.839244702944994,
+        7.113757004559837
+      ],
+      "geometryNormal": [
+        -0.3215973675251007,
+        -0.9452575445175171,
+        -0.05534737929701805
+      ],
+      "distancePxToVisibleThinnedLip": 2.23606797749979
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1446,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 5.25,
+      "actualMostDarkPixel": [
+        227,
+        96
+      ],
+      "actualLumaR7": 36.571999999999996,
+      "actualLumaOld": 36.571999999999996,
+      "actualLocalDarkDeficit": 32.077400000000004,
+      "sourceHitWorldXYZ": [
+        3.6150093786350483,
+        7.295403875599366,
+        5.796379617344926
+      ],
+      "geometryNormal": [
+        -0.291687548160553,
+        -0.9545066356658936,
+        -0.06193128228187561
+      ],
+      "distancePxToVisibleThinnedLip": 8.246211251235321
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1472,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 5.25,
+      "actualMostDarkPixel": [
+        234,
+        96
+      ],
+      "actualLumaR7": 35.572,
+      "actualLumaOld": 35.572,
+      "actualLocalDarkDeficit": 31.077399999999997,
+      "sourceHitWorldXYZ": [
+        3.6179483289037835,
+        7.282554928397799,
+        5.914514037798932
+      ],
+      "geometryNormal": [
+        -0.29276180267333984,
+        -0.9506382346153259,
+        -0.1028468981385231
+      ],
+      "distancePxToVisibleThinnedLip": 8.06225774829855
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1421,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 5.25,
+      "actualMostDarkPixel": [
+        215,
+        97
+      ],
+      "actualLumaR7": 40.2872,
+      "actualLumaOld": 40.2872,
+      "actualLocalDarkDeficit": 29.362199999999987,
+      "sourceHitWorldXYZ": [
+        3.6100882874561053,
+        7.306558355445075,
+        5.57051746370931
+      ],
+      "geometryNormal": [
+        -0.29114580154418945,
+        -0.9564551115036011,
+        -0.02068520151078701
+      ],
+      "distancePxToVisibleThinnedLip": 8.54400374531753
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1524,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 5.0,
+      "actualMostDarkPixel": [
+        248,
+        96
+      ],
+      "actualLumaR7": 38.64419999999999,
+      "actualLumaOld": 38.64419999999999,
+      "actualLocalDarkDeficit": 30.29,
+      "sourceHitWorldXYZ": [
+        3.6150536180711446,
+        7.240825527510559,
+        6.172951613522648
+      ],
+      "geometryNormal": [
+        -0.2963951826095581,
+        -0.9374410510063171,
+        -0.18263153731822968
+      ],
+      "distancePxToVisibleThinnedLip": 7.0710678118654755
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1987,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 5.0,
+      "actualMostDarkPixel": [
+        329,
+        107
+      ],
+      "actualLumaR7": 33.069399999999995,
+      "actualLumaOld": 89.0706,
+      "actualLocalDarkDeficit": 44.14560000000001,
+      "sourceHitWorldXYZ": [
+        3.655628934215096,
+        6.809711636373704,
+        7.596719528919774
+      ],
+      "geometryNormal": [
+        -0.0,
+        -0.9982901215553284,
+        -0.05845431983470917
+      ],
+      "distancePxToVisibleThinnedLip": 4.123105625617661
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1394,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 4.75,
+      "actualMostDarkPixel": [
+        214,
+        98
+      ],
+      "actualLumaR7": 39.571999999999996,
+      "actualLumaOld": 39.571999999999996,
+      "actualLocalDarkDeficit": 29.217800000000004,
+      "sourceHitWorldXYZ": [
+        3.6246445933045766,
+        7.30229079864135,
+        5.5470314832620335
+      ],
+      "geometryNormal": [
+        -0.2911457419395447,
+        -0.9564549922943115,
+        0.020687473937869072
+      ],
+      "distancePxToVisibleThinnedLip": 8.0
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1368,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 4.75,
+      "actualMostDarkPixel": [
+        205,
+        99
+      ],
+      "actualLumaR7": 36.571999999999996,
+      "actualLumaOld": 36.571999999999996,
+      "actualLocalDarkDeficit": 31.860800000000005,
+      "sourceHitWorldXYZ": [
+        3.624796100226544,
+        7.297029094418294,
+        5.384763191503016
+      ],
+      "geometryNormal": [
+        -0.29170551896095276,
+        -0.954501211643219,
+        0.061930932104587555
+      ],
+      "distancePxToVisibleThinnedLip": 7.280109889280518
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1342,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 4.75,
+      "actualMostDarkPixel": [
+        199,
+        99
+      ],
+      "actualLumaR7": 36.571999999999996,
+      "actualLumaOld": 36.571999999999996,
+      "actualLocalDarkDeficit": 31.077400000000004,
+      "sourceHitWorldXYZ": [
+        3.61229077953336,
+        7.293682234013254,
+        5.282232520732277
+      ],
+      "geometryNormal": [
+        -0.2927693724632263,
+        -0.9506359100341797,
+        0.1028466448187828
+      ],
+      "distancePxToVisibleThinnedLip": 8.246211251235321
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1290,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 4.75,
+      "actualMostDarkPixel": [
+        182,
+        102
+      ],
+      "actualLumaR7": 36.6442,
+      "actualLumaOld": 36.6442,
+      "actualLocalDarkDeficit": 31.1832,
+      "sourceHitWorldXYZ": [
+        3.621797229868619,
+        7.248721952430168,
+        4.988524280217121
+      ],
+      "geometryNormal": [
+        -0.2963906526565552,
+        -0.9374423623085022,
+        0.18263180553913116
+      ],
+      "distancePxToVisibleThinnedLip": 6.324555320336759
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1963,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 4.75,
+      "actualMostDarkPixel": [
+        324,
+        107
+      ],
+      "actualLumaR7": 35.6442,
+      "actualLumaOld": 99.50099999999999,
+      "actualLocalDarkDeficit": 44.07339999999999,
+      "sourceHitWorldXYZ": [
+        3.651115583145868,
+        6.814759528536948,
+        7.514600057961243
+      ],
+      "geometryNormal": [
+        -0.32163697481155396,
+        -0.9452440142631531,
+        -0.05534811317920685
+      ],
+      "distancePxToVisibleThinnedLip": 4.0
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1316,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 4.5,
+      "actualMostDarkPixel": [
+        189,
+        101
+      ],
+      "actualLumaR7": 38.42759999999999,
+      "actualLumaOld": 38.42759999999999,
+      "actualLocalDarkDeficit": 28.82500000000001,
+      "sourceHitWorldXYZ": [
+        3.6256243191308024,
+        7.2669542369527775,
+        5.1003777176156095
+      ],
+      "geometryNormal": [
+        -0.2943474352359772,
+        -0.9449127316474915,
+        0.1431760936975479
+      ],
+      "distancePxToVisibleThinnedLip": 7.0710678118654755
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_dark",
+      "materialID": 618,
+      "sourceFace": 10163,
+      "target85Plate": true,
+      "nearestRayVisibleAreaPx": 4.5,
+      "actualMostDarkPixel": [
+        292,
+        118
+      ],
+      "actualLumaR7": 31.644199999999998,
+      "actualLumaOld": 93.505,
+      "actualLocalDarkDeficit": 57.354200000000006,
+      "sourceHitWorldXYZ": [
+        3.6675561144271764,
+        6.6214132041691744,
+        6.997626968975577
+      ],
+      "geometryNormal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "distancePxToVisibleThinnedLip": 1.0
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1473,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 4.25,
+      "actualMostDarkPixel": [
+        234,
+        96
+      ],
+      "actualLumaR7": 35.572,
+      "actualLumaOld": 35.572,
+      "actualLocalDarkDeficit": 31.077399999999997,
+      "sourceHitWorldXYZ": [
+        3.6100884023876336,
+        7.283699818457833,
+        5.926303312469988
+      ],
+      "geometryNormal": [
+        -0.2927694320678711,
+        -0.9506357312202454,
+        -0.10284817963838577
+      ],
+      "distancePxToVisibleThinnedLip": 8.06225774829855
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1369,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 4.25,
+      "actualMostDarkPixel": [
+        205,
+        98
+      ],
+      "actualLumaR7": 37.571999999999996,
+      "actualLumaOld": 37.571999999999996,
+      "actualLocalDarkDeficit": 31.467999999999996,
+      "sourceHitWorldXYZ": [
+        3.610087006131661,
+        7.302465555492464,
+        5.399269235219072
+      ],
+      "geometryNormal": [
+        -0.29168763756752014,
+        -0.9545063376426697,
+        0.06193483620882034
+      ],
+      "distancePxToVisibleThinnedLip": 8.246211251235321
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1343,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 4.25,
+      "actualMostDarkPixel": [
+        196,
+        100
+      ],
+      "actualLumaR7": 36.7846,
+      "actualLumaOld": 36.7846,
+      "actualLocalDarkDeficit": 30.25540000000001,
+      "sourceHitWorldXYZ": [
+        3.6206330771405155,
+        7.285009689784225,
+        5.225818303648806
+      ],
+      "geometryNormal": [
+        -0.2927618622779846,
+        -0.9506380558013916,
+        0.10284841805696487
+      ],
+      "distancePxToVisibleThinnedLip": 7.0
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1317,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 4.25,
+      "actualMostDarkPixel": [
+        186,
+        102
+      ],
+      "actualLumaR7": 38.571999999999996,
+      "actualLumaOld": 38.571999999999996,
+      "actualLocalDarkDeficit": 29.000000000000007,
+      "sourceHitWorldXYZ": [
+        3.625021173669628,
+        7.2591996714701565,
+        5.047960469458143
+      ],
+      "geometryNormal": [
+        -0.29434922337532043,
+        -0.944912314414978,
+        0.14317567646503448
+      ],
+      "distancePxToVisibleThinnedLip": 6.082762530298219
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1291,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 4.25,
+      "actualMostDarkPixel": [
+        182,
+        102
+      ],
+      "actualLumaR7": 36.6442,
+      "actualLumaOld": 36.6442,
+      "actualLocalDarkDeficit": 31.1832,
+      "sourceHitWorldXYZ": [
+        3.612612222478616,
+        7.250658970370534,
+        4.983559516552022
+      ],
+      "geometryNormal": [
+        -0.2963917851448059,
+        -0.9374420642852783,
+        0.1826314777135849
+      ],
+      "distancePxToVisibleThinnedLip": 6.324555320336759
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1265,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 4.25,
+      "actualMostDarkPixel": [
+        177,
+        103
+      ],
+      "actualLumaR7": 36.7846,
+      "actualLumaOld": 36.7846,
+      "actualLocalDarkDeficit": 31.0428,
+      "sourceHitWorldXYZ": [
+        3.611695033355338,
+        7.232940855384376,
+        4.897732730503362
+      ],
+      "geometryNormal": [
+        -0.29882171750068665,
+        -0.9283933043479919,
+        0.22088763117790222
+      ],
+      "distancePxToVisibleThinnedLip": 6.324555320336759
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1239,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 4.25,
+      "actualMostDarkPixel": [
+        166,
+        106
+      ],
+      "actualLumaR7": 36.99719999999999,
+      "actualLumaOld": 36.99719999999999,
+      "actualLocalDarkDeficit": 32.0428,
+      "sourceHitWorldXYZ": [
+        3.6188611705951534,
+        7.183220478087286,
+        4.716709944995598
+      ],
+      "geometryNormal": [
+        -0.3015819489955902,
+        -0.9179920554161072,
+        0.2575635313987732
+      ],
+      "distancePxToVisibleThinnedLip": 7.615773105863909
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1238,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 4.25,
+      "actualMostDarkPixel": [
+        171,
+        105
+      ],
+      "actualLumaR7": 36.8568,
+      "actualLumaOld": 36.8568,
+      "actualLocalDarkDeficit": 30.642999999999994,
+      "sourceHitWorldXYZ": [
+        3.620730658062268,
+        7.203678326591696,
+        4.791813085428672
+      ],
+      "geometryNormal": [
+        -0.30156394839286804,
+        -0.917996346950531,
+        0.25756943225860596
+      ],
+      "distancePxToVisibleThinnedLip": 5.0
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_dark",
+      "materialID": 618,
+      "sourceFace": 10187,
+      "target85Plate": true,
+      "nearestRayVisibleAreaPx": 4.25,
+      "actualMostDarkPixel": [
+        281,
+        111
+      ],
+      "actualLumaR7": 33.426399999999994,
+      "actualLumaOld": 87.6402,
+      "actualLocalDarkDeficit": 52.503800000000005,
+      "sourceHitWorldXYZ": [
+        3.6674238633331657,
+        6.816848943945679,
+        6.791378467774369
+      ],
+      "geometryNormal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "distancePxToVisibleThinnedLip": 2.0
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 844,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 4.25,
+      "actualMostDarkPixel": [
+        93,
+        127
+      ],
+      "actualLumaR7": 37.7846,
+      "actualLumaOld": 37.7846,
+      "actualLocalDarkDeficit": 34.0774,
+      "sourceHitWorldXYZ": [
+        3.648209549011248,
+        6.809518069611741,
+        3.4890059509755273
+      ],
+      "geometryNormal": [
+        -0.321637898683548,
+        -0.9452437162399292,
+        0.05534816160798073
+      ],
+      "distancePxToVisibleThinnedLip": 4.47213595499958
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_dark",
+      "materialID": 618,
+      "sourceFace": 10019,
+      "target85Plate": true,
+      "nearestRayVisibleAreaPx": 4.25,
+      "actualMostDarkPixel": [
+        305,
+        134
+      ],
+      "actualLumaR7": 37.571999999999996,
+      "actualLumaOld": 89.858,
+      "actualLocalDarkDeficit": 56.06940000000001,
+      "sourceHitWorldXYZ": [
+        3.667292055354388,
+        6.187603433519783,
+        7.248849581978751
+      ],
+      "geometryNormal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "distancePxToVisibleThinnedLip": 2.0
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1577,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 4.0,
+      "actualMostDarkPixel": [
+        254,
+        97
+      ],
+      "actualLumaR7": 37.6442,
+      "actualLumaOld": 37.6442,
+      "actualLocalDarkDeficit": 31.217799999999997,
+      "sourceHitWorldXYZ": [
+        3.61702023560608,
+        7.21221751306634,
+        6.292095617622309
+      ],
+      "geometryNormal": [
+        -0.3015636205673218,
+        -0.9179975986480713,
+        -0.25756508111953735
+      ],
+      "distancePxToVisibleThinnedLip": 5.0990195135927845
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1939,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 4.0,
+      "actualMostDarkPixel": [
+        319,
+        105
+      ],
+      "actualLumaR7": 34.6442,
+      "actualLumaOld": 34.6442,
+      "actualLocalDarkDeficit": 34.43039999999999,
+      "sourceHitWorldXYZ": [
+        3.6341289942078934,
+        6.841994343445327,
+        7.433306583247602
+      ],
+      "geometryNormal": [
+        -0.9653394818305969,
+        -0.2605513036251068,
+        -0.015256321057677269
+      ],
+      "distancePxToVisibleThinnedLip": 7.0
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1938,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 4.0,
+      "actualMostDarkPixel": [
+        303,
+        107
+      ],
+      "actualLumaR7": 34.7846,
+      "actualLumaOld": 34.7846,
+      "actualLocalDarkDeficit": 34.0774,
+      "sourceHitWorldXYZ": [
+        3.637752132268923,
+        6.844226588490098,
+        7.1659277419553895
+      ],
+      "geometryNormal": [
+        -0.965337336063385,
+        -0.2605590522289276,
+        -0.015256433747708797
+      ],
+      "distancePxToVisibleThinnedLip": 2.0
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1962,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 4.0,
+      "actualMostDarkPixel": [
+        334,
+        106
+      ],
+      "actualLumaR7": 33.571999999999996,
+      "actualLumaOld": 33.571999999999996,
+      "actualLocalDarkDeficit": 48.4304,
+      "sourceHitWorldXYZ": [
+        3.643536049962594,
+        6.8075844814369635,
+        7.681179903449662
+      ],
+      "geometryNormal": [
+        -0.32163888216018677,
+        -0.9452434182167053,
+        -0.05534820631146431
+      ],
+      "distancePxToVisibleThinnedLip": 5.830951894845301
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1186,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 4.0,
+      "actualMostDarkPixel": [
+        157,
+        109
+      ],
+      "actualLumaR7": 36.6442,
+      "actualLumaOld": 36.6442,
+      "actualLocalDarkDeficit": 33.1832,
+      "sourceHitWorldXYZ": [
+        3.631049672528645,
+        7.124018957268337,
+        4.554679725050899
+      ],
+      "geometryNormal": [
+        -0.3075564503669739,
+        -0.8945417404174805,
+        0.32435187697410583
+      ],
+      "distancePxToVisibleThinnedLip": 5.0
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 2374,
+      "target85Plate": true,
+      "nearestRayVisibleAreaPx": 4.0,
+      "actualMostDarkPixel": [
+        304,
+        117
+      ],
+      "actualLumaR7": 32.0694,
+      "actualLumaOld": 95.64539999999998,
+      "actualLocalDarkDeficit": 59.57599999999999,
+      "sourceHitWorldXYZ": [
+        3.6674841566606253,
+        6.60810042818971,
+        7.196465797147138
+      ],
+      "geometryNormal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "distancePxToVisibleThinnedLip": 1.0
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 2254,
+      "target85Plate": true,
+      "nearestRayVisibleAreaPx": 4.0,
+      "actualMostDarkPixel": [
+        313,
+        129
+      ],
+      "actualLumaR7": 36.359399999999994,
+      "actualLumaOld": 96.36059999999999,
+      "actualLocalDarkDeficit": 60.213800000000006,
+      "sourceHitWorldXYZ": [
+        3.667484018130544,
+        6.29151886561889,
+        7.366888596402084
+      ],
+      "geometryNormal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "distancePxToVisibleThinnedLip": 2.0
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1525,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 3.75,
+      "actualMostDarkPixel": [
+        243,
+        96
+      ],
+      "actualLumaR7": 37.282,
+      "actualLumaOld": 37.282,
+      "actualLocalDarkDeficit": 29.435600000000008,
+      "sourceHitWorldXYZ": [
+        3.617652551553311,
+        7.258101281790566,
+        6.080058785170914
+      ],
+      "geometryNormal": [
+        -0.296390563249588,
+        -0.9374426007270813,
+        -0.18263082206249237
+      ],
+      "distancePxToVisibleThinnedLip": 7.0710678118654755
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1420,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 3.75,
+      "actualMostDarkPixel": [
+        217,
+        98
+      ],
+      "actualLumaR7": 40.2872,
+      "actualLumaOld": 40.2872,
+      "actualLocalDarkDeficit": 28.5026,
+      "sourceHitWorldXYZ": [
+        3.6285471135030574,
+        7.300298478036243,
+        5.600152081703953
+      ],
+      "geometryNormal": [
+        -0.29115769267082214,
+        -0.956451416015625,
+        -0.020687470212578773
+      ],
+      "distancePxToVisibleThinnedLip": 7.0710678118654755
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1395,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 3.75,
+      "actualMostDarkPixel": [
+        207,
+        98
+      ],
+      "actualLumaR7": 40.4276,
+      "actualLumaOld": 40.4276,
+      "actualLocalDarkDeficit": 28.2218,
+      "sourceHitWorldXYZ": [
+        3.6131176678135337,
+        7.3031596324347205,
+        5.424958746318794
+      ],
+      "geometryNormal": [
+        -0.2911572754383087,
+        -0.9564515948295593,
+        0.02068512700498104
+      ],
+      "distancePxToVisibleThinnedLip": 8.0
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_dark",
+      "materialID": 618,
+      "sourceFace": 10359,
+      "target85Plate": true,
+      "nearestRayVisibleAreaPx": 3.75,
+      "actualMostDarkPixel": [
+        210,
+        103
+      ],
+      "actualLumaR7": 34.7846,
+      "actualLumaOld": 77.64939999999999,
+      "actualLocalDarkDeficit": 41.3622,
+      "sourceHitWorldXYZ": [
+        3.667555993315788,
+        7.216540945569475,
+        5.475708440402
+      ],
+      "geometryNormal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "distancePxToVisibleThinnedLip": 3.605551275463989
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1264,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 3.75,
+      "actualMostDarkPixel": [
+        177,
+        104
+      ],
+      "actualLumaR7": 35.6442,
+      "actualLumaOld": 35.6442,
+      "actualLocalDarkDeficit": 32.0052,
+      "sourceHitWorldXYZ": [
+        3.6267832299429306,
+        7.226629742416231,
+        4.891619979855543
+      ],
+      "geometryNormal": [
+        -0.2988242208957672,
+        -0.928392767906189,
+        0.22088688611984253
+      ],
+      "distancePxToVisibleThinnedLip": 5.385164807134504
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1213,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 3.75,
+      "actualMostDarkPixel": [
+        162,
+        107
+      ],
+      "actualLumaR7": 36.6442,
+      "actualLumaOld": 36.6442,
+      "actualLocalDarkDeficit": 32.78859999999999,
+      "sourceHitWorldXYZ": [
+        3.615584585463473,
+        7.160647877034915,
+        4.643255571169089
+      ],
+      "geometryNormal": [
+        -0.3045191466808319,
+        -0.9065763354301453,
+        0.29221150279045105
+      ],
+      "distancePxToVisibleThinnedLip": 7.0710678118654755
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_dark",
+      "materialID": 618,
+      "sourceFace": 10307,
+      "target85Plate": true,
+      "nearestRayVisibleAreaPx": 3.75,
+      "actualMostDarkPixel": [
+        183,
+        112
+      ],
+      "actualLumaR7": 34.7846,
+      "actualLumaOld": 82.71640000000001,
+      "actualLocalDarkDeficit": 47.502600000000015,
+      "sourceHitWorldXYZ": [
+        3.6675559974851932,
+        7.039706406920571,
+        5.033472238417485
+      ],
+      "geometryNormal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "distancePxToVisibleThinnedLip": 2.0
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 873,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 3.75,
+      "actualMostDarkPixel": [
+        100,
+        124
+      ],
+      "actualLumaR7": 35.6442,
+      "actualLumaOld": 35.6442,
+      "actualLocalDarkDeficit": 30.005200000000002,
+      "sourceHitWorldXYZ": [
+        3.6336665854036263,
+        6.840613146206357,
+        3.623854245349265
+      ],
+      "geometryNormal": [
+        -0.9653372764587402,
+        -0.26055920124053955,
+        0.015256772749125957
+      ],
+      "distancePxToVisibleThinnedLip": 6.324555320336759
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1498,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 3.5,
+      "actualMostDarkPixel": [
+        239,
+        97
+      ],
+      "actualLumaR7": 38.42759999999999,
+      "actualLumaOld": 38.42759999999999,
+      "actualLocalDarkDeficit": 29.22180000000001,
+      "sourceHitWorldXYZ": [
+        3.6263905100339073,
+        7.267619597295301,
+        6.003654778612652
+      ],
+      "geometryNormal": [
+        -0.2943492829799652,
+        -0.9449121952056885,
+        -0.14317655563354492
+      ],
+      "distancePxToVisibleThinnedLip": 6.082762530298219
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1550,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 3.5,
+      "actualMostDarkPixel": [
+        253,
+        97
+      ],
+      "actualLumaR7": 37.571999999999996,
+      "actualLumaOld": 37.571999999999996,
+      "actualLocalDarkDeficit": 31.29,
+      "sourceHitWorldXYZ": [
+        3.6184967551276417,
+        7.218424052569853,
+        6.264078865484775
+      ],
+      "geometryNormal": [
+        -0.2988215684890747,
+        -0.9283937215805054,
+        -0.22088615596294403
+      ],
+      "distancePxToVisibleThinnedLip": 5.0
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1602,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 3.5,
+      "actualMostDarkPixel": [
+        260,
+        98
+      ],
+      "actualLumaR7": 38.0694,
+      "actualLumaOld": 38.0694,
+      "actualLocalDarkDeficit": 29.86479999999999,
+      "sourceHitWorldXYZ": [
+        3.6325359726064996,
+        7.1770550084769855,
+        6.398174803059305
+      ],
+      "geometryNormal": [
+        -0.3045242428779602,
+        -0.906575620174408,
+        -0.29220813512802124
+      ],
+      "distancePxToVisibleThinnedLip": 7.0
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_dark",
+      "materialID": 618,
+      "sourceFace": 10358,
+      "target85Plate": true,
+      "nearestRayVisibleAreaPx": 3.5,
+      "actualMostDarkPixel": [
+        222,
+        105
+      ],
+      "actualLumaR7": 33.99719999999999,
+      "actualLumaOld": 88.0024,
+      "actualLocalDarkDeficit": 46.79260000000001,
+      "sourceHitWorldXYZ": [
+        3.6675559598586074,
+        7.141710611533977,
+        5.708998711863897
+      ],
+      "geometryNormal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "distancePxToVisibleThinnedLip": 2.0
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_dark",
+      "materialID": 618,
+      "sourceFace": 10267,
+      "target85Plate": true,
+      "nearestRayVisibleAreaPx": 3.5,
+      "actualMostDarkPixel": [
+        237,
+        111
+      ],
+      "actualLumaR7": 35.0694,
+      "actualLumaOld": 91.1428,
+      "actualLocalDarkDeficit": 52.50779999999999,
+      "sourceHitWorldXYZ": [
+        3.667292005401573,
+        6.934286707320027,
+        6.017077422309484
+      ],
+      "geometryNormal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "distancePxToVisibleThinnedLip": 3.0
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1212,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 3.5,
+      "actualMostDarkPixel": [
+        163,
+        107
+      ],
+      "actualLumaR7": 36.8568,
+      "actualLumaOld": 36.8568,
+      "actualLocalDarkDeficit": 32.3958,
+      "sourceHitWorldXYZ": [
+        3.626940769458605,
+        7.160671871880163,
+        4.655165037191196
+      ],
+      "geometryNormal": [
+        -0.3045300245285034,
+        -0.9065738916397095,
+        0.2922075688838959
+      ],
+      "distancePxToVisibleThinnedLip": 7.0
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_dark",
+      "materialID": 618,
+      "sourceFace": 10344,
+      "target85Plate": true,
+      "nearestRayVisibleAreaPx": 3.5,
+      "actualMostDarkPixel": [
+        198,
+        107
+      ],
+      "actualLumaR7": 33.99719999999999,
+      "actualLumaOld": 84.78979999999999,
+      "actualLocalDarkDeficit": 47.0774,
+      "sourceHitWorldXYZ": [
+        3.6672920796040573,
+        7.145178537968162,
+        5.276205766645168
+      ],
+      "geometryNormal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "distancePxToVisibleThinnedLip": 1.0
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_dark",
+      "materialID": 618,
+      "sourceFace": 10162,
+      "target85Plate": true,
+      "nearestRayVisibleAreaPx": 3.5,
+      "actualMostDarkPixel": [
+        304,
+        117
+      ],
+      "actualLumaR7": 32.0694,
+      "actualLumaOld": 95.64539999999998,
+      "actualLocalDarkDeficit": 59.57599999999999,
+      "sourceHitWorldXYZ": [
+        3.6675560357111734,
+        6.621035575697345,
+        7.195323573045567
+      ],
+      "geometryNormal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "distancePxToVisibleThinnedLip": 1.0
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_brown",
+      "materialID": 619,
+      "sourceFace": 16573,
+      "target85Plate": true,
+      "nearestRayVisibleAreaPx": 3.5,
+      "actualMostDarkPixel": [
+        258,
+        117
+      ],
+      "actualLumaR7": 34.9972,
+      "actualLumaOld": 88.7084,
+      "actualLocalDarkDeficit": 53.4986,
+      "sourceHitWorldXYZ": [
+        3.6674119964061846,
+        6.722854779281377,
+        6.4155092554909
+      ],
+      "geometryNormal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "distancePxToVisibleThinnedLip": 2.0
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_dark",
+      "materialID": 618,
+      "sourceFace": 10126,
+      "target85Plate": true,
+      "nearestRayVisibleAreaPx": 3.5,
+      "actualMostDarkPixel": [
+        269,
+        120
+      ],
+      "actualLumaR7": 35.2098,
+      "actualLumaOld": 86.7898,
+      "actualLocalDarkDeficit": 53.286,
+      "sourceHitWorldXYZ": [
+        3.6675559560932562,
+        6.607046924066987,
+        6.617827520760341
+      ],
+      "geometryNormal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "distancePxToVisibleThinnedLip": 2.0
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_brown",
+      "materialID": 619,
+      "sourceFace": 16490,
+      "target85Plate": true,
+      "nearestRayVisibleAreaPx": 3.5,
+      "actualMostDarkPixel": [
+        273,
+        128
+      ],
+      "actualLumaR7": 33.3542,
+      "actualLumaOld": 88.9984,
+      "actualLocalDarkDeficit": 55.141600000000004,
+      "sourceHitWorldXYZ": [
+        3.667099813301961,
+        6.395572868372419,
+        6.713409351208597
+      ],
+      "geometryNormal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "distancePxToVisibleThinnedLip": 2.0
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_brown",
+      "materialID": 619,
+      "sourceFace": 16489,
+      "target85Plate": true,
+      "nearestRayVisibleAreaPx": 3.5,
+      "actualMostDarkPixel": [
+        300,
+        130
+      ],
+      "actualLumaR7": 33.99719999999999,
+      "actualLumaOld": 93.4328,
+      "actualLocalDarkDeficit": 56.63900000000001,
+      "sourceHitWorldXYZ": [
+        3.6670999847796195,
+        6.304571617969451,
+        7.159213631201453
+      ],
+      "geometryNormal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "distancePxToVisibleThinnedLip": 2.0
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_dark",
+      "materialID": 618,
+      "sourceFace": 10090,
+      "target85Plate": true,
+      "nearestRayVisibleAreaPx": 3.5,
+      "actualMostDarkPixel": [
+        252,
+        134
+      ],
+      "actualLumaR7": 32.0694,
+      "actualLumaOld": 93.505,
+      "actualLocalDarkDeficit": 55.720399999999984,
+      "sourceHitWorldXYZ": [
+        3.6672920229560266,
+        6.302915471884887,
+        6.385284312998008
+      ],
+      "geometryNormal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "distancePxToVisibleThinnedLip": 2.0
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_dark",
+      "materialID": 618,
+      "sourceFace": 10055,
+      "target85Plate": true,
+      "nearestRayVisibleAreaPx": 3.5,
+      "actualMostDarkPixel": [
+        240,
+        135
+      ],
+      "actualLumaR7": 34.069399999999995,
+      "actualLumaOld": 81.71239999999999,
+      "actualLocalDarkDeficit": 51.720400000000005,
+      "sourceHitWorldXYZ": [
+        3.6674238946831776,
+        6.290363464026328,
+        6.191465654188561
+      ],
+      "geometryNormal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "distancePxToVisibleThinnedLip": 1.0
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 2241,
+      "target85Plate": true,
+      "nearestRayVisibleAreaPx": 3.5,
+      "actualMostDarkPixel": [
+        279,
+        136
+      ],
+      "actualLumaR7": 36.571999999999996,
+      "actualLumaOld": 89.0024,
+      "actualLocalDarkDeficit": 53.933,
+      "sourceHitWorldXYZ": [
+        3.6674840285907053,
+        6.202010703098349,
+        6.835481304543975
+      ],
+      "geometryNormal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "distancePxToVisibleThinnedLip": 1.0
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_dark",
+      "materialID": 618,
+      "sourceFace": 10054,
+      "target85Plate": true,
+      "nearestRayVisibleAreaPx": 3.5,
+      "actualMostDarkPixel": [
+        242,
+        139
+      ],
+      "actualLumaR7": 35.0694,
+      "actualLumaOld": 86.64939999999999,
+      "actualLocalDarkDeficit": 50.7204,
+      "sourceHitWorldXYZ": [
+        3.667423969893459,
+        6.20163933256682,
+        6.24073327493007
+      ],
+      "geometryNormal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "distancePxToVisibleThinnedLip": 2.0
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_brown",
+      "materialID": 619,
+      "sourceFace": 16454,
+      "target85Plate": true,
+      "nearestRayVisibleAreaPx": 3.5,
+      "actualMostDarkPixel": [
+        117,
+        145
+      ],
+      "actualLumaR7": 32.8568,
+      "actualLumaOld": 82.858,
+      "actualLocalDarkDeficit": 50.001200000000004,
+      "sourceHitWorldXYZ": [
+        3.6671000075147058,
+        6.290806641919497,
+        4.120014147463911
+      ],
+      "geometryNormal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "distancePxToVisibleThinnedLip": 2.0
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_brown",
+      "materialID": 619,
+      "sourceFace": 16477,
+      "target85Plate": true,
+      "nearestRayVisibleAreaPx": 3.5,
+      "actualMostDarkPixel": [
+        105,
+        146
+      ],
+      "actualLumaR7": 33.7846,
+      "actualLumaOld": 83.2832,
+      "actualLocalDarkDeficit": 48.711200000000005,
+      "sourceHitWorldXYZ": [
+        3.66725618454972,
+        6.303103160595315,
+        3.9062867532610692
+      ],
+      "geometryNormal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "distancePxToVisibleThinnedLip": 2.0
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1526,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 3.25,
+      "actualMostDarkPixel": [
+        248,
+        96
+      ],
+      "actualLumaR7": 38.64419999999999,
+      "actualLumaOld": 38.64419999999999,
+      "actualLocalDarkDeficit": 30.29,
+      "sourceHitWorldXYZ": [
+        3.608709697071161,
+        7.24559282067009,
+        6.174375444024635
+      ],
+      "geometryNormal": [
+        -0.9343762397766113,
+        -0.34971317648887634,
+        -0.0681304782629013
+      ],
+      "distancePxToVisibleThinnedLip": 7.0710678118654755
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1447,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 3.25,
+      "actualMostDarkPixel": [
+        226,
+        96
+      ],
+      "actualLumaR7": 36.571999999999996,
+      "actualLumaOld": 36.571999999999996,
+      "actualLocalDarkDeficit": 35.1496,
+      "sourceHitWorldXYZ": [
+        3.6137860325658684,
+        7.297525178039477,
+        5.769445447234746
+      ],
+      "geometryNormal": [
+        -0.2917066216468811,
+        -0.9545005559921265,
+        -0.061934683471918106
+      ],
+      "distancePxToVisibleThinnedLip": 8.54400374531753
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1497,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 3.25,
+      "actualMostDarkPixel": [
+        239,
+        97
+      ],
+      "actualLumaR7": 38.42759999999999,
+      "actualLumaOld": 38.42759999999999,
+      "actualLocalDarkDeficit": 29.22180000000001,
+      "sourceHitWorldXYZ": [
+        3.6339278316339834,
+        7.264606913120085,
+        6.001377798132641
+      ],
+      "geometryNormal": [
+        -0.9660151600837708,
+        -0.255568265914917,
+        -0.038724642246961594
+      ],
+      "distancePxToVisibleThinnedLip": 6.082762530298219
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1628,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 3.25,
+      "actualMostDarkPixel": [
+        268,
+        98
+      ],
+      "actualLumaR7": 39.571999999999996,
+      "actualLumaOld": 39.571999999999996,
+      "actualLocalDarkDeficit": 30.07739999999999,
+      "sourceHitWorldXYZ": [
+        3.61585726662728,
+        7.131098206492604,
+        6.550203005691311
+      ],
+      "geometryNormal": [
+        -0.3075816333293915,
+        -0.8945346474647522,
+        -0.32434743642807007
+      ],
+      "distancePxToVisibleThinnedLip": 7.280109889280518
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 1942,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 3.25,
+      "actualMostDarkPixel": [
+        316,
+        104
+      ],
+      "actualLumaR7": 35.9972,
+      "actualLumaOld": 35.9972,
+      "actualLocalDarkDeficit": 31.792599999999986,
+      "sourceHitWorldXYZ": [
+        3.609845827358145,
+        6.854115229007142,
+        7.387511525742379
+      ],
+      "geometryNormal": [
+        -0.9322153329849243,
+        -0.3612852990627289,
+        -0.021154770627617836
+      ],
+      "distancePxToVisibleThinnedLip": 8.246211251235321
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 2736,
+      "target85Plate": false,
+      "nearestRayVisibleAreaPx": 3.25,
+      "actualMostDarkPixel": [
+        87,
+        118
+      ],
+      "actualLumaR7": 37.28719999999999,
+      "actualLumaOld": 37.28719999999999,
+      "actualLocalDarkDeficit": 47.502599999999994,
+      "sourceHitWorldXYZ": [
+        3.596074937414407,
+        7.005064419810161,
+        3.3302896253968983
+      ],
+      "geometryNormal": [
+        -0.6507298946380615,
+        -0.7593093514442444,
+        0.0
+      ],
+      "distancePxToVisibleThinnedLip": 13.341664064126334
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+      "materialID": 617,
+      "sourceFace": 2373,
+      "target85Plate": true,
+      "nearestRayVisibleAreaPx": 3.25,
+      "actualMostDarkPixel": [
+        307,
+        121
+      ],
+      "actualLumaR7": 37.571999999999996,
+      "actualLumaOld": 95.0706,
+      "actualLocalDarkDeficit": 59.001200000000004,
+      "sourceHitWorldXYZ": [
+        3.667484003821045,
+        6.512802400618552,
+        7.253495777146417
+      ],
+      "geometryNormal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "distancePxToVisibleThinnedLip": 2.0
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_dark",
+      "materialID": 618,
+      "sourceFace": 10115,
+      "target85Plate": true,
+      "nearestRayVisibleAreaPx": 3.25,
+      "actualMostDarkPixel": [
+        259,
+        125
+      ],
+      "actualLumaR7": 33.069399999999995,
+      "actualLumaOld": 87.862,
+      "actualLocalDarkDeficit": 52.933000000000014,
+      "sourceHitWorldXYZ": [
+        3.667556169808681,
+        6.500524677565609,
+        6.467723315921929
+      ],
+      "geometryNormal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "distancePxToVisibleThinnedLip": 2.0
+    },
+    {
+      "material": "MAT_KK_Final_facade-copper-crown_cu_dark",
+      "materialID": 618,
+      "sourceFace": 10066,
+      "target85Plate": true,
+      "nearestRayVisibleAreaPx": 3.25,
+      "actualMostDarkPixel": [
+        151,
+        138
+      ],
+      "actualLumaR7": 37.49979999999999,
+      "actualLumaOld": 82.5772,
+      "actualLocalDarkDeficit": 51.2912,
+      "sourceHitWorldXYZ": [
+        3.66755601220535,
+        6.396925226215384,
+        4.6769802545760655
+      ],
+      "geometryNormal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "distancePxToVisibleThinnedLip": 2.0
+    }
+  ]
+}

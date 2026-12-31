@@ -1,0 +1,53 @@
+{
+ "technique": "Metric surface irradiance from sourced mixed-scene materials, same four-bounce capture BVH, first surface direct solar kept separate, unchanged source triangle ID addresses.",
+ "inputDigest": "ea9afb33245f772fe9ec57d74860df0fbfdcd6fece4d4454e780b202f4c6e2a0",
+ "lightingProfile": {
+  "sourceSHA256": "4658d2ea090c6d2261b825e6b79baa2d95c9cedf8bbd3a176a1d487d90655a2e",
+  "kind": "day",
+  "solarDirection": [
+   -0.5919413022675578,
+   0.7631466064581747,
+   0.2592542221857912
+  ],
+  "solarEoverPi": [
+   3.791770896,
+   3.4980663,
+   2.849058445
+  ],
+  "solarDiskRadiusRad": 0.00464257581,
+  "radianceScale": 1,
+  "skyAngularSHA256": "fd261ba2928a3cef7e5893105d492d4984244625e5125b78e705f7b4d068e539",
+  "skyDisplaySHA256": "b57bcfc9a4d536daa19a889cbd886b87304159721cfd0bad9dafb3edf2e99c67",
+  "nativeWireSHA256": "0897719624bdd690f0a6ad4ecc615d41455648fff1edda9aa70d4735aa686a9c"
+ },
+ "allRetainedNonGlassReintegrated": true,
+ "legacyFacesOriginal": 406979,
+ "legacyFacesRetained": 114422,
+ "frontFacesReintegrated": 114298,
+ "backFacesReintegrated": 8410,
+ "spatialReceivers": 1016,
+ "directionsPerReceiver": 48,
+ "positions": 229388,
+ "paths": 11010624,
+ "seconds": 72.19,
+ "sharedBoundaryIntegration": {
+  "matchedSharedEdges": 615,
+  "singleMetricEdgeLocations": 8368,
+  "rayEstimatesPooled": 16972
+ },
+ "oldVsNewMedianAbsRGB": [
+  0.021599382162094116,
+  0.022169996052980423,
+  0.024545937776565552
+ ],
+ "oldVsNew95AbsRGB": [
+  0.4625871777534485,
+  0.4164840579032898,
+  0.6408791542053223
+ ],
+ "hashes": {
+  "light.bin.gz": "b667793291a148c376f518bba04bf9883b1e4c547a8367eedde974cf58471fd7",
+  "leaf-back.bin.gz": "ab5cca556ddcf9c0d30dba87cde8cf5f8b62b23625fc910ad8ad36b7170ed0aa",
+  "surface-field.bin.gz": "503e6f2b0d74e8101e9559b84951a7e79a83e02a08fb0c4561efdae912018862"
+ }
+}

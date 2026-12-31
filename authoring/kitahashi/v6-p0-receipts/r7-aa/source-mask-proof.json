@@ -1,0 +1,120 @@
+{
+  "scope": "same-camera actual source geometry independent ray first opaque hit; 4 subpixel rays per actual image pixel, target plate source faces exact, scene occluders included. No alpha mask texture lookup; actual final WebGL screenshot required. Does not claim absence of all visual defects.",
+  "baselineBeforePngSHA": "1be5fec9098c025c157e79fc180767684cfda0903e374a7c183716573e2594e7",
+  "baselineSkyCorrectedPngSHA": "bf5e9988cbe58fdc1e9e170a1c34d49ea62103422ef127fe951152d386cb5503",
+  "pose": [
+    -0.01534120128819809,
+    8.465674511749848,
+    1.4717849999999975,
+    0.6030000000000002
+  ],
+  "eyeXYZ": [
+    -0.01534120128819809,
+    1.605,
+    8.465674511749848
+  ],
+  "fovVerticalDegrees": 66,
+  "viewport": [
+    720,
+    480
+  ],
+  "fixedExposure": 1.028,
+  "targetFaces": 1217,
+  "roi": [
+    61,
+    96,
+    340,
+    171
+  ],
+  "raysPerPixel": 4,
+  "actualRayCount": 83700,
+  "rayMaxMeters": 8.294994466356654,
+  "worldBoundsOfAllRays": [
+    [
+      -0.01834120128819809,
+      1.602,
+      2.8750609276992503
+    ],
+    [
+      5.755290100049664,
+      8.460009639513343,
+      8.468674511749848
+    ]
+  ],
+  "old": {
+    "sourceHoshinoSHA": "1cc136286f76cc78722bf61962083f784795200c1aa02ddb024eda487b8c33c9",
+    "crownMatIds": [
+      617,
+      618,
+      619,
+      658,
+      659
+    ],
+    "ownerId": 2838,
+    "lastLegacyOwner": 2282,
+    "culledFacingLipProjectedTriangleAreaPx": 2550.6584313001204,
+    "frontFacingCapProjectedTriangleAreaPx": 10803.693444305363,
+    "targetBoundsPixel": [
+      [
+        64.68816225060428,
+        99.43553792727074
+      ],
+      [
+        336.207821852065,
+        167.03797596741296
+      ]
+    ],
+    "localOpaqueTriangles": 88565,
+    "firstHitSampleCount": 71588,
+    "subpixelClassAreasPx": {
+      "noHit": 3028.0,
+      "visibleDownLip": 465.0,
+      "visibleFrontCap": 8163.0,
+      "otherTargetPlate": 150.5,
+      "crownBackingOther": 9118.5,
+      "otherOpaque": 0.0
+    },
+    "firstVisibleDownLipAreaPx": 465.0,
+    "firstVisibleTargetPlateAreaPx": 8778.5,
+    "firstVisibleCrownAnyAreaPx": 17897.0
+  },
+  "r7": {
+    "sourceHoshinoSHA": "5a587e430e28d8d4e90c2733fb1036ee325432c96c6f8cdab0d05eb3b8315cb9",
+    "crownMatIds": [
+      617,
+      618,
+      619,
+      658,
+      659
+    ],
+    "ownerId": 2838,
+    "lastLegacyOwner": 2282,
+    "culledFacingLipProjectedTriangleAreaPx": 734.4500695287817,
+    "frontFacingCapProjectedTriangleAreaPx": 10785.158829149064,
+    "targetBoundsPixel": [
+      [
+        65.11662068823941,
+        100.09834260579322
+      ],
+      [
+        336.207821852065,
+        167.03797596741296
+      ]
+    ],
+    "localOpaqueTriangles": 88565,
+    "firstHitSampleCount": 71588,
+    "subpixelClassAreasPx": {
+      "noHit": 3028.0,
+      "visibleDownLip": 294.75,
+      "visibleFrontCap": 7924.5,
+      "otherTargetPlate": 58.75,
+      "crownBackingOther": 9619.0,
+      "otherOpaque": 0.0
+    },
+    "firstVisibleDownLipAreaPx": 294.75,
+    "firstVisibleTargetPlateAreaPx": 8278.0,
+    "firstVisibleCrownAnyAreaPx": 17897.0
+  },
+  "visibleDownLipFirstHitReduction": 0.3661290322580645,
+  "maskSHA256": "d87a367af94f2b4acf3cad3650cf37fac901777a139384ac6d2b4703889caf84"
+}

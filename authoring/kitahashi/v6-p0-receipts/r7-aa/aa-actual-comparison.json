@@ -1,0 +1,182 @@
+{
+  "scope": "Two actual fixed diagnostic captures of same R7 runtime, only adaptive post-tone AA display sampling changed. Exact source ray masks for crown and lower geometry. Manual full image/crops required, no claim universal texture acceptance.",
+  "basePhotoSHA": "be24a196a3e10e472f36735cdd1cb0ca70ea30ceb0b6303a334788b0beb9cf26",
+  "aaPhotoSHA": "3a27ac428a4f1736b20bad3d7710d68469c3b818b3f504afb4ebbf5e42a09b3c",
+  "differingRuntimeFiles": [
+    "render.js"
+  ],
+  "runtimeFilesCompared": 519,
+  "baseSkySeam": {
+    "actualPredictedEastSeamSamples": 175,
+    "oldBroken": {
+      "P50P95Max": [
+        5.666666666666671,
+        86.5,
+        86.5
+      ]
+    },
+    "oldSkyShaderOnlyFixed": {
+      "P50P95Max": [
+        0.8333333333333428,
+        7.599999999999989,
+        17.833333333333314
+      ]
+    },
+    "r7": {
+      "P50P95Max": [
+        0.8333333333333428,
+        7.599999999999989,
+        17.833333333333314
+      ]
+    },
+    "noRecurringSeamSpikeGate": true
+  },
+  "aaSkySeam": {
+    "actualPredictedEastSeamSamples": 175,
+    "oldBroken": {
+      "P50P95Max": [
+        5.666666666666671,
+        86.5,
+        86.5
+      ]
+    },
+    "oldSkyShaderOnlyFixed": {
+      "P50P95Max": [
+        0.8333333333333428,
+        7.599999999999989,
+        17.833333333333314
+      ]
+    },
+    "r7": {
+      "P50P95Max": [
+        0.8333333333333428,
+        7.599999999999989,
+        17.833333333333314
+      ]
+    },
+    "noRecurringSeamSpikeGate": true
+  },
+  "crown": {
+    "sourceVisibleAreaPx": 17897.0,
+    "meanRGBAbs": 1.269025535005867,
+    "baseDarkDeficitGt15Px": 1128.25,
+    "aaDarkDeficitGt15Px": 1052.75,
+    "darkDeficitGt15Reduction": 0.06691779304232215,
+    "baseDarkDeficitGt25Px": 1063.75,
+    "aaDarkDeficitGt25Px": 372.75,
+    "darkDeficitGt25Reduction": 0.6495887191539366,
+    "baseDarkDeficitGt35Px": 604.5,
+    "aaDarkDeficitGt35Px": 35.5,
+    "darkDeficitGt35Reduction": 0.9412737799834574,
+    "baseDarkDeficitP95": 29.149600000000003,
+    "aaDarkDeficitP95": 18.647
+  },
+  "lowerCopperFacade": {
+    "sourceVisibleAreaPx": 29132.0,
+    "meanRGBAbs": 1.621661746533022,
+    "baseDarkDeficitGt15Px": 3375.0,
+    "aaDarkDeficitGt15Px": 2827.0,
+    "darkDeficitGt15Reduction": 0.1623703703703704,
+    "baseDarkDeficitGt25Px": 2556.25,
+    "aaDarkDeficitGt25Px": 1290.75,
+    "darkDeficitGt25Reduction": 0.4950611246943766,
+    "baseDarkDeficitGt35Px": 1802.0,
+    "aaDarkDeficitGt35Px": 640.25,
+    "darkDeficitGt35Reduction": 0.644700332963374,
+    "baseDarkDeficitP95": 40.90652999999986,
+    "aaDarkDeficitP95": 23.715200000000006
+  },
+  "controlDetail": {
+    "skyClouds": {
+      "roi": [
+        400,
+        0,
+        680,
+        230
+      ],
+      "meanRGBAbs": 0.08477225672877847,
+      "fractionChangedGT8RGB": 0.0037111801242236024,
+      "lowContrastBaselinePixels": 41879,
+      "lowContrastPixelsMeanRGBAbs": 0.0,
+      "edgeGradientMeanRatio": 0.9868278708373939,
+      "edgeGradientP95Ratio": 1.0046063277666908,
+      "baseLumaP05P95": [
+        79.61479999999999,
+        190.78099999999998
+      ],
+      "aaLumaP05P95": [
+        79.61479999999999,
+        190.78099999999998
+      ]
+    },
+    "photoSignLetters": {
+      "roi": [
+        55,
+        306,
+        372,
+        356
+      ],
+      "meanRGBAbs": 0.5061198738170347,
+      "fractionChangedGT8RGB": 0.021261829652996847,
+      "lowContrastBaselinePixels": 7316,
+      "lowContrastPixelsMeanRGBAbs": 0.0,
+      "edgeGradientMeanRatio": 0.9606867901806407,
+      "edgeGradientP95Ratio": 0.9532883936763759,
+      "baseLumaP05P95": [
+        69.4592,
+        178.305
+      ],
+      "aaLumaP05P95": [
+        69.65156,
+        178.0906
+      ]
+    },
+    "windowWoodSurround": {
+      "roi": [
+        139,
+        169,
+        325,
+        269
+      ],
+      "meanRGBAbs": 1.5727777777777778,
+      "fractionChangedGT8RGB": 0.05435483870967742,
+      "lowContrastBaselinePixels": 6631,
+      "lowContrastPixelsMeanRGBAbs": 0.0001005378776454029,
+      "edgeGradientMeanRatio": 0.8655975562785434,
+      "edgeGradientP95Ratio": 0.94230953097536,
+      "baseLumaP05P95": [
+        37.8568,
+        183.18460000000002
+      ],
+      "aaLumaP05P95": [
+        39.4998,
+        182.32899999999998
+      ]
+    },
+    "foregroundShopGlass": {
+      "roi": [
+        32,
+        380,
+        355,
+        469
+      ],
+      "meanRGBAbs": 0.7382567456314282,
+      "fractionChangedGT8RGB": 0.024524298187636972,
+      "lowContrastBaselinePixels": 13475,
+      "lowContrastPixelsMeanRGBAbs": 7.421150278293135e-05,
+      "edgeGradientMeanRatio": 0.8672064163503034,
+      "edgeGradientP95Ratio": 0.8878514531217547,
+      "baseLumaP05P95": [
+        21.4934,
+        113.7358
+      ],
+      "aaLumaP05P95": [
+        21.9278,
+        113.451
+      ]
+    }
+  },
+  "wholeFrameMeanRGBAbs": 0.48368537808641976,
+  "wholeFrameChangedPixelsFraction": 0.12493923611111112,
+  "wholeFrameChangedGT8Fraction": 0.017630208333333335
+}

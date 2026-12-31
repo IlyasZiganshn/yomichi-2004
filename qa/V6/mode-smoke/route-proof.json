@@ -1,0 +1,107 @@
+{
+  "routeOnly": true,
+  "browserStarted": false,
+  "worldSHA256": "054ae87b9c0dddfa3c1fff274452be944458589b189b03dc794560dd49acb421",
+  "placementSHA256": "6f081a9489e8a38f023f2a8d06058f5ce8c426b7eef6addf4ab90db04926626b",
+  "spawn": [
+    10.6,
+    23.95
+  ],
+  "route": [
+    {
+      "label": "gate",
+      "goal": [
+        13.6,
+        23.05
+      ],
+      "staticPath": [
+        [
+          13.6,
+          23.05
+        ]
+      ],
+      "pathMeters": 3.1320919526731648
+    },
+    {
+      "label": "open-sky",
+      "goal": [
+        23,
+        23.95
+      ],
+      "staticPath": [
+        [
+          23,
+          23.95
+        ]
+      ],
+      "pathMeters": 9.442986815621422
+    },
+    {
+      "label": "suzuran-lamp",
+      "goal": [
+        29.0,
+        23.75
+      ],
+      "staticPath": [
+        [
+          29.0,
+          23.75
+        ]
+      ],
+      "pathMeters": 6.003332407921453
+    },
+    {
+      "label": "alley",
+      "goal": [
+        34,
+        23.95
+      ],
+      "staticPath": [
+        [
+          34,
+          23.95
+        ]
+      ],
+      "pathMeters": 5.0039984012787215
+    }
+  ],
+  "pathMeters": 23.58240957749476,
+  "lamp": {
+    "model": "suzuran-light",
+    "material": "MAT_SG_Light_suzuran-three",
+    "instance": {
+      "model": "suzuran-light",
+      "position": [
+        29.4,
+        0.076,
+        26.28
+      ],
+      "scale": 1,
+      "yaw": 3.14
+    },
+    "emitterYRange": [
+      4.155999923706054,
+      4.436000133514404
+    ],
+    "lookTarget": [
+      29.4,
+      4.296000028610229,
+      26.28
+    ]
+  },
+  "gate": {
+    "model": "kitahashi-gate",
+    "position": [
+      18.2,
+      0.045,
+      23.95
+    ],
+    "scale": [
+      1,
+      0.73,
+      1
+    ],
+    "yaw": 0
+  }
+}
+

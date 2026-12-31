@@ -1,0 +1,2476 @@
+{
+ "method": "Full BVH: local raw inputs, true glTF geometry, vertex colours/normal, image maps at 256px max, four BSDF events, source-matched angular daylight LUT, sunlight separate. Static scene, not moving train/rider.",
+ "geometryDigest": "ea9afb33245f772fe9ec57d74860df0fbfdcd6fece4d4454e780b202f4c6e2a0",
+ "measuredRoad": {
+  "shaderSHA256": "3f7975e935efc7e0ae4f11a111ccbd3bf430e0ec47f8f7dc132e075b19fd31c1",
+  "mapSHA256": {
+   "surface0-color.webp": "3bedf0a1530f6e97e7f16cfbba78a2a5ae7a56feb1c28b4d26d0ea72f6e4c5e9",
+   "surface1-color.webp": "de272988f9805dca8a02d198cbb026c2e77eff3242e800c5d855092bd775c721",
+   "surface0-nrough.webp": "db86882e600a275dae8aac468afd06d3e2f1e5012cd643347e9e1051181b1a71",
+   "surface1-nrough.webp": "512ef91a9d1c71f31b41f09cee2b2b606940bc22aed882e28479354be338721d",
+   "civil-field.webp": "0783f817aa3098108e49daef5ef538453dff55964d3a04311a96b86e2b140077"
+  },
+  "mapDims": [
+   1024,
+   1024
+  ],
+  "encoding": "road-optical YRD5 full RGBA8; sRGB decoded before bilinear for colour; normal/rough/civil linear; world p.xz and shader utility-patch transforms; LOD0 physical .012m seam floor for offline rays",
+  "nativeWireSHA256": "55fb3bf6d5d27997493723ef55ea635e8863a6967f43cd488aaac1d93f321d0a"
+ },
+ "lightingProfile": {
+  "sourceSHA256": "4658d2ea090c6d2261b825e6b79baa2d95c9cedf8bbd3a176a1d487d90655a2e",
+  "kind": "day",
+  "solarDirection": [
+   -0.5919413022675578,
+   0.7631466064581747,
+   0.2592542221857912
+  ],
+  "solarEoverPi": [
+   3.791770896,
+   3.4980663,
+   2.849058445
+  ],
+  "solarDiskRadiusRad": 0.00464257581,
+  "radianceScale": 1,
+  "skyAngularSHA256": "fd261ba2928a3cef7e5893105d492d4984244625e5125b78e705f7b4d068e539",
+  "skyDisplaySHA256": "b57bcfc9a4d536daa19a889cbd886b87304159721cfd0bad9dafb3edf2e99c67",
+  "nativeWireSHA256": "0897719624bdd690f0a6ad4ecc615d41455648fff1edda9aa70d4735aa686a9c"
+ },
+ "canonicalGeometry": "a54527b526373460a9831ea0b1e4cc8842052a755ee88ed276d73863420d755e",
+ "skyHash": "fd261ba2928a3cef7e5893105d492d4984244625e5125b78e705f7b4d068e539",
+ "triangles": 2852117,
+ "models": 139,
+ "instances": 633,
+ "materials": 954,
+ "imageMaps": 1021,
+ "positions": 160,
+ "relocatedFromSolids": 15,
+ "sitesAdjustedBVH": 11,
+ "resolution": [
+  64,
+  32
+ ],
+ "samples": 64,
+ "primaryPaths": 20971520,
+ "directVsSH_absMedian": 0.0059855906134247995,
+ "directVsSH_absP95": 0.018930373162357406,
+ "maxRawRadiance": 133.26467895507812,
+ "halfFloatOK": true,
+ "diffuseRange": [
+  0.0016680344888158095,
+  1.7231327287803244
+ ],
+ "seconds": {
+  "inputs": 14.09,
+  "compile": 4.13,
+  "checkedBVHsiteCandidates": 6.15,
+  "trace": 112.91
+ },
+ "probes": [
+  {
+   "pos": [
+    -5,
+    1.48,
+    21.25
+   ],
+   "label": "north walk",
+   "upIrradianceRGB": [
+    1.1338,
+    1.1904,
+    1.5183
+   ],
+   "visibleSky": 0.3676,
+   "medianHitRange": 10.417
+  },
+  {
+   "pos": [
+    -5,
+    1.48,
+    24.1
+   ],
+   "label": "shopping street",
+   "upIrradianceRGB": [
+    1.1206,
+    1.1747,
+    1.501
+   ],
+   "visibleSky": 0.3568,
+   "medianHitRange": 10.168
+  },
+  {
+   "pos": [
+    -5,
+    1.48,
+    26.7
+   ],
+   "label": "south walk",
+   "upIrradianceRGB": [
+    1.0789,
+    1.1239,
+    1.4244
+   ],
+   "visibleSky": 0.337,
+   "medianHitRange": 6.273
+  },
+  {
+   "pos": [
+    3,
+    1.48,
+    21.25
+   ],
+   "label": "north walk",
+   "upIrradianceRGB": [
+    1.1416,
+    1.1944,
+    1.5164
+   ],
+   "visibleSky": 0.339,
+   "medianHitRange": 9.875
+  },
+  {
+   "pos": [
+    3,
+    1.48,
+    24.1
+   ],
+   "label": "shopping street",
+   "upIrradianceRGB": [
+    1.13,
+    1.1814,
+    1.4988
+   ],
+   "visibleSky": 0.346,
+   "medianHitRange": 10.037
+  },
+  {
+   "pos": [
+    3,
+    1.48,
+    26.7
+   ],
+   "label": "south walk",
+   "upIrradianceRGB": [
+    1.09,
+    1.1313,
+    1.4232
+   ],
+   "visibleSky": 0.3219,
+   "medianHitRange": 7.884
+  },
+  {
+   "pos": [
+    10,
+    1.48,
+    21.25
+   ],
+   "label": "north walk",
+   "upIrradianceRGB": [
+    0.9983,
+    1.0186,
+    1.2428
+   ],
+   "visibleSky": 0.2235,
+   "medianHitRange": 3.267
+  },
+  {
+   "pos": [
+    10,
+    1.48,
+    24.1
+   ],
+   "label": "shopping street",
+   "upIrradianceRGB": [
+    1.0773,
+    1.1105,
+    1.3817
+   ],
+   "visibleSky": 0.292,
+   "medianHitRange": 6.158
+  },
+  {
+   "pos": [
+    10,
+    1.48,
+    26.7
+   ],
+   "label": "south walk",
+   "upIrradianceRGB": [
+    1.0399,
+    1.0771,
+    1.3468
+   ],
+   "visibleSky": 0.2886,
+   "medianHitRange": 6.256
+  },
+  {
+   "pos": [
+    13,
+    1.48,
+    21.25
+   ],
+   "label": "north walk",
+   "upIrradianceRGB": [
+    0.9729,
+    0.9727,
+    1.1372
+   ],
+   "visibleSky": 0.1614,
+   "medianHitRange": 2.49
+  },
+  {
+   "pos": [
+    13,
+    1.48,
+    24.1
+   ],
+   "label": "shopping street",
+   "upIrradianceRGB": [
+    0.9762,
+    1.0152,
+    1.2756
+   ],
+   "visibleSky": 0.2648,
+   "medianHitRange": 5.966
+  },
+  {
+   "pos": [
+    13,
+    1.48,
+    26.7
+   ],
+   "label": "south walk",
+   "upIrradianceRGB": [
+    1.0501,
+    1.0713,
+    1.2971
+   ],
+   "visibleSky": 0.2489,
+   "medianHitRange": 4.847
+  },
+  {
+   "pos": [
+    13,
+    4.14,
+    24.1
+   ],
+   "label": "arcade/upper storefront",
+   "upIrradianceRGB": [
+    1.0875,
+    1.1411,
+    1.4572
+   ],
+   "visibleSky": 0.3627,
+   "medianHitRange": 9.382
+  },
+  {
+   "pos": [
+    16,
+    1.48,
+    21.25
+   ],
+   "label": "north walk",
+   "upIrradianceRGB": [
+    0.9785,
+    0.9786,
+    1.1503
+   ],
+   "visibleSky": 0.1705,
+   "medianHitRange": 3.285
+  },
+  {
+   "pos": [
+    16,
+    1.48,
+    24.1
+   ],
+   "label": "shopping street",
+   "upIrradianceRGB": [
+    0.9862,
+    1.0048,
+    1.2211
+   ],
+   "visibleSky": 0.2141,
+   "medianHitRange": 4.717
+  },
+  {
+   "pos": [
+    16,
+    1.48,
+    26.7
+   ],
+   "label": "south walk",
+   "upIrradianceRGB": [
+    0.8643,
+    0.8508,
+    0.988
+   ],
+   "visibleSky": 0.1626,
+   "medianHitRange": 2.847
+  },
+  {
+   "pos": [
+    16,
+    4.14,
+    24.1
+   ],
+   "label": "arcade/upper storefront",
+   "upIrradianceRGB": [
+    1.221,
+    1.2478,
+    1.4991
+   ],
+   "visibleSky": 0.3001,
+   "medianHitRange": 6.724
+  },
+  {
+   "pos": [
+    20,
+    1.48,
+    21.25
+   ],
+   "label": "north walk",
+   "upIrradianceRGB": [
+    0.2822,
+    0.283,
+    0.3681
+   ],
+   "visibleSky": 0.1051,
+   "medianHitRange": 3.281
+  },
+  {
+   "pos": [
+    20,
+    1.48,
+    24.1
+   ],
+   "label": "shopping street",
+   "upIrradianceRGB": [
+    0.5882,
+    0.5854,
+    0.6916
+   ],
+   "visibleSky": 0.1325,
+   "medianHitRange": 3.993
+  },
+  {
+   "pos": [
+    20,
+    1.48,
+    26.7
+   ],
+   "label": "south walk",
+   "upIrradianceRGB": [
+    0.2149,
+    0.2103,
+    0.2429
+   ],
+   "visibleSky": 0.064,
+   "medianHitRange": 2.527
+  },
+  {
+   "pos": [
+    24,
+    1.48,
+    21.25
+   ],
+   "label": "north walk",
+   "upIrradianceRGB": [
+    0.3145,
+    0.3095,
+    0.3813
+   ],
+   "visibleSky": 0.1121,
+   "medianHitRange": 3.128
+  },
+  {
+   "pos": [
+    24,
+    1.48,
+    24.1
+   ],
+   "label": "shopping street",
+   "upIrradianceRGB": [
+    0.2952,
+    0.2968,
+    0.3607
+   ],
+   "visibleSky": 0.1221,
+   "medianHitRange": 3.975
+  },
+  {
+   "pos": [
+    24,
+    1.48,
+    26.7
+   ],
+   "label": "south walk",
+   "upIrradianceRGB": [
+    0.1832,
+    0.1592,
+    0.1841
+   ],
+   "visibleSky": 0.0579,
+   "medianHitRange": 1.547
+  },
+  {
+   "pos": [
+    24,
+    4.14,
+    24.1
+   ],
+   "label": "arcade/upper storefront",
+   "upIrradianceRGB": [
+    0.299,
+    0.2965,
+    0.3338
+   ],
+   "visibleSky": 0.1326,
+   "medianHitRange": 4.365
+  },
+  {
+   "pos": [
+    28,
+    1.48,
+    21.25
+   ],
+   "label": "north walk",
+   "upIrradianceRGB": [
+    0.5397,
+    0.5591,
+    0.7142
+   ],
+   "visibleSky": 0.201,
+   "medianHitRange": 4.319
+  },
+  {
+   "pos": [
+    28,
+    1.48,
+    24.1
+   ],
+   "label": "shopping street",
+   "upIrradianceRGB": [
+    0.4725,
+    0.4916,
+    0.6321
+   ],
+   "visibleSky": 0.2012,
+   "medianHitRange": 4.571
+  },
+  {
+   "pos": [
+    28,
+    1.48,
+    26.7
+   ],
+   "label": "south walk",
+   "upIrradianceRGB": [
+    0.3763,
+    0.376,
+    0.4608
+   ],
+   "visibleSky": 0.1488,
+   "medianHitRange": 1.974
+  },
+  {
+   "pos": [
+    32.0,
+    1.48,
+    21.69
+   ],
+   "label": "north walk",
+   "upIrradianceRGB": [
+    0.9854,
+    1.0005,
+    1.2198
+   ],
+   "visibleSky": 0.2314,
+   "medianHitRange": 4.304
+  },
+  {
+   "pos": [
+    32,
+    1.48,
+    24.1
+   ],
+   "label": "shopping street",
+   "upIrradianceRGB": [
+    0.9686,
+    0.9935,
+    1.2295
+   ],
+   "visibleSky": 0.2612,
+   "medianHitRange": 5.955
+  },
+  {
+   "pos": [
+    32,
+    1.48,
+    26.7
+   ],
+   "label": "south walk",
+   "upIrradianceRGB": [
+    0.7407,
+    0.7564,
+    0.9412
+   ],
+   "visibleSky": 0.2211,
+   "medianHitRange": 3.408
+  },
+  {
+   "pos": [
+    32,
+    4.14,
+    24.1
+   ],
+   "label": "arcade/upper storefront",
+   "upIrradianceRGB": [
+    1.1111,
+    1.1688,
+    1.5047
+   ],
+   "visibleSky": 0.3886,
+   "medianHitRange": 9.451
+  },
+  {
+   "pos": [
+    36,
+    1.48,
+    21.25
+   ],
+   "label": "north walk",
+   "upIrradianceRGB": [
+    1.006,
+    1.0362,
+    1.2635
+   ],
+   "visibleSky": 0.2154,
+   "medianHitRange": 3.52
+  },
+  {
+   "pos": [
+    36,
+    1.48,
+    24.1
+   ],
+   "label": "shopping street",
+   "upIrradianceRGB": [
+    1.0161,
+    1.0554,
+    1.3276
+   ],
+   "visibleSky": 0.276,
+   "medianHitRange": 5.955
+  },
+  {
+   "pos": [
+    36,
+    1.48,
+    26.7
+   ],
+   "label": "south walk",
+   "upIrradianceRGB": [
+    0.8764,
+    0.8684,
+    1.0354
+   ],
+   "visibleSky": 0.2098,
+   "medianHitRange": 3.097
+  },
+  {
+   "pos": [
+    40,
+    1.48,
+    21.25
+   ],
+   "label": "north walk",
+   "upIrradianceRGB": [
+    0.8689,
+    0.8894,
+    1.0929
+   ],
+   "visibleSky": 0.1919,
+   "medianHitRange": 2.83
+  },
+  {
+   "pos": [
+    40,
+    1.48,
+    24.1
+   ],
+   "label": "shopping street",
+   "upIrradianceRGB": [
+    1.0167,
+    1.0479,
+    1.3093
+   ],
+   "visibleSky": 0.2733,
+   "medianHitRange": 5.424
+  },
+  {
+   "pos": [
+    40,
+    1.48,
+    26.7
+   ],
+   "label": "south walk",
+   "upIrradianceRGB": [
+    0.9099,
+    0.9296,
+    1.1535
+   ],
+   "visibleSky": 0.2449,
+   "medianHitRange": 4.467
+  },
+  {
+   "pos": [
+    40,
+    4.14,
+    24.1
+   ],
+   "label": "arcade/upper storefront",
+   "upIrradianceRGB": [
+    1.1028,
+    1.1542,
+    1.4752
+   ],
+   "visibleSky": 0.3932,
+   "medianHitRange": 9.673
+  },
+  {
+   "pos": [
+    44,
+    1.48,
+    21.25
+   ],
+   "label": "north walk",
+   "upIrradianceRGB": [
+    0.9315,
+    0.9289,
+    1.1296
+   ],
+   "visibleSky": 0.1837,
+   "medianHitRange": 1.811
+  },
+  {
+   "pos": [
+    44,
+    1.48,
+    24.1
+   ],
+   "label": "shopping street",
+   "upIrradianceRGB": [
+    0.9148,
+    0.9601,
+    1.2342
+   ],
+   "visibleSky": 0.275,
+   "medianHitRange": 5.519
+  },
+  {
+   "pos": [
+    44,
+    1.48,
+    26.7
+   ],
+   "label": "south walk",
+   "upIrradianceRGB": [
+    0.9434,
+    0.9537,
+    1.1547
+   ],
+   "visibleSky": 0.2423,
+   "medianHitRange": 3.525
+  },
+  {
+   "pos": [
+    48,
+    1.48,
+    21.25
+   ],
+   "label": "north walk",
+   "upIrradianceRGB": [
+    0.9202,
+    0.939,
+    1.138
+   ],
+   "visibleSky": 0.2024,
+   "medianHitRange": 2.435
+  },
+  {
+   "pos": [
+    48,
+    1.48,
+    24.1
+   ],
+   "label": "shopping street",
+   "upIrradianceRGB": [
+    1.0249,
+    1.0647,
+    1.334
+   ],
+   "visibleSky": 0.271,
+   "medianHitRange": 5.474
+  },
+  {
+   "pos": [
+    48,
+    1.48,
+    26.7
+   ],
+   "label": "south walk",
+   "upIrradianceRGB": [
+    0.9812,
+    1.0056,
+    1.2412
+   ],
+   "visibleSky": 0.2479,
+   "medianHitRange": 3.851
+  },
+  {
+   "pos": [
+    48,
+    4.14,
+    24.1
+   ],
+   "label": "arcade/upper storefront",
+   "upIrradianceRGB": [
+    1.1372,
+    1.1927,
+    1.5174
+   ],
+   "visibleSky": 0.3705,
+   "medianHitRange": 8.658
+  },
+  {
+   "pos": [
+    52,
+    1.48,
+    21.25
+   ],
+   "label": "north walk",
+   "upIrradianceRGB": [
+    0.7679,
+    0.7883,
+    0.9557
+   ],
+   "visibleSky": 0.18,
+   "medianHitRange": 2.241
+  },
+  {
+   "pos": [
+    52,
+    1.48,
+    24.1
+   ],
+   "label": "shopping street",
+   "upIrradianceRGB": [
+    1.0464,
+    1.0867,
+    1.3579
+   ],
+   "visibleSky": 0.2747,
+   "medianHitRange": 5.42
+  },
+  {
+   "pos": [
+    52,
+    1.48,
+    26.7
+   ],
+   "label": "south walk",
+   "upIrradianceRGB": [
+    1.0306,
+    1.0464,
+    1.2824
+   ],
+   "visibleSky": 0.2656,
+   "medianHitRange": 4.284
+  },
+  {
+   "pos": [
+    56,
+    1.48,
+    21.25
+   ],
+   "label": "north walk",
+   "upIrradianceRGB": [
+    0.9342,
+    0.9494,
+    1.1518
+   ],
+   "visibleSky": 0.2078,
+   "medianHitRange": 3.104
+  },
+  {
+   "pos": [
+    56,
+    1.48,
+    24.1
+   ],
+   "label": "shopping street",
+   "upIrradianceRGB": [
+    1.0458,
+    1.0807,
+    1.3454
+   ],
+   "visibleSky": 0.2687,
+   "medianHitRange": 5.155
+  },
+  {
+   "pos": [
+    56.22,
+    1.48,
+    26.7
+   ],
+   "label": "south walk",
+   "upIrradianceRGB": [
+    0.8236,
+    0.8198,
+    0.9785
+   ],
+   "visibleSky": 0.1919,
+   "medianHitRange": 1.864
+  },
+  {
+   "pos": [
+    56,
+    4.14,
+    24.1
+   ],
+   "label": "arcade/upper storefront",
+   "upIrradianceRGB": [
+    1.1157,
+    1.1665,
+    1.4849
+   ],
+   "visibleSky": 0.3743,
+   "medianHitRange": 8.213
+  },
+  {
+   "pos": [
+    60,
+    1.48,
+    21.25
+   ],
+   "label": "north walk",
+   "upIrradianceRGB": [
+    0.9791,
+    1.0175,
+    1.1859
+   ],
+   "visibleSky": 0.2047,
+   "medianHitRange": 2.515
+  },
+  {
+   "pos": [
+    60,
+    1.48,
+    24.1
+   ],
+   "label": "shopping street",
+   "upIrradianceRGB": [
+    0.9803,
+    1.0261,
+    1.2841
+   ],
+   "visibleSky": 0.2698,
+   "medianHitRange": 4.658
+  },
+  {
+   "pos": [
+    60,
+    1.48,
+    26.7
+   ],
+   "label": "south walk",
+   "upIrradianceRGB": [
+    0.8856,
+    0.8966,
+    1.0778
+   ],
+   "visibleSky": 0.2143,
+   "medianHitRange": 2.813
+  },
+  {
+   "pos": [
+    63,
+    1.48,
+    21.25
+   ],
+   "label": "north walk",
+   "upIrradianceRGB": [
+    0.7001,
+    0.7298,
+    0.8698
+   ],
+   "visibleSky": 0.1361,
+   "medianHitRange": 1.821
+  },
+  {
+   "pos": [
+    63,
+    1.48,
+    24.1
+   ],
+   "label": "shopping street",
+   "upIrradianceRGB": [
+    1.0029,
+    1.0394,
+    1.2812
+   ],
+   "visibleSky": 0.2407,
+   "medianHitRange": 3.393
+  },
+  {
+   "pos": [
+    63,
+    1.48,
+    26.7
+   ],
+   "label": "south walk",
+   "upIrradianceRGB": [
+    0.5323,
+    0.5557,
+    0.6935
+   ],
+   "visibleSky": 0.1714,
+   "medianHitRange": 1.935
+  },
+  {
+   "pos": [
+    63,
+    4.14,
+    24.1
+   ],
+   "label": "arcade/upper storefront",
+   "upIrradianceRGB": [
+    1.1449,
+    1.2046,
+    1.5467
+   ],
+   "visibleSky": 0.4078,
+   "medianHitRange": 8.187
+  },
+  {
+   "pos": [
+    17.0,
+    1.63,
+    19.75
+   ],
+   "label": "north frontage",
+   "upIrradianceRGB": [
+    0.1562,
+    0.16,
+    0.2023
+   ],
+   "visibleSky": 0.0551,
+   "medianHitRange": 1.295
+  },
+  {
+   "pos": [
+    14.96,
+    1.63,
+    29.55
+   ],
+   "label": "south frontage",
+   "upIrradianceRGB": [
+    0.6554,
+    0.6661,
+    0.7858
+   ],
+   "visibleSky": 0.1216,
+   "medianHitRange": 1.121
+  },
+  {
+   "pos": [
+    22,
+    1.63,
+    18.65
+   ],
+   "label": "north frontage",
+   "upIrradianceRGB": [
+    0.2694,
+    0.2616,
+    0.3078
+   ],
+   "visibleSky": 0.0453,
+   "medianHitRange": 1.917
+  },
+  {
+   "pos": [
+    21.78,
+    1.63,
+    31.75
+   ],
+   "label": "south frontage",
+   "upIrradianceRGB": [
+    0.1545,
+    0.1618,
+    0.2041
+   ],
+   "visibleSky": 0.0408,
+   "medianHitRange": 1.367
+  },
+  {
+   "pos": [
+    28,
+    1.63,
+    18.65
+   ],
+   "label": "north frontage",
+   "upIrradianceRGB": [
+    0.874,
+    0.8578,
+    0.9993
+   ],
+   "visibleSky": 0.1758,
+   "medianHitRange": 2.778
+  },
+  {
+   "pos": [
+    29.98,
+    1.63,
+    31.15
+   ],
+   "label": "south frontage",
+   "upIrradianceRGB": [
+    0.277,
+    0.2614,
+    0.2545
+   ],
+   "visibleSky": 0.0333,
+   "medianHitRange": 1.211
+  },
+  {
+   "pos": [
+    34.54,
+    1.63,
+    18.65
+   ],
+   "label": "north frontage",
+   "upIrradianceRGB": [
+    0.968,
+    0.9701,
+    1.128
+   ],
+   "visibleSky": 0.1565,
+   "medianHitRange": 2.693
+  },
+  {
+   "pos": [
+    32.56,
+    1.63,
+    29.55
+   ],
+   "label": "south frontage",
+   "upIrradianceRGB": [
+    0.1527,
+    0.1415,
+    0.1586
+   ],
+   "visibleSky": 0.0316,
+   "medianHitRange": 1.472
+  },
+  {
+   "pos": [
+    39.0,
+    1.63,
+    20.85
+   ],
+   "label": "north frontage",
+   "upIrradianceRGB": [
+    0.4913,
+    0.5224,
+    0.6867
+   ],
+   "visibleSky": 0.1469,
+   "medianHitRange": 1.648
+  },
+  {
+   "pos": [
+    39,
+    1.63,
+    29.55
+   ],
+   "label": "south frontage",
+   "upIrradianceRGB": [
+    0.5912,
+    0.6006,
+    0.7536
+   ],
+   "visibleSky": 0.1889,
+   "medianHitRange": 2.778
+  },
+  {
+   "pos": [
+    45,
+    1.63,
+    18.65
+   ],
+   "label": "north frontage",
+   "upIrradianceRGB": [
+    0.38,
+    0.3614,
+    0.4162
+   ],
+   "visibleSky": 0.0927,
+   "medianHitRange": 1.952
+  },
+  {
+   "pos": [
+    45,
+    1.63,
+    29.55
+   ],
+   "label": "south frontage",
+   "upIrradianceRGB": [
+    0.5776,
+    0.5926,
+    0.7314
+   ],
+   "visibleSky": 0.1936,
+   "medianHitRange": 2.167
+  },
+  {
+   "pos": [
+    52.54,
+    1.63,
+    18.65
+   ],
+   "label": "north frontage",
+   "upIrradianceRGB": [
+    0.2802,
+    0.2819,
+    0.3483
+   ],
+   "visibleSky": 0.108,
+   "medianHitRange": 1.758
+  },
+  {
+   "pos": [
+    51.66,
+    1.63,
+    29.55
+   ],
+   "label": "south frontage",
+   "upIrradianceRGB": [
+    0.6919,
+    0.6606,
+    0.7956
+   ],
+   "visibleSky": 0.1705,
+   "medianHitRange": 1.93
+  },
+  {
+   "pos": [
+    57.0,
+    1.63,
+    18.93
+   ],
+   "label": "north frontage",
+   "upIrradianceRGB": [
+    0.037,
+    0.0292,
+    0.027
+   ],
+   "visibleSky": 0.0151,
+   "medianHitRange": 1.591
+  },
+  {
+   "pos": [
+    57.0,
+    1.63,
+    26.63
+   ],
+   "label": "south frontage",
+   "upIrradianceRGB": [
+    0.9557,
+    0.9906,
+    1.2439
+   ],
+   "visibleSky": 0.266,
+   "medianHitRange": 3.734
+  },
+  {
+   "pos": [
+    63,
+    1.63,
+    18.65
+   ],
+   "label": "north frontage",
+   "upIrradianceRGB": [
+    0.1485,
+    0.1692,
+    0.1975
+   ],
+   "visibleSky": 0.0605,
+   "medianHitRange": 2.068
+  },
+  {
+   "pos": [
+    63.28,
+    1.63,
+    29.55
+   ],
+   "label": "south frontage",
+   "upIrradianceRGB": [
+    0.0599,
+    0.0614,
+    0.0692
+   ],
+   "visibleSky": 0.0268,
+   "medianHitRange": 1.93
+  },
+  {
+   "pos": [
+    4.5,
+    1.58,
+    8.3
+   ],
+   "label": "photo facade",
+   "upIrradianceRGB": [
+    0.0897,
+    0.0859,
+    0.086
+   ],
+   "visibleSky": 0.0205,
+   "medianHitRange": 1.787
+  },
+  {
+   "pos": [
+    6.6,
+    1.58,
+    6.8
+   ],
+   "label": "photo atelier",
+   "upIrradianceRGB": [
+    0.0449,
+    0.037,
+    0.0249
+   ],
+   "visibleSky": 0.0045,
+   "medianHitRange": 1.731
+  },
+  {
+   "pos": [
+    -4.3,
+    1.58,
+    -1.6
+   ],
+   "label": "ramen entrance",
+   "upIrradianceRGB": [
+    0.0258,
+    0.0254,
+    0.0248
+   ],
+   "visibleSky": 0.0188,
+   "medianHitRange": 1.451
+  },
+  {
+   "pos": [
+    -7.7,
+    1.58,
+    -2.6
+   ],
+   "label": "ramen counter",
+   "upIrradianceRGB": [
+    0.0122,
+    0.0103,
+    0.0067
+   ],
+   "visibleSky": 0.0,
+   "medianHitRange": 1.363
+  },
+  {
+   "pos": [
+    4.7,
+    1.58,
+    -6.7
+   ],
+   "label": "laundry door",
+   "upIrradianceRGB": [
+    0.1419,
+    0.1277,
+    0.0887
+   ],
+   "visibleSky": 0.0122,
+   "medianHitRange": 1.701
+  },
+  {
+   "pos": [
+    7.6,
+    1.58,
+    -7.2
+   ],
+   "label": "laundry counter",
+   "upIrradianceRGB": [
+    0.0525,
+    0.0449,
+    0.0242
+   ],
+   "visibleSky": 0.0,
+   "medianHitRange": 1.437
+  },
+  {
+   "pos": [
+    -2.1,
+    1.58,
+    -65.3
+   ],
+   "label": "fruit shop",
+   "upIrradianceRGB": [
+    0.1076,
+    0.1073,
+    0.1119
+   ],
+   "visibleSky": 0.0287,
+   "medianHitRange": 1.807
+  },
+  {
+   "pos": [
+    -16.0,
+    1.58,
+    -61.52
+   ],
+   "label": "bike workshop",
+   "upIrradianceRGB": [
+    0.4744,
+    0.4214,
+    0.4231
+   ],
+   "visibleSky": 0.0776,
+   "medianHitRange": 1.519
+  },
+  {
+   "pos": [
+    7.4,
+    1.58,
+    -34.1
+   ],
+   "label": "woodworking",
+   "upIrradianceRGB": [
+    0.1385,
+    0.1319,
+    0.0951
+   ],
+   "visibleSky": 0.0088,
+   "medianHitRange": 1.52
+  },
+  {
+   "pos": [
+    -9.8,
+    1.58,
+    -65.6
+   ],
+   "label": "market garden",
+   "upIrradianceRGB": [
+    0.9831,
+    1.0098,
+    1.2506
+   ],
+   "visibleSky": 0.2344,
+   "medianHitRange": 3.009
+  },
+  {
+   "pos": [
+    -10,
+    1.58,
+    -59.2
+   ],
+   "label": "north walk",
+   "upIrradianceRGB": [
+    1.0807,
+    1.1381,
+    1.4328
+   ],
+   "visibleSky": 0.3155,
+   "medianHitRange": 6.367
+  },
+  {
+   "pos": [
+    -6,
+    1.58,
+    -39.4
+   ],
+   "label": "garden walk",
+   "upIrradianceRGB": [
+    0.795,
+    0.8151,
+    1.0106
+   ],
+   "visibleSky": 0.2448,
+   "medianHitRange": 3.963
+  },
+  {
+   "pos": [
+    -12.8,
+    1.58,
+    -52.6
+   ],
+   "label": "north lane",
+   "upIrradianceRGB": [
+    1.0333,
+    1.0739,
+    1.3512
+   ],
+   "visibleSky": 0.3179,
+   "medianHitRange": 5.353
+  },
+  {
+   "pos": [
+    6.5,
+    1.58,
+    -56.7
+   ],
+   "label": "residential garden",
+   "upIrradianceRGB": [
+    0.0521,
+    0.0446,
+    0.0405
+   ],
+   "visibleSky": 0.0148,
+   "medianHitRange": 1.445
+  },
+  {
+   "pos": [
+    -7.4,
+    1.58,
+    -48.95
+   ],
+   "label": "north lane west",
+   "upIrradianceRGB": [
+    0.4432,
+    0.4549,
+    0.5718
+   ],
+   "visibleSky": 0.1683,
+   "medianHitRange": 1.961
+  },
+  {
+   "pos": [
+    -1.7,
+    1.45,
+    18
+   ],
+   "label": "Aki public street",
+   "upIrradianceRGB": [
+    1.11,
+    1.1642,
+    1.4715
+   ],
+   "visibleSky": 0.3321,
+   "medianHitRange": 9.46
+  },
+  {
+   "pos": [
+    1.5,
+    1.45,
+    18
+   ],
+   "label": "Aki public street",
+   "upIrradianceRGB": [
+    1.1365,
+    1.1895,
+    1.5065
+   ],
+   "visibleSky": 0.3421,
+   "medianHitRange": 7.741
+  },
+  {
+   "pos": [
+    -1.7,
+    1.45,
+    14.1
+   ],
+   "label": "Aki public street",
+   "upIrradianceRGB": [
+    0.0931,
+    0.1054,
+    0.1198
+   ],
+   "visibleSky": 0.0508,
+   "medianHitRange": 1.466
+  },
+  {
+   "pos": [
+    1.5,
+    1.45,
+    14.1
+   ],
+   "label": "Aki public street",
+   "upIrradianceRGB": [
+    1.0759,
+    1.1157,
+    1.3866
+   ],
+   "visibleSky": 0.3103,
+   "medianHitRange": 6.167
+  },
+  {
+   "pos": [
+    0,
+    4.5,
+    14.1
+   ],
+   "label": "Aki upper storey",
+   "upIrradianceRGB": [
+    1.1602,
+    1.2189,
+    1.5597
+   ],
+   "visibleSky": 0.4187,
+   "medianHitRange": 14.882
+  },
+  {
+   "pos": [
+    -1.7,
+    1.45,
+    10
+   ],
+   "label": "Aki public street",
+   "upIrradianceRGB": [
+    0.6151,
+    0.6396,
+    0.7973
+   ],
+   "visibleSky": 0.2247,
+   "medianHitRange": 3.939
+  },
+  {
+   "pos": [
+    1.5,
+    1.45,
+    10
+   ],
+   "label": "Aki public street",
+   "upIrradianceRGB": [
+    0.9662,
+    1.0055,
+    1.2478
+   ],
+   "visibleSky": 0.2608,
+   "medianHitRange": 4.996
+  },
+  {
+   "pos": [
+    -1.7,
+    1.45,
+    5.2
+   ],
+   "label": "Aki public street",
+   "upIrradianceRGB": [
+    0.9948,
+    1.0217,
+    1.249
+   ],
+   "visibleSky": 0.2625,
+   "medianHitRange": 5.558
+  },
+  {
+   "pos": [
+    1.5,
+    1.45,
+    5.2
+   ],
+   "label": "Aki public street",
+   "upIrradianceRGB": [
+    1.0237,
+    1.0695,
+    1.3065
+   ],
+   "visibleSky": 0.2434,
+   "medianHitRange": 4.267
+  },
+  {
+   "pos": [
+    -1.7,
+    1.45,
+    1.4
+   ],
+   "label": "Aki public street",
+   "upIrradianceRGB": [
+    1.0027,
+    1.0302,
+    1.2625
+   ],
+   "visibleSky": 0.266,
+   "medianHitRange": 4.704
+  },
+  {
+   "pos": [
+    0.84,
+    1.45,
+    1.4
+   ],
+   "label": "Aki public street",
+   "upIrradianceRGB": [
+    1.5431,
+    1.5493,
+    1.7231
+   ],
+   "visibleSky": 0.2278,
+   "medianHitRange": 2.774
+  },
+  {
+   "pos": [
+    -1.7,
+    1.45,
+    -3
+   ],
+   "label": "Aki public street",
+   "upIrradianceRGB": [
+    0.5819,
+    0.6198,
+    0.7934
+   ],
+   "visibleSky": 0.2207,
+   "medianHitRange": 3.915
+  },
+  {
+   "pos": [
+    1.5,
+    1.45,
+    -3
+   ],
+   "label": "Aki public street",
+   "upIrradianceRGB": [
+    0.8707,
+    0.9016,
+    1.1006
+   ],
+   "visibleSky": 0.1962,
+   "medianHitRange": 2.708
+  },
+  {
+   "pos": [
+    -1.7,
+    1.45,
+    -7.2
+   ],
+   "label": "Aki public street",
+   "upIrradianceRGB": [
+    0.5667,
+    0.5857,
+    0.7132
+   ],
+   "visibleSky": 0.1958,
+   "medianHitRange": 3.313
+  },
+  {
+   "pos": [
+    1.5,
+    1.45,
+    -7.2
+   ],
+   "label": "Aki public street",
+   "upIrradianceRGB": [
+    0.9207,
+    0.9567,
+    1.1477
+   ],
+   "visibleSky": 0.2146,
+   "medianHitRange": 4.38
+  },
+  {
+   "pos": [
+    0,
+    4.5,
+    -7.2
+   ],
+   "label": "Aki upper storey",
+   "upIrradianceRGB": [
+    1.1102,
+    1.1638,
+    1.484
+   ],
+   "visibleSky": 0.4,
+   "medianHitRange": 8.84
+  },
+  {
+   "pos": [
+    -1.7,
+    1.45,
+    -13
+   ],
+   "label": "Aki public street",
+   "upIrradianceRGB": [
+    0.2645,
+    0.2757,
+    0.3189
+   ],
+   "visibleSky": 0.0522,
+   "medianHitRange": 1.663
+  },
+  {
+   "pos": [
+    1.5,
+    1.45,
+    -13
+   ],
+   "label": "Aki public street",
+   "upIrradianceRGB": [
+    0.7575,
+    0.7805,
+    0.9343
+   ],
+   "visibleSky": 0.158,
+   "medianHitRange": 3.336
+  },
+  {
+   "pos": [
+    -1.7,
+    1.45,
+    -18.5
+   ],
+   "label": "Aki public street",
+   "upIrradianceRGB": [
+    0.4669,
+    0.51,
+    0.6605
+   ],
+   "visibleSky": 0.1765,
+   "medianHitRange": 2.902
+  },
+  {
+   "pos": [
+    1.5,
+    1.45,
+    -18.5
+   ],
+   "label": "Aki public street",
+   "upIrradianceRGB": [
+    0.7145,
+    0.7367,
+    0.8973
+   ],
+   "visibleSky": 0.1638,
+   "medianHitRange": 2.715
+  },
+  {
+   "pos": [
+    -1.7,
+    1.45,
+    -24
+   ],
+   "label": "Aki public street",
+   "upIrradianceRGB": [
+    0.6168,
+    0.6424,
+    0.7925
+   ],
+   "visibleSky": 0.2204,
+   "medianHitRange": 3.279
+  },
+  {
+   "pos": [
+    1.5,
+    1.45,
+    -24
+   ],
+   "label": "Aki public street",
+   "upIrradianceRGB": [
+    1.0174,
+    1.061,
+    1.3177
+   ],
+   "visibleSky": 0.2797,
+   "medianHitRange": 5.4
+  },
+  {
+   "pos": [
+    -1.7,
+    1.45,
+    -31.9
+   ],
+   "label": "Aki public street",
+   "upIrradianceRGB": [
+    0.9952,
+    1.0386,
+    1.3094
+   ],
+   "visibleSky": 0.3125,
+   "medianHitRange": 5.301
+  },
+  {
+   "pos": [
+    1.5,
+    1.45,
+    -31.9
+   ],
+   "label": "Aki public street",
+   "upIrradianceRGB": [
+    1.108,
+    1.1558,
+    1.4571
+   ],
+   "visibleSky": 0.3406,
+   "medianHitRange": 6.276
+  },
+  {
+   "pos": [
+    0,
+    4.5,
+    -31.9
+   ],
+   "label": "Aki upper storey",
+   "upIrradianceRGB": [
+    1.1622,
+    1.2254,
+    1.5788
+   ],
+   "visibleSky": 0.4437,
+   "medianHitRange": 18.165
+  },
+  {
+   "pos": [
+    -1.7,
+    1.45,
+    -39.6
+   ],
+   "label": "Aki public street",
+   "upIrradianceRGB": [
+    1.0611,
+    1.0935,
+    1.3466
+   ],
+   "visibleSky": 0.2813,
+   "medianHitRange": 5.239
+  },
+  {
+   "pos": [
+    1.5,
+    1.45,
+    -39.6
+   ],
+   "label": "Aki public street",
+   "upIrradianceRGB": [
+    1.0898,
+    1.137,
+    1.4167
+   ],
+   "visibleSky": 0.3059,
+   "medianHitRange": 5.745
+  },
+  {
+   "pos": [
+    -1.7,
+    1.45,
+    -44.0
+   ],
+   "label": "Aki public street",
+   "upIrradianceRGB": [
+    0.0454,
+    0.0463,
+    0.05
+   ],
+   "visibleSky": 0.0193,
+   "medianHitRange": 1.444
+  },
+  {
+   "pos": [
+    1.5,
+    1.45,
+    -45
+   ],
+   "label": "Aki public street",
+   "upIrradianceRGB": [
+    0.4878,
+    0.4742,
+    0.5456
+   ],
+   "visibleSky": 0.1628,
+   "medianHitRange": 1.912
+  },
+  {
+   "pos": [
+    -1.7,
+    1.45,
+    -50.8
+   ],
+   "label": "Aki public street",
+   "upIrradianceRGB": [
+    1.0248,
+    1.0394,
+    1.2551
+   ],
+   "visibleSky": 0.2674,
+   "medianHitRange": 4.212
+  },
+  {
+   "pos": [
+    1.5,
+    1.45,
+    -50.8
+   ],
+   "label": "Aki public street",
+   "upIrradianceRGB": [
+    1.0522,
+    1.0655,
+    1.2808
+   ],
+   "visibleSky": 0.2737,
+   "medianHitRange": 4.737
+  },
+  {
+   "pos": [
+    0,
+    4.5,
+    -50.8
+   ],
+   "label": "Aki upper storey",
+   "upIrradianceRGB": [
+    1.1568,
+    1.2173,
+    1.5656
+   ],
+   "visibleSky": 0.4166,
+   "medianHitRange": 13.26
+  },
+  {
+   "pos": [
+    -1.7,
+    1.45,
+    -55.1
+   ],
+   "label": "Aki public street",
+   "upIrradianceRGB": [
+    0.9249,
+    0.9726,
+    1.2379
+   ],
+   "visibleSky": 0.2961,
+   "medianHitRange": 5.359
+  },
+  {
+   "pos": [
+    1.5,
+    1.45,
+    -55.1
+   ],
+   "label": "Aki public street",
+   "upIrradianceRGB": [
+    0.9928,
+    1.0396,
+    1.3066
+   ],
+   "visibleSky": 0.2952,
+   "medianHitRange": 6.176
+  },
+  {
+   "pos": [
+    -1.7,
+    1.45,
+    -61.2
+   ],
+   "label": "Aki public street",
+   "upIrradianceRGB": [
+    1.0427,
+    1.0777,
+    1.3345
+   ],
+   "visibleSky": 0.3022,
+   "medianHitRange": 5.149
+  },
+  {
+   "pos": [
+    1.5,
+    1.45,
+    -61.2
+   ],
+   "label": "Aki public street",
+   "upIrradianceRGB": [
+    0.9662,
+    1.017,
+    1.2895
+   ],
+   "visibleSky": 0.316,
+   "medianHitRange": 5.76
+  },
+  {
+   "pos": [
+    2.0,
+    1.57,
+    -20.42
+   ],
+   "label": "interaction: read",
+   "upIrradianceRGB": [
+    0.9401,
+    0.9738,
+    1.2026
+   ],
+   "visibleSky": 0.2436,
+   "medianHitRange": 4.638
+  },
+  {
+   "pos": [
+    -2.1,
+    1.57,
+    6.69
+   ],
+   "label": "interaction: read",
+   "upIrradianceRGB": [
+    0.9781,
+    0.9999,
+    1.2163
+   ],
+   "visibleSky": 0.2663,
+   "medianHitRange": 5.12
+  },
+  {
+   "pos": [
+    4.34,
+    1.57,
+    5.04
+   ],
+   "label": "interaction: read",
+   "upIrradianceRGB": [
+    0.1489,
+    0.1576,
+    0.1967
+   ],
+   "visibleSky": 0.0456,
+   "medianHitRange": 1.742
+  },
+  {
+   "pos": [
+    -4.16,
+    1.57,
+    -2.035
+   ],
+   "label": "interaction: read",
+   "upIrradianceRGB": [
+    0.0384,
+    0.0401,
+    0.0476
+   ],
+   "visibleSky": 0.0346,
+   "medianHitRange": 1.377
+  },
+  {
+   "pos": [
+    -3.03,
+    1.57,
+    10.915
+   ],
+   "label": "interaction: read",
+   "upIrradianceRGB": [
+    0.1145,
+    0.1273,
+    0.1578
+   ],
+   "visibleSky": 0.0675,
+   "medianHitRange": 1.565
+  },
+  {
+   "pos": [
+    3.9,
+    1.57,
+    -8.525
+   ],
+   "label": "interaction: read",
+   "upIrradianceRGB": [
+    0.2172,
+    0.2154,
+    0.2191
+   ],
+   "visibleSky": 0.0432,
+   "medianHitRange": 1.675
+  },
+  {
+   "pos": [
+    3.19,
+    1.57,
+    -3.462
+   ],
+   "label": "interaction: vending",
+   "upIrradianceRGB": [
+    0.3097,
+    0.3447,
+    0.4701
+   ],
+   "visibleSky": 0.1162,
+   "medianHitRange": 1.685
+  },
+  {
+   "pos": [
+    7.09,
+    1.57,
+    -32.72
+   ],
+   "label": "interaction: read",
+   "upIrradianceRGB": [
+    0.237,
+    0.252,
+    0.2907
+   ],
+   "visibleSky": 0.0822,
+   "medianHitRange": 1.465
+  },
+  {
+   "pos": [
+    -1.15,
+    1.57,
+    -62.24
+   ],
+   "label": "interaction: read",
+   "upIrradianceRGB": [
+    1.0945,
+    1.1337,
+    1.3987
+   ],
+   "visibleSky": 0.2921,
+   "medianHitRange": 5.33
+  },
+  {
+   "pos": [
+    -15.554,
+    1.57,
+    -60.945
+   ],
+   "label": "interaction: cycle-repair",
+   "upIrradianceRGB": [
+    0.2534,
+    0.2605,
+    0.3174
+   ],
+   "visibleSky": 0.111,
+   "medianHitRange": 1.808
+  },
+  {
+   "pos": [
+    56.05,
+    1.57,
+    18.04
+   ],
+   "label": "interaction: read",
+   "upIrradianceRGB": [
+    0.0121,
+    0.0071,
+    0.003
+   ],
+   "visibleSky": 0.0,
+   "medianHitRange": 1.454
+  },
+  {
+   "pos": [
+    12.023,
+    1.57,
+    21.54
+   ],
+   "label": "interaction: read",
+   "upIrradianceRGB": [
+    1.0571,
+    1.059,
+    1.2751
+   ],
+   "visibleSky": 0.2197,
+   "medianHitRange": 3.785
+  },
+  {
+   "pos": [
+    20.22,
+    1.57,
+    10.54
+   ],
+   "label": "interaction: read",
+   "upIrradianceRGB": [
+    0.5134,
+    0.5342,
+    0.6485
+   ],
+   "visibleSky": 0.1481,
+   "medianHitRange": 2.529
+  },
+  {
+   "pos": [
+    25.45,
+    1.55,
+    22.18
+   ],
+   "label": "Green phone booth entrance",
+   "upIrradianceRGB": [
+    0.1523,
+    0.1639,
+    0.2004
+   ],
+   "visibleSky": 0.0872,
+   "medianHitRange": 1.621
+  },
+  {
+   "pos": [
+    57.16,
+    1.53,
+    18.55
+   ],
+   "label": "Merchant house interior",
+   "upIrradianceRGB": [
+    0.0279,
+    0.0212,
+    0.0184
+   ],
+   "visibleSky": 0.0059,
+   "medianHitRange": 1.597
+  },
+  {
+   "pos": [
+    13.18,
+    1.53,
+    17.74
+   ],
+   "label": "Garden | narrow western florist alley",
+   "upIrradianceRGB": [
+    0.1909,
+    0.1958,
+    0.2357
+   ],
+   "visibleSky": 0.0537,
+   "medianHitRange": 1.455
+  },
+  {
+   "pos": [
+    12.66,
+    1.53,
+    11.31
+   ],
+   "label": "Garden | shade at western maple",
+   "upIrradianceRGB": [
+    1.1243,
+    1.1183,
+    1.2685
+   ],
+   "visibleSky": 0.1899,
+   "medianHitRange": 3.221
+  },
+  {
+   "pos": [
+    16.11,
+    1.54,
+    8.75
+   ],
+   "label": "Garden | underneath the living wisteria trellis",
+   "upIrradianceRGB": [
+    0.4529,
+    0.4428,
+    0.5093
+   ],
+   "visibleSky": 0.1014,
+   "medianHitRange": 2.172
+  },
+  {
+   "pos": [
+    20.43,
+    1.53,
+    12.11
+   ],
+   "label": "Garden | eastern return and cherry shade",
+   "upIrradianceRGB": [
+    0.1173,
+    0.1229,
+    0.1446
+   ],
+   "visibleSky": 0.0491,
+   "medianHitRange": 1.754
+  },
+  {
+   "pos": [
+    6.15,
+    1.4,
+    4.96
+   ],
+   "label": "Hoshino photographer at service counter",
+   "upIrradianceRGB": [
+    0.0485,
+    0.0404,
+    0.0294
+   ],
+   "visibleSky": 0.0022,
+   "medianHitRange": 1.799
+  },
+  {
+   "pos": [
+    -17.26,
+    1.55,
+    -60.055
+   ],
+   "label": "Moriyama service counter and daylight lantern",
+   "upIrradianceRGB": [
+    0.7418,
+    0.7271,
+    0.7994
+   ],
+   "visibleSky": 0.1083,
+   "medianHitRange": 2.516
+  },
+  {
+   "pos": [
+    -15.18,
+    1.5,
+    -59.955
+   ],
+   "label": "Moriyama open pump apron",
+   "upIrradianceRGB": [
+    0.2931,
+    0.3073,
+    0.3859
+   ],
+   "visibleSky": 0.1388,
+   "medianHitRange": 2.015
+  },
+  {
+   "pos": [
+    -19.08,
+    1.65,
+    -59.425
+   ],
+   "label": "Moriyama repair bench bay",
+   "upIrradianceRGB": [
+    0.3873,
+    0.3829,
+    0.4317
+   ],
+   "visibleSky": 0.101,
+   "medianHitRange": 1.982
+  },
+  {
+   "pos": [
+    -2.02,
+    1.48,
+    -65.9
+   ],
+   "label": "Komatsu actual open shop bay",
+   "upIrradianceRGB": [
+    0.0781,
+    0.0736,
+    0.0686
+   ],
+   "visibleSky": 0.0183,
+   "medianHitRange": 1.868
+  },
+  {
+   "pos": [
+    -4.26,
+    1.63,
+    -69.45
+   ],
+   "label": "Komatsu receiving stockroom",
+   "upIrradianceRGB": [
+    0.0417,
+    0.039,
+    0.0387
+   ],
+   "visibleSky": 0.0088,
+   "medianHitRange": 1.474
+  },
+  {
+   "pos": [
+    -1.2,
+    1.59,
+    -62.75
+   ],
+   "label": "Komatsu outer produce stall",
+   "upIrradianceRGB": [
+    1.1051,
+    1.1428,
+    1.401
+   ],
+   "visibleSky": 0.2859,
+   "medianHitRange": 5.142
+  },
+  {
+   "pos": [
+    -17.46,
+    1.5,
+    -52.16
+   ],
+   "label": "Weaver loom room",
+   "upIrradianceRGB": [
+    0.0128,
+    0.0114,
+    0.0108
+   ],
+   "visibleSky": 0.0051,
+   "medianHitRange": 1.752
+  },
+  {
+   "pos": [
+    -18.59,
+    1.48,
+    -50.07
+   ],
+   "label": "Weaver scanned timber recess",
+   "upIrradianceRGB": [
+    0.0079,
+    0.0071,
+    0.0058
+   ],
+   "visibleSky": 0.0022,
+   "medianHitRange": 1.833
+  },
+  {
+   "pos": [
+    -15.92,
+    1.55,
+    -51.55
+   ],
+   "label": "Weaver engawa",
+   "upIrradianceRGB": [
+    0.1534,
+    0.1595,
+    0.2122
+   ],
+   "visibleSky": 0.1119,
+   "medianHitRange": 1.656
+  },
+  {
+   "pos": [
+    6.79,
+    1.55,
+    -57.96
+   ],
+   "label": "Tada actual kitchen room",
+   "upIrradianceRGB": [
+    0.0445,
+    0.0349,
+    0.0265
+   ],
+   "visibleSky": 0.012,
+   "medianHitRange": 1.492
+  },
+  {
+   "pos": [
+    4.94,
+    1.51,
+    -58.61
+   ],
+   "label": "Tada covered veranda porch",
+   "upIrradianceRGB": [
+    0.5841,
+    0.5808,
+    0.6788
+   ],
+   "visibleSky": 0.1152,
+   "medianHitRange": 1.544
+  },
+  {
+   "pos": [
+    7.01,
+    3.96,
+    -58.28
+   ],
+   "label": "Tada upper family room",
+   "upIrradianceRGB": [
+    0.0803,
+    0.0626,
+    0.0344
+   ],
+   "visibleSky": 0.0129,
+   "medianHitRange": 1.544
+  }
+ ],
+ "sha256": {
+  "irradiance.json": "f7b636b0c459b87aa2ace31e693d78e8a1296810deda71d175cbb76572cad762",
+  "reflections.json": "1a3ccf3776f98562846226a6e27c673a7feaeff37800f28606aa1fed2979dd05",
+  "reflections.bin.gz": "5bb751505578b4ba55d792d19462b5576f52b94cdc721feb847bd6f1737a8997"
+ }
+}

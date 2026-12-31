@@ -1,0 +1,169 @@
+{
+ "geometryDigest": "ea9afb33245f772fe9ec57d74860df0fbfdcd6fece4d4454e780b202f4c6e2a0",
+ "canonicalGeometry": "a54527b526373460a9831ea0b1e4cc8842052a755ee88ed276d73863420d755e",
+ "lightingProfile": {
+  "sourceSHA256": "4658d2ea090c6d2261b825e6b79baa2d95c9cedf8bbd3a176a1d487d90655a2e",
+  "kind": "day",
+  "solarDirection": [
+   -0.5919413022675578,
+   0.7631466064581747,
+   0.2592542221857912
+  ],
+  "solarEoverPi": [
+   3.791770896,
+   3.4980663,
+   2.849058445
+  ],
+  "solarDiskRadiusRad": 0.00464257581,
+  "radianceScale": 1,
+  "skyAngularSHA256": "fd261ba2928a3cef7e5893105d492d4984244625e5125b78e705f7b4d068e539",
+  "skyDisplaySHA256": "b57bcfc9a4d536daa19a889cbd886b87304159721cfd0bad9dafb3edf2e99c67",
+  "nativeWireSHA256": "0897719624bdd690f0a6ad4ecc615d41455648fff1edda9aa70d4735aa686a9c"
+ },
+ "noSkyDependence": "profile-bound direct-solar disk and physical opacity only; sky retained in exact source lock",
+ "width": 640,
+ "height": 1536,
+ "layers": 2,
+ "regions": [
+  {
+   "layer": 0,
+   "name": "Kitahashi",
+   "u": "(z-4)/32",
+   "v": "(x-8)/60",
+   "boundsXZ": [
+    8,
+    4,
+    68,
+    36
+   ]
+  },
+  {
+   "layer": 1,
+   "name": "Aki court / north",
+   "u": "(x+23)/38",
+   "v": "(z+74)/39",
+   "boundsXZ": [
+    -23,
+    -74,
+    15,
+    -35
+   ]
+  }
+ ],
+ "encoding": "RG8 red finite solar visibility; green zero invalid otherwise 1+round(254*(height+0.30)/1.10)",
+ "solarSamples": 32,
+ "exactMovingNativeOldFaceIdsExcluded": [
+  204320,
+  204321,
+  204322,
+  204323,
+  204324,
+  204325,
+  204326,
+  204327,
+  204328,
+  204329,
+  204330,
+  204331,
+  204332,
+  204333,
+  204334,
+  204335,
+  204336,
+  204337,
+  204338,
+  204339,
+  204340,
+  204341,
+  204342,
+  204343,
+  204344,
+  204345,
+  204346,
+  204347,
+  204348,
+  204349,
+  204350,
+  204351,
+  204352,
+  204353,
+  204354,
+  204355,
+  204356,
+  204357,
+  204358,
+  204359,
+  204360,
+  204361,
+  204362,
+  204363,
+  204364,
+  204365,
+  204366,
+  204367,
+  204368,
+  204369,
+  204370,
+  204371,
+  204372,
+  204373,
+  204374,
+  204375,
+  204376,
+  204377,
+  204378,
+  204379,
+  204380,
+  204381,
+  204382,
+  204383,
+  204384,
+  204385,
+  204386,
+  204387,
+  204388,
+  204389,
+  204390,
+  204391
+ ],
+ "nativeStaticAndGltfStaticIncluded": true,
+ "dynamicModelsIncluded": false,
+ "rawHash": "5fecd988e3568eebe1713ea9f1a35896a690859283dcbde774508d55465f81a6",
+ "sha256": "ce8492d983061bb986a4e4e20b3becc393fad780da8746ebcaf25c285206dcf7",
+ "bytes": 264566,
+ "seconds": 65.57,
+ "counters": {
+  "validReceivers": 1951692,
+  "partialTransmission": 116654,
+  "nonHorizontalRejected": 10576,
+  "outsideYRejected": 3812,
+  "solarRays": 62454144
+ },
+ "regionStats": [
+  {
+   "valid": 974665,
+   "total": 983040,
+   "fullSun": 286279,
+   "umbra": 632229,
+   "partial": 56157,
+   "heightRange": [
+    -0.17874015748031494,
+    0.8
+   ],
+   "meanVisibility": 0.32008421194089515
+  },
+  {
+   "valid": 977027,
+   "total": 983040,
+   "fullSun": 423507,
+   "umbra": 493023,
+   "partial": 60497,
+   "heightRange": [
+    -0.14409448818897636,
+    0.8
+   ],
+   "meanVisibility": 0.4618059745353536
+  }
+ ],
+ "productionABI": true
+}

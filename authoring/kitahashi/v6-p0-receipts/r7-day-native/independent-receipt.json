@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "inputDigest": "ea9afb33245f772fe9ec57d74860df0fbfdcd6fece4d4454e780b202f4c6e2a0",
+  "fineFieldSHA256": "ae20f986456abe7a5ac08931b514d63e5fef81b15ef1da584522809526f5b0fc",
+  "acceptedGroups": 6,
+  "acceptedTriangles": 12,
+  "exactCoarseFallback": 1004,
+  "heldouts": 564,
+  "median": 0.09203413119191112,
+  "p90": 0.400695513263006
+}
