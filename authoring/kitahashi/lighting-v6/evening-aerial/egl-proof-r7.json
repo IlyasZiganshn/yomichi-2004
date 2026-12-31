@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+  "versionGL": "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1",
+  "checks": [
+    {
+      "program": "imported-depth",
+      "status": "PASS",
+      "activeSamplers": [
+        "baseTex"
+      ],
+      "samplerCount": 1
+    },
+    {
+      "program": "imported-opaque",
+      "status": "PASS",
+      "activeSamplers": [
+        "baseTex",
+        "ormTex",
+        "normTex",
+        "aoTex",
+        "emTex",
+        "yDFG",
+        "crossingSM",
+        "iShadow",
+        "iCandidates",
+        "iCaptured",
+        "iCenters",
+        "mixedSunAtlas",
+        "iContactAtlas",
+        "oldShadow",
+        "diffuseSH"
+      ],
+      "samplerCount": 15
+    },
+    {
+      "program": "imported",
+      "status": "PASS",
+      "activeSamplers": [
+        "baseTex",
+        "ormTex",
+        "normTex",
+        "aoTex",
+        "emTex",
+        "yDFG",
+        "crossingSM",
+        "iShadow",
+        "iCandidates",
+        "iCaptured",
+        "iCenters",
+        "mixedSunAtlas",
+        "iContactAtlas",
+        "oldShadow",
+        "diffuseSH"
+      ],
+      "samplerCount": 15
+    },
+    {
+      "program": "meter",
+      "status": "PASS",
+      "activeSamplers": [
+        "scene",
+        "lastEV"
+      ],
+      "samplerCount": 2
+    },
+    {
+      "program": "moving",
+      "status": "PASS",
+      "activeSamplers": [
+        "yProbe",
+        "yRough",
+        "yDFG",
+        "yRailEnv",
+        "yRailSun",
+        "crossingSM",
+        "iShadow",
+        "sm"
+      ],
+      "samplerCount": 8
+    },
+    {
+      "program": "native-depth",
+      "status": "PASS",
+      "activeSamplers": [
+        "colorTex"
+      ],
+      "samplerCount": 1
+    },
+    {
+      "program": "native",
+      "status": "PASS",
+      "activeSamplers": [
+        "colorTex",
+        "surfaceTex",
+        "dayRoadColor",
+        "dayRoadSurface",
+        "yProbe",
+        "yRough",
+        "yDFG",
+        "yMirrorA",
+        "yMirrorB",
+        "crossingSM",
+        "iShadow",
+        "sm",
+        "yGroundSun",
+        "irradiance",
+        "ySurface"
+      ],
+      "samplerCount": 15
+    },
+    {
+      "program": "sky",
+      "status": "PASS",
+      "activeSamplers": [
+        "yAngularSky"
+      ],
+      "samplerCount": 1
+    },
+    {
+      "program": "tonemap",
+      "status": "PASS",
+      "activeSamplers": [
+        "scene",
+        "meter"
+      ],
+      "samplerCount": 2
+    }
+  ],
+  "maxFragmentUnits": 32
+}
