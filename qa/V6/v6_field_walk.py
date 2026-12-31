@@ -155,12 +155,28 @@ def desktop(b):
    if d<.9:want.add('c')
    motion(want);tick(2 if d>2 else 1)
  def nav(goal,tol=.16):
-  x,z=goal;st=state(p);cur=[st['x'],st['z']]
-  if math.dist(cur,goal)<tol:return st
-  # Prefer exact geometry path from actual position, not a teleported nominal waypoint.
-  path=N.route(cur,goal)
-  for i,pt in enumerate(path):walk(*pt,tol=tol if i==len(path)-1 else .105,timeout=180)
-  motion(set());return state(p)
+  # On an actual blocked waypoint (possible small yaw drift by a physical
+  # obstacle), replan from the real new position, never bypass collision. Any
+  # attempted detour remains in the receipt; a persistent stall still fails.
+  for attempt in range(3):
+   st=state(p);cur=[st['x'],st['z']]
+   if math.dist(cur,goal)<tol:motion(set());return st
+   plan=N
+   if attempt:
+    larger=Navigator(world,margin=.30,step=.12,crossing_path=root/'crossing.js')
+    try:larger.route(cur,goal);plan=larger
+    except RuntimeError:pass
+   path=plan.route(cur,goal)
+   try:
+    for i,pt in enumerate(path):walk(*pt,tol=tol if i==len(path)-1 else .105,timeout=180)
+    motion(set());return state(p)
+   except RuntimeError as e:
+    motion(set());actual=state(p)
+    if not str(e).startswith('ordinary movement stalled'):raise
+    witness={'attempt':attempt+1,'goal':goal,'failedWaypoint':pt,'actual':[actual['x'],actual['z']],'crossing':actual['crossing'],'margin':plan.margin,'rendered':actual['rendered'],'stillOrdinary':True};q.setdefault('navigationReplans',[]).append(witness);ev('actual ordinary path blocked; replan from physical eye',witness)
+    if attempt==2:raise
+    if actual['crossing']['phase'] not in ('idle','departing') and -33<actual['z']<-26 and abs(actual['x'])<4:p.wait_for_function("['idle','departing'].includes(__audioRead().crossing?.phase)",timeout=180000)
+  raise RuntimeError('ordinary route replan exhausted')
  def photo(label,native=True,pitch=.055):
   motion(set());aim_pitch(pitch);frames(1);r=take(p,q,'desktop-'+label,photo=native);r['requestedPitch']=pitch;r['actualPitch']=camera_pitch(r['actualBefore']);assert abs(r['actualPitch']-pitch)<.075,('framing drift at capture',label,r['actualPitch'],pitch);return r
  def read_action(action,at=None):
