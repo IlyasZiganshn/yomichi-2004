@@ -57,32 +57,61 @@ float antialias=max(.0000004,fwidth(g));float disk=smoothstep(.99998922-antialia
 vec3 s=yNightSky(d)+disk*vec3(0.000000000000,0.000000000000,0.000000000000);
 o=vec4(min(vec3(60000.),s),0.);}`;
 const tonemap=II+transferGLSL+`in vec2 uv;out vec4 o;uniform sampler2D scene;uniform sampler2D meter;uniform vec2 viewUV;uniform float exposure;uniform float yScreenAA;
-vec3 mapPixel(vec2 q,float scale){vec2 t=1./vec2(textureSize(scene,0));return yPhotographic(texture(scene,clamp(q,t*.5,viewUV-t*.5)).rgb*scale);}
+// The HDR alpha marks sky (0) versus opaque geometry (1); blended
+// glass may have intermediate alpha. It is evidence, not sample-perfect coverage.
+vec4 scenePixel(vec2 q){vec2 t=1./vec2(textureSize(scene,0));return texture(scene,clamp(q,t*.5,viewUV-t*.5));}
+vec3 mapPixel(vec2 q,float scale){return yPhotographic(scenePixel(q).rgb*scale);}
 float screenLuma(vec3 c){return dot(c,vec3(.299,.587,.114));}
 vec3 reconstructEdge(vec2 q,float scale){
- vec3 C=mapPixel(q,scale);if(yScreenAA<.001)return C;
+ vec4 c0=scenePixel(q);vec3 C=yPhotographic(c0.rgb*scale);if(yScreenAA<.001)return C;
  vec2 t=1./vec2(textureSize(scene,0));vec2 dx=vec2(t.x,0.),dy=vec2(0.,t.y);
- vec3 A=mapPixel(q+dy,scale),B=mapPixel(q-dy,scale),D=mapPixel(q+dx,scale),E=mapPixel(q-dx,scale);
+ vec4 a0=scenePixel(q+dy),b0=scenePixel(q-dy),d0=scenePixel(q+dx),e0=scenePixel(q-dx);
+ vec3 A=yPhotographic(a0.rgb*scale),B=yPhotographic(b0.rgb*scale),D=yPhotographic(d0.rgb*scale),E=yPhotographic(e0.rgb*scale);
  float c=screenLuma(C),n=screenLuma(A),s=screenLuma(B),e=screenLuma(D),w=screenLuma(E);
  float lo=min(c,min(min(n,s),min(e,w))),hi=max(c,max(max(n,s),max(e,w))),span=hi-lo;
- // Do not touch low-contrast surface detail, flat areas, or sky without edges.
  if(span<max(.0312,.125*hi))return C;
- vec3 NE=mapPixel(q+dx+dy,scale),NW=mapPixel(q-dx+dy,scale),SE=mapPixel(q+dx-dy,scale),SW=mapPixel(q-dx-dy,scale);
+ vec4 ne0=scenePixel(q+dx+dy),nw0=scenePixel(q-dx+dy),se0=scenePixel(q+dx-dy),sw0=scenePixel(q-dx-dy);
+ float alo=min(c0.a,min(min(a0.a,b0.a),min(d0.a,e0.a))),ahi=max(c0.a,max(max(a0.a,b0.a),max(d0.a,e0.a)));
+ alo=min(alo,min(min(ne0.a,nw0.a),min(se0.a,sw0.a)));ahi=max(ahi,max(max(ne0.a,nw0.a),max(se0.a,sw0.a)));
+ // Do not filter a purely celestial footprint. In particular, never reinterpret
+ // catalog stars as unresolved material detail. This retains the original point flux sampling.
+ if(ahi<=.0001)return C;
+ vec3 NE=yPhotographic(ne0.rgb*scale),NW=yPhotographic(nw0.rgb*scale),SE=yPhotographic(se0.rgb*scale),SW=yPhotographic(sw0.rgb*scale);
  float ne=screenLuma(NE),nw=screenLuma(NW),se=screenLuma(SE),sw=screenLuma(SW);
- // Weighted contrast isolates unresolved one-pixel detail rather than applying
- // broad blur. Smooth edges and repeated subpixel features differently.
  float lmean=(2.*(n+s+e+w)+ne+nw+se+sw)/12.;
- float sub=clamp(abs(c-lmean)/max(span,1e-6),0.,1.);
- sub=smoothstep(.30,.94,sub);
+ float ratio=clamp(abs(c-lmean)/max(span,1e-6),0.,1.);
+ float sub=smoothstep(.30,.94,ratio);
  vec3 neighbourhood=(2.*(A+B+D+E)+NE+NW+SE+SW)/12.;
  float gx=(ne+2.*e+se)-(nw+2.*w+sw),gy=(ne+2.*n+nw)-(se+2.*s+sw);
  float normalAmount=length(vec2(gx,gy));
- vec2 g=normalize(vec2(gx,gy)+vec2(1e-12));
- vec2 along=vec2(-g.y,g.x)*t*.35;
+ vec2 grad=normalize(vec2(gx,gy)+vec2(1e-12));
+ vec2 along=vec2(-grad.y,grad.x)*t*.35;
+ // Geometry-bound increase; low-contrast surface detail still uses exact early-out.
+ float cover=smoothstep(.12,.65,ahi-alo)*smoothstep(.30,.75,ahi);
+ float bright=smoothstep(.55,.82,hi)*smoothstep(.16,.38,span)*smoothstep(.30,.68,ratio)*smoothstep(.50,.95,c0.a);
+ float strength=mix(yScreenAA,min(1.,1.85*yScreenAA),max(cover,bright));
+ // Estimate subpixel shape from existing alpha samples. Diagonal steps and
+ // thin silhouettes receive a bounded single-source-texel reconstruction.
+ float amean=(2.*(a0.a+b0.a+d0.a+e0.a)+ne0.a+nw0.a+se0.a+sw0.a)/12.;
+ float ax=(ne0.a+2.*d0.a+se0.a)-(nw0.a+2.*e0.a+sw0.a),ay=(ne0.a+2.*a0.a+nw0.a)-(se0.a+2.*b0.a+sw0.a);
+ float diagonal=2.*abs(ax*ay)/max(1e-6,ax*ax+ay*ay);
+ float covSub=smoothstep(.34,.78,abs(c0.a-amean));
+ float silhouetteBlend=cover*(.42*covSub+.12*diagonal)*strength;
  vec3 edgeAligned=.5*(mapPixel(q-along,scale)+mapPixel(q+along,scale));
  float edgeBlend=normalAmount>span*.8?.16:0.;
- vec3 keep=mix(C,edgeAligned,edgeBlend*yScreenAA);
- return mix(keep,neighbourhood,.72*sub*yScreenAA);
+ // Original display-domain filter away from the targeted edges.
+ vec3 oldKeep=mix(C,edgeAligned,edgeBlend*yScreenAA);
+ vec3 original=mix(oldKeep,neighbourhood,.72*sub*yScreenAA);
+ // Coverage integrates *linear radiance*, before camera transfer. Avoid
+ // averaging already tone-mapped pixels (which underestimates small bright samples).
+ float gate=max(cover,bright);
+ if(gate<=.001)return original;
+ vec3 nHDR=(2.*(a0.rgb+b0.rgb+d0.rgb+e0.rgb)+ne0.rgb+nw0.rgb+se0.rgb+sw0.rgb)/12.;
+ vec3 eHDR=.5*(scenePixel(q-along).rgb+scenePixel(q+along).rgb);
+ vec3 keepHDR=mix(c0.rgb,eHDR,edgeBlend*strength);
+ float blendWeight=min(.64,max(.72*sub*strength,silhouetteBlend));
+ vec3 resolved=yPhotographic(mix(keepHDR,nHDR,blendWeight)*scale);
+ return mix(original,resolved,gate);
 }
 void main(){vec2 m=texture(meter,vec2(.5)).rg;float autoEV=(m.x+m.y/255.)*30.000000000000+(-7.019908796275);float scale=exposure>0.?exposure*129275.665282975970:exp2(autoEV);
 o=vec4(reconstructEdge(uv*viewUV,scale),1.);}`;
