@@ -1,0 +1,7066 @@
+{
+  "targetedFinalOrdinarySmoke": true,
+  "executedRouteSubset": [
+    "gate",
+    "map approach"
+  ],
+  "priorVisualABRequired": true,
+  "kind": "night",
+  "passed": true,
+  "ordinaryGameplay": true,
+  "visualReviewRequired": true,
+  "allVisualDefectsProvenAbsent": false,
+  "physicalIPhoneSafariTested": false,
+  "controls": "touch",
+  "profileSHA256": "1a655d354044a934429a0019b04a0c1f78650a5a9c0abde89c76006a2e7d8f7e",
+  "opticalManifestSHA256": "ade00068c0ecd0419b6c15cf32b96913cc85dd35a4d724629ba245d93e9807ba",
+  "nativeReceiptSHA256": "9d4f27e172375b3406421e6bac026e0f1e9d7c8bf4fc253fe89684fe8c8ef089",
+  "preflight": {
+    "profileSHA256": "1a655d354044a934429a0019b04a0c1f78650a5a9c0abde89c76006a2e7d8f7e",
+    "opticalManifestSHA256": "ade00068c0ecd0419b6c15cf32b96913cc85dd35a4d724629ba245d93e9807ba",
+    "nativeReceiptSHA256": "9d4f27e172375b3406421e6bac026e0f1e9d7c8bf4fc253fe89684fe8c8ef089",
+    "canonicalGeometry": "7972754ba1d30546fbded3338e6b967b16707bd129ef2b7c7c2e703d1722cc50",
+    "nativeInputDigest": "ac4d94dcc7fd75168508338d29e6d8a08eb4e50d7bd79fade31d1f17ca881d78",
+    "nativeRequiredFileCount": 17,
+    "profile": {
+      "version": 1,
+      "kind": "night",
+      "localTime": "2004-08-16T22:00:00+09:00",
+      "latitudeDegrees": 35.01,
+      "longitudeDegreesEast": 135.77,
+      "worldAxes": "+X east, -Z north, +Y vertical; measured day historical orientation preserved",
+      "solarDirection": [
+        -0.49099382042267586,
+        -0.5486151598677634,
+        -0.676717426013261
+      ],
+      "solarElevationDegrees": -33.272058931387825,
+      "solarEoverPi": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "solarDiskRadiusRad": 0.00464257581,
+      "radianceScale": 256,
+      "radianceUnitCdPerM2Approx": 35.387649857981295,
+      "skyModel": "new-moon diffuse night airglow plus actual catalogued stellar flux, no fabricated moon or urban glow",
+      "skyAngularSHA256": "a42e6982c99f9e82e631df53433707a6a12164cc2e7cce0aad07f12099c76cd8",
+      "skyDisplaySHA256": "b37d6e18949edc9c42a63e7511a19a64254c4b3e92bedfac34179fd39c561e57",
+      "camera": {
+        "baseEV": 16.980091203725184,
+        "minEV": -7.019908796274816,
+        "maxEV": 22.980091203725184,
+        "histMin": -28.980091203725184,
+        "histMax": 12.0,
+        "lowLightAdaptation": "Physical local lamp exposure may be far lower than natural sky exposure; allow wide EV range."
+      },
+      "nightMoon": {
+        "newMoonUTC": "2004-08-16T01:24:00Z",
+        "source": "https://eclipse.gsfc.nasa.gov/phase/phase2001gmt.html",
+        "included": false
+      },
+      "starInfo": {
+        "catalogueSHA256": "866d8d945a9062389c2a1cda6341e640a9043fea9f2ff1c0d980dca4ffa11b5d",
+        "visibleStars": 4262,
+        "catalogueTotal": 8920,
+        "maxMag": 6.5,
+        "integratedFluxSceneUnits": [
+          9.452995149920372e-09,
+          7.719839827630762e-09,
+          5.8350349966616465e-09
+        ],
+        "siderealTimeDegrees": 296.0300906979225,
+        "northPoleAltitudeDegrees": 35.01
+      },
+      "emissiveOverrides": [
+        {
+          "modelId": "aki-arakawa",
+          "materialName": "MAT_HSA_Lamp",
+          "sourceMaterialSHA256": "43ee0eabdf85dd9075ac2b9c5559f76d986632bcc51813c88affb692215f0fea",
+          "originalEmissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "originalEmissiveStrength": 1,
+          "emissionRGB": [
+            0.28297670138403425,
+            0.13541152063344664,
+            0.043667965238176225
+          ],
+          "sourceAreaM2PerInstance": [
+            0.38392151175883465
+          ],
+          "sourceEmitterComponentsPerInstance": [
+            5
+          ],
+          "sourceEmitterTrianglesPerInstance": [
+            828
+          ],
+          "estimatedFluxLmPerInstance": 1750.0,
+          "temperatureK": 3000,
+          "effectiveLuminanceCdM2": 1450.9275561811892,
+          "operating": true,
+          "reason": "Five actual domestic lamps, occupied residence"
+        },
+        {
+          "modelId": "aki-hinata",
+          "materialName": "MAT_CLS_Lamp",
+          "sourceMaterialSHA256": "dcfa8fd8fc2eefdae44333b06228bb468cd5d946a6861c3a4fb06ea6aab76f20",
+          "originalEmissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "originalEmissiveStrength": 1,
+          "emissionRGB": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceAreaM2PerInstance": [
+            0.06733345599837524
+          ],
+          "sourceEmitterComponentsPerInstance": [
+            3
+          ],
+          "sourceEmitterTrianglesPerInstance": [
+            192
+          ],
+          "estimatedFluxLmPerInstance": 0,
+          "temperatureK": 4000,
+          "effectiveLuminanceCdM2": 0.0,
+          "operating": false,
+          "reason": "Three actual small shop fixtures, dusk only (night shutter schedule assumption)"
+        },
+        {
+          "modelId": "aki-hoshino",
+          "materialName": "MAT_KK_Lamp",
+          "sourceMaterialSHA256": "683b96e418e42a8fc10d984d5c8a51bc7ef8d4984fab9966bd8c610774ff7069",
+          "originalEmissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "originalEmissiveStrength": 1,
+          "emissionRGB": [
+            0.5235481178678422,
+            0.25053103813324534,
+            0.08079209666289308
+          ],
+          "sourceAreaM2PerInstance": [
+            0.12450528149771019
+          ],
+          "sourceEmitterComponentsPerInstance": [
+            3
+          ],
+          "sourceEmitterTrianglesPerInstance": [
+            786
+          ],
+          "estimatedFluxLmPerInstance": 1050.0,
+          "temperatureK": 3000,
+          "effectiveLuminanceCdM2": 2684.4273308930033,
+          "operating": true,
+          "reason": "Three actual front/upper visible lamp surfaces, late occupied building"
+        },
+        {
+          "modelId": "aki-imai",
+          "materialName": "MAT_HSR_Lamp",
+          "sourceMaterialSHA256": "897b2616884ae0b691ec8b9840eb23fb9f5d9b8a5a199b8f1e643fef06ef1e52",
+          "originalEmissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "originalEmissiveStrength": 1,
+          "emissionRGB": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceAreaM2PerInstance": [
+            1.3128902438908336
+          ],
+          "sourceEmitterComponentsPerInstance": [
+            2
+          ],
+          "sourceEmitterTrianglesPerInstance": [
+            512
+          ],
+          "estimatedFluxLmPerInstance": 0,
+          "temperatureK": 3000,
+          "effectiveLuminanceCdM2": 0.0,
+          "operating": false,
+          "reason": "Two actual room diffuser surfaces; workshop dusk only"
+        },
+        {
+          "modelId": "aki-imai",
+          "materialName": "MAT_KB_Lamp",
+          "sourceMaterialSHA256": "06867f14840637a47015f710ab954a0eadce23e3a13cb36d7376d49113a08676",
+          "originalEmissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "originalEmissiveStrength": 1,
+          "emissionRGB": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceAreaM2PerInstance": [
+            0.23454195541457637
+          ],
+          "sourceEmitterComponentsPerInstance": [
+            2
+          ],
+          "sourceEmitterTrianglesPerInstance": [
+            104
+          ],
+          "estimatedFluxLmPerInstance": 0,
+          "temperatureK": 4000,
+          "effectiveLuminanceCdM2": 0.0,
+          "operating": false,
+          "reason": "Two actual workshop fixtures; dusk only"
+        },
+        {
+          "modelId": "aki-kikuya",
+          "materialName": "MAT_DN_Lamp",
+          "sourceMaterialSHA256": "590e00d566d5baca68af2cd2347492b70f387bba2173bd0fe7bd4b069078dc68",
+          "originalEmissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "originalEmissiveStrength": 1,
+          "emissionRGB": [
+            1.28473159345694,
+            0.6147766152653675,
+            0.19825524253082452
+          ],
+          "sourceAreaM2PerInstance": [
+            0.09664350440751356
+          ],
+          "sourceEmitterComponentsPerInstance": [
+            5
+          ],
+          "sourceEmitterTrianglesPerInstance": [
+            320
+          ],
+          "estimatedFluxLmPerInstance": 2000.0,
+          "temperatureK": 3000,
+          "effectiveLuminanceCdM2": 6587.300163321554,
+          "operating": true,
+          "reason": "Five actual ramen-room diffusers, late-open local restaurant assumption"
+        },
+        {
+          "modelId": "aki-komatsu",
+          "materialName": "MAT_PF_Lamp",
+          "sourceMaterialSHA256": "98e9b500ad7e4d9d7fca12f8835562dc5b0aa9ad5df7f1d6e8c329e8f25de9c3",
+          "originalEmissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "originalEmissiveStrength": 1,
+          "emissionRGB": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceAreaM2PerInstance": [
+            3.6567532896747545
+          ],
+          "sourceEmitterComponentsPerInstance": [
+            11
+          ],
+          "sourceEmitterTrianglesPerInstance": [
+            402
+          ],
+          "estimatedFluxLmPerInstance": 0,
+          "temperatureK": 4000,
+          "effectiveLuminanceCdM2": 0.0,
+          "operating": false,
+          "reason": "Seven large actual fluorescent panels + four small stock fixtures; closed at 22:00 assumption"
+        },
+        {
+          "modelId": "aki-nakatani",
+          "materialName": "MAT_HTB_Lamp",
+          "sourceMaterialSHA256": "900644ecc463ca94c45ffbc17c17fe44f2d7fb41b0f443137e7831a95c353014",
+          "originalEmissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "originalEmissiveStrength": 1,
+          "emissionRGB": [
+            0.2620904242392222,
+            0.10936130613573966,
+            0.026211222771328615
+          ],
+          "sourceAreaM2PerInstance": [
+            0.06467089709643598
+          ],
+          "sourceEmitterComponentsPerInstance": [
+            1
+          ],
+          "sourceEmitterTrianglesPerInstance": [
+            108
+          ],
+          "estimatedFluxLmPerInstance": 250.0,
+          "temperatureK": 2700,
+          "effectiveLuminanceCdM2": 1230.4989588637266,
+          "operating": true,
+          "reason": "Actual small domestic entry lamp diffuser"
+        },
+        {
+          "modelId": "aki-tada",
+          "materialName": "MAT_HTB_Lamp",
+          "sourceMaterialSHA256": "900644ecc463ca94c45ffbc17c17fe44f2d7fb41b0f443137e7831a95c353014",
+          "originalEmissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "originalEmissiveStrength": 1,
+          "emissionRGB": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sourceAreaM2PerInstance": [
+            0.5706482703635789
+          ],
+          "sourceEmitterComponentsPerInstance": [
+            3
+          ],
+          "sourceEmitterTrianglesPerInstance": [
+            620
+          ],
+          "estimatedFluxLmPerInstance": 0,
+          "temperatureK": 3000,
+          "effectiveLuminanceCdM2": 0.0,
+          "operating": false,
+          "reason": "Three actual household/shop fixtures, dusk only"
+        },
+        {
+          "modelId": "arcade-entry",
+          "materialName": "MAT_ARC_Lamp",
+          "sourceMaterialSHA256": "ba8b8ae43ef8b96f758e5871ca47d899849715b2a4ff6661f600be89b20a91c0",
+          "originalEmissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "originalEmissiveStrength": 1,
+          "emissionRGB": [
+            0.29637491922845,
+            0.1935828386037929,
+            0.11185192933661289
+          ],
+          "sourceAreaM2PerInstance": [
+            0.38568143987892467
+          ],
+          "sourceEmitterComponentsPerInstance": [
+            3
+          ],
+          "sourceEmitterTrianglesPerInstance": [
+            694
+          ],
+          "estimatedFluxLmPerInstance": 2300.0,
+          "temperatureK": 4000,
+          "effectiveLuminanceCdM2": 1898.2317076303896,
+          "operating": true,
+          "reason": "One actual fluorescent fixture and two actual side diffusers, plausible shared neutral-white exitance"
+        },
+        {
+          "modelId": "arcade-span",
+          "materialName": "MAT_ARC_Lamp",
+          "sourceMaterialSHA256": "ba8b8ae43ef8b96f758e5871ca47d899849715b2a4ff6661f600be89b20a91c0",
+          "originalEmissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "originalEmissiveStrength": 1,
+          "emissionRGB": [
+            0.296374947575459,
+            0.19358285711917364,
+            0.11185194003477741
+          ],
+          "sourceAreaM2PerInstance": [
+            0.7713628059802556
+          ],
+          "sourceEmitterComponentsPerInstance": [
+            6
+          ],
+          "sourceEmitterTrianglesPerInstance": [
+            1388
+          ],
+          "estimatedFluxLmPerInstance": 4600.0,
+          "temperatureK": 4000,
+          "effectiveLuminanceCdM2": 1898.2318891882333,
+          "operating": true,
+          "reason": "Two actual long fixtures and four side diffusers; repeated span doubles entry flux"
+        },
+        {
+          "modelId": "arch-machiya",
+          "materialName": "WindowLight_Mat",
+          "sourceMaterialSHA256": "09c4cd16c81aef45bd7e38303848943451b444448731041bc307f3e7eb8cf399",
+          "originalEmissiveFactor": [
+            1,
+            1,
+            1
+          ],
+          "originalEmissiveStrength": 1,
+          "emissionRGB": [
+            0,
+            0,
+            0
+          ],
+          "reason": "No proven powered luminaire on parked bicycle or inherited donor emissive window; disable accidental illumination."
+        },
+        {
+          "modelId": "arch-timber",
+          "materialName": "Windows",
+          "sourceMaterialSHA256": "3bcd86a4a3d58d3c77a37c5860f7cc5321b681519a77a447255052c0fa4829bb",
+          "originalEmissiveFactor": [
+            0.245571628,
+            0.256681561,
+            0.169499516
+          ],
+          "originalEmissiveStrength": 1,
+          "emissionRGB": [
+            0,
+            0,
+            0
+          ],
+          "reason": "No proven powered luminaire on parked bicycle or inherited donor emissive window; disable accidental illumination."
+        },
+        {
+          "modelId": "banner-light",
+          "materialName": "MAT_SG_Light_banner-lantern",
+          "sourceMaterialSHA256": "e6fc5572b6e4c0efb11e6c754c0e59623e7a03c913c188d43f91cb222c103e71",
+          "originalEmissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "originalEmissiveStrength": 1,
+          "emissionRGB": [
+            0.030129567671063152,
+            0.012572030753802409,
+            0.003013207416953283
+          ],
+          "sourceAreaM2PerInstance": [
+            1.1251155702585562,
+            1.1251155702585562
+          ],
+          "sourceEmitterComponentsPerInstance": [
+            1,
+            1
+          ],
+          "sourceEmitterTrianglesPerInstance": [
+            256,
+            256
+          ],
+          "estimatedFluxLmPerInstance": 500.0,
+          "temperatureK": 2700,
+          "effectiveLuminanceCdM2": 141.45652882158663,
+          "operating": true,
+          "reason": "Actual lantern diffuser; modest tungsten-class effective exitance"
+        },
+        {
+          "modelId": "green-booth",
+          "materialName": "MAT_PhoneBooth_phone-booth-green_CeilingLight",
+          "sourceMaterialSHA256": "4514233e8064437a1d9d1179bc62ce6de7bac2d54f6ab6f46c0f2485184666c7",
+          "originalEmissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "originalEmissiveStrength": 1,
+          "emissionRGB": [
+            0.35484326840162556,
+            0.23177253775541581,
+            0.13391789118376052
+          ],
+          "sourceAreaM2PerInstance": [
+            0.09804011718094596
+          ],
+          "sourceEmitterComponentsPerInstance": [
+            1
+          ],
+          "sourceEmitterTrianglesPerInstance": [
+            12
+          ],
+          "estimatedFluxLmPerInstance": 700.0,
+          "temperatureK": 4000,
+          "effectiveLuminanceCdM2": 2272.7116892099943,
+          "operating": true,
+          "reason": "Actual small public phone booth fluorescent ceiling diffuser"
+        },
+        {
+          "modelId": "hoshino-twin-fluorescent",
+          "materialName": "Light",
+          "sourceMaterialSHA256": "68bdc2efc6afc54c9c3c8d3a4779798d01a6f8673cf51237a5625466f5cee7bd",
+          "originalEmissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "originalEmissiveStrength": 1,
+          "emissionRGB": [
+            1.3169479274832787,
+            0.8601892452953647,
+            0.49701630255465395
+          ],
+          "sourceAreaM2PerInstance": [
+            0.25284161285350504,
+            0.25284161285350504,
+            0.25284161285350504
+          ],
+          "sourceEmitterComponentsPerInstance": [
+            2,
+            2,
+            2
+          ],
+          "sourceEmitterTrianglesPerInstance": [
+            192,
+            192,
+            192
+          ],
+          "estimatedFluxLmPerInstance": 6700.0,
+          "temperatureK": 4000,
+          "effectiveLuminanceCdM2": 8434.83085463095,
+          "operating": true,
+          "reason": "Two actual 1.14m tube faces; 3350 lm per 36W-equivalent visible fluorescent tube; photographer late workroom"
+        },
+        {
+          "modelId": "kitahashi-gate",
+          "materialName": "MAT_ARC_Lamp",
+          "sourceMaterialSHA256": "ba8b8ae43ef8b96f758e5871ca47d899849715b2a4ff6661f600be89b20a91c0",
+          "originalEmissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "originalEmissiveStrength": 1,
+          "emissionRGB": [
+            1.2186764948966446,
+            0.5085117231035303,
+            0.1218777877392499
+          ],
+          "sourceAreaM2PerInstance": [
+            0.038943020724007425
+          ],
+          "sourceEmitterComponentsPerInstance": [
+            2
+          ],
+          "sourceEmitterTrianglesPerInstance": [
+            192
+          ],
+          "estimatedFluxLmPerInstance": 700.0,
+          "temperatureK": 2700,
+          "effectiveLuminanceCdM2": 5721.613685486197,
+          "operating": true,
+          "reason": "Two actual small gate lamp diffusers, 350 lm effective/fixture"
+        },
+        {
+          "modelId": "mamachari-carrier",
+          "materialName": "MAT_Bike_Lamp",
+          "sourceMaterialSHA256": "dcd5e46e5295dac362f092a8ce2a7932c6b32352329f7658c7762ab99f99ef11",
+          "originalEmissiveFactor": [
+            0.6000000238418579,
+            0.5700000154972074,
+            0.480000026226044
+          ],
+          "originalEmissiveStrength": 1,
+          "emissionRGB": [
+            0,
+            0,
+            0
+          ],
+          "reason": "No proven powered luminaire on parked bicycle or inherited donor emissive window; disable accidental illumination."
+        },
+        {
+          "modelId": "mamachari-child",
+          "materialName": "MAT_Bike_Lamp",
+          "sourceMaterialSHA256": "dcd5e46e5295dac362f092a8ce2a7932c6b32352329f7658c7762ab99f99ef11",
+          "originalEmissiveFactor": [
+            0.6000000238418579,
+            0.5700000154972074,
+            0.480000026226044
+          ],
+          "originalEmissiveStrength": 1,
+          "emissionRGB": [
+            0,
+            0,
+            0
+          ],
+          "reason": "No proven powered luminaire on parked bicycle or inherited donor emissive window; disable accidental illumination."
+        },
+        {
+          "modelId": "suzuran-light",
+          "materialName": "MAT_SG_Light_suzuran-three",
+          "sourceMaterialSHA256": "b6b6bd872b2af16c7371b943e93907d980a7ccaab36ad0bbcd117ea818e5c593",
+          "originalEmissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "originalEmissiveStrength": 1,
+          "emissionRGB": [
+            0.2547664429420478,
+            0.16234428850466062,
+            0.08981581981989545
+          ],
+          "sourceAreaM2PerInstance": [
+            1.3179414761199881,
+            1.3179414761199904
+          ],
+          "sourceEmitterComponentsPerInstance": [
+            3,
+            3
+          ],
+          "sourceEmitterTrianglesPerInstance": [
+            4224,
+            4224
+          ],
+          "estimatedFluxLmPerInstance": 6630.0,
+          "temperatureK": 3900,
+          "effectiveLuminanceCdM2": 1601.2809245608687,
+          "operating": true,
+          "reason": "Three actual globes, each 3400lm-class 80W mercury fluorescent lamp at 65% globe transmission"
+        }
+      ],
+      "emissiveCalibration": "Approximate specified luminous flux on exact visible source diffuser/lamps only. Lambertian radiance Φ/(π*A), CCT chromaticity approximated; no local site measurement, no added point fill. Override RGB is in original day radiance units; apply profile radianceScale exactly once."
+    },
+    "fieldRecording": {
+      "path": "audio/assets/night-insects.mp3",
+      "sha256": "63c2b795e026f60cbf2778a6ce455271006124ed1a7dbc69e394a0cb7b9ebd6c",
+      "credit": {
+        "title": "Suzumushi 06z3286.ogg",
+        "author": "ISAKA Yoji (Cory)",
+        "date": "2006-09-08",
+        "location": "Amarube, Hyogo, Japan",
+        "page": "https://commons.wikimedia.org/wiki/File:Suzumushi_06z3286.ogg",
+        "license": "https://creativecommons.org/licenses/by/2.1/jp/deed.en",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Suzumushi_06z3286.ogg",
+        "sourceSHA256": "ca483e519845458f458af35fcba35c26ee84f1691ddce73a8cd319a072a467be",
+        "runtimeSHA256": "63c2b795e026f60cbf2778a6ce455271006124ed1a7dbc69e394a0cb7b9ebd6c",
+        "sourceDuration": 16.0,
+        "loopDuration": 15.3,
+        "loopFadeSeconds": 0.7,
+        "rmsDbFS": -24.57733188882694,
+        "peak": 0.8799999952316284,
+        "changes": "mono downmix, 32kHz, actual-source equal-power seam crossfade, gain normalization, MP3 packaging; no new music"
+      }
+    }
+  },
+  "routePlan": {
+    "worldSHA256": "054ae87b9c0dddfa3c1fff274452be944458589b189b03dc794560dd49acb421",
+    "placementSHA256": "b5322b29b03796289278e723a9dba18b372702457d5e027710356b9c25790137",
+    "spawn": [
+      10.6,
+      23.95
+    ],
+    "route": [
+      {
+        "label": "gate",
+        "goal": [
+          13.6,
+          23.05
+        ],
+        "staticPath": [
+          [
+            13.6,
+            23.05
+          ]
+        ],
+        "pathMeters": 3.1320919526731648
+      },
+      {
+        "label": "open-sky",
+        "goal": [
+          23,
+          23.95
+        ],
+        "staticPath": [
+          [
+            23,
+            23.95
+          ]
+        ],
+        "pathMeters": 9.442986815621422
+      },
+      {
+        "label": "suzuran-lamp",
+        "goal": [
+          29.0,
+          23.75
+        ],
+        "staticPath": [
+          [
+            29.0,
+            23.75
+          ]
+        ],
+        "pathMeters": 6.003332407921453
+      },
+      {
+        "label": "alley",
+        "goal": [
+          34,
+          23.95
+        ],
+        "staticPath": [
+          [
+            34,
+            23.95
+          ]
+        ],
+        "pathMeters": 5.0039984012787215
+      }
+    ],
+    "pathMeters": 23.58240957749476,
+    "lamp": {
+      "model": "suzuran-light",
+      "material": "MAT_SG_Light_suzuran-three",
+      "instance": {
+        "model": "suzuran-light",
+        "position": [
+          29.4,
+          0.076,
+          26.28
+        ],
+        "scale": 1,
+        "yaw": 3.14
+      },
+      "emitterYRange": [
+        4.155999923706054,
+        4.436000133514404
+      ],
+      "lookTarget": [
+        29.4,
+        4.296000028610229,
+        26.28
+      ]
+    },
+    "gate": {
+      "model": "kitahashi-gate",
+      "position": [
+        18.2,
+        0.045,
+        23.95
+      ],
+      "scale": [
+        1,
+        0.73,
+        1
+      ],
+      "yaw": 0
+    }
+  },
+  "checks": [
+    {
+      "name": "ordinary exact entrypoint, no diagnostic hooks",
+      "passed": true,
+      "detail": "http://127.0.0.1:38151/"
+    },
+    {
+      "name": "actual rendered-profile date/time",
+      "passed": true,
+      "detail": "16 августа 2004 22:00"
+    },
+    {
+      "name": "actual HTTP local manifest exact",
+      "passed": true,
+      "detail": "ade00068c0ecd0419b6c15cf32b96913cc85dd35a4d724629ba245d93e9807ba"
+    },
+    {
+      "name": "empty playlist, no default music",
+      "passed": true,
+      "detail": {
+        "paused": true,
+        "time": 0,
+        "duration": null,
+        "src": null,
+        "items": 0,
+        "track": "Нет файлов",
+        "gain": null,
+        "graphState": null
+      }
+    },
+    {
+      "name": "trusted chooser produced two local files, not autoplay",
+      "passed": true,
+      "detail": {
+        "paused": true,
+        "time": 0,
+        "duration": 90,
+        "src": "blob:http://127.0.0.1:38151/298c7303-c911-4fd0-aca1-90066f02144d",
+        "items": 2,
+        "track": "diagnostic-1",
+        "gain": null,
+        "graphState": null
+      }
+    },
+    {
+      "name": "actual local file playback via WebAudio gain and blob URL",
+      "passed": true,
+      "detail": {
+        "paused": false,
+        "time": 0.220238,
+        "duration": 90,
+        "src": "blob:http://127.0.0.1:38151/298c7303-c911-4fd0-aca1-90066f02144d",
+        "items": 2,
+        "track": "diagnostic-1",
+        "gain": 0.44999998807907104,
+        "graphState": "running"
+      }
+    },
+    {
+      "name": "actual native media seek",
+      "passed": true,
+      "detail": {
+        "paused": true,
+        "time": 1.3,
+        "duration": 90,
+        "src": "blob:http://127.0.0.1:38151/298c7303-c911-4fd0-aca1-90066f02144d",
+        "items": 2,
+        "track": "diagnostic-1",
+        "gain": 0.44999998807907104,
+        "graphState": "running"
+      }
+    },
+    {
+      "name": "next track selected while paused",
+      "passed": true,
+      "detail": {
+        "paused": true,
+        "time": 0,
+        "duration": 90,
+        "src": "blob:http://127.0.0.1:38151/c4f7abbf-b406-41aa-aaf2-f3f67d2bebf1",
+        "items": 2,
+        "track": "diagnostic-2",
+        "gain": 0.44999998807907104,
+        "graphState": "running"
+      }
+    },
+    {
+      "name": "default entrance still Kitahashi",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "trusted Start, actual initial player position",
+      "passed": true,
+      "detail": {
+        "player": {
+          "x": 10.6,
+          "y": 1.605,
+          "z": 23.95,
+          "yaw": 1.5685
+        },
+        "eye": [
+          10.6,
+          1.605,
+          23.95
+        ],
+        "forward": [
+          0.995001541892614,
+          0.09983341664682815,
+          -0.002284852717711245
+        ],
+        "seq": 3,
+        "cover": false,
+        "visibility": "visible",
+        "clock": "2004-08-16T22:00:00+09:00",
+        "lost": 0,
+        "pointerLocked": false,
+        "x": 10.6,
+        "y": 1.605,
+        "z": 23.95,
+        "yaw": 1.5685,
+        "pitch": 0.1
+      }
+    },
+    {
+      "name": "ordinary movement with local player still playing",
+      "passed": true,
+      "detail": {
+        "actual": {
+          "player": {
+            "x": 13.477027283924675,
+            "y": 1.605,
+            "z": 23.086891702825152,
+            "yaw": 1.5685
+          },
+          "eye": [
+            13.477027283924675,
+            1.605,
+            23.086891702825152
+          ],
+          "forward": [
+            0.995001541892614,
+            0.09983341664682815,
+            -0.002284852717711245
+          ],
+          "seq": 5,
+          "cover": false,
+          "visibility": "visible",
+          "clock": "2004-08-16T22:00:00+09:00",
+          "lost": 0,
+          "pointerLocked": false,
+          "x": 13.477027283924675,
+          "y": 1.605,
+          "z": 23.086891702825152,
+          "yaw": 1.5685,
+          "pitch": 0.1
+        },
+        "media": {
+          "paused": false,
+          "time": 9.536457,
+          "duration": 90,
+          "src": "blob:http://127.0.0.1:38151/c4f7abbf-b406-41aa-aaf2-f3f67d2bebf1",
+          "items": 2,
+          "track": "diagnostic-2",
+          "gain": 0.44999998807907104,
+          "graphState": "running"
+        }
+      }
+    },
+    {
+      "name": "ordinary pause freezes local media",
+      "passed": true,
+      "detail": {
+        "paused": true,
+        "time": 9.632,
+        "duration": 90,
+        "src": "blob:http://127.0.0.1:38151/c4f7abbf-b406-41aa-aaf2-f3f67d2bebf1",
+        "items": 2,
+        "track": "diagnostic-2",
+        "gain": 0.44999998807907104,
+        "graphState": "running"
+      }
+    },
+    {
+      "name": "ordinary Continue resumes local media",
+      "passed": true,
+      "detail": {
+        "paused": false,
+        "time": 12.035131,
+        "duration": 90,
+        "src": "blob:http://127.0.0.1:38151/c4f7abbf-b406-41aa-aaf2-f3f67d2bebf1",
+        "items": 2,
+        "track": "diagnostic-2",
+        "gain": 0.44999998807907104,
+        "graphState": "running"
+      }
+    },
+    {
+      "name": "local playlist cleared and paused",
+      "passed": true,
+      "detail": {
+        "paused": true,
+        "time": 0,
+        "duration": null,
+        "src": "blob:http://127.0.0.1:38151/c4f7abbf-b406-41aa-aaf2-f3f67d2bebf1",
+        "items": 0,
+        "track": "Нет файлов",
+        "gain": 0.44999998807907104,
+        "graphState": "running"
+      }
+    },
+    {
+      "name": "47/47 real field recordings decoded",
+      "passed": true,
+      "detail": {
+        "atmosphereVolume": 1,
+        "crossing": {
+          "phase": "idle",
+          "pulse": -1,
+          "train": false,
+          "queuedSignals": 0,
+          "trainOffset": null,
+          "sourceX": null
+        },
+        "state": "running",
+        "enabled": true,
+        "ready": 47,
+        "expected": 47,
+        "errors": {},
+        "active": [
+          "ac",
+          "shop-unit",
+          "cicada",
+          "south-garden",
+          "leaves",
+          "arcade-edge",
+          "eastern-leaf",
+          "vending",
+          "kitahashi-vending"
+        ],
+        "events": {
+          "asphalt0": 1,
+          "asphalt4": 2,
+          "asphalt1": 1
+        },
+        "recent": [
+          "asphalt0",
+          "asphalt4",
+          "asphalt1",
+          "asphalt4"
+        ],
+        "player": {
+          "x": 13.477027283924675,
+          "y": 1.605,
+          "z": 23.086891702825152,
+          "yaw": 1.5685
+        },
+        "room": "",
+        "exteriorGain": 1,
+        "peak": 0.01594911701977253,
+        "walkSeconds": 6.976236000000022
+      }
+    },
+    {
+      "name": "actual field insect playing spatial loop",
+      "passed": true,
+      "detail": {
+        "field": {
+          "path": "audio/assets/night-insects.mp3",
+          "sha256": "63c2b795e026f60cbf2778a6ce455271006124ed1a7dbc69e394a0cb7b9ebd6c",
+          "credit": {
+            "title": "Suzumushi 06z3286.ogg",
+            "author": "ISAKA Yoji (Cory)",
+            "date": "2006-09-08",
+            "location": "Amarube, Hyogo, Japan",
+            "page": "https://commons.wikimedia.org/wiki/File:Suzumushi_06z3286.ogg",
+            "license": "https://creativecommons.org/licenses/by/2.1/jp/deed.en",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Suzumushi_06z3286.ogg",
+            "sourceSHA256": "ca483e519845458f458af35fcba35c26ee84f1691ddce73a8cd319a072a467be",
+            "runtimeSHA256": "63c2b795e026f60cbf2778a6ce455271006124ed1a7dbc69e394a0cb7b9ebd6c",
+            "sourceDuration": 16.0,
+            "loopDuration": 15.3,
+            "loopFadeSeconds": 0.7,
+            "rmsDbFS": -24.57733188882694,
+            "peak": 0.8799999952316284,
+            "changes": "mono downmix, 32kHz, actual-source equal-power seam crossfade, gain normalization, MP3 packaging; no new music"
+          }
+        },
+        "activeLoops": [
+          "ac",
+          "shop-unit",
+          "cicada",
+          "south-garden",
+          "leaves",
+          "arcade-edge",
+          "eastern-leaf",
+          "vending",
+          "kitahashi-vending"
+        ],
+        "masterPeakRecent": 0.019362222403287888
+      }
+    },
+    {
+      "name": "closed night laundry has no active washer loop",
+      "passed": true,
+      "detail": [
+        "ac",
+        "shop-unit",
+        "cicada",
+        "south-garden",
+        "leaves",
+        "arcade-edge",
+        "eastern-leaf",
+        "vending",
+        "kitahashi-vending"
+      ]
+    },
+    {
+      "name": "ordinary actual walk covers first gate into trading alley",
+      "passed": true,
+      "detail": {
+        "player": {
+          "x": 20.810800202027615,
+          "y": 1.605,
+          "z": 23.928293146310136,
+          "yaw": 1.5707963378906247
+        },
+        "eye": [
+          20.810800202027615,
+          1.605,
+          23.928293146310136
+        ],
+        "forward": [
+          0.9975510002532796,
+          0.06994284733753278,
+          1.106855461766209e-08
+        ],
+        "seq": 21,
+        "cover": false,
+        "visibility": "visible",
+        "clock": "2004-08-16T22:00:00+09:00",
+        "lost": 0,
+        "pointerLocked": false,
+        "x": 20.810800202027615,
+        "y": 1.605,
+        "z": 23.928293146310136,
+        "yaw": 1.5707963378906247,
+        "pitch": 0.07000000000000002
+      }
+    },
+    {
+      "name": "ordinary map image actually decoded",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "required scene/optics/profile modules delivered exact bytes",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "all 47 actual field-response bytes match manifest and decoder inputs",
+      "passed": true,
+      "detail": {
+        "httpRecordings": 47,
+        "realDecodes": 47,
+        "fieldHash": "63c2b795e026f60cbf2778a6ce455271006124ed1a7dbc69e394a0cb7b9ebd6c"
+      }
+    },
+    {
+      "name": "pole-safe sky cube actually requested, old display sky not used",
+      "passed": true,
+      "detail": {
+        "cube": {
+          "sha256": "830c069724ca0b89f136409f9b508c1f4d8d56c27aa883eaf9dd390a088f9cb0",
+          "status": 200
+        },
+        "oldDisplayRequested": false
+      }
+    },
+    {
+      "name": "mode field recording received exact bytes, no daytime cicada request",
+      "passed": true,
+      "detail": "audio/assets/night-insects.mp3"
+    },
+    {
+      "name": "trusted actual chooser and photo controls, no test synthetic input",
+      "passed": true,
+      "detail": {
+        "events": 233,
+        "internalFilePickerClick": [
+          [
+            "click",
+            false,
+            "music-files",
+            "",
+            0,
+            0
+          ]
+        ],
+        "unexpectedUntrusted": []
+      }
+    },
+    {
+      "name": "trusted actual look motion",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "local File URLs created and revoked, no transfer",
+      "passed": true,
+      "detail": {
+        "created": [
+          [
+            "blob:http://127.0.0.1:38151/298c7303-c911-4fd0-aca1-90066f02144d",
+            "diagnostic-1.wav",
+            1440044
+          ],
+          [
+            "blob:http://127.0.0.1:38151/c4f7abbf-b406-41aa-aaf2-f3f67d2bebf1",
+            "diagnostic-2.wav",
+            1440044
+          ]
+        ],
+        "revoked": [
+          "blob:http://127.0.0.1:38151/298c7303-c911-4fd0-aca1-90066f02144d",
+          "blob:http://127.0.0.1:38151/c4f7abbf-b406-41aa-aaf2-f3f67d2bebf1"
+        ]
+      }
+    },
+    {
+      "name": "no people, upload, external requests, or extra navigation",
+      "passed": true,
+      "detail": {
+        "external": [],
+        "nonRead": [],
+        "actors": [],
+        "navigation": [
+          "http://127.0.0.1:38151/"
+        ]
+      }
+    },
+    {
+      "name": "no HTTP/JS/GL/context/audio failures",
+      "passed": true,
+      "detail": {
+        "renderer": {
+          "name": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+          "glError": 0,
+          "contextLost": false
+        },
+        "expectedBlobAborts": [
+          [
+            "blob:http://127.0.0.1:38151/298c7303-c911-4fd0-aca1-90066f02144d",
+            "net::ERR_ABORTED"
+          ],
+          [
+            "blob:http://127.0.0.1:38151/c4f7abbf-b406-41aa-aaf2-f3f67d2bebf1",
+            "net::ERR_ABORTED"
+          ]
+        ],
+        "unexpected": [],
+        "consoleErrors": [],
+        "jsErrors": []
+      }
+    }
+  ],
+  "photos": [
+    {
+      "label": "01-gate",
+      "file": "01-gate.png",
+      "suggestedFilename": "Yomichi-2004-08-16-2200.png",
+      "sha256": "1e27da418eb83cb3f153b8d00e694101aa89257da985e24afb964c32032000c2",
+      "size": [
+        390,
+        844
+      ],
+      "byteCount": 526168,
+      "meanRGB": [
+        94.00308360675659,
+        73.04951087616965,
+        52.34112589622068
+      ],
+      "rgbExtrema": [
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          245
+        ],
+        [
+          0,
+          235
+        ]
+      ],
+      "rgbStd": [
+        70.1943207949342,
+        58.62947150775212,
+        45.956201829220625
+      ],
+      "actualBefore": {
+        "player": {
+          "x": 13.477027283924675,
+          "y": 1.605,
+          "z": 23.086891702825152,
+          "yaw": 1.7515486328124996
+        },
+        "eye": [
+          13.477027283924675,
+          1.605,
+          23.086891702825152
+        ],
+        "forward": [
+          0.9335423665402176,
+          0.31526755556295105,
+          0.1706019293087025
+        ],
+        "seq": 10,
+        "cover": false,
+        "visibility": "visible",
+        "clock": "2004-08-16T22:00:00+09:00",
+        "lost": 0,
+        "pointerLocked": false,
+        "x": 13.477027283924675,
+        "y": 1.605,
+        "z": 23.086891702825152,
+        "yaw": 1.7515486328124996,
+        "pitch": 0.32073857421875
+      },
+      "actualAfter": {
+        "player": {
+          "x": 13.477027283924675,
+          "y": 1.605,
+          "z": 23.086891702825152,
+          "yaw": 1.7515486328124996
+        },
+        "eye": [
+          13.477027283924675,
+          1.605,
+          23.086891702825152
+        ],
+        "forward": [
+          0.9335423665402176,
+          0.31526755556295105,
+          0.1706019293087025
+        ],
+        "seq": 12,
+        "cover": false,
+        "visibility": "visible",
+        "clock": "2004-08-16T22:00:00+09:00",
+        "lost": 0,
+        "pointerLocked": false,
+        "x": 13.477027283924675,
+        "y": 1.605,
+        "z": 23.086891702825152,
+        "yaw": 1.7515486328124996,
+        "pitch": 0.32073857421875
+      },
+      "trustedNativePhoto": true
+    },
+    {
+      "label": "02-gate-interior",
+      "file": "02-gate-interior.png",
+      "suggestedFilename": "Yomichi-2004-08-16-2200.png",
+      "sha256": "022fa6754e6fc3b939027766eb80a57d086eabc44fd2377a326904246f2bd15e",
+      "size": [
+        390,
+        844
+      ],
+      "byteCount": 412947,
+      "meanRGB": [
+        112.4409496901203,
+        92.26637805322639,
+        68.40788674200996
+      ],
+      "rgbExtrema": [
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          246
+        ],
+        [
+          0,
+          238
+        ]
+      ],
+      "rgbStd": [
+        93.94024834091054,
+        79.86227988638224,
+        62.148161436047026
+      ],
+      "actualBefore": {
+        "player": {
+          "x": 20.810800202027615,
+          "y": 1.605,
+          "z": 23.928293146310136,
+          "yaw": 1.5707963378906247
+        },
+        "eye": [
+          20.810800202027615,
+          1.605,
+          23.928293146310136
+        ],
+        "forward": [
+          0.9975510002532796,
+          0.06994284733753278,
+          1.106855461766209e-08
+        ],
+        "seq": 19,
+        "cover": false,
+        "visibility": "visible",
+        "clock": "2004-08-16T22:00:00+09:00",
+        "lost": 0,
+        "pointerLocked": false,
+        "x": 20.810800202027615,
+        "y": 1.605,
+        "z": 23.928293146310136,
+        "yaw": 1.5707963378906247,
+        "pitch": 0.07000000000000002
+      },
+      "actualAfter": {
+        "player": {
+          "x": 20.810800202027615,
+          "y": 1.605,
+          "z": 23.928293146310136,
+          "yaw": 1.5707963378906247
+        },
+        "eye": [
+          20.810800202027615,
+          1.605,
+          23.928293146310136
+        ],
+        "forward": [
+          0.9975510002532796,
+          0.06994284733753278,
+          1.106855461766209e-08
+        ],
+        "seq": 21,
+        "cover": false,
+        "visibility": "visible",
+        "clock": "2004-08-16T22:00:00+09:00",
+        "lost": 0,
+        "pointerLocked": false,
+        "x": 20.810800202027615,
+        "y": 1.605,
+        "z": 23.928293146310136,
+        "yaw": 1.5707963378906247,
+        "pitch": 0.07000000000000002
+      },
+      "trustedNativePhoto": true
+    }
+  ],
+  "requests": [
+    [
+      "GET",
+      "http://127.0.0.1:38151/"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/style.css"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/kitahashi.css"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/lighting-ui.css"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/main.js"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/walk-motion.mjs"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/touch-hud.mjs"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/pocket-player.mjs"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/lighting-selector.mjs"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/street-machines.mjs"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/garden-ground.mjs"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/kitahashi.mjs"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/pump-repair.mjs"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/crossing.js"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/render.js"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/lighting-profile.mjs"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/mixed-sun.mjs"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/frame-timing.mjs"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/day-road.mjs"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports-render.mjs"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/crossing-render.js"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/chunks.js"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/planars.mjs"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/photographic.mjs"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/rough-ibl.mjs"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/optical-module.js"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/math.js"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/rail-pose.mjs"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/contact-atlas.mjs"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/thin-dielectric.mjs"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/gpu-surfaces.mjs"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/town-field.mjs"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/visibility.mjs"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports-gltf.mjs"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/cascade-shadow.mjs"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/occluders.mjs"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/rail-light.mjs"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/night-sky-cube.mjs"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/mirror-window.mjs"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/verified-fallback.mjs"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/ground-receivers.bin.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/world.json"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/scene.bin.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/light.bin.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/leaf-back.bin.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/0-c.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/0-n.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/1-c.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/1-n.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/2-c.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/2-n.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/3-c.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/3-n.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/4-c.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/4-n.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/5-c.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/5-n.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/6-c.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/6-n.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/7-c.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/7-n.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/8-c.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/8-n.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/9-c.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/9-n.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/10-c.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/10-n.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/11-c.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/11-n.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/12-c.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/12-n.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/13-c.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/13-n.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/14-c.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/14-n.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/15-c.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/15-n.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/16-c.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/16-n.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/17-c.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/17-n.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/18-c.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/18-n.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/19-c.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/19-n.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/20-c.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/20-n.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/21-c.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/21-n.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/22-c.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/22-n.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/23-c.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/maps/23-n.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/materials/road/surface0-color.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/materials/road/surface1-color.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/materials/road/surface0-nrough.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/materials/road/surface1-nrough.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/materials/road/civil-field.webp"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/rough-ibl.bin.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/dc-ggx.bin.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/probe.json"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/probe.bin.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/sky-angular.bin.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/night-sky-cube.json"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/lighting-profile.json"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/irradiance.json"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/night-sky-cube.bin.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/opaque-rects.json"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/surface-field.bin.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/rolling/yomichi-local-car.bin.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/rolling/yomichi-local-car.json"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/probe.json"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/rolling/rail-field.bin.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/rolling/rail-sun-volume.bin.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/rolling/rail-source-moving-arm.bin.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/rolling/rail-source-lens-left.bin.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/rolling/rail-source-lens-right.bin.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/rolling/rail-source-arrow-left.bin.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/rolling/rail-source-arrow-right.bin.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/placements.json"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/irradiance.json"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/visibility-index.json.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/texture-pages/index.json"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/texture-pages/tier-0-00.bin.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/texture-pages/tier-0-01.bin.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/texture-pages/tier-0-02.bin.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/texture-pages/tier-0-03.bin.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/texture-pages/tier-0-04.bin.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/texture-pages/tier-0-05.bin.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/texture-pages/tier-0-06.bin.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/texture-pages/tier-0-07.bin.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/texture-pages/tier-0-08.bin.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/texture-pages/tier-0-09.bin.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/texture-pages/tier-0-10.bin.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/texture-pages/tier-0-11.bin.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/texture-pages/tier-0-12.bin.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/texture-pages/tier-0-13.bin.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/bonsai.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/box-garden.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/bracken.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/broadplantain.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/buna.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/buna-far.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/dogwood.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/dogwood-far.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/earth-bed.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/echinacea.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/foam-box.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/foxtail.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/ginkgo.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/ginkgo-far.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/grass.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/hosta.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/kuro-matsu.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/ladyfern.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/momiji.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/momiji-court.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/pit.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/plant-shelf.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/planter.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/potted-broadleaf.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/potted-grass.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/seedgrass.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/shrub.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/stone-flat.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/stone-round.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/street-cabbage.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/sunflower.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/temple-oak.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/turf.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/yamazakura.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/yamazakura-far.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/yanagi.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/district/shop.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/district/delivery.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/district/vending.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/district/capsule.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/district/motocompo.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/district/roadster.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/district/aki-sedan.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/district/market-bento.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/district/market-goya.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/district/market-kosui.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/district/market-lanterns.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/district/market-momo.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/district/market-onigiri.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/district/mamachari-child.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/district/mamachari-carrier.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/district/camera-canon-ae1p.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/district/camera-yashica-mat.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/district/camera-baby-pearl.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/district/camera-asahi-h2.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/district/camera-olympus-film.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/district/rail-mast.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/district/rail-gearbox.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/district/komatsu-worn-crates.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/district/hoshino-crt.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/district/hoshino-stock-rack.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/district/hoshino-shipping-carton.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/district/hoshino-parcel.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/district/hoshino-archive-carton.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/district/hoshino-twin-fluorescent.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/district/hoshino-nec-keyboard.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/infra/district-road.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/infra/kitahashi-gate.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/infra/arcade-entry.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/infra/arcade-span.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/infra/suzuran-light.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/infra/banner-light.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/infra/kitahashi-map.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/infra/green-booth.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/infra/municipal-pole.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/infra/power-lines.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/architecture/apartments.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/architecture/chuo-open.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/architecture/flowers.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/architecture/heiwa.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/architecture/house1.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/architecture/house2.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/architecture/house3.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/architecture/inn.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/architecture/kyodojo.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/architecture/kyomanga.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/architecture/kyorest.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/architecture/machiya.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/architecture/store.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/architecture/takeout.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/architecture/timber.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/architecture/village.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/architecture/kyoto-gate.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/architecture/kyoto-south.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/architecture/kyoto-north.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/architecture/kyoto-northwest.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/architecture/kyoto-northeast.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/architecture/kyoto-west.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/architecture/kyoto-east.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/architecture/kyoto-exchange.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/architecture/kyoto-exchange-south.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/architecture/higashi-west.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/architecture/higashi-north.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/architecture/higashi-southwest.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/architecture/higashi-southeast.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/architecture/aki-hinata.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/architecture/aki-hoshino.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/architecture/aki-kikuya.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/architecture/aki-imai.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/architecture/aki-nakatani.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/architecture/aki-arakawa.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/architecture/aki-komatsu.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/architecture/aki-moriyama.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/architecture/aki-tada.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/architecture/aki-weaver.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/courtyard/bamboo-lattice.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/courtyard/bamboo-screen.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/courtyard/climbing-ivy.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/courtyard/ground.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/courtyard/notice-inside.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/courtyard/notice-outside.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/courtyard/pergola.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/courtyard/slatted-bench.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/courtyard/stone-basin.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/courtyard/street-board.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/courtyard/summer-wisteria.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/yamazakura-imai.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/yamazakura-arakawa.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/planter-ground-contact.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/potted-broadleaf-ground-contact.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/kuro-matsu-authentic.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/open-green-beech.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/fern-compact.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/fern-little.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/fern-raised.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/fern-spreading.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/understory-lanceolate.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/understory-upright.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/nature/terracotta-pothos.glb.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/district-specular.bin.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/contact-atlas.json"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/contact-atlas.bin.gz"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/game-audio.js"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/night-insects.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/leaf.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/ac.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/fridge.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/street-interactions.js"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/rail.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/rain.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/washer.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/drink.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/asphalt0.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/asphalt1.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/asphalt2.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/asphalt3.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/asphalt4.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/asphalt5.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/tile0.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/tile1.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/tile2.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/tile3.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/tile4.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/tile5.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/wood0.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/wood1.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/wood2.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/wood3.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/wood4.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/gravel0.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/gravel1.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/gravel2.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/gravel3.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/gravel4.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/gravel5.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/paper0.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/paper1.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/paper2.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/door0.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/door1.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/manifest.sha256.json"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/crossing-pass.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/crossing-pulse0.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/crossing-pulse1.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/crossing-pulse2.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/crossing-pulse3.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/crossing-pulse4.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/crossing-pulse5.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/repair-pump0.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/repair-pump1.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/repair-pump2.mp3"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/audio/assets/repair-pump3.mp3"
+    ],
+    [
+      "GET",
+      "blob:http://127.0.0.1:38151/298c7303-c911-4fd0-aca1-90066f02144d"
+    ],
+    [
+      "GET",
+      "blob:http://127.0.0.1:38151/298c7303-c911-4fd0-aca1-90066f02144d"
+    ],
+    [
+      "GET",
+      "blob:http://127.0.0.1:38151/c4f7abbf-b406-41aa-aaf2-f3f67d2bebf1"
+    ],
+    [
+      "GET",
+      "blob:http://127.0.0.1:38151/c4f7abbf-b406-41aa-aaf2-f3f67d2bebf1"
+    ],
+    [
+      "GET",
+      "http://127.0.0.1:38151/imports/infra/map-art.jpg"
+    ]
+  ],
+  "http": [
+    [
+      200,
+      "http://127.0.0.1:38151/"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/kitahashi.css"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/lighting-ui.css"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/style.css"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/main.js"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/walk-motion.mjs"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/touch-hud.mjs"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/pocket-player.mjs"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/lighting-selector.mjs"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/street-machines.mjs"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/kitahashi.mjs"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/garden-ground.mjs"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/pump-repair.mjs"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/render.js"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/crossing.js"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/frame-timing.mjs"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/mixed-sun.mjs"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/lighting-profile.mjs"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports-render.mjs"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/chunks.js"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/day-road.mjs"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/photographic.mjs"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/crossing-render.js"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/rough-ibl.mjs"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/optical-module.js"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/planars.mjs"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/rail-pose.mjs"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/math.js"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/thin-dielectric.mjs"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/gpu-surfaces.mjs"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/contact-atlas.mjs"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/visibility.mjs"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports-gltf.mjs"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/cascade-shadow.mjs"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/occluders.mjs"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/town-field.mjs"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/rail-light.mjs"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/mirror-window.mjs"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/night-sky-cube.mjs"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/verified-fallback.mjs"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/ground-receivers.bin.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/world.json"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/0-c.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/light.bin.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/scene.bin.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/0-n.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/1-c.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/leaf-back.bin.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/1-n.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/2-c.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/2-n.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/3-c.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/3-n.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/4-c.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/4-n.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/5-c.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/5-n.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/6-c.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/6-n.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/7-c.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/7-n.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/8-c.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/8-n.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/9-c.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/9-n.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/10-c.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/10-n.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/12-c.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/11-c.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/11-n.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/12-n.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/13-c.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/13-n.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/14-c.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/14-n.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/15-c.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/15-n.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/16-c.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/18-c.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/17-c.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/16-n.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/17-n.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/19-c.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/20-n.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/20-c.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/19-n.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/18-n.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/21-c.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/21-n.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/22-c.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/23-c.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/22-n.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/maps/23-n.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/materials/road/surface0-color.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/materials/road/surface1-color.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/materials/road/surface0-nrough.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/materials/road/surface1-nrough.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/materials/road/civil-field.webp"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/rough-ibl.bin.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/dc-ggx.bin.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/sky-angular.bin.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/probe.json"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/probe.bin.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/night-sky-cube.json"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/irradiance.json"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/lighting-profile.json"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/night-sky-cube.bin.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/opaque-rects.json"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/surface-field.bin.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/rolling/yomichi-local-car.bin.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/rolling/yomichi-local-car.json"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/probe.json"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/rolling/rail-field.bin.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/rolling/rail-sun-volume.bin.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/rolling/rail-source-lens-right.bin.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/rolling/rail-source-moving-arm.bin.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/rolling/rail-source-lens-left.bin.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/rolling/rail-source-arrow-left.bin.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/rolling/rail-source-arrow-right.bin.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/irradiance.json"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/placements.json"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/visibility-index.json.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/texture-pages/index.json"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/texture-pages/tier-0-01.bin.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/texture-pages/tier-0-00.bin.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/texture-pages/tier-0-02.bin.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/texture-pages/tier-0-03.bin.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/texture-pages/tier-0-04.bin.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/texture-pages/tier-0-05.bin.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/texture-pages/tier-0-06.bin.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/texture-pages/tier-0-07.bin.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/texture-pages/tier-0-08.bin.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/texture-pages/tier-0-09.bin.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/texture-pages/tier-0-10.bin.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/texture-pages/tier-0-11.bin.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/texture-pages/tier-0-12.bin.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/texture-pages/tier-0-13.bin.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/bonsai.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/box-garden.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/bracken.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/broadplantain.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/buna.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/buna-far.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/dogwood.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/dogwood-far.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/earth-bed.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/echinacea.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/foam-box.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/foxtail.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/ginkgo.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/ginkgo-far.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/grass.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/hosta.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/kuro-matsu.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/ladyfern.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/momiji.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/momiji-court.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/pit.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/plant-shelf.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/planter.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/potted-broadleaf.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/potted-grass.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/seedgrass.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/shrub.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/stone-flat.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/stone-round.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/street-cabbage.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/sunflower.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/temple-oak.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/turf.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/yamazakura.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/yamazakura-far.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/yanagi.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/district/shop.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/district/delivery.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/district/vending.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/district/capsule.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/district/motocompo.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/district/roadster.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/district/aki-sedan.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/district/market-bento.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/district/market-goya.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/district/market-kosui.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/district/market-lanterns.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/district/market-momo.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/district/market-onigiri.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/district/camera-canon-ae1p.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/district/mamachari-carrier.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/district/mamachari-child.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/district/camera-yashica-mat.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/district/camera-baby-pearl.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/district/camera-asahi-h2.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/district/camera-olympus-film.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/district/rail-mast.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/district/rail-gearbox.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/district/komatsu-worn-crates.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/district/hoshino-crt.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/district/hoshino-stock-rack.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/district/hoshino-shipping-carton.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/district/hoshino-parcel.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/district/hoshino-archive-carton.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/district/hoshino-twin-fluorescent.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/district/hoshino-nec-keyboard.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/infra/kitahashi-gate.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/infra/district-road.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/infra/arcade-entry.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/infra/arcade-span.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/infra/suzuran-light.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/infra/banner-light.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/infra/kitahashi-map.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/infra/green-booth.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/infra/municipal-pole.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/infra/power-lines.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/architecture/apartments.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/architecture/chuo-open.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/architecture/flowers.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/architecture/heiwa.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/architecture/house1.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/architecture/house2.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/architecture/house3.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/architecture/inn.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/architecture/kyodojo.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/architecture/kyomanga.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/architecture/kyorest.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/architecture/machiya.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/architecture/store.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/architecture/takeout.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/architecture/timber.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/architecture/village.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/architecture/kyoto-gate.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/architecture/kyoto-south.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/architecture/kyoto-north.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/architecture/kyoto-northwest.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/architecture/kyoto-northeast.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/architecture/kyoto-west.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/architecture/kyoto-east.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/architecture/kyoto-exchange.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/architecture/kyoto-exchange-south.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/architecture/higashi-west.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/architecture/higashi-north.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/architecture/higashi-southwest.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/architecture/higashi-southeast.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/architecture/aki-hinata.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/architecture/aki-hoshino.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/architecture/aki-kikuya.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/architecture/aki-imai.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/architecture/aki-nakatani.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/architecture/aki-arakawa.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/architecture/aki-komatsu.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/architecture/aki-moriyama.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/architecture/aki-tada.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/architecture/aki-weaver.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/courtyard/bamboo-lattice.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/courtyard/bamboo-screen.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/courtyard/climbing-ivy.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/courtyard/ground.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/courtyard/notice-inside.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/courtyard/notice-outside.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/courtyard/pergola.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/courtyard/slatted-bench.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/courtyard/stone-basin.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/courtyard/street-board.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/courtyard/summer-wisteria.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/yamazakura-imai.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/yamazakura-arakawa.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/planter-ground-contact.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/potted-broadleaf-ground-contact.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/kuro-matsu-authentic.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/open-green-beech.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/fern-compact.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/fern-little.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/fern-raised.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/fern-spreading.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/understory-lanceolate.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/understory-upright.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/nature/terracotta-pothos.glb.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/district-specular.bin.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/contact-atlas.json"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/contact-atlas.bin.gz"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/game-audio.js"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/night-insects.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/ac.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/fridge.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/leaf.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/street-interactions.js"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/washer.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/drink.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/rail.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/rain.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/asphalt0.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/asphalt1.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/asphalt2.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/asphalt3.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/asphalt4.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/asphalt5.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/tile0.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/tile1.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/tile2.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/tile3.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/tile4.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/tile5.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/wood0.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/wood2.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/wood1.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/wood3.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/wood4.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/gravel0.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/gravel1.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/gravel3.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/gravel2.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/gravel4.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/gravel5.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/paper0.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/paper2.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/paper1.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/door0.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/door1.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/manifest.sha256.json"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/crossing-pulse0.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/crossing-pass.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/crossing-pulse1.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/crossing-pulse2.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/crossing-pulse3.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/crossing-pulse4.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/repair-pump0.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/crossing-pulse5.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/repair-pump1.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/repair-pump2.mp3"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/audio/assets/repair-pump3.mp3"
+    ],
+    [
+      206,
+      "blob:http://127.0.0.1:38151/298c7303-c911-4fd0-aca1-90066f02144d"
+    ],
+    [
+      206,
+      "blob:http://127.0.0.1:38151/298c7303-c911-4fd0-aca1-90066f02144d"
+    ],
+    [
+      206,
+      "blob:http://127.0.0.1:38151/c4f7abbf-b406-41aa-aaf2-f3f67d2bebf1"
+    ],
+    [
+      206,
+      "blob:http://127.0.0.1:38151/c4f7abbf-b406-41aa-aaf2-f3f67d2bebf1"
+    ],
+    [
+      200,
+      "http://127.0.0.1:38151/imports/infra/map-art.jpg"
+    ]
+  ],
+  "failures": [
+    [
+      "blob:http://127.0.0.1:38151/298c7303-c911-4fd0-aca1-90066f02144d",
+      "net::ERR_ABORTED"
+    ],
+    [
+      "blob:http://127.0.0.1:38151/c4f7abbf-b406-41aa-aaf2-f3f67d2bebf1",
+      "net::ERR_ABORTED"
+    ]
+  ],
+  "consoleErrors": [],
+  "jsErrors": [],
+  "navigation": [
+    "http://127.0.0.1:38151/"
+  ],
+  "stages": [
+    {
+      "goal": [
+        13.6,
+        23.05
+      ],
+      "actual": {
+        "player": {
+          "x": 13.477027283924675,
+          "y": 1.605,
+          "z": 23.086891702825152,
+          "yaw": 1.5685
+        },
+        "eye": [
+          13.477027283924675,
+          1.605,
+          23.086891702825152
+        ],
+        "forward": [
+          0.995001541892614,
+          0.09983341664682815,
+          -0.002284852717711245
+        ],
+        "seq": 5,
+        "cover": false,
+        "visibility": "visible",
+        "clock": "2004-08-16T22:00:00+09:00",
+        "lost": 0,
+        "pointerLocked": false,
+        "x": 13.477027283924675,
+        "y": 1.605,
+        "z": 23.086891702825152,
+        "yaw": 1.5685,
+        "pitch": 0.1
+      },
+      "errorM": 0.1283872526237773
+    },
+    {
+      "goal": [
+        21.0,
+        23.95
+      ],
+      "actual": {
+        "player": {
+          "x": 20.810800202027615,
+          "y": 1.605,
+          "z": 23.928293146310136,
+          "yaw": 1.7515486328124996
+        },
+        "eye": [
+          20.810800202027615,
+          1.605,
+          23.928293146310136
+        ],
+        "forward": [
+          0.9335423665402176,
+          0.31526755556295105,
+          0.1706019293087025
+        ],
+        "seq": 16,
+        "cover": false,
+        "visibility": "visible",
+        "clock": "2004-08-16T22:00:00+09:00",
+        "lost": 0,
+        "pointerLocked": false,
+        "x": 20.810800202027615,
+        "y": 1.605,
+        "z": 23.928293146310136,
+        "yaw": 1.7515486328124996,
+        "pitch": 0.32073857421875
+      },
+      "errorM": 0.1904409384819992
+    }
+  ],
+  "entrypoint": "http://127.0.0.1:38151/",
+  "readySeconds": 6.965,
+  "wallSeconds": 52.434,
+  "renderer": {
+    "name": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "glError": 0,
+    "contextLost": false
+  },
+  "final": {
+    "player": {
+      "x": 20.810800202027615,
+      "y": 1.605,
+      "z": 23.928293146310136,
+      "yaw": 1.5707963378906247
+    },
+    "eye": [
+      20.810800202027615,
+      1.605,
+      23.928293146310136
+    ],
+    "forward": [
+      0.9975510002532796,
+      0.06994284733753278,
+      1.106855461766209e-08
+    ],
+    "seq": 22,
+    "cover": false,
+    "visibility": "visible",
+    "clock": "2004-08-16T22:00:00+09:00",
+    "lost": 0,
+    "pointerLocked": false,
+    "x": 20.810800202027615,
+    "y": 1.605,
+    "z": 23.928293146310136,
+    "yaw": 1.5707963378906247,
+    "pitch": 0.07000000000000002
+  },
+  "audio": {
+    "atmosphereVolume": 1,
+    "crossing": {
+      "phase": "idle",
+      "pulse": -1,
+      "train": false,
+      "queuedSignals": 0,
+      "trainOffset": null,
+      "sourceX": null
+    },
+    "state": "running",
+    "enabled": true,
+    "ready": 47,
+    "expected": 47,
+    "errors": {},
+    "active": [
+      "ac",
+      "shop-unit",
+      "cicada",
+      "south-garden",
+      "leaves",
+      "arcade-edge",
+      "eastern-leaf",
+      "vending",
+      "kitahashi-vending",
+      "eastern-cicada"
+    ],
+    "events": {
+      "asphalt0": 3,
+      "asphalt4": 4,
+      "asphalt1": 1,
+      "asphalt3": 3,
+      "asphalt2": 2
+    },
+    "recent": [
+      "asphalt0",
+      "asphalt4",
+      "asphalt1",
+      "asphalt4",
+      "asphalt3",
+      "asphalt4",
+      "asphalt3",
+      "asphalt2",
+      "asphalt0",
+      "asphalt3",
+      "asphalt2",
+      "asphalt0",
+      "asphalt4"
+    ],
+    "player": {
+      "x": 20.810800202027615,
+      "y": 1.605,
+      "z": 23.928293146310136,
+      "yaw": 1.5707963378906247
+    },
+    "room": "",
+    "exteriorGain": 1,
+    "peak": 0.022976569831371307,
+    "walkSeconds": 27.13880399999952
+  },
+  "witness": {
+    "events": [
+      [
+        "pointermove",
+        true,
+        "cover",
+        "mouse",
+        0,
+        0
+      ],
+      [
+        "mousemove",
+        true,
+        "cover",
+        "",
+        0,
+        0
+      ],
+      [
+        "pointerdown",
+        true,
+        "player-cover",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchstart",
+        true,
+        "player-cover",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointerup",
+        true,
+        "player-cover",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchend",
+        true,
+        "player-cover",
+        "",
+        null,
+        null
+      ],
+      [
+        "mousemove",
+        true,
+        "pocket-player",
+        "",
+        0,
+        0
+      ],
+      [
+        "click",
+        true,
+        "pocket-player",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "pointerdown",
+        true,
+        "add-music",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchstart",
+        true,
+        "add-music",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointerup",
+        true,
+        "add-music",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchend",
+        true,
+        "add-music",
+        "",
+        null,
+        null
+      ],
+      [
+        "mousemove",
+        true,
+        "add-music",
+        "",
+        0,
+        0
+      ],
+      [
+        "click",
+        true,
+        "add-music",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "click",
+        false,
+        "music-files",
+        "",
+        0,
+        0
+      ],
+      [
+        "change",
+        true,
+        "music-files",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointerdown",
+        true,
+        "music-play-text",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchstart",
+        true,
+        "music-play-text",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointerup",
+        true,
+        "music-play-text",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchend",
+        true,
+        "music-play-text",
+        "",
+        null,
+        null
+      ],
+      [
+        "mousemove",
+        true,
+        "music-play-text",
+        "",
+        0,
+        0
+      ],
+      [
+        "click",
+        true,
+        "music-play-text",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "pointerdown",
+        true,
+        "music-play-text",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchstart",
+        true,
+        "music-play-text",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointerup",
+        true,
+        "music-play-text",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchend",
+        true,
+        "music-play-text",
+        "",
+        null,
+        null
+      ],
+      [
+        "mousemove",
+        true,
+        "music-play-text",
+        "",
+        0,
+        0
+      ],
+      [
+        "click",
+        true,
+        "music-play-text",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "keydown",
+        true,
+        "music-seek",
+        "Home",
+        null,
+        null
+      ],
+      [
+        "change",
+        true,
+        "music-seek",
+        "",
+        null,
+        null
+      ],
+      [
+        "keyup",
+        true,
+        "music-seek",
+        "Home",
+        null,
+        null
+      ],
+      [
+        "keydown",
+        true,
+        "music-seek",
+        "ArrowRight",
+        null,
+        null
+      ],
+      [
+        "change",
+        true,
+        "music-seek",
+        "",
+        null,
+        null
+      ],
+      [
+        "keyup",
+        true,
+        "music-seek",
+        "ArrowRight",
+        null,
+        null
+      ],
+      [
+        "keydown",
+        true,
+        "music-seek",
+        "ArrowRight",
+        null,
+        null
+      ],
+      [
+        "change",
+        true,
+        "music-seek",
+        "",
+        null,
+        null
+      ],
+      [
+        "keyup",
+        true,
+        "music-seek",
+        "ArrowRight",
+        null,
+        null
+      ],
+      [
+        "keydown",
+        true,
+        "music-seek",
+        "ArrowRight",
+        null,
+        null
+      ],
+      [
+        "change",
+        true,
+        "music-seek",
+        "",
+        null,
+        null
+      ],
+      [
+        "keyup",
+        true,
+        "music-seek",
+        "ArrowRight",
+        null,
+        null
+      ],
+      [
+        "keydown",
+        true,
+        "music-seek",
+        "ArrowRight",
+        null,
+        null
+      ],
+      [
+        "change",
+        true,
+        "music-seek",
+        "",
+        null,
+        null
+      ],
+      [
+        "keyup",
+        true,
+        "music-seek",
+        "ArrowRight",
+        null,
+        null
+      ],
+      [
+        "keydown",
+        true,
+        "music-seek",
+        "ArrowRight",
+        null,
+        null
+      ],
+      [
+        "change",
+        true,
+        "music-seek",
+        "",
+        null,
+        null
+      ],
+      [
+        "keyup",
+        true,
+        "music-seek",
+        "ArrowRight",
+        null,
+        null
+      ],
+      [
+        "keydown",
+        true,
+        "music-seek",
+        "ArrowRight",
+        null,
+        null
+      ],
+      [
+        "change",
+        true,
+        "music-seek",
+        "",
+        null,
+        null
+      ],
+      [
+        "keyup",
+        true,
+        "music-seek",
+        "ArrowRight",
+        null,
+        null
+      ],
+      [
+        "keydown",
+        true,
+        "music-seek",
+        "ArrowRight",
+        null,
+        null
+      ],
+      [
+        "change",
+        true,
+        "music-seek",
+        "",
+        null,
+        null
+      ],
+      [
+        "keyup",
+        true,
+        "music-seek",
+        "ArrowRight",
+        null,
+        null
+      ],
+      [
+        "keydown",
+        true,
+        "music-seek",
+        "ArrowRight",
+        null,
+        null
+      ],
+      [
+        "change",
+        true,
+        "music-seek",
+        "",
+        null,
+        null
+      ],
+      [
+        "keyup",
+        true,
+        "music-seek",
+        "ArrowRight",
+        null,
+        null
+      ],
+      [
+        "keydown",
+        true,
+        "music-seek",
+        "ArrowRight",
+        null,
+        null
+      ],
+      [
+        "change",
+        true,
+        "music-seek",
+        "",
+        null,
+        null
+      ],
+      [
+        "keyup",
+        true,
+        "music-seek",
+        "ArrowRight",
+        null,
+        null
+      ],
+      [
+        "keydown",
+        true,
+        "music-seek",
+        "ArrowRight",
+        null,
+        null
+      ],
+      [
+        "change",
+        true,
+        "music-seek",
+        "",
+        null,
+        null
+      ],
+      [
+        "keyup",
+        true,
+        "music-seek",
+        "ArrowRight",
+        null,
+        null
+      ],
+      [
+        "keydown",
+        true,
+        "music-seek",
+        "ArrowRight",
+        null,
+        null
+      ],
+      [
+        "change",
+        true,
+        "music-seek",
+        "",
+        null,
+        null
+      ],
+      [
+        "keyup",
+        true,
+        "music-seek",
+        "ArrowRight",
+        null,
+        null
+      ],
+      [
+        "keydown",
+        true,
+        "music-seek",
+        "ArrowRight",
+        null,
+        null
+      ],
+      [
+        "change",
+        true,
+        "music-seek",
+        "",
+        null,
+        null
+      ],
+      [
+        "keyup",
+        true,
+        "music-seek",
+        "ArrowRight",
+        null,
+        null
+      ],
+      [
+        "keydown",
+        true,
+        "music-seek",
+        "ArrowRight",
+        null,
+        null
+      ],
+      [
+        "change",
+        true,
+        "music-seek",
+        "",
+        null,
+        null
+      ],
+      [
+        "keyup",
+        true,
+        "music-seek",
+        "ArrowRight",
+        null,
+        null
+      ],
+      [
+        "pointerdown",
+        true,
+        "music-next",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchstart",
+        true,
+        "music-next",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointerup",
+        true,
+        "music-next",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchend",
+        true,
+        "music-next",
+        "",
+        null,
+        null
+      ],
+      [
+        "mousemove",
+        true,
+        "music-next",
+        "",
+        0,
+        0
+      ],
+      [
+        "click",
+        true,
+        "music-next",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "pointerdown",
+        true,
+        "music-play-text",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchstart",
+        true,
+        "music-play-text",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointerup",
+        true,
+        "music-play-text",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchend",
+        true,
+        "music-play-text",
+        "",
+        null,
+        null
+      ],
+      [
+        "mousemove",
+        true,
+        "music-play-text",
+        "",
+        0,
+        0
+      ],
+      [
+        "click",
+        true,
+        "music-play-text",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "pointerdown",
+        true,
+        "player-close",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchstart",
+        true,
+        "player-close",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointerup",
+        true,
+        "player-close",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchend",
+        true,
+        "player-close",
+        "",
+        null,
+        null
+      ],
+      [
+        "mousemove",
+        true,
+        "player-close",
+        "",
+        0,
+        0
+      ],
+      [
+        "click",
+        true,
+        "player-close",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "pointerdown",
+        true,
+        "start",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchstart",
+        true,
+        "start",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointerup",
+        true,
+        "start",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchend",
+        true,
+        "start",
+        "",
+        null,
+        null
+      ],
+      [
+        "mousemove",
+        true,
+        "world",
+        "",
+        0,
+        0
+      ],
+      [
+        "click",
+        true,
+        "world",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "pointerdown",
+        true,
+        "stick",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchstart",
+        true,
+        "stick",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointermove",
+        true,
+        "stick",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "pointermove",
+        true,
+        "stick",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "pointermove",
+        true,
+        "stick",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "pointermove",
+        true,
+        "stick",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "pointermove",
+        true,
+        "stick",
+        "touch",
+        1,
+        1
+      ],
+      [
+        "pointermove",
+        true,
+        "stick",
+        "touch",
+        1,
+        3
+      ],
+      [
+        "pointermove",
+        true,
+        "stick",
+        "touch",
+        1,
+        4
+      ],
+      [
+        "pointermove",
+        true,
+        "stick",
+        "touch",
+        1,
+        4
+      ],
+      [
+        "pointermove",
+        true,
+        "stick",
+        "touch",
+        1,
+        3
+      ],
+      [
+        "touchmove",
+        true,
+        "stick",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointermove",
+        true,
+        "stick",
+        "touch",
+        1,
+        2
+      ],
+      [
+        "touchmove",
+        true,
+        "stick",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointermove",
+        true,
+        "stick",
+        "touch",
+        0,
+        2
+      ],
+      [
+        "touchmove",
+        true,
+        "stick",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointermove",
+        true,
+        "stick",
+        "touch",
+        0,
+        1
+      ],
+      [
+        "touchmove",
+        true,
+        "stick",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointermove",
+        true,
+        "stick",
+        "touch",
+        1,
+        1
+      ],
+      [
+        "touchmove",
+        true,
+        "stick",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointerup",
+        true,
+        "stick",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchend",
+        true,
+        "stick",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointerdown",
+        true,
+        "pause",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchstart",
+        true,
+        "pause",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointerup",
+        true,
+        "pause",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchend",
+        true,
+        "pause",
+        "",
+        null,
+        null
+      ],
+      [
+        "mousemove",
+        true,
+        "cover",
+        "",
+        0,
+        0
+      ],
+      [
+        "click",
+        true,
+        "cover",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "pointerdown",
+        true,
+        "start",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchstart",
+        true,
+        "start",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointerup",
+        true,
+        "start",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchend",
+        true,
+        "start",
+        "",
+        null,
+        null
+      ],
+      [
+        "mousemove",
+        true,
+        "world",
+        "",
+        0,
+        0
+      ],
+      [
+        "click",
+        true,
+        "world",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "pointerdown",
+        true,
+        "player-hud",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchstart",
+        true,
+        "player-hud",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointerup",
+        true,
+        "player-hud",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchend",
+        true,
+        "player-hud",
+        "",
+        null,
+        null
+      ],
+      [
+        "mousemove",
+        true,
+        "pocket-player",
+        "",
+        0,
+        0
+      ],
+      [
+        "click",
+        true,
+        "pocket-player",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "pointerdown",
+        true,
+        "clear-music",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchstart",
+        true,
+        "clear-music",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointerup",
+        true,
+        "clear-music",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchend",
+        true,
+        "clear-music",
+        "",
+        null,
+        null
+      ],
+      [
+        "mousemove",
+        true,
+        "clear-music",
+        "",
+        0,
+        0
+      ],
+      [
+        "click",
+        true,
+        "clear-music",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "pointerdown",
+        true,
+        "player-close",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchstart",
+        true,
+        "player-close",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointerup",
+        true,
+        "player-close",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchend",
+        true,
+        "player-close",
+        "",
+        null,
+        null
+      ],
+      [
+        "mousemove",
+        true,
+        "player-close",
+        "",
+        0,
+        0
+      ],
+      [
+        "click",
+        true,
+        "player-close",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "pointerdown",
+        true,
+        "world",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchstart",
+        true,
+        "world",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointermove",
+        true,
+        "world",
+        "touch",
+        14,
+        -18
+      ],
+      [
+        "touchmove",
+        true,
+        "world",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointermove",
+        true,
+        "world",
+        "touch",
+        14,
+        -17
+      ],
+      [
+        "touchmove",
+        true,
+        "world",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointermove",
+        true,
+        "world",
+        "touch",
+        14,
+        -17
+      ],
+      [
+        "touchmove",
+        true,
+        "world",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointermove",
+        true,
+        "world",
+        "touch",
+        15,
+        -17
+      ],
+      [
+        "touchmove",
+        true,
+        "world",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointerup",
+        true,
+        "world",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchend",
+        true,
+        "world",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointerdown",
+        true,
+        "shot",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchstart",
+        true,
+        "shot",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointerup",
+        true,
+        "shot",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchend",
+        true,
+        "shot",
+        "",
+        null,
+        null
+      ],
+      [
+        "mousemove",
+        true,
+        "shot",
+        "",
+        0,
+        0
+      ],
+      [
+        "click",
+        true,
+        "shot",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "pointerdown",
+        true,
+        "stick",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchstart",
+        true,
+        "stick",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointermove",
+        true,
+        "stick",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "pointermove",
+        true,
+        "stick",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "pointermove",
+        true,
+        "stick",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "pointermove",
+        true,
+        "stick",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "pointermove",
+        true,
+        "stick",
+        "touch",
+        1,
+        4
+      ],
+      [
+        "pointermove",
+        true,
+        "stick",
+        "touch",
+        0,
+        3
+      ],
+      [
+        "pointermove",
+        true,
+        "stick",
+        "touch",
+        0,
+        3
+      ],
+      [
+        "pointermove",
+        true,
+        "stick",
+        "touch",
+        0,
+        2
+      ],
+      [
+        "pointermove",
+        true,
+        "stick",
+        "touch",
+        0,
+        2
+      ],
+      [
+        "pointermove",
+        true,
+        "stick",
+        "touch",
+        0,
+        2
+      ],
+      [
+        "touchmove",
+        true,
+        "stick",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointermove",
+        true,
+        "stick",
+        "touch",
+        1,
+        2
+      ],
+      [
+        "touchmove",
+        true,
+        "stick",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointermove",
+        true,
+        "stick",
+        "touch",
+        0,
+        1
+      ],
+      [
+        "touchmove",
+        true,
+        "stick",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointermove",
+        true,
+        "stick",
+        "touch",
+        0,
+        1
+      ],
+      [
+        "touchmove",
+        true,
+        "stick",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointermove",
+        true,
+        "stick",
+        "touch",
+        0,
+        1
+      ],
+      [
+        "touchmove",
+        true,
+        "stick",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointermove",
+        true,
+        "stick",
+        "touch",
+        0,
+        1
+      ],
+      [
+        "touchmove",
+        true,
+        "stick",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointermove",
+        true,
+        "stick",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchmove",
+        true,
+        "stick",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointerup",
+        true,
+        "stick",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchend",
+        true,
+        "stick",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointerdown",
+        true,
+        "world",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchstart",
+        true,
+        "world",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointermove",
+        true,
+        "world",
+        "touch",
+        -15,
+        19
+      ],
+      [
+        "touchmove",
+        true,
+        "world",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointermove",
+        true,
+        "world",
+        "touch",
+        -14,
+        20
+      ],
+      [
+        "touchmove",
+        true,
+        "world",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointermove",
+        true,
+        "world",
+        "touch",
+        -14,
+        19
+      ],
+      [
+        "touchmove",
+        true,
+        "world",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointermove",
+        true,
+        "world",
+        "touch",
+        -14,
+        20
+      ],
+      [
+        "touchmove",
+        true,
+        "world",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointerup",
+        true,
+        "world",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchend",
+        true,
+        "world",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointerdown",
+        true,
+        "shot",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchstart",
+        true,
+        "shot",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointerup",
+        true,
+        "shot",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchend",
+        true,
+        "shot",
+        "",
+        null,
+        null
+      ],
+      [
+        "mousemove",
+        true,
+        "shot",
+        "",
+        0,
+        0
+      ],
+      [
+        "click",
+        true,
+        "shot",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "pointerdown",
+        true,
+        "pause",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchstart",
+        true,
+        "pause",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointerup",
+        true,
+        "pause",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchend",
+        true,
+        "pause",
+        "",
+        null,
+        null
+      ],
+      [
+        "mousemove",
+        true,
+        "cover",
+        "",
+        0,
+        0
+      ],
+      [
+        "click",
+        true,
+        "cover",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "pointerdown",
+        true,
+        "map-cover",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchstart",
+        true,
+        "map-cover",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointerup",
+        true,
+        "map-cover",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchend",
+        true,
+        "map-cover",
+        "",
+        null,
+        null
+      ],
+      [
+        "mousemove",
+        true,
+        "interactions",
+        "",
+        0,
+        0
+      ],
+      [
+        "click",
+        true,
+        "interactions",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "pointerdown",
+        true,
+        "BUTTON",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchstart",
+        true,
+        "BUTTON",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointerup",
+        true,
+        "BUTTON",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchend",
+        true,
+        "BUTTON",
+        "",
+        null,
+        null
+      ],
+      [
+        "mousemove",
+        true,
+        "BUTTON",
+        "",
+        0,
+        0
+      ],
+      [
+        "click",
+        true,
+        "BUTTON",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "pointerdown",
+        true,
+        "start",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchstart",
+        true,
+        "start",
+        "",
+        null,
+        null
+      ],
+      [
+        "pointerup",
+        true,
+        "start",
+        "touch",
+        0,
+        0
+      ],
+      [
+        "touchend",
+        true,
+        "start",
+        "",
+        null,
+        null
+      ],
+      [
+        "mousemove",
+        true,
+        "world",
+        "",
+        0,
+        0
+      ],
+      [
+        "click",
+        true,
+        "world",
+        "touch",
+        0,
+        0
+      ]
+    ],
+    "created": [
+      [
+        "blob:http://127.0.0.1:38151/298c7303-c911-4fd0-aca1-90066f02144d",
+        "diagnostic-1.wav",
+        1440044
+      ],
+      [
+        "blob:http://127.0.0.1:38151/c4f7abbf-b406-41aa-aaf2-f3f67d2bebf1",
+        "diagnostic-2.wav",
+        1440044
+      ]
+    ],
+    "revoked": [
+      "blob:http://127.0.0.1:38151/298c7303-c911-4fd0-aca1-90066f02144d",
+      "blob:http://127.0.0.1:38151/c4f7abbf-b406-41aa-aaf2-f3f67d2bebf1"
+    ],
+    "decoded": [
+      {
+        "sha256": "30f00941c7ae2ff6e93e2229542f4cce933c8bd45aaa757726c0630edbdd3933",
+        "bytes": 118412,
+        "duration": 14.7,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "63c2b795e026f60cbf2778a6ce455271006124ed1a7dbc69e394a0cb7b9ebd6c",
+        "bytes": 184508,
+        "duration": 15.3,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "77ae233275ce008c34e7f0dc1182263a8f703d9f9f541f4e3fe5086e63189424",
+        "bytes": 194732,
+        "duration": 24.25,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "486a22d4bc5c16ad473298ac5241ffe1670b7b576f4dc827db5f3735a7bfb019",
+        "bytes": 114092,
+        "duration": 14.168458049886622,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "63856f9139a76443264d78402521b93d8b859a7302fe956ee3dc28fed807bb7d",
+        "bytes": 126476,
+        "duration": 15.71687074829932,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "81d481498f23f47d220e3de4aaf93e5907fe6542e3bbe8305c4557f78a1ed4d7",
+        "bytes": 288620,
+        "duration": 36,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "7805c54624b2ba16533ad58584ea7fa0377546c8f252fded898fbb3030cf1591",
+        "bytes": 3788,
+        "duration": 0.3849886621315193,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "3d280864fb75e71e3eedd1da5242ec54b5c41522660fb0205b2821bd77b7c0c3",
+        "bytes": 54476,
+        "duration": 6.724353741496599,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "8b45c2db25cd77acecd0af660b054beab848a4a9eca2df2f87e69d123e396f4d",
+        "bytes": 3788,
+        "duration": 0.3849886621315193,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "b5f36014daea6892bd6cb062e16d43a54143b679fcf34d9665c2ade64e23ff4b",
+        "bytes": 3788,
+        "duration": 0.3849886621315193,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "28f62d5be3a95420bf7aba078b2b6299db066a37b50c51ba4414557e1a44e9aa",
+        "bytes": 3788,
+        "duration": 0.3849886621315193,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "1c07f51ae919bed72504e303db3c8dc0d4fc6f9295e8317c2ca26d50f6eb200d",
+        "bytes": 3788,
+        "duration": 0.3849886621315193,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "aae23a3f0638a69929579dc4f5fb5d0723979a015c126e9070527df8465c4b86",
+        "bytes": 3788,
+        "duration": 0.3849886621315193,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "8570f3120776932057165a93aab363fec26710e8964c3e67c7bebe5c623a88f6",
+        "bytes": 4364,
+        "duration": 0.44,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "6abbf1116e58b3f06e74e92d1e9d9149f6e0e96b3521f56771a25ec50868628f",
+        "bytes": 4364,
+        "duration": 0.44,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "530fe71a3faf354c7a98d96dcabf7b3eea2541e6a55517b9f2e3b37dabb3efe6",
+        "bytes": 4364,
+        "duration": 0.44,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "77011223fc52af9b325f7dd9aec9722cf13dffbc2d4006a093b5489182226ed9",
+        "bytes": 4364,
+        "duration": 0.44,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "63e392c1377db363bd80be652fc53a9c06154c5f259b050a0f1dd59066d68e4b",
+        "bytes": 4364,
+        "duration": 0.44,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "60baa1b1f870665c7fc8063cbb12310ce85c31fd5cc9434bca880212b2ef3b92",
+        "bytes": 4364,
+        "duration": 0.44,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "565d01f707262a34dfa2ca668642c7c938e71766ad8a626949caca57bf2c723a",
+        "bytes": 4076,
+        "duration": 0.4,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "58e131d57d98432dcc370181ea49117f4998f591f2646ec88e1404f1d60c9ef0",
+        "bytes": 4076,
+        "duration": 0.4,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "4d3cd8e0475ef3112b32ba9b7623339ffceec0f04fd115eaa213600bc13b4ca8",
+        "bytes": 4076,
+        "duration": 0.4,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "72f43c20fba893a3b8a745f0c4696625db99e9e77ad3125c6dd2794acea7f19d",
+        "bytes": 4076,
+        "duration": 0.40002267573696143,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "3d334619ce18e412f2df47d895f801c6161d541fbadb4d1fc26469ac5e54ffca",
+        "bytes": 4076,
+        "duration": 0.4,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "749d0c2d7decdfdc576d893eb5c385619868b54205e0d0c96a4a79d6a8b01ba8",
+        "bytes": 4652,
+        "duration": 0.49,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "0e3849d4f796435e475952852b84728c9a6c3dd7e61fb126fe947b7bd1349573",
+        "bytes": 4652,
+        "duration": 0.49,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "a25cbdd54916e84488fcbf706c5a965b4e664521fe718a93682ea253a0d4e9fa",
+        "bytes": 4652,
+        "duration": 0.49,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "cf348e94fde1b1cacb9b63395893ccdb0be932567a3f2f70b7b2c689bfbb6be2",
+        "bytes": 4652,
+        "duration": 0.49002267573696145,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "d0802206f5aa05533c341e8b7cff4283b6766f1f93d82ead47b7f6a617c36ff2",
+        "bytes": 4652,
+        "duration": 0.49,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "7a88b0723486a388297342241c68c2edf028c816805a4596cc1c9d561c417e63",
+        "bytes": 107180,
+        "duration": 13.3,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "73a4a6aa054e1cd7a8bd4e4fd9e1cf6f77990ed518144228f911a2366c478dc7",
+        "bytes": 4652,
+        "duration": 0.49,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "5aadf8c61b87844e667f3983f0985fc4a46952a2a7567bddcd74b7fe3a5e65ff",
+        "bytes": 4364,
+        "duration": 0.44,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "c96008290f752339b77405286166bcc8228665f4d02be2e968f644de64e871c4",
+        "bytes": 4364,
+        "duration": 0.44,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "ef536e3cd226da07b4767687a5c206ef739e0bd68ce314480c56dc2ecbb6af69",
+        "bytes": 4364,
+        "duration": 0.44,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "8e19386f28876b410041c16d3fe24cbcb64982d59cfc256c7007024321f2e7f8",
+        "bytes": 6956,
+        "duration": 0.78,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "1d74d0c8005598a3bf14e0760a2e7bd299dc4a33bdc750c34195d5875c2caae0",
+        "bytes": 6956,
+        "duration": 0.78,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "a3f232979b0eb882922ba719e761d8ff70f28ba5f1f4b07b5dd3f07286da1da8",
+        "bytes": 6524,
+        "duration": 0.4419954648526077,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "0db8ccf6844a7a8c80e4bbd7b9347fc34396c0b0dc4ac0a87c479456ff52d876",
+        "bytes": 6524,
+        "duration": 0.4419954648526077,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "8f70117484020a869b2a2717ebb060ecf0a1de8d59e51c96cd00aef2b2870e5b",
+        "bytes": 6524,
+        "duration": 0.4419954648526077,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "4b2f72c52aa50a57590cc64cf654e19b22f8e34e55c5dd316d26a2dfc99c2a31",
+        "bytes": 6524,
+        "duration": 0.4419954648526077,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "2de26ece1cb30c16401d46845393beb5ef950d9c714de31fd893e6bbc27a61e6",
+        "bytes": 6524,
+        "duration": 0.4419954648526077,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "4a271d4a8a49cdfb876a8ccd65e3a16bd066ccc3589460d6e4f454461571758a",
+        "bytes": 6524,
+        "duration": 0.4419954648526077,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "800711203df5c6ec723774a5f3cfc1eafff3e0eb969594e62ba9fd0982e653d7",
+        "bytes": 6380,
+        "duration": 0.69,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "bff48832ae03b2e05797a702d9e60d95fc5053134be47cc67ce0c70accbce65f",
+        "bytes": 6380,
+        "duration": 0.69,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "ae5f7029b65146bc6c7411a8f63c24b0d2135b89c118473ee1f66353eb8d1f28",
+        "bytes": 6380,
+        "duration": 0.69,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "35c628a9d2be87cd26e6ff35aa723c34adf810f44baa704b83840bec1c468094",
+        "bytes": 6380,
+        "duration": 0.6899546485260771,
+        "sampleRate": 44100,
+        "channels": 1
+      },
+      {
+        "sha256": "169e334e53b4849d32aa99196460e0e3a467cd6a9c010e3786d6c7e634fb2e7d",
+        "bytes": 219932,
+        "duration": 18.244671201814057,
+        "sampleRate": 44100,
+        "channels": 1
+      }
+    ],
+    "sources": [
+      {
+        "decoded": {
+          "sha256": "30f00941c7ae2ff6e93e2229542f4cce933c8bd45aaa757726c0630edbdd3933",
+          "bytes": 118412,
+          "duration": 14.7,
+          "sampleRate": 44100,
+          "channels": 1
+        },
+        "loop": true,
+        "when": 0,
+        "offset": 2.716668
+      },
+      {
+        "decoded": {
+          "sha256": "30f00941c7ae2ff6e93e2229542f4cce933c8bd45aaa757726c0630edbdd3933",
+          "bytes": 118412,
+          "duration": 14.7,
+          "sampleRate": 44100,
+          "channels": 1
+        },
+        "loop": true,
+        "when": 0,
+        "offset": 10.416668
+      },
+      {
+        "decoded": {
+          "sha256": "63c2b795e026f60cbf2778a6ce455271006124ed1a7dbc69e394a0cb7b9ebd6c",
+          "bytes": 184508,
+          "duration": 15.3,
+          "sampleRate": 44100,
+          "channels": 1
+        },
+        "loop": true,
+        "when": 0,
+        "offset": 0.4333680000000004
+      },
+      {
+        "decoded": {
+          "sha256": "63c2b795e026f60cbf2778a6ce455271006124ed1a7dbc69e394a0cb7b9ebd6c",
+          "bytes": 184508,
+          "duration": 15.3,
+          "sampleRate": 44100,
+          "channels": 1
+        },
+        "loop": true,
+        "when": 0,
+        "offset": 6.2333680000000005
+      },
+      {
+        "decoded": {
+          "sha256": "77ae233275ce008c34e7f0dc1182263a8f703d9f9f541f4e3fe5086e63189424",
+          "bytes": 194732,
+          "duration": 24.25,
+          "sampleRate": 44100,
+          "channels": 1
+        },
+        "loop": true,
+        "when": 0,
+        "offset": 4.2333680000000005
+      },
+      {
+        "decoded": {
+          "sha256": "77ae233275ce008c34e7f0dc1182263a8f703d9f9f541f4e3fe5086e63189424",
+          "bytes": 194732,
+          "duration": 24.25,
+          "sampleRate": 44100,
+          "channels": 1
+        },
+        "loop": true,
+        "when": 0,
+        "offset": 12.233368
+      },
+      {
+        "decoded": {
+          "sha256": "77ae233275ce008c34e7f0dc1182263a8f703d9f9f541f4e3fe5086e63189424",
+          "bytes": 194732,
+          "duration": 24.25,
+          "sampleRate": 44100,
+          "channels": 1
+        },
+        "loop": true,
+        "when": 0,
+        "offset": 8.933368000000002
+      },
+      {
+        "decoded": {
+          "sha256": "486a22d4bc5c16ad473298ac5241ffe1670b7b576f4dc827db5f3735a7bfb019",
+          "bytes": 114092,
+          "duration": 14.168458049886622,
+          "sampleRate": 44100,
+          "channels": 1
+        },
+        "loop": true,
+        "when": 0,
+        "offset": 1.8999680000000008
+      },
+      {
+        "decoded": {
+          "sha256": "486a22d4bc5c16ad473298ac5241ffe1670b7b576f4dc827db5f3735a7bfb019",
+          "bytes": 114092,
+          "duration": 14.168458049886622,
+          "sampleRate": 44100,
+          "channels": 1
+        },
+        "loop": true,
+        "when": 0,
+        "offset": 7.949968000000001
+      },
+      {
+        "decoded": {
+          "sha256": "7805c54624b2ba16533ad58584ea7fa0377546c8f252fded898fbb3030cf1591",
+          "bytes": 3788,
+          "duration": 0.3849886621315193,
+          "sampleRate": 44100,
+          "channels": 1
+        },
+        "loop": false,
+        "when": 0,
+        "offset": 0
+      },
+      {
+        "decoded": {
+          "sha256": "1c07f51ae919bed72504e303db3c8dc0d4fc6f9295e8317c2ca26d50f6eb200d",
+          "bytes": 3788,
+          "duration": 0.3849886621315193,
+          "sampleRate": 44100,
+          "channels": 1
+        },
+        "loop": false,
+        "when": 0,
+        "offset": 0
+      },
+      {
+        "decoded": {
+          "sha256": "b5f36014daea6892bd6cb062e16d43a54143b679fcf34d9665c2ade64e23ff4b",
+          "bytes": 3788,
+          "duration": 0.3849886621315193,
+          "sampleRate": 44100,
+          "channels": 1
+        },
+        "loop": false,
+        "when": 0,
+        "offset": 0
+      },
+      {
+        "decoded": {
+          "sha256": "1c07f51ae919bed72504e303db3c8dc0d4fc6f9295e8317c2ca26d50f6eb200d",
+          "bytes": 3788,
+          "duration": 0.3849886621315193,
+          "sampleRate": 44100,
+          "channels": 1
+        },
+        "loop": false,
+        "when": 0,
+        "offset": 0
+      },
+      {
+        "decoded": {
+          "sha256": "28f62d5be3a95420bf7aba078b2b6299db066a37b50c51ba4414557e1a44e9aa",
+          "bytes": 3788,
+          "duration": 0.3849886621315193,
+          "sampleRate": 44100,
+          "channels": 1
+        },
+        "loop": false,
+        "when": 0,
+        "offset": 0
+      },
+      {
+        "decoded": {
+          "sha256": "1c07f51ae919bed72504e303db3c8dc0d4fc6f9295e8317c2ca26d50f6eb200d",
+          "bytes": 3788,
+          "duration": 0.3849886621315193,
+          "sampleRate": 44100,
+          "channels": 1
+        },
+        "loop": false,
+        "when": 0,
+        "offset": 0
+      },
+      {
+        "decoded": {
+          "sha256": "28f62d5be3a95420bf7aba078b2b6299db066a37b50c51ba4414557e1a44e9aa",
+          "bytes": 3788,
+          "duration": 0.3849886621315193,
+          "sampleRate": 44100,
+          "channels": 1
+        },
+        "loop": false,
+        "when": 0,
+        "offset": 0
+      },
+      {
+        "decoded": {
+          "sha256": "8b45c2db25cd77acecd0af660b054beab848a4a9eca2df2f87e69d123e396f4d",
+          "bytes": 3788,
+          "duration": 0.3849886621315193,
+          "sampleRate": 44100,
+          "channels": 1
+        },
+        "loop": false,
+        "when": 0,
+        "offset": 0
+      },
+      {
+        "decoded": {
+          "sha256": "63c2b795e026f60cbf2778a6ce455271006124ed1a7dbc69e394a0cb7b9ebd6c",
+          "bytes": 184508,
+          "duration": 15.3,
+          "sampleRate": 44100,
+          "channels": 1
+        },
+        "loop": true,
+        "when": 0,
+        "offset": 7.585935999999812
+      },
+      {
+        "decoded": {
+          "sha256": "7805c54624b2ba16533ad58584ea7fa0377546c8f252fded898fbb3030cf1591",
+          "bytes": 3788,
+          "duration": 0.3849886621315193,
+          "sampleRate": 44100,
+          "channels": 1
+        },
+        "loop": false,
+        "when": 0,
+        "offset": 0
+      },
+      {
+        "decoded": {
+          "sha256": "28f62d5be3a95420bf7aba078b2b6299db066a37b50c51ba4414557e1a44e9aa",
+          "bytes": 3788,
+          "duration": 0.3849886621315193,
+          "sampleRate": 44100,
+          "channels": 1
+        },
+        "loop": false,
+        "when": 0,
+        "offset": 0
+      },
+      {
+        "decoded": {
+          "sha256": "8b45c2db25cd77acecd0af660b054beab848a4a9eca2df2f87e69d123e396f4d",
+          "bytes": 3788,
+          "duration": 0.3849886621315193,
+          "sampleRate": 44100,
+          "channels": 1
+        },
+        "loop": false,
+        "when": 0,
+        "offset": 0
+      },
+      {
+        "decoded": {
+          "sha256": "7805c54624b2ba16533ad58584ea7fa0377546c8f252fded898fbb3030cf1591",
+          "bytes": 3788,
+          "duration": 0.3849886621315193,
+          "sampleRate": 44100,
+          "channels": 1
+        },
+        "loop": false,
+        "when": 0,
+        "offset": 0
+      },
+      {
+        "decoded": {
+          "sha256": "1c07f51ae919bed72504e303db3c8dc0d4fc6f9295e8317c2ca26d50f6eb200d",
+          "bytes": 3788,
+          "duration": 0.3849886621315193,
+          "sampleRate": 44100,
+          "channels": 1
+        },
+        "loop": false,
+        "when": 0,
+        "offset": 0
+      }
+    ],
+    "decodeErrors": [],
+    "lost": 0
+  },
+  "actualHttpHashes": {
+    "index.html": {
+      "sha256": "6c535f46d39bb18eb48b130ca87367491516b1a5552e05935283bacf4dc78e71",
+      "status": 200
+    },
+    "main.js": {
+      "sha256": "bacc7b1a9a6e33d396bd5c641886b02b1ea956f3a3dde80d83472cc779d50d98",
+      "status": 200
+    },
+    "pocket-player.mjs": {
+      "sha256": "d20f7fa6a8f8645ae8c6fc0ba0d1e2e476cc75d181ac2e644ac5118df4d93352",
+      "status": 200
+    },
+    "render.js": {
+      "sha256": "382229da791fa8193be6d0b1ff88d2a28ebb13aabcd7088dd50b500542cb188e",
+      "status": 200
+    },
+    "lighting-profile.mjs": {
+      "sha256": "7c51657d98598ed061680efaeed655934be40df5a5303d4c0d8e7e8860c21091",
+      "status": 200
+    },
+    "imports-render.mjs": {
+      "sha256": "2bf959d11907662930127065bb522337848fc89ea1be8e396292f8e99c6dc0bc",
+      "status": 200
+    },
+    "photographic.mjs": {
+      "sha256": "f920bc006a5a0787b8bf483de8ea11d1ae73b0f4bc83f9e33a573e7e1b691b7c",
+      "status": 200
+    },
+    "optical-module.js": {
+      "sha256": "1f76a3f253dee9d4ad7c9b63de0fabd7c9f21132880746a62ac845db74441210",
+      "status": 200
+    },
+    "imports-gltf.mjs": {
+      "sha256": "2bccfcad633d8547d56c0dff4e1e996bbab0e61869d7d1e71c3ba0ac35146e37",
+      "status": 200
+    },
+    "night-sky-cube.mjs": {
+      "sha256": "e46d2ea3a3a97b5dffc3c2d64449ce98d1a9ff3ea1d9db5532074f8126858202",
+      "status": 200
+    },
+    "world.json": {
+      "sha256": "054ae87b9c0dddfa3c1fff274452be944458589b189b03dc794560dd49acb421",
+      "status": 200
+    },
+    "sky-angular.bin.gz": {
+      "sha256": "a42e6982c99f9e82e631df53433707a6a12164cc2e7cce0aad07f12099c76cd8",
+      "status": 200
+    },
+    "night-sky-cube.json": {
+      "sha256": "c438021f08f48ca14bfce25a90853d8716f346da45fa5c523de665ac39e49ff8",
+      "status": 200
+    },
+    "imports/irradiance.json": {
+      "sha256": "c817844da4de1d51dc600f7d76795281e92ebf9ec6ba9a664293d84e9fd4d3fe",
+      "status": 200
+    },
+    "lighting-profile.json": {
+      "sha256": "1a655d354044a934429a0019b04a0c1f78650a5a9c0abde89c76006a2e7d8f7e",
+      "status": 200
+    },
+    "night-sky-cube.bin.gz": {
+      "sha256": "830c069724ca0b89f136409f9b508c1f4d8d56c27aa883eaf9dd390a088f9cb0",
+      "status": 200
+    },
+    "imports/placements.json": {
+      "sha256": "b5322b29b03796289278e723a9dba18b372702457d5e027710356b9c25790137",
+      "status": 200
+    },
+    "audio/game-audio.js": {
+      "sha256": "47039cb68cdfd28ef6a22040d063febc122f2f22198244f15828887dd93c2b29",
+      "status": 200
+    },
+    "audio/assets/night-insects.mp3": {
+      "sha256": "63c2b795e026f60cbf2778a6ce455271006124ed1a7dbc69e394a0cb7b9ebd6c",
+      "status": 200
+    },
+    "audio/assets/ac.mp3": {
+      "sha256": "30f00941c7ae2ff6e93e2229542f4cce933c8bd45aaa757726c0630edbdd3933",
+      "status": 200
+    },
+    "audio/assets/fridge.mp3": {
+      "sha256": "486a22d4bc5c16ad473298ac5241ffe1670b7b576f4dc827db5f3735a7bfb019",
+      "status": 200
+    },
+    "audio/assets/leaf.mp3": {
+      "sha256": "77ae233275ce008c34e7f0dc1182263a8f703d9f9f541f4e3fe5086e63189424",
+      "status": 200
+    },
+    "audio/assets/washer.mp3": {
+      "sha256": "7a88b0723486a388297342241c68c2edf028c816805a4596cc1c9d561c417e63",
+      "status": 200
+    },
+    "audio/assets/drink.mp3": {
+      "sha256": "3d280864fb75e71e3eedd1da5242ec54b5c41522660fb0205b2821bd77b7c0c3",
+      "status": 200
+    },
+    "audio/assets/rail.mp3": {
+      "sha256": "81d481498f23f47d220e3de4aaf93e5907fe6542e3bbe8305c4557f78a1ed4d7",
+      "status": 200
+    },
+    "audio/assets/rain.mp3": {
+      "sha256": "63856f9139a76443264d78402521b93d8b859a7302fe956ee3dc28fed807bb7d",
+      "status": 200
+    },
+    "audio/assets/asphalt0.mp3": {
+      "sha256": "7805c54624b2ba16533ad58584ea7fa0377546c8f252fded898fbb3030cf1591",
+      "status": 200
+    },
+    "audio/assets/asphalt1.mp3": {
+      "sha256": "b5f36014daea6892bd6cb062e16d43a54143b679fcf34d9665c2ade64e23ff4b",
+      "status": 200
+    },
+    "audio/assets/asphalt2.mp3": {
+      "sha256": "8b45c2db25cd77acecd0af660b054beab848a4a9eca2df2f87e69d123e396f4d",
+      "status": 200
+    },
+    "audio/assets/asphalt3.mp3": {
+      "sha256": "28f62d5be3a95420bf7aba078b2b6299db066a37b50c51ba4414557e1a44e9aa",
+      "status": 200
+    },
+    "audio/assets/asphalt4.mp3": {
+      "sha256": "1c07f51ae919bed72504e303db3c8dc0d4fc6f9295e8317c2ca26d50f6eb200d",
+      "status": 200
+    },
+    "audio/assets/asphalt5.mp3": {
+      "sha256": "aae23a3f0638a69929579dc4f5fb5d0723979a015c126e9070527df8465c4b86",
+      "status": 200
+    },
+    "audio/assets/tile0.mp3": {
+      "sha256": "8570f3120776932057165a93aab363fec26710e8964c3e67c7bebe5c623a88f6",
+      "status": 200
+    },
+    "audio/assets/tile1.mp3": {
+      "sha256": "6abbf1116e58b3f06e74e92d1e9d9149f6e0e96b3521f56771a25ec50868628f",
+      "status": 200
+    },
+    "audio/assets/tile2.mp3": {
+      "sha256": "77011223fc52af9b325f7dd9aec9722cf13dffbc2d4006a093b5489182226ed9",
+      "status": 200
+    },
+    "audio/assets/tile3.mp3": {
+      "sha256": "530fe71a3faf354c7a98d96dcabf7b3eea2541e6a55517b9f2e3b37dabb3efe6",
+      "status": 200
+    },
+    "audio/assets/tile4.mp3": {
+      "sha256": "63e392c1377db363bd80be652fc53a9c06154c5f259b050a0f1dd59066d68e4b",
+      "status": 200
+    },
+    "audio/assets/tile5.mp3": {
+      "sha256": "60baa1b1f870665c7fc8063cbb12310ce85c31fd5cc9434bca880212b2ef3b92",
+      "status": 200
+    },
+    "audio/assets/wood0.mp3": {
+      "sha256": "565d01f707262a34dfa2ca668642c7c938e71766ad8a626949caca57bf2c723a",
+      "status": 200
+    },
+    "audio/assets/wood2.mp3": {
+      "sha256": "4d3cd8e0475ef3112b32ba9b7623339ffceec0f04fd115eaa213600bc13b4ca8",
+      "status": 200
+    },
+    "audio/assets/wood1.mp3": {
+      "sha256": "58e131d57d98432dcc370181ea49117f4998f591f2646ec88e1404f1d60c9ef0",
+      "status": 200
+    },
+    "audio/assets/wood3.mp3": {
+      "sha256": "72f43c20fba893a3b8a745f0c4696625db99e9e77ad3125c6dd2794acea7f19d",
+      "status": 200
+    },
+    "audio/assets/wood4.mp3": {
+      "sha256": "3d334619ce18e412f2df47d895f801c6161d541fbadb4d1fc26469ac5e54ffca",
+      "status": 200
+    },
+    "audio/assets/gravel0.mp3": {
+      "sha256": "749d0c2d7decdfdc576d893eb5c385619868b54205e0d0c96a4a79d6a8b01ba8",
+      "status": 200
+    },
+    "audio/assets/gravel1.mp3": {
+      "sha256": "0e3849d4f796435e475952852b84728c9a6c3dd7e61fb126fe947b7bd1349573",
+      "status": 200
+    },
+    "audio/assets/gravel3.mp3": {
+      "sha256": "cf348e94fde1b1cacb9b63395893ccdb0be932567a3f2f70b7b2c689bfbb6be2",
+      "status": 200
+    },
+    "audio/assets/gravel2.mp3": {
+      "sha256": "a25cbdd54916e84488fcbf706c5a965b4e664521fe718a93682ea253a0d4e9fa",
+      "status": 200
+    },
+    "audio/assets/gravel4.mp3": {
+      "sha256": "d0802206f5aa05533c341e8b7cff4283b6766f1f93d82ead47b7f6a617c36ff2",
+      "status": 200
+    },
+    "audio/assets/gravel5.mp3": {
+      "sha256": "73a4a6aa054e1cd7a8bd4e4fd9e1cf6f77990ed518144228f911a2366c478dc7",
+      "status": 200
+    },
+    "audio/assets/paper0.mp3": {
+      "sha256": "5aadf8c61b87844e667f3983f0985fc4a46952a2a7567bddcd74b7fe3a5e65ff",
+      "status": 200
+    },
+    "audio/assets/paper2.mp3": {
+      "sha256": "ef536e3cd226da07b4767687a5c206ef739e0bd68ce314480c56dc2ecbb6af69",
+      "status": 200
+    },
+    "audio/assets/paper1.mp3": {
+      "sha256": "c96008290f752339b77405286166bcc8228665f4d02be2e968f644de64e871c4",
+      "status": 200
+    },
+    "audio/assets/door0.mp3": {
+      "sha256": "8e19386f28876b410041c16d3fe24cbcb64982d59cfc256c7007024321f2e7f8",
+      "status": 200
+    },
+    "audio/assets/door1.mp3": {
+      "sha256": "1d74d0c8005598a3bf14e0760a2e7bd299dc4a33bdc750c34195d5875c2caae0",
+      "status": 200
+    },
+    "audio/assets/crossing-pulse0.mp3": {
+      "sha256": "a3f232979b0eb882922ba719e761d8ff70f28ba5f1f4b07b5dd3f07286da1da8",
+      "status": 200
+    },
+    "audio/assets/crossing-pass.mp3": {
+      "sha256": "169e334e53b4849d32aa99196460e0e3a467cd6a9c010e3786d6c7e634fb2e7d",
+      "status": 200
+    },
+    "audio/assets/crossing-pulse1.mp3": {
+      "sha256": "0db8ccf6844a7a8c80e4bbd7b9347fc34396c0b0dc4ac0a87c479456ff52d876",
+      "status": 200
+    },
+    "audio/assets/crossing-pulse2.mp3": {
+      "sha256": "8f70117484020a869b2a2717ebb060ecf0a1de8d59e51c96cd00aef2b2870e5b",
+      "status": 200
+    },
+    "audio/assets/crossing-pulse3.mp3": {
+      "sha256": "4b2f72c52aa50a57590cc64cf654e19b22f8e34e55c5dd316d26a2dfc99c2a31",
+      "status": 200
+    },
+    "audio/assets/crossing-pulse4.mp3": {
+      "sha256": "2de26ece1cb30c16401d46845393beb5ef950d9c714de31fd893e6bbc27a61e6",
+      "status": 200
+    },
+    "audio/assets/repair-pump0.mp3": {
+      "sha256": "bff48832ae03b2e05797a702d9e60d95fc5053134be47cc67ce0c70accbce65f",
+      "status": 200
+    },
+    "audio/assets/crossing-pulse5.mp3": {
+      "sha256": "4a271d4a8a49cdfb876a8ccd65e3a16bd066ccc3589460d6e4f454461571758a",
+      "status": 200
+    },
+    "audio/assets/repair-pump1.mp3": {
+      "sha256": "800711203df5c6ec723774a5f3cfc1eafff3e0eb969594e62ba9fd0982e653d7",
+      "status": 200
+    },
+    "audio/assets/repair-pump2.mp3": {
+      "sha256": "ae5f7029b65146bc6c7411a8f63c24b0d2135b89c118473ee1f66353eb8d1f28",
+      "status": 200
+    },
+    "audio/assets/repair-pump3.mp3": {
+      "sha256": "35c628a9d2be87cd26e6ff35aa723c34adf810f44baa704b83840bec1c468094",
+      "status": 200
+    }
+  },
+  "knownAppGeneratedInput": [
+    [
+      "click",
+      false,
+      "music-files",
+      "",
+      0,
+      0
+    ]
+  ],
+  "externalRequests": [],
+  "nonReadRequests": [],
+  "actorRequests": [],
+  "expectedRevokedBlobAborts": [
+    [
+      "blob:http://127.0.0.1:38151/298c7303-c911-4fd0-aca1-90066f02144d",
+      "net::ERR_ABORTED"
+    ],
+    [
+      "blob:http://127.0.0.1:38151/c4f7abbf-b406-41aa-aaf2-f3f67d2bebf1",
+      "net::ERR_ABORTED"
+    ]
+  ],
+  "unexpectedFailures": [],
+  "technicalGate": "PASS"
+}

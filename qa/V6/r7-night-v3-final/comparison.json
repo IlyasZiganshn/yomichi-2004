@@ -1,0 +1,646 @@
+{
+  "visualReviewRequired": true,
+  "method": "Actual normal UI screenshots and native P; no query/forced state. No claim a high-pass metric alone proves alias-correction.",
+  "shoulderReportSHA256": "6ce5faaa81503efbf217114294e7bc97bb3b39b46f6fbaa9108703b3862641b5",
+  "aaReportSHA256": "a934369479bae71b8522713c351a8ed716d5f1ce9f76dd7070b80154ace4f8e5",
+  "rows": [
+    {
+      "label": "01-open-sky-east",
+      "sourceV2": "/workspace/scratch/66ea60c05b76/yomichi/qa-v6/night-open-sky-r7-visualfix-v2/01-actual-open-sky-east.png",
+      "sameActiveViewUV": true,
+      "activeViewUV": [
+        [
+          0.6194444444444445,
+          0.62
+        ],
+        [
+          0.6194444444444445,
+          0.62
+        ]
+      ],
+      "actualPoseABDelta": {
+        "m": 0.0,
+        "yawRad": 0.0,
+        "pitchRad": 0.0
+      },
+      "actualSubmittedMeterSeconds": [
+        10.199600000000022,
+        10.182900000000009
+      ],
+      "ordinaryScreenAA": [
+        0.45,
+        0.45
+      ],
+      "ordinaryExposureOverride": [
+        -1,
+        -1
+      ],
+      "wholeFrame": {
+        "v2": {
+          "meanLuma": 51.09206771850586,
+          "medianLuma": 35.0,
+          "p90Luma": 45.14039993286133,
+          "p95Luma": 234.6584014892578,
+          "p99Luma": 250.77420043945312,
+          "anyChannel254Fraction": 0.05918287037037037,
+          "allChannels245Fraction": 0.018238425925925925,
+          "luma245Fraction": 0.031226851851851853,
+          "blackBelow4Fraction": 0.0
+        },
+        "shoulder": {
+          "meanLuma": 49.87066650390625,
+          "medianLuma": 35.0,
+          "p90Luma": 45.14039993286133,
+          "p95Luma": 217.03318786621094,
+          "p99Luma": 231.71859741210938,
+          "anyChannel254Fraction": 0.05640972222222222,
+          "allChannels245Fraction": 0.0,
+          "luma245Fraction": 0.0,
+          "blackBelow4Fraction": 0.0
+        },
+        "aa": {
+          "meanLuma": 50.35660934448242,
+          "medianLuma": 35.0,
+          "p90Luma": 48.06820297241211,
+          "p95Luma": 217.32199096679688,
+          "p99Luma": 231.79080200195312,
+          "anyChannel254Fraction": 0.060583333333333336,
+          "allChannels245Fraction": 0.0,
+          "luma245Fraction": 0.0,
+          "blackBelow4Fraction": 0.0
+        }
+      },
+      "pureSky": {
+        "v2": {
+          "ROI": [
+            0.035,
+            0.035,
+            0.565,
+            0.84
+          ],
+          "meanLuma": 35.88640594482422,
+          "p99Luma": 53.06820297241211,
+          "compactHighpassComponents": 549,
+          "highpassP99": 8.404297828674316
+        },
+        "shoulder": {
+          "ROI": [
+            0.035,
+            0.035,
+            0.565,
+            0.84
+          ],
+          "meanLuma": 35.88736343383789,
+          "p99Luma": 53.06820297241211,
+          "compactHighpassComponents": 549,
+          "highpassP99": 8.398361206054688
+        },
+        "aa": {
+          "ROI": [
+            0.035,
+            0.035,
+            0.565,
+            0.84
+          ],
+          "meanLuma": 35.911415100097656,
+          "p99Luma": 53.280799865722656,
+          "compactHighpassComponents": 551,
+          "highpassP99": 8.945452690124512
+        },
+        "shoulderVsAADifference": {
+          "meanAbsRGB": 0.0247381292283535,
+          "maxRGB": 26.0,
+          "fractionPixelsDifferent": 0.017739260511853275,
+          "fractionPixelsGt3": 0.002027034351186411
+        },
+        "interpretation": "Only pixel identity when actual pose+active render UV match; otherwise this is a naturally sampled visual comparison."
+      }
+    },
+    {
+      "label": "02-gate",
+      "sourceV2": "/workspace/scratch/66ea60c05b76/yomichi/qa-v6/night-live-r7-visualfix-v2/01-gate.png",
+      "sameActiveViewUV": true,
+      "activeViewUV": [
+        [
+          0.6205128205128205,
+          0.6196682464454977
+        ],
+        [
+          0.6205128205128205,
+          0.6196682464454977
+        ]
+      ],
+      "actualPoseABDelta": {
+        "m": 0.0008204525921851473,
+        "yawRad": 0.0,
+        "pitchRad": 6.835937498839151e-07
+      },
+      "actualSubmittedMeterSeconds": [
+        8.749599999999997,
+        7.949699999999996
+      ],
+      "ordinaryScreenAA": [
+        0.45,
+        0.45
+      ],
+      "ordinaryExposureOverride": [
+        -1,
+        -1
+      ],
+      "wholeFrame": {
+        "v2": {
+          "meanLuma": 98.28275299072266,
+          "medianLuma": 88.2894058227539,
+          "p90Luma": 205.81297302246094,
+          "p95Luma": 224.98619079589844,
+          "p99Luma": 245.4304656982422,
+          "anyChannel254Fraction": 0.07447745777129663,
+          "allChannels245Fraction": 0.00646494106209746,
+          "luma245Fraction": 0.010168307206221899,
+          "blackBelow4Fraction": 0.1000364564345607
+        },
+        "shoulder": {
+          "meanLuma": 94.88571166992188,
+          "medianLuma": 86.3615951538086,
+          "p90Luma": 198.61758422851562,
+          "p95Luma": 210.16159057617188,
+          "p99Luma": 224.841796875,
+          "anyChannel254Fraction": 0.04535484262972415,
+          "allChannels245Fraction": 0.0,
+          "luma245Fraction": 0.003627415238789646,
+          "blackBelow4Fraction": 0.10615202333211812
+        },
+        "aa": {
+          "meanLuma": 95.31434631347656,
+          "medianLuma": 86.50199890136719,
+          "p90Luma": 199.07620239257812,
+          "p95Luma": 210.42979431152344,
+          "p99Luma": 225.6291961669922,
+          "anyChannel254Fraction": 0.04780349981771783,
+          "allChannels245Fraction": 0.0,
+          "luma245Fraction": 0.0037519747235387046,
+          "blackBelow4Fraction": 0.10306841657552558
+        }
+      },
+      "geometryEdgeROI": {
+        "v2": {
+          "ROI": [
+            0.06,
+            0.13,
+            0.94,
+            0.54
+          ],
+          "lumaHighpassAbsMean": 4.735027313232422,
+          "lumaHighpassP95": 20.453256607055664,
+          "highpassAbove12Fraction": 0.12158892324237129,
+          "tinyBrightComponents1to5px": 950,
+          "allBrightComponents": 1144
+        },
+        "shoulder": {
+          "ROI": [
+            0.06,
+            0.13,
+            0.94,
+            0.54
+          ],
+          "lumaHighpassAbsMean": 4.4139790534973145,
+          "lumaHighpassP95": 19.173736572265625,
+          "highpassAbove12Fraction": 0.11047351794596048,
+          "tinyBrightComponents1to5px": 932,
+          "allBrightComponents": 1073
+        },
+        "aa": {
+          "ROI": [
+            0.06,
+            0.13,
+            0.94,
+            0.54
+          ],
+          "lumaHighpassAbsMean": 4.139275550842285,
+          "lumaHighpassP95": 17.831886291503906,
+          "highpassAbove12Fraction": 0.10094602769189408,
+          "tinyBrightComponents1to5px": 831,
+          "allBrightComponents": 959
+        }
+      }
+    },
+    {
+      "label": "03-trading-alley",
+      "sourceV2": "/workspace/scratch/66ea60c05b76/yomichi/qa-v6/night-live-r7-visualfix-v2/05-trading-alley.png",
+      "sameActiveViewUV": true,
+      "activeViewUV": [
+        [
+          0.6205128205128205,
+          0.6196682464454977
+        ],
+        [
+          0.6205128205128205,
+          0.6196682464454977
+        ]
+      ],
+      "actualPoseABDelta": {
+        "m": 0.0027641102074863516,
+        "yawRad": 0.0,
+        "pitchRad": 6.054687499798539e-06
+      },
+      "actualSubmittedMeterSeconds": [
+        7.833100000000002,
+        7.599700000000006
+      ],
+      "ordinaryScreenAA": [
+        0.45,
+        0.45
+      ],
+      "ordinaryExposureOverride": [
+        -1,
+        -1
+      ],
+      "wholeFrame": {
+        "v2": {
+          "meanLuma": 66.15496063232422,
+          "medianLuma": 76.22920227050781,
+          "p90Luma": 158.3475799560547,
+          "p95Luma": 210.89024353027344,
+          "p99Luma": 235.6555938720703,
+          "anyChannel254Fraction": 0.04583789038765342,
+          "allChannels245Fraction": 0.0030106938874711387,
+          "luma245Fraction": 0.004143881395066229,
+          "blackBelow4Fraction": 0.3766344634828047
+        },
+        "shoulder": {
+          "meanLuma": 65.51284790039062,
+          "medianLuma": 76.72959899902344,
+          "p90Luma": 158.3404083251953,
+          "p95Luma": 203.24700927734375,
+          "p99Luma": 217.89280700683594,
+          "anyChannel254Fraction": 0.0259478672985782,
+          "allChannels245Fraction": 0.0,
+          "luma245Fraction": 0.002114473204520598,
+          "blackBelow4Fraction": 0.37702940819054565
+        },
+        "aa": {
+          "meanLuma": 65.90287017822266,
+          "medianLuma": 77.3656005859375,
+          "p90Luma": 159.3404998779297,
+          "p95Luma": 203.27684020996094,
+          "p99Luma": 218.10940551757812,
+          "anyChannel254Fraction": 0.027178271965001822,
+          "allChannels245Fraction": 0.0,
+          "luma245Fraction": 0.0022602989427633977,
+          "blackBelow4Fraction": 0.37040041317292505
+        }
+      },
+      "geometryEdgeROI": {
+        "v2": {
+          "ROI": [
+            0.1,
+            0.2,
+            0.9,
+            0.6
+          ],
+          "lumaHighpassAbsMean": 3.0947623252868652,
+          "lumaHighpassP95": 15.452661514282227,
+          "highpassAbove12Fraction": 0.07601004336909381,
+          "tinyBrightComponents1to5px": 145,
+          "allBrightComponents": 190
+        },
+        "shoulder": {
+          "ROI": [
+            0.1,
+            0.2,
+            0.9,
+            0.6
+          ],
+          "lumaHighpassAbsMean": 3.029905319213867,
+          "lumaHighpassP95": 15.104177474975586,
+          "highpassAbove12Fraction": 0.07382256714600928,
+          "tinyBrightComponents1to5px": 173,
+          "allBrightComponents": 214
+        },
+        "aa": {
+          "ROI": [
+            0.1,
+            0.2,
+            0.9,
+            0.6
+          ],
+          "lumaHighpassAbsMean": 2.9291560649871826,
+          "lumaHighpassP95": 14.522811889648438,
+          "highpassAbove12Fraction": 0.07076010043369094,
+          "tinyBrightComponents1to5px": 175,
+          "allBrightComponents": 218
+        }
+      },
+      "pavementROI": {
+        "v2": {
+          "roiXYXYFraction": [
+            0.18,
+            0.56,
+            0.82,
+            0.94
+          ],
+          "meanLuma": 113.51207733154297,
+          "medianLuma": 102.3292007446289,
+          "p90Luma": 199.82913208007812,
+          "p95Luma": 213.03041076660156,
+          "p99Luma": 224.55299377441406,
+          "anyChannel254Fraction": 0.0464125,
+          "allChannels245Fraction": 0.0,
+          "luma245Fraction": 0.0,
+          "blackBelow4Fraction": 0.0,
+          "verticalChange": {
+            "absoluteP95": 7.8556060791015625,
+            "absoluteP99": 28.648691177368164,
+            "relativeP95": 0.10845556110143661,
+            "relativeP99": 0.3653607964515686,
+            "edgeFractionRelativeGT15Percent": 0.03355485893416928,
+            "longBandMeanMaxAbs": 29.766218185424805
+          },
+          "horizontalChange": {
+            "absoluteP95": 6.1403961181640625,
+            "absoluteP99": 32.50209045410156,
+            "relativeP95": 0.08049231022596359,
+            "relativeP99": 0.4054335653781891,
+            "edgeFractionRelativeGT15Percent": 0.034086345381526106,
+            "longBandMeanMaxAbs": 14.36131763458252
+          }
+        },
+        "shoulder": {
+          "roiXYXYFraction": [
+            0.18,
+            0.56,
+            0.82,
+            0.94
+          ],
+          "meanLuma": 112.78172302246094,
+          "medianLuma": 102.57820129394531,
+          "p90Luma": 196.82180786132812,
+          "p95Luma": 204.88230895996094,
+          "p99Luma": 211.10260009765625,
+          "anyChannel254Fraction": 0.0088,
+          "allChannels245Fraction": 0.0,
+          "luma245Fraction": 0.0,
+          "blackBelow4Fraction": 0.0,
+          "verticalChange": {
+            "absoluteP95": 7.50260591506958,
+            "absoluteP99": 28.774967193603516,
+            "relativeP95": 0.1114756390452385,
+            "relativeP99": 0.36370453238487244,
+            "edgeFractionRelativeGT15Percent": 0.03340438871473354,
+            "longBandMeanMaxAbs": 29.703880310058594
+          },
+          "horizontalChange": {
+            "absoluteP95": 5.739646911621094,
+            "absoluteP99": 32.09742736816406,
+            "relativeP95": 0.08240378648042679,
+            "relativeP99": 0.39451900124549866,
+            "edgeFractionRelativeGT15Percent": 0.036031626506024095,
+            "longBandMeanMaxAbs": 13.405143737792969
+          }
+        },
+        "aa": {
+          "roiXYXYFraction": [
+            0.18,
+            0.56,
+            0.82,
+            0.94
+          ],
+          "meanLuma": 112.98062133789062,
+          "medianLuma": 103.07879638671875,
+          "p90Luma": 196.8939971923828,
+          "p95Luma": 204.96218872070312,
+          "p99Luma": 211.2429962158203,
+          "anyChannel254Fraction": 0.00915,
+          "allChannels245Fraction": 0.0,
+          "luma245Fraction": 0.0,
+          "blackBelow4Fraction": 0.0,
+          "verticalChange": {
+            "absoluteP95": 7.633800506591797,
+            "absoluteP99": 28.83839988708496,
+            "relativeP95": 0.11148234456777573,
+            "relativeP99": 0.36046361923217773,
+            "edgeFractionRelativeGT15Percent": 0.03398119122257053,
+            "longBandMeanMaxAbs": 29.807584762573242
+          },
+          "horizontalChange": {
+            "absoluteP95": 5.7336506843566895,
+            "absoluteP99": 32.034637451171875,
+            "relativeP95": 0.0808975026011467,
+            "relativeP99": 0.3957073986530304,
+            "edgeFractionRelativeGT15Percent": 0.03569277108433735,
+            "longBandMeanMaxAbs": 13.437678337097168
+          }
+        }
+      }
+    },
+    {
+      "label": "04-alley-reverse",
+      "sourceV2": "/workspace/scratch/66ea60c05b76/yomichi/qa-v6/night-live-r7-visualfix-v2/06-alley-reverse.png",
+      "sameActiveViewUV": true,
+      "activeViewUV": [
+        [
+          0.6205128205128205,
+          0.6196682464454977
+        ],
+        [
+          0.6205128205128205,
+          0.6196682464454977
+        ]
+      ],
+      "actualPoseABDelta": {
+        "m": 0.0027641102074863516,
+        "yawRad": 0.0,
+        "pitchRad": 1.942890293094024e-16
+      },
+      "actualSubmittedMeterSeconds": [
+        8.166300000000021,
+        7.699700000000021
+      ],
+      "ordinaryScreenAA": [
+        0.45,
+        0.45
+      ],
+      "ordinaryExposureOverride": [
+        -1,
+        -1
+      ],
+      "wholeFrame": {
+        "v2": {
+          "meanLuma": 108.31714630126953,
+          "medianLuma": 112.42060089111328,
+          "p90Luma": 198.41539001464844,
+          "p95Luma": 213.99899291992188,
+          "p99Luma": 249.05499267578125,
+          "anyChannel254Fraction": 0.04240490946652084,
+          "allChannels245Fraction": 0.009679183375865841,
+          "luma245Fraction": 0.011483776886620488,
+          "blackBelow4Fraction": 0.12013914205857334
+        },
+        "shoulder": {
+          "meanLuma": 107.78424072265625,
+          "medianLuma": 113.00859832763672,
+          "p90Luma": 195.39540100097656,
+          "p95Luma": 204.9741973876953,
+          "p99Luma": 229.50079345703125,
+          "anyChannel254Fraction": 0.020248511362255438,
+          "allChannels245Fraction": 0.0,
+          "luma245Fraction": 0.006656337343541135,
+          "blackBelow4Fraction": 0.116110706039616
+        },
+        "aa": {
+          "meanLuma": 108.49276733398438,
+          "medianLuma": 113.79600524902344,
+          "p90Luma": 195.92160034179688,
+          "p95Luma": 205.47799682617188,
+          "p99Luma": 230.2882080078125,
+          "anyChannel254Fraction": 0.021360432616356787,
+          "allChannels245Fraction": 0.0,
+          "luma245Fraction": 0.006656337343541135,
+          "blackBelow4Fraction": 0.1124255681127719
+        }
+      },
+      "geometryEdgeROI": {
+        "v2": {
+          "ROI": [
+            0.06,
+            0.02,
+            0.94,
+            0.43
+          ],
+          "lumaHighpassAbsMean": 5.952215671539307,
+          "lumaHighpassP95": 25.481142044067383,
+          "highpassAbove12Fraction": 0.1728306896088184,
+          "tinyBrightComponents1to5px": 1077,
+          "allBrightComponents": 1390
+        },
+        "shoulder": {
+          "ROI": [
+            0.06,
+            0.02,
+            0.94,
+            0.43
+          ],
+          "lumaHighpassAbsMean": 5.591676712036133,
+          "lumaHighpassP95": 23.88237190246582,
+          "highpassAbove12Fraction": 0.1626478693372765,
+          "tinyBrightComponents1to5px": 1115,
+          "allBrightComponents": 1367
+        },
+        "aa": {
+          "ROI": [
+            0.06,
+            0.02,
+            0.94,
+            0.43
+          ],
+          "lumaHighpassAbsMean": 5.285916805267334,
+          "lumaHighpassP95": 22.241207122802734,
+          "highpassAbove12Fraction": 0.15253226240086032,
+          "tinyBrightComponents1to5px": 1026,
+          "allBrightComponents": 1269
+        }
+      },
+      "pavementROI": {
+        "v2": {
+          "roiXYXYFraction": [
+            0.18,
+            0.56,
+            0.82,
+            0.94
+          ],
+          "meanLuma": 117.11197662353516,
+          "medianLuma": 124.50199890136719,
+          "p90Luma": 167.77479553222656,
+          "p95Luma": 188.2981719970703,
+          "p99Luma": 209.6905975341797,
+          "anyChannel254Fraction": 0.0002625,
+          "allChannels245Fraction": 0.0,
+          "luma245Fraction": 0.0,
+          "blackBelow4Fraction": 0.0084125,
+          "verticalChange": {
+            "absoluteP95": 7.068199157714844,
+            "absoluteP99": 21.128793716430664,
+            "relativeP95": 0.1204875111579895,
+            "relativeP99": 0.3857665956020355,
+            "edgeFractionRelativeGT15Percent": 0.036,
+            "longBandMeanMaxAbs": 11.387892723083496
+          },
+          "horizontalChange": {
+            "absoluteP95": 6.3530120849609375,
+            "absoluteP99": 33.420127868652344,
+            "relativeP95": 0.09875046461820602,
+            "relativeP99": 0.517360270023346,
+            "edgeFractionRelativeGT15Percent": 0.03807730923694779,
+            "longBandMeanMaxAbs": 20.780139923095703
+          }
+        },
+        "shoulder": {
+          "roiXYXYFraction": [
+            0.18,
+            0.56,
+            0.82,
+            0.94
+          ],
+          "meanLuma": 117.08902740478516,
+          "medianLuma": 124.78679656982422,
+          "p90Luma": 167.77479553222656,
+          "p95Luma": 187.80584716796875,
+          "p99Luma": 202.6223907470703,
+          "anyChannel254Fraction": 0.0001375,
+          "allChannels245Fraction": 0.0,
+          "luma245Fraction": 0.0,
+          "blackBelow4Fraction": 0.0084875,
+          "verticalChange": {
+            "absoluteP95": 7.068199157714844,
+            "absoluteP99": 20.62067985534668,
+            "relativeP95": 0.1204875111579895,
+            "relativeP99": 0.40059834718704224,
+            "edgeFractionRelativeGT15Percent": 0.036288401253918495,
+            "longBandMeanMaxAbs": 11.820345878601074
+          },
+          "horizontalChange": {
+            "absoluteP95": 5.92779541015625,
+            "absoluteP99": 30.58556365966797,
+            "relativeP95": 0.0890750139951706,
+            "relativeP99": 0.5014147758483887,
+            "edgeFractionRelativeGT15Percent": 0.03604417670682731,
+            "longBandMeanMaxAbs": 17.914752960205078
+          }
+        },
+        "aa": {
+          "roiXYXYFraction": [
+            0.18,
+            0.56,
+            0.82,
+            0.94
+          ],
+          "meanLuma": 117.5540771484375,
+          "medianLuma": 125.42980194091797,
+          "p90Luma": 168.489990234375,
+          "p95Luma": 188.41380310058594,
+          "p99Luma": 202.76280212402344,
+          "anyChannel254Fraction": 0.00015,
+          "allChannels245Fraction": 0.0,
+          "luma245Fraction": 0.0,
+          "blackBelow4Fraction": 0.008475,
+          "verticalChange": {
+            "absoluteP95": 7.068199157714844,
+            "absoluteP99": 20.62520408630371,
+            "relativeP95": 0.1204875111579895,
+            "relativeP99": 0.401324987411499,
+            "edgeFractionRelativeGT15Percent": 0.036200626959247646,
+            "longBandMeanMaxAbs": 11.1220703125
+          },
+          "horizontalChange": {
+            "absoluteP95": 6.0681915283203125,
+            "absoluteP99": 32.057186126708984,
+            "relativeP95": 0.08952522277832031,
+            "relativeP99": 0.5018879175186157,
+            "edgeFractionRelativeGT15Percent": 0.036081827309236945,
+            "longBandMeanMaxAbs": 17.64480209350586
+          }
+        }
+      }
+    }
+  ]
+}
