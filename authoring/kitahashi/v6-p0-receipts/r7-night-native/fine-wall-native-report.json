@@ -1,0 +1,897 @@
+{
+  "version": 1,
+  "status": "PASS",
+  "canonicalGeometry": "7972754ba1d30546fbded3338e6b967b16707bd129ef2b7c7c2e703d1722cc50",
+  "inputDigest": "ac4d94dcc7fd75168508338d29e6d8a08eb4e50d7bd79fade31d1f17ca881d78",
+  "sourceSceneSHA256": "1cc8bbc5ed7273000a2f0a93fb7bbe544ba18b2686f030961ce20e54041ad1df",
+  "coarseFieldSHA256": "e944ce7aece3828d11bc0402a7bbb232fd59ca5679d13d1964419a0f43db7510",
+  "coarseReportSHA256": "b1c643fc9ec54239ccf535f27c7a2daf7ed6800b93fa875588df9a34f9815e69",
+  "nativeBinarySHA256": "faebb44cee8003c6123905ea8b6391e319eee941ae43d904b9e594db75e158f8",
+  "visibilityBinarySHA256": "f80f5975ed2af3c7c61b51dce3b1f24c5d1ef77170fb2c31cd7421e5c9600ea4",
+  "nativeJobsSHA256": {
+    "primary.jobs": "1aacb505c555e1ea8ebb1e37000ee7c9fde9b051555546736b9b3d90c611b305",
+    "primary.raw": "8974cc181b5d4dda67ea8223a5da1f0ffee80b40efb506c62514f3368b984621",
+    "holdout.jobs": "cd95ecfec3bb505e81fd6b078f29a176568fd8f8bf436de6025ed84bed80aa89",
+    "holdout.raw": "ecf963448714398100982249d2e61d9af5141ecb3cfdcb081c4b9a289c3ead7b",
+    "visibility.jobs": "84713f06223e212db88cb6d00e3bc125e281915852da674057684d8f48952e0d",
+    "visibility.raw": "b7d5837880cdd89caf23c91a7f7a491c38019fb1c4cae96b68215afcd47d549f",
+    "layout.json": "b29a9bd2fbb28b08d0c067a31b483bf75b9abd7c2d5ab10322075dd42feb1c9c"
+  },
+  "primaryPaths": 4134336,
+  "holdoutPaths": 336896,
+  "primarySPP": 96,
+  "holdoutSPP": 256,
+  "acceptedGroups": [
+    10,
+    11,
+    12,
+    13,
+    15,
+    17,
+    18,
+    19
+  ],
+  "acceptedTriangleCount": 16,
+  "exactCoarseFallbackCount": 1000,
+  "atlasWidth": 2048,
+  "atlasHeight": 209,
+  "fieldSHA256": "e84be1e26287e79c7c82913bfc2315f34f918d958fca82d1aed8157bcda38110",
+  "coverage": [
+    {
+      "group": 0,
+      "oldTriIds": [
+        13690,
+        13691
+      ],
+      "size": 67,
+      "metricPitchMeters": 0.09884168206801884,
+      "visibilityHits": 6,
+      "sharedActualTexelGroups": 67,
+      "seamRelativeMax": 3.4868806457747938e-15,
+      "seamSamples": 19,
+      "heldoutCount": 94,
+      "oldMedian": 0.4185182626993137,
+      "oldP90": 1.7934648684477514,
+      "newMedian": 0.36373242947133433,
+      "newP90": 1.063403709857626,
+      "accepted": false,
+      "perTriangle": [
+        {
+          "row": 211,
+          "old": 13690,
+          "holdOffset": 0,
+          "holdCount": 47,
+          "oldMedian": 0.4061059808469959,
+          "newMedian": 0.3639568972192537
+        },
+        {
+          "row": 212,
+          "old": 13691,
+          "holdOffset": 47,
+          "holdCount": 47,
+          "oldMedian": 0.4675416599022082,
+          "newMedian": 0.3431129806129276
+        }
+      ]
+    },
+    {
+      "group": 1,
+      "oldTriIds": [
+        13700,
+        13701
+      ],
+      "size": 88,
+      "metricPitchMeters": 0.09927952248090338,
+      "visibilityHits": 4,
+      "sharedActualTexelGroups": 88,
+      "seamRelativeMax": 6.152760564860306e-15,
+      "seamSamples": 19,
+      "heldoutCount": 94,
+      "oldMedian": 0.23707170418311982,
+      "oldP90": 0.6404271493741099,
+      "newMedian": 0.28976485545876507,
+      "newP90": 0.6990300408376814,
+      "accepted": false,
+      "perTriangle": [
+        {
+          "row": 215,
+          "old": 13700,
+          "holdOffset": 94,
+          "holdCount": 47,
+          "oldMedian": 0.23715624367929142,
+          "newMedian": 0.2937737360716502
+        },
+        {
+          "row": 216,
+          "old": 13701,
+          "holdOffset": 141,
+          "holdCount": 47,
+          "oldMedian": 0.23698716468694822,
+          "newMedian": 0.2163381500497442
+        }
+      ]
+    },
+    {
+      "group": 2,
+      "oldTriIds": [
+        13754,
+        13755
+      ],
+      "size": 53,
+      "metricPitchMeters": 0.09808084141047169,
+      "visibilityHits": 8,
+      "sharedActualTexelGroups": 53,
+      "seamRelativeMax": 0.0,
+      "seamSamples": 19,
+      "heldoutCount": 94,
+      "oldMedian": 0.36139105071543265,
+      "oldP90": 0.710938122274176,
+      "newMedian": 0.2563482670759356,
+      "newP90": 0.9342137307020683,
+      "accepted": false,
+      "perTriangle": [
+        {
+          "row": 221,
+          "old": 13754,
+          "holdOffset": 188,
+          "holdCount": 47,
+          "oldMedian": 0.4472601445970176,
+          "newMedian": 0.4802675579364535
+        },
+        {
+          "row": 222,
+          "old": 13755,
+          "holdOffset": 235,
+          "holdCount": 47,
+          "oldMedian": 0.3152572395227016,
+          "newMedian": 0.14334455574996122
+        }
+      ]
+    },
+    {
+      "group": 4,
+      "oldTriIds": [
+        16196,
+        16197
+      ],
+      "size": 30,
+      "metricPitchMeters": 0.09744537229047327,
+      "visibilityHits": 16,
+      "sharedActualTexelGroups": 30,
+      "seamRelativeMax": 1.3482132946013537e-15,
+      "seamSamples": 19,
+      "heldoutCount": 94,
+      "oldMedian": 0.37373976730007885,
+      "oldP90": 2.5094847603176977,
+      "newMedian": 0.27228370327689644,
+      "newP90": 0.7497185368566112,
+      "accepted": false,
+      "perTriangle": [
+        {
+          "row": 247,
+          "old": 16196,
+          "holdOffset": 282,
+          "holdCount": 47,
+          "oldMedian": 0.24270288308208252,
+          "newMedian": 0.23493435645748376
+        },
+        {
+          "row": 248,
+          "old": 16197,
+          "holdOffset": 329,
+          "holdCount": 47,
+          "oldMedian": 0.45635531567171406,
+          "newMedian": 0.35474336589524497
+        }
+      ]
+    },
+    {
+      "group": 5,
+      "oldTriIds": [
+        17248,
+        17249
+      ],
+      "size": 36,
+      "metricPitchMeters": 0.09889275376547685,
+      "visibilityHits": 11,
+      "sharedActualTexelGroups": 36,
+      "seamRelativeMax": 3.439843803982331e-16,
+      "seamSamples": 19,
+      "heldoutCount": 94,
+      "oldMedian": 0.3050774949615268,
+      "oldP90": 3.7568116387962354,
+      "newMedian": 0.2538992491568714,
+      "newP90": 0.7248091390869099,
+      "accepted": false,
+      "perTriangle": [
+        {
+          "row": 253,
+          "old": 17248,
+          "holdOffset": 376,
+          "holdCount": 47,
+          "oldMedian": 0.2949445290562082,
+          "newMedian": 0.22783091949453435
+        },
+        {
+          "row": 254,
+          "old": 17249,
+          "holdOffset": 423,
+          "holdCount": 47,
+          "oldMedian": 0.3121367713102164,
+          "newMedian": 0.28632523881886984
+        }
+      ]
+    },
+    {
+      "group": 6,
+      "oldTriIds": [
+        38982,
+        38983
+      ],
+      "size": 23,
+      "metricPitchMeters": 0.09828400201109547,
+      "visibilityHits": 8,
+      "sharedActualTexelGroups": 23,
+      "seamRelativeMax": 3.1244569493687887e-16,
+      "seamSamples": 19,
+      "heldoutCount": 94,
+      "oldMedian": 0.49403530991496525,
+      "oldP90": 0.9906996947608886,
+      "newMedian": 0.267569114514287,
+      "newP90": 0.8785381806451285,
+      "accepted": false,
+      "perTriangle": [
+        {
+          "row": 403,
+          "old": 38982,
+          "holdOffset": 470,
+          "holdCount": 47,
+          "oldMedian": 0.5011066933269078,
+          "newMedian": 0.2654550980735884
+        },
+        {
+          "row": 404,
+          "old": 38983,
+          "holdOffset": 517,
+          "holdCount": 47,
+          "oldMedian": 0.4835678282498352,
+          "newMedian": 0.26968313095498564
+        }
+      ]
+    },
+    {
+      "group": 10,
+      "oldTriIds": [
+        195125,
+        195126
+      ],
+      "size": 65,
+      "metricPitchMeters": 0.09848370509867488,
+      "visibilityHits": 13,
+      "sharedActualTexelGroups": 65,
+      "seamRelativeMax": 2.541098841762901e-20,
+      "seamSamples": 19,
+      "heldoutCount": 94,
+      "oldMedian": 8.056880499038374e-06,
+      "oldP90": 1.9224836744857715e-05,
+      "newMedian": 3.1390389350219926e-06,
+      "newP90": 8.092077247833806e-06,
+      "accepted": true,
+      "perTriangle": [
+        {
+          "row": 881,
+          "old": 195125,
+          "holdOffset": 564,
+          "holdCount": 47,
+          "oldMedian": 9.152968623095238e-06,
+          "newMedian": 3.637288883153292e-06
+        },
+        {
+          "row": 882,
+          "old": 195126,
+          "holdOffset": 611,
+          "holdCount": 47,
+          "oldMedian": 7.060376529807398e-06,
+          "newMedian": 2.4743300906716127e-06
+        }
+      ]
+    },
+    {
+      "group": 11,
+      "oldTriIds": [
+        195139,
+        195140
+      ],
+      "size": 57,
+      "metricPitchMeters": 0.0982993784763059,
+      "visibilityHits": 14,
+      "sharedActualTexelGroups": 57,
+      "seamRelativeMax": 0.0,
+      "seamSamples": 19,
+      "heldoutCount": 94,
+      "oldMedian": 3.522106081303682e-06,
+      "oldP90": 1.3391015960469465e-05,
+      "newMedian": 3.384759659455102e-06,
+      "newP90": 8.962602340222521e-06,
+      "accepted": true,
+      "perTriangle": [
+        {
+          "row": 885,
+          "old": 195139,
+          "holdOffset": 658,
+          "holdCount": 47,
+          "oldMedian": 3.009033856357549e-06,
+          "newMedian": 2.935353368943204e-06
+        },
+        {
+          "row": 886,
+          "old": 195140,
+          "holdOffset": 705,
+          "holdCount": 47,
+          "oldMedian": 3.7577051541575196e-06,
+          "newMedian": 4.344762392065604e-06
+        }
+      ]
+    },
+    {
+      "group": 12,
+      "oldTriIds": [
+        195155,
+        195156
+      ],
+      "size": 32,
+      "metricPitchMeters": 0.09985498408601133,
+      "visibilityHits": 8,
+      "sharedActualTexelGroups": 32,
+      "seamRelativeMax": 1.6940658945086007e-20,
+      "seamSamples": 19,
+      "heldoutCount": 94,
+      "oldMedian": 3.42761836903617e-06,
+      "oldP90": 1.1039973904653445e-05,
+      "newMedian": 1.7643884174336688e-06,
+      "newP90": 6.155962171190755e-06,
+      "accepted": true,
+      "perTriangle": [
+        {
+          "row": 891,
+          "old": 195155,
+          "holdOffset": 752,
+          "holdCount": 47,
+          "oldMedian": 3.876419091561943e-06,
+          "newMedian": 2.2742040160939897e-06
+        },
+        {
+          "row": 892,
+          "old": 195156,
+          "holdOffset": 799,
+          "holdCount": 47,
+          "oldMedian": 2.8159280685562713e-06,
+          "newMedian": 1.590585514122722e-06
+        }
+      ]
+    },
+    {
+      "group": 13,
+      "oldTriIds": [
+        195167,
+        195168
+      ],
+      "size": 37,
+      "metricPitchMeters": 0.098955465463126,
+      "visibilityHits": 16,
+      "sharedActualTexelGroups": 37,
+      "seamRelativeMax": 2.329340604949326e-20,
+      "seamSamples": 19,
+      "heldoutCount": 94,
+      "oldMedian": 3.5300388699788117e-06,
+      "oldP90": 1.1075051010624347e-05,
+      "newMedian": 2.948976477895118e-06,
+      "newP90": 1.0281506014212762e-05,
+      "accepted": true,
+      "perTriangle": [
+        {
+          "row": 895,
+          "old": 195167,
+          "holdOffset": 846,
+          "holdCount": 47,
+          "oldMedian": 3.456360476985229e-06,
+          "newMedian": 3.262363154764441e-06
+        },
+        {
+          "row": 896,
+          "old": 195168,
+          "holdOffset": 893,
+          "holdCount": 47,
+          "oldMedian": 3.6263359107766275e-06,
+          "newMedian": 2.871126248414403e-06
+        }
+      ]
+    },
+    {
+      "group": 15,
+      "oldTriIds": [
+        295898,
+        295899
+      ],
+      "size": 79,
+      "metricPitchMeters": 0.09947836649639014,
+      "visibilityHits": 2,
+      "sharedActualTexelGroups": 79,
+      "seamRelativeMax": 0.0,
+      "seamSamples": 19,
+      "heldoutCount": 94,
+      "oldMedian": 3.3834725913806094e-07,
+      "oldP90": 5.341586266484915e-06,
+      "newMedian": 3.438013082808777e-07,
+      "newP90": 2.59897028540479e-06,
+      "accepted": true,
+      "perTriangle": [
+        {
+          "row": 957,
+          "old": 295898,
+          "holdOffset": 940,
+          "holdCount": 47,
+          "oldMedian": 3.3834725913806094e-07,
+          "newMedian": 4.4047319972218176e-07
+        },
+        {
+          "row": 958,
+          "old": 295899,
+          "holdOffset": 987,
+          "holdCount": 47,
+          "oldMedian": 3.3834725913806094e-07,
+          "newMedian": 3.346729705508734e-07
+        }
+      ]
+    },
+    {
+      "group": 17,
+      "oldTriIds": [
+        295912,
+        295913
+      ],
+      "size": 62,
+      "metricPitchMeters": 0.09879603806886694,
+      "visibilityHits": 5,
+      "sharedActualTexelGroups": 62,
+      "seamRelativeMax": 4.235164736271502e-21,
+      "seamSamples": 19,
+      "heldoutCount": 94,
+      "oldMedian": 7.921177899952169e-07,
+      "oldP90": 1.2660131988786817e-05,
+      "newMedian": 4.7197628241413265e-07,
+      "newP90": 9.283629207129708e-06,
+      "accepted": true,
+      "perTriangle": [
+        {
+          "row": 963,
+          "old": 295912,
+          "holdOffset": 1034,
+          "holdCount": 47,
+          "oldMedian": 1.8989016285929255e-06,
+          "newMedian": 1.174488271873008e-06
+        },
+        {
+          "row": 964,
+          "old": 295913,
+          "holdOffset": 1081,
+          "holdCount": 47,
+          "oldMedian": 5.491315908443539e-07,
+          "newMedian": 2.4512516253594183e-07
+        }
+      ]
+    },
+    {
+      "group": 18,
+      "oldTriIds": [
+        295920,
+        295921
+      ],
+      "size": 62,
+      "metricPitchMeters": 0.09879603806886694,
+      "visibilityHits": 5,
+      "sharedActualTexelGroups": 62,
+      "seamRelativeMax": 0.0,
+      "seamSamples": 19,
+      "heldoutCount": 94,
+      "oldMedian": 1.5338120501461775e-06,
+      "oldP90": 2.3076347072401405e-05,
+      "newMedian": 1.597429973145381e-06,
+      "newP90": 6.716122912924876e-06,
+      "accepted": true,
+      "perTriangle": [
+        {
+          "row": 965,
+          "old": 295920,
+          "holdOffset": 1128,
+          "holdCount": 47,
+          "oldMedian": 9.647497937465788e-07,
+          "newMedian": 1.597429973145381e-06
+        },
+        {
+          "row": 966,
+          "old": 295921,
+          "holdOffset": 1175,
+          "holdCount": 47,
+          "oldMedian": 3.1126902171515006e-06,
+          "newMedian": 1.597429973145381e-06
+        }
+      ]
+    },
+    {
+      "group": 19,
+      "oldTriIds": [
+        297430,
+        297431
+      ],
+      "size": 28,
+      "metricPitchMeters": 0.09650835696995536,
+      "visibilityHits": 4,
+      "sharedActualTexelGroups": 28,
+      "seamRelativeMax": 1.6940658945086007e-20,
+      "seamSamples": 19,
+      "heldoutCount": 94,
+      "oldMedian": 7.915675070673381e-06,
+      "oldP90": 2.2169814114931794e-05,
+      "newMedian": 5.394422937553242e-06,
+      "newP90": 1.5067080791906753e-05,
+      "accepted": true,
+      "perTriangle": [
+        {
+          "row": 995,
+          "old": 297430,
+          "holdOffset": 1222,
+          "holdCount": 47,
+          "oldMedian": 6.8582629227365096e-06,
+          "newMedian": 6.309044318948432e-06
+        },
+        {
+          "row": 996,
+          "old": 297431,
+          "holdOffset": 1269,
+          "holdCount": 47,
+          "oldMedian": 1.0468342169225014e-05,
+          "newMedian": 4.589001930298763e-06
+        }
+      ]
+    }
+  ],
+  "work": [
+    {
+      "group": 0,
+      "row": 211,
+      "old": 13690,
+      "mixed": 4408,
+      "S": 67,
+      "primaryOffset": 0,
+      "primaryCount": 2278,
+      "holdOffset": 0,
+      "holdCount": 47,
+      "vis": 6
+    },
+    {
+      "group": 0,
+      "row": 212,
+      "old": 13691,
+      "mixed": 4409,
+      "S": 67,
+      "primaryOffset": 2278,
+      "primaryCount": 2278,
+      "holdOffset": 47,
+      "holdCount": 47,
+      "vis": 6
+    },
+    {
+      "group": 1,
+      "row": 215,
+      "old": 13700,
+      "mixed": 4418,
+      "S": 88,
+      "primaryOffset": 4556,
+      "primaryCount": 3916,
+      "holdOffset": 94,
+      "holdCount": 47,
+      "vis": 4
+    },
+    {
+      "group": 1,
+      "row": 216,
+      "old": 13701,
+      "mixed": 4419,
+      "S": 88,
+      "primaryOffset": 8472,
+      "primaryCount": 3916,
+      "holdOffset": 141,
+      "holdCount": 47,
+      "vis": 4
+    },
+    {
+      "group": 2,
+      "row": 221,
+      "old": 13754,
+      "mixed": 4470,
+      "S": 53,
+      "primaryOffset": 12388,
+      "primaryCount": 1431,
+      "holdOffset": 188,
+      "holdCount": 47,
+      "vis": 8
+    },
+    {
+      "group": 2,
+      "row": 222,
+      "old": 13755,
+      "mixed": 4471,
+      "S": 53,
+      "primaryOffset": 13819,
+      "primaryCount": 1431,
+      "holdOffset": 235,
+      "holdCount": 47,
+      "vis": 8
+    },
+    {
+      "group": 4,
+      "row": 247,
+      "old": 16196,
+      "mixed": 5164,
+      "S": 30,
+      "primaryOffset": 15250,
+      "primaryCount": 465,
+      "holdOffset": 282,
+      "holdCount": 47,
+      "vis": 16
+    },
+    {
+      "group": 4,
+      "row": 248,
+      "old": 16197,
+      "mixed": 5165,
+      "S": 30,
+      "primaryOffset": 15715,
+      "primaryCount": 465,
+      "holdOffset": 329,
+      "holdCount": 47,
+      "vis": 16
+    },
+    {
+      "group": 5,
+      "row": 253,
+      "old": 17248,
+      "mixed": 5254,
+      "S": 36,
+      "primaryOffset": 16180,
+      "primaryCount": 666,
+      "holdOffset": 376,
+      "holdCount": 47,
+      "vis": 11
+    },
+    {
+      "group": 5,
+      "row": 254,
+      "old": 17249,
+      "mixed": 5255,
+      "S": 36,
+      "primaryOffset": 16846,
+      "primaryCount": 666,
+      "holdOffset": 423,
+      "holdCount": 47,
+      "vis": 11
+    },
+    {
+      "group": 6,
+      "row": 403,
+      "old": 38982,
+      "mixed": 20146,
+      "S": 23,
+      "primaryOffset": 17512,
+      "primaryCount": 276,
+      "holdOffset": 470,
+      "holdCount": 47,
+      "vis": 8
+    },
+    {
+      "group": 6,
+      "row": 404,
+      "old": 38983,
+      "mixed": 20147,
+      "S": 23,
+      "primaryOffset": 17788,
+      "primaryCount": 276,
+      "holdOffset": 517,
+      "holdCount": 47,
+      "vis": 8
+    },
+    {
+      "group": 10,
+      "row": 881,
+      "old": 195125,
+      "mixed": 50147,
+      "S": 65,
+      "primaryOffset": 18064,
+      "primaryCount": 2145,
+      "holdOffset": 564,
+      "holdCount": 47,
+      "vis": 13
+    },
+    {
+      "group": 10,
+      "row": 882,
+      "old": 195126,
+      "mixed": 50148,
+      "S": 65,
+      "primaryOffset": 20209,
+      "primaryCount": 2145,
+      "holdOffset": 611,
+      "holdCount": 47,
+      "vis": 13
+    },
+    {
+      "group": 11,
+      "row": 885,
+      "old": 195139,
+      "mixed": 50161,
+      "S": 57,
+      "primaryOffset": 22354,
+      "primaryCount": 1653,
+      "holdOffset": 658,
+      "holdCount": 47,
+      "vis": 14
+    },
+    {
+      "group": 11,
+      "row": 886,
+      "old": 195140,
+      "mixed": 50162,
+      "S": 57,
+      "primaryOffset": 24007,
+      "primaryCount": 1653,
+      "holdOffset": 705,
+      "holdCount": 47,
+      "vis": 14
+    },
+    {
+      "group": 12,
+      "row": 891,
+      "old": 195155,
+      "mixed": 50177,
+      "S": 32,
+      "primaryOffset": 25660,
+      "primaryCount": 528,
+      "holdOffset": 752,
+      "holdCount": 47,
+      "vis": 8
+    },
+    {
+      "group": 12,
+      "row": 892,
+      "old": 195156,
+      "mixed": 50178,
+      "S": 32,
+      "primaryOffset": 26188,
+      "primaryCount": 528,
+      "holdOffset": 799,
+      "holdCount": 47,
+      "vis": 8
+    },
+    {
+      "group": 13,
+      "row": 895,
+      "old": 195167,
+      "mixed": 50189,
+      "S": 37,
+      "primaryOffset": 26716,
+      "primaryCount": 703,
+      "holdOffset": 846,
+      "holdCount": 47,
+      "vis": 16
+    },
+    {
+      "group": 13,
+      "row": 896,
+      "old": 195168,
+      "mixed": 50190,
+      "S": 37,
+      "primaryOffset": 27419,
+      "primaryCount": 703,
+      "holdOffset": 893,
+      "holdCount": 47,
+      "vis": 16
+    },
+    {
+      "group": 15,
+      "row": 957,
+      "old": 295898,
+      "mixed": 60248,
+      "S": 79,
+      "primaryOffset": 28122,
+      "primaryCount": 3160,
+      "holdOffset": 940,
+      "holdCount": 47,
+      "vis": 2
+    },
+    {
+      "group": 15,
+      "row": 958,
+      "old": 295899,
+      "mixed": 60249,
+      "S": 79,
+      "primaryOffset": 31282,
+      "primaryCount": 3160,
+      "holdOffset": 987,
+      "holdCount": 47,
+      "vis": 2
+    },
+    {
+      "group": 17,
+      "row": 963,
+      "old": 295912,
+      "mixed": 60262,
+      "S": 62,
+      "primaryOffset": 34442,
+      "primaryCount": 1953,
+      "holdOffset": 1034,
+      "holdCount": 47,
+      "vis": 5
+    },
+    {
+      "group": 17,
+      "row": 964,
+      "old": 295913,
+      "mixed": 60263,
+      "S": 62,
+      "primaryOffset": 36395,
+      "primaryCount": 1953,
+      "holdOffset": 1081,
+      "holdCount": 47,
+      "vis": 5
+    },
+    {
+      "group": 18,
+      "row": 965,
+      "old": 295920,
+      "mixed": 60270,
+      "S": 62,
+      "primaryOffset": 38348,
+      "primaryCount": 1953,
+      "holdOffset": 1128,
+      "holdCount": 47,
+      "vis": 5
+    },
+    {
+      "group": 18,
+      "row": 966,
+      "old": 295921,
+      "mixed": 60271,
+      "S": 62,
+      "primaryOffset": 40301,
+      "primaryCount": 1953,
+      "holdOffset": 1175,
+      "holdCount": 47,
+      "vis": 5
+    },
+    {
+      "group": 19,
+      "row": 995,
+      "old": 297430,
+      "mixed": 60382,
+      "S": 28,
+      "primaryOffset": 42254,
+      "primaryCount": 406,
+      "holdOffset": 1222,
+      "holdCount": 47,
+      "vis": 4
+    },
+    {
+      "group": 19,
+      "row": 996,
+      "old": 297431,
+      "mixed": 60383,
+      "S": 28,
+      "primaryOffset": 42660,
+      "primaryCount": 406,
+      "holdOffset": 1269,
+      "holdCount": 47,
+      "vis": 4
+    }
+  ]
+}

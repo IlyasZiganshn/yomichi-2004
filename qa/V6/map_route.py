@@ -4,7 +4,7 @@ historic gate/east trade area, crossing. Upper-only non-level rooms explicitly e
 import json,argparse,math,sys,hashlib
 from pathlib import Path
 from walk_nav import Navigator
-P=argparse.ArgumentParser();P.add_argument('world',type=Path);P.add_argument('garden',type=Path);P.add_argument('out',type=Path);a=P.parse_args();w=json.load(open(a.world));g=json.load(open(a.garden));start=(-.28,14.15);N=Navigator(w,margin=.24,step=.12)
+P=argparse.ArgumentParser();P.add_argument('world',type=Path);P.add_argument('garden',type=Path);P.add_argument('out',type=Path);a=P.parse_args();w=json.load(open(a.world));g=json.load(open(a.garden));start=(-.28,14.15);N=Navigator(w,margin=.24,step=.12,crossing_path=a.world.parent/'crossing.js')
 # Main northern loop, true rooms, old main street, then trade alley and courtyard.
 # A goal must be reachable by ordinary collision at level ground; if the exact
 # authored viewpoint falls inside a displayed prop, choose nearest actual eye and report.
@@ -22,7 +22,7 @@ rows=[
 garden=g['route']
 rows.extend((f'Flower garden authored route {i+1:02d}',p,None) for i,p in enumerate(garden))
 rows.extend([('East market front',[18,23.95],math.pi/2),('Green public phone booth',[25.45,22.18],0),('Trading alley centre',[31.48,23.95],math.pi/2),('Second street shop',[39.4,24.1],math.pi/2),('Trading alley snack machines',[43.1,23.95],math.pi/2),('Merchant alley door',[56.19,18.81],0),('Merchant actual tatami interior',[57.16,18.55],0),('Merchant exit',[56.19,18.81],math.pi),('East trail endpoint',[61.40,23.95],-math.pi/2),('Trade alley reverse',[54,23.95],-math.pi/2),('Return central lane',[12,23.95],-math.pi/2)])
-report={'world':'actual source '+str(a.world),'worldSha256':hashlib.sha256(a.world.read_bytes()).hexdigest(),'ordinaryStart':start,'route':[],'blockedGoals':[],'actionReachability':[],'nonpublicDiagnosticRooms':[],'upperDiagnosticOnly':[s for s in w['captureSites']if s['position'][1]>2.0]}
+report={'world':'actual source '+str(a.world),'worldSha256':hashlib.sha256(a.world.read_bytes()).hexdigest(),'ordinaryStart':start,'permanentCrossingCollisionReceipt':N.crossingReceipt,'route':[],'blockedGoals':[],'actionReachability':[],'nonpublicDiagnosticRooms':[],'upperDiagnosticOnly':[s for s in w['captureSites']if s['position'][1]>2.0]}
 PRIVATE={'Tada kitchen':'actual private family room behind entrance; public verandah remains walkable','Komatsu stock room':'staff-only receiving room behind public sales counter','Weaver loom room':'private historic family loom room behind real entry','Weaver recess':'private domestic timber recess, viewed from engawa/window'}
 cur=start;total=0
 for label,p,y in rows:

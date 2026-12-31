@@ -1,13 +1,32 @@
 """Ordinary navigation planner from exact world.json. No game state writes.
 Actual closest player-radius (.21m) collision tests in main.js, crossing idle.
 Grid A*, path segment check .05m. Waypoints are targets for trusted controls only."""
-import math,heapq,itertools
+import math,heapq,itertools,re,json,hashlib
+from pathlib import Path
 import numpy as np
 from scipy.ndimage import label
 from scipy.spatial import cKDTree
+def crossing_static_collision(path):
+ """Exact permanent idle crossing blockers from actual runtime crossing.js.
+ `blocksMove` swept flank fence tolerance .04+r and cabinet .235/.23+r;
+ these rectangles are equivalent for an ingress path, conservative for a
+ player already within the boundary (ordinary runtime permits moving away).
+ Dynamic train closure remains actual browser clock, never pre-advanced.
+ """
+ p=Path(path);s=p.read_text();assert 'Math.abs(b.z-cz)<.23+r' in s and 'Math.abs(b.x-cx)<.235+r' in s and 'Math.abs(a.z+t*dz-z)<.04+r' in s,('crossing collision source changed',str(p))
+ def arr(key):
+  m=re.search(r'\b'+key+r':(\[\[.*?\]\])\s*,',s,re.S);assert m,key;return json.loads(m.group(1))
+ rows=[];fences=arr('fences');pivots=arr('gatePivots')
+ for z,l,r in fences:rows.append([(l+r)/2,z,r-l,.08,1.,0.,'crossing.js actual permanent flank fence'])
+ for x,y,z in pivots:
+  for sign in (-1,1):rows.append([abs(x)*sign,z,.47,.46,1.,0.,'crossing.js actual permanent cabinet envelope'])
+ return rows,{'crossingSourceSHA256':hashlib.sha256(p.read_bytes()).hexdigest(),'fenceRectangles':fences,'gatePivots':pivots,'staticCollisionRows':rows,'dynamicRailStateLiveOnly':True}
 class Navigator:
- def __init__(self,w,margin=.26,step=.15):
-  self.w=w;self.margin=float(margin);self.step=float(step);b=w['district']['bounds'];self.x=np.arange(math.floor(b[0]-1),math.ceil(b[2]+1)+step,step);self.z=np.arange(math.floor(b[1]-1),math.ceil(b[3]+1)+step,step);X,Z=np.meshgrid(self.x,self.z,indexing='ij');ok=self.free(X,Z);self.labels,n=label(ok);self.ok=ok;self.coords=np.column_stack(np.nonzero(ok));pos=np.c_[self.x[self.coords[:,0]],self.z[self.coords[:,1]]];self.tree=cKDTree(pos);self.pos=pos
+ def __init__(self,w,margin=.26,step=.15,crossing_path=None):
+  self.crossingReceipt=None;self.w=w
+  if crossing_path:
+   blockers,self.crossingReceipt=crossing_static_collision(crossing_path);self.w={**w,'solids':w['solids']+blockers}
+  self.margin=float(margin);self.step=float(step);b=w['district']['bounds'];self.x=np.arange(math.floor(b[0]-1),math.ceil(b[2]+1)+step,step);self.z=np.arange(math.floor(b[1]-1),math.ceil(b[3]+1)+step,step);X,Z=np.meshgrid(self.x,self.z,indexing='ij');ok=self.free(X,Z);self.labels,n=label(ok);self.ok=ok;self.coords=np.column_stack(np.nonzero(ok));pos=np.c_[self.x[self.coords[:,0]],self.z[self.coords[:,1]]];self.tree=cKDTree(pos);self.pos=pos
  def free(self,X,Z,margin=None):
   m=self.margin if margin is None else margin;X,Z=np.asarray(X),np.asarray(Z);ok=(X>=-16)&(X<=16)&(Z>=-44)&(Z<=25.75)
   for (A,B),(C,D) in zip(self.w['walkLoop'],self.w['walkLoop'][1:]):

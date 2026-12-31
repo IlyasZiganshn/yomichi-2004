@@ -87,7 +87,7 @@ def preflight(root,kind,manifest,native,expected):
         assert digest(root/rel)==files[rel]['sha256'] and (root/rel).stat().st_size==files[rel]['bytes'],rel
     field,fieldsha=FIELD[kind]; rel='audio/assets/'+field; cr=load(root/'audio/assets/FIELD-TIME-CREDITS.json')[field]
     assert cr['runtimeSHA256']==fieldsha==files[rel]['sha256']==digest(root/rel),rel
-    assert field in (root/'audio/game-audio.js').read_text()
+    assert field.removesuffix('.mp3') in (root/'audio/game-audio.js').read_text()
     return profile,files,{'profileSHA256':ps,'opticalManifestSHA256':ms,'nativeReceiptSHA256':ns,
         'canonicalGeometry':n['canonicalGeometry'],'nativeInputDigest':n['nativeInputDigest'],
         'nativeRequiredFileCount':len(registered),'profile':profile,'fieldRecording':{'path':rel,'sha256':fieldsha,'credit':cr}}

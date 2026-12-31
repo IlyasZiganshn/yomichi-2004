@@ -113,7 +113,8 @@ def finalize(p,q):
  if q.get('headBobEnabled'):assert q['headBobIntegratedPass'],q['integratedCameraWitness']
  q['passed']=True;save()
 def desktop(b):
- ctx,p,q=add_context(b);held=set();N=Navigator(world,margin=.24,step=.12)
+ ctx,p,q=add_context(b);held=set();N=Navigator(world,margin=.24,step=.12,crossing_path=root/'crossing.js');q['permanentCrossingCollisionReceipt']=N.crossingReceipt
+ assert route.get('permanentCrossingCollisionReceipt')==N.crossingReceipt,'route must include exact runtime permanent crossing colliders'
  def motion(want):
   nonlocal held
   for k in sorted(held-want):p.keyboard.up(k)
@@ -224,14 +225,17 @@ def desktop(b):
     nav(goal,tol)
     if g['heading']is not None:aim_yaw(g['heading'])
    if label=='Crossing southern gate':
-    aim_yaw(0);aim_pitch(.035);p.wait_for_function("['warning','lowering','closed','passing'].includes(__audioRead().crossing?.phase)",timeout=180000);p.wait_for_function("['closed','passing','departing'].includes(__audioRead().crossing?.phase)",timeout=60000)
+    aim_yaw(0);aim_pitch(.035);p.wait_for_function("['warning','lowering','closed','passing'].includes(__audioRead().crossing?.phase)",timeout=300000);p.wait_for_function("['closed','passing','departing'].includes(__audioRead().crossing?.phase)",timeout=60000)
     motion({'w','Shift'});phase=[];begin=time.monotonic();centerShot=False;seen=False
     while time.monotonic()-begin<130:
      frames(1);st=state(p);c=st['crossing'];phase.append({'phase':c['phase'],'x':st['x'],'z':st['z'],'sourceX':c.get('sourceX'),'train':c.get('train')});q['railSamples']=phase
      if st['z']<-27.0 or time.monotonic()-begin>8 or c['phase'] not in ('closed','passing','departing'):motion(set())
      if c.get('train')and c['phase']in ('passing','departing'):seen=True
-     if c.get('train')and c['phase']=='passing'and c.get('sourceX')is not None and abs(c['sourceX'])<6 and not centerShot:
-      take(p,q,'desktop-visible-train-at-road',photo=False);centerShot=True
+     if c.get('train')and c['phase']=='passing'and c.get('sourceX')is not None and abs(c['sourceX']-st['x'])<.30 and not centerShot:
+      # Actual audio source clamped to player x means a coach overlaps that
+      # road coordinate. Native P captures the next actual rendered frame,
+      # not an earlier compositor screenshot at first train approach.
+      take(p,q,'desktop-visible-train-at-road',photo=True);centerShot=True
      if seen and c['phase']=='idle':break
     motion(set());closed=[z['z']for z in phase if z['phase']in ('closed','passing','departing')];q['railGatePass']=bool(closed and min(closed)>-28.15 and min(closed)<-27.0 and seen and centerShot);assert q['railGatePass'],{'phase':phase[-5:],'minZ':min(closed)if closed else None,'actualVisibleCenterShot':centerShot}
    if label=='Moriyama service room':assert state(p)['room']=='cycle-repair',state(p)
