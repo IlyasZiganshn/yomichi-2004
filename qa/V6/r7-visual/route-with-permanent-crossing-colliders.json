@@ -1498,15 +1498,15 @@
       "heading": 1.5707963267948966,
       "waypoints": [
         [
-          25.760000000000396,
-          22.84000000000367
+          25.6400000000004,
+          22.720000000003665
         ],
         [
           31.48,
           23.95
         ]
       ],
-      "plannedWalkMeters": 6.555883377799255
+      "plannedWalkMeters": 6.540574529493227
     },
     {
       "label": "Second street shop",
@@ -1634,15 +1634,15 @@
       "heading": -1.5707963267948966,
       "waypoints": [
         [
-          61.04000000000069,
-          23.800000000003706
+          60.80000000000069,
+          23.6800000000037
         ],
         [
           61.4,
           23.95
         ]
       ],
-      "plannedWalkMeters": 7.348634923604988
+      "plannedWalkMeters": 7.363844296833064
     },
     {
       "label": "Trade alley reverse",
@@ -1960,10 +1960,10 @@
       "label": "Tada upper family room"
     }
   ],
-  "plannedRouteMeters": 385.67356944966593,
+  "plannedRouteMeters": 385.67346997458793,
   "staticallyConnected": true,
   "reusedExactGeometryRouteFromWorldSha256": "ea2e5bd1ba4f83a185d554117da03f992d67d90fac7dbcee5d78b5aefca2ef06",
   "exactCollisionAndActionRangeTopologyIdentical": true,
   "physicalTopologySha256": "fde1d4ac0ef7dadf37346b894f055e0f8800b6be3f96d31f343f759be7dc628d",
-  "routeCorrection": "Includes actual immutable crossing.js fence/cabinet hulls left out of prior QA navigator. Exact runtime world/source/placements unchanged; all public goals unchanged; only Kosen E approach eye moves onto reachable public side. Dynamic train state still live ordinary."
+  "routeCorrection": "Exact runtime permanent crossing fence/cabinet rectangles plus analytic swept segment against expanded world-solids AABBs (fine 1cm district union), all legitimate goals and 16 actions unchanged vs corrected V1. Dynamic gates still actual live. Kosen public eye moved correctly."
 }

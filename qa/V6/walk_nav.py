@@ -26,17 +26,32 @@ class Navigator:
   self.crossingReceipt=None;self.w=w
   if crossing_path:
    blockers,self.crossingReceipt=crossing_static_collision(crossing_path);self.w={**w,'solids':w['solids']+blockers}
+  self._rects=np.array([[a,b,W/2,D/2]for a,b,W,D,H,Y,*_ in self.w['solids']if Y<1.6 and H>.24],dtype=float)
   self.margin=float(margin);self.step=float(step);b=w['district']['bounds'];self.x=np.arange(math.floor(b[0]-1),math.ceil(b[2]+1)+step,step);self.z=np.arange(math.floor(b[1]-1),math.ceil(b[3]+1)+step,step);X,Z=np.meshgrid(self.x,self.z,indexing='ij');ok=self.free(X,Z);self.labels,n=label(ok);self.ok=ok;self.coords=np.column_stack(np.nonzero(ok));pos=np.c_[self.x[self.coords[:,0]],self.z[self.coords[:,1]]];self.tree=cKDTree(pos);self.pos=pos
- def free(self,X,Z,margin=None):
-  m=self.margin if margin is None else margin;X,Z=np.asarray(X),np.asarray(Z);ok=(X>=-16)&(X<=16)&(Z>=-44)&(Z<=25.75)
+ def walk_area(self,X,Z):
+  X,Z=np.asarray(X),np.asarray(Z);ok=(X>=-16)&(X<=16)&(Z>=-44)&(Z<=25.75)
   for (A,B),(C,D) in zip(self.w['walkLoop'],self.w['walkLoop'][1:]):
    dx=C-A;dz=D-B;t=np.clip(((X-A)*dx+(Z-B)*dz)/(dx*dx+dz*dz),0,1);ok|=(X-A-t*dx)**2+(Z-B-t*dz)**2<3.65**2
   for A,B,r in self.w['extraWalk']:ok|=(X-A)**2+(Z-B)**2<r*r
-  for A,B,W,D,H,Y,*_ in self.w['solids']:
-   if Y<1.6 and H>.24:ok&=~((abs(X-A)<W/2+m)&(abs(Z-B)<D/2+m))
+  return ok
+ def free(self,X,Z,margin=None):
+  m=self.margin if margin is None else margin;X,Z=np.asarray(X),np.asarray(Z);ok=self.walk_area(X,Z)
+  for A,B,hw,hd in self._rects:ok&=~((abs(X-A)<hw+m)&(abs(Z-B)<hd+m))
   return ok
  def line(self,a,b,actual=False):
-  d=math.dist(a,b);N=max(2,int(d/.04)+1);X=np.linspace(a[0],b[0],N);Z=np.linspace(a[1],b[1],N);return bool(self.free(X,Z,margin=.21 if actual else self.margin).all())
+  # Exact swept segment versus each expanded open collision AABB. Earlier
+  # 4cm point sampling could skip a tiny physical corner; the live collision
+  # correctly stopped the player. No physics change: conservative AABB
+  # analytic clipping plus fine allowed-area union samples.
+  a=np.asarray(a,dtype=float);b=np.asarray(b,dtype=float);dv=b-a;m=.21 if actual else self.margin
+  R=self._rects;lo=R[:,:2]-R[:,2:]-m;hi=R[:,:2]+R[:,2:]+m
+  tlo=np.zeros(len(R));thi=np.ones(len(R));active=np.ones(len(R),dtype=bool)
+  for k in range(2):
+   if abs(dv[k])<1e-13:active&=(a[k]>lo[:,k]+1e-10)&(a[k]<hi[:,k]-1e-10)
+   else:
+    l=(lo[:,k]-a[k])/dv[k];h=(hi[:,k]-a[k])/dv[k];tlo=np.maximum(tlo,np.minimum(l,h));thi=np.minimum(thi,np.maximum(l,h))
+  if np.any(active&(tlo<thi-1e-10)):return False
+  d=float(np.linalg.norm(dv));N=max(2,math.ceil(d/.01)+1);X=np.linspace(a[0],b[0],N);Z=np.linspace(a[1],b[1],N);return bool(self.walk_area(X,Z).all())
  def snap(self,p,limit=.6,component=None):
   dist,idx=self.tree.query(p,k=min(64,len(self.pos)));ds=np.atleast_1d(dist);ii=np.atleast_1d(idx)
   for d,i in zip(ds,ii):
