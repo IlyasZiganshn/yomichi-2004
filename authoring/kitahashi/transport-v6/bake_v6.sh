@@ -32,6 +32,18 @@ python -u "$N/bake_mixed_ground.py" "$D" "$B/main" "$B/mixed-sun" --width 640 --
 python "$N/geometry_lock.py" "$D" --check "$B/main/optical-lock.json"
 python "$N/install_fields.py" "$D" "$B/main" --legacy "$B/legacy" --ground "$B/legacy-sun" --check-only
 python "$N/install_compat.py" "$D" "$B/main" "$B/compat" --check-only
+python - "$S" "$B" <<'PYSOLVER'
+from pathlib import Path
+import json,hashlib,sys
+S,B=map(Path,sys.argv[1:]);N=S/'authoring/kitahashi/native'
+files=[N/'mixed_bsdf.inc',N/'district_probes.cpp',N/'legacy_receiver.cpp',N/'compat_sun.cpp',N/'mixed_ground.cpp',N/'rebuild_ground.cpp',N/'lighting_profile.py',N/'pack_mixed.py',S/'native/transport.cpp',S/'native/photo.inc']
+if (N/'emitter_nee.inc').is_file():files.append(N/'emitter_nee.inc')
+sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+# A mode-source clone contains authoring plus the unchanged common transport root.
+q={'status':'PASS','source':{p.relative_to(S).as_posix():sha(p) for p in files},'executables':{p.relative_to(B).as_posix():sha(p) for p in B.rglob('*') if p.is_file() and p.stat().st_mode&0o111 and p.read_bytes()[:4]==b'\x7fELF'}}
+assert 'main/district-probes' in q['executables']
+(B/'native-solver-report.json').write_text(json.dumps(q,indent=2)+'\n')
+PYSOLVER
 echo 'Current-profile complete native core PASS'
 if [[ $# == 4 ]];then
  avail;python "$H/verify_capture_profile.py" "$D" "$B/main";python -u "$C/chart_bake.py" "$D" "$B/main" "$(realpath "$4")" "$B/contact" --spp 64 --threads "$THREADS" |& tee "$B/contact.log"

@@ -1,0 +1,897 @@
+[
+  {
+    "id": "aki-arakawa",
+    "target": "assets/architecture/aki-arakawa.glb",
+    "source_sha256": "4caea23416cdd6429b3d816ab78854e24e5a1aa9e8d9ab2b8d45306c01a25890",
+    "first_phase_sha256": "6d389d4415bf9894ab611cd1a55510ea37782a2b8ab56a940d46892244c340c1",
+    "second_phase_sha256": "4a4f1eb964764d104a9690f9706ed0617ae5dedc1c7deecc8d13e1152f4cd101",
+    "sha256": "ca631eaa67341a6d4e63ffb160353ba33b506364b7946bbe90889d717745016b",
+    "bytes": 17253408,
+    "original_triangles": 56579,
+    "new_triangles": 57423,
+    "generated_zero_area_removed": 2,
+    "generated_microscopic_slivers_removed": 0,
+    "min_remaining_triangle_area_m2": 3.9201028460545895e-11,
+    "strict_no_nonfinite": true,
+    "original_materials_images_and_binary_prefix_exact": true,
+    "details": [
+      {
+        "material": "MAT_HSA_T_exterior_slate",
+        "primitive": 11,
+        "generated_zero_area": 2,
+        "generated_sub_1e11_m2": 0
+      }
+    ],
+    "primary_receipt": {
+      "id": "aki-arakawa",
+      "target": "assets/architecture/aki-arakawa.glb",
+      "source_sha256": "4caea23416cdd6429b3d816ab78854e24e5a1aa9e8d9ab2b8d45306c01a25890",
+      "sha256": "6d389d4415bf9894ab611cd1a55510ea37782a2b8ab56a940d46892244c340c1",
+      "bytes": 15802792,
+      "original_faces": 56579,
+      "new_faces": 57389,
+      "actual_target_pairs": 142,
+      "old_draws": 34,
+      "draws": 36,
+      "proof": [
+        {
+          "material": "MAT_HSA_T_exterior_roofmetal",
+          "primitive": 1,
+          "original_faces": 3004,
+          "same_facing_original_faces": 0,
+          "opposed_original_faces": 4,
+          "covered_backing_area_removed_m2": 0.0,
+          "overlapping_opposed_area_retained_single_sided_m2": 0.39450916822518056,
+          "after_dual_faces": 3072,
+          "after_single_sided_faces": 284,
+          "new_boundary_vertices": 1068
+        },
+        {
+          "material": "MAT_HSA_T_exterior_slate",
+          "primitive": 9,
+          "original_faces": 14383,
+          "same_facing_original_faces": 0,
+          "opposed_original_faces": 75,
+          "covered_backing_area_removed_m2": 0.0,
+          "overlapping_opposed_area_retained_single_sided_m2": 0.39395381473616053,
+          "after_dual_faces": 14557,
+          "after_single_sided_faces": 284,
+          "new_boundary_vertices": 1599
+        }
+      ],
+      "method": "Only actual QA-confirmed co-visible material pairs. Actual projected coplanar overlap clipped to microscopic plane band <=0.2mm; rear side split where actual opposing material covers exactly the same projection (both materials retained). All original PBR materials and named clear/lamp/emitting fixtures exact; original binary prefix untouched. Boundary vertices interpolate all indexed source attributes and normalize new normal/tangent only."
+    },
+    "secondary_receipt": {
+      "id": "aki-arakawa",
+      "target": "assets/architecture/aki-arakawa.glb",
+      "source_sha256": "6d389d4415bf9894ab611cd1a55510ea37782a2b8ab56a940d46892244c340c1",
+      "sha256": "4a4f1eb964764d104a9690f9706ed0617ae5dedc1c7deecc8d13e1152f4cd101",
+      "bytes": 17078464,
+      "original_faces": 57389,
+      "new_faces": 57425,
+      "actual_target_pairs": 6,
+      "old_draws": 36,
+      "draws": 38,
+      "proof": [
+        {
+          "material": "MAT_HSA_T_exterior_roofmetal",
+          "primitive": 1,
+          "original_faces": 3072,
+          "same_facing_original_faces": 0,
+          "opposed_original_faces": 4,
+          "covered_backing_area_removed_m2": 0.0,
+          "overlapping_opposed_area_retained_single_sided_m2": 4.485529243810132e-05,
+          "after_dual_faces": 3078,
+          "after_single_sided_faces": 9,
+          "new_boundary_vertices": 54
+        },
+        {
+          "material": "MAT_HSA_T_exterior_slate",
+          "primitive": 10,
+          "original_faces": 14557,
+          "same_facing_original_faces": 0,
+          "opposed_original_faces": 6,
+          "covered_backing_area_removed_m2": 0.0,
+          "overlapping_opposed_area_retained_single_sided_m2": 4.4782526468041836e-05,
+          "after_dual_faces": 14569,
+          "after_single_sided_faces": 9,
+          "new_boundary_vertices": 81
+        }
+      ],
+      "method": "Only actual QA-confirmed co-visible material pairs. Actual projected coplanar overlap clipped to microscopic plane band <=0.2mm; rear side split where actual opposing material covers exactly the same projection (both materials retained). All original PBR materials and named clear/lamp/emitting fixtures exact; original binary prefix untouched. Boundary vertices interpolate all indexed source attributes and normalize new normal/tangent only."
+    }
+  },
+  {
+    "id": "aki-hoshino",
+    "target": "assets/architecture/aki-hoshino.glb",
+    "source_sha256": "075551e2afe42549c9ab321b33aef6c1b8eb6be7bb87a090918a8484ad184735",
+    "first_phase_sha256": "183b2bbf339b7ceba68c434ff1186e8b7169e51f80e0112ed0b2953e47a69565",
+    "second_phase_sha256": "6bdbd87b456d629c1b08eed241539be3179a15370dde149bdff440f7667f62a7",
+    "sha256": "a46ebdbdcd7b75a7eff0354f6ac55e3596f7243cb1ecc99278432afff25a9696",
+    "bytes": 36930900,
+    "original_triangles": 74046,
+    "new_triangles": 174055,
+    "generated_zero_area_removed": 496,
+    "generated_microscopic_slivers_removed": 56,
+    "min_remaining_triangle_area_m2": 1.057287590811029e-11,
+    "strict_no_nonfinite": true,
+    "original_materials_images_and_binary_prefix_exact": true,
+    "details": [
+      {
+        "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+        "primitive": 2,
+        "generated_zero_area": 9,
+        "generated_sub_1e11_m2": 0
+      },
+      {
+        "material": "MAT_KK_Final_facade-copper-crown_cu_dark",
+        "primitive": 5,
+        "generated_zero_area": 1,
+        "generated_sub_1e11_m2": 0
+      },
+      {
+        "material": "Scanned plaster",
+        "primitive": 17,
+        "generated_zero_area": 138,
+        "generated_sub_1e11_m2": 12
+      },
+      {
+        "material": "Scanned plaster",
+        "primitive": 18,
+        "generated_zero_area": 24,
+        "generated_sub_1e11_m2": 2
+      },
+      {
+        "material": "Scanned plaster",
+        "primitive": 19,
+        "generated_zero_area": 62,
+        "generated_sub_1e11_m2": 2
+      },
+      {
+        "material": "MAT_KK_Final_structure-upper_tin",
+        "primitive": 32,
+        "generated_zero_area": 143,
+        "generated_sub_1e11_m2": 21
+      },
+      {
+        "material": "MAT_KK_Final_structure-upper_tin",
+        "primitive": 33,
+        "generated_zero_area": 22,
+        "generated_sub_1e11_m2": 3
+      },
+      {
+        "material": "MAT_KK_Final_structure-upper_tin",
+        "primitive": 34,
+        "generated_zero_area": 64,
+        "generated_sub_1e11_m2": 16
+      },
+      {
+        "material": "MAT_KK_Final_roof-gable_tin",
+        "primitive": 44,
+        "generated_zero_area": 23,
+        "generated_sub_1e11_m2": 0
+      },
+      {
+        "material": "MAT_KK_Final_roof-gable_tin",
+        "primitive": 45,
+        "generated_zero_area": 6,
+        "generated_sub_1e11_m2": 0
+      },
+      {
+        "material": "MAT_KB_T_roof-tin_roof_tin",
+        "primitive": 50,
+        "generated_zero_area": 2,
+        "generated_sub_1e11_m2": 0
+      },
+      {
+        "material": "MAT_KB_T_roof-tin_galv",
+        "primitive": 54,
+        "generated_zero_area": 2,
+        "generated_sub_1e11_m2": 0
+      }
+    ],
+    "primary_receipt": {
+      "id": "aki-hoshino",
+      "target": "assets/architecture/aki-hoshino.glb",
+      "source_sha256": "075551e2afe42549c9ab321b33aef6c1b8eb6be7bb87a090918a8484ad184735",
+      "sha256": "183b2bbf339b7ceba68c434ff1186e8b7169e51f80e0112ed0b2953e47a69565",
+      "bytes": 25622356,
+      "original_faces": 74046,
+      "new_faces": 171474,
+      "actual_target_pairs": 21345,
+      "old_draws": 43,
+      "draws": 51,
+      "proof": [
+        {
+          "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+          "primitive": 2,
+          "original_faces": 7688,
+          "same_facing_original_faces": 66,
+          "opposed_original_faces": 18,
+          "covered_backing_area_removed_m2": 0.056961747989651035,
+          "overlapping_opposed_area_retained_single_sided_m2": 0.5469996500654091,
+          "after_dual_faces": 7863,
+          "after_single_sided_faces": 735,
+          "new_boundary_vertices": 2979
+        },
+        {
+          "material": "MAT_KK_Final_facade-copper-crown_cu_dark",
+          "primitive": 3,
+          "original_faces": 6171,
+          "same_facing_original_faces": 19,
+          "opposed_original_faces": 38,
+          "covered_backing_area_removed_m2": 0.010251104526110555,
+          "overlapping_opposed_area_retained_single_sided_m2": 0.5482918418075862,
+          "after_dual_faces": 6198,
+          "after_single_sided_faces": 765,
+          "new_boundary_vertices": 2547
+        },
+        {
+          "material": "Scanned plaster",
+          "primitive": 13,
+          "original_faces": 7252,
+          "same_facing_original_faces": 4,
+          "opposed_original_faces": 722,
+          "covered_backing_area_removed_m2": 0.007547544054772537,
+          "overlapping_opposed_area_retained_single_sided_m2": 22.607022516100265,
+          "after_dual_faces": 7490,
+          "after_single_sided_faces": 6215,
+          "new_boundary_vertices": 21537
+        },
+        {
+          "material": "MAT_KK_Final_structure-upper_tin",
+          "primitive": 26,
+          "original_faces": 3628,
+          "same_facing_original_faces": 6,
+          "opposed_original_faces": 1186,
+          "covered_backing_area_removed_m2": 0.00011084328913237059,
+          "overlapping_opposed_area_retained_single_sided_m2": 22.676378742041155,
+          "after_dual_faces": 14214,
+          "after_single_sided_faces": 43871,
+          "new_boundary_vertices": 166941
+        },
+        {
+          "material": "MAT_KK_Final_structure-upper_tin_trim",
+          "primitive": 27,
+          "original_faces": 224,
+          "same_facing_original_faces": 3,
+          "opposed_original_faces": 0,
+          "covered_backing_area_removed_m2": 0.00031052969266553987,
+          "overlapping_opposed_area_retained_single_sided_m2": 0.0,
+          "after_dual_faces": 226,
+          "after_single_sided_faces": 0,
+          "new_boundary_vertices": 15
+        },
+        {
+          "material": "MAT_KK_Final_roof-gable_tin",
+          "primitive": 36,
+          "original_faces": 6024,
+          "same_facing_original_faces": 0,
+          "opposed_original_faces": 1368,
+          "covered_backing_area_removed_m2": 0.0,
+          "overlapping_opposed_area_retained_single_sided_m2": 0.06935621956950033,
+          "after_dual_faces": 7371,
+          "after_single_sided_faces": 33143,
+          "new_boundary_vertices": 107574
+        },
+        {
+          "material": "MAT_KK_Final_facade-tile-ground_cu_black",
+          "primitive": 39,
+          "original_faces": 1274,
+          "same_facing_original_faces": 0,
+          "opposed_original_faces": 6,
+          "covered_backing_area_removed_m2": 0.0,
+          "overlapping_opposed_area_retained_single_sided_m2": 0.0008695057788372651,
+          "after_dual_faces": 1268,
+          "after_single_sided_faces": 20,
+          "new_boundary_vertices": 60
+        },
+        {
+          "material": "MAT_KB_T_roof-tin_roof_tin",
+          "primitive": 40,
+          "original_faces": 2536,
+          "same_facing_original_faces": 0,
+          "opposed_original_faces": 34,
+          "covered_backing_area_removed_m2": 0.0,
+          "overlapping_opposed_area_retained_single_sided_m2": 0.008685226103285735,
+          "after_dual_faces": 2566,
+          "after_single_sided_faces": 88,
+          "new_boundary_vertices": 456
+        },
+        {
+          "material": "MAT_KB_T_roof-tin_galv",
+          "primitive": 42,
+          "original_faces": 240,
+          "same_facing_original_faces": 0,
+          "opposed_original_faces": 14,
+          "covered_backing_area_removed_m2": 0.0,
+          "overlapping_opposed_area_retained_single_sided_m2": 0.008685226249303414,
+          "after_dual_faces": 343,
+          "after_single_sided_faces": 89,
+          "new_boundary_vertices": 618
+        }
+      ],
+      "method": "Only actual QA-confirmed co-visible material pairs. Actual projected coplanar overlap clipped to microscopic plane band <=0.2mm; rear side split where actual opposing material covers exactly the same projection (both materials retained). All original PBR materials and named clear/lamp/emitting fixtures exact; original binary prefix untouched. Boundary vertices interpolate all indexed source attributes and normalize new normal/tangent only."
+    },
+    "secondary_receipt": {
+      "id": "aki-hoshino",
+      "target": "assets/architecture/aki-hoshino.glb",
+      "source_sha256": "183b2bbf339b7ceba68c434ff1186e8b7169e51f80e0112ed0b2953e47a69565",
+      "sha256": "6bdbd87b456d629c1b08eed241539be3179a15370dde149bdff440f7667f62a7",
+      "bytes": 35347416,
+      "original_faces": 171474,
+      "new_faces": 174607,
+      "actual_target_pairs": 1398,
+      "old_draws": 51,
+      "draws": 57,
+      "proof": [
+        {
+          "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+          "primitive": 2,
+          "original_faces": 7863,
+          "same_facing_original_faces": 23,
+          "opposed_original_faces": 4,
+          "covered_backing_area_removed_m2": 0.0007189987644875551,
+          "overlapping_opposed_area_retained_single_sided_m2": 0.00028124778711280385,
+          "after_dual_faces": 7871,
+          "after_single_sided_faces": 7,
+          "new_boundary_vertices": 126
+        },
+        {
+          "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+          "primitive": 3,
+          "original_faces": 735,
+          "same_facing_original_faces": 1,
+          "opposed_original_faces": 0,
+          "covered_backing_area_removed_m2": 7.599793638668473e-05,
+          "overlapping_opposed_area_retained_single_sided_m2": 0.0,
+          "after_dual_faces": 735,
+          "after_single_sided_faces": 0,
+          "new_boundary_vertices": 3
+        },
+        {
+          "material": "MAT_KK_Final_facade-copper-crown_cu_dark",
+          "primitive": 4,
+          "original_faces": 6198,
+          "same_facing_original_faces": 6,
+          "opposed_original_faces": 6,
+          "covered_backing_area_removed_m2": 2.2396883268049894e-05,
+          "overlapping_opposed_area_retained_single_sided_m2": 0.00028124777814397817,
+          "after_dual_faces": 6199,
+          "after_single_sided_faces": 8,
+          "new_boundary_vertices": 57
+        },
+        {
+          "material": "Scanned plaster",
+          "primitive": 15,
+          "original_faces": 7490,
+          "same_facing_original_faces": 9,
+          "opposed_original_faces": 675,
+          "covered_backing_area_removed_m2": 0.00019371371135168403,
+          "overlapping_opposed_area_retained_single_sided_m2": 0.03558437360340161,
+          "after_dual_faces": 7381,
+          "after_single_sided_faces": 1638,
+          "new_boundary_vertices": 6210
+        },
+        {
+          "material": "Scanned plaster",
+          "primitive": 16,
+          "original_faces": 6215,
+          "same_facing_original_faces": 6,
+          "opposed_original_faces": 0,
+          "covered_backing_area_removed_m2": 1.4209315679636347e-07,
+          "overlapping_opposed_area_retained_single_sided_m2": 0.0,
+          "after_dual_faces": 6210,
+          "after_single_sided_faces": 0,
+          "new_boundary_vertices": 3
+        },
+        {
+          "material": "MAT_KK_Final_structure-upper_tin",
+          "primitive": 29,
+          "original_faces": 14214,
+          "same_facing_original_faces": 0,
+          "opposed_original_faces": 660,
+          "covered_backing_area_removed_m2": 0.0,
+          "overlapping_opposed_area_retained_single_sided_m2": 0.03558434320523683,
+          "after_dual_faces": 14130,
+          "after_single_sided_faces": 1629,
+          "new_boundary_vertices": 6033
+        },
+        {
+          "material": "MAT_KB_T_roof-tin_roof_tin",
+          "primitive": 46,
+          "original_faces": 2566,
+          "same_facing_original_faces": 0,
+          "opposed_original_faces": 9,
+          "covered_backing_area_removed_m2": 0.0,
+          "overlapping_opposed_area_retained_single_sided_m2": 5.120268876481659e-05,
+          "after_dual_faces": 2577,
+          "after_single_sided_faces": 11,
+          "new_boundary_vertices": 93
+        },
+        {
+          "material": "MAT_KB_T_roof-tin_galv",
+          "primitive": 49,
+          "original_faces": 343,
+          "same_facing_original_faces": 0,
+          "opposed_original_faces": 6,
+          "covered_backing_area_removed_m2": 0.0,
+          "overlapping_opposed_area_retained_single_sided_m2": 5.120249988384347e-05,
+          "after_dual_faces": 350,
+          "after_single_sided_faces": 11,
+          "new_boundary_vertices": 72
+        }
+      ],
+      "method": "Only actual QA-confirmed co-visible material pairs. Actual projected coplanar overlap clipped to microscopic plane band <=0.2mm; rear side split where actual opposing material covers exactly the same projection (both materials retained). All original PBR materials and named clear/lamp/emitting fixtures exact; original binary prefix untouched. Boundary vertices interpolate all indexed source attributes and normalize new normal/tangent only."
+    }
+  },
+  {
+    "id": "aki-imai",
+    "target": "assets/architecture/aki-imai.glb",
+    "source_sha256": "a83622e722f14703b27aa77fc4ffb45b322c943f5bb4061b710dbd6e879d3cca",
+    "first_phase_sha256": "55d37dafa5e8811bd7697d06b985a5d71dd347f5b876d71f1ca0d2764454f408",
+    "second_phase_sha256": null,
+    "sha256": "55d37dafa5e8811bd7697d06b985a5d71dd347f5b876d71f1ca0d2764454f408",
+    "bytes": 9846104,
+    "original_triangles": 65564,
+    "new_triangles": 65844,
+    "generated_zero_area_removed": 0,
+    "generated_microscopic_slivers_removed": 0,
+    "min_remaining_triangle_area_m2": 2.951449128054388e-11,
+    "strict_no_nonfinite": true,
+    "original_materials_images_and_binary_prefix_exact": true,
+    "details": [],
+    "primary_receipt": {
+      "id": "aki-imai",
+      "target": "assets/architecture/aki-imai.glb",
+      "source_sha256": "a83622e722f14703b27aa77fc4ffb45b322c943f5bb4061b710dbd6e879d3cca",
+      "sha256": "55d37dafa5e8811bd7697d06b985a5d71dd347f5b876d71f1ca0d2764454f408",
+      "bytes": 9846104,
+      "original_faces": 65564,
+      "new_faces": 65844,
+      "actual_target_pairs": 98,
+      "old_draws": 32,
+      "draws": 34,
+      "proof": [
+        {
+          "material": "MAT_HSR_T_structure-ground_door",
+          "primitive": 3,
+          "original_faces": 1296,
+          "same_facing_original_faces": 0,
+          "opposed_original_faces": 8,
+          "covered_backing_area_removed_m2": 0.0,
+          "overlapping_opposed_area_retained_single_sided_m2": 0.006765250846770154,
+          "after_dual_faces": 1400,
+          "after_single_sided_faces": 124,
+          "new_boundary_vertices": 708
+        },
+        {
+          "material": "MAT_HSR_T_structure-ground_steel",
+          "primitive": 5,
+          "original_faces": 808,
+          "same_facing_original_faces": 0,
+          "opposed_original_faces": 72,
+          "covered_backing_area_removed_m2": 0.0,
+          "overlapping_opposed_area_retained_single_sided_m2": 0.006765250846769266,
+          "after_dual_faces": 736,
+          "after_single_sided_faces": 124,
+          "new_boundary_vertices": 234
+        }
+      ],
+      "method": "Only actual QA-confirmed co-visible material pairs. Actual projected coplanar overlap clipped to microscopic plane band <=0.2mm; rear side split where actual opposing material covers exactly the same projection (both materials retained). All original PBR materials and named clear/lamp/emitting fixtures exact; original binary prefix untouched. Boundary vertices interpolate all indexed source attributes and normalize new normal/tangent only."
+    },
+    "secondary_receipt": null
+  },
+  {
+    "id": "aki-kikuya",
+    "target": "assets/architecture/aki-kikuya.glb",
+    "source_sha256": "0b1561089b8153bfa7dbd5453d207e1664f2a4c904278dc68a19f86eebbe20dd",
+    "first_phase_sha256": "d51f613402fe667cb1e15a9d21b735d5b71ef58af1d063f82b95619e759f1d14",
+    "second_phase_sha256": "ba9f521d3c7d1305d0485bba11b1fd2f32ec41ca143147361fbe2dfc438d17b1",
+    "sha256": "e4460ce59e46c90056d17e730d20c81ccc9603c2820ad1b7c66e164fc7168517",
+    "bytes": 13298320,
+    "original_triangles": 48413,
+    "new_triangles": 56601,
+    "generated_zero_area_removed": 51,
+    "generated_microscopic_slivers_removed": 0,
+    "min_remaining_triangle_area_m2": 1.5207101963850914e-11,
+    "strict_no_nonfinite": true,
+    "original_materials_images_and_binary_prefix_exact": true,
+    "details": [
+      {
+        "material": "Scanned timber",
+        "primitive": 0,
+        "generated_zero_area": 31,
+        "generated_sub_1e11_m2": 0
+      },
+      {
+        "material": "Scanned timber",
+        "primitive": 1,
+        "generated_zero_area": 2,
+        "generated_sub_1e11_m2": 0
+      },
+      {
+        "material": "Scanned grey roofing ceramic surface",
+        "primitive": 12,
+        "generated_zero_area": 16,
+        "generated_sub_1e11_m2": 0
+      },
+      {
+        "material": "Scanned grey roofing ceramic surface",
+        "primitive": 13,
+        "generated_zero_area": 2,
+        "generated_sub_1e11_m2": 0
+      }
+    ],
+    "primary_receipt": {
+      "id": "aki-kikuya",
+      "target": "assets/architecture/aki-kikuya.glb",
+      "source_sha256": "0b1561089b8153bfa7dbd5453d207e1664f2a4c904278dc68a19f86eebbe20dd",
+      "sha256": "d51f613402fe667cb1e15a9d21b735d5b71ef58af1d063f82b95619e759f1d14",
+      "bytes": 10993736,
+      "original_faces": 48413,
+      "new_faces": 55805,
+      "actual_target_pairs": 1108,
+      "old_draws": 23,
+      "draws": 27,
+      "proof": [
+        {
+          "material": "Scanned timber",
+          "primitive": 0,
+          "original_faces": 6368,
+          "same_facing_original_faces": 34,
+          "opposed_original_faces": 96,
+          "covered_backing_area_removed_m2": 0.018397700209983187,
+          "overlapping_opposed_area_retained_single_sided_m2": 2.4476984558827564,
+          "after_dual_faces": 7350,
+          "after_single_sided_faces": 1766,
+          "new_boundary_vertices": 8634
+        },
+        {
+          "material": "Scanned stucco",
+          "primitive": 7,
+          "original_faces": 3897,
+          "same_facing_original_faces": 0,
+          "opposed_original_faces": 118,
+          "covered_backing_area_removed_m2": 0.0,
+          "overlapping_opposed_area_retained_single_sided_m2": 2.073336248889155,
+          "after_dual_faces": 4087,
+          "after_single_sided_faces": 388,
+          "new_boundary_vertices": 2088
+        },
+        {
+          "material": "Scanned grey roofing ceramic surface",
+          "primitive": 9,
+          "original_faces": 12920,
+          "same_facing_original_faces": 0,
+          "opposed_original_faces": 480,
+          "covered_backing_area_removed_m2": 0.0,
+          "overlapping_opposed_area_retained_single_sided_m2": 2.449419218547879,
+          "after_dual_faces": 14862,
+          "after_single_sided_faces": 1768,
+          "new_boundary_vertices": 12570
+        },
+        {
+          "material": "MAT_DN_Final_diner-building_alu",
+          "primitive": 10,
+          "original_faces": 2800,
+          "same_facing_original_faces": 0,
+          "opposed_original_faces": 32,
+          "covered_backing_area_removed_m2": 0.0,
+          "overlapping_opposed_area_retained_single_sided_m2": 2.0733362488894036,
+          "after_dual_faces": 2768,
+          "after_single_sided_faces": 388,
+          "new_boundary_vertices": 1158
+        }
+      ],
+      "method": "Only actual QA-confirmed co-visible material pairs. Actual projected coplanar overlap clipped to microscopic plane band <=0.2mm; rear side split where actual opposing material covers exactly the same projection (both materials retained). All original PBR materials and named clear/lamp/emitting fixtures exact; original binary prefix untouched. Boundary vertices interpolate all indexed source attributes and normalize new normal/tangent only."
+    },
+    "secondary_receipt": {
+      "id": "aki-kikuya",
+      "target": "assets/architecture/aki-kikuya.glb",
+      "source_sha256": "d51f613402fe667cb1e15a9d21b735d5b71ef58af1d063f82b95619e759f1d14",
+      "sha256": "ba9f521d3c7d1305d0485bba11b1fd2f32ec41ca143147361fbe2dfc438d17b1",
+      "bytes": 13021672,
+      "original_faces": 55805,
+      "new_faces": 56652,
+      "actual_target_pairs": 198,
+      "old_draws": 27,
+      "draws": 29,
+      "proof": [
+        {
+          "material": "Scanned timber",
+          "primitive": 0,
+          "original_faces": 7350,
+          "same_facing_original_faces": 14,
+          "opposed_original_faces": 89,
+          "covered_backing_area_removed_m2": 0.00048278546007218814,
+          "overlapping_opposed_area_retained_single_sided_m2": 0.04129104733777699,
+          "after_dual_faces": 7517,
+          "after_single_sided_faces": 255,
+          "new_boundary_vertices": 1575
+        },
+        {
+          "material": "Scanned grey roofing ceramic surface",
+          "primitive": 11,
+          "original_faces": 14862,
+          "same_facing_original_faces": 0,
+          "opposed_original_faces": 113,
+          "covered_backing_area_removed_m2": 0.0,
+          "overlapping_opposed_area_retained_single_sided_m2": 0.04133052484352312,
+          "after_dual_faces": 15027,
+          "after_single_sided_faces": 260,
+          "new_boundary_vertices": 1596
+        }
+      ],
+      "method": "Only actual QA-confirmed co-visible material pairs. Actual projected coplanar overlap clipped to microscopic plane band <=0.2mm; rear side split where actual opposing material covers exactly the same projection (both materials retained). All original PBR materials and named clear/lamp/emitting fixtures exact; original binary prefix untouched. Boundary vertices interpolate all indexed source attributes and normalize new normal/tangent only."
+    }
+  },
+  {
+    "id": "aki-komatsu",
+    "target": "assets/architecture/aki-komatsu.glb",
+    "source_sha256": "ef61ab647720649235311f72f8c7dd055cfd48100611159589a0e7274d2bdee0",
+    "first_phase_sha256": "13899a286f584cac96b3c3be01ec2af98160693ca074a34e22c24070034e4f74",
+    "second_phase_sha256": null,
+    "sha256": "13899a286f584cac96b3c3be01ec2af98160693ca074a34e22c24070034e4f74",
+    "bytes": 6662692,
+    "original_triangles": 21707,
+    "new_triangles": 21713,
+    "generated_zero_area_removed": 0,
+    "generated_microscopic_slivers_removed": 0,
+    "min_remaining_triangle_area_m2": 2.842170943040401e-14,
+    "strict_no_nonfinite": true,
+    "original_materials_images_and_binary_prefix_exact": true,
+    "details": [],
+    "primary_receipt": {
+      "id": "aki-komatsu",
+      "target": "assets/architecture/aki-komatsu.glb",
+      "source_sha256": "ef61ab647720649235311f72f8c7dd055cfd48100611159589a0e7274d2bdee0",
+      "sha256": "13899a286f584cac96b3c3be01ec2af98160693ca074a34e22c24070034e4f74",
+      "bytes": 6662692,
+      "original_faces": 21707,
+      "new_faces": 21713,
+      "actual_target_pairs": 2,
+      "old_draws": 22,
+      "draws": 22,
+      "proof": [
+        {
+          "material": "MAT_PF_Final_building_white",
+          "primitive": 8,
+          "original_faces": 770,
+          "same_facing_original_faces": 1,
+          "opposed_original_faces": 0,
+          "covered_backing_area_removed_m2": 0.0009708402976684738,
+          "overlapping_opposed_area_retained_single_sided_m2": 0.0,
+          "after_dual_faces": 776,
+          "after_single_sided_faces": 0,
+          "new_boundary_vertices": 21
+        }
+      ],
+      "method": "Only actual QA-confirmed co-visible material pairs. Actual projected coplanar overlap clipped to microscopic plane band <=0.2mm; rear side split where actual opposing material covers exactly the same projection (both materials retained). All original PBR materials and named clear/lamp/emitting fixtures exact; original binary prefix untouched. Boundary vertices interpolate all indexed source attributes and normalize new normal/tangent only."
+    },
+    "secondary_receipt": null
+  },
+  {
+    "id": "aki-moriyama",
+    "target": "assets/architecture/aki-moriyama.glb",
+    "source_sha256": "e3b8374f20d9250c4ef28c5bac5a3aca2cc82887acecc00f4f1e35f575f5cb8f",
+    "first_phase_sha256": "a7a1f83ff9abfbcf3426b324ee9141b286a987921627ba3417eb0d47dc021c61",
+    "second_phase_sha256": "f8d3fe94f0d129e53532e27dc09d8ef9ac1ae08f073c446078d3506460c86ee5",
+    "sha256": "f8d3fe94f0d129e53532e27dc09d8ef9ac1ae08f073c446078d3506460c86ee5",
+    "bytes": 5018252,
+    "original_triangles": 21200,
+    "new_triangles": 21221,
+    "generated_zero_area_removed": 0,
+    "generated_microscopic_slivers_removed": 0,
+    "min_remaining_triangle_area_m2": 3.971649675804656e-10,
+    "strict_no_nonfinite": true,
+    "original_materials_images_and_binary_prefix_exact": true,
+    "details": [],
+    "primary_receipt": {
+      "id": "aki-moriyama",
+      "target": "assets/architecture/aki-moriyama.glb",
+      "source_sha256": "e3b8374f20d9250c4ef28c5bac5a3aca2cc82887acecc00f4f1e35f575f5cb8f",
+      "sha256": "a7a1f83ff9abfbcf3426b324ee9141b286a987921627ba3417eb0d47dc021c61",
+      "bytes": 3939360,
+      "original_faces": 21200,
+      "new_faces": 21220,
+      "actual_target_pairs": 158,
+      "old_draws": 17,
+      "draws": 17,
+      "proof": [
+        {
+          "material": "MAT_KB_T_cladding-tin_tin",
+          "primitive": 6,
+          "original_faces": 13698,
+          "same_facing_original_faces": 114,
+          "opposed_original_faces": 0,
+          "covered_backing_area_removed_m2": 0.011270213878148638,
+          "overlapping_opposed_area_retained_single_sided_m2": 0.0,
+          "after_dual_faces": 13718,
+          "after_single_sided_faces": 0,
+          "new_boundary_vertices": 402
+        }
+      ],
+      "method": "Only actual QA-confirmed co-visible material pairs. Actual projected coplanar overlap clipped to microscopic plane band <=0.2mm; rear side split where actual opposing material covers exactly the same projection (both materials retained). All original PBR materials and named clear/lamp/emitting fixtures exact; original binary prefix untouched. Boundary vertices interpolate all indexed source attributes and normalize new normal/tangent only."
+    },
+    "secondary_receipt": {
+      "id": "aki-moriyama",
+      "target": "assets/architecture/aki-moriyama.glb",
+      "source_sha256": "a7a1f83ff9abfbcf3426b324ee9141b286a987921627ba3417eb0d47dc021c61",
+      "sha256": "f8d3fe94f0d129e53532e27dc09d8ef9ac1ae08f073c446078d3506460c86ee5",
+      "bytes": 5018252,
+      "original_faces": 21220,
+      "new_faces": 21221,
+      "actual_target_pairs": 3,
+      "old_draws": 17,
+      "draws": 17,
+      "proof": [
+        {
+          "material": "MAT_KB_T_cladding-tin_tin",
+          "primitive": 6,
+          "original_faces": 13718,
+          "same_facing_original_faces": 3,
+          "opposed_original_faces": 0,
+          "covered_backing_area_removed_m2": 5.79173524020149e-05,
+          "overlapping_opposed_area_retained_single_sided_m2": 0.0,
+          "after_dual_faces": 13719,
+          "after_single_sided_faces": 0,
+          "new_boundary_vertices": 12
+        }
+      ],
+      "method": "Only actual QA-confirmed co-visible material pairs. Actual projected coplanar overlap clipped to microscopic plane band <=0.2mm; rear side split where actual opposing material covers exactly the same projection (both materials retained). All original PBR materials and named clear/lamp/emitting fixtures exact; original binary prefix untouched. Boundary vertices interpolate all indexed source attributes and normalize new normal/tangent only."
+    }
+  },
+  {
+    "id": "aki-tada",
+    "target": "assets/architecture/aki-tada.glb",
+    "source_sha256": "09a5ffe766432375015259dc45651b9b994730993dbe6ae06472b51177cb92cc",
+    "first_phase_sha256": "bf691b66e76a83796024002713aef5c9098c7be97f07fa0030773b8262e3acaa",
+    "second_phase_sha256": "b3a8b2e1b115861a1517b05c49e632986f577d02ef37f312db40d2af57cb2216",
+    "sha256": "b3a8b2e1b115861a1517b05c49e632986f577d02ef37f312db40d2af57cb2216",
+    "bytes": 11011904,
+    "original_triangles": 71592,
+    "new_triangles": 72562,
+    "generated_zero_area_removed": 0,
+    "generated_microscopic_slivers_removed": 0,
+    "min_remaining_triangle_area_m2": 2.9956481739645824e-11,
+    "strict_no_nonfinite": true,
+    "original_materials_images_and_binary_prefix_exact": true,
+    "details": [],
+    "primary_receipt": {
+      "id": "aki-tada",
+      "target": "assets/architecture/aki-tada.glb",
+      "source_sha256": "09a5ffe766432375015259dc45651b9b994730993dbe6ae06472b51177cb92cc",
+      "sha256": "bf691b66e76a83796024002713aef5c9098c7be97f07fa0030773b8262e3acaa",
+      "bytes": 10812132,
+      "original_faces": 71592,
+      "new_faces": 72552,
+      "actual_target_pairs": 186,
+      "old_draws": 32,
+      "draws": 34,
+      "proof": [
+        {
+          "material": "MAT_HSR_T_pent-eave-tin_gutter",
+          "primitive": 26,
+          "original_faces": 696,
+          "same_facing_original_faces": 0,
+          "opposed_original_faces": 16,
+          "covered_backing_area_removed_m2": 0.0,
+          "overlapping_opposed_area_retained_single_sided_m2": 0.01881460333748935,
+          "after_dual_faces": 942,
+          "after_single_sided_faces": 330,
+          "new_boundary_vertices": 1776
+        },
+        {
+          "material": "MAT_HSR_T_pent-eave-tin_steel",
+          "primitive": 27,
+          "original_faces": 672,
+          "same_facing_original_faces": 0,
+          "opposed_original_faces": 96,
+          "covered_backing_area_removed_m2": 0.0,
+          "overlapping_opposed_area_retained_single_sided_m2": 0.018814596083225752,
+          "after_dual_faces": 726,
+          "after_single_sided_faces": 330,
+          "new_boundary_vertices": 1440
+        }
+      ],
+      "method": "Only actual QA-confirmed co-visible material pairs. Actual projected coplanar overlap clipped to microscopic plane band <=0.2mm; rear side split where actual opposing material covers exactly the same projection (both materials retained). All original PBR materials and named clear/lamp/emitting fixtures exact; original binary prefix untouched. Boundary vertices interpolate all indexed source attributes and normalize new normal/tangent only."
+    },
+    "secondary_receipt": {
+      "id": "aki-tada",
+      "target": "assets/architecture/aki-tada.glb",
+      "source_sha256": "bf691b66e76a83796024002713aef5c9098c7be97f07fa0030773b8262e3acaa",
+      "sha256": "b3a8b2e1b115861a1517b05c49e632986f577d02ef37f312db40d2af57cb2216",
+      "bytes": 11011904,
+      "original_faces": 72552,
+      "new_faces": 72562,
+      "actual_target_pairs": 2,
+      "old_draws": 34,
+      "draws": 36,
+      "proof": [
+        {
+          "material": "MAT_HSR_T_pent-eave-tin_gutter",
+          "primitive": 26,
+          "original_faces": 942,
+          "same_facing_original_faces": 0,
+          "opposed_original_faces": 2,
+          "covered_backing_area_removed_m2": 0.0,
+          "overlapping_opposed_area_retained_single_sided_m2": 2.1537883437421468e-06,
+          "after_dual_faces": 946,
+          "after_single_sided_faces": 2,
+          "new_boundary_vertices": 24
+        },
+        {
+          "material": "MAT_HSR_T_pent-eave-tin_steel",
+          "primitive": 28,
+          "original_faces": 726,
+          "same_facing_original_faces": 0,
+          "opposed_original_faces": 2,
+          "covered_backing_area_removed_m2": 0.0,
+          "overlapping_opposed_area_retained_single_sided_m2": 2.153776633650887e-06,
+          "after_dual_faces": 728,
+          "after_single_sided_faces": 2,
+          "new_boundary_vertices": 18
+        }
+      ],
+      "method": "Only actual QA-confirmed co-visible material pairs. Actual projected coplanar overlap clipped to microscopic plane band <=0.2mm; rear side split where actual opposing material covers exactly the same projection (both materials retained). All original PBR materials and named clear/lamp/emitting fixtures exact; original binary prefix untouched. Boundary vertices interpolate all indexed source attributes and normalize new normal/tangent only."
+    }
+  },
+  {
+    "id": "aki-weaver",
+    "target": "assets/architecture/aki-weaver.glb",
+    "source_sha256": "ca3a5aba79fd0612baf8ca54de884605364b4e6e4b959db2a16768f8c7455303",
+    "first_phase_sha256": "a49ab158e2493f0834254473f44c91e56803ac8dbea069bceb808936a9083de5",
+    "second_phase_sha256": null,
+    "sha256": "a49ab158e2493f0834254473f44c91e56803ac8dbea069bceb808936a9083de5",
+    "bytes": 11501700,
+    "original_triangles": 105134,
+    "new_triangles": 105414,
+    "generated_zero_area_removed": 0,
+    "generated_microscopic_slivers_removed": 0,
+    "min_remaining_triangle_area_m2": 9.613934674731126e-12,
+    "strict_no_nonfinite": true,
+    "original_materials_images_and_binary_prefix_exact": true,
+    "details": [],
+    "primary_receipt": {
+      "id": "aki-weaver",
+      "target": "assets/architecture/aki-weaver.glb",
+      "source_sha256": "ca3a5aba79fd0612baf8ca54de884605364b4e6e4b959db2a16768f8c7455303",
+      "sha256": "a49ab158e2493f0834254473f44c91e56803ac8dbea069bceb808936a9083de5",
+      "bytes": 11501700,
+      "original_faces": 105134,
+      "new_faces": 105414,
+      "actual_target_pairs": 98,
+      "old_draws": 17,
+      "draws": 19,
+      "proof": [
+        {
+          "material": "MAT_HSR_T_structure-ground_door",
+          "primitive": 7,
+          "original_faces": 1296,
+          "same_facing_original_faces": 0,
+          "opposed_original_faces": 8,
+          "covered_backing_area_removed_m2": 0.0,
+          "overlapping_opposed_area_retained_single_sided_m2": 0.0028235125273532446,
+          "after_dual_faces": 1400,
+          "after_single_sided_faces": 124,
+          "new_boundary_vertices": 708
+        },
+        {
+          "material": "MAT_HSR_T_structure-ground_steel",
+          "primitive": 9,
+          "original_faces": 648,
+          "same_facing_original_faces": 0,
+          "opposed_original_faces": 72,
+          "covered_backing_area_removed_m2": 0.0,
+          "overlapping_opposed_area_retained_single_sided_m2": 0.0028235125273532446,
+          "after_dual_faces": 576,
+          "after_single_sided_faces": 124,
+          "new_boundary_vertices": 234
+        }
+      ],
+      "method": "Only actual QA-confirmed co-visible material pairs. Actual projected coplanar overlap clipped to microscopic plane band <=0.2mm; rear side split where actual opposing material covers exactly the same projection (both materials retained). All original PBR materials and named clear/lamp/emitting fixtures exact; original binary prefix untouched. Boundary vertices interpolate all indexed source attributes and normalize new normal/tangent only."
+    },
+    "secondary_receipt": null
+  }
+]

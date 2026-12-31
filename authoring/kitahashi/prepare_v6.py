@@ -11,7 +11,9 @@ def run(f,*args):subprocess.run([sys.executable,str(f),*map(str,args)],check=Tru
 run(K/'prepare_v5.py',D)
 repair=K/'architecture-repair-v6';target=W/'scene-native-v6.bin.gz'
 run(repair/'apply_native_patch.py',D/'scene.bin.gz',repair/'native-repair-r5.json',K/'manifests',target)
-shutil.copy2(target,D/'scene.bin.gz')
+target2=W/'scene-native-v6-backing.bin.gz'
+run(repair/'apply_native_patch.py',target,repair/'terrain-backing-final.json',K/'manifests',target2)
+shutil.copy2(target2,D/'scene.bin.gz')
 # Source-grounded fitted vegetation package is applied after the exact native repair.
 run(K/'props-contact-v6/install_contacts.py',D,'--check')
 run(K/'props-contact-v6/install_contacts.py',D)

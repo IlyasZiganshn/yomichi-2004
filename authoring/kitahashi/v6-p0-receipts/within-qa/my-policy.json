@@ -1,0 +1,81 @@
+{
+  "arch-kyoto-northwest": {
+    "sha256": "c4ac4fa3138d0065ba6fd6bb35f4665f8d8a52694d16a2cc7bdfc3f8d49ca8b4",
+    "sameFacing": []
+  },
+  "arch-kyoto-south": {
+    "sha256": "008fca29321cf734f5bcf886cf45b3abba74c6a417d1867773d44dd94ab53564",
+    "sameFacing": []
+  },
+  "arch-kyoto-gate": {
+    "sha256": "0d0996a697a8095585e8f14472e63900d3b6f3c9997bf869070c9b376882b70d",
+    "sameFacing": [
+      {
+        "materials": [
+          "Measured plaster-n",
+          "Recess paper"
+        ],
+        "keep": "Measured plaster-n",
+        "reason": "Physical lime plaster structural window return/frame masks underlying privacy paper; retain paper except exact overlaid rim."
+      },
+      {
+        "materials": [
+          "Measured boards",
+          "Measured plaster-s"
+        ],
+        "keep": "Measured boards",
+        "reason": "Author gate.py actual wood board sill (box boards y0-.22..-.16) owns face over broad wall return; remove only coincident plaster backing."
+      },
+      {
+        "materials": [
+          "Measured plaster-n",
+          "Measured plaster-s"
+        ],
+        "keep": "Measured plaster-n",
+        "reason": "Author gate.py explicit small plaster-n head cap above both N/S openings and physical bands; retain head cap surface over coincident plaster-s wall return."
+      },
+      {
+        "materials": [
+          "Physical Showa service counter 1",
+          "Physical Showa service counter 2"
+        ],
+        "keep": "Physical Showa service counter 1",
+        "reason": "Actual small donor service-counter finish surface (witness 0.00025 m\u00b2) over broad paired counter backing (witness .00162 m\u00b2), retain exact source trim."
+      }
+    ]
+  },
+  "arch-kyomanga": {
+    "sha256": "6a38a8e50c9146dfcf780a73b20292218fc86b6befc1019ad688e745e49f34dc",
+    "sameFacing": [
+      {
+        "materials": [
+          "Material_313",
+          "Material_310"
+        ],
+        "keep": "Material_313",
+        "reason": "Actual dark wooden eave/frame narrow finish (source texture median55/40/28) owns overlap with grey stucco backing (source texture median175/175/175); remove only projected backing patch."
+      }
+    ]
+  },
+  "arch-timber": {
+    "sha256": "023b4ce0207603a131950734a33fb63dabaf2cf56424a33645bcee047c8660c7",
+    "sameFacing": []
+  },
+  "arch-village": {
+    "sha256": "07f25108bea762924a935480712a19a26ba956118642333b4fd4409593e31f8e",
+    "sameFacing": [
+      {
+        "materials": [
+          "Y2004 timber",
+          "Y2004 lath"
+        ],
+        "keep": "Y2004 timber",
+        "reason": "Actual narrow timber structural frame/post surface (witness .00664 m\u00b2) in front of broad black lath infill (.28181 m\u00b2), preserve frame and crop only underlying infill."
+      }
+    ]
+  },
+  "arch-takeout": {
+    "sha256": "f2ac8b538909b207c931d37673a41ab6adb62055ff402964c1d7ae81bb1e5f25",
+    "sameFacing": []
+  }
+}

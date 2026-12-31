@@ -23,6 +23,14 @@ Preserve the original baseline: `assemble.py` verifies the source vertex ABI and
 
 The build and native metrics are **not** a claim of a particular owner's hardware FPS or visual parity. 10-minute browser gameplay and release hash evidence are separately measured; physical Safari/iPhone and Acer testing are distinct.
 
+## V6 source revision — quiet walk / physical lighting profiles
+
+V6 deliberately removes inhabitants for this release direction: no photographer or resident meshes, path agents, actor collision, or dialogue. Existing doors, stationary machines, train, self-service film archive and other environmental interactions remain. A restrained, legible hand-authored Japanese street-notice interface replaces the former HUD; player supports local audio files only (playlist, seek, volume and independent ambience, no upload, no bundled songs). Distance-driven visual walk sway is optional and respects reduced motion; disabling it does not change movement or collision.
+
+The repaired district uses source-bound triangle/contact and texture-coordinate repairs, physically fitted licensed black pine, beech, understory plants and pots, and independently audited geometry and walkable routes. Exact source provenance and proofs live in `authoring/kitahashi/v6-p0-receipts`, `architecture-repair-v6`, `props-contact-v6` and `nature-v6`. No guarantee of every pixel, every device, or Afterlight parity follows from a geometry scanner. The actual current published version is recorded separately upon verified deployment.
+
+The V6 wrapper replaces the historical V5 wrapper. Use `--mode day`, `--mode evening` or `--mode night` into fresh distinct work roots. Day preserves measured CC0 HDR environment; evening and night have separate physically modeled astronomical sky and real existing source-mesh lamp emissive transport. Only profiles whose entire native field, renderer, real browser walk and manifest gates pass should be exposed. See [sky source provenance](authoring/kitahashi/lighting-v6/SKY-SOURCES.md). Optional evening/night insect records are independently licensed field recordings with precise credits; the media player contains no protected music. No time-of-day tint or fake star overlay substitutes for a current bake.
+
 ## Rebuild
 Under Python 3.10+ / C++17, install the small build dependencies in requirements.txt. Run `python build.py`. Then `python -m http.server --bind 127.0.0.1 --directory build 8000` and open http://127.0.0.1:8000/ . The portable distribution includes a Windows starter and a localhost Python launcher. Normal game files load over HTTP(S), not file://.
 

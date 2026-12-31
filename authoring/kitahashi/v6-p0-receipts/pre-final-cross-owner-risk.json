@@ -1,0 +1,4770 @@
+{
+  "scope": "Exact static triangle projection and actual opaque occlusion ray test; no runtime mutation. World collider flood .25m, ordinary connected standing/crouched eye grid .5m plus reachable capture/action faces. For every selected exact-risk polygon not already proven exposed, centroid + inward vertex samples, 48 nearest actual eyes and up to 160 azimuth/range/height-stratified whole-map eyes. Hardware depth quantization and actual visual artifacts still require live camera. EXPOSED = clear actual geometric line of sight to both drawn opaque surfaces, not necessarily observed flicker; CONTINUOUS_BOX_OR_CULL_PROOF = exact complete outward closed-box contact whose interiors cannot contain a player eye, or impossible simultaneous front-facing single-sided exact opposing surfaces; SAMPLED_OCCLUDED_UNRESOLVED = all tested rays physically blocked but finite sampling is NOT proof of all possible camera positions and unresolved release risk. No actor/train dynamic surfaces audited here.",
+  "worldSha256": "ea2e5bd1ba4f83a185d554117da03f992d67d90fac7dbcee5d78b5aefca2ef06",
+  "geometrySceneSha256": "bb9a5591beca67fd52f2baca6fc5407e6351ef0e9ffe8d794ef38cc211a3bd99",
+  "placementSha256": "2060871088e1c5ed2f046b2a1b06e472f55f89f679e0da80356051526dd1d5d1",
+  "eyeSampling": {
+    "scope": "Actual static collision from ordinary main.js on crossing idle; 4-neighbour .25m flood, .50m eyes standing and crouched, nearest actual captures/actions. Finite samples/visual triage only; not physical browser gameplay or continuum proof.",
+    "grid": 0.25,
+    "connectedCells": 39509,
+    "walkableCells": 40919,
+    "eyePoints": 19840,
+    "spawnConnected": true,
+    "startComponents": [
+      1,
+      1
+    ],
+    "eyeHeights": [
+      1.605,
+      1.04
+    ],
+    "solids": 735
+  },
+  "classificationCounts": {
+    "EXPOSED": 1,
+    "CONTINUOUS_BOX_OR_CULL_PROOF": 11,
+    "SAMPLED_OCCLUDED_UNRESOLVED": 35
+  },
+  "globalRayStats": {
+    "pairsSeen": 768,
+    "pairsChecked": 677,
+    "continuousBoxOrCull": 35,
+    "points": 3123,
+    "raysBlocked": 364168,
+    "raysFacingCulled": 0,
+    "raysOpen": 1,
+    "pairsWithoutFacing": 0
+  },
+  "pairsCountsMatched": true,
+  "groups": [
+    {
+      "ownerA": 4,
+      "ownerB": 2790,
+      "matA": 6,
+      "matB": 241,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "Daylight backdrop terrain"
+      },
+      "sourceB": {
+        "kind": "imported",
+        "label": "district-road",
+        "instance": 507,
+        "model": "district-road",
+        "placement": {
+          "model": "district-road",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "yaw": 0,
+          "scale": 1
+        }
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "brown_mud_03",
+        "tile": 6,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "imported",
+        "model": "district-road",
+        "index": 1,
+        "label": "scanned concrete roadside gully",
+        "alpha": "OPAQUE",
+        "doubleSided": false,
+        "textureRoles": [
+          "base",
+          "metalRough",
+          "normal"
+        ],
+        "dynamic": false
+      },
+      "pairs": 92,
+      "sameWinding": 92,
+      "opposedWinding": 0,
+      "maxExactAreaM2": 0.054031,
+      "sumOverlapM2": 4.84,
+      "classification": "EXPOSED",
+      "stats": {
+        "pairsSeen": 92,
+        "pairsChecked": 1,
+        "continuousBoxOrCull": 0,
+        "points": 1,
+        "raysBlocked": 0,
+        "raysFacingCulled": 0,
+        "raysOpen": 1,
+        "pairsWithoutFacing": 0
+      },
+      "actualClearRayWitness": {
+        "ordinaryReachableEyeXYZ": [
+          35.0,
+          1.04,
+          22.0
+        ],
+        "sharedProjectedPatchPointXYZ": [
+          34.906,
+          -0.045,
+          21.8273
+        ],
+        "triangleA": {
+          "worldTriangleIndex": 57,
+          "sourceOwnerIndex": 4,
+          "sourceFaceIndex": 57,
+          "sourceOwner": {
+            "kind": "legacy",
+            "label": "Daylight backdrop terrain"
+          },
+          "material": {
+            "kind": "legacy",
+            "label": "brown_mud_03",
+            "tile": 6,
+            "legacyFlag": 0,
+            "alpha": "OPAQUE",
+            "doubleSided": true
+          },
+          "verticesWorldXYZ": [
+            [
+              -35.0,
+              -0.04500000178813934,
+              -51.0
+            ],
+            [
+              35.0,
+              -0.04500000178813934,
+              22.0
+            ],
+            [
+              35.0,
+              -0.04500000178813934,
+              -51.0
+            ]
+          ],
+          "outwardTriangleWindingNormal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "drawFlags": 0
+        },
+        "triangleB": {
+          "worldTriangleIndex": 1028432,
+          "sourceOwnerIndex": 2790,
+          "sourceFaceIndex": 3140,
+          "sourceOwner": {
+            "kind": "imported",
+            "label": "district-road",
+            "instance": 507,
+            "model": "district-road",
+            "placement": {
+              "model": "district-road",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "yaw": 0,
+              "scale": 1
+            }
+          },
+          "material": {
+            "kind": "imported",
+            "model": "district-road",
+            "index": 1,
+            "label": "scanned concrete roadside gully",
+            "alpha": "OPAQUE",
+            "doubleSided": false,
+            "textureRoles": [
+              "base",
+              "metalRough",
+              "normal"
+            ],
+            "dynamic": false
+          },
+          "verticesWorldXYZ": [
+            [
+              34.57347106933594,
+              -0.04500000178813934,
+              21.67181396484375
+            ],
+            [
+              34.57347106933594,
+              -0.04500000178813934,
+              21.871814727783203
+            ],
+            [
+              35.11377716064453,
+              -0.04500000178813934,
+              21.871814727783203
+            ]
+          ],
+          "outwardTriangleWindingNormal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "drawFlags": 0,
+          "primitive": {
+            "model": "district-road",
+            "node": 0,
+            "mesh": 0,
+            "primitive": 1,
+            "material": 1,
+            "materialLabel": "scanned concrete roadside gully",
+            "firstFace": 784,
+            "faces": 5132
+          },
+          "primitiveLocalFaceIndex": 2356
+        }
+      }
+    },
+    {
+      "ownerA": 1276,
+      "ownerB": 1279,
+      "matA": 0,
+      "matB": 22,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "E2 Nakatani | kitchen and open genkan | countertop substructure"
+      },
+      "sourceB": {
+        "kind": "legacy",
+        "label": "E2 Nakatani | kitchen and open genkan | rim surrounding genuine sink void"
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "neutral",
+        "tile": 0,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "legacy",
+        "label": "neutral",
+        "tile": 0,
+        "legacyFlag": 4,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "pairs": 4,
+      "sameWinding": 0,
+      "opposedWinding": 4,
+      "maxExactAreaM2": 0.0466631,
+      "sumOverlapM2": 0.1192,
+      "classification": "CONTINUOUS_BOX_OR_CULL_PROOF",
+      "stats": {
+        "pairsSeen": 4,
+        "pairsChecked": 4,
+        "continuousBoxOrCull": 4,
+        "points": 0,
+        "raysBlocked": 0,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      }
+    },
+    {
+      "ownerA": 880,
+      "ownerB": 881,
+      "matA": 5,
+      "matB": 3,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "Kosen west | Morita timber family house | side panel"
+      },
+      "sourceB": {
+        "kind": "legacy",
+        "label": "Kosen west | Morita timber family house | street header"
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "japanese_wooden_wall",
+        "tile": 5,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "legacy",
+        "label": "japanese_cedar_planks",
+        "tile": 3,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "pairs": 4,
+      "sameWinding": 4,
+      "opposedWinding": 0,
+      "maxExactAreaM2": 0.0366978,
+      "sumOverlapM2": 0.0701994,
+      "classification": "CONTINUOUS_BOX_OR_CULL_PROOF",
+      "stats": {
+        "pairsSeen": 4,
+        "pairsChecked": 4,
+        "continuousBoxOrCull": 4,
+        "points": 0,
+        "raysBlocked": 0,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      }
+    },
+    {
+      "ownerA": 272,
+      "ownerB": 273,
+      "matA": 0,
+      "matB": 2,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "E1 Hoshino Shashinkan | jamb separating fixed sash"
+      },
+      "sourceB": {
+        "kind": "legacy",
+        "label": "E1 Hoshino Shashinkan | side display sill"
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "neutral",
+        "tile": 0,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "legacy",
+        "label": "beige_wall_001",
+        "tile": 2,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "pairs": 4,
+      "sameWinding": 0,
+      "opposedWinding": 4,
+      "maxExactAreaM2": 0.0357595,
+      "sumOverlapM2": 0.07245,
+      "classification": "SAMPLED_OCCLUDED_UNRESOLVED",
+      "stats": {
+        "pairsSeen": 4,
+        "pairsChecked": 4,
+        "continuousBoxOrCull": 0,
+        "points": 19,
+        "raysBlocked": 2693,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      },
+      "representativeActualOccluder": {
+        "ordinaryReachableEyeXYZ": [
+          -10.5,
+          1.04,
+          14.5
+        ],
+        "patchPointXYZ": [
+          3.68216,
+          0.293766,
+          9.54
+        ],
+        "triangle": {
+          "worldTriangleIndex": 4561,
+          "sourceOwnerIndex": 273,
+          "sourceFaceIndex": 14119,
+          "sourceOwner": {
+            "kind": "legacy",
+            "label": "E1 Hoshino Shashinkan | side display sill"
+          },
+          "material": {
+            "kind": "legacy",
+            "label": "beige_wall_001",
+            "tile": 2,
+            "legacyFlag": 0,
+            "alpha": "OPAQUE",
+            "doubleSided": true
+          },
+          "verticesWorldXYZ": [
+            [
+              3.680000066757202,
+              0.14499999582767487,
+              9.539999961853027
+            ],
+            [
+              3.680000066757202,
+              0.46000000834465027,
+              11.289999961853027
+            ],
+            [
+              3.680000066757202,
+              0.46000000834465027,
+              9.539999961853027
+            ]
+          ],
+          "outwardTriangleWindingNormal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "drawFlags": 0
+        },
+        "occluderDistanceFromPatchM": 0.00229168
+      }
+    },
+    {
+      "ownerA": 856,
+      "ownerB": 860,
+      "matA": 5,
+      "matB": 3,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "Kosen west | Morita timber family house | wooden dwelling left end"
+      },
+      "sourceB": {
+        "kind": "legacy",
+        "label": "Kosen west | Morita timber family house | sill and threshold"
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "japanese_wooden_wall",
+        "tile": 5,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "legacy",
+        "label": "japanese_cedar_planks",
+        "tile": 3,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "pairs": 4,
+      "sameWinding": 0,
+      "opposedWinding": 4,
+      "maxExactAreaM2": 0.0315378,
+      "sumOverlapM2": 0.0596696,
+      "classification": "SAMPLED_OCCLUDED_UNRESOLVED",
+      "stats": {
+        "pairsSeen": 4,
+        "pairsChecked": 4,
+        "continuousBoxOrCull": 0,
+        "points": 19,
+        "raysBlocked": 2433,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      },
+      "representativeActualOccluder": {
+        "ordinaryReachableEyeXYZ": [
+          -14.0,
+          1.04,
+          18.0
+        ],
+        "patchPointXYZ": [
+          -10.34,
+          0.537572,
+          -31.8734
+        ],
+        "triangle": {
+          "worldTriangleIndex": 31119,
+          "sourceOwnerIndex": 856,
+          "sourceFaceIndex": 153191,
+          "sourceOwner": {
+            "kind": "legacy",
+            "label": "Kosen west | Morita timber family house | wooden dwelling left end"
+          },
+          "material": {
+            "kind": "legacy",
+            "label": "japanese_wooden_wall",
+            "tile": 5,
+            "legacyFlag": 0,
+            "alpha": "OPAQUE",
+            "doubleSided": true
+          },
+          "verticesWorldXYZ": [
+            [
+              -10.479999542236328,
+              0.20499999821186066,
+              -31.860000610351562
+            ],
+            [
+              -10.34000015258789,
+              0.20499999821186066,
+              -31.860000610351562
+            ],
+            [
+              -10.34000015258789,
+              2.819999933242798,
+              -31.860000610351562
+            ]
+          ],
+          "outwardTriangleWindingNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "drawFlags": 0
+        },
+        "occluderDistanceFromPatchM": 0.0134315
+      }
+    },
+    {
+      "ownerA": 855,
+      "ownerB": 874,
+      "matA": 3,
+      "matB": 5,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "Kosen west | Morita timber family house | wooden dwelling floor"
+      },
+      "sourceB": {
+        "kind": "legacy",
+        "label": "Kosen west | Morita timber family house | front timber divider"
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "japanese_cedar_planks",
+        "tile": 3,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "legacy",
+        "label": "japanese_wooden_wall",
+        "tile": 5,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "pairs": 2,
+      "sameWinding": 0,
+      "opposedWinding": 2,
+      "maxExactAreaM2": 0.0243085,
+      "sumOverlapM2": 0.0434993,
+      "classification": "CONTINUOUS_BOX_OR_CULL_PROOF",
+      "stats": {
+        "pairsSeen": 2,
+        "pairsChecked": 2,
+        "continuousBoxOrCull": 2,
+        "points": 0,
+        "raysBlocked": 0,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      }
+    },
+    {
+      "ownerA": 874,
+      "ownerB": 881,
+      "matA": 5,
+      "matB": 3,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "Kosen west | Morita timber family house | front timber divider"
+      },
+      "sourceB": {
+        "kind": "legacy",
+        "label": "Kosen west | Morita timber family house | street header"
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "japanese_wooden_wall",
+        "tile": 5,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "legacy",
+        "label": "japanese_cedar_planks",
+        "tile": 3,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "pairs": 4,
+      "sameWinding": 4,
+      "opposedWinding": 0,
+      "maxExactAreaM2": 0.021145,
+      "sumOverlapM2": 0.0492995,
+      "classification": "SAMPLED_OCCLUDED_UNRESOLVED",
+      "stats": {
+        "pairsSeen": 4,
+        "pairsChecked": 4,
+        "continuousBoxOrCull": 2,
+        "points": 9,
+        "raysBlocked": 1224,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      },
+      "representativeActualOccluder": {
+        "ordinaryReachableEyeXYZ": [
+          -14.5,
+          1.605,
+          -31.0
+        ],
+        "patchPointXYZ": [
+          -8.55956,
+          2.8,
+          -31.8629
+        ],
+        "triangle": {
+          "worldTriangleIndex": 31604,
+          "sourceOwnerIndex": 874,
+          "sourceFaceIndex": 153680,
+          "sourceOwner": {
+            "kind": "legacy",
+            "label": "Kosen west | Morita timber family house | front timber divider"
+          },
+          "material": {
+            "kind": "legacy",
+            "label": "japanese_wooden_wall",
+            "tile": 5,
+            "legacyFlag": 0,
+            "alpha": "OPAQUE",
+            "doubleSided": true
+          },
+          "verticesWorldXYZ": [
+            [
+              -8.579999923706055,
+              0.20499999821186066,
+              -32.0099983215332
+            ],
+            [
+              -8.579999923706055,
+              2.799999952316284,
+              -31.84000015258789
+            ],
+            [
+              -8.579999923706055,
+              2.799999952316284,
+              -32.0099983215332
+            ]
+          ],
+          "outwardTriangleWindingNormal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "drawFlags": 0
+        },
+        "occluderDistanceFromPatchM": 0.0210629
+      }
+    },
+    {
+      "ownerA": 1229,
+      "ownerB": 1231,
+      "matA": 15,
+      "matB": 16,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "E2 Nakatani | kitchen and open genkan | entry head"
+      },
+      "sourceB": {
+        "kind": "legacy",
+        "label": "E2 Nakatani | kitchen and open genkan | return between entrance and kitchen lime render core"
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "rough_wood",
+        "tile": 21,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "legacy",
+        "label": "plastered_wall",
+        "tile": 22,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "pairs": 2,
+      "sameWinding": 2,
+      "opposedWinding": 0,
+      "maxExactAreaM2": 0.0169332,
+      "sumOverlapM2": 0.018744,
+      "classification": "SAMPLED_OCCLUDED_UNRESOLVED",
+      "stats": {
+        "pairsSeen": 2,
+        "pairsChecked": 2,
+        "continuousBoxOrCull": 0,
+        "points": 9,
+        "raysBlocked": 1287,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      },
+      "representativeActualOccluder": {
+        "ordinaryReachableEyeXYZ": [
+          4.5,
+          1.605,
+          6.0
+        ],
+        "patchPointXYZ": [
+          4.02886,
+          2.58,
+          -0.0839712
+        ],
+        "triangle": {
+          "worldTriangleIndex": 46215,
+          "sourceOwnerIndex": 1230,
+          "sourceFaceIndex": 186397,
+          "sourceOwner": {
+            "kind": "legacy",
+            "label": "E2 Nakatani | kitchen and open genkan | entry head saw-cut end"
+          },
+          "material": {
+            "kind": "legacy",
+            "label": "rough_wood",
+            "tile": 21,
+            "legacyFlag": 0,
+            "alpha": "OPAQUE",
+            "doubleSided": true
+          },
+          "verticesWorldXYZ": [
+            [
+              3.9600000381469727,
+              2.4600000381469727,
+              -0.06499999761581421
+            ],
+            [
+              4.05620002746582,
+              2.5799999237060547,
+              -0.06499999761581421
+            ],
+            [
+              3.863800048828125,
+              2.5799999237060547,
+              -0.06499999761581421
+            ]
+          ],
+          "outwardTriangleWindingNormal": [
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "drawFlags": 0
+        },
+        "occluderDistanceFromPatchM": 0.019269
+      }
+    },
+    {
+      "ownerA": 514,
+      "ownerB": 2837,
+      "matA": 4,
+      "matB": 585,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "E3 Hinata laundry | laundry hall floor"
+      },
+      "sourceB": {
+        "kind": "imported",
+        "label": "Hinata: tiled coin laundry, brushed-aluminium double entrance",
+        "instance": 554,
+        "model": "aki-hinata",
+        "placement": {
+          "model": "aki-hinata",
+          "position": [
+            3.59,
+            0,
+            -7.055
+          ],
+          "yaw": -1.5707963267948966,
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "label": "Hinata: tiled coin laundry, brushed-aluminium double entrance"
+        }
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "grey_roof_tiles",
+        "tile": 4,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "imported",
+        "model": "aki-hinata",
+        "index": 8,
+        "label": "MAT_CLS_Final_apartment_tile",
+        "alpha": "OPAQUE",
+        "doubleSided": true,
+        "textureRoles": [
+          "base",
+          "metalRough",
+          "normal"
+        ],
+        "dynamic": false
+      },
+      "pairs": 5,
+      "sameWinding": 0,
+      "opposedWinding": 5,
+      "maxExactAreaM2": 0.0165889,
+      "sumOverlapM2": 0.05049,
+      "classification": "SAMPLED_OCCLUDED_UNRESOLVED",
+      "stats": {
+        "pairsSeen": 5,
+        "pairsChecked": 5,
+        "continuousBoxOrCull": 0,
+        "points": 23,
+        "raysBlocked": 3250,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      },
+      "representativeActualOccluder": {
+        "ordinaryReachableEyeXYZ": [
+          -2.5,
+          1.04,
+          -10.0
+        ],
+        "patchPointXYZ": [
+          3.60213,
+          0.145,
+          -9.9365
+        ],
+        "triangle": {
+          "worldTriangleIndex": 1736731,
+          "sourceOwnerIndex": 2837,
+          "sourceFaceIndex": 4560,
+          "sourceOwner": {
+            "kind": "imported",
+            "label": "Hinata: tiled coin laundry, brushed-aluminium double entrance",
+            "instance": 554,
+            "model": "aki-hinata",
+            "placement": {
+              "model": "aki-hinata",
+              "position": [
+                3.59,
+                0,
+                -7.055
+              ],
+              "yaw": -1.5707963267948966,
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "label": "Hinata: tiled coin laundry, brushed-aluminium double entrance"
+            }
+          },
+          "material": {
+            "kind": "imported",
+            "model": "aki-hinata",
+            "index": 8,
+            "label": "MAT_CLS_Final_apartment_tile",
+            "alpha": "OPAQUE",
+            "doubleSided": true,
+            "textureRoles": [
+              "base",
+              "metalRough",
+              "normal"
+            ],
+            "dynamic": false
+          },
+          "verticesWorldXYZ": [
+            [
+              3.5899999141693115,
+              0.14500002562999725,
+              -9.920000076293945
+            ],
+            [
+              3.5899999141693115,
+              0.4568750262260437,
+              -9.946249961853027
+            ],
+            [
+              3.5899999141693115,
+              0.14500002562999725,
+              -10.130000114440918
+            ]
+          ],
+          "outwardTriangleWindingNormal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "drawFlags": 4,
+          "primitive": {
+            "model": "aki-hinata",
+            "node": 0,
+            "mesh": 0,
+            "primitive": 8,
+            "material": 8,
+            "materialLabel": "MAT_CLS_Final_apartment_tile",
+            "firstFace": 4258,
+            "faces": 1562
+          },
+          "primitiveLocalFaceIndex": 302
+        },
+        "occluderDistanceFromPatchM": 0.0122561
+      }
+    },
+    {
+      "ownerA": 1406,
+      "ownerB": 1504,
+      "matA": 2,
+      "matB": 0,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "North trade lane | Moriyama cycle repairs | level public workshop floor"
+      },
+      "sourceB": {
+        "kind": "legacy",
+        "label": "North trade lane | Moriyama cycle repairs | pump pedal foot bar"
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "beige_wall_001",
+        "tile": 2,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "legacy",
+        "label": "neutral",
+        "tile": 0,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "pairs": 2,
+      "sameWinding": 0,
+      "opposedWinding": 2,
+      "maxExactAreaM2": 0.015964,
+      "sumOverlapM2": 0.0319279,
+      "classification": "CONTINUOUS_BOX_OR_CULL_PROOF",
+      "stats": {
+        "pairsSeen": 2,
+        "pairsChecked": 2,
+        "continuousBoxOrCull": 2,
+        "points": 0,
+        "raysBlocked": 0,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      }
+    },
+    {
+      "ownerA": 273,
+      "ownerB": 288,
+      "matA": 2,
+      "matB": 22,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "E1 Hoshino Shashinkan | side display sill"
+      },
+      "sourceB": {
+        "kind": "legacy",
+        "label": "E1 Hoshino Shashinkan | shoe rail beneath fixed sash"
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "beige_wall_001",
+        "tile": 2,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "legacy",
+        "label": "neutral",
+        "tile": 0,
+        "legacyFlag": 4,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "pairs": 2,
+      "sameWinding": 2,
+      "opposedWinding": 0,
+      "maxExactAreaM2": 0.01392,
+      "sumOverlapM2": 0.0232,
+      "classification": "SAMPLED_OCCLUDED_UNRESOLVED",
+      "stats": {
+        "pairsSeen": 2,
+        "pairsChecked": 2,
+        "continuousBoxOrCull": 0,
+        "points": 9,
+        "raysBlocked": 1249,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      },
+      "representativeActualOccluder": {
+        "ordinaryReachableEyeXYZ": [
+          2.5,
+          1.04,
+          10.5
+        ],
+        "patchPointXYZ": [
+          3.92,
+          0.155,
+          10.362
+        ],
+        "triangle": {
+          "worldTriangleIndex": 4668,
+          "sourceOwnerIndex": 282,
+          "sourceFaceIndex": 14236,
+          "sourceOwner": {
+            "kind": "legacy",
+            "label": "E1 Hoshino Shashinkan | open door parked behind corner display sill"
+          },
+          "material": {
+            "kind": "legacy",
+            "label": "concrete_floor_02",
+            "tile": 7,
+            "legacyFlag": 0,
+            "alpha": "OPAQUE",
+            "doubleSided": true
+          },
+          "verticesWorldXYZ": [
+            [
+              3.9719998836517334,
+              0.1599999964237213,
+              9.550000190734863
+            ],
+            [
+              3.9719998836517334,
+              0.1599999964237213,
+              10.710000038146973
+            ],
+            [
+              3.8420000076293945,
+              0.1599999964237213,
+              10.710000038146973
+            ]
+          ],
+          "outwardTriangleWindingNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "drawFlags": 0
+        },
+        "occluderDistanceFromPatchM": 0.00948524
+      }
+    },
+    {
+      "ownerA": 329,
+      "ownerB": 664,
+      "matA": 3,
+      "matB": 0,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "E1 Hoshino Shashinkan | window display case edge trimmed top"
+      },
+      "sourceB": {
+        "kind": "legacy",
+        "label": "E1 Hoshino Shashinkan | north-facing bay display rear panel"
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "japanese_cedar_planks",
+        "tile": 3,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "legacy",
+        "label": "neutral",
+        "tile": 0,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "pairs": 4,
+      "sameWinding": 0,
+      "opposedWinding": 4,
+      "maxExactAreaM2": 0.011634,
+      "sumOverlapM2": 0.0214,
+      "classification": "CONTINUOUS_BOX_OR_CULL_PROOF",
+      "stats": {
+        "pairsSeen": 4,
+        "pairsChecked": 4,
+        "continuousBoxOrCull": 4,
+        "points": 0,
+        "raysBlocked": 0,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      }
+    },
+    {
+      "ownerA": 912,
+      "ownerB": 940,
+      "matA": 23,
+      "matB": 22,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "Kosen east | sheet-metal repair works | main fabrication hall floor"
+      },
+      "sourceB": {
+        "kind": "legacy",
+        "label": "Kosen east | sheet-metal repair works | L inside return"
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "beige_wall_001",
+        "tile": 2,
+        "legacyFlag": 4,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "legacy",
+        "label": "neutral",
+        "tile": 0,
+        "legacyFlag": 4,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "pairs": 2,
+      "sameWinding": 0,
+      "opposedWinding": 2,
+      "maxExactAreaM2": 0.0101405,
+      "sumOverlapM2": 0.0111999,
+      "classification": "CONTINUOUS_BOX_OR_CULL_PROOF",
+      "stats": {
+        "pairsSeen": 2,
+        "pairsChecked": 2,
+        "continuousBoxOrCull": 2,
+        "points": 0,
+        "raysBlocked": 0,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      }
+    },
+    {
+      "ownerA": 2036,
+      "ownerB": 2042,
+      "matA": 7,
+      "matB": 5,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "West goods loading terrace"
+      },
+      "sourceB": {
+        "kind": "legacy",
+        "label": "West freight terrace | timber store end"
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "concrete_floor_02",
+        "tile": 7,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "legacy",
+        "label": "japanese_wooden_wall",
+        "tile": 5,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "pairs": 12,
+      "sameWinding": 0,
+      "opposedWinding": 12,
+      "maxExactAreaM2": 0.0100267,
+      "sumOverlapM2": 1.13003,
+      "classification": "SAMPLED_OCCLUDED_UNRESOLVED",
+      "stats": {
+        "pairsSeen": 12,
+        "pairsChecked": 12,
+        "continuousBoxOrCull": 0,
+        "points": 61,
+        "raysBlocked": 3110,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      },
+      "representativeActualOccluder": {
+        "ordinaryReachableEyeXYZ": [
+          -17.0,
+          1.04,
+          -41.0
+        ],
+        "patchPointXYZ": [
+          -78.02,
+          7.17195,
+          -35.7488
+        ],
+        "triangle": {
+          "worldTriangleIndex": 83027,
+          "sourceOwnerIndex": 2035,
+          "sourceFaceIndex": 336573,
+          "sourceOwner": {
+            "kind": "legacy",
+            "label": "Bridge soffit and crown | occupied original structure"
+          },
+          "material": {
+            "kind": "legacy",
+            "label": "concrete_floor_02",
+            "tile": 7,
+            "legacyFlag": 0,
+            "alpha": "OPAQUE",
+            "doubleSided": true
+          },
+          "verticesWorldXYZ": [
+            [
+              -78.32010650634766,
+              7.079999923706055,
+              -33.21730041503906
+            ],
+            [
+              -74.55519104003906,
+              7.079999923706055,
+              -38.91511154174805
+            ],
+            [
+              -76.43199920654297,
+              7.079999923706055,
+              -39.46836853027344
+            ]
+          ],
+          "outwardTriangleWindingNormal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "drawFlags": 0
+        },
+        "occluderDistanceFromPatchM": 0.923012
+      }
+    },
+    {
+      "ownerA": 2792,
+      "ownerB": 2793,
+      "matA": 263,
+      "matB": 275,
+      "category": 0,
+      "sourceA": {
+        "kind": "imported",
+        "label": "arcade-entry",
+        "instance": 509,
+        "model": "arcade-entry",
+        "placement": {
+          "model": "arcade-entry",
+          "position": [
+            20.05,
+            0.045,
+            23.95
+          ],
+          "yaw": 0,
+          "scale": [
+            1,
+            0.73,
+            1
+          ]
+        }
+      },
+      "sourceB": {
+        "kind": "imported",
+        "label": "arcade-span",
+        "instance": 510,
+        "model": "arcade-span",
+        "placement": {
+          "model": "arcade-span",
+          "position": [
+            24.54,
+            0.045,
+            23.95
+          ],
+          "yaw": 0,
+          "scale": [
+            1,
+            0.73,
+            1
+          ]
+        }
+      },
+      "materialA": {
+        "kind": "imported",
+        "model": "arcade-entry",
+        "index": 5,
+        "label": "MAT_ARC_arcade-end-span_roof",
+        "alpha": "OPAQUE",
+        "doubleSided": true,
+        "textureRoles": [
+          "base",
+          "metalRough",
+          "ao"
+        ],
+        "dynamic": false
+      },
+      "materialB": {
+        "kind": "imported",
+        "model": "arcade-span",
+        "index": 5,
+        "label": "MAT_ARC_arcade-straight-span_roof",
+        "alpha": "OPAQUE",
+        "doubleSided": true,
+        "textureRoles": [
+          "base",
+          "metalRough",
+          "ao"
+        ],
+        "dynamic": false
+      },
+      "pairs": 16,
+      "sameWinding": 16,
+      "opposedWinding": 0,
+      "maxExactAreaM2": 0.0088322,
+      "sumOverlapM2": 0.0683683,
+      "classification": "SAMPLED_OCCLUDED_UNRESOLVED",
+      "stats": {
+        "pairsSeen": 16,
+        "pairsChecked": 16,
+        "continuousBoxOrCull": 0,
+        "points": 96,
+        "raysBlocked": 10164,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      },
+      "representativeActualOccluder": {
+        "ordinaryReachableEyeXYZ": [
+          21.5,
+          1.04,
+          21.0
+        ],
+        "patchPointXYZ": [
+          21.8425,
+          4.97405,
+          20.615
+        ],
+        "triangle": {
+          "worldTriangleIndex": 1064739,
+          "sourceOwnerIndex": 2792,
+          "sourceFaceIndex": 17467,
+          "sourceOwner": {
+            "kind": "imported",
+            "label": "arcade-entry",
+            "instance": 509,
+            "model": "arcade-entry",
+            "placement": {
+              "model": "arcade-entry",
+              "position": [
+                20.05,
+                0.045,
+                23.95
+              ],
+              "yaw": 0,
+              "scale": [
+                1,
+                0.73,
+                1
+              ]
+            }
+          },
+          "material": {
+            "kind": "imported",
+            "model": "arcade-entry",
+            "index": 5,
+            "label": "MAT_ARC_arcade-end-span_roof",
+            "alpha": "OPAQUE",
+            "doubleSided": true,
+            "textureRoles": [
+              "base",
+              "metalRough",
+              "ao"
+            ],
+            "dynamic": false
+          },
+          "verticesWorldXYZ": [
+            [
+              18.298500061035156,
+              4.8557000160217285,
+              21.450000762939453
+            ],
+            [
+              18.298500061035156,
+              4.973229885101318,
+              20.614999771118164
+            ],
+            [
+              21.851499557495117,
+              4.973229885101318,
+              20.614999771118164
+            ]
+          ],
+          "outwardTriangleWindingNormal": [
+            0.0,
+            -0.9902389328798933,
+            -0.1393802561659656
+          ],
+          "drawFlags": 4,
+          "primitive": {
+            "model": "arcade-entry",
+            "node": 0,
+            "mesh": 0,
+            "primitive": 5,
+            "material": 5,
+            "materialLabel": "MAT_ARC_arcade-end-span_roof",
+            "firstFace": 17463,
+            "faces": 432
+          },
+          "primitiveLocalFaceIndex": 4
+        },
+        "occluderDistanceFromPatchM": 0.00083518
+      }
+    },
+    {
+      "ownerA": 883,
+      "ownerB": 887,
+      "matA": 2,
+      "matB": 5,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "Kosen west | Morita timber family house | upper tansu room right end"
+      },
+      "sourceB": {
+        "kind": "legacy",
+        "label": "Kosen west | Morita timber family house | gable tie and upper wall"
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "beige_wall_001",
+        "tile": 2,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "legacy",
+        "label": "japanese_wooden_wall",
+        "tile": 5,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "pairs": 1,
+      "sameWinding": 1,
+      "opposedWinding": 0,
+      "maxExactAreaM2": 0.0081562,
+      "sumOverlapM2": 0.0081562,
+      "classification": "SAMPLED_OCCLUDED_UNRESOLVED",
+      "stats": {
+        "pairsSeen": 1,
+        "pairsChecked": 1,
+        "continuousBoxOrCull": 0,
+        "points": 5,
+        "raysBlocked": 690,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      },
+      "representativeActualOccluder": {
+        "ordinaryReachableEyeXYZ": [
+          -6.0,
+          1.04,
+          -32.5
+        ],
+        "patchPointXYZ": [
+          -6.61653,
+          5.2,
+          -32.3413
+        ],
+        "triangle": {
+          "worldTriangleIndex": 31827,
+          "sourceOwnerIndex": 885,
+          "sourceFaceIndex": 153911,
+          "sourceOwner": {
+            "kind": "legacy",
+            "label": "Kosen west | Morita timber family house | upper tansu room ceiling"
+          },
+          "material": {
+            "kind": "legacy",
+            "label": "beige_wall_001",
+            "tile": 2,
+            "legacyFlag": 0,
+            "alpha": "OPAQUE",
+            "doubleSided": true
+          },
+          "verticesWorldXYZ": [
+            [
+              -10.359999656677246,
+              5.188000202178955,
+              -32.15999984741211
+            ],
+            [
+              -6.510000228881836,
+              5.188000202178955,
+              -32.15999984741211
+            ],
+            [
+              -6.510000228881836,
+              5.188000202178955,
+              -37.779998779296875
+            ]
+          ],
+          "outwardTriangleWindingNormal": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "drawFlags": 0
+        },
+        "occluderDistanceFromPatchM": 0.0121393
+      }
+    },
+    {
+      "ownerA": 887,
+      "ownerB": 888,
+      "matA": 5,
+      "matB": 2,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "Kosen west | Morita timber family house | gable tie and upper wall"
+      },
+      "sourceB": {
+        "kind": "legacy",
+        "label": "Kosen west | Morita timber family house | plaster bay"
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "japanese_wooden_wall",
+        "tile": 5,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "legacy",
+        "label": "beige_wall_001",
+        "tile": 2,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "pairs": 5,
+      "sameWinding": 5,
+      "opposedWinding": 0,
+      "maxExactAreaM2": 0.00713948,
+      "sumOverlapM2": 0.0208454,
+      "classification": "SAMPLED_OCCLUDED_UNRESOLVED",
+      "stats": {
+        "pairsSeen": 5,
+        "pairsChecked": 5,
+        "continuousBoxOrCull": 0,
+        "points": 25,
+        "raysBlocked": 3400,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      },
+      "representativeActualOccluder": {
+        "ordinaryReachableEyeXYZ": [
+          -6.5,
+          1.04,
+          -31.0
+        ],
+        "patchPointXYZ": [
+          -6.6808,
+          4.6635,
+          -32.38
+        ],
+        "triangle": {
+          "worldTriangleIndex": 31849,
+          "sourceOwnerIndex": 887,
+          "sourceFaceIndex": 153933,
+          "sourceOwner": {
+            "kind": "legacy",
+            "label": "Kosen west | Morita timber family house | gable tie and upper wall"
+          },
+          "material": {
+            "kind": "legacy",
+            "label": "japanese_wooden_wall",
+            "tile": 5,
+            "legacyFlag": 0,
+            "alpha": "OPAQUE",
+            "doubleSided": true
+          },
+          "verticesWorldXYZ": [
+            [
+              -10.25,
+              4.659999847412109,
+              -32.380001068115234
+            ],
+            [
+              -6.610000133514404,
+              4.659999847412109,
+              -32.380001068115234
+            ],
+            [
+              -6.610000133514404,
+              4.659999847412109,
+              -32.130001068115234
+            ]
+          ],
+          "outwardTriangleWindingNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "drawFlags": 0
+        },
+        "occluderDistanceFromPatchM": 0.00374937
+      }
+    },
+    {
+      "ownerA": 421,
+      "ownerB": 422,
+      "matA": 25,
+      "matB": 0,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "W2 Kikuya ramen | tile cook line"
+      },
+      "sourceB": {
+        "kind": "legacy",
+        "label": "W2 Kikuya ramen | hob"
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "grey_roof_tiles",
+        "tile": 4,
+        "legacyFlag": 4,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "legacy",
+        "label": "neutral",
+        "tile": 0,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "pairs": 46,
+      "sameWinding": 0,
+      "opposedWinding": 46,
+      "maxExactAreaM2": 0.00702953,
+      "sumOverlapM2": 0.295214,
+      "classification": "SAMPLED_OCCLUDED_UNRESOLVED",
+      "stats": {
+        "pairsSeen": 46,
+        "pairsChecked": 46,
+        "continuousBoxOrCull": 0,
+        "points": 188,
+        "raysBlocked": 25027,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      },
+      "representativeActualOccluder": {
+        "ordinaryReachableEyeXYZ": [
+          0.5,
+          1.605,
+          -13.0
+        ],
+        "patchPointXYZ": [
+          -7.23401,
+          1.09,
+          -0.105181
+        ],
+        "triangle": {
+          "worldTriangleIndex": 9072,
+          "sourceOwnerIndex": 422,
+          "sourceFaceIndex": 22960,
+          "sourceOwner": {
+            "kind": "legacy",
+            "label": "W2 Kikuya ramen | hob"
+          },
+          "material": {
+            "kind": "legacy",
+            "label": "neutral",
+            "tile": 0,
+            "legacyFlag": 0,
+            "alpha": "OPAQUE",
+            "doubleSided": true
+          },
+          "verticesWorldXYZ": [
+            [
+              -7.22776985168457,
+              1.090000033378601,
+              -0.10572999715805054
+            ],
+            [
+              -7.299950122833252,
+              1.090000033378601,
+              -0.14048999547958374
+            ],
+            [
+              -7.299950122833252,
+              1.1299999952316284,
+              -0.14048999547958374
+            ]
+          ],
+          "outwardTriangleWindingNormal": [
+            0.43388183177469314,
+            0.0,
+            -0.9009697864278451
+          ],
+          "drawFlags": 0
+        },
+        "occluderDistanceFromPatchM": 0.00321674
+      }
+    },
+    {
+      "ownerA": 882,
+      "ownerB": 887,
+      "matA": 2,
+      "matB": 5,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "Kosen west | Morita timber family house | upper tansu room left end"
+      },
+      "sourceB": {
+        "kind": "legacy",
+        "label": "Kosen west | Morita timber family house | gable tie and upper wall"
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "beige_wall_001",
+        "tile": 2,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "legacy",
+        "label": "japanese_wooden_wall",
+        "tile": 5,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "pairs": 1,
+      "sameWinding": 1,
+      "opposedWinding": 0,
+      "maxExactAreaM2": 0.00659998,
+      "sumOverlapM2": 0.00659998,
+      "classification": "SAMPLED_OCCLUDED_UNRESOLVED",
+      "stats": {
+        "pairsSeen": 1,
+        "pairsChecked": 1,
+        "continuousBoxOrCull": 0,
+        "points": 5,
+        "raysBlocked": 670,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      },
+      "representativeActualOccluder": {
+        "ordinaryReachableEyeXYZ": [
+          4.5,
+          1.605,
+          -29.0
+        ],
+        "patchPointXYZ": [
+          -10.2253,
+          5.2,
+          -32.1985
+        ],
+        "triangle": {
+          "worldTriangleIndex": 31800,
+          "sourceOwnerIndex": 882,
+          "sourceFaceIndex": 153880,
+          "sourceOwner": {
+            "kind": "legacy",
+            "label": "Kosen west | Morita timber family house | upper tansu room left end"
+          },
+          "material": {
+            "kind": "legacy",
+            "label": "beige_wall_001",
+            "tile": 2,
+            "legacyFlag": 0,
+            "alpha": "OPAQUE",
+            "doubleSided": true
+          },
+          "verticesWorldXYZ": [
+            [
+              -10.220000267028809,
+              2.9700000286102295,
+              -32.15999984741211
+            ],
+            [
+              -10.220000267028809,
+              5.199999809265137,
+              -37.779998779296875
+            ],
+            [
+              -10.220000267028809,
+              5.199999809265137,
+              -32.15999984741211
+            ]
+          ],
+          "outwardTriangleWindingNormal": [
+            1.0,
+            -0.0,
+            0.0
+          ],
+          "drawFlags": 0
+        },
+        "occluderDistanceFromPatchM": 0.00552273
+      }
+    },
+    {
+      "ownerA": 245,
+      "ownerB": 2838,
+      "matA": 2,
+      "matB": 604,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "E1 Hoshino Shashinkan | west end party wall"
+      },
+      "sourceB": {
+        "kind": "imported",
+        "label": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom",
+        "instance": 555,
+        "model": "aki-hoshino",
+        "placement": {
+          "model": "aki-hoshino",
+          "position": [
+            3.67,
+            0,
+            7.3
+          ],
+          "yaw": -1.5707963267948966,
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "label": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom"
+        }
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "beige_wall_001",
+        "tile": 2,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "imported",
+        "model": "aki-hoshino",
+        "index": 13,
+        "label": "Scanned plaster",
+        "alpha": "OPAQUE",
+        "doubleSided": true,
+        "textureRoles": [
+          "base",
+          "metalRough",
+          "normal",
+          "ao"
+        ],
+        "dynamic": false
+      },
+      "pairs": 7,
+      "sameWinding": 7,
+      "opposedWinding": 0,
+      "maxExactAreaM2": 0.00623256,
+      "sumOverlapM2": 0.0074213,
+      "classification": "SAMPLED_OCCLUDED_UNRESOLVED",
+      "stats": {
+        "pairsSeen": 7,
+        "pairsChecked": 7,
+        "continuousBoxOrCull": 0,
+        "points": 35,
+        "raysBlocked": 5070,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      },
+      "representativeActualOccluder": {
+        "ordinaryReachableEyeXYZ": [
+          10.0,
+          1.605,
+          3.5
+        ],
+        "patchPointXYZ": [
+          3.66,
+          3.15181,
+          3.21599
+        ],
+        "triangle": {
+          "worldTriangleIndex": 1751185,
+          "sourceOwnerIndex": 2838,
+          "sourceFaceIndex": 12694,
+          "sourceOwner": {
+            "kind": "imported",
+            "label": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom",
+            "instance": 555,
+            "model": "aki-hoshino",
+            "placement": {
+              "model": "aki-hoshino",
+              "position": [
+                3.67,
+                0,
+                7.3
+              ],
+              "yaw": -1.5707963267948966,
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "label": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom"
+            }
+          },
+          "material": {
+            "kind": "imported",
+            "model": "aki-hoshino",
+            "index": 3,
+            "label": "MAT_KK_Final_facade-copper-crown_cu_dark",
+            "alpha": "OPAQUE",
+            "doubleSided": true,
+            "textureRoles": [
+              "base",
+              "normal"
+            ],
+            "dynamic": false
+          },
+          "verticesWorldXYZ": [
+            [
+              3.6700000762939453,
+              3.044999837875366,
+              3.235460042953491
+            ],
+            [
+              3.6700000762939453,
+              3.4699997901916504,
+              3.180000066757202
+            ],
+            [
+              3.6700000762939453,
+              3.044999837875366,
+              3.180000066757202
+            ]
+          ],
+          "outwardTriangleWindingNormal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "drawFlags": 4,
+          "primitive": {
+            "model": "aki-hoshino",
+            "node": 0,
+            "mesh": 0,
+            "primitive": 3,
+            "material": 3,
+            "materialLabel": "MAT_KK_Final_facade-copper-crown_cu_dark",
+            "firstFace": 8532,
+            "faces": 6171
+          },
+          "primitiveLocalFaceIndex": 4162
+        },
+        "occluderDistanceFromPatchM": 0.0103025
+      }
+    },
+    {
+      "ownerA": 2791,
+      "ownerB": 2792,
+      "matA": 249,
+      "matB": 260,
+      "category": 0,
+      "sourceA": {
+        "kind": "imported",
+        "label": "kitahashi-gate",
+        "instance": 508,
+        "model": "kitahashi-gate",
+        "placement": {
+          "model": "kitahashi-gate",
+          "position": [
+            18.2,
+            0.045,
+            23.95
+          ],
+          "yaw": 0,
+          "scale": [
+            1,
+            0.73,
+            1
+          ]
+        }
+      },
+      "sourceB": {
+        "kind": "imported",
+        "label": "arcade-entry",
+        "instance": 509,
+        "model": "arcade-entry",
+        "placement": {
+          "model": "arcade-entry",
+          "position": [
+            20.05,
+            0.045,
+            23.95
+          ],
+          "yaw": 0,
+          "scale": [
+            1,
+            0.73,
+            1
+          ]
+        }
+      },
+      "materialA": {
+        "kind": "imported",
+        "model": "kitahashi-gate",
+        "index": 1,
+        "label": "MAT_ARC_arcade-entrance-gate_ivory",
+        "alpha": "OPAQUE",
+        "doubleSided": true,
+        "textureRoles": [
+          "base",
+          "metalRough",
+          "ao"
+        ],
+        "dynamic": false
+      },
+      "materialB": {
+        "kind": "imported",
+        "model": "arcade-entry",
+        "index": 2,
+        "label": "MAT_ARC_arcade-end-span_red",
+        "alpha": "OPAQUE",
+        "doubleSided": true,
+        "textureRoles": [
+          "base",
+          "metalRough",
+          "ao"
+        ],
+        "dynamic": false
+      },
+      "pairs": 11,
+      "sameWinding": 11,
+      "opposedWinding": 0,
+      "maxExactAreaM2": 0.00486511,
+      "sumOverlapM2": 0.0179601,
+      "classification": "SAMPLED_OCCLUDED_UNRESOLVED",
+      "stats": {
+        "pairsSeen": 11,
+        "pairsChecked": 11,
+        "continuousBoxOrCull": 0,
+        "points": 53,
+        "raysBlocked": 5689,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      },
+      "representativeActualOccluder": {
+        "ordinaryReachableEyeXYZ": [
+          33.0,
+          1.605,
+          24.5
+        ],
+        "patchPointXYZ": [
+          18.5072,
+          5.00535,
+          20.6335
+        ],
+        "triangle": {
+          "worldTriangleIndex": 1041913,
+          "sourceOwnerIndex": 2791,
+          "sourceFaceIndex": 6341,
+          "sourceOwner": {
+            "kind": "imported",
+            "label": "kitahashi-gate",
+            "instance": 508,
+            "model": "kitahashi-gate",
+            "placement": {
+              "model": "kitahashi-gate",
+              "position": [
+                18.2,
+                0.045,
+                23.95
+              ],
+              "yaw": 0,
+              "scale": [
+                1,
+                0.73,
+                1
+              ]
+            }
+          },
+          "material": {
+            "kind": "imported",
+            "model": "kitahashi-gate",
+            "index": 1,
+            "label": "MAT_ARC_arcade-entrance-gate_ivory",
+            "alpha": "OPAQUE",
+            "doubleSided": true,
+            "textureRoles": [
+              "base",
+              "metalRough",
+              "ao"
+            ],
+            "dynamic": false
+          },
+          "verticesWorldXYZ": [
+            [
+              18.50749969482422,
+              4.425729751586914,
+              21.395000457763672
+            ],
+            [
+              18.50749969482422,
+              5.005350112915039,
+              20.55500030517578
+            ],
+            [
+              18.50749969482422,
+              5.005350112915039,
+              21.395000457763672
+            ]
+          ],
+          "outwardTriangleWindingNormal": [
+            1.0,
+            -0.0,
+            0.0
+          ],
+          "drawFlags": 4,
+          "primitive": {
+            "model": "kitahashi-gate",
+            "node": 0,
+            "mesh": 0,
+            "primitive": 1,
+            "material": 1,
+            "materialLabel": "MAT_ARC_arcade-entrance-gate_ivory",
+            "firstFace": 5232,
+            "faces": 2140
+          },
+          "primitiveLocalFaceIndex": 1109
+        },
+        "occluderDistanceFromPatchM": 0.000354767
+      }
+    },
+    {
+      "ownerA": 422,
+      "ownerB": 423,
+      "matA": 0,
+      "matB": 22,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "W2 Kikuya ramen | hob"
+      },
+      "sourceB": {
+        "kind": "legacy",
+        "label": "W2 Kikuya ramen | stockpot stainless"
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "neutral",
+        "tile": 0,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "legacy",
+        "label": "neutral",
+        "tile": 0,
+        "legacyFlag": 4,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "pairs": 90,
+      "sameWinding": 0,
+      "opposedWinding": 90,
+      "maxExactAreaM2": 0.00374589,
+      "sumOverlapM2": 0.202266,
+      "classification": "SAMPLED_OCCLUDED_UNRESOLVED",
+      "stats": {
+        "pairsSeen": 90,
+        "pairsChecked": 90,
+        "continuousBoxOrCull": 0,
+        "points": 456,
+        "raysBlocked": 60667,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      },
+      "representativeActualOccluder": {
+        "ordinaryReachableEyeXYZ": [
+          35.5,
+          1.605,
+          26.0
+        ],
+        "patchPointXYZ": [
+          -7.24487,
+          1.13,
+          0.110707
+        ],
+        "triangle": {
+          "worldTriangleIndex": 9184,
+          "sourceOwnerIndex": 423,
+          "sourceFaceIndex": 23072,
+          "sourceOwner": {
+            "kind": "legacy",
+            "label": "W2 Kikuya ramen | stockpot stainless"
+          },
+          "material": {
+            "kind": "legacy",
+            "label": "neutral",
+            "tile": 0,
+            "legacyFlag": 4,
+            "alpha": "OPAQUE",
+            "doubleSided": true
+          },
+          "verticesWorldXYZ": [
+            [
+              -7.226630210876465,
+              1.1299999952316284,
+              0.13012999296188354
+            ],
+            [
+              -7.200930118560791,
+              1.1299999952316284,
+              0.08562000095844269
+            ],
+            [
+              -7.197169780731201,
+              1.4299999475479126,
+              0.08698999881744385
+            ]
+          ],
+          "outwardTriangleWindingNormal": [
+            0.8659318269652716,
+            -0.01313727118170158,
+            0.49998948304387886
+          ],
+          "drawFlags": 0
+        },
+        "occluderDistanceFromPatchM": 0.0255127
+      }
+    },
+    {
+      "ownerA": 1197,
+      "ownerB": 1207,
+      "matA": 15,
+      "matB": 5,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "W1 Imai house | low sill around framed bare plaster saw-cut end"
+      },
+      "sourceB": {
+        "kind": "legacy",
+        "label": "W1 Imai house | raised exterior sill backing"
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "rough_wood",
+        "tile": 21,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "legacy",
+        "label": "japanese_wooden_wall",
+        "tile": 5,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "pairs": 8,
+      "sameWinding": 0,
+      "opposedWinding": 8,
+      "maxExactAreaM2": 0.00371384,
+      "sumOverlapM2": 0.00893955,
+      "classification": "SAMPLED_OCCLUDED_UNRESOLVED",
+      "stats": {
+        "pairsSeen": 8,
+        "pairsChecked": 8,
+        "continuousBoxOrCull": 0,
+        "points": 34,
+        "raysBlocked": 4556,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      },
+      "representativeActualOccluder": {
+        "ordinaryReachableEyeXYZ": [
+          0.5,
+          1.04,
+          9.5
+        ],
+        "patchPointXYZ": [
+          -5.49299,
+          0.293252,
+          9.935
+        ],
+        "triangle": {
+          "worldTriangleIndex": 45888,
+          "sourceOwnerIndex": 1207,
+          "sourceFaceIndex": 186054,
+          "sourceOwner": {
+            "kind": "legacy",
+            "label": "W1 Imai house | raised exterior sill backing"
+          },
+          "material": {
+            "kind": "legacy",
+            "label": "japanese_wooden_wall",
+            "tile": 5,
+            "legacyFlag": 0,
+            "alpha": "OPAQUE",
+            "doubleSided": true
+          },
+          "verticesWorldXYZ": [
+            [
+              -5.492000102996826,
+              0.23999999463558197,
+              9.9350004196167
+            ],
+            [
+              -5.492000102996826,
+              0.8600000143051147,
+              7.054999828338623
+            ],
+            [
+              -5.492000102996826,
+              0.8600000143051147,
+              9.9350004196167
+            ]
+          ],
+          "outwardTriangleWindingNormal": [
+            1.0,
+            -0.0,
+            0.0
+          ],
+          "drawFlags": 0
+        },
+        "occluderDistanceFromPatchM": 0.00100136
+      }
+    },
+    {
+      "ownerA": 247,
+      "ownerB": 275,
+      "matA": 2,
+      "matB": 22,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "E1 Hoshino Shashinkan | side plinth"
+      },
+      "sourceB": {
+        "kind": "legacy",
+        "label": "E1 Hoshino Shashinkan | deep corner display sill"
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "beige_wall_001",
+        "tile": 2,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "legacy",
+        "label": "neutral",
+        "tile": 0,
+        "legacyFlag": 4,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "pairs": 2,
+      "sameWinding": 2,
+      "opposedWinding": 0,
+      "maxExactAreaM2": 0.00364346,
+      "sumOverlapM2": 0.00514057,
+      "classification": "SAMPLED_OCCLUDED_UNRESOLVED",
+      "stats": {
+        "pairsSeen": 2,
+        "pairsChecked": 2,
+        "continuousBoxOrCull": 0,
+        "points": 10,
+        "raysBlocked": 1420,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      },
+      "representativeActualOccluder": {
+        "ordinaryReachableEyeXYZ": [
+          19.5,
+          1.04,
+          11.5
+        ],
+        "patchPointXYZ": [
+          3.81911,
+          0.52,
+          11.2851
+        ],
+        "triangle": {
+          "worldTriangleIndex": 4602,
+          "sourceOwnerIndex": 276,
+          "sourceFaceIndex": 14170,
+          "sourceOwner": {
+            "kind": "legacy",
+            "label": "E1 Hoshino Shashinkan | deep corner display jamb"
+          },
+          "material": {
+            "kind": "legacy",
+            "label": "neutral",
+            "tile": 0,
+            "legacyFlag": 0,
+            "alpha": "OPAQUE",
+            "doubleSided": true
+          },
+          "verticesWorldXYZ": [
+            [
+              3.819999933242798,
+              0.5199999809265137,
+              11.289999961853027
+            ],
+            [
+              3.819999933242798,
+              0.5199999809265137,
+              11.229999542236328
+            ],
+            [
+              3.819999933242798,
+              2.490000009536743,
+              11.229999542236328
+            ]
+          ],
+          "outwardTriangleWindingNormal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "drawFlags": 0
+        },
+        "occluderDistanceFromPatchM": 0.000891685
+      }
+    },
+    {
+      "ownerA": 886,
+      "ownerB": 888,
+      "matA": 5,
+      "matB": 2,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "Kosen west | Morita timber family house | upper cladding under real windows"
+      },
+      "sourceB": {
+        "kind": "legacy",
+        "label": "Kosen west | Morita timber family house | plaster bay"
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "japanese_wooden_wall",
+        "tile": 5,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "legacy",
+        "label": "beige_wall_001",
+        "tile": 2,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "pairs": 3,
+      "sameWinding": 3,
+      "opposedWinding": 0,
+      "maxExactAreaM2": 0.00358487,
+      "sumOverlapM2": 0.00744657,
+      "classification": "SAMPLED_OCCLUDED_UNRESOLVED",
+      "stats": {
+        "pairsSeen": 3,
+        "pairsChecked": 3,
+        "continuousBoxOrCull": 0,
+        "points": 15,
+        "raysBlocked": 2030,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      },
+      "representativeActualOccluder": {
+        "ordinaryReachableEyeXYZ": [
+          -8.5,
+          1.605,
+          -30.5
+        ],
+        "patchPointXYZ": [
+          -8.58327,
+          3.49175,
+          -32.38
+        ],
+        "triangle": {
+          "worldTriangleIndex": 31873,
+          "sourceOwnerIndex": 888,
+          "sourceFaceIndex": 153957,
+          "sourceOwner": {
+            "kind": "legacy",
+            "label": "Kosen west | Morita timber family house | plaster bay"
+          },
+          "material": {
+            "kind": "legacy",
+            "label": "beige_wall_001",
+            "tile": 2,
+            "legacyFlag": 0,
+            "alpha": "OPAQUE",
+            "doubleSided": true
+          },
+          "verticesWorldXYZ": [
+            [
+              -8.880000114440918,
+              3.490000009536743,
+              -32.380001068115234
+            ],
+            [
+              -8.520000457763672,
+              3.490000009536743,
+              -32.380001068115234
+            ],
+            [
+              -8.520000457763672,
+              3.490000009536743,
+              -32.15999984741211
+            ]
+          ],
+          "outwardTriangleWindingNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "drawFlags": 0
+        },
+        "occluderDistanceFromPatchM": 0.00247145
+      }
+    },
+    {
+      "ownerA": 249,
+      "ownerB": 274,
+      "matA": 2,
+      "matB": 22,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "E1 Hoshino Shashinkan | side soffit over glass"
+      },
+      "sourceB": {
+        "kind": "legacy",
+        "label": "E1 Hoshino Shashinkan | deep corner display head"
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "beige_wall_001",
+        "tile": 2,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "legacy",
+        "label": "neutral",
+        "tile": 0,
+        "legacyFlag": 4,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "pairs": 1,
+      "sameWinding": 0,
+      "opposedWinding": 1,
+      "maxExactAreaM2": 0.00311848,
+      "sumOverlapM2": 0.00311848,
+      "classification": "SAMPLED_OCCLUDED_UNRESOLVED",
+      "stats": {
+        "pairsSeen": 1,
+        "pairsChecked": 1,
+        "continuousBoxOrCull": 0,
+        "points": 5,
+        "raysBlocked": 710,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      },
+      "representativeActualOccluder": {
+        "ordinaryReachableEyeXYZ": [
+          9.5,
+          1.605,
+          13.5
+        ],
+        "patchPointXYZ": [
+          3.77455,
+          2.55,
+          11.2725
+        ],
+        "triangle": {
+          "worldTriangleIndex": 4444,
+          "sourceOwnerIndex": 248,
+          "sourceFaceIndex": 13728,
+          "sourceOwner": {
+            "kind": "legacy",
+            "label": "E1 Hoshino Shashinkan | right short side jamb"
+          },
+          "material": {
+            "kind": "legacy",
+            "label": "neutral",
+            "tile": 0,
+            "legacyFlag": 0,
+            "alpha": "OPAQUE",
+            "doubleSided": true
+          },
+          "verticesWorldXYZ": [
+            [
+              3.7799999713897705,
+              0.5199999809265137,
+              11.395999908447266
+            ],
+            [
+              3.7799999713897705,
+              0.5199999809265137,
+              11.25
+            ],
+            [
+              3.7799999713897705,
+              3.180000066757202,
+              11.25
+            ]
+          ],
+          "outwardTriangleWindingNormal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "drawFlags": 0
+        },
+        "occluderDistanceFromPatchM": 0.00591707
+      }
+    },
+    {
+      "ownerA": 427,
+      "ownerB": 1195,
+      "matA": 3,
+      "matB": 15,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "W1 Imai house | residence interior floor"
+      },
+      "sourceB": {
+        "kind": "legacy",
+        "label": "W1 Imai house | joined uprights enclosing entry plaster saw-cut end"
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "japanese_cedar_planks",
+        "tile": 3,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "legacy",
+        "label": "rough_wood",
+        "tile": 21,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "pairs": 37,
+      "sameWinding": 0,
+      "opposedWinding": 37,
+      "maxExactAreaM2": 0.00288429,
+      "sumOverlapM2": 0.0443504,
+      "classification": "SAMPLED_OCCLUDED_UNRESOLVED",
+      "stats": {
+        "pairsSeen": 37,
+        "pairsChecked": 37,
+        "continuousBoxOrCull": 0,
+        "points": 161,
+        "raysBlocked": 22061,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      },
+      "representativeActualOccluder": {
+        "ordinaryReachableEyeXYZ": [
+          -14.0,
+          1.04,
+          19.5
+        ],
+        "patchPointXYZ": [
+          -5.56407,
+          0.24,
+          7.0116
+        ],
+        "triangle": {
+          "worldTriangleIndex": 45607,
+          "sourceOwnerIndex": 1196,
+          "sourceFaceIndex": 185771,
+          "sourceOwner": {
+            "kind": "legacy",
+            "label": "W1 Imai house | low sill around framed bare plaster"
+          },
+          "material": {
+            "kind": "legacy",
+            "label": "rough_wood",
+            "tile": 21,
+            "legacyFlag": 0,
+            "alpha": "OPAQUE",
+            "doubleSided": true
+          },
+          "verticesWorldXYZ": [
+            [
+              -5.56220006942749,
+              0.23000000417232513,
+              7.045000076293945
+            ],
+            [
+              -5.565999984741211,
+              0.24379999935626984,
+              7.045000076293945
+            ],
+            [
+              -5.565999984741211,
+              0.24379999935626984,
+              5.034999847412109
+            ]
+          ],
+          "outwardTriangleWindingNormal": [
+            -0.9641175203940022,
+            -0.2654758122114343,
+            0.0
+          ],
+          "drawFlags": 0
+        },
+        "occluderDistanceFromPatchM": 0.00162983
+      }
+    },
+    {
+      "ownerA": 274,
+      "ownerB": 276,
+      "matA": 22,
+      "matB": 0,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "E1 Hoshino Shashinkan | deep corner display head"
+      },
+      "sourceB": {
+        "kind": "legacy",
+        "label": "E1 Hoshino Shashinkan | deep corner display jamb"
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "neutral",
+        "tile": 0,
+        "legacyFlag": 4,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "legacy",
+        "label": "neutral",
+        "tile": 0,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "pairs": 6,
+      "sameWinding": 0,
+      "opposedWinding": 6,
+      "maxExactAreaM2": 0.00275186,
+      "sumOverlapM2": 0.0107902,
+      "classification": "SAMPLED_OCCLUDED_UNRESOLVED",
+      "stats": {
+        "pairsSeen": 6,
+        "pairsChecked": 6,
+        "continuousBoxOrCull": 0,
+        "points": 29,
+        "raysBlocked": 4109,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      },
+      "representativeActualOccluder": {
+        "ordinaryReachableEyeXYZ": [
+          10.0,
+          1.605,
+          9.5
+        ],
+        "patchPointXYZ": [
+          3.81965,
+          2.49,
+          9.55377
+        ],
+        "triangle": {
+          "worldTriangleIndex": 4593,
+          "sourceOwnerIndex": 276,
+          "sourceFaceIndex": 14159,
+          "sourceOwner": {
+            "kind": "legacy",
+            "label": "E1 Hoshino Shashinkan | deep corner display jamb"
+          },
+          "material": {
+            "kind": "legacy",
+            "label": "neutral",
+            "tile": 0,
+            "legacyFlag": 0,
+            "alpha": "OPAQUE",
+            "doubleSided": true
+          },
+          "verticesWorldXYZ": [
+            [
+              3.819999933242798,
+              0.5199999809265137,
+              9.600000381469727
+            ],
+            [
+              3.819999933242798,
+              2.490000009536743,
+              9.539999961853027
+            ],
+            [
+              3.819999933242798,
+              2.490000009536743,
+              9.600000381469727
+            ]
+          ],
+          "outwardTriangleWindingNormal": [
+            1.0,
+            -0.0,
+            0.0
+          ],
+          "drawFlags": 0
+        },
+        "occluderDistanceFromPatchM": 0.000350952
+      }
+    },
+    {
+      "ownerA": 291,
+      "ownerB": 292,
+      "matA": 22,
+      "matB": 0,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "E1 Hoshino Shashinkan | double-sided processing sign enamel bracket"
+      },
+      "sourceB": {
+        "kind": "legacy",
+        "label": "E1 Hoshino Shashinkan | double-sided processing sign stiffened light box"
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "neutral",
+        "tile": 0,
+        "legacyFlag": 4,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "legacy",
+        "label": "neutral",
+        "tile": 0,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "pairs": 2,
+      "sameWinding": 0,
+      "opposedWinding": 2,
+      "maxExactAreaM2": 0.00247501,
+      "sumOverlapM2": 0.00330002,
+      "classification": "CONTINUOUS_BOX_OR_CULL_PROOF",
+      "stats": {
+        "pairsSeen": 2,
+        "pairsChecked": 2,
+        "continuousBoxOrCull": 2,
+        "points": 0,
+        "raysBlocked": 0,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      }
+    },
+    {
+      "ownerA": 569,
+      "ownerB": 570,
+      "matA": 22,
+      "matB": 0,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "E3 Hinata laundry | projected shop sign enamel bracket"
+      },
+      "sourceB": {
+        "kind": "legacy",
+        "label": "E3 Hinata laundry | projected shop sign stiffened light box"
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "neutral",
+        "tile": 0,
+        "legacyFlag": 4,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "legacy",
+        "label": "neutral",
+        "tile": 0,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "pairs": 2,
+      "sameWinding": 0,
+      "opposedWinding": 2,
+      "maxExactAreaM2": 0.002475,
+      "sumOverlapM2": 0.0033,
+      "classification": "CONTINUOUS_BOX_OR_CULL_PROOF",
+      "stats": {
+        "pairsSeen": 2,
+        "pairsChecked": 2,
+        "continuousBoxOrCull": 2,
+        "points": 0,
+        "raysBlocked": 0,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      }
+    },
+    {
+      "ownerA": 929,
+      "ownerB": 945,
+      "matA": 26,
+      "matB": 23,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "Kosen east | sheet-metal repair works | stepped rear L wall"
+      },
+      "sourceB": {
+        "kind": "legacy",
+        "label": "Kosen east | sheet-metal repair works | low office zinc roof gable infil"
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "japanese_wooden_wall",
+        "tile": 5,
+        "legacyFlag": 4,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "legacy",
+        "label": "beige_wall_001",
+        "tile": 2,
+        "legacyFlag": 4,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "pairs": 1,
+      "sameWinding": 0,
+      "opposedWinding": 1,
+      "maxExactAreaM2": 0.00134728,
+      "sumOverlapM2": 0.00134728,
+      "classification": "CONTINUOUS_BOX_OR_CULL_PROOF",
+      "stats": {
+        "pairsSeen": 1,
+        "pairsChecked": 1,
+        "continuousBoxOrCull": 1,
+        "points": 0,
+        "raysBlocked": 0,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      }
+    },
+    {
+      "ownerA": 250,
+      "ownerB": 595,
+      "matA": 2,
+      "matB": 22,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "E1 Hoshino Shashinkan | darkroom return"
+      },
+      "sourceB": {
+        "kind": "legacy",
+        "label": "E1 Hoshino Shashinkan | wall condenser masonry brackets"
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "beige_wall_001",
+        "tile": 2,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "legacy",
+        "label": "neutral",
+        "tile": 0,
+        "legacyFlag": 4,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "pairs": 4,
+      "sameWinding": 0,
+      "opposedWinding": 4,
+      "maxExactAreaM2": 0.0012925,
+      "sumOverlapM2": 0.00506001,
+      "classification": "CONTINUOUS_BOX_OR_CULL_PROOF",
+      "stats": {
+        "pairsSeen": 4,
+        "pairsChecked": 4,
+        "continuousBoxOrCull": 4,
+        "points": 0,
+        "raysBlocked": 0,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      }
+    },
+    {
+      "ownerA": 193,
+      "ownerB": 196,
+      "matA": 7,
+      "matB": 3,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "R13 Deep crossing building court concrete"
+      },
+      "sourceB": {
+        "kind": "legacy",
+        "label": "R13 Deep crossing building court oak"
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "concrete_floor_02",
+        "tile": 7,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "legacy",
+        "label": "japanese_cedar_planks",
+        "tile": 3,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "pairs": 23,
+      "sameWinding": 0,
+      "opposedWinding": 23,
+      "maxExactAreaM2": 0.00121002,
+      "sumOverlapM2": 0.018612,
+      "classification": "SAMPLED_OCCLUDED_UNRESOLVED",
+      "stats": {
+        "pairsSeen": 23,
+        "pairsChecked": 23,
+        "continuousBoxOrCull": 0,
+        "points": 106,
+        "raysBlocked": 13136,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      },
+      "representativeActualOccluder": {
+        "ordinaryReachableEyeXYZ": [
+          -13.0,
+          1.04,
+          -12.0
+        ],
+        "patchPointXYZ": [
+          -12.7294,
+          0.89,
+          -11.6771
+        ],
+        "triangle": {
+          "worldTriangleIndex": 142,
+          "sourceOwnerIndex": 196,
+          "sourceFaceIndex": 9412,
+          "sourceOwner": {
+            "kind": "legacy",
+            "label": "R13 Deep crossing building court oak"
+          },
+          "material": {
+            "kind": "legacy",
+            "label": "japanese_cedar_planks",
+            "tile": 3,
+            "legacyFlag": 0,
+            "alpha": "OPAQUE",
+            "doubleSided": true
+          },
+          "verticesWorldXYZ": [
+            [
+              -12.730500221252441,
+              0.8899999856948853,
+              -11.678999900817871
+            ],
+            [
+              -12.730500221252441,
+              0.8899999856948853,
+              -11.635000228881836
+            ],
+            [
+              -12.730500221252441,
+              1.9299999475479126,
+              -11.635000228881836
+            ]
+          ],
+          "outwardTriangleWindingNormal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "drawFlags": 0
+        },
+        "occluderDistanceFromPatchM": 0.00189418
+      }
+    },
+    {
+      "ownerA": 1406,
+      "ownerB": 1409,
+      "matA": 2,
+      "matB": 16,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "North trade lane | Moriyama cycle repairs | level public workshop floor"
+      },
+      "sourceB": {
+        "kind": "legacy",
+        "label": "North trade lane | Moriyama cycle repairs | party wall to south court"
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "beige_wall_001",
+        "tile": 2,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "legacy",
+        "label": "plastered_wall",
+        "tile": 22,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "pairs": 1,
+      "sameWinding": 1,
+      "opposedWinding": 0,
+      "maxExactAreaM2": 0.000996939,
+      "sumOverlapM2": 0.000996939,
+      "classification": "SAMPLED_OCCLUDED_UNRESOLVED",
+      "stats": {
+        "pairsSeen": 1,
+        "pairsChecked": 1,
+        "continuousBoxOrCull": 0,
+        "points": 5,
+        "raysBlocked": 455,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      },
+      "representativeActualOccluder": {
+        "ordinaryReachableEyeXYZ": [
+          -3.0,
+          1.04,
+          -56.5
+        ],
+        "patchPointXYZ": [
+          -20.14,
+          0.145103,
+          -56.934
+        ],
+        "triangle": {
+          "worldTriangleIndex": 50151,
+          "sourceOwnerIndex": 1408,
+          "sourceFaceIndex": 195129,
+          "sourceOwner": {
+            "kind": "legacy",
+            "label": "North trade lane | Moriyama cycle repairs | rear enclosure lime"
+          },
+          "material": {
+            "kind": "legacy",
+            "label": "plastered_wall",
+            "tile": 22,
+            "legacyFlag": 0,
+            "alpha": "OPAQUE",
+            "doubleSided": true
+          },
+          "verticesWorldXYZ": [
+            [
+              -20.131999969482422,
+              0.13699999451637268,
+              -62.44900131225586
+            ],
+            [
+              -20.131999969482422,
+              0.13699999451637268,
+              -56.902000427246094
+            ],
+            [
+              -20.131999969482422,
+              3.130000114440918,
+              -56.902000427246094
+            ]
+          ],
+          "outwardTriangleWindingNormal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "drawFlags": 0
+        },
+        "occluderDistanceFromPatchM": 0.00801086
+      }
+    },
+    {
+      "ownerA": 875,
+      "ownerB": 877,
+      "matA": 27,
+      "matB": 3,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "Kosen west | Morita timber family house | deep entrance niche threshold"
+      },
+      "sourceB": {
+        "kind": "legacy",
+        "label": "Kosen west | Morita timber family house | deep entrance niche jamb"
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "concrete_floor_02",
+        "tile": 7,
+        "legacyFlag": 4,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "legacy",
+        "label": "japanese_cedar_planks",
+        "tile": 3,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "pairs": 2,
+      "sameWinding": 2,
+      "opposedWinding": 0,
+      "maxExactAreaM2": 0.000973359,
+      "sumOverlapM2": 0.00194542,
+      "classification": "SAMPLED_OCCLUDED_UNRESOLVED",
+      "stats": {
+        "pairsSeen": 2,
+        "pairsChecked": 2,
+        "continuousBoxOrCull": 0,
+        "points": 12,
+        "raysBlocked": 1650,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      },
+      "representativeActualOccluder": {
+        "ordinaryReachableEyeXYZ": [
+          -7.5,
+          1.605,
+          -32.0
+        ],
+        "patchPointXYZ": [
+          -6.96,
+          0.211355,
+          -32.1037
+        ],
+        "triangle": {
+          "worldTriangleIndex": 31607,
+          "sourceOwnerIndex": 875,
+          "sourceFaceIndex": 153683,
+          "sourceOwner": {
+            "kind": "legacy",
+            "label": "Kosen west | Morita timber family house | deep entrance niche threshold"
+          },
+          "material": {
+            "kind": "legacy",
+            "label": "concrete_floor_02",
+            "tile": 7,
+            "legacyFlag": 4,
+            "alpha": "OPAQUE",
+            "doubleSided": true
+          },
+          "verticesWorldXYZ": [
+            [
+              -8.289999961853027,
+              0.21299999952316284,
+              -32.029998779296875
+            ],
+            [
+              -6.960000038146973,
+              0.21299999952316284,
+              -32.029998779296875
+            ],
+            [
+              -6.960000038146973,
+              0.21299999952316284,
+              -32.25
+            ]
+          ],
+          "outwardTriangleWindingNormal": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "drawFlags": 0
+        },
+        "occluderDistanceFromPatchM": 0.00176847
+      }
+    },
+    {
+      "ownerA": 2791,
+      "ownerB": 2792,
+      "matA": 256,
+      "matB": 264,
+      "category": 0,
+      "sourceA": {
+        "kind": "imported",
+        "label": "kitahashi-gate",
+        "instance": 508,
+        "model": "kitahashi-gate",
+        "placement": {
+          "model": "kitahashi-gate",
+          "position": [
+            18.2,
+            0.045,
+            23.95
+          ],
+          "yaw": 0,
+          "scale": [
+            1,
+            0.73,
+            1
+          ]
+        }
+      },
+      "sourceB": {
+        "kind": "imported",
+        "label": "arcade-entry",
+        "instance": 509,
+        "model": "arcade-entry",
+        "placement": {
+          "model": "arcade-entry",
+          "position": [
+            20.05,
+            0.045,
+            23.95
+          ],
+          "yaw": 0,
+          "scale": [
+            1,
+            0.73,
+            1
+          ]
+        }
+      },
+      "materialA": {
+        "kind": "imported",
+        "model": "kitahashi-gate",
+        "index": 8,
+        "label": "MAT_ARC_GateSignArtwork",
+        "alpha": "OPAQUE",
+        "doubleSided": true,
+        "textureRoles": [
+          "base"
+        ],
+        "dynamic": false
+      },
+      "materialB": {
+        "kind": "imported",
+        "model": "arcade-entry",
+        "index": 6,
+        "label": "MAT_ARC_arcade-end-span_alu",
+        "alpha": "OPAQUE",
+        "doubleSided": true,
+        "textureRoles": [
+          "base",
+          "metalRough",
+          "ao"
+        ],
+        "dynamic": false
+      },
+      "pairs": 16,
+      "sameWinding": 0,
+      "opposedWinding": 16,
+      "maxExactAreaM2": 0.000674352,
+      "sumOverlapM2": 0.00899352,
+      "classification": "SAMPLED_OCCLUDED_UNRESOLVED",
+      "stats": {
+        "pairsSeen": 16,
+        "pairsChecked": 16,
+        "continuousBoxOrCull": 0,
+        "points": 66,
+        "raysBlocked": 7722,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      },
+      "representativeActualOccluder": {
+        "ordinaryReachableEyeXYZ": [
+          23.5,
+          1.04,
+          26.5
+        ],
+        "patchPointXYZ": [
+          18.5055,
+          5.85549,
+          23.1511
+        ],
+        "triangle": {
+          "worldTriangleIndex": 1065879,
+          "sourceOwnerIndex": 2792,
+          "sourceFaceIndex": 18607,
+          "sourceOwner": {
+            "kind": "imported",
+            "label": "arcade-entry",
+            "instance": 509,
+            "model": "arcade-entry",
+            "placement": {
+              "model": "arcade-entry",
+              "position": [
+                20.05,
+                0.045,
+                23.95
+              ],
+              "yaw": 0,
+              "scale": [
+                1,
+                0.73,
+                1
+              ]
+            }
+          },
+          "material": {
+            "kind": "imported",
+            "model": "arcade-entry",
+            "index": 6,
+            "label": "MAT_ARC_arcade-end-span_alu",
+            "alpha": "OPAQUE",
+            "doubleSided": true,
+            "textureRoles": [
+              "base",
+              "metalRough",
+              "ao"
+            ],
+            "dynamic": false
+          },
+          "verticesWorldXYZ": [
+            [
+              18.298500061035156,
+              5.861920356750488,
+              23.16739845275879
+            ],
+            [
+              18.298500061035156,
+              5.847520351409912,
+              23.132600784301758
+            ],
+            [
+              21.851499557495117,
+              5.847520351409912,
+              23.132600784301758
+            ]
+          ],
+          "outwardTriangleWindingNormal": [
+            0.0,
+            -0.9240077310875602,
+            0.38237378687668866
+          ],
+          "drawFlags": 4,
+          "primitive": {
+            "model": "arcade-entry",
+            "node": 0,
+            "mesh": 0,
+            "primitive": 6,
+            "material": 6,
+            "materialLabel": "MAT_ARC_arcade-end-span_alu",
+            "firstFace": 17895,
+            "faces": 1136
+          },
+          "primitiveLocalFaceIndex": 712
+        },
+        "occluderDistanceFromPatchM": 0.000401974
+      }
+    },
+    {
+      "ownerA": 2791,
+      "ownerB": 2792,
+      "matA": 250,
+      "matB": 264,
+      "category": 0,
+      "sourceA": {
+        "kind": "imported",
+        "label": "kitahashi-gate",
+        "instance": 508,
+        "model": "kitahashi-gate",
+        "placement": {
+          "model": "kitahashi-gate",
+          "position": [
+            18.2,
+            0.045,
+            23.95
+          ],
+          "yaw": 0,
+          "scale": [
+            1,
+            0.73,
+            1
+          ]
+        }
+      },
+      "sourceB": {
+        "kind": "imported",
+        "label": "arcade-entry",
+        "instance": 509,
+        "model": "arcade-entry",
+        "placement": {
+          "model": "arcade-entry",
+          "position": [
+            20.05,
+            0.045,
+            23.95
+          ],
+          "yaw": 0,
+          "scale": [
+            1,
+            0.73,
+            1
+          ]
+        }
+      },
+      "materialA": {
+        "kind": "imported",
+        "model": "kitahashi-gate",
+        "index": 2,
+        "label": "MAT_ARC_arcade-entrance-gate_red",
+        "alpha": "OPAQUE",
+        "doubleSided": true,
+        "textureRoles": [
+          "base",
+          "metalRough",
+          "ao"
+        ],
+        "dynamic": false
+      },
+      "materialB": {
+        "kind": "imported",
+        "model": "arcade-entry",
+        "index": 6,
+        "label": "MAT_ARC_arcade-end-span_alu",
+        "alpha": "OPAQUE",
+        "doubleSided": true,
+        "textureRoles": [
+          "base",
+          "metalRough",
+          "ao"
+        ],
+        "dynamic": false
+      },
+      "pairs": 27,
+      "sameWinding": 0,
+      "opposedWinding": 27,
+      "maxExactAreaM2": 0.000667609,
+      "sumOverlapM2": 0.00821998,
+      "classification": "SAMPLED_OCCLUDED_UNRESOLVED",
+      "stats": {
+        "pairsSeen": 27,
+        "pairsChecked": 27,
+        "continuousBoxOrCull": 0,
+        "points": 130,
+        "raysBlocked": 15233,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      },
+      "representativeActualOccluder": {
+        "ordinaryReachableEyeXYZ": [
+          18.5,
+          1.605,
+          24.5
+        ],
+        "patchPointXYZ": [
+          18.5055,
+          5.28918,
+          22.4574
+        ],
+        "triangle": {
+          "worldTriangleIndex": 1065380,
+          "sourceOwnerIndex": 2792,
+          "sourceFaceIndex": 18108,
+          "sourceOwner": {
+            "kind": "imported",
+            "label": "arcade-entry",
+            "instance": 509,
+            "model": "arcade-entry",
+            "placement": {
+              "model": "arcade-entry",
+              "position": [
+                20.05,
+                0.045,
+                23.95
+              ],
+              "yaw": 0,
+              "scale": [
+                1,
+                0.73,
+                1
+              ]
+            }
+          },
+          "material": {
+            "kind": "imported",
+            "model": "arcade-entry",
+            "index": 6,
+            "label": "MAT_ARC_arcade-end-span_alu",
+            "alpha": "OPAQUE",
+            "doubleSided": true,
+            "textureRoles": [
+              "base",
+              "metalRough",
+              "ao"
+            ],
+            "dynamic": false
+          },
+          "verticesWorldXYZ": [
+            [
+              18.449499130249023,
+              5.325148105621338,
+              22.47931480407715
+            ],
+            [
+              18.50550079345703,
+              5.248254776000977,
+              22.434646606445312
+            ],
+            [
+              18.50550079345703,
+              5.325148105621338,
+              22.47931480407715
+            ]
+          ],
+          "outwardTriangleWindingNormal": [
+            0.0,
+            -0.502307556222399,
+            0.8646890302079017
+          ],
+          "drawFlags": 4,
+          "primitive": {
+            "model": "arcade-entry",
+            "node": 0,
+            "mesh": 0,
+            "primitive": 6,
+            "material": 6,
+            "materialLabel": "MAT_ARC_arcade-end-span_alu",
+            "firstFace": 17895,
+            "faces": 1136
+          },
+          "primitiveLocalFaceIndex": 213
+        },
+        "occluderDistanceFromPatchM": 0.00103331
+      }
+    },
+    {
+      "ownerA": 999,
+      "ownerB": 1000,
+      "matA": 2,
+      "matB": 22,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "Kosen rear | veranda apartments | upper plaster strips"
+      },
+      "sourceB": {
+        "kind": "legacy",
+        "label": "Kosen rear | veranda apartments | long verandah sliding light head"
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "beige_wall_001",
+        "tile": 2,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "legacy",
+        "label": "neutral",
+        "tile": 0,
+        "legacyFlag": 4,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "pairs": 5,
+      "sameWinding": 5,
+      "opposedWinding": 0,
+      "maxExactAreaM2": 0.000538856,
+      "sumOverlapM2": 0.00269338,
+      "classification": "CONTINUOUS_BOX_OR_CULL_PROOF",
+      "stats": {
+        "pairsSeen": 5,
+        "pairsChecked": 5,
+        "continuousBoxOrCull": 5,
+        "points": 0,
+        "raysBlocked": 0,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      }
+    },
+    {
+      "ownerA": 1408,
+      "ownerB": 2844,
+      "matA": 16,
+      "matB": 784,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "North trade lane | Moriyama cycle repairs | rear enclosure lime"
+      },
+      "sourceB": {
+        "kind": "imported",
+        "label": "Moriyama: folded-steel cycle works, full open machinery door, daylight lantern and live pump",
+        "instance": 561,
+        "model": "aki-moriyama",
+        "placement": {
+          "model": "aki-moriyama",
+          "position": [
+            -15.56,
+            0,
+            -59.675
+          ],
+          "yaw": 1.5707963267948966,
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "label": "Moriyama: folded-steel cycle works, full open machinery door, daylight lantern and live pump"
+        }
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "plastered_wall",
+        "tile": 22,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "imported",
+        "model": "aki-moriyama",
+        "index": 6,
+        "label": "MAT_KB_T_cladding-tin_tin",
+        "alpha": "OPAQUE",
+        "doubleSided": true,
+        "textureRoles": [
+          "base"
+        ],
+        "dynamic": false
+      },
+      "pairs": 6,
+      "sameWinding": 0,
+      "opposedWinding": 6,
+      "maxExactAreaM2": 0.000452006,
+      "sumOverlapM2": 0.0142691,
+      "classification": "SAMPLED_OCCLUDED_UNRESOLVED",
+      "stats": {
+        "pairsSeen": 6,
+        "pairsChecked": 6,
+        "continuousBoxOrCull": 0,
+        "points": 30,
+        "raysBlocked": 2480,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      },
+      "representativeActualOccluder": {
+        "ordinaryReachableEyeXYZ": [
+          -14.0,
+          1.04,
+          -62.5
+        ],
+        "patchPointXYZ": [
+          -20.0493,
+          1.68944,
+          -62.449
+        ],
+        "triangle": {
+          "worldTriangleIndex": 2046388,
+          "sourceOwnerIndex": 2844,
+          "sourceFaceIndex": 12209,
+          "sourceOwner": {
+            "kind": "imported",
+            "label": "Moriyama: folded-steel cycle works, full open machinery door, daylight lantern and live pump",
+            "instance": 561,
+            "model": "aki-moriyama",
+            "placement": {
+              "model": "aki-moriyama",
+              "position": [
+                -15.56,
+                0,
+                -59.675
+              ],
+              "yaw": 1.5707963267948966,
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "label": "Moriyama: folded-steel cycle works, full open machinery door, daylight lantern and live pump"
+            }
+          },
+          "material": {
+            "kind": "imported",
+            "model": "aki-moriyama",
+            "index": 6,
+            "label": "MAT_KB_T_cladding-tin_tin",
+            "alpha": "OPAQUE",
+            "doubleSided": true,
+            "textureRoles": [
+              "base"
+            ],
+            "dynamic": false
+          },
+          "verticesWorldXYZ": [
+            [
+              -20.02842140197754,
+              1.6759940385818481,
+              -62.463165283203125
+            ],
+            [
+              -20.044315338134766,
+              3.180000066757202,
+              -62.45188522338867
+            ],
+            [
+              -20.044315338134766,
+              1.6759940385818481,
+              -62.44900131225586
+            ]
+          ],
+          "outwardTriangleWindingNormal": [
+            0.6653079735850047,
+            0.0014315333231274363,
+            0.7465676466312745
+          ],
+          "drawFlags": 4,
+          "primitive": {
+            "model": "aki-moriyama",
+            "node": 0,
+            "mesh": 0,
+            "primitive": 6,
+            "material": 6,
+            "materialLabel": "MAT_KB_T_cladding-tin_tin",
+            "firstFace": 3422,
+            "faces": 13698
+          },
+          "primitiveLocalFaceIndex": 8787
+        },
+        "occluderDistanceFromPatchM": 0.00507259
+      }
+    },
+    {
+      "ownerA": 1200,
+      "ownerB": 1202,
+      "matA": 16,
+      "matB": 15,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "W1 Imai house | upper wall float finish 35mm mineral infill"
+      },
+      "sourceB": {
+        "kind": "legacy",
+        "label": "W1 Imai house | bedroom lintel, grain along span saw-cut end"
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "plastered_wall",
+        "tile": 22,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "legacy",
+        "label": "rough_wood",
+        "tile": 21,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "pairs": 2,
+      "sameWinding": 2,
+      "opposedWinding": 0,
+      "maxExactAreaM2": 0.000447826,
+      "sumOverlapM2": 0.000895653,
+      "classification": "SAMPLED_OCCLUDED_UNRESOLVED",
+      "stats": {
+        "pairsSeen": 2,
+        "pairsChecked": 2,
+        "continuousBoxOrCull": 0,
+        "points": 10,
+        "raysBlocked": 1400,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      },
+      "representativeActualOccluder": {
+        "ordinaryReachableEyeXYZ": [
+          -4.5,
+          1.605,
+          9.5
+        ],
+        "patchPointXYZ": [
+          -6.1582,
+          4.62175,
+          10.965
+        ],
+        "triangle": {
+          "worldTriangleIndex": 45801,
+          "sourceOwnerIndex": 1201,
+          "sourceFaceIndex": 185965,
+          "sourceOwner": {
+            "kind": "legacy",
+            "label": "W1 Imai house | bedroom lintel, grain along span"
+          },
+          "material": {
+            "kind": "legacy",
+            "label": "rough_wood",
+            "tile": 21,
+            "legacyFlag": 0,
+            "alpha": "OPAQUE",
+            "doubleSided": true
+          },
+          "verticesWorldXYZ": [
+            [
+              -6.096799850463867,
+              4.619999885559082,
+              10.96500015258789
+            ],
+            [
+              -6.266200065612793,
+              4.619999885559082,
+              10.96500015258789
+            ],
+            [
+              -6.266200065612793,
+              4.619999885559082,
+              4.425000190734863
+            ]
+          ],
+          "outwardTriangleWindingNormal": [
+            -0.0,
+            -1.0,
+            0.0
+          ],
+          "drawFlags": 0
+        },
+        "occluderDistanceFromPatchM": 0.00217032
+      }
+    },
+    {
+      "ownerA": 1200,
+      "ownerB": 1203,
+      "matA": 16,
+      "matB": 5,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "W1 Imai house | upper wall float finish 35mm mineral infill"
+      },
+      "sourceB": {
+        "kind": "legacy",
+        "label": "W1 Imai house | bedroom spandrel backing"
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "plastered_wall",
+        "tile": 22,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "legacy",
+        "label": "japanese_wooden_wall",
+        "tile": 5,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "pairs": 2,
+      "sameWinding": 2,
+      "opposedWinding": 0,
+      "maxExactAreaM2": 0.000447816,
+      "sumOverlapM2": 0.000895632,
+      "classification": "SAMPLED_OCCLUDED_UNRESOLVED",
+      "stats": {
+        "pairsSeen": 2,
+        "pairsChecked": 2,
+        "continuousBoxOrCull": 0,
+        "points": 10,
+        "raysBlocked": 1390,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      },
+      "representativeActualOccluder": {
+        "ordinaryReachableEyeXYZ": [
+          9.0,
+          1.605,
+          10.5
+        ],
+        "patchPointXYZ": [
+          -6.15784,
+          3.60175,
+          10.965
+        ],
+        "triangle": {
+          "worldTriangleIndex": 45838,
+          "sourceOwnerIndex": 1203,
+          "sourceFaceIndex": 186002,
+          "sourceOwner": {
+            "kind": "legacy",
+            "label": "W1 Imai house | bedroom spandrel backing"
+          },
+          "material": {
+            "kind": "legacy",
+            "label": "japanese_wooden_wall",
+            "tile": 5,
+            "legacyFlag": 0,
+            "alpha": "OPAQUE",
+            "doubleSided": true
+          },
+          "verticesWorldXYZ": [
+            [
+              -6.144000053405762,
+              3.2100000381469727,
+              10.96500015258789
+            ],
+            [
+              -6.144000053405762,
+              3.609999895095825,
+              4.425000190734863
+            ],
+            [
+              -6.144000053405762,
+              3.609999895095825,
+              10.96500015258789
+            ]
+          ],
+          "outwardTriangleWindingNormal": [
+            1.0,
+            -0.0,
+            0.0
+          ],
+          "drawFlags": 0
+        },
+        "occluderDistanceFromPatchM": 0.0139627
+      }
+    },
+    {
+      "ownerA": 1411,
+      "ownerB": 2844,
+      "matA": 16,
+      "matB": 784,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "North trade lane | Moriyama cycle repairs | side courtyard sill"
+      },
+      "sourceB": {
+        "kind": "imported",
+        "label": "Moriyama: folded-steel cycle works, full open machinery door, daylight lantern and live pump",
+        "instance": 561,
+        "model": "aki-moriyama",
+        "placement": {
+          "model": "aki-moriyama",
+          "position": [
+            -15.56,
+            0,
+            -59.675
+          ],
+          "yaw": 1.5707963267948966,
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "label": "Moriyama: folded-steel cycle works, full open machinery door, daylight lantern and live pump"
+        }
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "plastered_wall",
+        "tile": 22,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "imported",
+        "model": "aki-moriyama",
+        "index": 6,
+        "label": "MAT_KB_T_cladding-tin_tin",
+        "alpha": "OPAQUE",
+        "doubleSided": true,
+        "textureRoles": [
+          "base"
+        ],
+        "dynamic": false
+      },
+      "pairs": 153,
+      "sameWinding": 0,
+      "opposedWinding": 153,
+      "maxExactAreaM2": 0.000347393,
+      "sumOverlapM2": 0.104749,
+      "classification": "SAMPLED_OCCLUDED_UNRESOLVED",
+      "stats": {
+        "pairsSeen": 153,
+        "pairsChecked": 153,
+        "continuousBoxOrCull": 0,
+        "points": 765,
+        "raysBlocked": 61875,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      },
+      "representativeActualOccluder": {
+        "ordinaryReachableEyeXYZ": [
+          -1.5,
+          1.04,
+          -60.5
+        ],
+        "patchPointXYZ": [
+          -16.422,
+          0.530006,
+          -62.45
+        ],
+        "triangle": {
+          "worldTriangleIndex": 2048970,
+          "sourceOwnerIndex": 2844,
+          "sourceFaceIndex": 14791,
+          "sourceOwner": {
+            "kind": "imported",
+            "label": "Moriyama: folded-steel cycle works, full open machinery door, daylight lantern and live pump",
+            "instance": 561,
+            "model": "aki-moriyama",
+            "placement": {
+              "model": "aki-moriyama",
+              "position": [
+                -15.56,
+                0,
+                -59.675
+              ],
+              "yaw": 1.5707963267948966,
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "label": "Moriyama: folded-steel cycle works, full open machinery door, daylight lantern and live pump"
+            }
+          },
+          "material": {
+            "kind": "imported",
+            "model": "aki-moriyama",
+            "index": 6,
+            "label": "MAT_KB_T_cladding-tin_tin",
+            "alpha": "OPAQUE",
+            "doubleSided": true,
+            "textureRoles": [
+              "base"
+            ],
+            "dynamic": false
+          },
+          "verticesWorldXYZ": [
+            [
+              -16.42279624938965,
+              0.24000006914138794,
+              -62.449012756347656
+            ],
+            [
+              -16.416776657104492,
+              0.23999999463558197,
+              -62.449012756347656
+            ],
+            [
+              -16.420066833496094,
+              1.024999976158142,
+              -62.4514274597168
+            ]
+          ],
+          "outwardTriangleWindingNormal": [
+            3.807282911514754e-08,
+            0.0030760409263975844,
+            0.9999952689749175
+          ],
+          "drawFlags": 4,
+          "primitive": {
+            "model": "aki-moriyama",
+            "node": 0,
+            "mesh": 0,
+            "primitive": 6,
+            "material": 6,
+            "materialLabel": "MAT_KB_T_cladding-tin_tin",
+            "firstFace": 3422,
+            "faces": 13698
+          },
+          "primitiveLocalFaceIndex": 11369
+        },
+        "occluderDistanceFromPatchM": 0.000357628
+      }
+    },
+    {
+      "ownerA": 589,
+      "ownerB": 590,
+      "matA": 25,
+      "matB": 22,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "E3 Hinata laundry | aluminium selected drink"
+      },
+      "sourceB": {
+        "kind": "legacy",
+        "label": "E3 Hinata laundry | rolled can ring"
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "grey_roof_tiles",
+        "tile": 4,
+        "legacyFlag": 4,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "legacy",
+        "label": "neutral",
+        "tile": 0,
+        "legacyFlag": 4,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "pairs": 10,
+      "sameWinding": 0,
+      "opposedWinding": 10,
+      "maxExactAreaM2": 0.000300961,
+      "sumOverlapM2": 0.00300921,
+      "classification": "SAMPLED_OCCLUDED_UNRESOLVED",
+      "stats": {
+        "pairsSeen": 10,
+        "pairsChecked": 10,
+        "continuousBoxOrCull": 0,
+        "points": 48,
+        "raysBlocked": 6816,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      },
+      "representativeActualOccluder": {
+        "ordinaryReachableEyeXYZ": [
+          0.5,
+          1.605,
+          -8.5
+        ],
+        "patchPointXYZ": [
+          3.765,
+          1.159,
+          -3.47197
+        ],
+        "triangle": {
+          "worldTriangleIndex": 16538,
+          "sourceOwnerIndex": 590,
+          "sourceFaceIndex": 34606,
+          "sourceOwner": {
+            "kind": "legacy",
+            "label": "E3 Hinata laundry | rolled can ring"
+          },
+          "material": {
+            "kind": "legacy",
+            "label": "neutral",
+            "tile": 0,
+            "legacyFlag": 4,
+            "alpha": "OPAQUE",
+            "doubleSided": true
+          },
+          "verticesWorldXYZ": [
+            [
+              3.7761099338531494,
+              1.159000039100647,
+              -3.4844300746917725
+            ],
+            [
+              3.7601099014282227,
+              1.159000039100647,
+              -3.4728100299835205
+            ],
+            [
+              3.7601099014282227,
+              1.1629999876022339,
+              -3.4728100299835205
+            ]
+          ],
+          "outwardTriangleWindingNormal": [
+            -0.5876310244580727,
+            0.0,
+            -0.8091290249980877
+          ],
+          "drawFlags": 0
+        },
+        "occluderDistanceFromPatchM": 0.00356483
+      }
+    },
+    {
+      "ownerA": 1504,
+      "ownerB": 1505,
+      "matA": 0,
+      "matB": 22,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "North trade lane | Moriyama cycle repairs | pump pedal foot bar"
+      },
+      "sourceB": {
+        "kind": "legacy",
+        "label": "North trade lane | Moriyama cycle repairs | floor pump cylinder"
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "neutral",
+        "tile": 0,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "legacy",
+        "label": "neutral",
+        "tile": 0,
+        "legacyFlag": 4,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "pairs": 19,
+      "sameWinding": 0,
+      "opposedWinding": 19,
+      "maxExactAreaM2": 0.000281257,
+      "sumOverlapM2": 0.00393377,
+      "classification": "SAMPLED_OCCLUDED_UNRESOLVED",
+      "stats": {
+        "pairsSeen": 19,
+        "pairsChecked": 19,
+        "continuousBoxOrCull": 0,
+        "points": 84,
+        "raysBlocked": 8220,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      },
+      "representativeActualOccluder": {
+        "ordinaryReachableEyeXYZ": [
+          -17.0,
+          1.04,
+          -62.0
+        ],
+        "patchPointXYZ": [
+          -16.0429,
+          0.177,
+          -60.9773
+        ],
+        "triangle": {
+          "worldTriangleIndex": 58714,
+          "sourceOwnerIndex": 1505,
+          "sourceFaceIndex": 204280,
+          "sourceOwner": {
+            "kind": "legacy",
+            "label": "North trade lane | Moriyama cycle repairs | floor pump cylinder"
+          },
+          "material": {
+            "kind": "legacy",
+            "label": "neutral",
+            "tile": 0,
+            "legacyFlag": 4,
+            "alpha": "OPAQUE",
+            "doubleSided": true
+          },
+          "verticesWorldXYZ": [
+            [
+              -16.042009353637695,
+              0.1770000010728836,
+              -60.980098724365234
+            ],
+            [
+              -16.05644989013672,
+              0.1770000010728836,
+              -60.973148345947266
+            ],
+            [
+              -16.05644989013672,
+              0.6850000023841858,
+              -60.973148345947266
+            ]
+          ],
+          "outwardTriangleWindingNormal": [
+            -0.4336903705951262,
+            0.0,
+            -0.9010619637145172
+          ],
+          "drawFlags": 0
+        },
+        "occluderDistanceFromPatchM": 0.00262094
+      }
+    },
+    {
+      "ownerA": 282,
+      "ownerB": 288,
+      "matA": 7,
+      "matB": 22,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "E1 Hoshino Shashinkan | open door parked behind corner display sill"
+      },
+      "sourceB": {
+        "kind": "legacy",
+        "label": "E1 Hoshino Shashinkan | shoe rail beneath fixed sash"
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "concrete_floor_02",
+        "tile": 7,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "legacy",
+        "label": "neutral",
+        "tile": 0,
+        "legacyFlag": 4,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "pairs": 4,
+      "sameWinding": 4,
+      "opposedWinding": 0,
+      "maxExactAreaM2": 0.000229501,
+      "sumOverlapM2": 0.000510002,
+      "classification": "SAMPLED_OCCLUDED_UNRESOLVED",
+      "stats": {
+        "pairsSeen": 4,
+        "pairsChecked": 4,
+        "continuousBoxOrCull": 1,
+        "points": 14,
+        "raysBlocked": 1906,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      },
+      "representativeActualOccluder": {
+        "ordinaryReachableEyeXYZ": [
+          19.0,
+          1.04,
+          10.5
+        ],
+        "patchPointXYZ": [
+          3.91881,
+          0.163833,
+          10.71
+        ],
+        "triangle": {
+          "worldTriangleIndex": 4759,
+          "sourceOwnerIndex": 288,
+          "sourceFaceIndex": 14331,
+          "sourceOwner": {
+            "kind": "legacy",
+            "label": "E1 Hoshino Shashinkan | shoe rail beneath fixed sash"
+          },
+          "material": {
+            "kind": "legacy",
+            "label": "neutral",
+            "tile": 0,
+            "legacyFlag": 4,
+            "alpha": "OPAQUE",
+            "doubleSided": true
+          },
+          "verticesWorldXYZ": [
+            [
+              3.9200000762939453,
+              0.14000000059604645,
+              10.710000038146973
+            ],
+            [
+              3.9200000762939453,
+              0.16500000655651093,
+              9.550000190734863
+            ],
+            [
+              3.9200000762939453,
+              0.16500000655651093,
+              10.710000038146973
+            ]
+          ],
+          "outwardTriangleWindingNormal": [
+            1.0,
+            -0.0,
+            0.0
+          ],
+          "drawFlags": 0
+        },
+        "occluderDistanceFromPatchM": 0.00119209
+      }
+    },
+    {
+      "ownerA": 596,
+      "ownerB": 601,
+      "matA": 2,
+      "matB": 0,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "E1 Hoshino Shashinkan | wall condenser rounded-edge housing"
+      },
+      "sourceB": {
+        "kind": "legacy",
+        "label": "E1 Hoshino Shashinkan | insulated refrigerant pair"
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "beige_wall_001",
+        "tile": 2,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "legacy",
+        "label": "neutral",
+        "tile": 0,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "pairs": 8,
+      "sameWinding": 0,
+      "opposedWinding": 8,
+      "maxExactAreaM2": 0.000186992,
+      "sumOverlapM2": 0.00149592,
+      "classification": "SAMPLED_OCCLUDED_UNRESOLVED",
+      "stats": {
+        "pairsSeen": 8,
+        "pairsChecked": 8,
+        "continuousBoxOrCull": 0,
+        "points": 32,
+        "raysBlocked": 4256,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      },
+      "representativeActualOccluder": {
+        "ordinaryReachableEyeXYZ": [
+          6.5,
+          1.605,
+          13.0
+        ],
+        "patchPointXYZ": [
+          6.396,
+          2.1981,
+          11.5695
+        ],
+        "triangle": {
+          "worldTriangleIndex": 20018,
+          "sourceOwnerIndex": 601,
+          "sourceFaceIndex": 38086,
+          "sourceOwner": {
+            "kind": "legacy",
+            "label": "E1 Hoshino Shashinkan | insulated refrigerant pair"
+          },
+          "material": {
+            "kind": "legacy",
+            "label": "neutral",
+            "tile": 0,
+            "legacyFlag": 0,
+            "alpha": "OPAQUE",
+            "doubleSided": true
+          },
+          "verticesWorldXYZ": [
+            [
+              6.395999908447266,
+              2.200000047683716,
+              11.572999954223633
+            ],
+            [
+              6.395999908447266,
+              2.1837399005889893,
+              11.56626033782959
+            ],
+            [
+              6.590000152587891,
+              2.1837399005889893,
+              11.56626033782959
+            ]
+          ],
+          "outwardTriangleWindingNormal": [
+            0.0,
+            -0.38289887378109266,
+            0.9237902643225739
+          ],
+          "drawFlags": 0
+        },
+        "occluderDistanceFromPatchM": 0.00248408
+      }
+    },
+    {
+      "ownerA": 414,
+      "ownerB": 415,
+      "matA": 22,
+      "matB": 3,
+      "category": 0,
+      "sourceA": {
+        "kind": "legacy",
+        "label": "W2 Kikuya ramen | stool stem"
+      },
+      "sourceB": {
+        "kind": "legacy",
+        "label": "W2 Kikuya ramen | worn round seat"
+      },
+      "materialA": {
+        "kind": "legacy",
+        "label": "neutral",
+        "tile": 0,
+        "legacyFlag": 4,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "materialB": {
+        "kind": "legacy",
+        "label": "japanese_cedar_planks",
+        "tile": 3,
+        "legacyFlag": 0,
+        "alpha": "OPAQUE",
+        "doubleSided": true
+      },
+      "pairs": 104,
+      "sameWinding": 0,
+      "opposedWinding": 104,
+      "maxExactAreaM2": 0.000166644,
+      "sumOverlapM2": 0.0120374,
+      "classification": "SAMPLED_OCCLUDED_UNRESOLVED",
+      "stats": {
+        "pairsSeen": 104,
+        "pairsChecked": 104,
+        "continuousBoxOrCull": 0,
+        "points": 544,
+        "raysBlocked": 76120,
+        "raysFacingCulled": 0,
+        "raysOpen": 0,
+        "pairsWithoutFacing": 0
+      },
+      "representativeActualOccluder": {
+        "ordinaryReachableEyeXYZ": [
+          -4.25,
+          1.605,
+          -2.0
+        ],
+        "patchPointXYZ": [
+          -4.1612,
+          0.57,
+          -2.04936
+        ],
+        "triangle": {
+          "worldTriangleIndex": 5711,
+          "sourceOwnerIndex": 415,
+          "sourceFaceIndex": 19599,
+          "sourceOwner": {
+            "kind": "legacy",
+            "label": "W2 Kikuya ramen | worn round seat"
+          },
+          "material": {
+            "kind": "legacy",
+            "label": "japanese_cedar_planks",
+            "tile": 3,
+            "legacyFlag": 0,
+            "alpha": "OPAQUE",
+            "doubleSided": true
+          },
+          "verticesWorldXYZ": [
+            [
+              -4.139999866485596,
+              0.6200000047683716,
+              -2.065000057220459
+            ],
+            [
+              -4.290349960327148,
+              0.6200000047683716,
+              -2.010279893875122
+            ],
+            [
+              -4.262569904327393,
+              0.6200000047683716,
+              -1.962149977684021
+            ]
+          ],
+          "outwardTriangleWindingNormal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "drawFlags": 0
+        },
+        "occluderDistanceFromPatchM": 0.0502403
+      }
+    }
+  ]
+}

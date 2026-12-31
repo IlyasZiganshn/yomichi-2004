@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "encoder": "etcpak==0.9.15",
+  "sourcePackSHA256": "248ac2ca582d49a1a948e4e2b35cae64bdb3b4b8e2affcacfb6cf0187ead8df1",
+  "models": 139,
+  "instances": 633,
+  "sourceModelReceiptSHA256": "2faa29e28c9b04a5ea513fe15dfcf3cd19a61a595796ab66f8681118c38b51de",
+  "uniqueBlocks": 721,
+  "newEncodes": 721,
+  "verifiedExisting": 0,
+  "reencodedExisting": 0,
+  "repairedCachePairs": 0,
+  "exactBlockBytes": 419535224,
+  "blockProofSHA256": "bc15ffaca216fa796b2283b0d8c440ccca906b2f2cc4e690700481113e7e5788",
+  "wallSeconds": 133.64
+}

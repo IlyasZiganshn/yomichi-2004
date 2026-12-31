@@ -26,8 +26,9 @@ def generate(modes,out):
   n=load(native);q=load(qa);m=load(manifest);profile=sha(profile_file);mh=sha(manifest);nh=sha(native)
   assert n.get('status')=='PASS' and n.get('kind')==kind and n.get('profileSHA256')==profile and not n.get('diagnosticOnly'),'not a native physical seal'
   canonical=n.get('canonicalGeometry');assert isinstance(canonical,str) and SHA.fullmatch(canonical),'canonical geometry digest required'
-  if geometry is None:geometry=canonical
-  else:assert geometry==canonical,'different geometry across modes'
+  static=n.get('staticGeometrySHA256');assert isinstance(static,str) and SHA.fullmatch(static),'independent static geometry digest required'
+  if geometry is None:geometry=static
+  else:assert geometry==static,'different static geometry across modes; each profile canonical digest is intentionally different'
   assert isinstance(n.get('nativeReports'),dict) and len(n['nativeReports'])>=6,'native bake report links required'
   assert isinstance(n.get('files'),dict) and {'light.bin.gz','leaf-back.bin.gz','surface-field.bin.gz','probe.json','probe.bin.gz','rough-ibl.bin.gz','rolling/rail-field.bin.gz','rolling/rail-sun-volume.bin.gz','imports/ground-receivers.bin.gz','imports/irradiance.json','imports/district-specular.bin.gz'}<=n['files'].keys(),'complete optical fields required'
   mf=m.get('files');assert isinstance(mf,dict),'asset manifest must bind files'

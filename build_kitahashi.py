@@ -16,12 +16,12 @@ profile=L/a.mode
 if a.mode!='day':
  # Separate emitter-aware native source overlay. Not a tint of the day bake.
  profile=W/'lighting-profile';run(L/'make_luminaires.py',raw,L/a.mode,profile)
- modeSource=W/'mode-source';shutil.copytree(R,modeSource,ignore=shutil.ignore_patterns('.git','__pycache__','*.pyc'));run(T/'apply_nee_overlay.py',modeSource)
+ modeSource=W/'mode-source';modeSource.mkdir();shutil.copytree(R/'authoring',modeSource/'authoring',ignore=shutil.ignore_patterns('.git','__pycache__','*.pyc'));shutil.copytree(R/'native',modeSource/'native',ignore=shutil.ignore_patterns('__pycache__','*.pyc'));run(T/'apply_nee_overlay.py',R,modeSource)
 else:modeSource=R
 run(T/'prepare_v6.py',modeSource,raw,mirror,profile,pre)
 sh(T/'bake_v6.sh',modeSource,pre/'authored',bake,pre/'charts')
 sh(T/'bake_fine_walls.sh',modeSource,pre/'authored',bake)
-sh(L/'finalize_v6.sh',pre,bake,profile,D,cache,block)
+sh(modeSource/'authoring/kitahashi/lighting-v6/finalize_v6.sh',pre,bake,profile,D,cache,block)
 if a.seal:
  run(K/'seal_district.py',D,a.seal.resolve());run(K/'portable-web/stage.py',a.seal.resolve()/'pages')
 print('Candidate staged. Test actual ordinary browser access, real full-map overlap and sustained play before publishing:',D)

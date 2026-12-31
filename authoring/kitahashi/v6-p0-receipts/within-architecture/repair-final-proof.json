@@ -1,0 +1,382 @@
+{
+  "before": {
+    "pairs": 23137,
+    "by_model": {
+      "aki-moriyama": 158,
+      "aki-komatsu": 2,
+      "aki-tada": 186,
+      "aki-weaver": 98,
+      "aki-arakawa": 142,
+      "aki-kikuya": 1108,
+      "aki-imai": 98,
+      "aki-hoshino": 21345
+    },
+    "unculled_risk_pairs": 23137,
+    "groups": [
+      {
+        "model": "aki-moriyama",
+        "a": "MAT_KB_T_cladding-tin_tin",
+        "b": "MAT_KB_T_structure-frame_alu",
+        "risk_pairs": 158,
+        "risk_area_m2": 0.011270208092700006,
+        "max_exact_area_m2": 0.00245299
+      },
+      {
+        "model": "aki-komatsu",
+        "a": "MAT_PF_Final_building_white",
+        "b": "MAT_PF_Final_building_white_metal",
+        "risk_pairs": 2,
+        "risk_area_m2": 0.00097084,
+        "max_exact_area_m2": 0.00048542
+      },
+      {
+        "model": "aki-tada",
+        "a": "MAT_HSR_T_pent-eave-tin_gutter",
+        "b": "MAT_HSR_T_pent-eave-tin_steel",
+        "risk_pairs": 186,
+        "risk_area_m2": 0.018814603740000015,
+        "max_exact_area_m2": 0.000237888
+      },
+      {
+        "model": "aki-weaver",
+        "a": "MAT_HSR_T_structure-ground_door",
+        "b": "MAT_HSR_T_structure-ground_steel",
+        "risk_pairs": 98,
+        "risk_area_m2": 0.0028235125493,
+        "max_exact_area_m2": 0.00018121
+      },
+      {
+        "model": "aki-arakawa",
+        "a": "MAT_HSA_T_exterior_roofmetal",
+        "b": "MAT_HSA_T_exterior_slate",
+        "risk_pairs": 142,
+        "risk_area_m2": 0.3945091499999998,
+        "max_exact_area_m2": 0.00786335
+      },
+      {
+        "model": "aki-kikuya",
+        "a": "Scanned stucco",
+        "b": "MAT_DN_Final_diner-building_alu",
+        "risk_pairs": 210,
+        "risk_area_m2": 2.0733354689999994,
+        "max_exact_area_m2": 0.0744381
+      },
+      {
+        "model": "aki-kikuya",
+        "a": "Scanned timber",
+        "b": "Scanned grey roofing ceramic surface",
+        "risk_pairs": 898,
+        "risk_area_m2": 1.9039466287999973,
+        "max_exact_area_m2": 0.00575863
+      },
+      {
+        "model": "aki-imai",
+        "a": "MAT_HSR_T_structure-ground_door",
+        "b": "MAT_HSR_T_structure-ground_steel",
+        "risk_pairs": 98,
+        "risk_area_m2": 0.006765251786000001,
+        "max_exact_area_m2": 0.00043413
+      },
+      {
+        "model": "aki-hoshino",
+        "a": "MAT_KK_Final_facade-copper-crown_cu_dark",
+        "b": "Scanned plaster",
+        "risk_pairs": 15,
+        "risk_area_m2": 0.004888835700000001,
+        "max_exact_area_m2": 0.00157725
+      },
+      {
+        "model": "aki-hoshino",
+        "a": "MAT_KK_Final_structure-upper_tin_trim",
+        "b": "MAT_KK_Final_roof-gable_tin_trim",
+        "risk_pairs": 6,
+        "risk_area_m2": 0.00031052997999999997,
+        "max_exact_area_m2": 0.000136929
+      },
+      {
+        "model": "aki-hoshino",
+        "a": "MAT_KK_Final_structure-upper_tin",
+        "b": "MAT_KK_Final_roof-gable_tin",
+        "risk_pairs": 17345,
+        "risk_area_m2": 0.06942438753000077,
+        "max_exact_area_m2": 0.000190097
+      },
+      {
+        "model": "aki-hoshino",
+        "a": "MAT_KK_Final_facade-copper-crown_cu_dark",
+        "b": "MAT_KK_Final_facade-copper-ground_granite",
+        "risk_pairs": 5,
+        "risk_area_m2": 0.001962966,
+        "max_exact_area_m2": 0.000652984
+      },
+      {
+        "model": "aki-hoshino",
+        "a": "MAT_KK_Final_facade-copper-crown_cu_green",
+        "b": "MAT_KK_Final_facade-copper-crown_cu_dark",
+        "risk_pairs": 521,
+        "risk_area_m2": 0.6044036756899996,
+        "max_exact_area_m2": 0.015729
+      },
+      {
+        "model": "aki-hoshino",
+        "a": "Scanned plaster",
+        "b": "MAT_KK_Final_structure-upper_tin",
+        "risk_pairs": 3340,
+        "risk_area_m2": 22.607022311200033,
+        "max_exact_area_m2": 0.0401288
+      },
+      {
+        "model": "aki-hoshino",
+        "a": "MAT_KK_Final_facade-copper-crown_tin_trim",
+        "b": "MAT_KK_Final_facade-copper-crown_cu_dark",
+        "risk_pairs": 57,
+        "risk_area_m2": 0.00828814321,
+        "max_exact_area_m2": 0.000489321
+      },
+      {
+        "model": "aki-hoshino",
+        "a": "MAT_KK_Final_facade-copper-crown_cu_dark",
+        "b": "MAT_KK_Final_facade-tile-ground_cu_black",
+        "risk_pairs": 13,
+        "risk_area_m2": 0.0008695063940000001,
+        "max_exact_area_m2": 0.00021624
+      },
+      {
+        "model": "aki-hoshino",
+        "a": "MAT_KB_T_roof-tin_roof_tin",
+        "b": "MAT_KB_T_roof-tin_galv",
+        "risk_pairs": 40,
+        "risk_area_m2": 0.0086852285,
+        "max_exact_area_m2": 0.000289068
+      },
+      {
+        "model": "aki-hoshino",
+        "a": "Scanned plaster",
+        "b": "MAT_KK_Final_structure-upper_clapboard",
+        "risk_pairs": 3,
+        "risk_area_m2": 0.002658714,
+        "max_exact_area_m2": 0.00107179
+      }
+    ],
+    "unculled_area": 27.720949962171886,
+    "p0_groups_above_1e4_m2": 18
+  },
+  "first": {
+    "pairs": 86806,
+    "by_model": {
+      "aki-moriyama": 11,
+      "aki-tada": 426,
+      "aki-weaver": 156,
+      "aki-arakawa": 296,
+      "aki-kikuya": 2995,
+      "aki-imai": 152,
+      "aki-hoshino": 82770
+    },
+    "unculled_risk_pairs": 33318,
+    "groups": [
+      {
+        "model": "aki-moriyama",
+        "a": "MAT_KB_T_cladding-tin_tin",
+        "b": "MAT_KB_T_structure-frame_alu",
+        "risk_pairs": 11,
+        "risk_area_m2": 6.03043669e-05,
+        "max_exact_area_m2": 2.66345e-05
+      },
+      {
+        "model": "aki-tada",
+        "a": "MAT_HSR_T_pent-eave-tin_gutter",
+        "b": "MAT_HSR_T_pent-eave-tin_steel",
+        "risk_pairs": 6,
+        "risk_area_m2": 3.2901574e-06,
+        "max_exact_area_m2": 1.07786e-06
+      },
+      {
+        "model": "aki-arakawa",
+        "a": "MAT_HSA_T_exterior_roofmetal",
+        "b": "MAT_HSA_T_exterior_slate",
+        "risk_pairs": 8,
+        "risk_area_m2": 4.5333175e-05,
+        "max_exact_area_m2": 1.2423e-05
+      },
+      {
+        "model": "aki-kikuya",
+        "a": "Scanned timber",
+        "b": "Scanned grey roofing ceramic surface",
+        "risk_pairs": 198,
+        "risk_area_m2": 0.012134713677300001,
+        "max_exact_area_m2": 0.000309419
+      },
+      {
+        "model": "aki-hoshino",
+        "a": "MAT_KK_Final_facade-copper-crown_cu_green",
+        "b": "MAT_KK_Final_facade-copper-crown_cu_dark",
+        "risk_pairs": 96,
+        "risk_area_m2": 0.0010802857855000004,
+        "max_exact_area_m2": 8.46888e-05
+      },
+      {
+        "model": "aki-hoshino",
+        "a": "MAT_KK_Final_facade-copper-crown_cu_dark",
+        "b": "MAT_KK_Final_facade-copper-ground_granite",
+        "risk_pairs": 3,
+        "risk_area_m2": 1.3074520000000001e-05,
+        "max_exact_area_m2": 8.35725e-06
+      },
+      {
+        "model": "aki-hoshino",
+        "a": "MAT_KK_Final_facade-copper-crown_cu_dark",
+        "b": "Scanned plaster",
+        "risk_pairs": 16,
+        "risk_area_m2": 0.000162015757,
+        "max_exact_area_m2": 2.54902e-05
+      },
+      {
+        "model": "aki-hoshino",
+        "a": "Scanned plaster",
+        "b": "MAT_KK_Final_structure-upper_tin",
+        "risk_pairs": 1283,
+        "risk_area_m2": 0.035584537725100014,
+        "max_exact_area_m2": 0.000219446
+      },
+      {
+        "model": "aki-hoshino",
+        "a": "MAT_KK_Final_structure-upper_tin",
+        "b": "MAT_KK_Final_roof-gable_tin",
+        "risk_pairs": 31627,
+        "risk_area_m2": 0.0038852533713000085,
+        "max_exact_area_m2": 7.26031e-07
+      },
+      {
+        "model": "aki-hoshino",
+        "a": "MAT_KK_Final_facade-copper-crown_tin_trim",
+        "b": "MAT_KK_Final_facade-copper-crown_cu_dark",
+        "risk_pairs": 4,
+        "risk_area_m2": 9.988577e-06,
+        "max_exact_area_m2": 5.88033e-06
+      },
+      {
+        "model": "aki-hoshino",
+        "a": "Scanned plaster",
+        "b": "MAT_KK_Final_structure-upper_clapboard",
+        "risk_pairs": 6,
+        "risk_area_m2": 3.2812305999999994e-05,
+        "max_exact_area_m2": 1.30412e-05
+      },
+      {
+        "model": "aki-hoshino",
+        "a": "MAT_KB_T_roof-tin_roof_tin",
+        "b": "MAT_KB_T_roof-tin_galv",
+        "risk_pairs": 60,
+        "risk_area_m2": 6.319506240000001e-05,
+        "max_exact_area_m2": 2.48552e-05
+      }
+    ],
+    "unculled_area": 0.05307480448089993,
+    "p0_groups_above_1e4_m2": 2
+  },
+  "final": {
+    "pairs": 87123,
+    "by_model": {
+      "aki-moriyama": 8,
+      "aki-tada": 426,
+      "aki-weaver": 156,
+      "aki-arakawa": 301,
+      "aki-kikuya": 3056,
+      "aki-imai": 152,
+      "aki-hoshino": 83024
+    },
+    "unculled_risk_pairs": 31763,
+    "groups": [
+      {
+        "model": "aki-moriyama",
+        "a": "MAT_KB_T_cladding-tin_tin",
+        "b": "MAT_KB_T_structure-frame_alu",
+        "risk_pairs": 8,
+        "risk_area_m2": 2.3870169e-06,
+        "max_exact_area_m2": 7.47077e-07
+      },
+      {
+        "model": "aki-tada",
+        "a": "MAT_HSR_T_pent-eave-tin_gutter",
+        "b": "MAT_HSR_T_pent-eave-tin_steel",
+        "risk_pairs": 4,
+        "risk_area_m2": 1.1363674000000002e-06,
+        "max_exact_area_m2": 4.95342e-07
+      },
+      {
+        "model": "aki-arakawa",
+        "a": "MAT_HSA_T_exterior_roofmetal",
+        "b": "MAT_HSA_T_exterior_slate",
+        "risk_pairs": 4,
+        "risk_area_m2": 4.778220000000001e-07,
+        "max_exact_area_m2": 1.83046e-07
+      },
+      {
+        "model": "aki-kikuya",
+        "a": "Scanned timber",
+        "b": "Scanned grey roofing ceramic surface",
+        "risk_pairs": 8,
+        "risk_area_m2": 4.133318e-06,
+        "max_exact_area_m2": 5.74616e-07
+      },
+      {
+        "model": "aki-hoshino",
+        "a": "MAT_KK_Final_facade-copper-crown_cu_green",
+        "b": "MAT_KK_Final_facade-copper-crown_cu_dark",
+        "risk_pairs": 18,
+        "risk_area_m2": 1.10954715e-05,
+        "max_exact_area_m2": 6.73914e-06
+      },
+      {
+        "model": "aki-hoshino",
+        "a": "MAT_KK_Final_facade-copper-crown_cu_dark",
+        "b": "Scanned plaster",
+        "risk_pairs": 3,
+        "risk_area_m2": 3.35569e-06,
+        "max_exact_area_m2": 1.30411e-06
+      },
+      {
+        "model": "aki-hoshino",
+        "a": "MAT_KK_Final_structure-upper_tin",
+        "b": "MAT_KK_Final_roof-gable_tin",
+        "risk_pairs": 31627,
+        "risk_area_m2": 0.00388525337130001,
+        "max_exact_area_m2": 7.26031e-07
+      },
+      {
+        "model": "aki-hoshino",
+        "a": "MAT_KK_Final_facade-copper-crown_tin_trim",
+        "b": "MAT_KK_Final_facade-copper-crown_cu_dark",
+        "risk_pairs": 1,
+        "risk_area_m2": 6.66217e-07,
+        "max_exact_area_m2": 6.66217e-07
+      },
+      {
+        "model": "aki-hoshino",
+        "a": "Scanned plaster",
+        "b": "MAT_KK_Final_structure-upper_tin",
+        "risk_pairs": 37,
+        "risk_area_m2": 1.2798812e-06,
+        "max_exact_area_m2": 8.26256e-08
+      },
+      {
+        "model": "aki-hoshino",
+        "a": "Scanned plaster",
+        "b": "MAT_KK_Final_structure-upper_clapboard",
+        "risk_pairs": 2,
+        "risk_area_m2": 3.56796e-07,
+        "max_exact_area_m2": 1.78873e-07
+      },
+      {
+        "model": "aki-hoshino",
+        "a": "MAT_KB_T_roof-tin_roof_tin",
+        "b": "MAT_KB_T_roof-tin_galv",
+        "risk_pairs": 51,
+        "risk_area_m2": 1.1981061699999999e-05,
+        "max_exact_area_m2": 7.52773e-07
+      }
+    ],
+    "unculled_area": 0.003922123013000009,
+    "p0_groups_above_1e4_m2": 0
+  }
+}

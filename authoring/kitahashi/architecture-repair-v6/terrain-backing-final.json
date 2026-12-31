@@ -1,0 +1,442 @@
+{
+  "source_scene_sha256": "d04fae3f52967a89360569c5572c3d46d6e10b816f4686aaf0a56e51429575b2",
+  "canonical_face_count": 406979,
+  "faces_changed": 10,
+  "semantic_owner": "Daylight backdrop terrain",
+  "old_top_y_m": -0.045,
+  "new_top_y_m": -0.0485,
+  "physical_separation_m": 0.0035,
+  "retained_all_other_native_faces": 406969,
+  "source_witness": {
+    "eye": [
+      35,
+      1.04,
+      22
+    ],
+    "target": [
+      34.906,
+      -0.045,
+      21.8273
+    ],
+    "original_native_faces": [
+      56,
+      57
+    ],
+    "actual_source_gully_material": "scanned concrete roadside gully",
+    "exact_pairs_before": 92,
+    "highest_exact_pair_area_m2": 0.054031,
+    "total_shared_area_m2": 4.84
+  },
+  "changes": [
+    {
+      "face": 56,
+      "semantic_id": 3,
+      "semantic": "Daylight backdrop terrain",
+      "before": [
+        [
+          -35.0,
+          -0.04500000178813934,
+          -51.0
+        ],
+        [
+          -35.0,
+          -0.04500000178813934,
+          22.0
+        ],
+        [
+          35.0,
+          -0.04500000178813934,
+          22.0
+        ]
+      ],
+      "after": [
+        [
+          -35.0,
+          -0.048500001430511475,
+          -51.0
+        ],
+        [
+          -35.0,
+          -0.048500001430511475,
+          22.0
+        ],
+        [
+          35.0,
+          -0.048500001430511475,
+          22.0
+        ]
+      ],
+      "before_flag": 0,
+      "reason": "Only actual backing top/lip y=-.045 physically recessed by 3.5mm; same source footprint and closed 12-triangle substrate; gully and other world geometry unchanged"
+    },
+    {
+      "face": 57,
+      "semantic_id": 3,
+      "semantic": "Daylight backdrop terrain",
+      "before": [
+        [
+          -35.0,
+          -0.04500000178813934,
+          -51.0
+        ],
+        [
+          35.0,
+          -0.04500000178813934,
+          22.0
+        ],
+        [
+          35.0,
+          -0.04500000178813934,
+          -51.0
+        ]
+      ],
+      "after": [
+        [
+          -35.0,
+          -0.048500001430511475,
+          -51.0
+        ],
+        [
+          35.0,
+          -0.048500001430511475,
+          22.0
+        ],
+        [
+          35.0,
+          -0.048500001430511475,
+          -51.0
+        ]
+      ],
+      "before_flag": 0,
+      "reason": "Only actual backing top/lip y=-.045 physically recessed by 3.5mm; same source footprint and closed 12-triangle substrate; gully and other world geometry unchanged"
+    },
+    {
+      "face": 58,
+      "semantic_id": 3,
+      "semantic": "Daylight backdrop terrain",
+      "before": [
+        [
+          -35.0,
+          -0.17000000178813934,
+          -51.0
+        ],
+        [
+          -35.0,
+          -0.04500000178813934,
+          -51.0
+        ],
+        [
+          35.0,
+          -0.04500000178813934,
+          -51.0
+        ]
+      ],
+      "after": [
+        [
+          -35.0,
+          -0.17000000178813934,
+          -51.0
+        ],
+        [
+          -35.0,
+          -0.048500001430511475,
+          -51.0
+        ],
+        [
+          35.0,
+          -0.048500001430511475,
+          -51.0
+        ]
+      ],
+      "before_flag": 0,
+      "reason": "Only actual backing top/lip y=-.045 physically recessed by 3.5mm; same source footprint and closed 12-triangle substrate; gully and other world geometry unchanged"
+    },
+    {
+      "face": 59,
+      "semantic_id": 3,
+      "semantic": "Daylight backdrop terrain",
+      "before": [
+        [
+          -35.0,
+          -0.17000000178813934,
+          -51.0
+        ],
+        [
+          35.0,
+          -0.04500000178813934,
+          -51.0
+        ],
+        [
+          35.0,
+          -0.17000000178813934,
+          -51.0
+        ]
+      ],
+      "after": [
+        [
+          -35.0,
+          -0.17000000178813934,
+          -51.0
+        ],
+        [
+          35.0,
+          -0.048500001430511475,
+          -51.0
+        ],
+        [
+          35.0,
+          -0.17000000178813934,
+          -51.0
+        ]
+      ],
+      "before_flag": 0,
+      "reason": "Only actual backing top/lip y=-.045 physically recessed by 3.5mm; same source footprint and closed 12-triangle substrate; gully and other world geometry unchanged"
+    },
+    {
+      "face": 60,
+      "semantic_id": 3,
+      "semantic": "Daylight backdrop terrain",
+      "before": [
+        [
+          -35.0,
+          -0.17000000178813934,
+          22.0
+        ],
+        [
+          35.0,
+          -0.17000000178813934,
+          22.0
+        ],
+        [
+          35.0,
+          -0.04500000178813934,
+          22.0
+        ]
+      ],
+      "after": [
+        [
+          -35.0,
+          -0.17000000178813934,
+          22.0
+        ],
+        [
+          35.0,
+          -0.17000000178813934,
+          22.0
+        ],
+        [
+          35.0,
+          -0.048500001430511475,
+          22.0
+        ]
+      ],
+      "before_flag": 0,
+      "reason": "Only actual backing top/lip y=-.045 physically recessed by 3.5mm; same source footprint and closed 12-triangle substrate; gully and other world geometry unchanged"
+    },
+    {
+      "face": 61,
+      "semantic_id": 3,
+      "semantic": "Daylight backdrop terrain",
+      "before": [
+        [
+          -35.0,
+          -0.17000000178813934,
+          22.0
+        ],
+        [
+          35.0,
+          -0.04500000178813934,
+          22.0
+        ],
+        [
+          -35.0,
+          -0.04500000178813934,
+          22.0
+        ]
+      ],
+      "after": [
+        [
+          -35.0,
+          -0.17000000178813934,
+          22.0
+        ],
+        [
+          35.0,
+          -0.048500001430511475,
+          22.0
+        ],
+        [
+          -35.0,
+          -0.048500001430511475,
+          22.0
+        ]
+      ],
+      "before_flag": 0,
+      "reason": "Only actual backing top/lip y=-.045 physically recessed by 3.5mm; same source footprint and closed 12-triangle substrate; gully and other world geometry unchanged"
+    },
+    {
+      "face": 62,
+      "semantic_id": 3,
+      "semantic": "Daylight backdrop terrain",
+      "before": [
+        [
+          -35.0,
+          -0.17000000178813934,
+          -51.0
+        ],
+        [
+          -35.0,
+          -0.17000000178813934,
+          22.0
+        ],
+        [
+          -35.0,
+          -0.04500000178813934,
+          22.0
+        ]
+      ],
+      "after": [
+        [
+          -35.0,
+          -0.17000000178813934,
+          -51.0
+        ],
+        [
+          -35.0,
+          -0.17000000178813934,
+          22.0
+        ],
+        [
+          -35.0,
+          -0.048500001430511475,
+          22.0
+        ]
+      ],
+      "before_flag": 0,
+      "reason": "Only actual backing top/lip y=-.045 physically recessed by 3.5mm; same source footprint and closed 12-triangle substrate; gully and other world geometry unchanged"
+    },
+    {
+      "face": 63,
+      "semantic_id": 3,
+      "semantic": "Daylight backdrop terrain",
+      "before": [
+        [
+          -35.0,
+          -0.17000000178813934,
+          -51.0
+        ],
+        [
+          -35.0,
+          -0.04500000178813934,
+          22.0
+        ],
+        [
+          -35.0,
+          -0.04500000178813934,
+          -51.0
+        ]
+      ],
+      "after": [
+        [
+          -35.0,
+          -0.17000000178813934,
+          -51.0
+        ],
+        [
+          -35.0,
+          -0.048500001430511475,
+          22.0
+        ],
+        [
+          -35.0,
+          -0.048500001430511475,
+          -51.0
+        ]
+      ],
+      "before_flag": 0,
+      "reason": "Only actual backing top/lip y=-.045 physically recessed by 3.5mm; same source footprint and closed 12-triangle substrate; gully and other world geometry unchanged"
+    },
+    {
+      "face": 64,
+      "semantic_id": 3,
+      "semantic": "Daylight backdrop terrain",
+      "before": [
+        [
+          35.0,
+          -0.17000000178813934,
+          -51.0
+        ],
+        [
+          35.0,
+          -0.04500000178813934,
+          -51.0
+        ],
+        [
+          35.0,
+          -0.04500000178813934,
+          22.0
+        ]
+      ],
+      "after": [
+        [
+          35.0,
+          -0.17000000178813934,
+          -51.0
+        ],
+        [
+          35.0,
+          -0.048500001430511475,
+          -51.0
+        ],
+        [
+          35.0,
+          -0.048500001430511475,
+          22.0
+        ]
+      ],
+      "before_flag": 0,
+      "reason": "Only actual backing top/lip y=-.045 physically recessed by 3.5mm; same source footprint and closed 12-triangle substrate; gully and other world geometry unchanged"
+    },
+    {
+      "face": 65,
+      "semantic_id": 3,
+      "semantic": "Daylight backdrop terrain",
+      "before": [
+        [
+          35.0,
+          -0.17000000178813934,
+          -51.0
+        ],
+        [
+          35.0,
+          -0.04500000178813934,
+          22.0
+        ],
+        [
+          35.0,
+          -0.17000000178813934,
+          22.0
+        ]
+      ],
+      "after": [
+        [
+          35.0,
+          -0.17000000178813934,
+          -51.0
+        ],
+        [
+          35.0,
+          -0.048500001430511475,
+          22.0
+        ],
+        [
+          35.0,
+          -0.17000000178813934,
+          22.0
+        ]
+      ],
+      "before_flag": 0,
+      "reason": "Only actual backing top/lip y=-.045 physically recessed by 3.5mm; same source footprint and closed 12-triangle substrate; gully and other world geometry unchanged"
+    }
+  ]
+}

@@ -59,7 +59,26 @@ struct Scene:World{
  Rgba sample(const MRBinding& bind,const MRFace& f,float u,float v,bool srgb=false)const{if(bind.ix<0)return {unit,1};const auto& t=tex[bind.ix];auto uv=f.uv[bind.uv];float q=1-u-v,U=q*uv[0][0]+u*uv[1][0]+v*uv[2][0],Vv=q*uv[0][1]+u*uv[1][1]+v*uv[2][1];float x=(bind.m[0]*U+bind.m[1]*Vv+bind.m[2])*t.W-.5f,y=(bind.m[3]*U+bind.m[4]*Vv+bind.m[5])*t.H-.5f;int ix=std::floor(x),iy=std::floor(y);float rx=x-ix,ry=y-iy,C[4]={};int xx[2]={wrap(ix,t.W,bind.ws),wrap(ix+1,t.W,bind.ws)},yy[2]={wrap(iy,t.H,bind.wt),wrap(iy+1,t.H,bind.wt)};
  for(int j=0;j<2;j++)for(int i=0;i<2;i++){float k=(j?ry:1-ry)*(i?rx:1-rx);auto p=&t.rgb[4*(yy[j]*t.W+xx[i])];for(int e=0;e<3;e++)C[e]+=k*(srgb?lut[p[e]]:p[e]/255.f);C[3]+=k*(p[3]/255.f);}return {{C[0],C[1],C[2]},C[3]};}
  float alpha(const Hit& h)const{auto& f=faces[h.id];auto& m=mats[f.mi];auto& b=m.maps[0];return sat(m.base[3]*(((1-h.u-h.v)*f.col[0][3]+h.u*f.col[1][3]+h.v*f.col[2][3])/255.f)*(b.ix<0?1.f:sample(b,f,h.u,h.v).a));}
- Hit visible(V p,V d,int skip=-1)const{float distance=0;for(int i=0;i<48;i++){auto h=intersect(p,d,skip);if(h.id<0)return h;auto&m=mats[faces[h.id].mi];if((m.ds||dot(tri[h.id].n,d)<0)&&(m.alpha!=1||alpha(h)>=m.cut)){h.t+=distance;return h;}float step=h.t+bias*.45f;p=p+d*step;distance+=step;skip=h.id;}return {};}
+ // Match glTF front-face and alpha-mask intersection semantics inside a single
+ // BVH traversal. Reject a candidate, not the ray interval behind it: exact
+ // paired opposite source sheets must not be skipped by advancing the origin.
+ Hit visible(V o,V d,int skip=-1)const{
+  auto inv=[](float a){return 1.f/(std::abs(a)>1e-14f?a:std::copysign(1e-14f,a));};
+  V iv{inv(d.x),inv(d.y),inv(d.z)};Hit hit;std::array<int,64> stack;unsigned sp=0;stack[sp++]=0;
+  while(sp){auto&n=nodes[stack[--sp]];if(n.box.near(o,iv,hit.t)>=1e29f)continue;
+   if(n.l>=0){float l=nodes[n.l].box.near(o,iv,hit.t),r=nodes[n.r].box.near(o,iv,hit.t);
+    if(l<r){if(r<1e29f)stack[sp++]=n.r;if(l<1e29f)stack[sp++]=n.l;}
+    else{if(l<1e29f)stack[sp++]=n.l;if(r<1e29f)stack[sp++]=n.r;}continue;}
+   for(int k=n.b;k<n.e;k++){int id=ord[k];if(id==skip)continue;
+    const auto&t=tri[id];const auto&m=mats[faces[id].mi];if(!m.ds&&dot(t.n,d)>=0)continue;
+    V q=cross(d,t.f);float det=dot(t.e,q);if(std::abs(det)<1e-11f)continue;float invDet=1.f/det;
+    V tv=o-t.a;float u=dot(tv,q)*invDet;if(u<0||u>1)continue;
+    V r=cross(tv,t.e);float v=dot(d,r)*invDet;if(v<0||u+v>1)continue;
+    float z=dot(t.f,r)*invDet;if(z<=bias*.2f||z>=hit.t||!coverage.covered(id,u,v))continue;
+    Hit cand{id,z,u,v};if(m.alpha==1&&alpha(cand)<m.cut)continue;hit=cand;
+   }
+  }return hit;
+ }
  float firstOpaqueRange(V p,V d)const{float dist=0;int skip=-1;for(int j=0;j<32;j++){auto h=visible(p,d,skip);if(h.id<0)return 400;auto& m=mats[faces[h.id].mi];dist+=h.t;if(m.alpha!=3&&m.alpha!=4&&(m.alpha!=2||alpha(h)>=.5f))return std::min(400.f,std::max(.018f,dist));p=p+d*(h.t+bias);dist+=bias;skip=h.id;}return std::clamp(dist,.018f,400.f);}
  float direct(V p,V d,int skip)const{float tr=1;for(int i=0;i<36;i++){auto h=visible(p,d,skip);if(h.id<0)return tr;auto& m=mats[faces[h.id].mi];if(m.alpha==3)tr*=sheetT(1,dot(tri[h.id].n,d));else if(m.alpha==4)tr*=thinRT(dot(tri[h.id].n,d),m.ior,m.reserved).T;else if(m.alpha==2)tr*=1-alpha(h);else return 0; if(tr<.0001f)return 0;p=p+d*(h.t+bias);skip=h.id;}return 0;}
  Sur surface(Hit h,V d)const{const auto&t=tri[h.id];const auto&f=faces[h.id];const auto&m=mats[f.mi];const float u=h.u,v=h.v,a=1-u-v;V N{};float C[3];for(int j=0;j<3;j++){float ns=(f.normal[0][j]*a+f.normal[1][j]*u+f.normal[2][j]*v)/127.f;if(j==0)N.x=ns;else if(j==1)N.y=ns;else N.z=ns;C[j]=(f.col[0][j]*a+f.col[1][j]*u+f.col[2][j]*v)/255.f;}
