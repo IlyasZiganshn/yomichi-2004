@@ -1,0 +1,895 @@
+{
+  "version": 1,
+  "status": "PASS",
+  "canonicalGeometry": "eea2f1cf69923ddca351dada85638ab0106e9220d1a8cd72d0a007ece0fb339a",
+  "inputDigest": "db097c70134fff0a751a18ade62910c42efe9d12f5dc83c5180c89c34ade94fa",
+  "sourceSceneSHA256": "1cc8bbc5ed7273000a2f0a93fb7bbe544ba18b2686f030961ce20e54041ad1df",
+  "coarseFieldSHA256": "cbe8d81c03fefcdfecce6d057d4d56221fe1c39c6f41032afa867f18e11368d0",
+  "coarseReportSHA256": "e7c5bb33d6a190d753357059a05b36eab68361c147f4a9a1e6aeb66965c4944f",
+  "nativeBinarySHA256": "91058b74342f3c196bb5099902538061423d0366bcedf396697c260f3621c96d",
+  "visibilityBinarySHA256": "49a42813d35130dbfebf425cf99ebbbc973891b04e699e33b18dada2cc4720ca",
+  "nativeJobsSHA256": {
+    "primary.jobs": "1aacb505c555e1ea8ebb1e37000ee7c9fde9b051555546736b9b3d90c611b305",
+    "primary.raw": "2c53e8b0603d9c0bcb6c56e700b63887909fcfb2760d9e5fdd38222d7f6f8e55",
+    "holdout.jobs": "cd95ecfec3bb505e81fd6b078f29a176568fd8f8bf436de6025ed84bed80aa89",
+    "holdout.raw": "a4757ed993f4e1089100d58899c23baf59e6780d661da233fa3b8e663595c186",
+    "visibility.jobs": "84713f06223e212db88cb6d00e3bc125e281915852da674057684d8f48952e0d",
+    "visibility.raw": "b7d5837880cdd89caf23c91a7f7a491c38019fb1c4cae96b68215afcd47d549f",
+    "layout.json": "73f4a63fc215b1e5ebd221b1afe7154827073d2cbe9284b6df01ff5950a41806"
+  },
+  "primaryPaths": 4134336,
+  "holdoutPaths": 336896,
+  "primarySPP": 96,
+  "holdoutSPP": 256,
+  "acceptedGroups": [
+    10,
+    11,
+    15,
+    17,
+    18,
+    19
+  ],
+  "acceptedTriangleCount": 12,
+  "exactCoarseFallbackCount": 1004,
+  "atlasWidth": 2048,
+  "atlasHeight": 209,
+  "fieldSHA256": "4ca7d66d0d0dcbd1d41be16a0ddee8e752395d52024f425fe7cb50ee0d71fc98",
+  "coverage": [
+    {
+      "group": 0,
+      "oldTriIds": [
+        13690,
+        13691
+      ],
+      "size": 67,
+      "metricPitchMeters": 0.09884168206801884,
+      "visibilityHits": 6,
+      "sharedActualTexelGroups": 67,
+      "seamRelativeMax": 5.412337245047638e-15,
+      "seamSamples": 19,
+      "heldoutCount": 94,
+      "oldMedian": 0.2948529669811948,
+      "oldP90": 0.9186727279310725,
+      "newMedian": 0.200760538546391,
+      "newP90": 0.5847282945776093,
+      "accepted": false,
+      "perTriangle": [
+        {
+          "row": 211,
+          "old": 13690,
+          "holdOffset": 0,
+          "holdCount": 47,
+          "oldMedian": 0.29445142572845623,
+          "newMedian": 0.21926090999228298
+        },
+        {
+          "row": 212,
+          "old": 13691,
+          "holdOffset": 47,
+          "holdCount": 47,
+          "oldMedian": 0.31239319815303274,
+          "newMedian": 0.1761218283288644
+        }
+      ]
+    },
+    {
+      "group": 1,
+      "oldTriIds": [
+        13700,
+        13701
+      ],
+      "size": 88,
+      "metricPitchMeters": 0.09927952248090338,
+      "visibilityHits": 4,
+      "sharedActualTexelGroups": 88,
+      "seamRelativeMax": 3.95516952522712e-15,
+      "seamSamples": 19,
+      "heldoutCount": 94,
+      "oldMedian": 0.3013364476896855,
+      "oldP90": 0.9084546562597428,
+      "newMedian": 0.27481153202177255,
+      "newP90": 0.7847177132948895,
+      "accepted": false,
+      "perTriangle": [
+        {
+          "row": 215,
+          "old": 13700,
+          "holdOffset": 94,
+          "holdCount": 47,
+          "oldMedian": 0.28802679933273956,
+          "newMedian": 0.3515334269348532
+        },
+        {
+          "row": 216,
+          "old": 13701,
+          "holdOffset": 141,
+          "holdCount": 47,
+          "oldMedian": 0.33110741070888267,
+          "newMedian": 0.22768180435312083
+        }
+      ]
+    },
+    {
+      "group": 2,
+      "oldTriIds": [
+        13754,
+        13755
+      ],
+      "size": 53,
+      "metricPitchMeters": 0.09808084141047169,
+      "visibilityHits": 8,
+      "sharedActualTexelGroups": 53,
+      "seamRelativeMax": 0.0,
+      "seamSamples": 19,
+      "heldoutCount": 94,
+      "oldMedian": 0.38179686474776675,
+      "oldP90": 0.8804366940968182,
+      "newMedian": 0.3418192941947512,
+      "newP90": 0.6977656473838963,
+      "accepted": false,
+      "perTriangle": [
+        {
+          "row": 221,
+          "old": 13754,
+          "holdOffset": 188,
+          "holdCount": 47,
+          "oldMedian": 0.42128488957254123,
+          "newMedian": 0.29513254950209383
+        },
+        {
+          "row": 222,
+          "old": 13755,
+          "holdOffset": 235,
+          "holdCount": 47,
+          "oldMedian": 0.361446657302339,
+          "newMedian": 0.41434601773324453
+        }
+      ]
+    },
+    {
+      "group": 4,
+      "oldTriIds": [
+        16196,
+        16197
+      ],
+      "size": 30,
+      "metricPitchMeters": 0.09744537229047327,
+      "visibilityHits": 16,
+      "sharedActualTexelGroups": 30,
+      "seamRelativeMax": 1.4823347185723202e-15,
+      "seamSamples": 19,
+      "heldoutCount": 94,
+      "oldMedian": 0.36970077020048686,
+      "oldP90": 0.7822227218879778,
+      "newMedian": 0.27974839276267627,
+      "newP90": 0.7745251546699923,
+      "accepted": false,
+      "perTriangle": [
+        {
+          "row": 247,
+          "old": 16196,
+          "holdOffset": 282,
+          "holdCount": 47,
+          "oldMedian": 0.3229768876360832,
+          "newMedian": 0.2888211058469987
+        },
+        {
+          "row": 248,
+          "old": 16197,
+          "holdOffset": 329,
+          "holdCount": 47,
+          "oldMedian": 0.450045644463013,
+          "newMedian": 0.268098324821479
+        }
+      ]
+    },
+    {
+      "group": 5,
+      "oldTriIds": [
+        17248,
+        17249
+      ],
+      "size": 36,
+      "metricPitchMeters": 0.09889275376547685,
+      "visibilityHits": 11,
+      "sharedActualTexelGroups": 36,
+      "seamRelativeMax": 1.1730370186237258e-15,
+      "seamSamples": 19,
+      "heldoutCount": 94,
+      "oldMedian": 0.30052983472798933,
+      "oldP90": 0.8548004848317214,
+      "newMedian": 0.28379217649707156,
+      "newP90": 0.6247200027836292,
+      "accepted": false,
+      "perTriangle": [
+        {
+          "row": 253,
+          "old": 17248,
+          "holdOffset": 376,
+          "holdCount": 47,
+          "oldMedian": 0.3002809868773405,
+          "newMedian": 0.26515326833954533
+        },
+        {
+          "row": 254,
+          "old": 17249,
+          "holdOffset": 423,
+          "holdCount": 47,
+          "oldMedian": 0.3249666844784413,
+          "newMedian": 0.2976024965425111
+        }
+      ]
+    },
+    {
+      "group": 6,
+      "oldTriIds": [
+        38982,
+        38983
+      ],
+      "size": 23,
+      "metricPitchMeters": 0.09828400201109547,
+      "visibilityHits": 8,
+      "sharedActualTexelGroups": 23,
+      "seamRelativeMax": 6.99133269213901e-16,
+      "seamSamples": 19,
+      "heldoutCount": 94,
+      "oldMedian": 0.2907988333771435,
+      "oldP90": 0.7822941926047456,
+      "newMedian": 0.2281278629404151,
+      "newP90": 0.7144230582929673,
+      "accepted": false,
+      "perTriangle": [
+        {
+          "row": 403,
+          "old": 38982,
+          "holdOffset": 470,
+          "holdCount": 47,
+          "oldMedian": 0.4317729706322967,
+          "newMedian": 0.3060065709492453
+        },
+        {
+          "row": 404,
+          "old": 38983,
+          "holdOffset": 517,
+          "holdCount": 47,
+          "oldMedian": 0.18740995973960548,
+          "newMedian": 0.18932299909672676
+        }
+      ]
+    },
+    {
+      "group": 10,
+      "oldTriIds": [
+        195125,
+        195126
+      ],
+      "size": 65,
+      "metricPitchMeters": 0.09848370509867488,
+      "visibilityHits": 13,
+      "sharedActualTexelGroups": 65,
+      "seamRelativeMax": 6.269494727294998e-16,
+      "seamSamples": 19,
+      "heldoutCount": 94,
+      "oldMedian": 0.1477190821842427,
+      "oldP90": 1.3682657924273307,
+      "newMedian": 0.10569154555962826,
+      "newP90": 0.4334502513987889,
+      "accepted": true,
+      "perTriangle": [
+        {
+          "row": 881,
+          "old": 195125,
+          "holdOffset": 564,
+          "holdCount": 47,
+          "oldMedian": 0.09659841766115275,
+          "newMedian": 0.10248746105779355
+        },
+        {
+          "row": 882,
+          "old": 195126,
+          "holdOffset": 611,
+          "holdCount": 47,
+          "oldMedian": 0.19204612428840587,
+          "newMedian": 0.11391796021466424
+        }
+      ]
+    },
+    {
+      "group": 11,
+      "oldTriIds": [
+        195139,
+        195140
+      ],
+      "size": 57,
+      "metricPitchMeters": 0.0982993784763059,
+      "visibilityHits": 14,
+      "sharedActualTexelGroups": 57,
+      "seamRelativeMax": 0.0,
+      "seamSamples": 19,
+      "heldoutCount": 94,
+      "oldMedian": 0.1657371303489463,
+      "oldP90": 0.5773941714630016,
+      "newMedian": 0.101521917948928,
+      "newP90": 0.3993418958728471,
+      "accepted": true,
+      "perTriangle": [
+        {
+          "row": 885,
+          "old": 195139,
+          "holdOffset": 658,
+          "holdCount": 47,
+          "oldMedian": 0.13967113327903272,
+          "newMedian": 0.0920633111212631
+        },
+        {
+          "row": 886,
+          "old": 195140,
+          "holdOffset": 705,
+          "holdCount": 47,
+          "oldMedian": 0.19093519001932233,
+          "newMedian": 0.1180339297425268
+        }
+      ]
+    },
+    {
+      "group": 12,
+      "oldTriIds": [
+        195155,
+        195156
+      ],
+      "size": 32,
+      "metricPitchMeters": 0.09985498408601133,
+      "visibilityHits": 8,
+      "sharedActualTexelGroups": 32,
+      "seamRelativeMax": 7.558127715564497e-16,
+      "seamSamples": 19,
+      "heldoutCount": 94,
+      "oldMedian": 0.2529999083161173,
+      "oldP90": 1.08349957311931,
+      "newMedian": 0.14115199051772773,
+      "newP90": 0.4834349074300237,
+      "accepted": false,
+      "perTriangle": [
+        {
+          "row": 891,
+          "old": 195155,
+          "holdOffset": 752,
+          "holdCount": 47,
+          "oldMedian": 0.22886216465718634,
+          "newMedian": 0.10183261188942584
+        },
+        {
+          "row": 892,
+          "old": 195156,
+          "holdOffset": 799,
+          "holdCount": 47,
+          "oldMedian": 0.3558398682854629,
+          "newMedian": 0.16431703614829948
+        }
+      ]
+    },
+    {
+      "group": 13,
+      "oldTriIds": [
+        195167,
+        195168
+      ],
+      "size": 37,
+      "metricPitchMeters": 0.098955465463126,
+      "visibilityHits": 16,
+      "sharedActualTexelGroups": 37,
+      "seamRelativeMax": 3.736160686385048e-15,
+      "seamSamples": 19,
+      "heldoutCount": 94,
+      "oldMedian": 0.11820696608718786,
+      "oldP90": 0.8215975273969858,
+      "newMedian": 0.12782577501082282,
+      "newP90": 0.4956984244359627,
+      "accepted": false,
+      "perTriangle": [
+        {
+          "row": 895,
+          "old": 195167,
+          "holdOffset": 846,
+          "holdCount": 47,
+          "oldMedian": 0.16623630428650077,
+          "newMedian": 0.08869074310535527
+        },
+        {
+          "row": 896,
+          "old": 195168,
+          "holdOffset": 893,
+          "holdCount": 47,
+          "oldMedian": 0.10069833992805968,
+          "newMedian": 0.22781794598050367
+        }
+      ]
+    },
+    {
+      "group": 15,
+      "oldTriIds": [
+        295898,
+        295899
+      ],
+      "size": 79,
+      "metricPitchMeters": 0.09947836649639014,
+      "visibilityHits": 2,
+      "sharedActualTexelGroups": 79,
+      "seamRelativeMax": 0.0,
+      "seamSamples": 19,
+      "heldoutCount": 94,
+      "oldMedian": 0.065190032553031,
+      "oldP90": 0.5480628335888258,
+      "newMedian": 0.0435788041993647,
+      "newP90": 0.3528539145282389,
+      "accepted": true,
+      "perTriangle": [
+        {
+          "row": 957,
+          "old": 295898,
+          "holdOffset": 940,
+          "holdCount": 47,
+          "oldMedian": 0.07349384381622075,
+          "newMedian": 0.06611605626344681
+        },
+        {
+          "row": 958,
+          "old": 295899,
+          "holdOffset": 987,
+          "holdCount": 47,
+          "oldMedian": 0.056187235650606446,
+          "newMedian": 0.026611104218689514
+        }
+      ]
+    },
+    {
+      "group": 17,
+      "oldTriIds": [
+        295912,
+        295913
+      ],
+      "size": 62,
+      "metricPitchMeters": 0.09879603806886694,
+      "visibilityHits": 5,
+      "sharedActualTexelGroups": 62,
+      "seamRelativeMax": 8.847089727481716e-16,
+      "seamSamples": 19,
+      "heldoutCount": 94,
+      "oldMedian": 0.11513717311074062,
+      "oldP90": 1.0213072693964915,
+      "newMedian": 0.0694858982271882,
+      "newP90": 0.37891406652271725,
+      "accepted": true,
+      "perTriangle": [
+        {
+          "row": 963,
+          "old": 295912,
+          "holdOffset": 1034,
+          "holdCount": 47,
+          "oldMedian": 0.13775104660169338,
+          "newMedian": 0.07251363760828027
+        },
+        {
+          "row": 964,
+          "old": 295913,
+          "holdOffset": 1081,
+          "holdCount": 47,
+          "oldMedian": 0.07992824206981033,
+          "newMedian": 0.055007984308943124
+        }
+      ]
+    },
+    {
+      "group": 18,
+      "oldTriIds": [
+        295920,
+        295921
+      ],
+      "size": 62,
+      "metricPitchMeters": 0.09879603806886694,
+      "visibilityHits": 5,
+      "sharedActualTexelGroups": 62,
+      "seamRelativeMax": 0.0,
+      "seamSamples": 19,
+      "heldoutCount": 94,
+      "oldMedian": 0.2249371093187309,
+      "oldP90": 0.8498900126526383,
+      "newMedian": 0.10854909228986592,
+      "newP90": 0.400695513263006,
+      "accepted": true,
+      "perTriangle": [
+        {
+          "row": 965,
+          "old": 295920,
+          "holdOffset": 1128,
+          "holdCount": 47,
+          "oldMedian": 0.1341528809811113,
+          "newMedian": 0.10385262279499022
+        },
+        {
+          "row": 966,
+          "old": 295921,
+          "holdOffset": 1175,
+          "holdCount": 47,
+          "oldMedian": 0.24304534964530483,
+          "newMedian": 0.11754659620154771
+        }
+      ]
+    },
+    {
+      "group": 19,
+      "oldTriIds": [
+        297430,
+        297431
+      ],
+      "size": 28,
+      "metricPitchMeters": 0.09650835696995536,
+      "visibilityHits": 4,
+      "sharedActualTexelGroups": 28,
+      "seamRelativeMax": 6.616110827640118e-16,
+      "seamSamples": 19,
+      "heldoutCount": 94,
+      "oldMedian": 0.23706349929717785,
+      "oldP90": 0.5030574701928525,
+      "newMedian": 0.16075644973961362,
+      "newP90": 0.4304435637303932,
+      "accepted": true,
+      "perTriangle": [
+        {
+          "row": 995,
+          "old": 297430,
+          "holdOffset": 1222,
+          "holdCount": 47,
+          "oldMedian": 0.22331948267304172,
+          "newMedian": 0.16377464594017263
+        },
+        {
+          "row": 996,
+          "old": 297431,
+          "holdOffset": 1269,
+          "holdCount": 47,
+          "oldMedian": 0.2575883220342038,
+          "newMedian": 0.15178235150568722
+        }
+      ]
+    }
+  ],
+  "work": [
+    {
+      "group": 0,
+      "row": 211,
+      "old": 13690,
+      "mixed": 4408,
+      "S": 67,
+      "primaryOffset": 0,
+      "primaryCount": 2278,
+      "holdOffset": 0,
+      "holdCount": 47,
+      "vis": 6
+    },
+    {
+      "group": 0,
+      "row": 212,
+      "old": 13691,
+      "mixed": 4409,
+      "S": 67,
+      "primaryOffset": 2278,
+      "primaryCount": 2278,
+      "holdOffset": 47,
+      "holdCount": 47,
+      "vis": 6
+    },
+    {
+      "group": 1,
+      "row": 215,
+      "old": 13700,
+      "mixed": 4418,
+      "S": 88,
+      "primaryOffset": 4556,
+      "primaryCount": 3916,
+      "holdOffset": 94,
+      "holdCount": 47,
+      "vis": 4
+    },
+    {
+      "group": 1,
+      "row": 216,
+      "old": 13701,
+      "mixed": 4419,
+      "S": 88,
+      "primaryOffset": 8472,
+      "primaryCount": 3916,
+      "holdOffset": 141,
+      "holdCount": 47,
+      "vis": 4
+    },
+    {
+      "group": 2,
+      "row": 221,
+      "old": 13754,
+      "mixed": 4470,
+      "S": 53,
+      "primaryOffset": 12388,
+      "primaryCount": 1431,
+      "holdOffset": 188,
+      "holdCount": 47,
+      "vis": 8
+    },
+    {
+      "group": 2,
+      "row": 222,
+      "old": 13755,
+      "mixed": 4471,
+      "S": 53,
+      "primaryOffset": 13819,
+      "primaryCount": 1431,
+      "holdOffset": 235,
+      "holdCount": 47,
+      "vis": 8
+    },
+    {
+      "group": 4,
+      "row": 247,
+      "old": 16196,
+      "mixed": 5164,
+      "S": 30,
+      "primaryOffset": 15250,
+      "primaryCount": 465,
+      "holdOffset": 282,
+      "holdCount": 47,
+      "vis": 16
+    },
+    {
+      "group": 4,
+      "row": 248,
+      "old": 16197,
+      "mixed": 5165,
+      "S": 30,
+      "primaryOffset": 15715,
+      "primaryCount": 465,
+      "holdOffset": 329,
+      "holdCount": 47,
+      "vis": 16
+    },
+    {
+      "group": 5,
+      "row": 253,
+      "old": 17248,
+      "mixed": 5254,
+      "S": 36,
+      "primaryOffset": 16180,
+      "primaryCount": 666,
+      "holdOffset": 376,
+      "holdCount": 47,
+      "vis": 11
+    },
+    {
+      "group": 5,
+      "row": 254,
+      "old": 17249,
+      "mixed": 5255,
+      "S": 36,
+      "primaryOffset": 16846,
+      "primaryCount": 666,
+      "holdOffset": 423,
+      "holdCount": 47,
+      "vis": 11
+    },
+    {
+      "group": 6,
+      "row": 403,
+      "old": 38982,
+      "mixed": 20146,
+      "S": 23,
+      "primaryOffset": 17512,
+      "primaryCount": 276,
+      "holdOffset": 470,
+      "holdCount": 47,
+      "vis": 8
+    },
+    {
+      "group": 6,
+      "row": 404,
+      "old": 38983,
+      "mixed": 20147,
+      "S": 23,
+      "primaryOffset": 17788,
+      "primaryCount": 276,
+      "holdOffset": 517,
+      "holdCount": 47,
+      "vis": 8
+    },
+    {
+      "group": 10,
+      "row": 881,
+      "old": 195125,
+      "mixed": 50147,
+      "S": 65,
+      "primaryOffset": 18064,
+      "primaryCount": 2145,
+      "holdOffset": 564,
+      "holdCount": 47,
+      "vis": 13
+    },
+    {
+      "group": 10,
+      "row": 882,
+      "old": 195126,
+      "mixed": 50148,
+      "S": 65,
+      "primaryOffset": 20209,
+      "primaryCount": 2145,
+      "holdOffset": 611,
+      "holdCount": 47,
+      "vis": 13
+    },
+    {
+      "group": 11,
+      "row": 885,
+      "old": 195139,
+      "mixed": 50161,
+      "S": 57,
+      "primaryOffset": 22354,
+      "primaryCount": 1653,
+      "holdOffset": 658,
+      "holdCount": 47,
+      "vis": 14
+    },
+    {
+      "group": 11,
+      "row": 886,
+      "old": 195140,
+      "mixed": 50162,
+      "S": 57,
+      "primaryOffset": 24007,
+      "primaryCount": 1653,
+      "holdOffset": 705,
+      "holdCount": 47,
+      "vis": 14
+    },
+    {
+      "group": 12,
+      "row": 891,
+      "old": 195155,
+      "mixed": 50177,
+      "S": 32,
+      "primaryOffset": 25660,
+      "primaryCount": 528,
+      "holdOffset": 752,
+      "holdCount": 47,
+      "vis": 8
+    },
+    {
+      "group": 12,
+      "row": 892,
+      "old": 195156,
+      "mixed": 50178,
+      "S": 32,
+      "primaryOffset": 26188,
+      "primaryCount": 528,
+      "holdOffset": 799,
+      "holdCount": 47,
+      "vis": 8
+    },
+    {
+      "group": 13,
+      "row": 895,
+      "old": 195167,
+      "mixed": 50189,
+      "S": 37,
+      "primaryOffset": 26716,
+      "primaryCount": 703,
+      "holdOffset": 846,
+      "holdCount": 47,
+      "vis": 16
+    },
+    {
+      "group": 13,
+      "row": 896,
+      "old": 195168,
+      "mixed": 50190,
+      "S": 37,
+      "primaryOffset": 27419,
+      "primaryCount": 703,
+      "holdOffset": 893,
+      "holdCount": 47,
+      "vis": 16
+    },
+    {
+      "group": 15,
+      "row": 957,
+      "old": 295898,
+      "mixed": 60248,
+      "S": 79,
+      "primaryOffset": 28122,
+      "primaryCount": 3160,
+      "holdOffset": 940,
+      "holdCount": 47,
+      "vis": 2
+    },
+    {
+      "group": 15,
+      "row": 958,
+      "old": 295899,
+      "mixed": 60249,
+      "S": 79,
+      "primaryOffset": 31282,
+      "primaryCount": 3160,
+      "holdOffset": 987,
+      "holdCount": 47,
+      "vis": 2
+    },
+    {
+      "group": 17,
+      "row": 963,
+      "old": 295912,
+      "mixed": 60262,
+      "S": 62,
+      "primaryOffset": 34442,
+      "primaryCount": 1953,
+      "holdOffset": 1034,
+      "holdCount": 47,
+      "vis": 5
+    },
+    {
+      "group": 17,
+      "row": 964,
+      "old": 295913,
+      "mixed": 60263,
+      "S": 62,
+      "primaryOffset": 36395,
+      "primaryCount": 1953,
+      "holdOffset": 1081,
+      "holdCount": 47,
+      "vis": 5
+    },
+    {
+      "group": 18,
+      "row": 965,
+      "old": 295920,
+      "mixed": 60270,
+      "S": 62,
+      "primaryOffset": 38348,
+      "primaryCount": 1953,
+      "holdOffset": 1128,
+      "holdCount": 47,
+      "vis": 5
+    },
+    {
+      "group": 18,
+      "row": 966,
+      "old": 295921,
+      "mixed": 60271,
+      "S": 62,
+      "primaryOffset": 40301,
+      "primaryCount": 1953,
+      "holdOffset": 1175,
+      "holdCount": 47,
+      "vis": 5
+    },
+    {
+      "group": 19,
+      "row": 995,
+      "old": 297430,
+      "mixed": 60382,
+      "S": 28,
+      "primaryOffset": 42254,
+      "primaryCount": 406,
+      "holdOffset": 1222,
+      "holdCount": 47,
+      "vis": 4
+    },
+    {
+      "group": 19,
+      "row": 996,
+      "old": 297431,
+      "mixed": 60383,
+      "S": 28,
+      "primaryOffset": 42660,
+      "primaryCount": 406,
+      "holdOffset": 1269,
+      "holdCount": 47,
+      "vis": 4
+    }
+  ]
+}

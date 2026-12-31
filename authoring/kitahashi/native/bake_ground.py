@@ -12,8 +12,8 @@ def main(dist,cap,out):
  dist,cap,out=map(lambda q:Path(q).resolve(),[dist,cap,out]);out.mkdir(parents=True,exist_ok=True);q=json.loads((cap/'capture-input.json').read_text());N=q['byModel']['legacy'];t=time.monotonic();K=int(os.getenv('YOMI_SUN_SPP','24'));threads=int(os.getenv('YOMI_THREADS','3'))
  # This is a contiguous *named* prefix, never nearest geometry or an unrelated
  # earlier build. Keep the same material IDs and exact decoded textures.
- for f,bytes in [('mixed.f32',48),('face-info.bin',FACE.itemsize)]:
-  with (cap/f).open('rb') as old:(out/f).write_bytes(old.read(N*bytes))
+ for f,stride in [('mixed.f32',48),('face-info.bin',FACE.itemsize)]:
+  with (cap/f).open('rb') as old:(out/f).write_bytes(old.read(N*stride))
  F=np.memmap(out/'face-info.bin',mode='r',dtype=FACE);mx=int(max(F['mi']))+1;src=cap/'optical-materials.bin';
  with src.open('rb')as f:
   h,M,I,nt=struct.unpack('<4I',f.read(16));mats=f.read(M*248);L=0

@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "scope": "Only local loop variable shadow fix bytes\u2192stride; no input geometry, material, solver, profile, captured field or actual transport algorithm changed.",
+  "oldSourceSha256": "ef833c5d1e17b48ce5bbc12fe88a2b2b8d2a707a9e0c2aaa96e24b5cc1698005",
+  "newSourceSha256": "e020ccc0c0698c475724d4570ab999e79fdbc4c2a9703fe32b3b4901014a478b",
+  "resolvedException": "TypeError: 'int' object is not callable on bytes(len(raw1)-12)",
+  "canonicalGeometry": "eea2f1cf69923ddca351dada85638ab0106e9220d1a8cd72d0a007ece0fb339a",
+  "inputDigest": "db097c70134fff0a751a18ade62910c42efe9d12f5dc83c5180c89c34ade94fa"
+}
