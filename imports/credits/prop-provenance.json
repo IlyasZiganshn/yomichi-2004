@@ -89,8 +89,8 @@
     "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
     "historicalArchive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-106/4cb0fd802fda43578cfc96776e4e3795.glb",
     "sourceSHA256": "0604cf32964cd0f8f59cf8b2dd4c4743af90e4af984d52f54e822b9612b39a30",
-    "adaptedSHA256": "a433e054e432505c5c6fa22ae1f2421b3cc1eb2179049aebc29205bbd889ebf0",
-    "runtimeBytes": 735708,
+    "adaptedSHA256": "59f0d6f4c422fc534f055e8331569fddf89780d24e04a3b8aa317faf0623cce0",
+    "runtimeBytes": 768776,
     "dimensionsMeters": [
       0.38,
       1.0,
@@ -98,7 +98,7 @@
     ],
     "triangles": 16500,
     "changes": "One-metre mechanical machine, mesh simplified and curved cover preserved; advertisement inserts replaced with original neighbourhood charm cards. The original crank geometry is partitioned at its axis and rotates on player input.",
-    "runtimeDecodedSHA256": "5d1c758cf4eb0ea5cea3cd6c7b04261762363f996aed4b9742ece373f5b74999"
+    "runtimeDecodedSHA256": "fcda8610573af79221076f924cbaee9428d6eb60f9e49c9cb64e48b0577191c2"
   },
   {
     "id": "ky-motocompo",

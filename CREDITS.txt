@@ -24,6 +24,10 @@ imports/credits/AKI-MARKET-CREDITS.txt
 imports/credits/AKI-NORTH-CREDITS.txt
 imports/credits/AKI-SEDAN-CREDITS.txt
 imports/credits/ARCHITECTURE-CREDITS.txt
+imports/credits/ARCHITECTURE-V6-apartments-contact-proof.txt
+imports/credits/ARCHITECTURE-V6-hidden-contact-proof.txt
+imports/credits/ARCHITECTURE-V6-house-same-material-overlap-proof.txt
+imports/credits/ARCHITECTURE-V6-index-clean.txt
 imports/credits/COURTYARD-CREDITS.txt
 imports/credits/CREDITS-HOSHINO-WORKROOM.txt
 imports/credits/CREDITS-KOMATSU-CRATES.txt
@@ -42,7 +46,10 @@ imports/credits/SURFACE-REFINEMENT-CREDITS.txt
 
 imports/credits/CREDITS-SKY.txt
 imports/credits/AVENUE-CLEARANCE.json
+imports/credits/CREDITS-NATURE-V6.txt
 
 Daylight road scans: Asphalt 04 (Jenelle van Heerden, Sergej Majboroda) and Asphalt 02 (Rob Tuytel), Poly Haven, public domain CC0 1.0. https://polyhaven.com/a/asphalt_04 · https://polyhaven.com/a/asphalt_02 . Full sources and transformations: materials/road/MATERIAL-SOURCES.json
 imports/credits/RESIDENT-CREDITS.txt
 imports/credits/HOSHINO-CREDITS.txt
+
+Physical sky provenance, catalogue and attribution: SKY-SOURCES.md

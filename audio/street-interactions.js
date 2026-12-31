@@ -22,7 +22,6 @@ export function mountInteractions({root=document.body,language='ru',onEvent=()=>
    function add(label,op,primary=false){let b=tag('button',buttons,primary?'y-primary':'');b.type='button';b.textContent=label;b.onclick=op;return b}
    if(stage===0)add(v.a,()=>{stage=1;if(place==='vending'){vendReady=true;emit('vending-dispense')}else emit({photo:'photo-turn',ramen:'ramen-menu',laundry:'laundry-note'}[place]);render(true)},true);
    if(stage===1)add(v.c,()=>{if(place==='vending'||place==='photo'){inventory[place]=true;try{localStorage.setItem(STORE,JSON.stringify(inventory))}catch{}stage=2;if(place==='photo')emit('receipt');if(place==='vending')vendReady=false;}else{stage=0;emit(place==='ramen'?'ramen-menu':'laundry-note')}render(true)},true);
-   if(place==='photo') add(lang==='en'?'Ask Hoshino about the contact sheet':'Спросить Хосино о контактном листе',()=>{emit('hoshino-ask');story.textContent=lang==='en'?(stage===2?'Hoshino: “Keep the paper sleeve. If you want another print, I can find the negative by that number.”':'Hoshino: “Look at the last frame. That narrow awning is Seki’s shop. I promised her a second print.”'):(stage===2?'Хосино: «Конверт не выбрасывай. Если понадобится ещё отпечаток, по номеру я найду негатив».':'Хосино: «Глянь на последний кадр. Узкий козырёк — это лавка Сэки. Я ей обещал второй отпечаток».');});
    add(L.close,close,stage===2);if(focus)buttons.firstElementChild?.focus({preventScroll:true});
  }
  function interact(id){if(!TEXT[lang][id]||!['photo','ramen','laundry','vending'].includes(id))return false;

@@ -71,9 +71,10 @@ export function triggerAudio(kind,p){if(!ctx||!enabled)return false;const pos=po
  if(kind==='rail')return rail();
  return false // No synthetic UI click over unrelated world actions.
 }
-let pauseTimer;
+let pauseTimer,atmosphereVolume=1;
+export function setAtmosphereVolume(value){atmosphereVolume=clamp(finite(Number(value),1),0,1);if(ctx&&master&&enabled)parm(master.gain,atmosphereVolume,.055);return atmosphereVolume;}
 export function setAudioEnabled(value){enabled=!!value;clearTimeout(pauseTimer);if(!ctx)return;
- if(enabled){if(ctx.state==='suspended')ctx.resume().catch(()=>{});parm(master.gain,1,.055)}
+ if(enabled){if(ctx.state==='suspended')ctx.resume().catch(()=>{});parm(master.gain,atmosphereVolume,.055)}
  else{cancelPulses();parm(master.gain,0,.018);pauseTimer=setTimeout(()=>{if(!enabled&&ctx?.state==='running')ctx.suspend().catch(()=>{})},125);stepDist=0;lastUpdate=null}
 }
 export function updateAudio(state={}){if(state.crossing){crossingEnabled=true;}
@@ -97,7 +98,7 @@ export function updateAudio(state={}){if(state.crossing){crossingEnabled=true;}
  if(state.crossing)updateCrossingAudio(state.crossing);
  if(!crossingEnabled&&walkTime>=nextRail){nextRail=walkTime+(rail()?74+Math.random()*47:7)}
 }
-export function statusAudio(){let peak=0;if(meter){let a=new Float32Array(meter.fftSize);meter.getFloatTimeDomainData(a);peak=a.reduce((m,x)=>Math.max(m,Math.abs(x)),0)}return{crossing:crossingEnabled&&crossingLast?{phase:crossingLast.phase,pulse:crossingLast.pulse,train:!!rolling,queuedSignals:pulsePlan.size,trainOffset:rolling?rolling.lastOffset:null,sourceX:rolling?rolling.x:null}:null,state:ctx?.state||'idle',enabled,ready:buffers.size,expected:NAMES.length,errors:Object.fromEntries(errors),active:[...loops.keys()],events:{...seen},recent:[...lastEvents],player:{...loc},room,exteriorGain:exterior?.gain.value??1,peak,walkSeconds:walkTime}}
+export function statusAudio(){let peak=0;if(meter){let a=new Float32Array(meter.fftSize);meter.getFloatTimeDomainData(a);peak=a.reduce((m,x)=>Math.max(m,Math.abs(x)),0)}return{atmosphereVolume,crossing:crossingEnabled&&crossingLast?{phase:crossingLast.phase,pulse:crossingLast.pulse,train:!!rolling,queuedSignals:pulsePlan.size,trainOffset:rolling?rolling.lastOffset:null,sourceX:rolling?rolling.x:null}:null,state:ctx?.state||'idle',enabled,ready:buffers.size,expected:NAMES.length,errors:Object.fromEntries(errors),active:[...loops.keys()],events:{...seen},recent:[...lastEvents],player:{...loc},room,exteriorGain:exterior?.gain.value??1,peak,walkSeconds:walkTime}}
 
 // One recorded (not musical) signal pulse per visible alternating lamp phase.
 // One separately derived real rolling train pass. Source position is a continuous

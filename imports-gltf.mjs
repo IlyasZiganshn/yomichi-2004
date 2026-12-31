@@ -31,13 +31,14 @@ function split(raw){const v=new DataView(raw),td=new TextDecoder();if(v.byteLeng
  if(v.getUint32(4,true)!==2||v.getUint32(8,true)!==raw.byteLength)throw Error('Invalid GLB2 header');
  let d,bin;for(let off=12;off<raw.byteLength;){let n=v.getUint32(off,true),tag=v.getUint32(off+4,true);off+=8;if(off+n>raw.byteLength)throw Error('Invalid GLB chunk length');if(tag===0x4e4f534a)d=JSON.parse(td.decode(new Uint8Array(raw,off,n)).replace(/\0+$/,''));if(tag===0x004e4942)bin=raw.slice(off,off+n);off+=n;}
  if(!d)throw Error('Missing glTF JSON');return {d,bin};}
-export async function loadGLTF(g,modelURL,surfaces,precalc=null){
+export async function loadGLTF(g,modelURL,surfaces,precalc=null,expectedSourceSha256=null,expectedModelId=null,emissiveOverrides=[]){
  let raw=await(await get(modelURL)).arrayBuffer();const transportBytes=raw.byteLength;
  // Some servers transparently decode Content-Encoding:gzip, others (Pages
  // application/gzip) deliver compressed bytes. Detect bytes, not URL/headers.
  let head=new Uint8Array(raw,0,Math.min(2,raw.byteLength));
  if(head[0]===0x1f&&head[1]===0x8b)raw=await new Response(new Blob([raw]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
  if(precalc){const hash=globalThis.crypto?.subtle?Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',raw))).map(v=>v.toString(16).padStart(2,'0')).join(''):'invalid';if(hash!==precalc.sha256)precalc=null;}
+ if(expectedSourceSha256&&(!globalThis.crypto?.subtle||Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',raw)),v=>v.toString(16).padStart(2,'0')).join('')!==expectedSourceSha256))throw Error('Cooked source GLB hash mismatch: '+modelURL);
  const {d,bin}=split(raw);
  if(String(d.asset?.version)!=='2.0')throw Error('Expected glTF 2.0: '+modelURL);
  const requiredOK=new Set(['KHR_mesh_quantization','KHR_texture_transform','EXT_texture_webp','KHR_materials_emissive_strength','KHR_materials_ior','KHR_materials_unlit']);
@@ -84,11 +85,13 @@ export async function loadGLTF(g,modelURL,surfaces,precalc=null){
   const [ox,oy]=transform.offset||[0,0],[sx,sy]=transform.scale||[1,1],r=transform.rotation||0,c=Math.cos(r),s=Math.sin(r);
   return {tex:await textureCache.get(key),gpuRole:block?role:null,uv,mat:[sx*c,sx*s,0,-sy*s,sy*c,0,ox,oy,1]};
  }
- const makeMaterial=async m=>{let p=m.pbrMetallicRoughness||{};
-  return {label:m.name||'material',mode:m.alphaMode||'OPAQUE',cut:m.alphaCutoff??.5,double:!!m.doubleSided,base:p.baseColorFactor||[1,1,1,1],metal:p.metallicFactor??1,rough:p.roughnessFactor??1,normal:m.normalTexture?.scale??1,ao:m.occlusionTexture?.strength??1,
-   em:(m.emissiveFactor||[0,0,0]).map(x=>x*(m.extensions?.KHR_materials_emissive_strength?.emissiveStrength??1)),ior:m.extensions?.KHR_materials_ior?.ior??1.5,unlit:!!m.extensions?.KHR_materials_unlit,
+ const localEmissive=emissiveOverrides.filter(e=>e.modelId===expectedModelId),usedEmissive=new Set();
+ const makeMaterial=async m=>{let p=m.pbrMetallicRoughness||{};let rawEmission=m.emissiveFactor||[0,0,0],oldStrength=m.extensions?.KHR_materials_emissive_strength?.emissiveStrength??1,emit=rawEmission.map(x=>x*oldStrength);let e=localEmissive.find(x=>x.materialName===m.name);
+  if(e){if(usedEmissive.has(e.materialName)||e.originalEmissiveStrength!==oldStrength||!rawEmission.every((x,i)=>x===e.originalEmissiveFactor[i])||!Array.isArray(e.emissionRGB)||e.emissionRGB.length!==3||!e.emissionRGB.every(x=>Number.isFinite(x)&&x>=0))throw Error('Actual luminaire source material mismatch: '+expectedModelId+'/'+m.name);usedEmissive.add(e.materialName);emit=e.emissionRGB;}
+  return {label:m.name||'material',thinDielectric:m.extras?.yomichiDielectric||null,mode:m.alphaMode||'OPAQUE',cut:m.alphaCutoff??.5,double:!!m.doubleSided,base:p.baseColorFactor||[1,1,1,1],metal:p.metallicFactor??1,rough:p.roughnessFactor??1,normal:m.normalTexture?.scale??1,ao:m.occlusionTexture?.strength??1,
+   em:emit.map(x=>x*1.000000000000),ior:m.extensions?.KHR_materials_ior?.ior??1.5,unlit:!!m.extensions?.KHR_materials_unlit,
    maps:await Promise.all([texture(p.baseColorTexture,'s'),texture(p.metallicRoughnessTexture,'m'),texture(m.normalTexture,'n'),texture(m.occlusionTexture,'a'),texture(m.emissiveTexture,'s')])};};
- const mats=await Promise.all([...(d.materials||[]),{}].map(makeMaterial));g.bindVertexArray(null);
+ const mats=await Promise.all([...(d.materials||[]),{}].map(makeMaterial));if(usedEmissive.size!==localEmissive.length)throw Error('Unmatched actual luminaire source: '+expectedModelId);g.bindVertexArray(null);
  const cache=new Map(),nodes=[];
  function primitive(mi,pi){let key=mi+':'+pi;if(cache.has(key))return cache.get(key);const v=d.meshes[mi].primitives[pi];let a=v.attributes,mode=v.mode??4;
   if(![4,5,6].includes(mode))throw Error('Non-triangle primitive; export renderable meshes only');
@@ -97,7 +100,10 @@ export async function loadGLTF(g,modelURL,surfaces,precalc=null){
   const positions=d.accessors[a.POSITION];let box=positions.min&&positions.max?[positions.min,positions.max]:null;
   if(!box||!at[1]||positions.normalized){const pos=readAccessor(a.POSITION);if(!box||positions.normalized){box=[[Infinity,Infinity,Infinity],[-Infinity,-Infinity,-Infinity]];for(let i=0;i<pos.length;i++){let j=i%3;box[0][j]=Math.min(box[0][j],pos[i]);box[1][j]=Math.max(box[1][j],pos[i]);}}if(!at[1])at[1]={buf:createBuffer(autoNormals(pos,v.indices===undefined?null:readAccessor(v.indices,false),mode),g.ARRAY_BUFFER),size:3,type:g.FLOAT,norm:false,off:0,stride:0};}
   const ind=v.indices===undefined?null:attr(v.indices,g.ELEMENT_ARRAY_BUFFER),n=ind?ind.count:at[0].count;
-  let out={attrs:at,mat:mats[v.material??mats.length-1],mode,ind,count:n,tri:mode===4?n/3:n-2,box};const frozen=out.mat.label!=='Kitahashi | physical rotary grip',occluder=frozen&&out.mat.mode==='OPAQUE',part=frozen&&out.mat.mode!=='BLEND'&&out.tri>=3000;
+  let contactUV=null;if(a._YOMI_LIGHT_UV!==undefined){const i=a._YOMI_LIGHT_UV,ac=d.accessors[i];if(ac.type!=='VEC2'||ac.componentType!==5126||ac.normalized||ac.sparse||ac.count!==at[0].count)throw Error('Invalid measured chart UV accessor');const U=readAccessor(i);for(let k=0;k<U.length;k+=2)if(!((U[k]===-1&&U[k+1]===-1)||(Number.isFinite(U[k])&&Number.isFinite(U[k+1])&&U[k]>=0&&U[k]<=1&&U[k+1]>=0&&U[k+1]<=1)))throw Error('Invalid chart UV bounds');contactUV={...attr(i),accessor:i};}
+  let out={attrs:at,mat:mats[v.material??mats.length-1],mode,ind,count:n,tri:mode===4?n/3:n-2,box,contactUV,thinSheets:v.extras?.yomichiDielectricSheets||null};
+  if(out.mat.thinDielectric){const t=out.mat.thinDielectric,list=out.thinSheets;if(!['Hoshino fixed display / single actual dielectric surface','Recess glass'].includes(out.mat.label)||t.sheetCount!==(out.mat.label==='Recess glass'?48:4)||t.sourceMaterialName!==out.mat.label||t.sourceTopology!=='single-open-plane'||Math.abs(t.sourceAlpha-out.mat.base[3])>1e-7||t.version!==1||t.kind!=='clear-thin-sheet'||out.mat.mode!=='BLEND'||mode!==4||!out.mat.double||!Number.isFinite(t.ior)||t.ior<1.01||t.ior>2.5||!Array.isArray(t.opticalDepth)||t.opticalDepth.length!==3||!t.opticalDepth.every(x=>Number.isFinite(x)&&x>=0&&Math.abs(x-t.opticalDepth[0])<1e-8)||!Array.isArray(list)||list.length*6!==n||list.length!==t.sheetCount)throw Error('Invalid measured thin sheet metadata');for(let j=0;j<list.length;j++){let q=list[j];if(q.firstIndex!==j*6||q.indexCount!==6||!Array.isArray(q.center)||q.center.length!==3||!q.center.every(Number.isFinite))throw Error('Invalid thin dielectric sheet ranges');}}
+  else if(out.thinSheets)throw Error('Thin glass sheet without material tag');const frozen=out.mat.label!=='Kitahashi | physical rotary grip',occluder=frozen&&out.mat.mode==='OPAQUE',part=frozen&&out.mat.mode!=='BLEND'&&out.tri>=3000;
   let saved=precalc?.primitives?.[key];
   if(saved?.tri!==out.tri)saved=null;
   if(saved){let next=0,valid=Array.isArray(saved.packets)&&Array.isArray(saved.polygons);
