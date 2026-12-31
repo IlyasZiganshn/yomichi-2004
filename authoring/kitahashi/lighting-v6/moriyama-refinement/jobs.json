@@ -1,0 +1,55 @@
+{
+  "inputDigest": "ea9afb33245f772fe9ec57d74860df0fbfdcd6fece4d4454e780b202f4c6e2a0",
+  "canonicalGeometry": "a54527b526373460a9831ea0b1e4cc8842052a755ee88ed276d73863420d755e",
+  "sourceSceneSHA256": "1cc8bbc5ed7273000a2f0a93fb7bbe544ba18b2686f030961ce20e54041ad1df",
+  "oldActualYFS3SHA256": "0d8a86527d2863b76c8bb3bfd16640b0946688f13ab38f6711f159dc087db98e",
+  "oldSupplementReceiptSHA256": "8e579023f69c0471d0bc0c9a7770928bb781eca14aa55c7b987a593652253db1",
+  "oldFineReceiptSHA256": "0e22383008ca02fe772787e16e99cec1e4c661f666f20ae6cfdcfcff4bace0a1",
+  "nativeBinarySHA256": "91058b74342f3c196bb5099902538061423d0366bcedf396697c260f3621c96d",
+  "group": 10,
+  "triIds": [
+    195125,
+    195126
+  ],
+  "size": 65,
+  "work": [
+    {
+      "row": 881,
+      "old": 195125,
+      "mixed": 50147,
+      "size": 65,
+      "primaryOffset": 0,
+      "primaryCount": 2145,
+      "holdOffset": 0,
+      "holdCount": 187
+    },
+    {
+      "row": 882,
+      "old": 195126,
+      "mixed": 50148,
+      "size": 65,
+      "primaryOffset": 2145,
+      "primaryCount": 2145,
+      "holdOffset": 187,
+      "holdCount": 187
+    }
+  ],
+  "primary": {
+    "samples": 1024,
+    "phase": 827191,
+    "jobs": 4290
+  },
+  "holdout": {
+    "samplesPerPhase": 1024,
+    "phases": [
+      1409201,
+      1627711
+    ],
+    "jobs": 374
+  },
+  "scope": "Exact retained native Moriyama group10 only; current prior YFS3 incl accepted Hoshino supplement preserved. Independent points and angular phases, no smoothing.",
+  "jobSHA256": {
+    "primary.jobs": "2b3eabfcbb0185440009733ec2c5b23536cb8f5a27be9d09cba5f9065152c055",
+    "holdout.jobs": "bb9a6ec948b01ffe5d66ee57c318ab5a62633ddf737276bba2c017e79aa39e54"
+  }
+}
