@@ -1,0 +1,75 @@
+{
+  "scope": "Exact raw or runtime static artifact, all imported static geometry + retained native triangles and exact P0 opaque material overlaps cross/within owner. UV review and finite visibility are not universal visual acceptance; actual browser and manually observed camera photos required.",
+  "worldSha256": "ea2e5bd1ba4f83a185d554117da03f992d67d90fac7dbcee5d78b5aefca2ef06",
+  "sceneSha256": "1cc8bbc5ed7273000a2f0a93fb7bbe544ba18b2686f030961ce20e54041ad1df",
+  "placementsSha256": "2060871088e1c5ed2f046b2a1b06e472f55f89f679e0da80356051526dd1d5d1",
+  "staticTriangles": 2852117,
+  "uniqueDecodedImages": 643,
+  "hardExtractionIssues": [],
+  "khronosExit": 0,
+  "khronosErrorModels": 0,
+  "khronosWarningsModels": 85,
+  "allP0Classification": {
+    "SAMPLED_OCCLUDED_UNRESOLVED": 127,
+    "UNRESOLVED": 28,
+    "CONTINUOUS_BOX_OR_CULL_PROOF": 25
+  },
+  "rayStats": {
+    "pairsSeen": 83955,
+    "pairsChecked": 83955,
+    "continuousBoxOrCull": 55018,
+    "points": 142228,
+    "raysBlocked": 9143457,
+    "raysFacingCulled": 6825757,
+    "raysOpen": 0,
+    "pairsWithoutFacing": 12901
+  },
+  "publicRouteGoalCount": 74,
+  "blockedPublicGoals": [],
+  "actionsReachable": 16,
+  "actionCount": 16,
+  "actualPlanningMeters": 385.67356944966593,
+  "privateNonpublicDiagnosticRooms": [
+    {
+      "label": "Tada kitchen",
+      "probe": [
+        6.79,
+        -57.96
+      ],
+      "status": "intentionally nonpublic diagnostic/capture viewpoint",
+      "geometryOwnerConfirmation": "actual private family room behind entrance; public verandah remains walkable"
+    },
+    {
+      "label": "Komatsu stock room",
+      "probe": [
+        -4.26,
+        -69.45
+      ],
+      "status": "intentionally nonpublic diagnostic/capture viewpoint",
+      "geometryOwnerConfirmation": "staff-only receiving room behind public sales counter"
+    },
+    {
+      "label": "Weaver loom room",
+      "probe": [
+        -17.46,
+        -52.16
+      ],
+      "status": "intentionally nonpublic diagnostic/capture viewpoint",
+      "geometryOwnerConfirmation": "private historic family loom room behind real entry"
+    },
+    {
+      "label": "Weaver recess",
+      "probe": [
+        -18.59,
+        -50.07
+      ],
+      "status": "intentionally nonpublic diagnostic/capture viewpoint",
+      "geometryOwnerConfirmation": "private domestic timber recess, viewed from engawa/window"
+    }
+  ],
+  "directKnownClear": true,
+  "allContinuousProven": false,
+  "requiresActualLiveVisualReview": true,
+  "sameMaterialExactPairsNotAutomaticallyEquivalentOrDefect": true,
+  "staticHardPass": true
+}
