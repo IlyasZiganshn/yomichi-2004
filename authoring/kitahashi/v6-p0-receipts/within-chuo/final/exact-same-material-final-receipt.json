@@ -1,0 +1,445 @@
+{
+  "inputSha256": "ecb943221b89e36acaa05089ea3c85aff896a2fc1b4980e877ee21ce946d3e01",
+  "outputSha256": "de03663eb2b138da38d5f6babee144fe1bac8b5277830c970df6a7b49315bee7",
+  "facesAfter": 147609,
+  "facesBefore": 147633,
+  "exactOriginalPrefixAndMaterials": true,
+  "sourcePairs": [
+    {
+      "current": [
+        37387,
+        38171
+      ],
+      "original": [
+        31850,
+        32627
+      ],
+      "role": "actual opposite winding exact plane; paired single sided"
+    },
+    {
+      "current": [
+        13582,
+        37372,
+        37377
+      ],
+      "original": [
+        8094,
+        31835,
+        31840
+      ],
+      "role": "actual short trim over underlying member; broad continuous third remains only in common triple patch"
+    }
+  ],
+  "partitions": [
+    {
+      "currentFace": 13582,
+      "localAreaM2": 0.0033943681661625646,
+      "removedSubstrateLocalAreaM2": 0.0006483618290584415,
+      "pairedSideLocalAreaM2": 0.0,
+      "partitionResidual": 0.0
+    },
+    {
+      "currentFace": 37372,
+      "localAreaM2": 0.017603925819091263,
+      "removedSubstrateLocalAreaM2": 0.0006483618290587445,
+      "pairedSideLocalAreaM2": 0.0,
+      "partitionResidual": 2.220446049250313e-15
+    },
+    {
+      "currentFace": 37387,
+      "localAreaM2": 0.0932555485677209,
+      "removedSubstrateLocalAreaM2": 0.0,
+      "pairedSideLocalAreaM2": 0.0061491715559887925,
+      "partitionResidual": 0.0
+    },
+    {
+      "currentFace": 38171,
+      "localAreaM2": 0.01339232123660139,
+      "removedSubstrateLocalAreaM2": 0.0,
+      "pairedSideLocalAreaM2": 0.006149171555981846,
+      "partitionResidual": 3.885780586188048e-16
+    }
+  ],
+  "predecessorWorldZeroRemoved": 32,
+  "predecessorGeneratedUvZeroRemoved": 6,
+  "microscopicIndexRemovals": [
+    {
+      "primitive": 0,
+      "face": 1217,
+      "material": 0,
+      "sourceGenerated": true,
+      "worldZero": true,
+      "uvZero": false,
+      "localAreaM2": 2.379435717656772e-09,
+      "worldAreaM2": 0.0,
+      "uvArea": 1.1750387329811929e-09
+    },
+    {
+      "primitive": 0,
+      "face": 3022,
+      "material": 0,
+      "sourceGenerated": true,
+      "worldZero": false,
+      "uvZero": true,
+      "localAreaM2": 4.5136516746424604e-10,
+      "worldAreaM2": 4.511093720793724e-10,
+      "uvArea": 0.0
+    },
+    {
+      "primitive": 0,
+      "face": 5425,
+      "material": 0,
+      "sourceGenerated": true,
+      "worldZero": false,
+      "uvZero": true,
+      "localAreaM2": 4.5136516746424604e-10,
+      "worldAreaM2": 4.511093720793724e-10,
+      "uvArea": 0.0
+    },
+    {
+      "primitive": 0,
+      "face": 7572,
+      "material": 0,
+      "sourceGenerated": true,
+      "worldZero": true,
+      "uvZero": false,
+      "localAreaM2": 7.073241192756541e-08,
+      "worldAreaM2": 0.0,
+      "uvArea": 2.619718841856411e-08
+    },
+    {
+      "primitive": 0,
+      "face": 7577,
+      "material": 0,
+      "sourceGenerated": true,
+      "worldZero": true,
+      "uvZero": false,
+      "localAreaM2": 4.3164050111954566e-10,
+      "worldAreaM2": 0.0,
+      "uvArea": 1.5986501011866494e-10
+    },
+    {
+      "primitive": 0,
+      "face": 7887,
+      "material": 0,
+      "sourceGenerated": false,
+      "worldZero": true,
+      "uvZero": false,
+      "localAreaM2": 3.855348040815443e-09,
+      "worldAreaM2": 0.0,
+      "uvArea": 1.4279066817834973e-09
+    },
+    {
+      "primitive": 0,
+      "face": 38015,
+      "material": 0,
+      "sourceGenerated": true,
+      "worldZero": true,
+      "uvZero": false,
+      "localAreaM2": 3.107570591964759e-07,
+      "worldAreaM2": 0.0,
+      "uvArea": 1.7264278540096711e-07
+    },
+    {
+      "primitive": 0,
+      "face": 38016,
+      "material": 0,
+      "sourceGenerated": true,
+      "worldZero": true,
+      "uvZero": false,
+      "localAreaM2": 3.107718384853797e-07,
+      "worldAreaM2": 0.0,
+      "uvArea": 1.7265097085328307e-07
+    },
+    {
+      "primitive": 0,
+      "face": 38017,
+      "material": 0,
+      "sourceGenerated": true,
+      "worldZero": true,
+      "uvZero": false,
+      "localAreaM2": 2.5202552933478728e-08,
+      "worldAreaM2": 0.0,
+      "uvArea": 1.4001386716699926e-08
+    },
+    {
+      "primitive": 0,
+      "face": 38018,
+      "material": 0,
+      "sourceGenerated": true,
+      "worldZero": true,
+      "uvZero": false,
+      "localAreaM2": 2.520891939639114e-08,
+      "worldAreaM2": 0.0,
+      "uvArea": 1.4004967852088157e-08
+    },
+    {
+      "primitive": 0,
+      "face": 38019,
+      "material": 0,
+      "sourceGenerated": true,
+      "worldZero": true,
+      "uvZero": false,
+      "localAreaM2": 3.35974164045183e-07,
+      "worldAreaM2": 0.0,
+      "uvArea": 1.86652357569983e-07
+    },
+    {
+      "primitive": 0,
+      "face": 38020,
+      "material": 0,
+      "sourceGenerated": true,
+      "worldZero": true,
+      "uvZero": false,
+      "localAreaM2": 3.3596597859286703e-07,
+      "worldAreaM2": 0.0,
+      "uvArea": 1.8664775325305527e-07
+    },
+    {
+      "primitive": 0,
+      "face": 38160,
+      "material": 0,
+      "sourceGenerated": true,
+      "worldZero": true,
+      "uvZero": false,
+      "localAreaM2": 7.18409864930436e-09,
+      "worldAreaM2": 0.0,
+      "uvArea": 5.321538765201694e-09
+    },
+    {
+      "primitive": 0,
+      "face": 38161,
+      "material": 0,
+      "sourceGenerated": true,
+      "worldZero": true,
+      "uvZero": false,
+      "localAreaM2": 7.18409864930436e-09,
+      "worldAreaM2": 0.0,
+      "uvArea": 5.321538765201694e-09
+    },
+    {
+      "primitive": 0,
+      "face": 38210,
+      "material": 0,
+      "sourceGenerated": true,
+      "worldZero": true,
+      "uvZero": false,
+      "localAreaM2": 7.184098649307874e-09,
+      "worldAreaM2": 0.0,
+      "uvArea": 5.321567186911125e-09
+    },
+    {
+      "primitive": 0,
+      "face": 38211,
+      "material": 0,
+      "sourceGenerated": true,
+      "worldZero": true,
+      "uvZero": false,
+      "localAreaM2": 7.184098649307874e-09,
+      "worldAreaM2": 0.0,
+      "uvArea": 5.321538765201694e-09
+    },
+    {
+      "primitive": 1,
+      "face": 108,
+      "material": 19,
+      "sourceGenerated": true,
+      "worldZero": true,
+      "uvZero": false,
+      "localAreaM2": 3.92830656892329e-10,
+      "worldAreaM2": 0.0,
+      "uvArea": 2.9098501386215503e-10
+    },
+    {
+      "primitive": 1,
+      "face": 115,
+      "material": 19,
+      "sourceGenerated": true,
+      "worldZero": true,
+      "uvZero": true,
+      "localAreaM2": 7.85661313784658e-10,
+      "worldAreaM2": 0.0,
+      "uvArea": 0.0
+    },
+    {
+      "primitive": 1,
+      "face": 243,
+      "material": 19,
+      "sourceGenerated": true,
+      "worldZero": true,
+      "uvZero": false,
+      "localAreaM2": 8.213507385335106e-08,
+      "worldAreaM2": 0.0,
+      "uvArea": 4.563059263773539e-08
+    },
+    {
+      "primitive": 1,
+      "face": 248,
+      "material": 19,
+      "sourceGenerated": true,
+      "worldZero": true,
+      "uvZero": false,
+      "localAreaM2": 9.286779345529794e-09,
+      "worldAreaM2": 0.0,
+      "uvArea": 6.8790910745519795e-09
+    },
+    {
+      "primitive": 1,
+      "face": 249,
+      "material": 19,
+      "sourceGenerated": true,
+      "worldZero": true,
+      "uvZero": false,
+      "localAreaM2": 1.8517738453738275e-08,
+      "worldAreaM2": 7.389644451905042e-11,
+      "uvArea": 1.028490004273408e-08
+    },
+    {
+      "primitive": 1,
+      "face": 250,
+      "material": 19,
+      "sourceGenerated": true,
+      "worldZero": true,
+      "uvZero": false,
+      "localAreaM2": 1.8591492789710173e-08,
+      "worldAreaM2": 0.0,
+      "uvArea": 1.0328612631838041e-08
+    },
+    {
+      "primitive": 2,
+      "face": 518,
+      "material": 1,
+      "sourceGenerated": true,
+      "worldZero": true,
+      "uvZero": false,
+      "localAreaM2": 3.021426664417959e-09,
+      "worldAreaM2": 0.0,
+      "uvArea": 2.158174083888298e-09
+    },
+    {
+      "primitive": 2,
+      "face": 519,
+      "material": 1,
+      "sourceGenerated": true,
+      "worldZero": true,
+      "uvZero": false,
+      "localAreaM2": 3.021426664417959e-09,
+      "worldAreaM2": 0.0,
+      "uvArea": 2.158174083888298e-09
+    },
+    {
+      "primitive": 2,
+      "face": 560,
+      "material": 1,
+      "sourceGenerated": true,
+      "worldZero": true,
+      "uvZero": false,
+      "localAreaM2": 3.88467924494762e-09,
+      "worldAreaM2": 0.0,
+      "uvArea": 2.774783069980913e-09
+    },
+    {
+      "primitive": 2,
+      "face": 561,
+      "material": 1,
+      "sourceGenerated": true,
+      "worldZero": true,
+      "uvZero": false,
+      "localAreaM2": 3.88467924494762e-09,
+      "worldAreaM2": 0.0,
+      "uvArea": 2.774783069980913e-09
+    },
+    {
+      "primitive": 2,
+      "face": 567,
+      "material": 1,
+      "sourceGenerated": true,
+      "worldZero": true,
+      "uvZero": false,
+      "localAreaM2": 3.88467924494762e-09,
+      "worldAreaM2": 0.0,
+      "uvArea": 2.774783069980913e-09
+    },
+    {
+      "primitive": 2,
+      "face": 568,
+      "material": 1,
+      "sourceGenerated": true,
+      "worldZero": true,
+      "uvZero": false,
+      "localAreaM2": 3.88467924494762e-09,
+      "worldAreaM2": 0.0,
+      "uvArea": 2.774783069980913e-09
+    },
+    {
+      "primitive": 2,
+      "face": 574,
+      "material": 1,
+      "sourceGenerated": true,
+      "worldZero": true,
+      "uvZero": false,
+      "localAreaM2": 3.021426664417959e-09,
+      "worldAreaM2": 0.0,
+      "uvArea": 2.158174083888298e-09
+    },
+    {
+      "primitive": 2,
+      "face": 575,
+      "material": 1,
+      "sourceGenerated": true,
+      "worldZero": true,
+      "uvZero": false,
+      "localAreaM2": 2.2401991373044439e-10,
+      "worldAreaM2": 0.0,
+      "uvArea": 1.5998580238374416e-10
+    },
+    {
+      "primitive": 2,
+      "face": 576,
+      "material": 1,
+      "sourceGenerated": true,
+      "worldZero": true,
+      "uvZero": false,
+      "localAreaM2": 2.7974067506875144e-09,
+      "worldAreaM2": 0.0,
+      "uvArea": 1.9981882815045537e-09
+    },
+    {
+      "primitive": 2,
+      "face": 4499,
+      "material": 1,
+      "sourceGenerated": true,
+      "worldZero": true,
+      "uvZero": true,
+      "localAreaM2": 3.2707987429603236e-09,
+      "worldAreaM2": 0.0,
+      "uvArea": 0.0
+    },
+    {
+      "primitive": 2,
+      "face": 4500,
+      "material": 1,
+      "sourceGenerated": true,
+      "worldZero": true,
+      "uvZero": true,
+      "localAreaM2": 3.2709408515074756e-09,
+      "worldAreaM2": 0.0,
+      "uvArea": 0.0
+    },
+    {
+      "primitive": 2,
+      "face": 5126,
+      "material": 1,
+      "sourceGenerated": true,
+      "worldZero": true,
+      "uvZero": true,
+      "localAreaM2": 1.7326584611510043e-10,
+      "worldAreaM2": 0.0,
+      "uvArea": 0.0
+    }
+  ],
+  "newRoundoffRemovals": [],
+  "removedPredecessorLocalAreaM2": 1.614967479260137e-06,
+  "removedPredecessorWorldAreaM2": 9.761151886777952e-10,
+  "scope": "Only actual two reported clear same-material patches and proven third same witness triple, tiny generated numerical slivers and existing zero-area source triangle. No offset, no texture modifications."
+}

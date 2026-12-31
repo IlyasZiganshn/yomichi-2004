@@ -1,0 +1,17 @@
+{
+  "inputSha256": "bb211bc4678dddb59db1364ab4a3d9089cacdfff18dd4597a5bb9b43565fb844",
+  "outputSha256": "bc184e60cf5e1f88c517434f7bfb5ea73c676a6515bc820cab0dc37066c85931",
+  "primitive": 9,
+  "sourceFaces": [
+    81,
+    82,
+    83,
+    85,
+    87,
+    89,
+    91,
+    93
+  ],
+  "flippedExactAntiparallelCorners": 11,
+  "allPositionUvFaceOrderAndSourceImagesMaterialsExact": true
+}

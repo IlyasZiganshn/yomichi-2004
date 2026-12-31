@@ -36,7 +36,7 @@ python - "$S" "$B" <<'PYSOLVER'
 from pathlib import Path
 import json,hashlib,sys
 S,B=map(Path,sys.argv[1:]);N=S/'authoring/kitahashi/native'
-files=[N/'mixed_bsdf.inc',N/'district_probes.cpp',N/'legacy_receiver.cpp',N/'compat_sun.cpp',N/'mixed_ground.cpp',N/'rebuild_ground.cpp',N/'lighting_profile.py',N/'pack_mixed.py',S/'native/transport.cpp',S/'native/photo.inc']
+files=[N/'mixed_bsdf.inc',N/'district_probes.cpp',N/'legacy_receiver.cpp',N/'compat_sun.cpp',N/'mixed_ground.cpp',N/'rebuild_ground.cpp',N/'lighting_profile.py',N/'pack_mixed.py',S/'native/transport.cpp',S/'native/photo.inc',S/'native/ground.inc',N/'road_material.inc']
 if (N/'emitter_nee.inc').is_file():files.append(N/'emitter_nee.inc')
 sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
 # A mode-source clone contains authoring plus the unchanged common transport root.

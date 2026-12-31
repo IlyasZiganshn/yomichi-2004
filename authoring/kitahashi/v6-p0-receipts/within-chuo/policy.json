@@ -1,0 +1,55 @@
+{
+  "arch-chuo": {
+    "sha256": "e429964cc2d3f364745a732f0c81505924b50483c68e54148e45551e888416c8",
+    "sameFacing": [
+      {
+        "materials": [
+          "Y2004 timber",
+          "Y2004 plaster"
+        ],
+        "keep": "Y2004 timber",
+        "reason": "Actual exposed wood frame/beam owns flush timber-plaster infill intersection; remove only underlying plaster overlap."
+      },
+      {
+        "materials": [
+          "Y2004 timber",
+          "Y2004 lath"
+        ],
+        "keep": "Y2004 lath",
+        "reason": "Actual individually modelled narrow lattice slat finish owns overlap with broad timber backing."
+      },
+      {
+        "materials": [
+          "Y2004 timber",
+          "Y2004 metal"
+        ],
+        "keep": "Y2004 metal",
+        "reason": "Actual small iron hardware/fasteners own same-facing overlap with timber backing."
+      },
+      {
+        "materials": [
+          "Y2004 timber",
+          "Y2004 tile"
+        ],
+        "keep": "Y2004 tile",
+        "reason": "Actual ceramic roof finish owns overlap with supporting wood."
+      },
+      {
+        "materials": [
+          "Authentic Washitsu modular 6 lambert11",
+          "Authentic Washitsu modular 3 Wall"
+        ],
+        "keep": "Authentic Washitsu modular 3 Wall",
+        "reason": "Actual narrow wall-frame top strips own coplanar intersection with broad dark timber ceiling panel at world y=2.351."
+      },
+      {
+        "materials": [
+          "Authentic Washitsu modular 6 lambert11",
+          "Authentic Washitsu modular 4 lambert12"
+        ],
+        "keep": "Authentic Washitsu modular 4 lambert12",
+        "reason": "Actual narrower washitsu modular infill/frame top trim owns its coplanar junction with broad dark ceiling at y=2.351."
+      }
+    ]
+  }
+}

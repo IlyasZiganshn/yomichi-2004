@@ -13,11 +13,14 @@ repair=K/'architecture-repair-v6';target=W/'scene-native-v6.bin.gz'
 run(repair/'apply_native_patch.py',D/'scene.bin.gz',repair/'native-repair-r5.json',K/'manifests',target)
 target2=W/'scene-native-v6-backing.bin.gz'
 run(repair/'apply_native_patch.py',target,repair/'terrain-backing-final.json',K/'manifests',target2)
-shutil.copy2(target2,D/'scene.bin.gz')
+target3=W/'scene-native-v6-same-material.bin.gz'
+run(repair/'apply_native_same_material.py',target2,repair/'native-same-material-final.json',K/'manifests',target3)
+shutil.copy2(target3,D/'scene.bin.gz')
 # Source-grounded fitted vegetation package is applied after the exact native repair.
 run(K/'props-contact-v6/install_contacts.py',D,'--check')
 run(K/'props-contact-v6/install_contacts.py',D)
 run(K/'nature-v6/apply.py',D)
+run(K/'same-material-v6/apply.py',D)
 # Keep original 406979 canonical packed triangle IDs, but regenerate
 # actual conservative occlusion metadata from the new physical surfaces.
 run(K.parent/'visibility/prepare_occlusion.py',D,D/'opaque-rects.json')

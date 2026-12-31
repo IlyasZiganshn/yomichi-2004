@@ -1,0 +1,679 @@
+{
+  "inputScene": {
+    "sceneSha256": "bb9a5591beca67fd52f2baca6fc5407e6351ef0e9ffe8d794ef38cc211a3bd99",
+    "worldSha256": "ea2e5bd1ba4f83a185d554117da03f992d67d90fac7dbcee5d78b5aefca2ef06",
+    "placementsSha256": "2060871088e1c5ed2f046b2a1b06e472f55f89f679e0da80356051526dd1d5d1",
+    "eyeSHA256": "3324d9dc58b3f4c74268b02dee27e494b198ebe4b516e1f0ad84f3385fd67f69"
+  },
+  "actualWorldPlacements": [
+    {
+      "model": "house1",
+      "instance": 523,
+      "owner": 2806,
+      "actualPairedOppositeFragmentChecks": 0,
+      "possibleBothFrontFacingChecks": 0,
+      "originalDirectWitnesses": 2,
+      "remainingSourceTargetPairCount": 0,
+      "maxResidualPixelAreaBound": 0,
+      "actualScenePlacement": {
+        "model": "arch-house1",
+        "position": [
+          -4.1,
+          0.07,
+          -21.26
+        ],
+        "yaw": 1.5707963267948966,
+        "scale": [
+          0.88,
+          1,
+          0.88
+        ],
+        "label": "W5 family residence"
+      },
+      "qaBVHLog": "triangles 1667 valid 1666 degenerate 1 nodes 511\nDONE 1666 queries, broad 16785, parallel 3259, projected tests 3015, positive intersections 311, groups 2\n"
+    },
+    {
+      "model": "house1",
+      "instance": 528,
+      "owner": 2811,
+      "actualPairedOppositeFragmentChecks": 0,
+      "possibleBothFrontFacingChecks": 0,
+      "originalDirectWitnesses": 1,
+      "remainingSourceTargetPairCount": 0,
+      "maxResidualPixelAreaBound": 0,
+      "actualScenePlacement": {
+        "model": "arch-house1",
+        "position": [
+          31.45,
+          0.075,
+          18.99
+        ],
+        "yaw": 0.0,
+        "scale": [
+          1.04,
+          1,
+          1
+        ],
+        "label": "Residence behind historic tobacco counter"
+      },
+      "qaBVHLog": "triangles 1667 valid 1664 degenerate 3 nodes 511\nDONE 1664 queries, broad 16742, parallel 3254, projected tests 3010, positive intersections 311, groups 2\n"
+    },
+    {
+      "model": "house2",
+      "instance": 522,
+      "owner": 2805,
+      "actualPairedOppositeFragmentChecks": 0,
+      "possibleBothFrontFacingChecks": 0,
+      "originalDirectWitnesses": 2,
+      "remainingSourceTargetPairCount": 0,
+      "maxResidualPixelAreaBound": 0,
+      "actualScenePlacement": {
+        "model": "arch-house2",
+        "position": [
+          -3.82,
+          0.073,
+          -15.47
+        ],
+        "yaw": 1.5707963267948966,
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "label": "W4 two-story lived-in home"
+      },
+      "qaBVHLog": "triangles 2002 valid 2002 degenerate 0 nodes 511\nDONE 2002 queries, broad 22931, parallel 3754, projected tests 2774, positive intersections 141, groups 2\n"
+    },
+    {
+      "model": "house2",
+      "instance": 539,
+      "owner": 2822,
+      "actualPairedOppositeFragmentChecks": 0,
+      "possibleBothFrontFacingChecks": 0,
+      "originalDirectWitnesses": 1,
+      "remainingSourceTargetPairCount": 0,
+      "maxResidualPixelAreaBound": 0,
+      "actualScenePlacement": {
+        "model": "arch-house2",
+        "position": [
+          -18.1,
+          0.1,
+          24.14
+        ],
+        "yaw": 1.5707963267948966,
+        "scale": [
+          1.18,
+          1.08,
+          1.1
+        ],
+        "label": "Western end view: neighboring lane"
+      },
+      "qaBVHLog": "triangles 2002 valid 2002 degenerate 0 nodes 511\nDONE 2002 queries, broad 22910, parallel 3815, projected tests 2771, positive intersections 141, groups 2\n"
+    },
+    {
+      "model": "house3",
+      "instance": 525,
+      "owner": 2808,
+      "actualPairedOppositeFragmentChecks": 24,
+      "possibleBothFrontFacingChecks": 0,
+      "originalDirectWitnesses": 8,
+      "remainingSourceTargetPairCount": 0,
+      "maxResidualPixelAreaBound": 0,
+      "actualScenePlacement": {
+        "model": "arch-house3",
+        "position": [
+          5.17,
+          0.07,
+          -20.955
+        ],
+        "yaw": -1.5707963267948966,
+        "scale": [
+          0.61,
+          1,
+          0.75
+        ],
+        "label": "E5 glass and concrete studio"
+      },
+      "qaBVHLog": "triangles 2380 valid 2380 degenerate 0 nodes 1023\nDONE 2380 queries, broad 36923, parallel 4802, projected tests 4160, positive intersections 425, groups 3\n"
+    }
+  ],
+  "actualOriginalDirectWitnesses": [
+    {
+      "model": "house1",
+      "instance": 523,
+      "sourceFaces": [
+        1553,
+        1589
+      ],
+      "originalAngularSr": 0.00127147,
+      "originalMedianColorDelta": 0.07900530240150538,
+      "originalNormalDeltaDeg": 24.72238232161144,
+      "actualEyeXYZ": [
+        -4.0,
+        1.04,
+        -19.5
+      ],
+      "pointXYZ": [
+        -5.764065999028491,
+        1.7260851860046387,
+        -19.595861805614845
+      ],
+      "survivingVisibleSourceFaceIds": [
+        1553
+      ],
+      "expectedFinishFaceId": 1553,
+      "passed": true,
+      "visibleFragments": [
+        {
+          "newFace": 1553,
+          "originalFace": 1553,
+          "material": 0,
+          "singleSided": false,
+          "actualUVAtWitness": [
+            0.11124709159583926,
+            0.811304494060514
+          ]
+        }
+      ]
+    },
+    {
+      "model": "house1",
+      "instance": 523,
+      "sourceFaces": [
+        1554,
+        1589
+      ],
+      "originalAngularSr": 0.000870727,
+      "originalMedianColorDelta": 0.15248475234759715,
+      "originalNormalDeltaDeg": 1.6805553055794027,
+      "actualEyeXYZ": [
+        -4.0,
+        1.04,
+        -20.0
+      ],
+      "pointXYZ": [
+        -5.768202304635865,
+        1.7260851860046387,
+        -20.19456492253387
+      ],
+      "survivingVisibleSourceFaceIds": [
+        1554
+      ],
+      "expectedFinishFaceId": 1554,
+      "passed": true,
+      "visibleFragments": [
+        {
+          "newFace": 1554,
+          "originalFace": 1554,
+          "material": 0,
+          "singleSided": false,
+          "actualUVAtWitness": [
+            0.435551593149471,
+            0.8079175881163286
+          ]
+        }
+      ]
+    },
+    {
+      "model": "house1",
+      "instance": 528,
+      "sourceFaces": [
+        1553,
+        1589
+      ],
+      "originalAngularSr": 0.000181771,
+      "originalMedianColorDelta": 0.15022697305816787,
+      "originalNormalDeltaDeg": 12.99042523191601,
+      "actualEyeXYZ": [
+        29.5,
+        1.04,
+        21.0
+      ],
+      "pointXYZ": [
+        30.105334281921387,
+        1.731085181236267,
+        17.09807694753011
+      ],
+      "survivingVisibleSourceFaceIds": [
+        1553
+      ],
+      "expectedFinishFaceId": 1553,
+      "passed": true,
+      "visibleFragments": [
+        {
+          "newFace": 1553,
+          "originalFace": 1553,
+          "material": 0,
+          "singleSided": false,
+          "actualUVAtWitness": [
+            0.39635660250982263,
+            0.8106270660956703
+          ]
+        }
+      ]
+    },
+    {
+      "model": "house2",
+      "instance": 522,
+      "sourceFaces": [
+        1,
+        172
+      ],
+      "originalAngularSr": 0.000344947,
+      "originalMedianColorDelta": 0.18203271044402033,
+      "originalNormalDeltaDeg": 7.320656749686136,
+      "actualEyeXYZ": [
+        -10.5,
+        1.605,
+        -19.5
+      ],
+      "pointXYZ": [
+        -7.675937185894036,
+        6.308959277728027,
+        -18.128016626666653
+      ],
+      "survivingVisibleSourceFaceIds": [
+        172
+      ],
+      "expectedFinishFaceId": 172,
+      "passed": true,
+      "visibleFragments": [
+        {
+          "newFace": 169,
+          "originalFace": 172,
+          "material": 0,
+          "singleSided": false,
+          "actualUVAtWitness": [
+            0.3175572347398682,
+            0.7886546679965443
+          ]
+        }
+      ]
+    },
+    {
+      "model": "house2",
+      "instance": 522,
+      "sourceFaces": [
+        0,
+        165
+      ],
+      "originalAngularSr": 0.000175492,
+      "originalMedianColorDelta": 0.17374541872776983,
+      "originalNormalDeltaDeg": 12.393318818737045,
+      "actualEyeXYZ": [
+        -11.0,
+        1.605,
+        -20.5
+      ],
+      "pointXYZ": [
+        -8.703812427383028,
+        6.303452589631941,
+        -18.12801663847434
+      ],
+      "survivingVisibleSourceFaceIds": [
+        165
+      ],
+      "expectedFinishFaceId": 165,
+      "passed": true,
+      "visibleFragments": [
+        {
+          "newFace": 162,
+          "originalFace": 165,
+          "material": 0,
+          "singleSided": false,
+          "actualUVAtWitness": [
+            0.3154184887399118,
+            0.7883103513560091
+          ]
+        }
+      ]
+    },
+    {
+      "model": "house2",
+      "instance": 539,
+      "sourceFaces": [
+        1,
+        172
+      ],
+      "originalAngularSr": 0.000305152,
+      "originalMedianColorDelta": 0.18203267673836807,
+      "originalNormalDeltaDeg": 7.319927417606084,
+      "actualEyeXYZ": [
+        -16.0,
+        1.605,
+        14.5
+      ],
+      "pointXYZ": [
+        -22.34153092133765,
+        6.834836003316164,
+        21.0035400390625
+      ],
+      "survivingVisibleSourceFaceIds": [
+        172
+      ],
+      "expectedFinishFaceId": 172,
+      "passed": true,
+      "visibleFragments": [
+        {
+          "newFace": 169,
+          "originalFace": 172,
+          "material": 0,
+          "singleSided": false,
+          "actualUVAtWitness": [
+            0.3175572433749073,
+            0.788654668714092
+          ]
+        }
+      ]
+    },
+    {
+      "model": "house3",
+      "instance": 525,
+      "sourceFaces": [
+        1397,
+        1781
+      ],
+      "originalAngularSr": 0.0035917,
+      "originalMedianColorDelta": 0.28542805080212325,
+      "originalNormalDeltaDeg": 2.3928549643358776,
+      "actualEyeXYZ": [
+        7.0,
+        1.605,
+        -18.0
+      ],
+      "pointXYZ": [
+        7.058506992097376,
+        3.023130605064698,
+        -18.877511978149414
+      ],
+      "survivingVisibleSourceFaceIds": [
+        1397
+      ],
+      "expectedFinishFaceId": null,
+      "passed": true,
+      "visibleFragments": [
+        {
+          "newFace": 2358,
+          "originalFace": 1397,
+          "material": 1,
+          "singleSided": true,
+          "actualUVAtWitness": [
+            0.6020488920708377,
+            0.9115911874019689
+          ]
+        }
+      ]
+    },
+    {
+      "model": "house3",
+      "instance": 525,
+      "sourceFaces": [
+        1396,
+        1781
+      ],
+      "originalAngularSr": 0.00194636,
+      "originalMedianColorDelta": 0.28479792435007145,
+      "originalNormalDeltaDeg": 2.61357304380846,
+      "actualEyeXYZ": [
+        7.0,
+        1.605,
+        -17.5
+      ],
+      "pointXYZ": [
+        7.073371735827257,
+        3.5045924664113257,
+        -18.877511978149414
+      ],
+      "survivingVisibleSourceFaceIds": [
+        1396
+      ],
+      "expectedFinishFaceId": null,
+      "passed": true,
+      "visibleFragments": [
+        {
+          "newFace": 2357,
+          "originalFace": 1396,
+          "material": 1,
+          "singleSided": true,
+          "actualUVAtWitness": [
+            0.6018794058026227,
+            0.9174743273422094
+          ]
+        }
+      ]
+    },
+    {
+      "model": "house3",
+      "instance": 525,
+      "sourceFaces": [
+        1742,
+        1792
+      ],
+      "originalAngularSr": 0.00166265,
+      "originalMedianColorDelta": 0.1085573086540722,
+      "originalNormalDeltaDeg": 5.818738244117779,
+      "actualEyeXYZ": [
+        5.0,
+        1.04,
+        -18.5
+      ],
+      "pointXYZ": [
+        8.975261604785919,
+        4.61133581995964,
+        -18.243633031845093
+      ],
+      "survivingVisibleSourceFaceIds": [
+        1742
+      ],
+      "expectedFinishFaceId": null,
+      "passed": true,
+      "visibleFragments": [
+        {
+          "newFace": 2364,
+          "originalFace": 1742,
+          "material": 1,
+          "singleSided": true,
+          "actualUVAtWitness": [
+            0.8285378366708755,
+            0.710287295694142
+          ]
+        }
+      ]
+    },
+    {
+      "model": "house3",
+      "instance": 525,
+      "sourceFaces": [
+        1399,
+        1780
+      ],
+      "originalAngularSr": 0.000726442,
+      "originalMedianColorDelta": 0.30354177508991187,
+      "originalNormalDeltaDeg": 2.147003230646835,
+      "actualEyeXYZ": [
+        7.0,
+        1.605,
+        -18.0
+      ],
+      "pointXYZ": [
+        7.05905347665151,
+        4.332614306608836,
+        -18.877511978149414
+      ],
+      "survivingVisibleSourceFaceIds": [
+        1399
+      ],
+      "expectedFinishFaceId": null,
+      "passed": true,
+      "visibleFragments": [
+        {
+          "newFace": 2360,
+          "originalFace": 1399,
+          "material": 1,
+          "singleSided": true,
+          "actualUVAtWitness": [
+            0.60204266111056,
+            0.9115249047676722
+          ]
+        }
+      ]
+    },
+    {
+      "model": "house3",
+      "instance": 525,
+      "sourceFaces": [
+        1398,
+        1780
+      ],
+      "originalAngularSr": 0.000662418,
+      "originalMedianColorDelta": 0.28308484377069687,
+      "originalNormalDeltaDeg": 2.4781511312184916,
+      "actualEyeXYZ": [
+        7.0,
+        1.605,
+        -18.0
+      ],
+      "pointXYZ": [
+        7.099786398497065,
+        4.24900385768494,
+        -18.877511978149414
+      ],
+      "survivingVisibleSourceFaceIds": [
+        1398
+      ],
+      "expectedFinishFaceId": null,
+      "passed": true,
+      "visibleFragments": [
+        {
+          "newFace": 2359,
+          "originalFace": 1398,
+          "material": 1,
+          "singleSided": true,
+          "actualUVAtWitness": [
+            0.6015782285550753,
+            0.9126088796704739
+          ]
+        }
+      ]
+    },
+    {
+      "model": "house3",
+      "instance": 525,
+      "sourceFaces": [
+        1398,
+        1781
+      ],
+      "originalAngularSr": 0.000253122,
+      "originalMedianColorDelta": 0.2708538506579151,
+      "originalNormalDeltaDeg": 1.8175925819141519,
+      "actualEyeXYZ": [
+        7.0,
+        1.605,
+        -17.5
+      ],
+      "pointXYZ": [
+        7.098299517278972,
+        3.7773568301458598,
+        -18.877511978149414
+      ],
+      "survivingVisibleSourceFaceIds": [
+        1398
+      ],
+      "expectedFinishFaceId": null,
+      "passed": true,
+      "visibleFragments": [
+        {
+          "newFace": 2359,
+          "originalFace": 1398,
+          "material": 1,
+          "singleSided": true,
+          "actualUVAtWitness": [
+            0.6015951818207024,
+            0.918723588387069
+          ]
+        }
+      ]
+    },
+    {
+      "model": "house3",
+      "instance": 525,
+      "sourceFaces": [
+        1396,
+        1780
+      ],
+      "originalAngularSr": 0.000239069,
+      "originalMedianColorDelta": 0.2672556131149849,
+      "originalNormalDeltaDeg": 3.304111821295504,
+      "actualEyeXYZ": [
+        7.0,
+        1.605,
+        -17.5
+      ],
+      "pointXYZ": [
+        7.065108523491656,
+        3.566781592024188,
+        -18.877511978149414
+      ],
+      "survivingVisibleSourceFaceIds": [
+        1396
+      ],
+      "expectedFinishFaceId": null,
+      "passed": true,
+      "visibleFragments": [
+        {
+          "newFace": 2357,
+          "originalFace": 1396,
+          "material": 1,
+          "singleSided": true,
+          "actualUVAtWitness": [
+            0.6019736220937124,
+            0.9182342366062959
+          ]
+        }
+      ]
+    },
+    {
+      "model": "house3",
+      "instance": 525,
+      "sourceFaces": [
+        1397,
+        1780
+      ],
+      "originalAngularSr": 0.000169244,
+      "originalMedianColorDelta": 0.2932303469466664,
+      "originalNormalDeltaDeg": 3.280360525721057,
+      "actualEyeXYZ": [
+        7.0,
+        1.605,
+        -17.5
+      ],
+      "pointXYZ": [
+        7.056671856455116,
+        3.544988701997743,
+        -18.877511978149414
+      ],
+      "survivingVisibleSourceFaceIds": [
+        1397
+      ],
+      "expectedFinishFaceId": null,
+      "passed": true,
+      "visibleFragments": [
+        {
+          "newFace": 2358,
+          "originalFace": 1397,
+          "material": 1,
+          "singleSided": true,
+          "actualUVAtWitness": [
+            0.6020698160973347,
+            0.9179679421559539
+          ]
+        }
+      ]
+    }
+  ],
+  "all14OriginalDirectWitnessesNowOnlyIntendedOneVisibleAtlasSurface": true,
+  "allActualPairedPhysicalSidesNoBothFrontFacingOnReachableEyes": true,
+  "reachableEyeCount": 19840,
+  "remainingResiduals": [],
+  "maxResidualPixelAreaBound1080FOV48": 0
+}

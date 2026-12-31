@@ -105,8 +105,13 @@ with (out/'world-triangles.bin').open('wb')as f:
     deg=areas<=1e-10
     if deg.any():review.append({'kind':'degenerate_faces',**label,'count':int(deg.sum())})
     if 'NORMAL'in at:
-     normal=acc(j,b,at['NORMAL']);norm=np.linalg.norm(normal,axis=1);z=np.count_nonzero(norm<1e-6);u=np.count_nonzero(abs(norm-1)>.001)
-     if z or u:hard.append({'kind':'nonunit_or_zero_normal',**label,'zero':int(z),'nonunit':int(u),'vertexCount':len(norm)})
+     normal=acc(j,b,at['NORMAL']);norm=np.linalg.norm(normal.astype('f8'),axis=1);z=np.count_nonzero(norm<1e-6);na=j['accessors'][at['NORMAL']];ct=na['componentType'];quant=bool(na.get('normalized'))and ct in (5120,5122)
+     # Normalized integer attributes quantize a unit vector on a finite grid.
+     # Official Khronos validator remains authoritative; don't misreport normal
+     # 8-bit unit rounding as a visual/source defect.
+     tol=max(.001,math.sqrt(3)/(2*np.iinfo(np.dtype(DT[ct])).max)+1e-5) if quant else .001
+     u=np.count_nonzero(abs(norm-1)>tol)
+     if z or u:hard.append({'kind':'nonunit_or_zero_normal',**label,'zero':int(z),'nonunit':int(u),'vertexCount':len(norm),'componentType':ct,'normalized':bool(na.get('normalized')),'unitTolerance':tol,'maxUnitResidual':float(np.max(abs(norm-1)))})
     else:review.append({'kind':'generated_normals',**label})
     for role,t in info(m):
      try:

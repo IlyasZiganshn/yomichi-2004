@@ -1,0 +1,65 @@
+"""Ordinary navigation planner from exact world.json. No game state writes.
+Actual closest player-radius (.21m) collision tests in main.js, crossing idle.
+Grid A*, path segment check .05m. Waypoints are targets for trusted controls only."""
+import math,heapq,itertools
+import numpy as np
+from scipy.ndimage import label
+from scipy.spatial import cKDTree
+class Navigator:
+ def __init__(self,w,margin=.26,step=.15):
+  self.w=w;self.margin=float(margin);self.step=float(step);b=w['district']['bounds'];self.x=np.arange(math.floor(b[0]-1),math.ceil(b[2]+1)+step,step);self.z=np.arange(math.floor(b[1]-1),math.ceil(b[3]+1)+step,step);X,Z=np.meshgrid(self.x,self.z,indexing='ij');ok=self.free(X,Z);self.labels,n=label(ok);self.ok=ok;self.coords=np.column_stack(np.nonzero(ok));pos=np.c_[self.x[self.coords[:,0]],self.z[self.coords[:,1]]];self.tree=cKDTree(pos);self.pos=pos
+ def free(self,X,Z,margin=None):
+  m=self.margin if margin is None else margin;X,Z=np.asarray(X),np.asarray(Z);ok=(X>=-16)&(X<=16)&(Z>=-44)&(Z<=25.75)
+  for (A,B),(C,D) in zip(self.w['walkLoop'],self.w['walkLoop'][1:]):
+   dx=C-A;dz=D-B;t=np.clip(((X-A)*dx+(Z-B)*dz)/(dx*dx+dz*dz),0,1);ok|=(X-A-t*dx)**2+(Z-B-t*dz)**2<3.65**2
+  for A,B,r in self.w['extraWalk']:ok|=(X-A)**2+(Z-B)**2<r*r
+  for A,B,W,D,H,Y,*_ in self.w['solids']:
+   if Y<1.6 and H>.24:ok&=~((abs(X-A)<W/2+m)&(abs(Z-B)<D/2+m))
+  return ok
+ def line(self,a,b,actual=False):
+  d=math.dist(a,b);N=max(2,int(d/.04)+1);X=np.linspace(a[0],b[0],N);Z=np.linspace(a[1],b[1],N);return bool(self.free(X,Z,margin=.21 if actual else self.margin).all())
+ def snap(self,p,limit=.6,component=None):
+  dist,idx=self.tree.query(p,k=min(64,len(self.pos)));ds=np.atleast_1d(dist);ii=np.atleast_1d(idx)
+  for d,i in zip(ds,ii):
+   if d>limit:break
+   c=tuple(self.coords[i]);v=self.pos[i].tolist()
+   if (component is None or self.labels[c]==component) and self.line(p,v,actual=True):return c,v,d
+  raise RuntimeError('point blocked or unreachable '+str(p))
+ def closest_reachable(self,p,start,max_dist=1.25):
+  s,_,_=self.snap(start);cc=self.labels[s]
+  ds,ii=self.tree.query(p,k=min(256,len(self.pos)))
+  for d,i in zip(np.atleast_1d(ds),np.atleast_1d(ii)):
+   if d>max_dist:break
+   c=tuple(self.coords[i])
+   if self.labels[c]==cc:return self.pos[i].tolist(),float(d)
+  raise RuntimeError('no reachable eye near '+str(p))
+ def route(self,start,end):
+  if self.line(start,end):return [list(end)]
+  S,s,_=self.snap(start);E,e,_=self.snap(end,component=self.labels[S]);assert self.labels[S]==self.labels[E]
+  H=lambda q:math.hypot(q[0]-E[0],q[1]-E[1])
+  nx,nz=self.ok.shape;cost={S:0.};back={};queue=[(H(S),0.,S)]
+  while queue:
+   _,g,u=heapq.heappop(queue)
+   if g>cost[u]+1e-8:continue
+   if u==E:break
+   x,z=u
+   for dx,dz in ((1,0),(-1,0),(0,1),(0,-1),(1,1),(1,-1),(-1,1),(-1,-1)):
+    X,Z=x+dx,z+dz
+    if X<0 or X>=nx or Z<0 or Z>=nz or not self.ok[X,Z]:continue
+    if dx and dz and (not self.ok[X,z] or not self.ok[x,Z]):continue
+    v=(X,Z);G=g+(1.41421356237 if dx and dz else 1.)
+    if G<cost.get(v,1e9):cost[v]=G;back[v]=u;heapq.heappush(queue,(G+H(v),G,v))
+  else:raise RuntimeError('disconnected path '+str((start,end)))
+  seq=[E]
+  while seq[-1]!=S:seq.append(back[seq[-1]])
+  path=[start]+[[float(self.x[x]),float(self.z[z])]for x,z in reversed(seq)]+[end];out=[];i=0
+  # Greedy exact line-of-sight simplification. Limit leg length to avoid
+  # compounding yaw drift through doors; if direct path not clear retain grid turns.
+  while i+1<len(path):
+   here=path[i];j=i+1
+   for k in range(i+2,len(path)):
+    if math.dist(here,path[k])>24 or not self.line(here,path[k],actual=(i==0 or k==len(path)-1)):break
+    j=k
+   out.append(path[j]);i=j
+  assert all(self.line(a,b,actual=True)for a,b in zip([start]+out[:-1],out)),(start,end,out)
+  return out
