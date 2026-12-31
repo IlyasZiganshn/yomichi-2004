@@ -57,15 +57,15 @@ void main(){
  }
  float skyLog=skyWeight>.001?skyLogSum/skyWeight:-baseEV;
  float skyEV=clamp(min(log2(0.018000000000)-skyLog,skyRefEV+.5),-7.019908796275,22.980091203725);
- float cum=0.,rw=0.,sum=0.,q90=hi,q98=hi;bool first90=true,first98=true;
+ float cum=0.,rw=0.,sum=0.,q90=hi,q95=hi;bool first90=true,first95=true;
  for(int k=0;k<NB;k++){float a=cum;cum+=hist[k];float v=hist[k]>.000001?mom[k]/hist[k]:lo+(float(k)+.5)*0.320156962529;float w=max(0.,min(cum,geomWeight*.85)-max(a,geomWeight*.15));rw+=w;sum+=v*w;
-  if(cum>=geomWeight*.90&&first90){q90=v;first90=false;}if(cum>=geomWeight*.98&&first98){q98=v;first98=false;}}
+  if(cum>=geomWeight*.90&&first90){q90=v;first90=false;}if(cum>=geomWeight*.95&&first95){q95=v;first95=false;}}
  float meanLog=rw>.001?sum/rw:skyLog;
  // Photographic middle gray is 18%; don't bias toward an enormous fully-dark
  // sky gain when a substantial part of the view is an actually illuminated street.
- // 90th geometry percentile preserves broad material/road highlights, 98th leaves
+ // 90th geometry percentile preserves broad material/road highlights, 95th leaves
  // headroom for local luminaires. Tiny bulbs may still legitimately approach white.
- float geomEV=geomWeight>.001?min(min(log2(0.180000000000)-meanLog,log2(0.800000000000)-q90),log2(4.000000000000)-q98):skyEV;
+ float geomEV=geomWeight>.001?min(min(log2(0.180000000000)-meanLog,log2(0.800000000000)-q90),log2(4.000000000000)-q95):skyEV;
  // No illuminated/exposure-free overlay: one global camera. Closed rooms remain
  // dark if their physical luminance falls below the fully dark-adapted sky reference.
  geomEV=min(geomEV,skyEV);float skyFraction=skyWeight/max(geomWeight+skyWeight,.001);float skyFocus=smoothstep(.55,.90,skyFraction);
