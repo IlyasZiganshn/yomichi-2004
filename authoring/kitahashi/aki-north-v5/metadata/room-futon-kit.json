@@ -1,0 +1,23 @@
+{
+  "slug": "room-futon-kit",
+  "title": "Room Futon Kit",
+  "description": "A realistic 3D model kit of Japanese bedding, with a futon set and pillow ready to lay out on the floor. It suits tatami rooms and bedrooms in modern, Showa-re…",
+  "page": "https://3d.freegameui.net/en/models/room-futon-kit",
+  "source": "https://3d-api.freegameui.net/files/models/room-futon-kit/c04087ca3104/glb.glb?dl=1",
+  "source_sha256": "c04087ca3104cc50d86f54896d100a1a1b7772be0906c0445f2571466839a997",
+  "bytes": 6629984,
+  "license": "CC0 1.0 Universal",
+  "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "license_page": "https://3d.freegameui.net/en/license",
+  "provider": "Free Game 3D Assets",
+  "source_preview": "https://3d-api.freegameui.net/files/models/room-futon-kit/86491ec6cfbf/poster.webp",
+  "asset_metadata": {
+    "generator": "Khronos glTF Blender I/O v5.2.40",
+    "version": "2.0",
+    "extras": {
+      "glb_slim": {
+        "version": 1
+      }
+    }
+  }
+}

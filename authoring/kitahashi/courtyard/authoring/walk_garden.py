@@ -1,10 +1,11 @@
+import os
 """An ordinary Start, trusted touchscreen joystick, ordinary KeyE and pause. Diagnostic pose API is absent: observe the ordinary game's real Web Audio listener."""
 from pathlib import Path
 from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
 from functools import partial
 from playwright.sync_api import sync_playwright
 import argparse,json,math,threading,time,sys,traceback,base64
-p=argparse.ArgumentParser();p.add_argument('root',type=Path);p.add_argument('out',type=Path);p.add_argument('route',type=Path);p.add_argument('--w',type=int,default=400);p.add_argument('--h',type=int,default=280);p.add_argument('--survey',type=Path);p.add_argument('--browser',default='/tmp/yomichi-night-qa/chromium');a=p.parse_args();a.out.mkdir(parents=True,exist_ok=True)
+p=argparse.ArgumentParser();p.add_argument('root',type=Path);p.add_argument('out',type=Path);p.add_argument('route',type=Path);p.add_argument('--w',type=int,default=400);p.add_argument('--h',type=int,default=280);p.add_argument('--survey',type=Path);p.add_argument('--browser',default=os.environ.get('CHROMIUM_EXECUTABLE') or None);a=p.parse_args();a.out.mkdir(parents=True,exist_ok=True)
 r={'lab':f'Chromium emulated touch, software SwiftShader, {a.w}x{a.h}, not Safari or user device','method':'Native Start/touchstick/KeyE/pause, unmodified ordinary URL, read-only Audio listener. No QA hooks, teleport or pose.', 'http':0,'bad':[],'failed':[],'js':[],'waypoints':[]}
 class H(SimpleHTTPRequestHandler):
  def log_message(self,*args):pass

@@ -63,6 +63,66 @@
     {
       "id": "mamachari-carrier",
       "url": "district/mamachari-carrier.glb"
+    },
+    {
+      "id": "camera-canon-ae1p",
+      "url": "district/camera-canon-ae1p.glb"
+    },
+    {
+      "id": "camera-yashica-mat",
+      "url": "district/camera-yashica-mat.glb"
+    },
+    {
+      "id": "camera-baby-pearl",
+      "url": "district/camera-baby-pearl.glb"
+    },
+    {
+      "id": "camera-asahi-h2",
+      "url": "district/camera-asahi-h2.glb"
+    },
+    {
+      "id": "camera-olympus-film",
+      "url": "district/camera-olympus-film.glb"
+    },
+    {
+      "id": "rail-mast",
+      "url": "district/rail-mast.glb"
+    },
+    {
+      "id": "rail-gearbox",
+      "url": "district/rail-gearbox.glb"
+    },
+    {
+      "id": "komatsu-worn-crates",
+      "url": "district/komatsu-worn-crates.glb"
+    },
+    {
+      "id": "hoshino-crt",
+      "url": "district/hoshino-crt.glb"
+    },
+    {
+      "id": "hoshino-stock-rack",
+      "url": "district/hoshino-stock-rack.glb"
+    },
+    {
+      "id": "hoshino-shipping-carton",
+      "url": "district/hoshino-shipping-carton.glb"
+    },
+    {
+      "id": "hoshino-parcel",
+      "url": "district/hoshino-parcel.glb"
+    },
+    {
+      "id": "hoshino-archive-carton",
+      "url": "district/hoshino-archive-carton.glb"
+    },
+    {
+      "id": "hoshino-twin-fluorescent",
+      "url": "district/hoshino-twin-fluorescent.glb"
+    },
+    {
+      "id": "hoshino-nec-keyboard",
+      "url": "district/hoshino-nec-keyboard.glb"
     }
   ],
   "instances": [
@@ -1094,6 +1154,600 @@
       "scale": 1,
       "yaw": 3.141592653589793,
       "label": "Aki | CC0 mamachari with cargo basket, alongside ramen window"
+    },
+    {
+      "model": "camera-canon-ae1p",
+      "position": [
+        4.828,
+        0.898,
+        10.697
+      ],
+      "yaw": -1.5,
+      "scale": 1,
+      "label": "Hoshino | Canon AE-1 Program 35mm Film Camera"
+    },
+    {
+      "model": "camera-yashica-mat",
+      "position": [
+        4.842,
+        1.318,
+        9.865
+      ],
+      "yaw": -1.36,
+      "scale": 1,
+      "label": "Hoshino | Yashica Mat - 124 G Camera"
+    },
+    {
+      "model": "camera-baby-pearl",
+      "position": [
+        4.331,
+        0.68,
+        10.166
+      ],
+      "yaw": -1.93,
+      "scale": 1,
+      "label": "Hoshino | Konishiroku(Konica) Camera"
+    },
+    {
+      "model": "camera-asahi-h2",
+      "position": [
+        4.849,
+        0.898,
+        10.412
+      ],
+      "yaw": -1.81,
+      "scale": 1,
+      "label": "Hoshino | Vintage Camera ~ Asahi Pentax H2"
+    },
+    {
+      "model": "camera-olympus-film",
+      "position": [
+        4.335,
+        0.68,
+        10.923
+      ],
+      "yaw": -1.26,
+      "scale": 1,
+      "label": "Hoshino | Olympus Film Camera PBR Scan Project"
+    },
+    {
+      "model": "rail-mast",
+      "position": [
+        -4.06,
+        0,
+        -27.31
+      ],
+      "yaw": 0.38,
+      "scale": 1,
+      "label": "Rail | source-pole -4.06,-27.31"
+    },
+    {
+      "model": "rail-mast",
+      "position": [
+        4.16,
+        0,
+        -32.5
+      ],
+      "yaw": 3.521592653589793,
+      "scale": 1,
+      "label": "Rail | source-pole 4.16,-32.5"
+    },
+    {
+      "model": "rail-gearbox",
+      "position": [
+        -3.5,
+        0,
+        -27.82
+      ],
+      "yaw": 0,
+      "scale": 1,
+      "label": "Rail | source-gearbox -3.5,-27.82"
+    },
+    {
+      "model": "rail-gearbox",
+      "position": [
+        3.5,
+        0,
+        -27.82
+      ],
+      "yaw": 3.141592653589793,
+      "scale": 1,
+      "label": "Rail | source-gearbox 3.5,-27.82"
+    },
+    {
+      "model": "rail-gearbox",
+      "position": [
+        -3.6,
+        0,
+        -32
+      ],
+      "yaw": 0,
+      "scale": 1,
+      "label": "Rail | source-gearbox -3.6,-32"
+    },
+    {
+      "model": "rail-gearbox",
+      "position": [
+        3.6,
+        0,
+        -32
+      ],
+      "yaw": 3.141592653589793,
+      "scale": 1,
+      "label": "Rail | source-gearbox 3.6,-32"
+    },
+    {
+      "model": "komatsu-worn-crates",
+      "position": [
+        -1.1,
+        0.0,
+        -63.19
+      ],
+      "yaw": 0,
+      "scale": 1,
+      "label": "Komatsu fruit shop | reclaimed timber display & three slatted stock crates"
+    },
+    {
+      "model": "hoshino-crt",
+      "position": [
+        5.21,
+        1.06,
+        4.12
+      ],
+      "yaw": 0.785398,
+      "scale": 1.0,
+      "label": "Hoshino photo lab | CRT facing clerk and angled away from envelope pickup"
+    },
+    {
+      "model": "hoshino-nec-keyboard",
+      "position": [
+        5.275,
+        1.06,
+        4.75
+      ],
+      "yaw": -1.570796,
+      "scale": 1.0,
+      "label": "Hoshino photo lab | Japanese NEC PC-8801 keyboard for retained older terminal"
+    },
+    {
+      "model": "hoshino-stock-rack",
+      "position": [
+        7.285,
+        0.145,
+        4.105
+      ],
+      "yaw": -1.570796,
+      "scale": 1.0,
+      "label": "Hoshino photo lab | four-level modular steel stock rack 1"
+    },
+    {
+      "model": "hoshino-shipping-carton",
+      "position": [
+        7.279,
+        0.500215,
+        3.805
+      ],
+      "yaw": -1.570796,
+      "scale": 0.89,
+      "label": "Hoshino photo lab | stock carton 1/1/1"
+    },
+    {
+      "model": "hoshino-parcel",
+      "position": [
+        7.291,
+        0.500215,
+        4.105
+      ],
+      "yaw": -1.570796,
+      "scale": 0.97,
+      "label": "Hoshino photo lab | stock carton 1/1/2"
+    },
+    {
+      "model": "hoshino-archive-carton",
+      "position": [
+        7.279,
+        0.500215,
+        4.405
+      ],
+      "yaw": -1.570796,
+      "scale": 0.91,
+      "label": "Hoshino photo lab | stock carton 1/1/3"
+    },
+    {
+      "model": "hoshino-parcel",
+      "position": [
+        7.279,
+        1.016306,
+        3.805
+      ],
+      "yaw": -1.570796,
+      "scale": 0.97,
+      "label": "Hoshino photo lab | stock carton 1/2/1"
+    },
+    {
+      "model": "hoshino-shipping-carton",
+      "position": [
+        7.279,
+        1.016306,
+        4.405
+      ],
+      "yaw": -1.570796,
+      "scale": 1.02,
+      "label": "Hoshino photo lab | stock carton 1/2/3"
+    },
+    {
+      "model": "hoshino-archive-carton",
+      "position": [
+        7.279,
+        1.492985,
+        3.805
+      ],
+      "yaw": -1.570796,
+      "scale": 0.91,
+      "label": "Hoshino photo lab | stock carton 1/3/1"
+    },
+    {
+      "model": "hoshino-shipping-carton",
+      "position": [
+        7.291,
+        1.492985,
+        4.105
+      ],
+      "yaw": -1.570796,
+      "scale": 1.02,
+      "label": "Hoshino photo lab | stock carton 1/3/2"
+    },
+    {
+      "model": "hoshino-parcel",
+      "position": [
+        7.279,
+        1.492985,
+        4.405
+      ],
+      "yaw": -1.570796,
+      "scale": 0.94,
+      "label": "Hoshino photo lab | stock carton 1/3/3"
+    },
+    {
+      "model": "hoshino-shipping-carton",
+      "position": [
+        7.279,
+        2.007965,
+        3.855
+      ],
+      "yaw": -1.570796,
+      "scale": 1.02,
+      "label": "Hoshino photo lab | stock carton 1/4/1"
+    },
+    {
+      "model": "hoshino-parcel",
+      "position": [
+        7.291,
+        2.007965,
+        4.345
+      ],
+      "yaw": -1.570796,
+      "scale": 0.94,
+      "label": "Hoshino photo lab | stock carton 1/4/2"
+    },
+    {
+      "model": "hoshino-stock-rack",
+      "position": [
+        7.285,
+        0.145,
+        5.165
+      ],
+      "yaw": -1.570796,
+      "scale": 1.0,
+      "label": "Hoshino photo lab | four-level modular steel stock rack 2"
+    },
+    {
+      "model": "hoshino-parcel",
+      "position": [
+        7.279,
+        0.500215,
+        4.865
+      ],
+      "yaw": -1.570796,
+      "scale": 1.02,
+      "label": "Hoshino photo lab | stock carton 2/1/1"
+    },
+    {
+      "model": "hoshino-archive-carton",
+      "position": [
+        7.291,
+        0.500215,
+        5.165
+      ],
+      "yaw": -1.570796,
+      "scale": 0.94,
+      "label": "Hoshino photo lab | stock carton 2/1/2"
+    },
+    {
+      "model": "hoshino-shipping-carton",
+      "position": [
+        7.279,
+        0.500215,
+        5.465
+      ],
+      "yaw": -1.570796,
+      "scale": 0.89,
+      "label": "Hoshino photo lab | stock carton 2/1/3"
+    },
+    {
+      "model": "hoshino-archive-carton",
+      "position": [
+        7.279,
+        1.016306,
+        4.865
+      ],
+      "yaw": -1.570796,
+      "scale": 0.94,
+      "label": "Hoshino photo lab | stock carton 2/2/1"
+    },
+    {
+      "model": "hoshino-shipping-carton",
+      "position": [
+        7.291,
+        1.016306,
+        5.165
+      ],
+      "yaw": -1.570796,
+      "scale": 0.89,
+      "label": "Hoshino photo lab | stock carton 2/2/2"
+    },
+    {
+      "model": "hoshino-parcel",
+      "position": [
+        7.279,
+        1.016306,
+        5.465
+      ],
+      "yaw": -1.570796,
+      "scale": 0.97,
+      "label": "Hoshino photo lab | stock carton 2/2/3"
+    },
+    {
+      "model": "hoshino-parcel",
+      "position": [
+        7.291,
+        1.492985,
+        5.165
+      ],
+      "yaw": -1.570796,
+      "scale": 0.97,
+      "label": "Hoshino photo lab | stock carton 2/3/2"
+    },
+    {
+      "model": "hoshino-archive-carton",
+      "position": [
+        7.279,
+        1.492985,
+        5.465
+      ],
+      "yaw": -1.570796,
+      "scale": 0.91,
+      "label": "Hoshino photo lab | stock carton 2/3/3"
+    },
+    {
+      "model": "hoshino-parcel",
+      "position": [
+        7.279,
+        2.007965,
+        4.915
+      ],
+      "yaw": -1.570796,
+      "scale": 0.97,
+      "label": "Hoshino photo lab | stock carton 2/4/1"
+    },
+    {
+      "model": "hoshino-archive-carton",
+      "position": [
+        7.291,
+        2.007965,
+        5.405
+      ],
+      "yaw": -1.570796,
+      "scale": 0.91,
+      "label": "Hoshino photo lab | stock carton 2/4/2"
+    },
+    {
+      "model": "hoshino-stock-rack",
+      "position": [
+        7.285,
+        0.145,
+        6.225
+      ],
+      "yaw": -1.570796,
+      "scale": 1.0,
+      "label": "Hoshino photo lab | four-level modular steel stock rack 3"
+    },
+    {
+      "model": "hoshino-archive-carton",
+      "position": [
+        7.279,
+        0.500215,
+        5.925
+      ],
+      "yaw": -1.570796,
+      "scale": 0.97,
+      "label": "Hoshino photo lab | stock carton 3/1/1"
+    },
+    {
+      "model": "hoshino-shipping-carton",
+      "position": [
+        7.291,
+        0.500215,
+        6.225
+      ],
+      "yaw": -1.570796,
+      "scale": 0.91,
+      "label": "Hoshino photo lab | stock carton 3/1/2"
+    },
+    {
+      "model": "hoshino-shipping-carton",
+      "position": [
+        7.279,
+        1.016306,
+        5.925
+      ],
+      "yaw": -1.570796,
+      "scale": 0.91,
+      "label": "Hoshino photo lab | stock carton 3/2/1"
+    },
+    {
+      "model": "hoshino-parcel",
+      "position": [
+        7.291,
+        1.016306,
+        6.225
+      ],
+      "yaw": -1.570796,
+      "scale": 1.02,
+      "label": "Hoshino photo lab | stock carton 3/2/2"
+    },
+    {
+      "model": "hoshino-archive-carton",
+      "position": [
+        7.279,
+        1.016306,
+        6.525
+      ],
+      "yaw": -1.570796,
+      "scale": 0.94,
+      "label": "Hoshino photo lab | stock carton 3/2/3"
+    },
+    {
+      "model": "hoshino-parcel",
+      "position": [
+        7.279,
+        1.492985,
+        5.925
+      ],
+      "yaw": -1.570796,
+      "scale": 1.02,
+      "label": "Hoshino photo lab | stock carton 3/3/1"
+    },
+    {
+      "model": "hoshino-archive-carton",
+      "position": [
+        7.291,
+        1.492985,
+        6.225
+      ],
+      "yaw": -1.570796,
+      "scale": 0.94,
+      "label": "Hoshino photo lab | stock carton 3/3/2"
+    },
+    {
+      "model": "hoshino-shipping-carton",
+      "position": [
+        7.279,
+        1.492985,
+        6.525
+      ],
+      "yaw": -1.570796,
+      "scale": 0.89,
+      "label": "Hoshino photo lab | stock carton 3/3/3"
+    },
+    {
+      "model": "hoshino-archive-carton",
+      "position": [
+        7.279,
+        2.007965,
+        5.975
+      ],
+      "yaw": -1.570796,
+      "scale": 0.94,
+      "label": "Hoshino photo lab | stock carton 3/4/1"
+    },
+    {
+      "model": "hoshino-archive-carton",
+      "position": [
+        4.79,
+        1.764,
+        9.77
+      ],
+      "yaw": -1.570796,
+      "scale": 0.55,
+      "label": "Hoshino photo lab | upper display stock carton 1"
+    },
+    {
+      "model": "hoshino-shipping-carton",
+      "position": [
+        4.79,
+        1.764,
+        10.04
+      ],
+      "yaw": -1.570796,
+      "scale": 0.48,
+      "label": "Hoshino photo lab | upper display stock carton 2"
+    },
+    {
+      "model": "hoshino-archive-carton",
+      "position": [
+        4.79,
+        1.764,
+        10.29
+      ],
+      "yaw": -1.570796,
+      "scale": 0.55,
+      "label": "Hoshino photo lab | upper display stock carton 3"
+    },
+    {
+      "model": "hoshino-shipping-carton",
+      "position": [
+        4.79,
+        1.764,
+        10.55
+      ],
+      "yaw": -1.570796,
+      "scale": 0.48,
+      "label": "Hoshino photo lab | upper display stock carton 4"
+    },
+    {
+      "model": "hoshino-archive-carton",
+      "position": [
+        4.79,
+        1.764,
+        10.82
+      ],
+      "yaw": -1.570796,
+      "scale": 0.55,
+      "label": "Hoshino photo lab | upper display stock carton 5"
+    },
+    {
+      "model": "hoshino-twin-fluorescent",
+      "position": [
+        5.895,
+        3.072056,
+        4.605
+      ],
+      "yaw": 0,
+      "scale": 1.0,
+      "label": "Hoshino photo lab | unlit twin fluorescent housing 1"
+    },
+    {
+      "model": "hoshino-twin-fluorescent",
+      "position": [
+        5.895,
+        3.072056,
+        7.005
+      ],
+      "yaw": 0,
+      "scale": 1.0,
+      "label": "Hoshino photo lab | unlit twin fluorescent housing 2"
+    },
+    {
+      "model": "hoshino-twin-fluorescent",
+      "position": [
+        5.895,
+        3.072056,
+        9.405
+      ],
+      "yaw": 0,
+      "scale": 1.0,
+      "label": "Hoshino photo lab | unlit twin fluorescent housing 3"
     }
   ]
 }

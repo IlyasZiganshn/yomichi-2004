@@ -1,0 +1,63 @@
+{
+  "models": [
+    {
+      "id": "aki-imai",
+      "url": "architecture/aki-imai.glb"
+    },
+    {
+      "id": "aki-nakatani",
+      "url": "architecture/aki-nakatani.glb"
+    },
+    {
+      "id": "aki-arakawa",
+      "url": "architecture/aki-arakawa.glb"
+    }
+  ],
+  "instances": [
+    {
+      "model": "aki-imai",
+      "position": [
+        -5.45,
+        0,
+        7.135
+      ],
+      "yaw": 1.5707963267948966,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "label": "Imai: 1938 measured machiya, projecting domestic oriel and working joinery bay"
+    },
+    {
+      "model": "aki-nakatani",
+      "position": [
+        4.91,
+        0,
+        -0.355
+      ],
+      "yaw": -1.5707963267948966,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "label": "Nakatani: 1949 surveyed detached tiled home with stepped genkan and working domestic kitchen"
+    },
+    {
+      "model": "aki-arakawa",
+      "position": [
+        -4.9,
+        0,
+        -8.245
+      ],
+      "yaw": 1.5707963267948966,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "label": "Arakawa: detached gabled suburban residence, sheltered garden loggia and occupied upper balcony"
+    }
+  ]
+}

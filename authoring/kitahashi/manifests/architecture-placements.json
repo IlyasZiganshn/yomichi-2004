@@ -115,6 +115,46 @@
     {
       "id": "horizon-southeast",
       "url": "architecture/higashi-southeast.glb"
+    },
+    {
+      "id": "aki-hinata",
+      "url": "architecture/aki-hinata.glb"
+    },
+    {
+      "id": "aki-hoshino",
+      "url": "architecture/aki-hoshino.glb"
+    },
+    {
+      "id": "aki-kikuya",
+      "url": "architecture/aki-kikuya.glb"
+    },
+    {
+      "id": "aki-imai",
+      "url": "architecture/aki-imai.glb"
+    },
+    {
+      "id": "aki-nakatani",
+      "url": "architecture/aki-nakatani.glb"
+    },
+    {
+      "id": "aki-arakawa",
+      "url": "architecture/aki-arakawa.glb"
+    },
+    {
+      "id": "aki-komatsu",
+      "url": "architecture/aki-komatsu.glb"
+    },
+    {
+      "id": "aki-moriyama",
+      "url": "architecture/aki-moriyama.glb"
+    },
+    {
+      "id": "aki-tada",
+      "url": "architecture/aki-tada.glb"
+    },
+    {
+      "id": "aki-weaver",
+      "url": "architecture/aki-weaver.glb"
     }
   ],
   "instances": [
@@ -597,6 +637,156 @@
       ],
       "yaw": 0,
       "label": "Surveyed southeast block: 14 constructions"
+    },
+    {
+      "model": "aki-hinata",
+      "position": [
+        3.59,
+        0,
+        -7.055
+      ],
+      "yaw": -1.5707963267948966,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "label": "Hinata: tiled coin laundry, brushed-aluminium double entrance"
+    },
+    {
+      "model": "aki-hoshino",
+      "position": [
+        3.67,
+        0,
+        7.3
+      ],
+      "yaw": -1.5707963267948966,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "label": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom"
+    },
+    {
+      "model": "aki-kikuya",
+      "position": [
+        -3.7,
+        0,
+        -2.42
+      ],
+      "yaw": 1.5707963267948966,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "label": "Kikuya: real Shitamachi diner and working street service window"
+    },
+    {
+      "model": "aki-imai",
+      "position": [
+        -5.45,
+        0,
+        7.135
+      ],
+      "yaw": 1.5707963267948966,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "label": "Imai: 1938 measured machiya, projecting domestic oriel and working joinery bay"
+    },
+    {
+      "model": "aki-nakatani",
+      "position": [
+        4.91,
+        0,
+        -0.355
+      ],
+      "yaw": -1.5707963267948966,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "label": "Nakatani: 1949 surveyed detached tiled home with stepped genkan and working domestic kitchen"
+    },
+    {
+      "model": "aki-arakawa",
+      "position": [
+        -4.9,
+        0,
+        -8.245
+      ],
+      "yaw": 1.5707963267948966,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "label": "Arakawa: detached gabled suburban residence, sheltered garden loggia and occupied upper balcony"
+    },
+    {
+      "model": "aki-komatsu",
+      "position": [
+        -2.25,
+        0,
+        -64.67
+      ],
+      "yaw": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "label": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale"
+    },
+    {
+      "model": "aki-moriyama",
+      "position": [
+        -15.56,
+        0,
+        -59.675
+      ],
+      "yaw": 1.5707963267948966,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "label": "Moriyama: folded-steel cycle works, full open machinery door, daylight lantern and live pump"
+    },
+    {
+      "model": "aki-tada",
+      "position": [
+        5.49,
+        0,
+        -58.1
+      ],
+      "yaw": -1.5707963267948966,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "label": "Tada: 1979 surveyed two-floor home, working kitchen, private entry and occupied upper veranda"
+    },
+    {
+      "model": "aki-weaver",
+      "position": [
+        -16.56,
+        0,
+        -51.9
+      ],
+      "yaw": 1.5707963267948966,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "label": "Weaver home: 1907 measured compound, open summer screens and an actual timber loom in scanned domestic rooms"
     }
   ],
   "solids": [

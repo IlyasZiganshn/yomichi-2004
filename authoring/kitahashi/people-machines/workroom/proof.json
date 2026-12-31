@@ -1,0 +1,98 @@
+{
+  "deviceOrientation": {
+    "keyboard": {
+      "yaw": -1.570796,
+      "frontLocal": [
+        0,
+        0,
+        -1
+      ],
+      "frontWorldXZ": [
+        1.0,
+        -0.0
+      ],
+      "dotToOperator": 0.97356
+    },
+    "CRT": {
+      "yaw": 0.785398,
+      "frontLocal": [
+        0,
+        0,
+        1
+      ],
+      "frontWorldXZ": [
+        0.707107,
+        0.707107
+      ],
+      "dotToOperator": 0.997785
+    }
+  },
+  "scope": "actual adapted GLB indexed vertices + measured support planes and staged semantic names; no browser",
+  "trianglesByModel": {
+    "hoshino-crt": 3742,
+    "hoshino-stock-rack": 8416,
+    "hoshino-shipping-carton": 3600,
+    "hoshino-parcel": 1488,
+    "hoshino-archive-carton": 258,
+    "hoshino-twin-fluorescent": 2404,
+    "hoshino-nec-keyboard": 7530
+  },
+  "totalPlacedTriangles": 101566,
+  "oldTrianglesReplaced": 1056,
+  "placements": 42,
+  "cartonAndDeviceContacts": 36,
+  "maxContactErrorMetres": 0.0,
+  "minShelfFootprintMarginMetres": 0.006333624739403909,
+  "newSolids": [
+    [
+      7.285,
+      4.105,
+      0.37,
+      1.0,
+      2.095,
+      0.145,
+      "Hoshino physical stock rack 1"
+    ],
+    [
+      7.285,
+      5.165,
+      0.37,
+      1.0,
+      2.095,
+      0.145,
+      "Hoshino physical stock rack 2"
+    ],
+    [
+      7.285,
+      6.225,
+      0.37,
+      1.0,
+      2.095,
+      0.145,
+      "Hoshino physical stock rack 3"
+    ]
+  ],
+  "noBoxOverlap": true,
+  "animatedActorBoxNoIntersection": true,
+  "counterActionPreserved": [
+    {
+      "pos": [
+        4.82,
+        1.02,
+        5.04
+      ],
+      "action": "read",
+      "label": "Забрать отпечатки",
+      "text": "Под стеклом подписаны бумажные конверты с августовскими плёнками.",
+      "range": 1.65,
+      "front": [
+        -1,
+        0,
+        0
+      ]
+    }
+  ],
+  "unlitSourceTubeTop": 3.144,
+  "sourceMapsAndBytesVerified": true,
+  "unrelatedPlacementsAndRemovalSolidsUnchanged": true
+}

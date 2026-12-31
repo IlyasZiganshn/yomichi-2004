@@ -1,0 +1,101 @@
+kyoh_data_data71.glb 43328
+kyoh_data_data77.glb 20100
+1979 bldg_4925edc1-fd03-4da9-a421-b676b7e55a83 original tile to normalized geometry SHA256 PASS 2c6c1b9068b89d672c91bfe66f05f87fcc06f303a6cb23c85b2cee8e8e36c2c5
+1907 bldg_212dc495-f2ba-4522-bee2-495fb08a8df1 original tile to normalized geometry SHA256 PASS e111dbf66fce811754541c9d3d45407dee79a02bea883ec47ab620220a2533fb
+komatsu 21820 22 6545672
+moriyama 21200 17 2860860
+tada 71627 32 10467028
+weaver 105623 17 8519804
+{
+  "komatsu": {
+    "unobstructed_open_shop_bay_above_fruit_to_interior": [
+      32,
+      32
+    ],
+    "complete_analog_shop_scales_from_street": [
+      189,
+      380
+    ],
+    "real_mounted_pears_peaches_and_wooden_trays": [
+      377,
+      380
+    ],
+    "real_goya_on_low_cool_stock_counter": [
+      146,
+      380
+    ],
+    "open_daylight_side_clerestory_-1": [
+      15,
+      15
+    ],
+    "open_daylight_side_clerestory_1": [
+      15,
+      15
+    ]
+  },
+  "moriyama": {
+    "actual_open_public_entrance_beside_original_folding_glass": [
+      40,
+      40
+    ],
+    "unchanged_functional_pump_shaft_and_body": [
+      128,
+      128
+    ],
+    "untouched_repair_stand_and_vise": [
+      379,
+      380
+    ],
+    "vertical_daylight_through_skylight_clear_cells": [
+      66,
+      66
+    ]
+  },
+  "tada": {
+    "open_porch_to_original_private_entry": [
+      32,
+      32
+    ],
+    "fitted_private_door_present": [
+      32,
+      32
+    ],
+    "original_household_stainless_worktop_through_glazed_kitchen": [
+      10,
+      12
+    ],
+    "actual_aired_shikibuton_suspended_over_balcony_rail": [
+      377,
+      380
+    ],
+    "actual_domestic_analog_clock_on_original_shelf": [
+      380,
+      380
+    ],
+    "domestic_kettle_in_kitchen_and_glazed_bowls_on_wall": [
+      366,
+      380
+    ]
+  },
+  "weaver": {
+    "open_engawa_to_closed_private_family_door": [
+      32,
+      32
+    ],
+    "physically_closed_fitted_family_door": [
+      32,
+      32
+    ],
+    "genuine_timber_loom_with_woven_cloth_through_open_summer_screens": [
+      198,
+      380
+    ],
+    "actual_scanned_older_domestic_recess_from_engawa": [
+      150,
+      380
+    ]
+  }
+}
+All shipping GLB/semantic/placement/removal hashes reproduce.
+Output [isolated rebuild]/output
+Total sampled peak resident MiB 208.5 ; OS child high-water MiB 201.3

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+import os
 """Actual ordinary start/control + fixed matched visual diagnostics, exclusive browser.
 
 The first browser opens ordinary no-query URL and obtains a P screenshot after
@@ -10,7 +11,7 @@ from pathlib import Path
 from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
 from playwright.sync_api import sync_playwright
 from PIL import Image,ImageStat,ImageDraw
-P=argparse.ArgumentParser();P.add_argument('dist',type=Path);P.add_argument('out',type=Path);P.add_argument('--w',type=int,default=672);P.add_argument('--h',type=int,default=378);P.add_argument('--reference',type=Path);P.add_argument('--browser',default='/tmp/yomichi-night-qa/chromium');a=P.parse_args()
+P=argparse.ArgumentParser();P.add_argument('dist',type=Path);P.add_argument('out',type=Path);P.add_argument('--w',type=int,default=672);P.add_argument('--h',type=int,default=378);P.add_argument('--reference',type=Path);P.add_argument('--browser',default=os.environ.get('CHROMIUM_EXECUTABLE') or None);a=P.parse_args()
 r=a.dist.resolve();o=a.out.resolve();o.mkdir(parents=True,exist_ok=True);W,H=a.w,a.h
 class Hdl(SimpleHTTPRequestHandler):
  def log_message(self,*args):pass

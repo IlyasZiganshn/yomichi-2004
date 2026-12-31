@@ -33,3 +33,16 @@ The 51+40 distinct locations are traced with the authoritative mixed scene and c
 ## Full mixed static solar receiver regions
 
 `bake_mixed_ground.py DIST MAIN_BAKE WORK_SUN --solar 32 --threads 3` calculates two additional 640×1536 RG8 receiver layers using the exact mixed-scene BVH. Wire header `[0x314d5359, 640, 1536, 2]` precedes the contiguous layers. Region 0 maps `(u,v) = ((z−4)/32,(x−8)/60)`; region 1 maps `((x+23)/38,(z+74)/39)`. Texel centers cast down from y=.82m; the first renderable near-horizontal surface records finite-disk transmitted direct-sun fraction and metric height encoded as `1+round(254*(y+.30)/1.10)`. Empty/steep surfaces retain zero invalid codes. The same deterministic disk directions avoid random image-space noise. Physical alpha cutouts, opacity and original dielectric sheet transmission are respected. Original animated pump face IDs are removed from the static BVH if retained; moving residents and rolling train never enter the bake. This atlas already contains the combined direct static visibility; the shader must multiply only independent dynamic visibility at valid mapped receivers, never old/native/GPU imported visibility again. `mixed-ground-report.json` holds exact source geometry digest, hashes, production dimensions, two region statistics, removed moving face IDs and ray count. A lower-resolution run for ABI smoke is explicitly marked `productionABI=false` and not a shipping artifact.
+
+
+## V5 measured old pavement optical overlay
+
+The V5 engine utility trench is the actual scanned asphalt mixture, not the previous uniform legacy patch. Before *authored freeze*, stage the approved world material as part of the authoritative optical input:
+
+```
+python authoring/kitahashi/native/road_optical.py AUTHORED_DIST authoring/kitahashi/engine/road
+python authoring/kitahashi/native/geometry_lock.py AUTHORED_DIST LOCK.json
+python authoring/kitahashi/native/test_road_contract.py WORK_ROAD_PROOF
+```
+
+The exact `day-road.mjs` and five 1024×1024 source maps/civil field plus `materials/road/NATIVE-CONTRACT.json` become part of both geometry + optical hashes. `pack_mixed.py` writes the full measured native road RGBA8 sidecar; `RoadOptical` loads it, applying the same world metric UVs, actual sRGB-decoded color, normal/roughness, vegetation-independent civil aging, independently translated reinstatement texture and narrow bitumen seam as the approved runtime shader. Target old tile 1 up-facing pavement at `n.y>.78 && p.y<.6`, not arbitrary world materials. Offline optical transport uses the physical .012m edge feather minimum and LOD0 texels rather than a particular framebuffer's derivative/mip choice. The numeric cross-language test compares 240 actual source-map world samples (including raw valid trench/seam contours) to an independent implementation of the shader equations. Input locks reject a changed shader or map instead of silently baking the previous road. Legacy-only solar and moving shadow volumes still use geometry/opacity transmission, not a redundant second albedo contribution.

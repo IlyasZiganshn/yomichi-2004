@@ -24,3 +24,33 @@ Aki 4 is the connected, inhabited-looking district in daylight; a functioning pa
 Aki 4b brings a rooflight which cuts through both the roof and the suspended ceiling at Moriyama, recessed occupied northern facades, and a planted vegetable garden on the walk to Komatsu. The default camera meters the actual HDR view and adapts using elapsed foreground time; the matched-camera reference intentionally locks the exposure, so it is not a proxy for normal interior visibility. The daylight solar position and scattering do not change across rooms.
 
 Aki 5 adds the working local service, the two railway portals with separate daylight fields along the moving train, and the three-stroke pump at Moriyama. This is a dry August afternoon only. The person who plays still needs to assess visual quality, local sound and device performance.
+
+## Kitahashi V5 source scope
+
+The newer connected whole-street source supersedes the Aki 4/5 status notes
+above where stated here. It has 128 imported/source-adapted static model types
+and 633 placements, a connected Aki–Kitahashi walking district, courtyard
+loop, market and rail-side north loop, fictional archival-photo story, map and
+diary. A rigged walking resident Kana, a local photographer Hoshino, independently
+licensed camera/CRT/workroom furnishings, operating railroad crossing and
+three-stroke pump contribute local life; no generalized crowd, driving world
+or independent town simulation is claimed. Seven trees were fitted to actual
+terrain and architecture, including two whole-branch prunings; this is real
+geometry, not downloaded photographs as flat scenery.
+
+Four added northern buildings, three Aki shops and three residential source
+models are rebuilt/adapted from licensed geometry, with actual source textural
+detail and openings. Some older native buildings/objects remain, and some
+building interiors are not accessible. The renderer now uses measured angular
+sky and source-matched world asphalt in native transport and the runtime,
+geometric-side-correct probe membership, four-bounce mixed HDR/SH/legacy
+lighting, and spatial direct-solar receivers. The V5 core explicitly has no
+experimental per-vertex GI contribution.
+
+Remaining acceptance requirements: reference-level fidelity across all routes,
+fine nonrepeating geometry/materials, true daytime variation and all evening,
+rain and spring states, fuller resident/traffic life, user hardware and
+physical mobile QA, larger connected district, and the user's assessment.
+Actual in-browser and public hash reports are kept separately from source
+acceptance. These notes do not certify a feature merely because its source
+exists. No music is added.

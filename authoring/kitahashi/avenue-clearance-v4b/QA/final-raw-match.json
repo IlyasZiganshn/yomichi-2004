@@ -1,0 +1,67 @@
+{
+  "types": 117,
+  "instances": 587,
+  "opticalModels": 17,
+  "packets": [
+    {
+      "id": 0,
+      "asset": "nature/yamazakura-imai.glb",
+      "sha256": "1e8191b10eaac25e0608809465bf6ece7e2f343396acba493d5284a1fcb62ce3",
+      "placement": [
+        -3.55,
+        0.0271,
+        13.08
+      ],
+      "oldColliderAbsent": true,
+      "physicalPrimitives": 39
+    },
+    {
+      "id": 1,
+      "asset": "nature/ginkgo.glb",
+      "sha256": "c8c9d1f30b9f3373a4861d42f4f378ae00de9176d35566297b0c5bd3c7f2e843",
+      "placement": [
+        -2.83,
+        0.027,
+        -6.05
+      ],
+      "oldColliderAbsent": true,
+      "physicalPrimitives": 2
+    },
+    {
+      "id": 2,
+      "asset": "nature/yamazakura-arakawa.glb",
+      "sha256": "df3b05a174a11fe623eca096218f4c0f527e9c5528157c62ee328cc11b1d3ed1",
+      "placement": [
+        -2.68,
+        0.0272,
+        -11.73
+      ],
+      "oldColliderAbsent": true,
+      "physicalPrimitives": 56
+    },
+    {
+      "id": 3,
+      "asset": "nature/ginkgo.glb",
+      "sha256": "c8c9d1f30b9f3373a4861d42f4f378ae00de9176d35566297b0c5bd3c7f2e843",
+      "placement": [
+        2.78,
+        0.027,
+        -3.29
+      ],
+      "oldColliderAbsent": true,
+      "physicalPrimitives": 2
+    },
+    {
+      "id": 4,
+      "asset": "nature/dogwood.glb",
+      "sha256": "6e8c6a0d129fc251e822bfe8180804ee22c8fa95708f12f1a4db4e78e21ff428",
+      "placement": [
+        2.94,
+        0.0271,
+        -11.77
+      ],
+      "oldColliderAbsent": true,
+      "physicalPrimitives": 3
+    }
+  ]
+}

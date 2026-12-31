@@ -1,0 +1,977 @@
+{
+  "scope": "four imported V5 exact signed geometry, all plants in generous district bounds; leaf sheets worst-case counted as fully opaque; no mutation or visual claims",
+  "inputPlacementsSHA256": "c035d1f2003a4279116c366efe3cb63262db4471f4d7cfc38bee1a9241683958",
+  "inputWorldSHA256": "7b8a124c3e091f2776f08857dae78d60fba61475b437dcb06fb2ac0449e322a5",
+  "numberOfBuildingTriangles": 220270,
+  "numberOfNearbyPlantTriangles": 136138,
+  "numberOfPlantInstances": 71,
+  "buildingContactSummary": {
+    "aki-weaver": {
+      "leaf / roof": 639,
+      "bark / roof": 40,
+      "bark / wall/trim/shell": 35,
+      "bark / interior detail": 25,
+      "leaf / wall/trim/shell": 204,
+      "leaf / interior detail": 291
+    },
+    "aki-moriyama": {
+      "bark / wall/trim/shell": 144,
+      "bark / interior detail": 6,
+      "leaf / roof": 406,
+      "leaf / wall/trim/shell": 7427,
+      "leaf / interior detail": 130
+    }
+  },
+  "doorRays": {
+    "aki-komatsu": {
+      "lines": 56,
+      "blockedByAnyVegetation": 0,
+      "contacts": []
+    },
+    "aki-moriyama": {
+      "lines": 70,
+      "blockedByAnyVegetation": 0,
+      "contacts": []
+    },
+    "aki-tada": {
+      "lines": 56,
+      "blockedByAnyVegetation": 0,
+      "contacts": []
+    },
+    "aki-weaver": {
+      "lines": 56,
+      "blockedByAnyVegetation": 0,
+      "contacts": []
+    }
+  },
+  "walkway": {
+    "nature-momiji-court|Kosen apartments | asymmetrical mature maple|6.380|-40.060": {
+      "minimumProjectedVertexDistanceToLoopCentreM": 1.17483,
+      "horizontalRadiusConcern": false
+    },
+    "nature-temple-oak|Rear horizon west | broad street keyaki|-16.560|-44.350": {
+      "minimumProjectedVertexDistanceToLoopCentreM": 0.14414,
+      "horizontalRadiusConcern": true
+    }
+  },
+  "rootSubstrate": {
+    "nature-momiji|Kosen Morita | mature angled green nira maple|-3.740|-34.370": {
+      "position": [
+        -3.74,
+        0.035,
+        -34.37
+      ],
+      "rootUnderOrOverSurfaceM": 0.00973,
+      "nativeSurface": [
+        [
+          0.02527,
+          "R14 connected lane shoulder"
+        ]
+      ],
+      "boundsM": [
+        [
+          -5.8558,
+          0.035,
+          -36.5786
+        ],
+        [
+          -1.6177,
+          5.4633,
+          -32.5999
+        ]
+      ]
+    },
+    "nature-momiji-court|Kosen workshop | low pruned green momiji|3.610|-33.200": {
+      "position": [
+        3.61,
+        0.03,
+        -33.2
+      ],
+      "rootUnderOrOverSurfaceM": 0.0034,
+      "nativeSurface": [
+        [
+          0.0266,
+          "R14 connected lane shoulder"
+        ]
+      ],
+      "boundsM": [
+        [
+          1.6308,
+          0.03,
+          -34.5788
+        ],
+        [
+          5.3603,
+          4.2455,
+          -31.2946
+        ]
+      ]
+    },
+    "nature-momiji-court|Kosen apartments | asymmetrical mature maple|6.380|-40.060": {
+      "position": [
+        6.38,
+        0.033,
+        -40.06
+      ],
+      "rootUnderOrOverSurfaceM": -0.012,
+      "nativeSurface": [
+        [
+          0.045,
+          "Rear apartment relocated planted side garden soil"
+        ]
+      ],
+      "boundsM": [
+        [
+          4.3948,
+          0.033,
+          -41.856
+        ],
+        [
+          8.405,
+          4.4382,
+          -38.1455
+        ]
+      ]
+    },
+    "nature-ginkgo|East enclosed garden | taller summer keyaki|12.560|-32.800": {
+      "position": [
+        12.56,
+        0.061,
+        -32.8
+      ],
+      "rootUnderOrOverSurfaceM": -0.00906,
+      "nativeSurface": [
+        [
+          0.07006,
+          "R17 east extended garden"
+        ]
+      ],
+      "boundsM": [
+        [
+          11.5266,
+          0.061,
+          -33.8636
+        ],
+        [
+          13.7311,
+          6.9542,
+          -31.681
+        ]
+      ]
+    },
+    "nature-temple-oak|Rear horizon west | broad street keyaki|-16.560|-44.350": {
+      "position": [
+        -16.56,
+        -0.04,
+        -44.35
+      ],
+      "rootUnderOrOverSurfaceM": 0.005,
+      "nativeSurface": [
+        [
+          -0.045,
+          "Daylight backdrop terrain"
+        ]
+      ],
+      "boundsM": [
+        [
+          -19.8327,
+          -0.04,
+          -48.0022
+        ],
+        [
+          -12.9904,
+          7.1157,
+          -41.3577
+        ]
+      ]
+    },
+    "nature-buna-far|Rear horizon east | mature unpruned keyaki|12.860|-46.100": {
+      "position": [
+        12.86,
+        -0.04,
+        -46.1
+      ],
+      "rootUnderOrOverSurfaceM": 0.005,
+      "nativeSurface": [
+        [
+          -0.045,
+          "Daylight backdrop terrain"
+        ]
+      ],
+      "boundsM": [
+        [
+          10.0803,
+          -0.04,
+          -49.1646
+        ],
+        [
+          15.8992,
+          8.0833,
+          -43.6963
+        ]
+      ]
+    },
+    "nature-momiji-court|Loop Tada | Japanese maple at family side garden|6.800|-52.600": {
+      "position": [
+        6.8,
+        0.014,
+        -52.6
+      ],
+      "rootUnderOrOverSurfaceM": -0.012,
+      "nativeSurface": [
+        [
+          0.026,
+          "Tada private side garden soil"
+        ]
+      ],
+      "boundsM": [
+        [
+          4.8098,
+          0.014,
+          -54.4316
+        ],
+        [
+          8.7398,
+          4.2555,
+          -50.7943
+        ]
+      ]
+    },
+    "nature-buna|Loop weaver | garden keyaki just behind eaves|-21.900|-56.310": {
+      "position": [
+        -21.9,
+        -0.04,
+        -56.31
+      ],
+      "rootUnderOrOverSurfaceM": 0.10575,
+      "nativeSurface": [
+        [
+          -0.14575,
+          "Far land | unbroken ground rising behind houses"
+        ]
+      ],
+      "boundsM": [
+        [
+          -24.5152,
+          -0.04,
+          -58.7549
+        ],
+        [
+          -19.3143,
+          6.5125,
+          -53.626
+        ]
+      ]
+    },
+    "nature-momiji-court|Loop raised beds | small green momiji by garden entrance|-9.640|-50.040": {
+      "position": [
+        -9.64,
+        0.011,
+        -50.04
+      ],
+      "rootUnderOrOverSurfaceM": -0.017,
+      "nativeSurface": [
+        [
+          0.028,
+          "Loop raised-bed access planting soil"
+        ]
+      ],
+      "boundsM": [
+        [
+          -11.1913,
+          0.011,
+          -51.5391
+        ],
+        [
+          -8.1412,
+          3.5614,
+          -48.6358
+        ]
+      ]
+    },
+    "nature-momiji-court|Loop Komatsu | young broad maple outside fruit shop side|2.860|-65.320": {
+      "position": [
+        2.86,
+        0.016,
+        -65.32
+      ],
+      "rootUnderOrOverSurfaceM": -0.015,
+      "nativeSurface": [
+        [
+          0.031,
+          "Komatsu fruit shop side maple soil pocket soil"
+        ]
+      ],
+      "boundsM": [
+        [
+          1.319,
+          0.016,
+          -67.0616
+        ],
+        [
+          4.5997,
+          3.6007,
+          -64.1116
+        ]
+      ]
+    },
+    "nature-temple-oak|Loop old bungalow | mature keyaki beyond tiled roof|-15.860|-69.880": {
+      "position": [
+        -15.86,
+        -0.04,
+        -69.88
+      ],
+      "rootUnderOrOverSurfaceM": 0.06894,
+      "nativeSurface": [
+        [
+          -0.10894,
+          "Far land | unbroken ground rising behind houses"
+        ]
+      ],
+      "boundsM": [
+        [
+          -18.3776,
+          -0.04,
+          -72.7581
+        ],
+        [
+          -12.8164,
+          5.896,
+          -66.903
+        ]
+      ]
+    },
+    "nature-yamazakura-far|Loop distant home | late summer green cherry|-5.780|-76.400": {
+      "position": [
+        -5.78,
+        -0.04,
+        -76.4
+      ],
+      "rootUnderOrOverSurfaceM": -0.06515,
+      "nativeSurface": [
+        [
+          0.02515,
+          "Far land | unbroken ground rising behind houses"
+        ]
+      ],
+      "boundsM": [
+        [
+          -9.6356,
+          -0.04,
+          -80.0072
+        ],
+        [
+          -2.0638,
+          6.6009,
+          -72.8852
+        ]
+      ]
+    },
+    "nature-momiji|North east-lane mature autumn-green maple|-2.080|-57.110": {
+      "position": [
+        -2.08,
+        -0.1451,
+        -57.11
+      ],
+      "rootUnderOrOverSurfaceM": -0.02504,
+      "nativeSurface": [
+        [
+          -0.12006,
+          "North mature maple planted border | planted garden soil"
+        ]
+      ],
+      "boundsM": [
+        [
+          -4.4269,
+          -0.1451,
+          -59.7218
+        ],
+        [
+          -0.0741,
+          6.1482,
+          -54.8442
+        ]
+      ]
+    },
+    "nature-buna|Komatsu family garden Japanese keyaki|-6.950|-58.720": {
+      "position": [
+        -6.95,
+        -0.1437,
+        -58.72
+      ],
+      "rootUnderOrOverSurfaceM": -1e-05,
+      "nativeSurface": [
+        [
+          -0.14369,
+          "Far land | unbroken ground rising behind houses"
+        ]
+      ],
+      "boundsM": [
+        [
+          -8.9927,
+          -0.1437,
+          -60.7807
+        ],
+        [
+          -4.8069,
+          4.9103,
+          -56.6501
+        ]
+      ]
+    }
+  },
+  "hits": [
+    {
+      "plant": "nature-buna|Loop weaver | garden keyaki just behind eaves|-21.900|-56.310",
+      "part": "leaf",
+      "vegetationMaterial": "MAT_NBT_Leaf_TBE",
+      "building": "aki-moriyama",
+      "surface": "wall/trim/shell",
+      "component": "CTN_WallRear",
+      "material": "MAT_KB_T_cladding-tin_tin",
+      "contactPairs": 7189,
+      "uniquePlantFaces": 110,
+      "actualContactBoundsM": [
+        [
+          -20.18467,
+          1.82973,
+          -58.67273
+        ],
+        [
+          -19.26202,
+          3.18,
+          -56.843
+        ]
+      ]
+    },
+    {
+      "plant": "nature-buna|Loop weaver | garden keyaki just behind eaves|-21.900|-56.310",
+      "part": "leaf",
+      "vegetationMaterial": "MAT_NBT_Leaf_TBE",
+      "building": "aki-weaver",
+      "surface": "roof",
+      "component": "RCK_TilesFront",
+      "material": "Scanned grey roofing ceramic surface",
+      "contactPairs": 397,
+      "uniquePlantFaces": 30,
+      "actualContactBoundsM": [
+        [
+          -20.39053,
+          3.25523,
+          -54.91722
+        ],
+        [
+          -19.8487,
+          3.75553,
+          -54.20343
+        ]
+      ]
+    },
+    {
+      "plant": "nature-buna|Loop weaver | garden keyaki just behind eaves|-21.900|-56.310",
+      "part": "leaf",
+      "vegetationMaterial": "MAT_NBT_Leaf_TBE",
+      "building": "aki-weaver",
+      "surface": "interior detail",
+      "component": "Object_16",
+      "material": "material_0.005",
+      "contactPairs": 291,
+      "uniquePlantFaces": 16,
+      "actualContactBoundsM": [
+        [
+          -20.12086,
+          1.70667,
+          -55.18379
+        ],
+        [
+          -19.94393,
+          2.69144,
+          -54.68827
+        ]
+      ]
+    },
+    {
+      "plant": "nature-buna|Loop weaver | garden keyaki just behind eaves|-21.900|-56.310",
+      "part": "leaf",
+      "vegetationMaterial": "MAT_NBT_Leaf_TBE",
+      "building": "aki-moriyama",
+      "surface": "roof",
+      "component": "RTN_SeamsR",
+      "material": "MAT_KB_T_roof-tin_roof_tin",
+      "contactPairs": 224,
+      "uniquePlantFaces": 10,
+      "actualContactBoundsM": [
+        [
+          -20.33922,
+          3.20293,
+          -57.50586
+        ],
+        [
+          -19.90326,
+          3.38597,
+          -56.92548
+        ]
+      ]
+    },
+    {
+      "plant": "nature-buna|Loop weaver | garden keyaki just behind eaves|-21.900|-56.310",
+      "part": "leaf",
+      "vegetationMaterial": "MAT_NBT_Leaf_TBE",
+      "building": "aki-weaver",
+      "surface": "wall/trim/shell",
+      "component": "Official measured surface 1",
+      "material": "Scanned stucco",
+      "contactPairs": 204,
+      "uniquePlantFaces": 158,
+      "actualContactBoundsM": [
+        [
+          -20.97958,
+          1.5053,
+          -55.55971
+        ],
+        [
+          -19.16781,
+          3.70443,
+          -53.57608
+        ]
+      ]
+    },
+    {
+      "plant": "nature-buna|Loop weaver | garden keyaki just behind eaves|-21.900|-56.310",
+      "part": "leaf",
+      "vegetationMaterial": "MAT_NBT_Leaf_TBE",
+      "building": "aki-moriyama",
+      "surface": "wall/trim/shell",
+      "component": "KF_Purlins",
+      "material": "MAT_KB_T_structure-frame_galv",
+      "contactPairs": 164,
+      "uniquePlantFaces": 8,
+      "actualContactBoundsM": [
+        [
+          -20.26275,
+          3.18079,
+          -57.60767
+        ],
+        [
+          -19.8455,
+          3.37799,
+          -57.07396
+        ]
+      ]
+    },
+    {
+      "plant": "nature-buna|Loop weaver | garden keyaki just behind eaves|-21.900|-56.310",
+      "part": "bark",
+      "vegetationMaterial": "MAT_NBT_Bark_TBE",
+      "building": "aki-moriyama",
+      "surface": "wall/trim/shell",
+      "component": "CTN_WallRear",
+      "material": "MAT_KB_T_cladding-tin_tin",
+      "contactPairs": 144,
+      "uniquePlantFaces": 24,
+      "actualContactBoundsM": [
+        [
+          -20.18427,
+          2.05118,
+          -58.38757
+        ],
+        [
+          -19.75129,
+          2.78444,
+          -56.85097
+        ]
+      ]
+    },
+    {
+      "plant": "nature-buna|Loop weaver | garden keyaki just behind eaves|-21.900|-56.310",
+      "part": "leaf",
+      "vegetationMaterial": "MAT_NBT_Leaf_TBE",
+      "building": "aki-weaver",
+      "surface": "roof",
+      "component": "Official measured surface 1",
+      "material": "Scanned grey roofing ceramic surface",
+      "contactPairs": 140,
+      "uniquePlantFaces": 96,
+      "actualContactBoundsM": [
+        [
+          -20.97935,
+          3.1758,
+          -55.55968
+        ],
+        [
+          -19.44817,
+          3.71488,
+          -53.87037
+        ]
+      ]
+    },
+    {
+      "plant": "nature-buna|Loop weaver | garden keyaki just behind eaves|-21.900|-56.310",
+      "part": "leaf",
+      "vegetationMaterial": "MAT_NBT_Leaf_TBE",
+      "building": "aki-moriyama",
+      "surface": "roof",
+      "component": "RTN_SheetsR",
+      "material": "MAT_KB_T_roof-tin_roof_tin",
+      "contactPairs": 80,
+      "uniquePlantFaces": 14,
+      "actualContactBoundsM": [
+        [
+          -20.35,
+          3.19734,
+          -57.57821
+        ],
+        [
+          -19.80927,
+          3.40409,
+          -56.88566
+        ]
+      ]
+    },
+    {
+      "plant": "nature-buna|Loop weaver | garden keyaki just behind eaves|-21.900|-56.310",
+      "part": "leaf",
+      "vegetationMaterial": "MAT_NBT_Leaf_TBE",
+      "building": "aki-moriyama",
+      "surface": "wall/trim/shell",
+      "component": "KF_Rafters",
+      "material": "MAT_KB_T_structure-frame_primer",
+      "contactPairs": 74,
+      "uniquePlantFaces": 4,
+      "actualContactBoundsM": [
+        [
+          -20.15064,
+          2.97546,
+          -57.014
+        ],
+        [
+          -19.97363,
+          3.16922,
+          -56.93607
+        ]
+      ]
+    },
+    {
+      "plant": "nature-buna|Loop weaver | garden keyaki just behind eaves|-21.900|-56.310",
+      "part": "leaf",
+      "vegetationMaterial": "MAT_NBT_Leaf_TBE",
+      "building": "aki-moriyama",
+      "surface": "roof",
+      "component": "RTN_DripR",
+      "material": "MAT_KB_T_roof-tin_roof_tin",
+      "contactPairs": 72,
+      "uniquePlantFaces": 6,
+      "actualContactBoundsM": [
+        [
+          -20.35161,
+          3.1805,
+          -57.14594
+        ],
+        [
+          -20.33792,
+          3.2013,
+          -56.93444
+        ]
+      ]
+    },
+    {
+      "plant": "nature-buna|Loop weaver | garden keyaki just behind eaves|-21.900|-56.310",
+      "part": "leaf",
+      "vegetationMaterial": "MAT_NBT_Leaf_TBE",
+      "building": "aki-moriyama",
+      "surface": "interior detail",
+      "component": "KF_ToolBoard",
+      "material": "MAT_KB_T_structure-frame_plywood",
+      "contactPairs": 68,
+      "uniquePlantFaces": 24,
+      "actualContactBoundsM": [
+        [
+          -19.95,
+          1.80931,
+          -57.96647
+        ],
+        [
+          -19.76,
+          2.48,
+          -57.53444
+        ]
+      ]
+    },
+    {
+      "plant": "nature-buna|Loop weaver | garden keyaki just behind eaves|-21.900|-56.310",
+      "part": "leaf",
+      "vegetationMaterial": "MAT_NBT_Leaf_TBE",
+      "building": "aki-moriyama",
+      "surface": "interior detail",
+      "component": "KF_ToolBoardRails",
+      "material": "MAT_KB_T_structure-frame_galv",
+      "contactPairs": 62,
+      "uniquePlantFaces": 12,
+      "actualContactBoundsM": [
+        [
+          -19.94406,
+          2.28235,
+          -57.54817
+        ],
+        [
+          -19.76594,
+          2.34824,
+          -57.095
+        ]
+      ]
+    },
+    {
+      "plant": "nature-buna|Loop weaver | garden keyaki just behind eaves|-21.900|-56.310",
+      "part": "bark",
+      "vegetationMaterial": "MAT_NBT_Bark_TBE",
+      "building": "aki-weaver",
+      "surface": "wall/trim/shell",
+      "component": "Official measured surface 1",
+      "material": "Scanned stucco",
+      "contactPairs": 35,
+      "uniquePlantFaces": 35,
+      "actualContactBoundsM": [
+        [
+          -20.9795,
+          1.85945,
+          -55.5597
+        ],
+        [
+          -19.53665,
+          2.9789,
+          -54.17572
+        ]
+      ]
+    },
+    {
+      "plant": "nature-temple-oak|Rear horizon west | broad street keyaki|-16.560|-44.350",
+      "part": "leaf",
+      "vegetationMaterial": "MAT_NBT_Leaf_TOK",
+      "building": "aki-weaver",
+      "surface": "roof",
+      "component": "HK_Tiles",
+      "material": "Scanned grey roofing ceramic surface",
+      "contactPairs": 32,
+      "uniquePlantFaces": 6,
+      "actualContactBoundsM": [
+        [
+          -16.55393,
+          2.79362,
+          -48.2799
+        ],
+        [
+          -15.59792,
+          2.95532,
+          -48.268
+        ]
+      ]
+    },
+    {
+      "plant": "nature-temple-oak|Rear horizon west | broad street keyaki|-16.560|-44.350",
+      "part": "leaf",
+      "vegetationMaterial": "MAT_NBT_Leaf_TOK",
+      "building": "aki-weaver",
+      "surface": "roof",
+      "component": "HK_Flashing",
+      "material": "MAT_HSR_T_pent-eave-tile_sheet",
+      "contactPairs": 28,
+      "uniquePlantFaces": 2,
+      "actualContactBoundsM": [
+        [
+          -16.62976,
+          2.94195,
+          -48.30822
+        ],
+        [
+          -16.44561,
+          2.9997,
+          -48.27171
+        ]
+      ]
+    },
+    {
+      "plant": "nature-buna|Loop weaver | garden keyaki just behind eaves|-21.900|-56.310",
+      "part": "bark",
+      "vegetationMaterial": "MAT_NBT_Bark_TBE",
+      "building": "aki-weaver",
+      "surface": "interior detail",
+      "component": "Object_16",
+      "material": "material_0.005",
+      "contactPairs": 25,
+      "uniquePlantFaces": 9,
+      "actualContactBoundsM": [
+        [
+          -20.06346,
+          1.86343,
+          -55.05293
+        ],
+        [
+          -19.99861,
+          1.9722,
+          -55.00626
+        ]
+      ]
+    },
+    {
+      "plant": "nature-buna|Loop weaver | garden keyaki just behind eaves|-21.900|-56.310",
+      "part": "bark",
+      "vegetationMaterial": "MAT_NBT_Bark_TBE",
+      "building": "aki-weaver",
+      "surface": "roof",
+      "component": "Official measured surface 1",
+      "material": "Scanned grey roofing ceramic surface",
+      "contactPairs": 24,
+      "uniquePlantFaces": 24,
+      "actualContactBoundsM": [
+        [
+          -20.54294,
+          3.17589,
+          -55.37676
+        ],
+        [
+          -19.62944,
+          3.31421,
+          -54.49395
+        ]
+      ]
+    },
+    {
+      "plant": "nature-temple-oak|Rear horizon west | broad street keyaki|-16.560|-44.350",
+      "part": "leaf",
+      "vegetationMaterial": "MAT_NBT_Leaf_TOK",
+      "building": "aki-weaver",
+      "surface": "roof",
+      "component": "Official measured surface 1",
+      "material": "Scanned grey roofing ceramic surface",
+      "contactPairs": 22,
+      "uniquePlantFaces": 16,
+      "actualContactBoundsM": [
+        [
+          -17.23831,
+          3.17321,
+          -48.4216
+        ],
+        [
+          -15.5702,
+          3.17416,
+          -48.25027
+        ]
+      ]
+    },
+    {
+      "plant": "nature-temple-oak|Rear horizon west | broad street keyaki|-16.560|-44.350",
+      "part": "leaf",
+      "vegetationMaterial": "MAT_NBT_Leaf_TOK",
+      "building": "aki-weaver",
+      "surface": "roof",
+      "component": "HK_Deck",
+      "material": "Scanned timber",
+      "contactPairs": 20,
+      "uniquePlantFaces": 6,
+      "actualContactBoundsM": [
+        [
+          -16.62589,
+          2.78841,
+          -48.2799
+        ],
+        [
+          -15.60304,
+          2.9546,
+          -48.268
+        ]
+      ]
+    },
+    {
+      "plant": "nature-buna|Loop weaver | garden keyaki just behind eaves|-21.900|-56.310",
+      "part": "bark",
+      "vegetationMaterial": "MAT_NBT_Bark_TBE",
+      "building": "aki-weaver",
+      "surface": "roof",
+      "component": "RCK_TilesFront",
+      "material": "Scanned grey roofing ceramic surface",
+      "contactPairs": 16,
+      "uniquePlantFaces": 6,
+      "actualContactBoundsM": [
+        [
+          -20.33135,
+          3.31428,
+          -54.50319
+        ],
+        [
+          -20.31547,
+          3.32185,
+          -54.49594
+        ]
+      ]
+    },
+    {
+      "plant": "nature-buna|Loop weaver | garden keyaki just behind eaves|-21.900|-56.310",
+      "part": "leaf",
+      "vegetationMaterial": "MAT_NBT_Leaf_TBE",
+      "building": "aki-moriyama",
+      "surface": "roof",
+      "component": "RTN_EaveClosers",
+      "material": "MAT_KB_T_roof-tin_dark",
+      "contactPairs": 16,
+      "uniquePlantFaces": 2,
+      "actualContactBoundsM": [
+        [
+          -20.28479,
+          3.21764,
+          -57.20467
+        ],
+        [
+          -20.27352,
+          3.23151,
+          -57.19967
+        ]
+      ]
+    },
+    {
+      "plant": "nature-buna|Loop weaver | garden keyaki just behind eaves|-21.900|-56.310",
+      "part": "leaf",
+      "vegetationMaterial": "MAT_NBT_Leaf_TBE",
+      "building": "aki-moriyama",
+      "surface": "roof",
+      "component": "KF_EavePlates",
+      "material": "MAT_KB_T_structure-frame_primer",
+      "contactPairs": 14,
+      "uniquePlantFaces": 2,
+      "actualContactBoundsM": [
+        [
+          -20.15116,
+          2.98005,
+          -57.01618
+        ],
+        [
+          -20.14754,
+          2.999,
+          -56.99562
+        ]
+      ]
+    },
+    {
+      "plant": "nature-buna|Loop weaver | garden keyaki just behind eaves|-21.900|-56.310",
+      "part": "bark",
+      "vegetationMaterial": "MAT_NBT_Bark_TBE",
+      "building": "aki-moriyama",
+      "surface": "interior detail",
+      "component": "KF_ToolBoard",
+      "material": "MAT_KB_T_structure-frame_plywood",
+      "contactPairs": 6,
+      "uniquePlantFaces": 6,
+      "actualContactBoundsM": [
+        [
+          -19.95,
+          2.07359,
+          -57.565
+        ],
+        [
+          -19.95,
+          2.07995,
+          -57.55525
+        ]
+      ]
+    }
+  ]
+}

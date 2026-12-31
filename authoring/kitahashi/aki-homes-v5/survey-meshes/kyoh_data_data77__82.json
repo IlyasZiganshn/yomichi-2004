@@ -1,0 +1,42 @@
+{
+  "id": "kyoh_data_data77__82",
+  "subject_gml_id": "bldg_814eec70-1f6a-4780-808d-d7459fbf0b0f",
+  "year_of_construction": 1949,
+  "source": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data77.b3dm",
+  "official_tileset": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/tileset.json",
+  "license": "CC BY 4.0",
+  "license_page": "https://www.mlit.go.jp/plateau/faq/",
+  "license_uri": "https://creativecommons.org/licenses/by/4.0/",
+  "author": "City of Kyoto and Japan MLIT Project PLATEAU, 3D City Model of Kyoto, Higashiyama ward, FY2025",
+  "input_b3dm_sha256": "ce8f4ec3ddc36dacfa896f9bb951dead785f71df01820256800589c7d71fbbf9",
+  "input_bytes": 2108656,
+  "group_id": 82,
+  "local_rotation_deg": -5.456,
+  "tile_latitude": 35.00190830544548,
+  "tile_longitude": 135.77587999415536,
+  "metric_bounds_native_xyz": [
+    [
+      -4.192800045013428,
+      0.0,
+      -5.273799896240234
+    ],
+    [
+      4.192800045013428,
+      5.045300006866455,
+      5.273799896240234
+    ]
+  ],
+  "source_material_roles": [
+    {
+      "name": "Survey surface 0",
+      "triangles": 10
+    },
+    {
+      "name": "Survey surface 1",
+      "triangles": 42
+    }
+  ],
+  "normalized_mesh": "kyoh_data_data77__82.glb",
+  "normalized_sha256": "69d826e2302e63dfd168696c389ec48923c1f63bd98c7b4789dfd58151cd8115",
+  "notes": "Only geometry and surface-role identifiers for this one original subject remain. Native projected area/coordinates and all imagery were removed. The 2025 survey is not represented as having been captured in 2004."
+}

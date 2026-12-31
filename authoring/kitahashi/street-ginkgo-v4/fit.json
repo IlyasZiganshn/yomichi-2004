@@ -1,0 +1,97 @@
+{
+ "ginkgoSha256": "c8c9d1f30b9f3373a4861d42f4f378ae00de9176d35566297b0c5bd3c7f2e843",
+ "beforeLandmark": "Aug04 1 keyaki",
+ "newLandmark": "Kikuya sidewalk ginkgo, leaning toward daylight",
+ "newPosition": [
+  -2.83,
+  0.027,
+  -4.2
+ ],
+ "newQuaternion": [
+  0.0530570545,
+  0.606444908,
+  -0.0691452996,
+  0.7903343913
+ ],
+ "scale": 1,
+ "oldSolid": [
+  -2.83,
+  -4.2,
+  0.418464,
+  0.44,
+  4.41,
+  0.11,
+  "Aug04 retained root collider 1"
+ ],
+ "newSolid": [
+  -2.701527,
+  -4.198372,
+  0.478225,
+  0.206098,
+  1.606,
+  0.09,
+  "Kikuya: measured sidewalk ginkgo trunk"
+ ],
+ "root": true,
+ "allBounds": [
+  [
+   -3.43814,
+   0.00891,
+   -5.50102
+  ],
+  [
+   -0.89658,
+   6.37512,
+   -2.87122
+  ]
+ ],
+ "barkTriangles": 3233,
+ "leafTriangles": 4808,
+ "trunkSlices": [
+  {
+   "height": 0.1,
+   "xmin": -2.9338,
+   "xmax": -2.72137,
+   "zmin": -4.29575,
+   "zmax": -4.10119
+  },
+  {
+   "height": 0.24,
+   "xmin": -2.8816,
+   "xmax": -2.71022,
+   "zmin": -4.28119,
+   "zmax": -4.11781
+  },
+  {
+   "height": 0.75,
+   "xmin": -2.77996,
+   "xmax": -2.62352,
+   "zmin": -4.27522,
+   "zmax": -4.12526
+  },
+  {
+   "height": 1.15,
+   "xmin": -2.70565,
+   "xmax": -2.55071,
+   "zmin": -4.27369,
+   "zmax": -4.12541
+  },
+  {
+   "height": 1.606,
+   "xmin": -2.6201,
+   "xmax": -2.46641,
+   "zmin": -4.27017,
+   "zmax": -4.12273
+  }
+ ],
+ "bindNote": "quaternion = Rz(-10 degrees) * Ry(75 degrees). Original local mesh, optical textures, orientation-dependent normal and index streams are unchanged. Trunk solid is the union of every woody triangle clipped against [0.09,1.606], plus 4 mm outward tolerance.",
+ "nativeFacadeMaterials": "V4 preflight legacy geometry, all Aki imports; paired whole-triangle two-direction edge tests. Leaves tested as fully opaque surfaces, stricter than the alpha mask.",
+ "v4AllIntersectionsBefore": {
+  "bark": 1215,
+  "leaf": 13873
+ },
+ "v4AllIntersectionsAfter": {
+  "bark": 0,
+  "leaf": 0
+ }
+}

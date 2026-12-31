@@ -1,0 +1,26 @@
+{
+  "slug": "tokyo-kanban-kenchiku-shophouse-kit",
+  "title": "Tokyo Kanban Kenchiku Shophouse Kit",
+  "description": "A realistic 3D model kit of a Japanese kanban-kenchiku shophouse from old downtown Tokyo, two to three stories tall with copper-panel, mortar and tile finishes…",
+  "page": "https://3d.freegameui.net/en/models/tokyo-kanban-kenchiku-shophouse-kit",
+  "source": "https://3d-api.freegameui.net/files/models/tokyo-kanban-kenchiku-shophouse-kit/dd4a4ee9cb45/glb.glb?dl=1",
+  "source_sha256": "dd4a4ee9cb45efedc0b82bc4db64dc02d78ca269fe11c9fea7c9a3c247189597",
+  "bytes": 187681204,
+  "license": "CC0 1.0 Universal",
+  "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "license_page": "https://3d.freegameui.net/en/license",
+  "provider": "Free Game 3D Assets",
+  "catalog_entry_license": "CC0 on original model page",
+  "source_preview": "https://3d-api.freegameui.net/files/models/tokyo-kanban-kenchiku-shophouse-kit/f20096201fb6/poster.webp",
+  "asset_metadata": {
+    "generator": "Khronos glTF Blender I/O v5.2.40",
+    "version": "2.0",
+    "extras": {
+      "glb_slim": {
+        "version": 1,
+        "views_merged": true,
+        "oxipng_level": 2
+      }
+    }
+  }
+}

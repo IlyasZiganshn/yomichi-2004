@@ -1,0 +1,2677 @@
+{
+  "id": "aki-komatsu",
+  "title": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+  "source": {
+    "slug": "town-produce-flower-shopfront",
+    "title": "Town Produce Flower Shopfront",
+    "description": "A realistic 3D model kit of a Japanese greengrocer and flower shop facade, with an awning. It is typical of local shopping streets and downtown neighborhoods. …",
+    "page": "https://3d.freegameui.net/en/models/town-produce-flower-shopfront",
+    "source": "https://3d-api.freegameui.net/files/models/town-produce-flower-shopfront/d1546df2af8c/glb.glb?dl=1",
+    "source_sha256": "d1546df2af8caa79eda49809226f06a623e0bdc7dfe8461190392bb81cea0917",
+    "bytes": 72322092,
+    "license": "CC0 1.0 Universal",
+    "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "license_page": "https://3d.freegameui.net/en/license",
+    "provider": "Free Game 3D Assets",
+    "source_preview": "https://3d-api.freegameui.net/files/models/town-produce-flower-shopfront/520a537e983c/poster.webp",
+    "asset_metadata": {
+      "generator": "Khronos glTF Blender I/O v5.2.40",
+      "version": "2.0",
+      "extras": {
+        "glb_slim": {
+          "version": 1,
+          "views_merged": true,
+          "oxipng_level": 2
+        }
+      }
+    }
+  },
+  "adapted_sha256": "45f45563a29f2eb1fba192def94cc04a00578f7c54a66cf3be38fb235758d700",
+  "bytes": 6545672,
+  "triangles": 21820,
+  "draws": 22,
+  "sources_by_node": [
+    {
+      "role": "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "node": "PF_FasciaFoot",
+      "triangles": 12
+    },
+    {
+      "role": "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "node": "PF_FrontPlinth",
+      "triangles": 88
+    },
+    {
+      "role": "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "node": "PF_FrontWall",
+      "triangles": 28
+    },
+    {
+      "role": "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "node": "PF_GuideL",
+      "triangles": 28
+    },
+    {
+      "role": "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "node": "PF_GuideR",
+      "triangles": 28
+    },
+    {
+      "role": "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "node": "PF_HeadCover",
+      "triangles": 20
+    },
+    {
+      "role": "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "node": "PF_JambCoverL",
+      "triangles": 20
+    },
+    {
+      "role": "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "node": "PF_JambCoverR",
+      "triangles": 20
+    },
+    {
+      "role": "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "node": "PF_LiningFront",
+      "triangles": 28
+    },
+    {
+      "role": "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "node": "PF_ShutterBar",
+      "triangles": 44
+    },
+    {
+      "role": "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "node": "PF_ShutterBend",
+      "triangles": 12
+    },
+    {
+      "role": "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "node": "PF_ShutterCurtain",
+      "triangles": 12
+    },
+    {
+      "role": "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "node": "PF_ShutterGrips",
+      "triangles": 88
+    },
+    {
+      "role": "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "node": "PF_ShutterPlateL",
+      "triangles": 12
+    },
+    {
+      "role": "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "node": "PF_ShutterPlateR",
+      "triangles": 12
+    },
+    {
+      "role": "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "node": "PF_ShutterRoll",
+      "triangles": 2016
+    },
+    {
+      "role": "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "node": "PF_SignLight",
+      "triangles": 136
+    },
+    {
+      "role": "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "node": "PF_SignLightArm0",
+      "triangles": 196
+    },
+    {
+      "role": "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "node": "PF_SignLightArm1",
+      "triangles": 196
+    },
+    {
+      "role": "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "node": "PF_SignLightArm2",
+      "triangles": 196
+    },
+    {
+      "role": "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "node": "PF_SignLightRose0",
+      "triangles": 106
+    },
+    {
+      "role": "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "node": "PF_SignLightRose1",
+      "triangles": 106
+    },
+    {
+      "role": "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "node": "PF_SignLightRose2",
+      "triangles": 106
+    },
+    {
+      "role": "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "node": "PF_SignLightStrip",
+      "triangles": 12
+    },
+    {
+      "role": "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "node": "PF_BackVent",
+      "triangles": 172
+    },
+    {
+      "role": "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "node": "PF_BackVentFlange",
+      "triangles": 44
+    },
+    {
+      "role": "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "node": "PF_BackVentScreen",
+      "triangles": 12
+    },
+    {
+      "role": "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "node": "PF_Ceiling",
+      "triangles": 12
+    },
+    {
+      "role": "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "node": "PF_Coping",
+      "triangles": 368
+    },
+    {
+      "role": "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "node": "PF_LiningRear",
+      "triangles": 28
+    },
+    {
+      "role": "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "node": "PF_Parapet",
+      "triangles": 32
+    },
+    {
+      "role": "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "node": "PF_PlinthRear",
+      "triangles": 88
+    },
+    {
+      "role": "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "node": "PF_RearWall",
+      "triangles": 28
+    },
+    {
+      "role": "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "node": "PF_RoofCant",
+      "triangles": 24
+    },
+    {
+      "role": "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "node": "PF_RoofOutlets",
+      "triangles": 24
+    },
+    {
+      "role": "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "node": "PF_RoofSlab",
+      "triangles": 12
+    },
+    {
+      "role": "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "node": "PF_ServiceFrame",
+      "triangles": 140
+    },
+    {
+      "role": "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "node": "PF_ServiceHood",
+      "triangles": 108
+    },
+    {
+      "role": "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "node": "PF_ServiceHoodArms",
+      "triangles": 24
+    },
+    {
+      "role": "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "node": "PF_ServiceLamp",
+      "triangles": 188
+    },
+    {
+      "role": "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "node": "PF_ServiceLamp.001",
+      "triangles": 106
+    },
+    {
+      "role": "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "node": "PF_ServiceLampBase",
+      "triangles": 108
+    },
+    {
+      "role": "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "node": "PF_ServiceLampBase.001",
+      "triangles": 108
+    },
+    {
+      "role": "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "node": "PF_ServiceLeaf",
+      "triangles": 108
+    },
+    {
+      "role": "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "node": "PF_ServiceHinges",
+      "triangles": 156
+    },
+    {
+      "role": "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "node": "PF_ServiceKickplate",
+      "triangles": 44
+    },
+    {
+      "role": "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "node": "PF_ServiceLever",
+      "triangles": 180
+    },
+    {
+      "role": "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "node": "PF_ServiceLouvres",
+      "triangles": 352
+    },
+    {
+      "role": "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "node": "PF_ServiceStep",
+      "triangles": 44
+    },
+    {
+      "role": "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "node": "PF_ServiceThreshold",
+      "triangles": 12
+    },
+    {
+      "role": "Full original side closures and linings cut through for four true cross-light clerestories",
+      "node": "PF_LeftWall",
+      "triangles": 50
+    },
+    {
+      "role": "Full original side closures and linings cut through for four true cross-light clerestories",
+      "node": "PF_LiningLeft",
+      "triangles": 44
+    },
+    {
+      "role": "Full original side closures and linings cut through for four true cross-light clerestories",
+      "node": "PF_LiningRight",
+      "triangles": 86
+    },
+    {
+      "role": "Full original side closures and linings cut through for four true cross-light clerestories",
+      "node": "PF_PlinthSides",
+      "triangles": 88
+    },
+    {
+      "role": "Full original side closures and linings cut through for four true cross-light clerestories",
+      "node": "PF_RightWall",
+      "triangles": 88
+    },
+    {
+      "role": "Full original side closures and linings cut through for four true cross-light clerestories",
+      "node": "PF_SidePlinthEnds",
+      "triangles": 24
+    },
+    {
+      "role": "Full original side closures and linings cut through for four true cross-light clerestories",
+      "node": "PF_Skirting",
+      "triangles": 48
+    },
+    {
+      "role": "Original barred-free sliding clerestory with inner leaf, outer leaf, metal hook and sill",
+      "node": "PF_BackWindowFrame",
+      "triangles": 576
+    },
+    {
+      "role": "Original barred-free sliding clerestory with inner leaf, outer leaf, metal hook and sill",
+      "node": "PF_BackWindowGlassInner",
+      "triangles": 48
+    },
+    {
+      "role": "Original barred-free sliding clerestory with inner leaf, outer leaf, metal hook and sill",
+      "node": "PF_BackWindowGlassOuter",
+      "triangles": 48
+    },
+    {
+      "role": "Original barred-free sliding clerestory with inner leaf, outer leaf, metal hook and sill",
+      "node": "PF_BackWindowLatch",
+      "triangles": 176
+    },
+    {
+      "role": "Original barred-free sliding clerestory with inner leaf, outer leaf, metal hook and sill",
+      "node": "PF_BackWindowSashInner",
+      "triangles": 384
+    },
+    {
+      "role": "Original barred-free sliding clerestory with inner leaf, outer leaf, metal hook and sill",
+      "node": "PF_BackWindowSashOuter",
+      "triangles": 384
+    },
+    {
+      "role": "Original barred-free sliding clerestory with inner leaf, outer leaf, metal hook and sill",
+      "node": "PF_BackWindowSill",
+      "triangles": 80
+    },
+    {
+      "role": "Street-facing stockroom wall, true 1.59 m punched opening",
+      "node": "PF_LeftWall",
+      "triangles": 36
+    },
+    {
+      "role": "Service sash at shop-side window with its real two leaves",
+      "node": "PF_BackWindowFrame",
+      "triangles": 144
+    },
+    {
+      "role": "Service sash at shop-side window with its real two leaves",
+      "node": "PF_BackWindowGlassInner",
+      "triangles": 12
+    },
+    {
+      "role": "Service sash at shop-side window with its real two leaves",
+      "node": "PF_BackWindowGlassOuter",
+      "triangles": 12
+    },
+    {
+      "role": "Service sash at shop-side window with its real two leaves",
+      "node": "PF_BackWindowLatch",
+      "triangles": 44
+    },
+    {
+      "role": "Service sash at shop-side window with its real two leaves",
+      "node": "PF_BackWindowSashInner",
+      "triangles": 96
+    },
+    {
+      "role": "Service sash at shop-side window with its real two leaves",
+      "node": "PF_BackWindowSashOuter",
+      "triangles": 96
+    },
+    {
+      "role": "Service sash at shop-side window with its real two leaves",
+      "node": "PF_BackWindowSill",
+      "triangles": 20
+    },
+    {
+      "role": "Canvas valance, original articulated sprung arms and carriage; no supports among the fruit crates",
+      "node": "PF_AwningArmL",
+      "triangles": 44
+    },
+    {
+      "role": "Canvas valance, original articulated sprung arms and carriage; no supports among the fruit crates",
+      "node": "PF_AwningArmLBracket",
+      "triangles": 88
+    },
+    {
+      "role": "Canvas valance, original articulated sprung arms and carriage; no supports among the fruit crates",
+      "node": "PF_AwningArmLPin",
+      "triangles": 56
+    },
+    {
+      "role": "Canvas valance, original articulated sprung arms and carriage; no supports among the fruit crates",
+      "node": "PF_AwningArmR",
+      "triangles": 44
+    },
+    {
+      "role": "Canvas valance, original articulated sprung arms and carriage; no supports among the fruit crates",
+      "node": "PF_AwningArmRBracket",
+      "triangles": 88
+    },
+    {
+      "role": "Canvas valance, original articulated sprung arms and carriage; no supports among the fruit crates",
+      "node": "PF_AwningArmRPin",
+      "triangles": 56
+    },
+    {
+      "role": "Canvas valance, original articulated sprung arms and carriage; no supports among the fruit crates",
+      "node": "PF_AwningCase",
+      "triangles": 52
+    },
+    {
+      "role": "Canvas valance, original articulated sprung arms and carriage; no supports among the fruit crates",
+      "node": "PF_AwningCaseEnds",
+      "triangles": 88
+    },
+    {
+      "role": "Canvas valance, original articulated sprung arms and carriage; no supports among the fruit crates",
+      "node": "PF_AwningCloth",
+      "triangles": 52
+    },
+    {
+      "role": "Canvas valance, original articulated sprung arms and carriage; no supports among the fruit crates",
+      "node": "PF_AwningFrontBar",
+      "triangles": 56
+    },
+    {
+      "role": "Canvas valance, original articulated sprung arms and carriage; no supports among the fruit crates",
+      "node": "PF_AwningValance",
+      "triangles": 12
+    },
+    {
+      "role": "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "node": "PF_CashDrawer",
+      "triangles": 108
+    },
+    {
+      "role": "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "node": "PF_CashDrawerFront",
+      "triangles": 12
+    },
+    {
+      "role": "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "node": "PF_CoinDish",
+      "triangles": 28
+    },
+    {
+      "role": "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "node": "PF_CounterBoards",
+      "triangles": 440
+    },
+    {
+      "role": "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "node": "PF_CounterBody",
+      "triangles": 60
+    },
+    {
+      "role": "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "node": "PF_CounterPlinth",
+      "triangles": 12
+    },
+    {
+      "role": "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "node": "PF_CounterTop",
+      "triangles": 108
+    },
+    {
+      "role": "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "node": "PF_Paper_Core",
+      "triangles": 60
+    },
+    {
+      "role": "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "node": "PF_Paper_Cutter",
+      "triangles": 16
+    },
+    {
+      "role": "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "node": "PF_Paper_Roll",
+      "triangles": 224
+    },
+    {
+      "role": "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "node": "PF_Paper_Sheet",
+      "triangles": 28
+    },
+    {
+      "role": "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "node": "PF_Paper_Stand",
+      "triangles": 176
+    },
+    {
+      "role": "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "node": "PF_Scale_Bezel",
+      "triangles": 448
+    },
+    {
+      "role": "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "node": "PF_Scale_Body",
+      "triangles": 180
+    },
+    {
+      "role": "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "node": "PF_Scale_Dial",
+      "triangles": 126
+    },
+    {
+      "role": "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "node": "PF_Scale_Feet",
+      "triangles": 48
+    },
+    {
+      "role": "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "node": "PF_Scale_Hub",
+      "triangles": 54
+    },
+    {
+      "role": "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "node": "PF_Scale_Pan",
+      "triangles": 384
+    },
+    {
+      "role": "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "node": "PF_Scale_Pointer",
+      "triangles": 12
+    },
+    {
+      "role": "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "node": "PF_Scale_Stem",
+      "triangles": 64
+    },
+    {
+      "role": "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "node": "PF_Scale_Ticks",
+      "triangles": 480
+    },
+    {
+      "role": "Actual glass-front produce refrigerator on the side; shelves and recessed roll grips",
+      "node": "PF_CoolBase",
+      "triangles": 12
+    },
+    {
+      "role": "Actual glass-front produce refrigerator on the side; shelves and recessed roll grips",
+      "node": "PF_CoolBody",
+      "triangles": 308
+    },
+    {
+      "role": "Actual glass-front produce refrigerator on the side; shelves and recessed roll grips",
+      "node": "PF_CoolDoorFar",
+      "triangles": 96
+    },
+    {
+      "role": "Actual glass-front produce refrigerator on the side; shelves and recessed roll grips",
+      "node": "PF_CoolDoorGlassFar",
+      "triangles": 12
+    },
+    {
+      "role": "Actual glass-front produce refrigerator on the side; shelves and recessed roll grips",
+      "node": "PF_CoolDoorGripFar",
+      "triangles": 44
+    },
+    {
+      "role": "Actual glass-front produce refrigerator on the side; shelves and recessed roll grips",
+      "node": "PF_CoolDoorNear",
+      "triangles": 96
+    },
+    {
+      "role": "Actual glass-front produce refrigerator on the side; shelves and recessed roll grips",
+      "node": "PF_CoolDoorGlassNear",
+      "triangles": 12
+    },
+    {
+      "role": "Actual glass-front produce refrigerator on the side; shelves and recessed roll grips",
+      "node": "PF_CoolDoorGripNear",
+      "triangles": 44
+    },
+    {
+      "role": "Actual glass-front produce refrigerator on the side; shelves and recessed roll grips",
+      "node": "PF_CoolFeet",
+      "triangles": 48
+    },
+    {
+      "role": "Actual glass-front produce refrigerator on the side; shelves and recessed roll grips",
+      "node": "PF_CoolHeadPanel",
+      "triangles": 44
+    },
+    {
+      "role": "Actual glass-front produce refrigerator on the side; shelves and recessed roll grips",
+      "node": "PF_CoolLight",
+      "triangles": 12
+    },
+    {
+      "role": "Actual glass-front produce refrigerator on the side; shelves and recessed roll grips",
+      "node": "PF_CoolLouvres",
+      "triangles": 12
+    },
+    {
+      "role": "Actual glass-front produce refrigerator on the side; shelves and recessed roll grips",
+      "node": "PF_CoolLouvres2",
+      "triangles": 36
+    },
+    {
+      "role": "Actual glass-front produce refrigerator on the side; shelves and recessed roll grips",
+      "node": "PF_CoolShelf",
+      "triangles": 720
+    },
+    {
+      "role": "Actual glass-front produce refrigerator on the side; shelves and recessed roll grips",
+      "node": "PF_CoolShelfClips",
+      "triangles": 72
+    },
+    {
+      "role": "Actual glass-front produce refrigerator on the side; shelves and recessed roll grips",
+      "node": "PF_CoolTracks",
+      "triangles": 24
+    },
+    {
+      "role": "Analogue service meter and separate period fluorescent tubes, not emissive painted walls",
+      "node": "PF_BackLightBodies",
+      "triangles": 12
+    },
+    {
+      "role": "Analogue service meter and separate period fluorescent tubes, not emissive painted walls",
+      "node": "PF_BackLights",
+      "triangles": 12
+    },
+    {
+      "role": "Analogue service meter and separate period fluorescent tubes, not emissive painted walls",
+      "node": "PF_Meter",
+      "triangles": 188
+    },
+    {
+      "role": "Analogue service meter and separate period fluorescent tubes, not emissive painted walls",
+      "node": "PF_MeterBoard",
+      "triangles": 44
+    },
+    {
+      "role": "Analogue service meter and separate period fluorescent tubes, not emissive painted walls",
+      "node": "PF_MeterDisplay",
+      "triangles": 44
+    },
+    {
+      "role": "Analogue service meter and separate period fluorescent tubes, not emissive painted walls",
+      "node": "PF_MeterFeed",
+      "triangles": 116
+    },
+    {
+      "role": "Analogue service meter and separate period fluorescent tubes, not emissive painted walls",
+      "node": "PF_MeterFeedClips",
+      "triangles": 24
+    },
+    {
+      "role": "Analogue service meter and separate period fluorescent tubes, not emissive painted walls",
+      "node": "PF_MeterTerminal",
+      "triangles": 108
+    },
+    {
+      "role": "Analogue service meter and separate period fluorescent tubes, not emissive painted walls",
+      "node": "PF_ShopLightBodies",
+      "triangles": 72
+    },
+    {
+      "role": "Analogue service meter and separate period fluorescent tubes, not emissive painted walls",
+      "node": "PF_ShopLights",
+      "triangles": 72
+    },
+    {
+      "role": "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "node": "PF_Downpipe0",
+      "triangles": 192
+    },
+    {
+      "role": "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "node": "PF_Downpipe0Clips",
+      "triangles": 372
+    },
+    {
+      "role": "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "node": "PF_Downpipe0Hopper",
+      "triangles": 60
+    },
+    {
+      "role": "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "node": "PF_Downpipe0Outlet",
+      "triangles": 60
+    },
+    {
+      "role": "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "node": "PF_Downpipe1",
+      "triangles": 192
+    },
+    {
+      "role": "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "node": "PF_Downpipe1Clips",
+      "triangles": 372
+    },
+    {
+      "role": "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "node": "PF_Downpipe1Hopper",
+      "triangles": 60
+    },
+    {
+      "role": "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "node": "PF_Downpipe1Outlet",
+      "triangles": 60
+    },
+    {
+      "role": "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "node": "PF_SinkBowl",
+      "triangles": 332
+    },
+    {
+      "role": "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "node": "PF_SinkFeet",
+      "triangles": 48
+    },
+    {
+      "role": "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "node": "PF_SinkLegs",
+      "triangles": 176
+    },
+    {
+      "role": "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "node": "PF_SinkRails",
+      "triangles": 24
+    },
+    {
+      "role": "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "node": "PF_SinkSplash",
+      "triangles": 44
+    },
+    {
+      "role": "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "node": "PF_SinkTap",
+      "triangles": 556
+    },
+    {
+      "role": "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "node": "PF_SinkTapHandles",
+      "triangles": 256
+    },
+    {
+      "role": "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "node": "PF_SinkTrap",
+      "triangles": 332
+    },
+    {
+      "role": "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "node": "PF_TapBoard",
+      "triangles": 44
+    },
+    {
+      "role": "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "node": "PF_TapGrate",
+      "triangles": 192
+    },
+    {
+      "role": "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "node": "PF_TapHandle",
+      "triangles": 104
+    },
+    {
+      "role": "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "node": "PF_TapPan",
+      "triangles": 28
+    },
+    {
+      "role": "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "node": "PF_TapPipe",
+      "triangles": 192
+    },
+    {
+      "role": "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "node": "PF_TapValve",
+      "triangles": 128
+    },
+    {
+      "role": "Stockroom partition return with an unobstructed view to original crate stock",
+      "node": "PF_Partition",
+      "triangles": 34
+    },
+    {
+      "role": "Open shelving over the stockroom service window, no duplicate baskets or fruit",
+      "node": "PF_RackBoards",
+      "triangles": 108
+    },
+    {
+      "role": "Open shelving over the stockroom service window, no duplicate baskets or fruit",
+      "node": "PF_RackFeet",
+      "triangles": 192
+    },
+    {
+      "role": "Open shelving over the stockroom service window, no duplicate baskets or fruit",
+      "node": "PF_RackLegs",
+      "triangles": 192
+    },
+    {
+      "role": "Open shelving over the stockroom service window, no duplicate baskets or fruit",
+      "node": "PF_RackRails",
+      "triangles": 144
+    },
+    {
+      "role": "Open shelving over the stockroom service window, no duplicate baskets or fruit",
+      "node": "PF_RackStops",
+      "triangles": 36
+    },
+    {
+      "role": "Open shelving over the stockroom service window, no duplicate baskets or fruit",
+      "node": "PF_RackTies",
+      "triangles": 36
+    },
+    {
+      "role": "Open shelving over the stockroom service window, no duplicate baskets or fruit",
+      "node": "PF_ShelfBrackets",
+      "triangles": 256
+    },
+    {
+      "role": "Open shelving over the stockroom service window, no duplicate baskets or fruit",
+      "node": "PF_WallShelves",
+      "triangles": 24
+    },
+    {
+      "role": "Original three-dimensional commercial sign housing and retaining brackets",
+      "node": "SGN_Back",
+      "triangles": 12
+    },
+    {
+      "role": "Original three-dimensional commercial sign housing and retaining brackets",
+      "node": "SGN_BracketBolts",
+      "triangles": 336
+    },
+    {
+      "role": "Original three-dimensional commercial sign housing and retaining brackets",
+      "node": "SGN_Brackets",
+      "triangles": 72
+    },
+    {
+      "role": "Original signboard enamel face, locally relettered",
+      "node": "SGN_Face",
+      "triangles": 12
+    },
+    {
+      "role": "Original three-dimensional commercial sign housing and retaining brackets",
+      "node": "SGN_Frame",
+      "triangles": 64
+    },
+    {
+      "role": "Original three-dimensional commercial sign housing and retaining brackets",
+      "node": "SGN_Posts",
+      "triangles": 24
+    },
+    {
+      "role": "Original 4 mm enamel relief spelling 小松青果店; derived from licensed font outlines",
+      "node": "小",
+      "triangles": 276
+    },
+    {
+      "role": "Original 4 mm enamel relief spelling 小松青果店; derived from licensed font outlines",
+      "node": "松",
+      "triangles": 607
+    },
+    {
+      "role": "Original 4 mm enamel relief spelling 小松青果店; derived from licensed font outlines",
+      "node": "青",
+      "triangles": 285
+    },
+    {
+      "role": "Original 4 mm enamel relief spelling 小松青果店; derived from licensed font outlines",
+      "node": "果",
+      "triangles": 387
+    },
+    {
+      "role": "Original 4 mm enamel relief spelling 小松青果店; derived from licensed font outlines",
+      "node": "店",
+      "triangles": 283
+    }
+  ],
+  "component_spans_by_material": [
+    [
+      0,
+      0,
+      12,
+      "town-produce-flower-shopfront",
+      "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "PF_FasciaFoot"
+    ],
+    [
+      0,
+      12,
+      32,
+      "town-produce-flower-shopfront",
+      "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "PF_HeadCover"
+    ],
+    [
+      0,
+      32,
+      52,
+      "town-produce-flower-shopfront",
+      "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "PF_JambCoverL"
+    ],
+    [
+      0,
+      52,
+      72,
+      "town-produce-flower-shopfront",
+      "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "PF_JambCoverR"
+    ],
+    [
+      0,
+      72,
+      252,
+      "town-produce-flower-shopfront",
+      "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "PF_Scale_Body"
+    ],
+    [
+      0,
+      252,
+      296,
+      "town-produce-flower-shopfront",
+      "Actual glass-front produce refrigerator on the side; shelves and recessed roll grips",
+      "PF_CoolHeadPanel"
+    ],
+    [
+      0,
+      296,
+      488,
+      "town-produce-flower-shopfront",
+      "Open shelving over the stockroom service window, no duplicate baskets or fruit",
+      "PF_RackFeet"
+    ],
+    [
+      0,
+      488,
+      680,
+      "town-produce-flower-shopfront",
+      "Open shelving over the stockroom service window, no duplicate baskets or fruit",
+      "PF_RackLegs"
+    ],
+    [
+      0,
+      680,
+      824,
+      "town-produce-flower-shopfront",
+      "Open shelving over the stockroom service window, no duplicate baskets or fruit",
+      "PF_RackRails"
+    ],
+    [
+      0,
+      824,
+      860,
+      "town-produce-flower-shopfront",
+      "Open shelving over the stockroom service window, no duplicate baskets or fruit",
+      "PF_RackTies"
+    ],
+    [
+      0,
+      860,
+      1116,
+      "town-produce-flower-shopfront",
+      "Open shelving over the stockroom service window, no duplicate baskets or fruit",
+      "PF_ShelfBrackets"
+    ],
+    [
+      1,
+      0,
+      88,
+      "town-produce-flower-shopfront",
+      "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "PF_FrontPlinth"
+    ],
+    [
+      1,
+      88,
+      176,
+      "town-produce-flower-shopfront",
+      "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "PF_PlinthRear"
+    ],
+    [
+      1,
+      176,
+      220,
+      "town-produce-flower-shopfront",
+      "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "PF_ServiceStep"
+    ],
+    [
+      1,
+      220,
+      308,
+      "town-produce-flower-shopfront",
+      "Full original side closures and linings cut through for four true cross-light clerestories",
+      "PF_PlinthSides"
+    ],
+    [
+      1,
+      308,
+      332,
+      "town-produce-flower-shopfront",
+      "Full original side closures and linings cut through for four true cross-light clerestories",
+      "PF_SidePlinthEnds"
+    ],
+    [
+      1,
+      332,
+      376,
+      "town-produce-flower-shopfront",
+      "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "PF_TapBoard"
+    ],
+    [
+      1,
+      376,
+      404,
+      "town-produce-flower-shopfront",
+      "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "PF_TapPan"
+    ],
+    [
+      2,
+      0,
+      28,
+      "town-produce-flower-shopfront",
+      "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "PF_FrontWall"
+    ],
+    [
+      2,
+      28,
+      60,
+      "town-produce-flower-shopfront",
+      "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "PF_Parapet"
+    ],
+    [
+      2,
+      60,
+      88,
+      "town-produce-flower-shopfront",
+      "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "PF_RearWall"
+    ],
+    [
+      2,
+      88,
+      138,
+      "town-produce-flower-shopfront",
+      "Full original side closures and linings cut through for four true cross-light clerestories",
+      "PF_LeftWall"
+    ],
+    [
+      2,
+      138,
+      226,
+      "town-produce-flower-shopfront",
+      "Full original side closures and linings cut through for four true cross-light clerestories",
+      "PF_RightWall"
+    ],
+    [
+      2,
+      226,
+      262,
+      "town-produce-flower-shopfront",
+      "Street-facing stockroom wall, true 1.59 m punched opening",
+      "PF_LeftWall"
+    ],
+    [
+      3,
+      0,
+      28,
+      "town-produce-flower-shopfront",
+      "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "PF_GuideL"
+    ],
+    [
+      3,
+      28,
+      56,
+      "town-produce-flower-shopfront",
+      "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "PF_GuideR"
+    ],
+    [
+      3,
+      56,
+      100,
+      "town-produce-flower-shopfront",
+      "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "PF_ShutterBar"
+    ],
+    [
+      3,
+      100,
+      112,
+      "town-produce-flower-shopfront",
+      "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "PF_ShutterBend"
+    ],
+    [
+      3,
+      112,
+      124,
+      "town-produce-flower-shopfront",
+      "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "PF_ShutterCurtain"
+    ],
+    [
+      3,
+      124,
+      136,
+      "town-produce-flower-shopfront",
+      "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "PF_ShutterPlateL"
+    ],
+    [
+      3,
+      136,
+      148,
+      "town-produce-flower-shopfront",
+      "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "PF_ShutterPlateR"
+    ],
+    [
+      3,
+      148,
+      2164,
+      "town-produce-flower-shopfront",
+      "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "PF_ShutterRoll"
+    ],
+    [
+      3,
+      2164,
+      2272,
+      "town-produce-flower-shopfront",
+      "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "PF_ServiceHood"
+    ],
+    [
+      3,
+      2272,
+      2296,
+      "town-produce-flower-shopfront",
+      "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "PF_ServiceHoodArms"
+    ],
+    [
+      3,
+      2296,
+      2404,
+      "town-produce-flower-shopfront",
+      "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "PF_ServiceLampBase"
+    ],
+    [
+      3,
+      2404,
+      2548,
+      "town-produce-flower-shopfront",
+      "Original barred-free sliding clerestory with inner leaf, outer leaf, metal hook and sill",
+      "PF_BackWindowFrame"
+    ],
+    [
+      3,
+      2548,
+      2592,
+      "town-produce-flower-shopfront",
+      "Original barred-free sliding clerestory with inner leaf, outer leaf, metal hook and sill",
+      "PF_BackWindowLatch"
+    ],
+    [
+      3,
+      2592,
+      2688,
+      "town-produce-flower-shopfront",
+      "Original barred-free sliding clerestory with inner leaf, outer leaf, metal hook and sill",
+      "PF_BackWindowSashInner"
+    ],
+    [
+      3,
+      2688,
+      2784,
+      "town-produce-flower-shopfront",
+      "Original barred-free sliding clerestory with inner leaf, outer leaf, metal hook and sill",
+      "PF_BackWindowSashOuter"
+    ],
+    [
+      3,
+      2784,
+      2804,
+      "town-produce-flower-shopfront",
+      "Original barred-free sliding clerestory with inner leaf, outer leaf, metal hook and sill",
+      "PF_BackWindowSill"
+    ],
+    [
+      3,
+      2804,
+      2948,
+      "town-produce-flower-shopfront",
+      "Original barred-free sliding clerestory with inner leaf, outer leaf, metal hook and sill",
+      "PF_BackWindowFrame"
+    ],
+    [
+      3,
+      2948,
+      2992,
+      "town-produce-flower-shopfront",
+      "Original barred-free sliding clerestory with inner leaf, outer leaf, metal hook and sill",
+      "PF_BackWindowLatch"
+    ],
+    [
+      3,
+      2992,
+      3088,
+      "town-produce-flower-shopfront",
+      "Original barred-free sliding clerestory with inner leaf, outer leaf, metal hook and sill",
+      "PF_BackWindowSashInner"
+    ],
+    [
+      3,
+      3088,
+      3184,
+      "town-produce-flower-shopfront",
+      "Original barred-free sliding clerestory with inner leaf, outer leaf, metal hook and sill",
+      "PF_BackWindowSashOuter"
+    ],
+    [
+      3,
+      3184,
+      3204,
+      "town-produce-flower-shopfront",
+      "Original barred-free sliding clerestory with inner leaf, outer leaf, metal hook and sill",
+      "PF_BackWindowSill"
+    ],
+    [
+      3,
+      3204,
+      3348,
+      "town-produce-flower-shopfront",
+      "Original barred-free sliding clerestory with inner leaf, outer leaf, metal hook and sill",
+      "PF_BackWindowFrame"
+    ],
+    [
+      3,
+      3348,
+      3392,
+      "town-produce-flower-shopfront",
+      "Original barred-free sliding clerestory with inner leaf, outer leaf, metal hook and sill",
+      "PF_BackWindowLatch"
+    ],
+    [
+      3,
+      3392,
+      3488,
+      "town-produce-flower-shopfront",
+      "Original barred-free sliding clerestory with inner leaf, outer leaf, metal hook and sill",
+      "PF_BackWindowSashInner"
+    ],
+    [
+      3,
+      3488,
+      3584,
+      "town-produce-flower-shopfront",
+      "Original barred-free sliding clerestory with inner leaf, outer leaf, metal hook and sill",
+      "PF_BackWindowSashOuter"
+    ],
+    [
+      3,
+      3584,
+      3604,
+      "town-produce-flower-shopfront",
+      "Original barred-free sliding clerestory with inner leaf, outer leaf, metal hook and sill",
+      "PF_BackWindowSill"
+    ],
+    [
+      3,
+      3604,
+      3748,
+      "town-produce-flower-shopfront",
+      "Original barred-free sliding clerestory with inner leaf, outer leaf, metal hook and sill",
+      "PF_BackWindowFrame"
+    ],
+    [
+      3,
+      3748,
+      3792,
+      "town-produce-flower-shopfront",
+      "Original barred-free sliding clerestory with inner leaf, outer leaf, metal hook and sill",
+      "PF_BackWindowLatch"
+    ],
+    [
+      3,
+      3792,
+      3888,
+      "town-produce-flower-shopfront",
+      "Original barred-free sliding clerestory with inner leaf, outer leaf, metal hook and sill",
+      "PF_BackWindowSashInner"
+    ],
+    [
+      3,
+      3888,
+      3984,
+      "town-produce-flower-shopfront",
+      "Original barred-free sliding clerestory with inner leaf, outer leaf, metal hook and sill",
+      "PF_BackWindowSashOuter"
+    ],
+    [
+      3,
+      3984,
+      4004,
+      "town-produce-flower-shopfront",
+      "Original barred-free sliding clerestory with inner leaf, outer leaf, metal hook and sill",
+      "PF_BackWindowSill"
+    ],
+    [
+      3,
+      4004,
+      4148,
+      "town-produce-flower-shopfront",
+      "Service sash at shop-side window with its real two leaves",
+      "PF_BackWindowFrame"
+    ],
+    [
+      3,
+      4148,
+      4192,
+      "town-produce-flower-shopfront",
+      "Service sash at shop-side window with its real two leaves",
+      "PF_BackWindowLatch"
+    ],
+    [
+      3,
+      4192,
+      4288,
+      "town-produce-flower-shopfront",
+      "Service sash at shop-side window with its real two leaves",
+      "PF_BackWindowSashInner"
+    ],
+    [
+      3,
+      4288,
+      4384,
+      "town-produce-flower-shopfront",
+      "Service sash at shop-side window with its real two leaves",
+      "PF_BackWindowSashOuter"
+    ],
+    [
+      3,
+      4384,
+      4404,
+      "town-produce-flower-shopfront",
+      "Service sash at shop-side window with its real two leaves",
+      "PF_BackWindowSill"
+    ],
+    [
+      3,
+      4404,
+      4500,
+      "town-produce-flower-shopfront",
+      "Actual glass-front produce refrigerator on the side; shelves and recessed roll grips",
+      "PF_CoolDoorFar"
+    ],
+    [
+      3,
+      4500,
+      4596,
+      "town-produce-flower-shopfront",
+      "Actual glass-front produce refrigerator on the side; shelves and recessed roll grips",
+      "PF_CoolDoorNear"
+    ],
+    [
+      3,
+      4596,
+      4608,
+      "town-produce-flower-shopfront",
+      "Actual glass-front produce refrigerator on the side; shelves and recessed roll grips",
+      "PF_CoolLouvres"
+    ],
+    [
+      3,
+      4608,
+      4644,
+      "town-produce-flower-shopfront",
+      "Actual glass-front produce refrigerator on the side; shelves and recessed roll grips",
+      "PF_CoolLouvres2"
+    ],
+    [
+      3,
+      4644,
+      4668,
+      "town-produce-flower-shopfront",
+      "Actual glass-front produce refrigerator on the side; shelves and recessed roll grips",
+      "PF_CoolTracks"
+    ],
+    [
+      4,
+      0,
+      28,
+      "town-produce-flower-shopfront",
+      "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "PF_LiningFront"
+    ],
+    [
+      4,
+      28,
+      56,
+      "town-produce-flower-shopfront",
+      "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "PF_LiningRear"
+    ],
+    [
+      4,
+      56,
+      100,
+      "town-produce-flower-shopfront",
+      "Full original side closures and linings cut through for four true cross-light clerestories",
+      "PF_LiningLeft"
+    ],
+    [
+      4,
+      100,
+      186,
+      "town-produce-flower-shopfront",
+      "Full original side closures and linings cut through for four true cross-light clerestories",
+      "PF_LiningRight"
+    ],
+    [
+      4,
+      186,
+      220,
+      "town-produce-flower-shopfront",
+      "Stockroom partition return with an unobstructed view to original crate stock",
+      "PF_Partition"
+    ],
+    [
+      5,
+      0,
+      88,
+      "town-produce-flower-shopfront",
+      "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "PF_ShutterGrips"
+    ],
+    [
+      5,
+      88,
+      224,
+      "town-produce-flower-shopfront",
+      "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "PF_SignLight"
+    ],
+    [
+      5,
+      224,
+      420,
+      "town-produce-flower-shopfront",
+      "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "PF_SignLightArm0"
+    ],
+    [
+      5,
+      420,
+      616,
+      "town-produce-flower-shopfront",
+      "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "PF_SignLightArm1"
+    ],
+    [
+      5,
+      616,
+      812,
+      "town-produce-flower-shopfront",
+      "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "PF_SignLightArm2"
+    ],
+    [
+      5,
+      812,
+      918,
+      "town-produce-flower-shopfront",
+      "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "PF_SignLightRose0"
+    ],
+    [
+      5,
+      918,
+      1024,
+      "town-produce-flower-shopfront",
+      "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "PF_SignLightRose1"
+    ],
+    [
+      5,
+      1024,
+      1130,
+      "town-produce-flower-shopfront",
+      "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "PF_SignLightRose2"
+    ],
+    [
+      5,
+      1130,
+      1142,
+      "town-produce-flower-shopfront",
+      "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "PF_BackVentScreen"
+    ],
+    [
+      5,
+      1142,
+      1510,
+      "town-produce-flower-shopfront",
+      "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "PF_Coping"
+    ],
+    [
+      5,
+      1510,
+      1534,
+      "town-produce-flower-shopfront",
+      "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "PF_RoofOutlets"
+    ],
+    [
+      5,
+      1534,
+      1642,
+      "town-produce-flower-shopfront",
+      "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "PF_ServiceLampBase.001"
+    ],
+    [
+      5,
+      1642,
+      1690,
+      "town-produce-flower-shopfront",
+      "Full original side closures and linings cut through for four true cross-light clerestories",
+      "PF_Skirting"
+    ],
+    [
+      5,
+      1690,
+      1798,
+      "town-produce-flower-shopfront",
+      "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "PF_CashDrawer"
+    ],
+    [
+      5,
+      1798,
+      1810,
+      "town-produce-flower-shopfront",
+      "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "PF_CashDrawerFront"
+    ],
+    [
+      5,
+      1810,
+      1822,
+      "town-produce-flower-shopfront",
+      "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "PF_CounterPlinth"
+    ],
+    [
+      5,
+      1822,
+      1882,
+      "town-produce-flower-shopfront",
+      "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "PF_Paper_Core"
+    ],
+    [
+      5,
+      1882,
+      1930,
+      "town-produce-flower-shopfront",
+      "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "PF_Scale_Feet"
+    ],
+    [
+      5,
+      1930,
+      1984,
+      "town-produce-flower-shopfront",
+      "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "PF_Scale_Hub"
+    ],
+    [
+      5,
+      1984,
+      2464,
+      "town-produce-flower-shopfront",
+      "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "PF_Scale_Ticks"
+    ],
+    [
+      5,
+      2464,
+      2476,
+      "town-produce-flower-shopfront",
+      "Actual glass-front produce refrigerator on the side; shelves and recessed roll grips",
+      "PF_CoolBase"
+    ],
+    [
+      5,
+      2476,
+      2520,
+      "town-produce-flower-shopfront",
+      "Actual glass-front produce refrigerator on the side; shelves and recessed roll grips",
+      "PF_CoolDoorGripFar"
+    ],
+    [
+      5,
+      2520,
+      2564,
+      "town-produce-flower-shopfront",
+      "Actual glass-front produce refrigerator on the side; shelves and recessed roll grips",
+      "PF_CoolDoorGripNear"
+    ],
+    [
+      5,
+      2564,
+      2612,
+      "town-produce-flower-shopfront",
+      "Actual glass-front produce refrigerator on the side; shelves and recessed roll grips",
+      "PF_CoolFeet"
+    ],
+    [
+      5,
+      2612,
+      2656,
+      "town-produce-flower-shopfront",
+      "Analogue service meter and separate period fluorescent tubes, not emissive painted walls",
+      "PF_MeterDisplay"
+    ],
+    [
+      5,
+      2656,
+      2704,
+      "town-produce-flower-shopfront",
+      "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "PF_SinkFeet"
+    ],
+    [
+      6,
+      0,
+      12,
+      "town-produce-flower-shopfront",
+      "True open shutter with separate head, guides, slats, pin brackets and fascia lighting; nothing spans the opening below the head",
+      "PF_SignLightStrip"
+    ],
+    [
+      6,
+      12,
+      200,
+      "town-produce-flower-shopfront",
+      "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "PF_ServiceLamp"
+    ],
+    [
+      6,
+      200,
+      306,
+      "town-produce-flower-shopfront",
+      "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "PF_ServiceLamp.001"
+    ],
+    [
+      6,
+      306,
+      318,
+      "town-produce-flower-shopfront",
+      "Actual glass-front produce refrigerator on the side; shelves and recessed roll grips",
+      "PF_CoolLight"
+    ],
+    [
+      6,
+      318,
+      330,
+      "town-produce-flower-shopfront",
+      "Analogue service meter and separate period fluorescent tubes, not emissive painted walls",
+      "PF_BackLights"
+    ],
+    [
+      6,
+      330,
+      402,
+      "town-produce-flower-shopfront",
+      "Analogue service meter and separate period fluorescent tubes, not emissive painted walls",
+      "PF_ShopLights"
+    ],
+    [
+      7,
+      0,
+      172,
+      "town-produce-flower-shopfront",
+      "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "PF_BackVent"
+    ],
+    [
+      7,
+      172,
+      216,
+      "town-produce-flower-shopfront",
+      "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "PF_BackVentFlange"
+    ],
+    [
+      7,
+      216,
+      372,
+      "town-produce-flower-shopfront",
+      "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "PF_ServiceHinges"
+    ],
+    [
+      7,
+      372,
+      416,
+      "town-produce-flower-shopfront",
+      "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "PF_ServiceKickplate"
+    ],
+    [
+      7,
+      416,
+      596,
+      "town-produce-flower-shopfront",
+      "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "PF_ServiceLever"
+    ],
+    [
+      7,
+      596,
+      608,
+      "town-produce-flower-shopfront",
+      "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "PF_ServiceThreshold"
+    ],
+    [
+      7,
+      608,
+      624,
+      "town-produce-flower-shopfront",
+      "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "PF_Paper_Cutter"
+    ],
+    [
+      7,
+      624,
+      800,
+      "town-produce-flower-shopfront",
+      "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "PF_Paper_Stand"
+    ],
+    [
+      7,
+      800,
+      1248,
+      "town-produce-flower-shopfront",
+      "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "PF_Scale_Bezel"
+    ],
+    [
+      7,
+      1248,
+      1632,
+      "town-produce-flower-shopfront",
+      "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "PF_Scale_Pan"
+    ],
+    [
+      7,
+      1632,
+      1696,
+      "town-produce-flower-shopfront",
+      "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "PF_Scale_Stem"
+    ],
+    [
+      7,
+      1696,
+      2028,
+      "town-produce-flower-shopfront",
+      "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "PF_SinkBowl"
+    ],
+    [
+      7,
+      2028,
+      2204,
+      "town-produce-flower-shopfront",
+      "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "PF_SinkLegs"
+    ],
+    [
+      7,
+      2204,
+      2228,
+      "town-produce-flower-shopfront",
+      "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "PF_SinkRails"
+    ],
+    [
+      7,
+      2228,
+      2272,
+      "town-produce-flower-shopfront",
+      "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "PF_SinkSplash"
+    ],
+    [
+      7,
+      2272,
+      2828,
+      "town-produce-flower-shopfront",
+      "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "PF_SinkTap"
+    ],
+    [
+      7,
+      2828,
+      3084,
+      "town-produce-flower-shopfront",
+      "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "PF_SinkTapHandles"
+    ],
+    [
+      7,
+      3084,
+      3276,
+      "town-produce-flower-shopfront",
+      "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "PF_TapGrate"
+    ],
+    [
+      7,
+      3276,
+      3380,
+      "town-produce-flower-shopfront",
+      "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "PF_TapHandle"
+    ],
+    [
+      7,
+      3380,
+      3572,
+      "town-produce-flower-shopfront",
+      "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "PF_TapPipe"
+    ],
+    [
+      7,
+      3572,
+      3700,
+      "town-produce-flower-shopfront",
+      "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "PF_TapValve"
+    ],
+    [
+      8,
+      0,
+      12,
+      "town-produce-flower-shopfront",
+      "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "PF_Ceiling"
+    ],
+    [
+      8,
+      12,
+      40,
+      "town-produce-flower-shopfront",
+      "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "PF_CoinDish"
+    ],
+    [
+      8,
+      40,
+      166,
+      "town-produce-flower-shopfront",
+      "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "PF_Scale_Dial"
+    ],
+    [
+      8,
+      166,
+      474,
+      "town-produce-flower-shopfront",
+      "Actual glass-front produce refrigerator on the side; shelves and recessed roll grips",
+      "PF_CoolBody"
+    ],
+    [
+      8,
+      474,
+      662,
+      "town-produce-flower-shopfront",
+      "Analogue service meter and separate period fluorescent tubes, not emissive painted walls",
+      "PF_Meter"
+    ],
+    [
+      8,
+      662,
+      770,
+      "town-produce-flower-shopfront",
+      "Analogue service meter and separate period fluorescent tubes, not emissive painted walls",
+      "PF_MeterTerminal"
+    ],
+    [
+      9,
+      0,
+      24,
+      "town-produce-flower-shopfront",
+      "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "PF_RoofCant"
+    ],
+    [
+      9,
+      24,
+      36,
+      "town-produce-flower-shopfront",
+      "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "PF_RoofSlab"
+    ],
+    [
+      10,
+      0,
+      140,
+      "town-produce-flower-shopfront",
+      "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "PF_ServiceFrame"
+    ],
+    [
+      10,
+      140,
+      248,
+      "town-produce-flower-shopfront",
+      "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "PF_ServiceLeaf"
+    ],
+    [
+      10,
+      248,
+      600,
+      "town-produce-flower-shopfront",
+      "Original parapet and rain drainage, roof, stock return with its original physical service door",
+      "PF_ServiceLouvres"
+    ],
+    [
+      11,
+      0,
+      12,
+      "town-produce-flower-shopfront",
+      "Original barred-free sliding clerestory with inner leaf, outer leaf, metal hook and sill",
+      "PF_BackWindowGlassInner"
+    ],
+    [
+      11,
+      12,
+      24,
+      "town-produce-flower-shopfront",
+      "Original barred-free sliding clerestory with inner leaf, outer leaf, metal hook and sill",
+      "PF_BackWindowGlassOuter"
+    ],
+    [
+      11,
+      24,
+      36,
+      "town-produce-flower-shopfront",
+      "Original barred-free sliding clerestory with inner leaf, outer leaf, metal hook and sill",
+      "PF_BackWindowGlassInner"
+    ],
+    [
+      11,
+      36,
+      48,
+      "town-produce-flower-shopfront",
+      "Original barred-free sliding clerestory with inner leaf, outer leaf, metal hook and sill",
+      "PF_BackWindowGlassOuter"
+    ],
+    [
+      11,
+      48,
+      60,
+      "town-produce-flower-shopfront",
+      "Original barred-free sliding clerestory with inner leaf, outer leaf, metal hook and sill",
+      "PF_BackWindowGlassInner"
+    ],
+    [
+      11,
+      60,
+      72,
+      "town-produce-flower-shopfront",
+      "Original barred-free sliding clerestory with inner leaf, outer leaf, metal hook and sill",
+      "PF_BackWindowGlassOuter"
+    ],
+    [
+      11,
+      72,
+      84,
+      "town-produce-flower-shopfront",
+      "Original barred-free sliding clerestory with inner leaf, outer leaf, metal hook and sill",
+      "PF_BackWindowGlassInner"
+    ],
+    [
+      11,
+      84,
+      96,
+      "town-produce-flower-shopfront",
+      "Original barred-free sliding clerestory with inner leaf, outer leaf, metal hook and sill",
+      "PF_BackWindowGlassOuter"
+    ],
+    [
+      11,
+      96,
+      108,
+      "town-produce-flower-shopfront",
+      "Service sash at shop-side window with its real two leaves",
+      "PF_BackWindowGlassInner"
+    ],
+    [
+      11,
+      108,
+      120,
+      "town-produce-flower-shopfront",
+      "Service sash at shop-side window with its real two leaves",
+      "PF_BackWindowGlassOuter"
+    ],
+    [
+      11,
+      120,
+      132,
+      "town-produce-flower-shopfront",
+      "Actual glass-front produce refrigerator on the side; shelves and recessed roll grips",
+      "PF_CoolDoorGlassFar"
+    ],
+    [
+      11,
+      132,
+      144,
+      "town-produce-flower-shopfront",
+      "Actual glass-front produce refrigerator on the side; shelves and recessed roll grips",
+      "PF_CoolDoorGlassNear"
+    ],
+    [
+      12,
+      0,
+      44,
+      "town-produce-flower-shopfront",
+      "Canvas valance, original articulated sprung arms and carriage; no supports among the fruit crates",
+      "PF_AwningArmL"
+    ],
+    [
+      12,
+      44,
+      132,
+      "town-produce-flower-shopfront",
+      "Canvas valance, original articulated sprung arms and carriage; no supports among the fruit crates",
+      "PF_AwningArmLBracket"
+    ],
+    [
+      12,
+      132,
+      188,
+      "town-produce-flower-shopfront",
+      "Canvas valance, original articulated sprung arms and carriage; no supports among the fruit crates",
+      "PF_AwningArmLPin"
+    ],
+    [
+      12,
+      188,
+      232,
+      "town-produce-flower-shopfront",
+      "Canvas valance, original articulated sprung arms and carriage; no supports among the fruit crates",
+      "PF_AwningArmR"
+    ],
+    [
+      12,
+      232,
+      320,
+      "town-produce-flower-shopfront",
+      "Canvas valance, original articulated sprung arms and carriage; no supports among the fruit crates",
+      "PF_AwningArmRBracket"
+    ],
+    [
+      12,
+      320,
+      376,
+      "town-produce-flower-shopfront",
+      "Canvas valance, original articulated sprung arms and carriage; no supports among the fruit crates",
+      "PF_AwningArmRPin"
+    ],
+    [
+      12,
+      376,
+      428,
+      "town-produce-flower-shopfront",
+      "Canvas valance, original articulated sprung arms and carriage; no supports among the fruit crates",
+      "PF_AwningCase"
+    ],
+    [
+      12,
+      428,
+      516,
+      "town-produce-flower-shopfront",
+      "Canvas valance, original articulated sprung arms and carriage; no supports among the fruit crates",
+      "PF_AwningCaseEnds"
+    ],
+    [
+      12,
+      516,
+      572,
+      "town-produce-flower-shopfront",
+      "Canvas valance, original articulated sprung arms and carriage; no supports among the fruit crates",
+      "PF_AwningFrontBar"
+    ],
+    [
+      12,
+      572,
+      1292,
+      "town-produce-flower-shopfront",
+      "Actual glass-front produce refrigerator on the side; shelves and recessed roll grips",
+      "PF_CoolShelf"
+    ],
+    [
+      12,
+      1292,
+      1364,
+      "town-produce-flower-shopfront",
+      "Actual glass-front produce refrigerator on the side; shelves and recessed roll grips",
+      "PF_CoolShelfClips"
+    ],
+    [
+      12,
+      1364,
+      1376,
+      "town-produce-flower-shopfront",
+      "Analogue service meter and separate period fluorescent tubes, not emissive painted walls",
+      "PF_BackLightBodies"
+    ],
+    [
+      12,
+      1376,
+      1420,
+      "town-produce-flower-shopfront",
+      "Analogue service meter and separate period fluorescent tubes, not emissive painted walls",
+      "PF_MeterBoard"
+    ],
+    [
+      12,
+      1420,
+      1536,
+      "town-produce-flower-shopfront",
+      "Analogue service meter and separate period fluorescent tubes, not emissive painted walls",
+      "PF_MeterFeed"
+    ],
+    [
+      12,
+      1536,
+      1560,
+      "town-produce-flower-shopfront",
+      "Analogue service meter and separate period fluorescent tubes, not emissive painted walls",
+      "PF_MeterFeedClips"
+    ],
+    [
+      12,
+      1560,
+      1632,
+      "town-produce-flower-shopfront",
+      "Analogue service meter and separate period fluorescent tubes, not emissive painted walls",
+      "PF_ShopLightBodies"
+    ],
+    [
+      12,
+      1632,
+      1824,
+      "town-produce-flower-shopfront",
+      "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "PF_Downpipe0"
+    ],
+    [
+      12,
+      1824,
+      2196,
+      "town-produce-flower-shopfront",
+      "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "PF_Downpipe0Clips"
+    ],
+    [
+      12,
+      2196,
+      2256,
+      "town-produce-flower-shopfront",
+      "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "PF_Downpipe0Hopper"
+    ],
+    [
+      12,
+      2256,
+      2316,
+      "town-produce-flower-shopfront",
+      "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "PF_Downpipe0Outlet"
+    ],
+    [
+      12,
+      2316,
+      2508,
+      "town-produce-flower-shopfront",
+      "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "PF_Downpipe1"
+    ],
+    [
+      12,
+      2508,
+      2880,
+      "town-produce-flower-shopfront",
+      "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "PF_Downpipe1Clips"
+    ],
+    [
+      12,
+      2880,
+      2940,
+      "town-produce-flower-shopfront",
+      "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "PF_Downpipe1Hopper"
+    ],
+    [
+      12,
+      2940,
+      3000,
+      "town-produce-flower-shopfront",
+      "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "PF_Downpipe1Outlet"
+    ],
+    [
+      12,
+      3000,
+      3332,
+      "town-produce-flower-shopfront",
+      "Drainage and working wash sink at rear of the shop, faucets and waste standpipe",
+      "PF_SinkTrap"
+    ],
+    [
+      13,
+      0,
+      52,
+      "town-produce-flower-shopfront",
+      "Canvas valance, original articulated sprung arms and carriage; no supports among the fruit crates",
+      "PF_AwningCloth"
+    ],
+    [
+      13,
+      52,
+      64,
+      "town-produce-flower-shopfront",
+      "Canvas valance, original articulated sprung arms and carriage; no supports among the fruit crates",
+      "PF_AwningValance"
+    ],
+    [
+      14,
+      0,
+      440,
+      "town-produce-flower-shopfront",
+      "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "PF_CounterBoards"
+    ],
+    [
+      14,
+      440,
+      500,
+      "town-produce-flower-shopfront",
+      "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "PF_CounterBody"
+    ],
+    [
+      14,
+      500,
+      608,
+      "town-produce-flower-shopfront",
+      "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "PF_CounterTop"
+    ],
+    [
+      14,
+      608,
+      716,
+      "town-produce-flower-shopfront",
+      "Open shelving over the stockroom service window, no duplicate baskets or fruit",
+      "PF_RackBoards"
+    ],
+    [
+      14,
+      716,
+      752,
+      "town-produce-flower-shopfront",
+      "Open shelving over the stockroom service window, no duplicate baskets or fruit",
+      "PF_RackStops"
+    ],
+    [
+      14,
+      752,
+      776,
+      "town-produce-flower-shopfront",
+      "Open shelving over the stockroom service window, no duplicate baskets or fruit",
+      "PF_WallShelves"
+    ],
+    [
+      15,
+      0,
+      224,
+      "town-produce-flower-shopfront",
+      "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "PF_Paper_Roll"
+    ],
+    [
+      15,
+      224,
+      252,
+      "town-produce-flower-shopfront",
+      "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "PF_Paper_Sheet"
+    ],
+    [
+      16,
+      0,
+      12,
+      "town-produce-flower-shopfront",
+      "Live-sized analogue tabletop scale and pan, cash drawer, wrapping paper and money dish on the actual donor counter",
+      "PF_Scale_Pointer"
+    ],
+    [
+      17,
+      0,
+      12,
+      "tokyo-machi-koba-workshop-kit",
+      "Original three-dimensional commercial sign housing and retaining brackets",
+      "SGN_Back"
+    ],
+    [
+      17,
+      12,
+      84,
+      "tokyo-machi-koba-workshop-kit",
+      "Original three-dimensional commercial sign housing and retaining brackets",
+      "SGN_Brackets"
+    ],
+    [
+      17,
+      84,
+      108,
+      "tokyo-machi-koba-workshop-kit",
+      "Original three-dimensional commercial sign housing and retaining brackets",
+      "SGN_Posts"
+    ],
+    [
+      18,
+      0,
+      336,
+      "tokyo-machi-koba-workshop-kit",
+      "Original three-dimensional commercial sign housing and retaining brackets",
+      "SGN_BracketBolts"
+    ],
+    [
+      19,
+      0,
+      12,
+      "tokyo-machi-koba-workshop-kit",
+      "Original signboard enamel face, locally relettered",
+      "SGN_Face"
+    ],
+    [
+      20,
+      0,
+      64,
+      "tokyo-machi-koba-workshop-kit",
+      "Original three-dimensional commercial sign housing and retaining brackets",
+      "SGN_Frame"
+    ],
+    [
+      21,
+      0,
+      276,
+      "Noto Serif CJK JP Bold (SIL OFL 1.1)",
+      "Original 4 mm enamel relief spelling 小松青果店; derived from licensed font outlines",
+      "小"
+    ],
+    [
+      21,
+      276,
+      883,
+      "Noto Serif CJK JP Bold (SIL OFL 1.1)",
+      "Original 4 mm enamel relief spelling 小松青果店; derived from licensed font outlines",
+      "松"
+    ],
+    [
+      21,
+      883,
+      1168,
+      "Noto Serif CJK JP Bold (SIL OFL 1.1)",
+      "Original 4 mm enamel relief spelling 小松青果店; derived from licensed font outlines",
+      "青"
+    ],
+    [
+      21,
+      1168,
+      1555,
+      "Noto Serif CJK JP Bold (SIL OFL 1.1)",
+      "Original 4 mm enamel relief spelling 小松青果店; derived from licensed font outlines",
+      "果"
+    ],
+    [
+      21,
+      1555,
+      1838,
+      "Noto Serif CJK JP Bold (SIL OFL 1.1)",
+      "Original 4 mm enamel relief spelling 小松青果店; derived from licensed font outlines",
+      "店"
+    ]
+  ],
+  "image_source_sizes": {
+    "0": [
+      "albedo",
+      2048,
+      2048
+    ],
+    "1": [
+      "physical",
+      2048,
+      2048
+    ],
+    "2": [
+      "albedo",
+      2048,
+      2048
+    ],
+    "3": [
+      "physical",
+      2048,
+      2048
+    ],
+    "4": [
+      "normal",
+      2048,
+      2048
+    ],
+    "5": [
+      "arm",
+      1024,
+      1024
+    ],
+    "6": [
+      "diff",
+      1024,
+      1024
+    ],
+    "7": [
+      "nor_gl",
+      1024,
+      1024
+    ],
+    "8": [
+      "albedo",
+      2048,
+      2048
+    ],
+    "9": [
+      "physical",
+      2048,
+      2048
+    ],
+    "10": [
+      "normal",
+      2048,
+      2048
+    ],
+    "11": [
+      "albedo",
+      2048,
+      2048
+    ],
+    "12": [
+      "physical",
+      2048,
+      2048
+    ],
+    "13": [
+      "physical",
+      2048,
+      2048
+    ],
+    "14": [
+      "albedo",
+      1024,
+      320
+    ],
+    "15": [
+      "albedo",
+      2048,
+      2048
+    ],
+    "16": [
+      "physical",
+      2048,
+      2048
+    ],
+    "17": [
+      "albedo",
+      2048,
+      2048
+    ],
+    "18": [
+      "physical",
+      2048,
+      2048
+    ],
+    "19": [
+      "albedo",
+      2048,
+      2048
+    ],
+    "20": [
+      "physical",
+      2048,
+      2048
+    ],
+    "21": [
+      "albedo",
+      2048,
+      2048
+    ]
+  },
+  "independently_measured_materials": [
+    {
+      "id": "plastered_wall",
+      "catalog": "https://polyhaven.com/a/plastered_wall",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "channel": "arm",
+      "file": "plastered_wall_arm.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plastered_wall/plastered_wall_arm_1k.jpg",
+      "sha256": "cd927f46fa85b7e5c1a9747b90258c505529d7347d5f4dd356ae0ed2bda34d4f",
+      "dimensions_metres": [
+        2.0,
+        2.0
+      ],
+      "authors": {
+        "Amal Kumar": "All"
+      },
+      "size": 624131,
+      "license_page": "https://polyhaven.com/license",
+      "page": "https://polyhaven.com/a/plastered_wall"
+    },
+    {
+      "id": "plastered_wall",
+      "catalog": "https://polyhaven.com/a/plastered_wall",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "channel": "diff",
+      "file": "plastered_wall_diff.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plastered_wall/plastered_wall_diff_1k.jpg",
+      "sha256": "73312ebb6eabc8e0a55addd8a82a8924bcd1e717b9488a887cc77f14b6ea554e",
+      "dimensions_metres": [
+        2.0,
+        2.0
+      ],
+      "authors": {
+        "Amal Kumar": "All"
+      },
+      "size": 617080,
+      "license_page": "https://polyhaven.com/license",
+      "page": "https://polyhaven.com/a/plastered_wall"
+    },
+    {
+      "id": "plastered_wall",
+      "catalog": "https://polyhaven.com/a/plastered_wall",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "channel": "nor_gl",
+      "file": "plastered_wall_nor_gl.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plastered_wall/plastered_wall_nor_gl_1k.jpg",
+      "sha256": "504e1f7baf4b68714c64b6670e7954bebe99efe31c49f7ce5a2089e4b76023b5",
+      "dimensions_metres": [
+        2.0,
+        2.0
+      ],
+      "authors": {
+        "Amal Kumar": "All"
+      },
+      "size": 1072153,
+      "license_page": "https://polyhaven.com/license",
+      "page": "https://polyhaven.com/a/plastered_wall"
+    }
+  ],
+  "position": [
+    -2.25,
+    0,
+    -64.67
+  ],
+  "yaw": 0,
+  "metric_adaptation": {
+    "donors": [
+      {
+        "slug": "town-produce-flower-shopfront",
+        "title": "Town Produce Flower Shopfront",
+        "description": "A realistic 3D model kit of a Japanese greengrocer and flower shop facade, with an awning. It is typical of local shopping streets and downtown neighborhoods. …",
+        "page": "https://3d.freegameui.net/en/models/town-produce-flower-shopfront",
+        "source": "https://3d-api.freegameui.net/files/models/town-produce-flower-shopfront/d1546df2af8c/glb.glb?dl=1",
+        "source_sha256": "d1546df2af8caa79eda49809226f06a623e0bdc7dfe8461190392bb81cea0917",
+        "bytes": 72322092,
+        "license": "CC0 1.0 Universal",
+        "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "license_page": "https://3d.freegameui.net/en/license",
+        "provider": "Free Game 3D Assets",
+        "source_preview": "https://3d-api.freegameui.net/files/models/town-produce-flower-shopfront/520a537e983c/poster.webp",
+        "asset_metadata": {
+          "generator": "Khronos glTF Blender I/O v5.2.40",
+          "version": "2.0",
+          "extras": {
+            "glb_slim": {
+              "version": 1,
+              "views_merged": true,
+              "oxipng_level": 2
+            }
+          }
+        }
+      },
+      {
+        "slug": "tokyo-machi-koba-workshop-kit",
+        "title": "Tokyo Machi Koba Workshop Kit",
+        "description": "A realistic 3D model kit of a small corrugated-metal machine workshop from Tokyo's old downtown, with a shutter and workshop equipment and props such as a lath…",
+        "page": "https://3d.freegameui.net/en/models/tokyo-machi-koba-workshop-kit",
+        "source": "https://3d-api.freegameui.net/files/models/tokyo-machi-koba-workshop-kit/e64c6683ee03/glb.glb?dl=1",
+        "source_sha256": "e64c6683ee038fb38eebbb2d18cfef20329152b80b6911cc320936c8afecced8",
+        "bytes": 125633484,
+        "license": "CC0 1.0 Universal",
+        "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "license_page": "https://3d.freegameui.net/en/license",
+        "provider": "Free Game 3D Assets",
+        "source_preview": "https://3d-api.freegameui.net/files/models/tokyo-machi-koba-workshop-kit/d42da6251f15/poster.webp",
+        "asset_metadata": {
+          "generator": "Khronos glTF Blender I/O v5.2.40",
+          "version": "2.0",
+          "extras": {
+            "glb_slim": {
+              "version": 1,
+              "views_merged": true,
+              "oxipng_level": 2
+            }
+          }
+        }
+      }
+    ],
+    "protected": "Existing floor, native cool stock platform/shelf, actual fruit, crates, price cards, shopkeeper and till actions are untouched. No duplicate produce, touch-screen or electronic point-of-sale from the donor.",
+    "sign": "小松青果店 / Komatsu greengrocer. Five separately extruded sign letters, 4 mm relief, Noto Serif CJK JP Bold (SIL OFL 1.1) against actual enamel face—not a billboard across the shop opening."
+  }
+}

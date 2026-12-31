@@ -1,0 +1,25 @@
+{
+  "slug": "house-tokyo-box-b-kit",
+  "title": "House Tokyo Box B Kit",
+  "description": "A realistic 3D model kit of a boxy, flat-roofed two-storey Japanese detached house, built with matching exterior and interior shells. It suits modern Tokyo res…",
+  "page": "https://3d.freegameui.net/en/models/house-tokyo-box-b-kit",
+  "source": "https://3d-api.freegameui.net/files/models/house-tokyo-box-b-kit/2517ae834a4e/glb.glb?dl=1",
+  "source_sha256": "2517ae834a4ec0118f956c8149b94fca67c75818bfabf81a321f4749bc27c92e",
+  "bytes": 74992716,
+  "license": "CC0 1.0 Universal",
+  "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "license_page": "https://3d.freegameui.net/en/license",
+  "provider": "Free Game 3D Assets",
+  "source_preview": "https://3d-api.freegameui.net/files/models/house-tokyo-box-b-kit/4f6259a35f2e/poster.webp",
+  "asset_metadata": {
+    "generator": "Khronos glTF Blender I/O v5.2.40",
+    "version": "2.0",
+    "extras": {
+      "glb_slim": {
+        "version": 1,
+        "views_merged": true,
+        "oxipng_level": 2
+      }
+    }
+  }
+}

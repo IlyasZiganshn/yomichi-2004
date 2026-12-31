@@ -1,0 +1,29 @@
+hoshino 55504 43 10451760
+{
+ "id": "aki-hoshino",
+ "sourceSha256": "9a40fbf8e1de4e43ad57d34917a123ffec93272c106166c1fc569f3e54036dff",
+ "refinedSha256": "c75a632eb3efd72cbddec62aff24449c516368156969d125283d2f102ac0c485",
+ "sourceAndNewMaterialGraphSha256": "a0398e448981c1d10bd1146573f85a8340d363c1cb8e91b0b83b065c21c86925",
+ "selection": {
+  "targetEdge": 0.55,
+  "minArea": 0.14,
+  "minAltitude": 0.18,
+  "excludedMaterials": [
+   "Scanned grey roofing ceramic surface"
+  ]
+ },
+ "modelTriangleCountBefore": 55504,
+ "modelTriangleCountAfter": 74114,
+ "targetPositionCountBefore": 68461,
+ "newVertexCount": 11289,
+ "coarsePlanarTriangleCount": 216,
+ "peakProcessMiB": 96.7,
+ "seconds": 0.52
+}
+yomichi/hoshino-copper-v5/verification/validate_refinement.py:17: DeprecationWarning: Arrays of 2-dimensional vectors are deprecated. Use arrays of 3-dimensional vectors instead. (deprecated in NumPy 2.0)
+  A=a.attr(old[k])[I].astype('f8');B=b.attr(new[k])[L].astype('f8');a0=np.cross(A[:,1]-A[:,0],A[:,2]-A[:,0]);b0=np.cross(B[:,1]-B[:,0],B[:,2]-B[:,0]);assert abs(a0.sum()-b0.sum())<=max(.00001,np.abs(a0).sum()*2e-6)
+independent 129 original attribute arrays 25 untouched primitives; all hashes/geometry/UV/materials PASS
+Exact raw/refined source GLBs reproduce.
+All shipping hashes reproduce.
+Output [isolated proof]/output
+Total sampled peak resident MiB 219.3 ; OS child high-water MiB 218.5

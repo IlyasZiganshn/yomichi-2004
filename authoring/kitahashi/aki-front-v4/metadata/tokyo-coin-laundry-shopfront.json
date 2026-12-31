@@ -1,0 +1,26 @@
+{
+  "slug": "tokyo-coin-laundry-shopfront",
+  "title": "Tokyo Coin Laundry Shopfront",
+  "description": "A modular 3D model of a Japanese coin laundry on the ground floor of a small mixed-use building, with washing machines and a glass storefront. It suits residen…",
+  "page": "https://3d.freegameui.net/en/models/tokyo-coin-laundry-shopfront",
+  "source": "https://3d-api.freegameui.net/files/models/tokyo-coin-laundry-shopfront/a20c0618c0f4/glb.glb?dl=1",
+  "source_sha256": "a20c0618c0f493ad31afb9aa78aa4f8369255b8099eefce7062a728f4052b000",
+  "bytes": 114334404,
+  "license": "CC0 1.0 Universal",
+  "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "license_page": "https://3d.freegameui.net/en/license",
+  "provider": "Free Game 3D Assets",
+  "catalog_entry_license": "CC0 on original model page",
+  "source_preview": "https://3d-api.freegameui.net/files/models/tokyo-coin-laundry-shopfront/b22faa2f5f9a/poster.webp",
+  "asset_metadata": {
+    "generator": "Khronos glTF Blender I/O v5.2.40",
+    "version": "2.0",
+    "extras": {
+      "glb_slim": {
+        "version": 1,
+        "views_merged": true,
+        "oxipng_level": 2
+      }
+    }
+  }
+}

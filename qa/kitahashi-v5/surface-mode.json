@@ -1,0 +1,7 @@
+{
+ "mode": "district-sh-only",
+ "experimentalVertexField": false,
+ "canonicalGeometry": "d6790c7c93ab813eab35fd451609b7d9fd41ad26e5eb58d8bc46903d1a5c9b4f",
+ "inputDigest": "9bd6f9a6779d82fd70e8db4cbe8633662688674b7b884a0a0c4021f3b86c9dd8",
+ "method": "Current measured mixed-scene HDR SH/GGX, four-bounce indirect, full legacy and solar fields. No per-vertex surface irradiance claimed."
+}

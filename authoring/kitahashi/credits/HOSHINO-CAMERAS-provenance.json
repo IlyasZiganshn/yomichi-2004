@@ -1,0 +1,157 @@
+[
+  {
+    "id": "camera-canon-ae1p",
+    "provenance": {
+      "creator": "Marc Sawyer",
+      "authorPage": "https://sketchfab.com/whitewashstudio",
+      "title": "Canon AE-1 Program 35mm Film Camera",
+      "sourcePage": "https://sketchfab.com/3d-models/canon-ae-1-program-35mm-film-camera-03b0ac7d99c44197a09640179f360f3c",
+      "artistStatement": "One of Canon's most popular film cameras. The AE-1 Program. Photogrammetry.",
+      "license": "CC Attribution",
+      "licenseURL": "http://creativecommons.org/licenses/by/4.0/",
+      "archive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-000/03b0ac7d99c44197a09640179f360f3c.glb",
+      "sha256": "d1535d624c7489181679d0dad50eaf07e2d68dfc0d326cd8ca6eb87db6437f7f",
+      "bytes": 3602852,
+      "triangles": 77532
+    },
+    "originalTotal": 77532,
+    "sourceSelected": 77532,
+    "triangles": 3500,
+    "bytes": 151660,
+    "sha256": "1d82f95369b600f6f648c8c150c3e8b7b75ed708c84c680ae7be09d716b994f6",
+    "metricSize": [
+      0.141,
+      0.089368,
+      0.091675
+    ],
+    "groundY": 0,
+    "axis": "Y up; frontage/lenses face local +Z",
+    "materialCount": 1,
+    "notes": "Marc Sawyer documented RealityCapture scan. Canon museum 141 mm body width; original silver-and-black AE-1 Program, 1981.",
+    "periodAndScaleReference": "https://global.canon/en/c-museum/product/film103.html"
+  },
+  {
+    "id": "camera-yashica-mat",
+    "provenance": {
+      "creator": "Dungar Singh Balecha",
+      "authorPage": "https://sketchfab.com/DungarSinghBalecha",
+      "title": "Yashica Mat - 124 G Camera",
+      "sourcePage": "https://sketchfab.com/3d-models/yashica-mat-124-g-camera-31564ba77f5a468c911c1573869b5f69",
+      "artistStatement": "Hey, new model here. An Yashica Mat - 124 G Camera\nModeled in Maya and baked in pixaflux.\nTexture in Substance painter.",
+      "license": "CC Attribution",
+      "licenseURL": "http://creativecommons.org/licenses/by/4.0/",
+      "archive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-066/31564ba77f5a468c911c1573869b5f69.glb",
+      "sha256": "45f1272ff4062199db2e7077b3d3d7c00e639a4995889cb0a77f19ce23ddf688",
+      "bytes": 5722784,
+      "triangles": 16780
+    },
+    "originalTotal": 16780,
+    "sourceSelected": 16780,
+    "triangles": 4200,
+    "bytes": 354976,
+    "sha256": "f7424e31e1076844b2c6e36d92495cbfe4c7e7e87c2232daf34b07f9be5dd2d0",
+    "metricSize": [
+      0.101103,
+      0.148,
+      0.114206
+    ],
+    "groundY": 0,
+    "axis": "Y up; frontage/lenses face local +Z",
+    "materialCount": 1,
+    "notes": "Original artist-modelled TLR. 148 mm height from Yashica MAT-124G instruction booklet.",
+    "periodAndScaleReference": "https://cameramanuals.org/yashica_pdf/yashica_mat-124g_66.pdf"
+  },
+  {
+    "id": "camera-baby-pearl",
+    "provenance": {
+      "creator": "Fujihiko Matsumoto",
+      "authorPage": "https://sketchfab.com/fujisan",
+      "title": "Konishiroku(Konica) Camera",
+      "sourcePage": "https://sketchfab.com/3d-models/konishirokukonica-camera-dedb1824608f420c9803ef8df51a3713",
+      "artistStatement": "BABY PEARL　1934-1950  \n\n1873:KONISHI-HONTEN Company opened.  \nAfter that, the company name was changed from KONISHIROKU Company to KONICA Company.  \n2",
+      "license": "CC Attribution",
+      "licenseURL": "http://creativecommons.org/licenses/by/4.0/",
+      "archive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-044/dedb1824608f420c9803ef8df51a3713.glb",
+      "sha256": "80f92493832f92c1d5725e259e8c23293cc16cb7bfc618f6b953a017d6139fdf",
+      "bytes": 6954612,
+      "triangles": 56688
+    },
+    "originalTotal": 56688,
+    "sourceSelected": 56688,
+    "triangles": 4058,
+    "bytes": 346884,
+    "sha256": "84c45209f43b6c268f2dc58c1845f72f5c8bf884ef04215ae331efbf0d4adf6e",
+    "metricSize": [
+      0.077097,
+      0.103,
+      0.086385
+    ],
+    "groundY": 0,
+    "axis": "Y up; frontage/lenses face local +Z",
+    "materialCount": 1,
+    "notes": "fujisan photogrammetry. Upright stored folding camera; 103 mm closed body long axis in this portrait stance. Recorded Japanese model launched 1934.",
+    "periodAndScaleReference": "https://sts.kahaku.go.jp/sts/detail.php?no=103310371037"
+  },
+  {
+    "id": "camera-asahi-h2",
+    "provenance": {
+      "creator": "Robin Vandenberghe",
+      "authorPage": "https://sketchfab.com/RobinVandenberghe",
+      "title": "Vintage Camera ~ Asahi Pentax H2",
+      "sourcePage": "https://sketchfab.com/3d-models/vintage-camera-asahi-pentax-h2-a2d73560b1a841b59875cf2581ffd8cf",
+      "artistStatement": "Vintage low poly camera made for the course Game Asset Pipeline.\nYou can use the bag and the camera separately.\nModeled in 3ds Max & texured in Substa",
+      "license": "CC Attribution",
+      "licenseURL": "http://creativecommons.org/licenses/by/4.0/",
+      "archive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-040/a2d73560b1a841b59875cf2581ffd8cf.glb",
+      "sha256": "830152dcde103a7129f12d20f02bd25dccb6ea4f29a74804e1b8f6cffd6c6b64",
+      "bytes": 7788740,
+      "triangles": 23206
+    },
+    "originalTotal": 23206,
+    "sourceSelected": 14846,
+    "triangles": 5210,
+    "bytes": 429908,
+    "sha256": "ede82ad3da74c559ba5e6c7353fa4826d792a467d95df004976bfa21fa4abb04",
+    "metricSize": [
+      0.151909,
+      0.099165,
+      0.088119
+    ],
+    "groundY": 0,
+    "axis": "Y up; frontage/lenses face local +Z",
+    "materialCount": 3,
+    "notes": "Source artist-modelled Asahi Pentax H2 in brown half-case; remove only unsupported loose ribbon and its fittings. 143 mm assumed period S2-family body width, not a vernier measurement.",
+    "periodAndScaleReference": "https://www.pentax-slr.com/71760545.html"
+  },
+  {
+    "id": "camera-olympus-film",
+    "provenance": {
+      "creator": "Epic_Tree_Store",
+      "authorPage": "https://sketchfab.com/johngreenstone",
+      "title": "Olympus Film Camera PBR Scan Project",
+      "sourcePage": "https://sketchfab.com/3d-models/olympus-film-camera-pbr-scan-project-aa843426948145aea7213ae6bf5d3bb6",
+      "artistStatement": "**★LIKE -> then download, please! :)**\n\nMy most advanced scan project! Enjoy please:)!\nFull process details topic: https://forum.sketchfab.com/t/olymp",
+      "license": "CC Attribution",
+      "licenseURL": "http://creativecommons.org/licenses/by/4.0/",
+      "archive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-053/aa843426948145aea7213ae6bf5d3bb6.glb",
+      "sha256": "7351bac8284174d82ca6d940006cff1742e90ef49c135cdb743ab717e8c64ad6",
+      "bytes": 18056332,
+      "triangles": 526871
+    },
+    "originalTotal": 526871,
+    "sourceSelected": 526871,
+    "triangles": 13748,
+    "bytes": 568388,
+    "sha256": "8d4d9716023a7742b60717cb5b2d9e90ed7c8cc36cf6a4fb2885675490e86acd",
+    "metricSize": [
+      0.136,
+      0.085601,
+      0.082116
+    ],
+    "groundY": 0,
+    "axis": "Y up; frontage/lenses face local +Z",
+    "materialCount": 4,
+    "notes": "Original photogrammetry of a period Olympus OM-system SLR with visible Zuiko Auto-S 50 mm f/1.8. Use 136 mm OM-family nominal body width; specific body suffix not identified.",
+    "periodAndScaleReference": "https://www.om-digitalsolutions.com/en/product-history/om-1/"
+  }
+]

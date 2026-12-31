@@ -1,0 +1,25 @@
+{
+  "slug": "room-dishes-kit",
+  "title": "Room Dishes Kit",
+  "description": "A realistic 3D model kit of Japanese tableware, including rice bowls, soup bowls, plates and donburi bowls. These small props suit kitchens, living rooms and t…",
+  "page": "https://3d.freegameui.net/en/models/room-dishes-kit",
+  "source": "https://3d-api.freegameui.net/files/models/room-dishes-kit/8c5157be1faf/glb.glb?dl=1",
+  "source_sha256": "8c5157be1faf8b666cde54743557f752694d3e517b16260f21eb19d3f39ff74f",
+  "bytes": 777868,
+  "license": "CC0 1.0 Universal",
+  "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "license_page": "https://3d.freegameui.net/en/license",
+  "provider": "Free Game 3D Assets",
+  "source_preview": "https://3d-api.freegameui.net/files/models/room-dishes-kit/769ef1c7d402/poster.webp",
+  "asset_metadata": {
+    "generator": "Khronos glTF Blender I/O v5.2.40",
+    "version": "2.0",
+    "extras": {
+      "glb_slim": {
+        "version": 1,
+        "views_merged": true,
+        "oxipng_level": 2
+      }
+    }
+  }
+}

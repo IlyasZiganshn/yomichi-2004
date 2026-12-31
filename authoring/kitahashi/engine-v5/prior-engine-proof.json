@@ -1,0 +1,172 @@
+{
+ "scope": "Prior isolated V4 physical SH-only scene, no V5 release claim. Software Chromium WebGL2; not user GPU or native iPhone.",
+ "priorCanonicalGeometry": "3b9ac5027ecbaa197dd3ce2716eb34d96031d8d250ff1459e6863ddfe113cade",
+ "packedTransport": {
+  "passed": true,
+  "reportSHA256": "57680f3cbea65d8ba4abd983a996557084ad98f46bdebda4b1e8b1e70bc0532c",
+  "normalModelTransferSavedBytes": 28701624,
+  "exactMatchedPairs": [
+   {
+    "path": "etc",
+    "view": "gate",
+    "differentPixels": 0,
+    "max": 0
+   },
+   {
+    "path": "etc",
+    "view": "photo",
+    "differentPixels": 0,
+    "max": 0
+   },
+   {
+    "path": "etc",
+    "view": "merchant",
+    "differentPixels": 0,
+    "max": 0
+   },
+   {
+    "path": "fallback",
+    "view": "gate",
+    "differentPixels": 0,
+    "max": 0
+   },
+   {
+    "path": "fallback",
+    "view": "photo",
+    "differentPixels": 0,
+    "max": 0
+   },
+   {
+    "path": "fallback",
+    "view": "merchant",
+    "differentPixels": 0,
+    "max": 0
+   }
+  ],
+  "paths": [
+   {
+    "mode": "embedded",
+    "forcedFallback": false,
+    "readySeconds": 4.6966056620003656,
+    "moved": 2.635199999999967,
+    "modelWireBytes": 59361957,
+    "fallbackWireBytes": 0,
+    "fallbackRequests": 0,
+    "actualPhoto": {
+     "sha256": "42867f72eec2c05ab193b0bbcded9222df94dce83bd6e2dd95955f947b3017ba",
+     "size": [
+      416,
+      234
+     ]
+    },
+    "passed": true,
+    "httpCount": 302,
+    "errors": 0,
+    "failedRequests": 0,
+    "nonLocal": 0
+   },
+   {
+    "mode": "packed",
+    "forcedFallback": false,
+    "readySeconds": 3.571338594999361,
+    "moved": 2.244677999999952,
+    "modelWireBytes": 30660333,
+    "fallbackWireBytes": 0,
+    "fallbackRequests": 0,
+    "actualPhoto": {
+     "sha256": "fc828ee23fb73e2b066903654c9e00442039d6657b44fd741a6e543164c65957",
+     "size": [
+      416,
+      234
+     ]
+    },
+    "passed": true,
+    "httpCount": 303,
+    "errors": 0,
+    "failedRequests": 0,
+    "nonLocal": 0
+   },
+   {
+    "mode": "embedded",
+    "forcedFallback": true,
+    "readySeconds": 5.013464073999785,
+    "moved": 3.1472339999999055,
+    "modelWireBytes": 59361957,
+    "fallbackWireBytes": 0,
+    "fallbackRequests": 0,
+    "actualPhoto": {
+     "sha256": "c7ad44151366facff28a93e3fc1c7891e3fe6e4dce7f73e8eef24e5d5b52e85f",
+     "size": [
+      416,
+      234
+     ]
+    },
+    "passed": true,
+    "httpCount": 288,
+    "errors": 0,
+    "failedRequests": 0,
+    "nonLocal": 0
+   },
+   {
+    "mode": "packed",
+    "forcedFallback": true,
+    "readySeconds": 5.071087882000029,
+    "moved": 3.0498779999998895,
+    "modelWireBytes": 30660333,
+    "fallbackWireBytes": 23002196,
+    "fallbackRequests": 6,
+    "actualPhoto": {
+     "sha256": "ee39ccfb7e54ce1e708cf8933f6ee0c9a2db66beb8a73a1c41c073a943549940",
+     "size": [
+      416,
+      234
+     ]
+    },
+    "passed": true,
+    "httpCount": 295,
+    "errors": 0,
+    "failedRequests": 0,
+    "nonLocal": 0
+   }
+  ]
+ },
+ "roadAblation": {
+  "passed": true,
+  "reportSHA256": "e411ea782bab5db060118839c707cdbc0aaf91bc321f0c8777592e0c44f93169",
+  "modes": 7,
+  "exactBaselineRGB": true,
+  "httpCount": 2093,
+  "cause": "Utility patch inside authored signed distance mask used low-detail legacy color and normal rather than measured aggregate; source V5 gives independent actual scan samples, normals and roughness; same metric footprint."
+ },
+ "geometricRoomSelector": {
+  "passed": true,
+  "reportSHA256": "f206b8ba139ffa761225e555c7316217857f290b0e49d8a2420d47737cd3ea73",
+  "sourceSHA256": "114dd4247dd3719aa2027564b21b693b25ab9cd8bfc5202b8817936db22aed44",
+  "ordinaryMoveMetres": 3.0926999999999696,
+  "ordinaryPhoto": {
+   "dimensions": [
+    672,
+    378
+   ],
+   "bytes": 549250,
+   "sha256": "3ef43b9526090f6e106beac25401b1981dc224988a6947ddf7808b7d421cf67a"
+  },
+  "httpCount": 604,
+  "fixedViews": 7,
+  "ceilingAdjacentPixelLumaBefore": [
+   2.8006245507685645,
+   4.268094488888888
+  ],
+  "ceilingAdjacentPixelLumaAfter": [
+   0.2500072743017969,
+   0.25355635555555556
+  ],
+  "unchangedMatchedViews": [
+   "imai-room",
+   "kikuya-room",
+   "merchant"
+  ],
+  "cause": "Legacy native smooth shader compared interpolated P.y exactly against ceiling plane at 3.150m. Roundoff switched indoor/outdoor GGX captures. View-oriented original geometric normal gives 12mm outward probe membership only. Original shading normal, reflection direction, continuous weights and geometry unchanged."
+ },
+ "facadeRayProofSHA256": "4c5f7bd8bbb058cb61862a952611c4da36acc4d0f190a04594ccbf7d551196d1"
+}

@@ -1,0 +1,13 @@
+{
+ "geometryDigest": "9bd6f9a6779d82fd70e8db4cbe8633662688674b7b884a0a0c4021f3b86c9dd8",
+ "legacyTriangles": 114694,
+ "spp": 20,
+ "originallyValidAndUnchanged": 220993,
+ "physicallyRestored": 3711163,
+ "missingNoPavement": 4,
+ "over10pctDifferentFrom5c": 1061353,
+ "staticImportedCasters": 0,
+ "bytes": 198836,
+ "sha256": "f367caab29ed9b662eee3a525195ffca4cf309d5d8faeb391895a33cca94c066",
+ "seconds": 41.42
+}

@@ -6,6 +6,7 @@ from pathlib import Path
 import sys,struct,json,math,gzip,io,hashlib,collections
 import numpy as np
 from PIL import Image
+from road_optical import pack as pack_road
 from scipy.spatial.transform import Rotation
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'infra'))
 from models import av
@@ -75,11 +76,12 @@ def run(d,out):
     else:
      a=q.get('yaw',0)/2;sc=q.get('scale',1);M=mat({'translation':q.get('position',[0]*3),'rotation':q.get('quaternion',[0,math.sin(a),0,math.cos(a)]),'scale':[sc]*3 if np.isscalar(sc)else sc})
     for nt,P,ids,norm,orig in geom:
-     X=M@nt;S=X[:3,:3];det=np.linalg.det(S);assert abs(det)>1e-12;pos=(P@S.T+X[:3,3])[ids];f=orig.copy()
+     X=M@nt;S=X[:3,:3];qscale=float(np.max(np.linalg.norm(S,axis=0)));assert qscale>0 and np.isfinite(qscale);det=np.linalg.det(S/qscale);assert np.isfinite(det) and abs(det)>1e-12,(model['id'],'ill-conditioned world matrix');pos=(P@S.T+X[:3,3])[ids];f=orig.copy()
      if norm is not None:
       normal=norm@np.linalg.inv(S);normal/=np.maximum(1e-10,np.linalg.norm(normal,axis=1,keepdims=True));f['norm'][:,:,:3]=np.round(normal[ids]*127).astype('i1')
      if det<0:pos=pos[:,[0,2,1]];f['uv']=f['uv'][:,:,[0,2,1],:];f['col']=f['col'][:,[0,2,1]];f['norm']=f['norm'][:,[0,2,1]]
      write(pos,f);counts[model['id']]+=len(pos)
  with (out/'optical-materials.bin').open('wb') as f:f.write(struct.pack('<4I',0x324d484b,len(matbins),len(imgs),sum(counts.values()))+b''.join(matbins));[f.write(i) for i in imgs]
- j={'inputDigest':crc.hexdigest(),'models':len(doc['models']),'instances':len(doc['instances']),'materials':len(matbins),'maps':len(imgs),'triangles':sum(counts.values()),'byModel':dict(counts),'materialNames':names,'maxMapDimension':256};(out/'capture-input.json').write_text(json.dumps(j,ensure_ascii=False,indent=1));print('Packed measured town',j['triangles'],'faces',j['materials'],'surface models',len(imgs),'sampled maps,key',j['inputDigest'][:16],flush=True);return j
+ road=pack_road(d,out,hashed)
+ j={'inputDigest':crc.hexdigest(),'measuredRoad':road,'models':len(doc['models']),'instances':len(doc['instances']),'materials':len(matbins),'maps':len(imgs),'triangles':sum(counts.values()),'byModel':dict(counts),'materialNames':names,'maxMapDimension':256};(out/'capture-input.json').write_text(json.dumps(j,ensure_ascii=False,indent=1));print('Packed measured town',j['triangles'],'faces',j['materials'],'surface models',len(imgs),'sampled maps,key',j['inputDigest'][:16],flush=True);return j
 if __name__=='__main__':run(*map(Path,sys.argv[1:3]))

@@ -1,0 +1,25 @@
+{
+  "slug": "tokyo-machi-koba-workshop-kit",
+  "title": "Tokyo Machi Koba Workshop Kit",
+  "description": "A realistic 3D model kit of a small corrugated-metal machine workshop from Tokyo's old downtown, with a shutter and workshop equipment and props such as a lath…",
+  "page": "https://3d.freegameui.net/en/models/tokyo-machi-koba-workshop-kit",
+  "source": "https://3d-api.freegameui.net/files/models/tokyo-machi-koba-workshop-kit/e64c6683ee03/glb.glb?dl=1",
+  "source_sha256": "e64c6683ee038fb38eebbb2d18cfef20329152b80b6911cc320936c8afecced8",
+  "bytes": 125633484,
+  "license": "CC0 1.0 Universal",
+  "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "license_page": "https://3d.freegameui.net/en/license",
+  "provider": "Free Game 3D Assets",
+  "source_preview": "https://3d-api.freegameui.net/files/models/tokyo-machi-koba-workshop-kit/d42da6251f15/poster.webp",
+  "asset_metadata": {
+    "generator": "Khronos glTF Blender I/O v5.2.40",
+    "version": "2.0",
+    "extras": {
+      "glb_slim": {
+        "version": 1,
+        "views_merged": true,
+        "oxipng_level": 2
+      }
+    }
+  }
+}

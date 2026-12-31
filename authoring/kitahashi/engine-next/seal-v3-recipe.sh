@@ -12,7 +12,7 @@ D=$(realpath "$1"); B=$(realpath "$2"); SKY=$(realpath "$3"); T=$(realpath -m "$
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
 # Executor-specific installed vendor path; otherwise install build dependencies
 # etcpak==0.9.15, numpy, Pillow in your own virtual environment first.
-if [[ -d /tmp/yomi-engine/vendor ]]; then export PYTHONPATH="/tmp/yomi-engine/vendor${PYTHONPATH:+:$PYTHONPATH}"; fi
+if [[ -n "${YOMI_VENDOR_DIR:-}" && -d "$YOMI_VENDOR_DIR" ]]; then export PYTHONPATH="$YOMI_VENDOR_DIR${PYTHONPATH:+:$PYTHONPATH}"; fi
 python - <<'PY'
 import etcpak, numpy, PIL, importlib.metadata
 assert importlib.metadata.version('etcpak')=='0.9.15'

@@ -1,0 +1,92 @@
+[
+  {
+    "id": 0,
+    "substrate": "Garden beds with fine earth",
+    "basalPoints": 24,
+    "rootMinusSubstrateM": [
+      -0.03376,
+      -0.02178
+    ],
+    "sourceWoodTriangles": 4299,
+    "lowClippedProjectedTriangles": 599,
+    "projectedBoundaryVertices": 1882,
+    "coveredByResult": 1882,
+    "solidRectangles": 39,
+    "metresPerTile": 0.05,
+    "maximumMeasuredColliderOvershootM": 0.086,
+    "pedestrianRadius": 0.21,
+    "physicalKeepClearMinX": 1.74
+  },
+  {
+    "id": 1,
+    "substrate": "Garden beds with fine earth",
+    "basalPoints": 28,
+    "rootMinusSubstrateM": [
+      -0.03053,
+      -0.01348
+    ],
+    "sourceWoodTriangles": 3233,
+    "lowClippedProjectedTriangles": 350,
+    "projectedBoundaryVertices": 1092,
+    "coveredByResult": 1092,
+    "solidRectangles": 2,
+    "metresPerTile": 0.05,
+    "maximumMeasuredColliderOvershootM": 0.0856,
+    "pedestrianRadius": 0.21,
+    "physicalKeepClearMinX": 2.34
+  },
+  {
+    "id": 2,
+    "substrate": "Garden beds with fine earth",
+    "basalPoints": 24,
+    "rootMinusSubstrateM": [
+      -0.02835,
+      -0.01827
+    ],
+    "sourceWoodTriangles": 4374,
+    "lowClippedProjectedTriangles": 823,
+    "projectedBoundaryVertices": 2585,
+    "coveredByResult": 2585,
+    "solidRectangles": 56,
+    "metresPerTile": 0.05,
+    "maximumMeasuredColliderOvershootM": 0.0856,
+    "pedestrianRadius": 0.21,
+    "physicalKeepClearMinX": 1.04
+  },
+  {
+    "id": 3,
+    "substrate": "Garden beds with fine earth",
+    "basalPoints": 28,
+    "rootMinusSubstrateM": [
+      -0.02998,
+      -0.02445
+    ],
+    "sourceWoodTriangles": 3233,
+    "lowClippedProjectedTriangles": 378,
+    "projectedBoundaryVertices": 1176,
+    "coveredByResult": 1176,
+    "solidRectangles": 2,
+    "metresPerTile": 0.05,
+    "maximumMeasuredColliderOvershootM": 0.076,
+    "pedestrianRadius": 0.21,
+    "physicalKeepClearMinX": 2.44
+  },
+  {
+    "id": 4,
+    "substrate": "Garden beds with fine earth",
+    "basalPoints": 28,
+    "rootMinusSubstrateM": [
+      -0.02357,
+      -0.01946
+    ],
+    "sourceWoodTriangles": 3291,
+    "lowClippedProjectedTriangles": 350,
+    "projectedBoundaryVertices": 1092,
+    "coveredByResult": 1092,
+    "solidRectangles": 3,
+    "metresPerTile": 0.05,
+    "maximumMeasuredColliderOvershootM": 0.0739,
+    "pedestrianRadius": 0.21,
+    "physicalKeepClearMinX": 2.59
+  }
+]

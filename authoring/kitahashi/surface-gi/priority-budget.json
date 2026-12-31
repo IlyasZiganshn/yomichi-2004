@@ -1,0 +1,47 @@
+{
+ "preRefinement": true,
+ "targets": [
+  {
+   "model": "arch-chuo",
+   "instance": 488,
+   "vertices": 74441,
+   "uniqueSides": 123234,
+   "draws": 12,
+   "longEdges": 10119
+  },
+  {
+   "model": "arch-kyoto-gate",
+   "instance": 498,
+   "vertices": 95056,
+   "uniqueSides": 153106,
+   "draws": 16,
+   "longEdges": 6858
+  },
+  {
+   "model": "aki-hinata",
+   "instance": 511,
+   "vertices": 7136,
+   "uniqueSides": 10512,
+   "draws": 12,
+   "longEdges": 1680
+  },
+  {
+   "model": "aki-hoshino",
+   "instance": 512,
+   "vertices": 63953,
+   "uniqueSides": 103052,
+   "draws": 35,
+   "longEdges": 15454
+  },
+  {
+   "model": "aki-kikuya",
+   "instance": 513,
+   "vertices": 52173,
+   "uniqueSides": 73976,
+   "draws": 21,
+   "longEdges": 9726
+  }
+ ],
+ "totalVertices": 292759,
+ "uniqueSides": 463880
+}
