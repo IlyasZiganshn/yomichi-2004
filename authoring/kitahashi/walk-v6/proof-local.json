@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "hashSHA256": "5402ad599de297b3136db19f6cc72787b5c004257658e46ddc264d07aa481507",
+  "withBobDistance": 10.296312000000146,
+  "withoutBobDistance": 4.222613829407704,
+  "bobYRange": 0.012929687967397463,
+  "disabledYRange": 0.0,
+  "standingEyeY": 1.6049970134202611,
+  "renderer": {
+    "name": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "error": 0,
+    "lost": false
+  },
+  "HTTPresponses": 306,
+  "badHTTP": 0,
+  "errors": [],
+  "failed": [],
+  "peopleRequests": [],
+  "trusted": true
+}

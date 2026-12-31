@@ -4,40 +4,79 @@
       "target": "assets/architecture/chuo-open.glb",
       "archiveParts": [
         {
-          "file": "source-archive/chuo-open-refined.glb.gz.part01",
+          "file": "source-archive/61d33ba53a4735a586e8.gz.part01",
           "bytes": 8388608,
-          "sha256": "7a2f8b16a340dcfede06c25d257e4000404e9f2b6134b5fa0ea11c8ba560ebd4"
+          "sha256": "33813d027cf270d5677f3c6165b533a1a8806692f95ca4ce01c1e614837a856f"
         },
         {
-          "file": "source-archive/chuo-open-refined.glb.gz.part02",
-          "bytes": 3705777,
-          "sha256": "ce7c5ab9b13aa3cc6d0f4712e070e406b4a34fe611595e98c647e42cd32e1a1f"
+          "file": "source-archive/61d33ba53a4735a586e8.gz.part02",
+          "bytes": 4018556,
+          "sha256": "16c5056c4732b25c36d2a2e35133df04be3a39fd952ac6ddde7b9e3f50451de4"
         }
       ],
-      "bytes": 19875920,
-      "sha256": "7684d67c6e75d049dfe7e271f56483318898dd7d40a5883fc6fd91f3e2435f70",
-      "archiveBytes": 12094385,
-      "archiveSHA256": "5fd8198f40a3aec67887aed09857a788df821b006a7c13cb0597aaae90990adc",
-      "sourceLineageArchive": "source-archive/chuo-open.glb.gz"
+      "bytes": 20974348,
+      "sha256": "61d33ba53a4735a586e81a78ce4a0e2d2a3e4ca0a7db3ae1f3b2da3d258cee27",
+      "archiveBytes": 12407164,
+      "archiveSHA256": "65cf6f1519d2b43c9475d569169f46ec31432571b850b24a5c9347d19dfdaeae",
+      "sourceLineageArchive": "source-archive/chuo-open.glb.gz",
+      "originalIndexCleanupSource": {
+        "target": "assets/architecture/chuo-open.glb",
+        "archiveParts": [
+          {
+            "file": "source-archive/chuo-open-refined.glb.gz.part01",
+            "bytes": 8388608,
+            "sha256": "7a2f8b16a340dcfede06c25d257e4000404e9f2b6134b5fa0ea11c8ba560ebd4"
+          },
+          {
+            "file": "source-archive/chuo-open-refined.glb.gz.part02",
+            "bytes": 3705777,
+            "sha256": "ce7c5ab9b13aa3cc6d0f4712e070e406b4a34fe611595e98c647e42cd32e1a1f"
+          }
+        ],
+        "bytes": 19875920,
+        "sha256": "7684d67c6e75d049dfe7e271f56483318898dd7d40a5883fc6fd91f3e2435f70",
+        "archiveBytes": 12094385,
+        "archiveSHA256": "5fd8198f40a3aec67887aed09857a788df821b006a7c13cb0597aaae90990adc",
+        "sourceLineageArchive": "source-archive/chuo-open.glb.gz"
+      }
     },
     {
       "target": "assets/architecture/aki-arakawa.glb",
       "archiveParts": [
         {
-          "file": "source-archive/aki-arakawa.glb.gz.part01",
+          "file": "source-archive/f96366039db8cb6c0486.gz.part01",
           "bytes": 8388608,
-          "sha256": "665bb366de5604aec1a8489e4ab5f2ac586796a354a53bc4eb9ecb7846b1d647"
+          "sha256": "c01790082d4c44895b0338e09ff0ccd4fb12cefefb78bf0a2ca7d4dc0f8164ac"
         },
         {
-          "file": "source-archive/aki-arakawa.glb.gz.part02",
-          "bytes": 3137720,
-          "sha256": "e41626024516f44cc28138400e8396597a1541acadaa116c76518979fcb7ab5c"
+          "file": "source-archive/f96366039db8cb6c0486.gz.part02",
+          "bytes": 3218244,
+          "sha256": "728c9101338e377a6d2ef9c4ebbf5162cdf94313005423156010595ed066727a"
         }
       ],
-      "bytes": 14387224,
-      "sha256": "2dfac22a72017ae4b157a7c71510776365662276efea50027ef2d8e8e297533a",
-      "archiveBytes": 11526328,
-      "archiveSHA256": "0fad5a88e8b16919df2c64b4ad34ddd05cf7878d412d60c4bc461369ae424399"
+      "bytes": 14492748,
+      "sha256": "f96366039db8cb6c04865b4ea57232f8726b4afd89dedc649c1f828b32f63f86",
+      "archiveBytes": 11606852,
+      "archiveSHA256": "d0458435eb60d46b20418035fb8cea909fceb005a172dd9e865e9b5890bf4e36",
+      "originalIndexCleanupSource": {
+        "target": "assets/architecture/aki-arakawa.glb",
+        "archiveParts": [
+          {
+            "file": "source-archive/aki-arakawa.glb.gz.part01",
+            "bytes": 8388608,
+            "sha256": "665bb366de5604aec1a8489e4ab5f2ac586796a354a53bc4eb9ecb7846b1d647"
+          },
+          {
+            "file": "source-archive/aki-arakawa.glb.gz.part02",
+            "bytes": 3137720,
+            "sha256": "e41626024516f44cc28138400e8396597a1541acadaa116c76518979fcb7ab5c"
+          }
+        ],
+        "bytes": 14387224,
+        "sha256": "2dfac22a72017ae4b157a7c71510776365662276efea50027ef2d8e8e297533a",
+        "archiveBytes": 11526328,
+        "archiveSHA256": "0fad5a88e8b16919df2c64b4ad34ddd05cf7878d412d60c4bc461369ae424399"
+      }
     },
     {
       "target": "aki-homes-v5/pack/architecture/aki-arakawa.glb",
@@ -76,15 +115,29 @@
       "target": "assets/architecture/aki-hoshino.glb",
       "archiveParts": [
         {
-          "file": "source-archive/c75a632eb3efd72cbdde.gz.part01",
-          "bytes": 8135640,
-          "sha256": "f082bf12891834816b7b3f04cb4654eab5920583e9536c6dfb704e45486721e4"
+          "file": "source-archive/f0449b4f59f466ef63fe.gz.part01",
+          "bytes": 8224464,
+          "sha256": "c676e6d7c89591e7d0ee470cbab72aaeb7175ad06ec7333ea7a9333e322cb463"
         }
       ],
-      "bytes": 12445988,
-      "sha256": "c75a632eb3efd72cbddec62aff24449c516368156969d125283d2f102ac0c485",
-      "archiveBytes": 8135640,
-      "archiveSHA256": "f082bf12891834816b7b3f04cb4654eab5920583e9536c6dfb704e45486721e4"
+      "bytes": 12588284,
+      "sha256": "f0449b4f59f466ef63fed79e6f569301dc97e11db7bc94d3a618f8f0ecd012b9",
+      "archiveBytes": 8224464,
+      "archiveSHA256": "c676e6d7c89591e7d0ee470cbab72aaeb7175ad06ec7333ea7a9333e322cb463",
+      "originalIndexCleanupSource": {
+        "target": "assets/architecture/aki-hoshino.glb",
+        "archiveParts": [
+          {
+            "file": "source-archive/c75a632eb3efd72cbdde.gz.part01",
+            "bytes": 8135640,
+            "sha256": "f082bf12891834816b7b3f04cb4654eab5920583e9536c6dfb704e45486721e4"
+          }
+        ],
+        "bytes": 12445988,
+        "sha256": "c75a632eb3efd72cbddec62aff24449c516368156969d125283d2f102ac0c485",
+        "archiveBytes": 8135640,
+        "archiveSHA256": "f082bf12891834816b7b3f04cb4654eab5920583e9536c6dfb704e45486721e4"
+      }
     },
     {
       "target": "hoshino-copper-v5/pack/architecture/aki-hoshino.glb",
