@@ -8,7 +8,7 @@ import {packets}from './chunks.js';
 import {planarGLSL,makePlanars} from './planars.mjs';
 import {daylightGain,transferGLSL} from './photographic.mjs';
 import {roughGLSL,loadRough} from './rough-ibl.mjs';
-import {probeGLSL,skyGLSL,loadOptics} from './optical-module.js';
+import {probeGLSL,skyGLSL,nightSkyDisplayGLSL,loadOptics} from './optical-module.js';
 import {normalize,cross,mul,look,persp,ortho}from './math.js';
 const SUN=normalize(PROFILE.solarDirection),WHITE=PROFILE.solarEoverPi;const II='#version 300 es\nprecision highp float;precision highp int;\n';
 const unpack=II+`layout(location=0)in vec3 aPos;layout(location=1)in vec4 aNormFlag;layout(location=2)in vec2 aUv;layout(location=3)in vec4 aColorTile;
@@ -52,10 +52,10 @@ if(kind==4){vec3 R=reflect(-V,N);vec3 glossy=yReflection(p,R,r);vec3 Fv=F0+(1.-F
 if(kind==1){float f=.04258+.95742*pow(1.-nv,5.);float R=2.*f/(1.+f);vec3 capture=yMirroredGlass(p,V,N,.07);float T=(1.-R)*.994;outColor=vec4(capture*R/max(1.-T,.00001),1.-T);return;}
 float depth=length(p-eye);L=mix(L,sky(normalize(p-eye)),1.-exp(-depth*.00085));outColor=vec4(max(L,vec3(0.)),1.);}`;
 const full=II+`out vec2 uv;void main(){vec2 p=vec2(float((gl_VertexID<<1)&2),float(gl_VertexID&2));uv=p;gl_Position=vec4(p*2.-1.,0.,1.);}`;
-const atmosphere=II+skyGLSL+`in vec2 uv;out vec4 o;uniform vec3 fw,rt,up,sunDir;uniform float aspect,tanF;void main(){vec2 k=uv*2.-1.;vec3 d=normalize(fw+rt*k.x*tanF*aspect+up*k.y*tanF);float g=max(dot(d,sunDir),0.);
+const atmosphere=II+nightSkyDisplayGLSL+`in vec2 uv;out vec4 o;uniform vec3 fw,rt,up,sunDir;uniform float aspect,tanF;void main(){vec2 k=uv*2.-1.;vec3 d=normalize(fw+rt*k.x*tanF*aspect+up*k.y*tanF);float g=max(dot(d,sunDir),0.);
 float antialias=max(.0000004,fwidth(g));float disk=smoothstep(.99998922-antialias,.99998922+antialias,g);
-vec3 s=ySky(d)+disk*vec3(0.000000000000,0.000000000000,0.000000000000);
-o=vec4(min(vec3(60000.),s),1.);}`;
+vec3 s=yNightSky(d)+disk*vec3(0.000000000000,0.000000000000,0.000000000000);
+o=vec4(min(vec3(60000.),s),0.);}`;
 const tonemap=II+transferGLSL+`in vec2 uv;out vec4 o;uniform sampler2D scene;uniform sampler2D meter;uniform vec2 viewUV;uniform float exposure;uniform float yScreenAA;
 vec3 mapPixel(vec2 q,float scale){vec2 t=1./vec2(textureSize(scene,0));return yPhotographic(texture(scene,clamp(q,t*.5,viewUV-t*.5)).rgb*scale);}
 float screenLuma(vec3 c){return dot(c,vec3(.299,.587,.114));}

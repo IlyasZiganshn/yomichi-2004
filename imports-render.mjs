@@ -69,23 +69,23 @@ void main(){if(dot(clip,vec4(wp,1.))<0.)discard;
  float sunFraction=disk.y>.999?disk.x:mix(oldVisible(wp,Ng)*importedVisibility(wp,Ng),disk.x,disk.y);
  float sh=sunFraction*crossingVisibility(wp,Ng);
  vec3 direct=sunRGB*nl*sh*((1.-F)*(1.-metal)*C.rgb+3.141593*D*Vis*F);
- ivec4 ids=ivec4(0);vec4 weights=vec4(1.,0.,0.,0.);if(iTownActive)weights=iWeights(wp+Ng*.08,Ng,ids);
+ TownBlend townField;if(iTownActive)townField=iWeights(wp+Ng*.08,Ng);
  if(iThinPass!=0){vec2 rt=iThinRT(dot(Ng,V),iThinIOR,iThinTau);if(iThinPass==1){outColour=vec4(vec3(rt.y),0.);return;}
-  vec2 ab=texture(yDFG,vec2(nv,r)).rg;vec3 reflected=iSpec(ids,weights,wp,reflect(-V,N),r)*(rt.x*clamp(ab.x+ab.y,0.,1.));
+  vec2 ab=texture(yDFG,vec2(nv,r)).rg;vec3 reflected=iSpec(townField,wp,reflect(-V,N),r)*(rt.x*clamp(ab.x+ab.y,0.,1.));
   float rr=iThinRT(vh,iThinIOR,iThinTau).x;vec3 directR=sunRGB*nl*sh*(3.141593*D*Vis*rr);
   outColour=vec4(max(vec3(0.),reflected+directR),0.);return;}
- vec2 nUV=yLatlong(N);vec3 E=iTownActive?iDiffuse(diffuseSH,ids,weights,N):mix(texture(diffuseSH,vec3(nUV,field.x)).rgb,texture(diffuseSH,vec3(nUV,field.y)).rgb,field.z);
+ vec2 nUV=yLatlong(N);vec3 E=iTownActive?iDiffuse(diffuseSH,townField,N):mix(texture(diffuseSH,vec3(nUV,field.x)).rgb,texture(diffuseSH,vec3(nUV,field.y)).rgb,field.z);
  // Perspective-correct irradiance evaluated at the authored smooth normal.
  // Exact two-sided surface selection. Only actual indirect diffuse changes.
  vec4 baked=vec4(0.);if(iContactOn!=0&&iChartEnabled>.5&&all(greaterThanEqual(iChartUV,vec2(0.))))baked=texture(iContactAtlas,vec3(iChartUV,gl_FrontFacing?0.:1.));
  // The measured field uses the actual authored smooth normal; reject extreme mapped normal deviation.
  baked*=smoothstep(.5,.8660254,dot(N,Ng));float measured=clamp(baked.a,0.,1.);E=E*(1.-measured)+baked.rgb;
  float ao=mix(1.,texture(aoTex,tx(3,uvSet.w)).r,material.w);vec3 ambient=C.rgb*(1.-f0)*(1.-metal)*E;
- if(isFoliage!=0){vec2 bUV=yLatlong(-N);vec3 back=iTownActive?iDiffuse(diffuseSH,ids,weights,-N):mix(texture(diffuseSH,vec3(bUV,field.x)).rgb,texture(diffuseSH,vec3(bUV,field.y)).rgb,field.z);
+ if(isFoliage!=0){vec2 bUV=yLatlong(-N);vec3 back=iTownActive?iDiffuse(diffuseSH,townField,-N):mix(texture(diffuseSH,vec3(bUV,field.x)).rgb,texture(diffuseSH,vec3(bUV,field.y)).rgb,field.z);
   // Modest thin-leaf transmission; pigment determines absorption, no emission.
   ambient+=.08*C.rgb*(back+sunRGB*max(dot(-N,sunDir),0.)*sh);}
  vec3 sp;
- if(iTownActive){vec2 ab=texture(yDFG,vec2(nv,r)).rg;sp=iSpec(ids,weights,wp,reflect(-V,N),r)*(f0*ab.x+ab.y);}
+ if(iTownActive){vec2 ab=texture(yDFG,vec2(nv,r)).rg;sp=iSpec(townField,wp,reflect(-V,N),r)*(f0*ab.x+ab.y);}
  else{sp=yRoughLight(wp,N,V,nv,max(.32,r),f0);
   if(r<.32){vec2 ab=texture(yDFG,vec2(nv,r)).rg;vec3 sharp=yReflection(wp,reflect(-V,N),r)*(f0*ab.x+ab.y);sp=mix(sharp,sp,smoothstep(.1,.32,r));}}
  // Measured diffuse already contains actual modeled contact occlusion.

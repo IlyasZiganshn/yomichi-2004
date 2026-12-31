@@ -291,8 +291,8 @@
       "sha256": "2bccfcad633d8547d56c0dff4e1e996bbab0e61869d7d1e71c3ba0ac35146e37"
     },
     "imports-render.mjs": {
-      "bytes": 29397,
-      "sha256": "8a4be66ce3152e2dad4ea29689e65f25d0b8a3a22053b0c9596b744e76d2d32a"
+      "bytes": 29357,
+      "sha256": "2bf959d11907662930127065bb522337848fc89ea1be8e396292f8e99c6dc0bc"
     },
     "imports/architecture/aki-arakawa.glb.gz": {
       "bytes": 1492501,
@@ -1930,6 +1930,18 @@
       "bytes": 1932,
       "sha256": "211a3b6b160a319bc814a75445e47d499fba776a59d2d74506a3320caa5d3183"
     },
+    "night-sky-cube.bin.gz": {
+      "bytes": 817947,
+      "sha256": "830c069724ca0b89f136409f9b508c1f4d8d56c27aa883eaf9dd390a088f9cb0"
+    },
+    "night-sky-cube.json": {
+      "bytes": 1516,
+      "sha256": "c438021f08f48ca14bfce25a90853d8716f346da45fa5c523de665ac39e49ff8"
+    },
+    "night-sky-cube.mjs": {
+      "bytes": 3536,
+      "sha256": "e46d2ea3a3a97b5dffc3c2d64449ce98d1a9ff3ea1d9db5532074f8126858202"
+    },
     "occluders.mjs": {
       "bytes": 1912,
       "sha256": "40d87376ca7291f659723a7eaa670c7a39249a208307257659ce3c96f36c4c0b"
@@ -1939,8 +1951,8 @@
       "sha256": "57ce541261e4f234a45c50b298f9535c21f6db72b30a625d934c76f433aa4719"
     },
     "optical-module.js": {
-      "bytes": 9458,
-      "sha256": "89171ca8b12229a8da1a84e186bcd775512cbd661ddecead588bb245ebca4851"
+      "bytes": 10907,
+      "sha256": "4317978794e39f61a0b1285b2c117a31384dca57d7d80c558f151bb465040b25"
     },
     "photographic.mjs": {
       "bytes": 764,
@@ -1975,8 +1987,8 @@
       "sha256": "061ed4ae7f8682ee7ff4fcf593f24da50f99afa6e665c7bef26a41cda6031d60"
     },
     "render.js": {
-      "bytes": 25588,
-      "sha256": "44a8c779896d89e8e1e2556672d62d1268dae842fb2c58fb70319aeeb16d77dd"
+      "bytes": 25625,
+      "sha256": "a2ab3dc222702a4b5325fb0919fcea47a4d93baf6df252f41c21264747a78387"
     },
     "rolling/rail-field.bin.gz": {
       "bytes": 638385,
@@ -2063,8 +2075,8 @@
       "sha256": "d6389a867751fcb3d317114ae74d9aed447ec2edb0e7d1ed3af249a55f51685e"
     },
     "town-field.mjs": {
-      "bytes": 5776,
-      "sha256": "4d9470ba72de2dbfbe2f4156a905f440b7feede949d4a72d89aed42cb43f6d5a"
+      "bytes": 8087,
+      "sha256": "6e0ec48b671621e683c73b1647b07864d783d32e9f0ee231de382c0e06b8907d"
     },
     "verified-fallback.mjs": {
       "bytes": 1570,
