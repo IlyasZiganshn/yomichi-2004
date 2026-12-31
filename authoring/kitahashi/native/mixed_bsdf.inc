@@ -8,17 +8,50 @@ struct Rgba{V rgb;float a;};struct Texture{int W=0,H=0;vector<uint8_t> rgb;};
 struct Sur{V c,n,ng,em,F0,kd,tr;float rough;bool unlit;};
 float sat(float v){return std::clamp(v,0.f,1.f);}V from(const float*x){return{x[0],x[1],x[2]};}V unit{1,1,1};
 #include "road_material.inc"
+// Mixed transport has no historical O(N*spp) linked-radiosity allocation.
+constexpr size_t kMixedFaceLimit=3500000;
+uint64_t mixedFileBytes(const string& p,bool optional=false){
+ std::ifstream f(p,std::ios::binary|std::ios::ate);if(!f){if(optional)return 0;throw std::runtime_error("missing mixed file: "+p);}
+ auto n=f.tellg();if(n<0)throw std::runtime_error("invalid mixed file size: "+p);return uint64_t(std::streamoff(n));
+}
+void mixedAllocationGuard(const string&scene,const string&side){
+ const uint64_t MiB=1048576ull,bytes=mixedFileBytes(scene);
+ if(!bytes||bytes%48||bytes/48>kMixedFaceLimit)throw std::runtime_error("mixed input exceeds 3.5M/invalid triangle ABI");
+ const uint64_t n=bytes/48,mat=mixedFileBytes(side+"/optical-materials.bin"),faces=mixedFileBytes(side+"/face-info.bin"),road=mixedFileBytes(side+"/road-optical.bin",true);
+ if(faces!=n*sizeof(MRFace)||mat<16)throw std::runtime_error("mixed face sidecar size mismatch");
+ uint32_t info[4];std::ifstream m(side+"/optical-materials.bin",std::ios::binary);
+ if(!m.read((char*)info,16)||info[0]!=0x324d484b||!info[1]||info[1]>20000||info[2]>4000||info[3]!=n||mat<16+uint64_t(info[1])*sizeof(MRMat))throw std::runtime_error("invalid mixed material table header");
+ if(road&&road!=16ull+5ull*1024*1024*4)throw std::runtime_error("invalid road sidecar size");
+ if(std::getenv("YOMI_REFERENCE_MAPS")||std::ifstream(scene+".alpha-uv.f32").good()||std::ifstream(scene+".alpha.u8").good())throw std::runtime_error("unexpected legacy maps/coverage in measured mixed scene");
+ // Full reserved geometry arrays, decoded texture byte upper bound, road and
+ // 128 MiB capture/thread/allocator reserve. Never silently drop geometry.
+ const uint64_t budget=n*(sizeof(Tri)+sizeof(int)+sizeof(Node)+sizeof(MRFace)+1ull)+mat+road+128*MiB;
+ if(budget>1536*MiB)throw std::runtime_error("mixed scene exceeds bounded 1536 MiB native optical allocation estimate");
+}
+// Explicit neutral, incoherent absorbing thin dielectric sheet. Alpha4 is
+// never inferred from ordinary BLEND. The source tag calibrates opticalDepth
+// (dimensionless single-pass normal Beer optical depth) from source alpha.
+struct ThinRT{float R,T;};
+ThinRT thinRT(float incidence,float ior,float tau){
+ double c=std::clamp(std::abs(double(incidence)),0.,1.),n=ior;
+ if(c<=1e-7)return {1,0};
+ double ct=std::sqrt(std::max(0.,1-(1-c*c)/(n*n)));
+ double rs=(c-n*ct)/(c+n*ct),rp=(n*c-ct)/(n*c+ct),F=.5*(rs*rs+rp*rp);
+ if(F>=1-1e-12)return {1,0};double A=std::exp(-double(tau)/std::max(ct,1e-3)),D=(1-F)*(1-F),den=1-F*F*A*A;
+ double R=F+D*F*A*A/den,T=D*A/den;
+ return {float(std::clamp(R,0.,1.)),float(std::clamp(T,0.,std::max(0.,1.-R)))};
+}
 struct Scene:World{
  vector<MRFace> faces;vector<MRMat> mats;vector<Texture> tex;float lut[256];RoadOptical road;
- void setup(const string& scene,const string& side,const string& skyFile){load(scene,"-",skyFile);for(int i=0;i<256;i++)lut[i]=linear(i/255.f);
- std::ifstream m(side+"/optical-materials.bin",std::ios::binary),f(side+"/face-info.bin",std::ios::binary);uint32_t info[4];if(!m.read((char*)info,16)||info[0]!=0x324d484b||info[1]>20000||info[2]>4000||info[3]!=tri.size())throw std::runtime_error("material table doesn't describe the scene");mats.resize(info[1]);faces.resize(info[3]);if(!m.read((char*)mats.data(),mats.size()*sizeof(MRMat))||!f.read((char*)faces.data(),faces.size()*sizeof(MRFace))||f.peek()!=EOF)throw std::runtime_error("bad per-face data");for(unsigned i=0;i<info[2];i++){Texture t;uint32_t a[2];if(!m.read((char*)a,8)||!a[0]||!a[1]||a[0]>2048||a[1]>2048)throw std::runtime_error("bad mip shape");t.W=a[0];t.H=a[1];t.rgb.resize(size_t(t.W)*t.H*4);if(!m.read((char*)t.rgb.data(),t.rgb.size()))throw std::runtime_error("texture truncated");tex.emplace_back(std::move(t));}if(m.peek()!=EOF)throw std::runtime_error("trailing surface data");for(auto& x:mats)for(auto& b:x.maps)if(b.ix< -1||b.ix>=int(tex.size())||(b.uv!=0&&b.uv!=1))throw std::runtime_error("invalid texture slot");for(auto& x:faces)if(x.mi<0||x.mi>=int(mats.size()))throw std::runtime_error("invalid material on geometry");road.load(side+"/road-optical.bin");}
+ void setup(const string& scene,const string& side,const string& skyFile){mixedAllocationGuard(scene,side);load(scene,"-",skyFile,kMixedFaceLimit);for(int i=0;i<256;i++)lut[i]=linear(i/255.f);
+ std::ifstream m(side+"/optical-materials.bin",std::ios::binary),f(side+"/face-info.bin",std::ios::binary);uint32_t info[4];if(!m.read((char*)info,16)||info[0]!=0x324d484b||info[1]>20000||info[2]>4000||info[3]!=tri.size())throw std::runtime_error("material table doesn't describe the scene");mats.resize(info[1]);faces.resize(info[3]);if(!m.read((char*)mats.data(),mats.size()*sizeof(MRMat))||!f.read((char*)faces.data(),faces.size()*sizeof(MRFace))||f.peek()!=EOF)throw std::runtime_error("bad per-face data");for(unsigned i=0;i<info[2];i++){Texture t;uint32_t a[2];if(!m.read((char*)a,8)||!a[0]||!a[1]||a[0]>2048||a[1]>2048)throw std::runtime_error("bad mip shape");t.W=a[0];t.H=a[1];t.rgb.resize(size_t(t.W)*t.H*4);if(!m.read((char*)t.rgb.data(),t.rgb.size()))throw std::runtime_error("texture truncated");tex.emplace_back(std::move(t));}if(m.peek()!=EOF)throw std::runtime_error("trailing surface data");for(auto& x:mats){if(x.alpha<0||x.alpha>4||(x.alpha==4&&(!x.ds||!std::isfinite(x.ior)||x.ior<1.0001f||x.ior>2.5f||!std::isfinite(x.reserved)||x.reserved<0||x.reserved>32.f||x.metal!=0||x.maps[0].ix>=0)))throw std::runtime_error("invalid tagged thin dielectric");}for(auto& x:mats)for(auto& b:x.maps)if(b.ix< -1||b.ix>=int(tex.size())||(b.uv!=0&&b.uv!=1))throw std::runtime_error("invalid texture slot");for(auto& x:faces)if(x.mi<0||x.mi>=int(mats.size()))throw std::runtime_error("invalid material on geometry");road.load(side+"/road-optical.bin");}
  static int wrap(int x,int extent,int mode){if(mode==33071)return std::clamp(x,0,extent-1);if(mode==33648){int a=x%(2*extent);if(a<0)a+=2*extent;return a<extent?a:2*extent-1-a;}int a=x%extent;return a<0?a+extent:a;}
  Rgba sample(const MRBinding& bind,const MRFace& f,float u,float v,bool srgb=false)const{if(bind.ix<0)return {unit,1};const auto& t=tex[bind.ix];auto uv=f.uv[bind.uv];float q=1-u-v,U=q*uv[0][0]+u*uv[1][0]+v*uv[2][0],Vv=q*uv[0][1]+u*uv[1][1]+v*uv[2][1];float x=(bind.m[0]*U+bind.m[1]*Vv+bind.m[2])*t.W-.5f,y=(bind.m[3]*U+bind.m[4]*Vv+bind.m[5])*t.H-.5f;int ix=std::floor(x),iy=std::floor(y);float rx=x-ix,ry=y-iy,C[4]={};int xx[2]={wrap(ix,t.W,bind.ws),wrap(ix+1,t.W,bind.ws)},yy[2]={wrap(iy,t.H,bind.wt),wrap(iy+1,t.H,bind.wt)};
  for(int j=0;j<2;j++)for(int i=0;i<2;i++){float k=(j?ry:1-ry)*(i?rx:1-rx);auto p=&t.rgb[4*(yy[j]*t.W+xx[i])];for(int e=0;e<3;e++)C[e]+=k*(srgb?lut[p[e]]:p[e]/255.f);C[3]+=k*(p[3]/255.f);}return {{C[0],C[1],C[2]},C[3]};}
  float alpha(const Hit& h)const{auto& f=faces[h.id];auto& m=mats[f.mi];auto& b=m.maps[0];return sat(m.base[3]*(((1-h.u-h.v)*f.col[0][3]+h.u*f.col[1][3]+h.v*f.col[2][3])/255.f)*(b.ix<0?1.f:sample(b,f,h.u,h.v).a));}
  Hit visible(V p,V d,int skip=-1)const{float distance=0;for(int i=0;i<48;i++){auto h=intersect(p,d,skip);if(h.id<0)return h;auto&m=mats[faces[h.id].mi];if((m.ds||dot(tri[h.id].n,d)<0)&&(m.alpha!=1||alpha(h)>=m.cut)){h.t+=distance;return h;}float step=h.t+bias*.45f;p=p+d*step;distance+=step;skip=h.id;}return {};}
- float firstOpaqueRange(V p,V d)const{float dist=0;int skip=-1;for(int j=0;j<32;j++){auto h=visible(p,d,skip);if(h.id<0)return 400;auto& m=mats[faces[h.id].mi];dist+=h.t;if(m.alpha!=3&&(m.alpha!=2||alpha(h)>=.5f))return std::min(400.f,std::max(.018f,dist));p=p+d*(h.t+bias);dist+=bias;skip=h.id;}return std::clamp(dist,.018f,400.f);}
- float direct(V p,V d,int skip)const{float tr=1;for(int i=0;i<36;i++){auto h=visible(p,d,skip);if(h.id<0)return tr;auto& m=mats[faces[h.id].mi];if(m.alpha==3)tr*=sheetT(1,dot(tri[h.id].n,d));else if(m.alpha==2)tr*=1-alpha(h);else return 0; if(tr<.0001f)return 0;p=p+d*(h.t+bias);skip=h.id;}return 0;}
+ float firstOpaqueRange(V p,V d)const{float dist=0;int skip=-1;for(int j=0;j<32;j++){auto h=visible(p,d,skip);if(h.id<0)return 400;auto& m=mats[faces[h.id].mi];dist+=h.t;if(m.alpha!=3&&m.alpha!=4&&(m.alpha!=2||alpha(h)>=.5f))return std::min(400.f,std::max(.018f,dist));p=p+d*(h.t+bias);dist+=bias;skip=h.id;}return std::clamp(dist,.018f,400.f);}
+ float direct(V p,V d,int skip)const{float tr=1;for(int i=0;i<36;i++){auto h=visible(p,d,skip);if(h.id<0)return tr;auto& m=mats[faces[h.id].mi];if(m.alpha==3)tr*=sheetT(1,dot(tri[h.id].n,d));else if(m.alpha==4)tr*=thinRT(dot(tri[h.id].n,d),m.ior,m.reserved).T;else if(m.alpha==2)tr*=1-alpha(h);else return 0; if(tr<.0001f)return 0;p=p+d*(h.t+bias);skip=h.id;}return 0;}
  Sur surface(Hit h,V d)const{const auto&t=tri[h.id];const auto&f=faces[h.id];const auto&m=mats[f.mi];const float u=h.u,v=h.v,a=1-u-v;V N{};float C[3];for(int j=0;j<3;j++){float ns=(f.normal[0][j]*a+f.normal[1][j]*u+f.normal[2][j]*v)/127.f;if(j==0)N.x=ns;else if(j==1)N.y=ns;else N.z=ns;C[j]=(f.col[0][j]*a+f.col[1][j]*u+f.col[2][j]*v)/255.f;}
  V authorN=dot(N,N)>.04f?norm(N):t.n;bool back=dot(t.n,d)>0;V ng=back?t.n*(-1):t.n;if(back)N=N*(-1);N=dot(N,N)>.04?norm(N):ng;if(dot(N,d)>=-.001f)N=ng;
  V c=from(C)*from(m.base);auto base=sample(m.maps[0],f,u,v,m.old<0);auto mr=sample(m.maps[1],f,u,v).rgb;
@@ -30,11 +63,27 @@ struct Scene:World{
  if(road.active&&legacy&&m.tile==1&&authorN.y>.78f){V P=t.a+t.e*u+t.f*v;if(P.y<.6f){road.measure(P,authorN,c,N,rough);if(dot(N,d)>=-.001f||dot(N,ng)<.012f)N=ng;}}
  float f0=legacy?.038f:std::pow((m.ior-1)/(m.ior+1),2);V F0=legacy&&m.old==4?V{.38f,.38f,.38f}*.65f+c*.35f:unit*f0*(1-metal)+c*metal;V tr=m.fol?(legacy?transmit(c):c*.08f):V{};V kd=c*(unit-F0)*(1-metal),em=from(m.em)*sample(m.maps[3],f,u,v,true).rgb;
  return {c,N,ng,em,F0,kd,tr,std::clamp(rough,.045f,1.f),bool(m.unlit)};}
- V trace(V o,V d,Sampler& g,int numDiffuse)const{V L{},through=unit;int skip=-1,scatters=0;for(int step=0;step<36;step++){
+ V trace(V o,V d,Sampler& g,int numDiffuse,int initialSkip=-1)const{V L{},through=unit;int skip=initialSkip,scatters=0;for(int step=0;step<36;step++){
   auto h=visible(o,d,skip);if(h.id<0)return L+through*sky.at(d);const auto&t=tri[h.id];auto&m=mats[faces[h.id].mi];V P=o+d*h.t;
   if(m.alpha==3){float F=interfaceF(dot(t.n,d)),R=2*F/(1+F);if(g.next()<R){d=d-t.n*(2*dot(t.n,d));}else through=through*.994f;o=P+d*bias;skip=h.id;continue;}
+  if(m.alpha==4){
+   V n=dot(d,t.n)<0?t.n:t.n*(-1.f),Vw=d*(-1.f);float nv=std::max(.001f,dot(n,Vw));
+   auto rt=thinRT(dot(n,Vw),m.ior,m.reserved);float choice=g.next();
+   if(choice>=rt.R+rt.T)return L; // absorption, no fictitious diffuse
+   if(choice<rt.R){
+    // Macro exact slab reflectance; effective source-rough GGX lobe. Runtime
+    // uses the same R * prefiltered GGX/DFG, straight transmission (no rough volume).
+    float r=std::clamp(m.rough,.045f,1.f),a2=r*r*r*r,u=g.next(),phi=TAU*g.next(),ct=std::sqrt((1-u)/(1+(a2-1)*u)),st=std::sqrt(std::max(0.f,1-ct*ct));
+    Basis b(n);V H=norm(n*ct+(b.x*std::cos(phi)+b.y*std::sin(phi))*st);float vh=dot(Vw,H);
+    d=H*(2*vh)-Vw;float no=dot(n,d);if(vh<=0||no<=0)return L;
+    // Height-correlated Smith visibility (same macro-R policy as runtime).
+    float joint=.5f/std::max(1e-8f,no*std::sqrt(nv*nv*(1-a2)+a2)+nv*std::sqrt(no*no*(1-a2)+a2));
+    through=through*(4.f*joint*no*vh/std::max(1e-8f,ct));
+   }
+   o=P+d*bias;skip=h.id;continue;
+  }
   if(m.alpha==2&&g.next()>=alpha(h)){o=P+d*bias;skip=h.id;continue;}
-  auto s=surface(h,d);if(s.unlit)return L+through*s.c;L=L+through*s.em;V n=s.n,ng=s.ng,Vw=d*(-1.f);float nv=std::max(.001f,dot(n,Vw)),aa=s.rough*s.rough,a2=aa*aa;V sd=sb.dir(g.next(),g.next(),std::tan(discRadius));float nl=std::max(0.f,dot(n,sd));
+  auto s=surface(h,d);if(s.unlit)return L+through*s.c*radianceScale;L=L+through*s.em*radianceScale;V n=s.n,ng=s.ng,Vw=d*(-1.f);float nv=std::max(.001f,dot(n,Vw)),aa=s.rough*s.rough,a2=aa*aa;V sd=sb.dir(g.next(),g.next(),std::tan(discRadius));float nl=std::max(0.f,dot(n,sd));
   auto fr=[&](float vh){return s.F0+(unit-s.F0)*std::pow(1-sat(vh),5.f);};auto smith=[&](float x){return 2*x/std::max(.00001f,x+std::sqrt(a2+(1-a2)*x*x));};
   if(nl>0&&dot(ng,sd)>0){V H=norm(Vw+sd);float nh=std::max(0.f,dot(n,H)),dn=nh*nh*(a2-1)+1,D=a2/(PI*std::max(1.e-12f,dn*dn)),vis=.5f/std::max(1e-5f,nl*std::sqrt(nv*nv*(1-a2)+a2)+nv*std::sqrt(nl*nl*(1-a2)+a2));V v=s.kd+fr(dot(Vw,H))*(PI*D*vis);L=L+through*(sunOverPi*v)*(nl*direct(P+ng*bias,sd,h.id));}
   if(lum(s.tr)>0.f&&dot(ng,sd)<0){L=L+through*s.tr*sunOverPi*(std::max(0.f,-dot(n,sd))*direct(P-ng*bias,sd,h.id));}

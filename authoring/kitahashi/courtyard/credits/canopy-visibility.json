@@ -251,8 +251,8 @@
     {
       "asset": "courtyard/climbing-ivy.glb",
       "authoredInputSHA256": "f90c24bac40b7719bd580f502b719e6347a2447d84cce4ccc59c26557255578b",
-      "modelForNativeCaptureAndGPUCookSHA256": "e8596ac062a27ed5c82fc3ecc94ecbf713610c47f589978a15f7d2d4fd869252",
-      "modelBytes": 87616,
+      "modelForNativeCaptureAndGPUCookSHA256": "54e868e43b3cd9448183175ecda6ee5bef9e3f26b83e5300dd4c18ada142d9c9",
+      "modelBytes": 126468,
       "triangles": 1264,
       "raysPerSample": 80,
       "uniquePositionNormals": 1625,
@@ -268,19 +268,20 @@
       ],
       "upstreamFileHashes": {
         "ivy.glb": "ff810995a5e478d3834e22abfa7032f85e23ca4a857a6a2db597efe9d17b8b2e"
-      }
+      },
+      "beforeV6OrphanCompactionSHA256": "e8596ac062a27ed5c82fc3ecc94ecbf713610c47f589978a15f7d2d4fd869252"
     },
     {
       "asset": "courtyard/summer-wisteria.glb",
       "authoredInputSHA256": "fac353a6ff10a46facbe2824050df9a10603ad7039355296a044c624731d9d52",
-      "modelForNativeCaptureAndGPUCookSHA256": "03fa58b5be5627888bc010930b4f916e641c0142544dbdfd3f0330c746de7df6",
-      "modelBytes": 1630088,
+      "modelForNativeCaptureAndGPUCookSHA256": "dd43d638abc015d90368a824459c919fe544cb4e93249045a12acd33b4b66b28",
+      "modelBytes": 2646312,
       "triangles": 40198,
       "raysPerSample": 80,
       "uniquePositionNormals": 32647,
       "upstreamSources": [
         {
-          "name": "CC0 フジ 藤 Japanese Wisteria, Wisteria floribund",
+          "name": "CC0 \u30d5\u30b8 \u85e4 Japanese Wisteria, Wisteria floribund",
           "author": "ffish.asia / floraZia.com",
           "source": "https://sketchfab.com/3d-models/cc0-japanese-wisteria-wisteria-floribund-b1d89a4c913c4ca192533bbca8a4d448",
           "license": "CC0-1.0",
@@ -300,7 +301,8 @@
         "bark/sakura_bark_Diffuse.jpg": "07005839dad2b6f729fbcd1b7cf7260819e92b7b4e95bb241452b559dddb6e09",
         "bark/sakura_bark_nor_gl.jpg": "01c142d8547ff40219a4abca599842a990aceb4495984bc65aa744f677dd9cc1",
         "bark/sakura_bark_arm.jpg": "6818b30aced4603a5b581da2e2bac850179123baef670df55a8c8b22fd40fc4b"
-      }
+      },
+      "beforeV6OrphanCompactionSHA256": "03fa58b5be5627888bc010930b4f916e641c0142544dbdfd3f0330c746de7df6"
     }
   ],
   "triangles": 131475,

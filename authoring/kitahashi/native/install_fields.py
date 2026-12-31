@@ -18,10 +18,10 @@ def main():
   source=src/name;assert source.is_file() and h(source)==expect,f'Wrong checksum {name}';files.append((source,dest/name))
  for n,x in r['sha256'].items():assert h(cap/n)==x,f'Bad raw capture {n}'
  if q.legacy:
-  src=q.legacy.resolve();ql=json.loads((src/'legacy-field-report.json').read_text());assert ql['inputDigest']==r['geometryDigest'];edges=json.loads((src/'receiver-seam-audit.json').read_text());assert edges['town']['newP90']<=edges['town']['oldP90']+.002,'Legacy edge regression'
+  src=q.legacy.resolve();ql=json.loads((src/'legacy-field-report.json').read_text());assert ql['inputDigest']==r['geometryDigest'] and ql.get('lightingProfile')==r.get('lightingProfile');edges=json.loads((src/'receiver-seam-audit.json').read_text());assert edges['town']['newP90']<=edges['town']['oldP90']+.002,'Legacy edge regression'
   for n,x in ql['hashes'].items():stage(src,d,n,x)
  if q.ground:
-  src=q.ground.resolve();qg=json.loads((src/'ground-report.json').read_text());assert qg['geometryDigest']==r['geometryDigest'] and qg['staticImportedCasters']==0;stage(src,d/'imports','ground-receivers.bin.gz',qg['sha256'])
+  src=q.ground.resolve();qg=json.loads((src/'ground-report.json').read_text());assert qg['geometryDigest']==r['geometryDigest'] and qg['staticImportedCasters']==0 and qg.get('lightingProfile')==r.get('lightingProfile');assert not r.get('lightingProfile') or (qg.get('allLegacyReceiverVisibilityRecomputed') and qg['originallyValidAndUnchanged']==0);stage(src,d/'imports','ground-receivers.bin.gz',qg['sha256'])
  engine=Path(__file__).resolve().parents[1]/'engine'/'install_transport.py';ds=d/'imports';existing=json.loads((ds/'irradiance.json').read_text()) if (ds/'irradiance.json').exists() else {};rad=existing.get('radiance',{});src=rad.get('sourceSha256');already=src==r['sha256']['reflections.bin.gz']and existing.get('positions')==ij['positions'] and existing.get('sh9')==ij['sh9'] and (ds/rad.get('bin','---')).is_file() and h(ds/rad['bin'])==rad.get('sha256') and rad.get('samplesPerRoughTexel',0)>=q.specular_samples
  print('Validated raw',r['primaryPaths'],'primary paths,',len(files),'legacy/ground files. Existing cooked GGX:',already)
  if q.check_only:return

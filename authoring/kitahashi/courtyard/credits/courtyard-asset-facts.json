@@ -10,11 +10,12 @@
     "tris": 4272
   },
   "garden-climbing-ivy": {
-    "runtimeSHA256": "e8596ac062a27ed5c82fc3ecc94ecbf713610c47f589978a15f7d2d4fd869252",
-    "runtimeBytes": 87616,
+    "runtimeSHA256": "54e868e43b3cd9448183175ecda6ee5bef9e3f26b83e5300dd4c18ada142d9c9",
+    "runtimeBytes": 126468,
     "tris": 1264,
     "authoredBeforeVisibilitySHA256": "f90c24bac40b7719bd580f502b719e6347a2447d84cce4ccc59c26557255578b",
-    "visibilitySamplesPerPoint": 80
+    "visibilitySamplesPerPoint": 80,
+    "beforeV6OrphanCompactionSHA256": "e8596ac062a27ed5c82fc3ecc94ecbf713610c47f589978a15f7d2d4fd869252"
   },
   "garden-ground": {
     "runtimeSHA256": "49acc1811e1f081be5e75e05bf3571000a0da2c6e7307d7cbad7aeb312dd9087",
@@ -52,10 +53,11 @@
     "tris": 3388
   },
   "garden-summer-wisteria": {
-    "runtimeSHA256": "03fa58b5be5627888bc010930b4f916e641c0142544dbdfd3f0330c746de7df6",
-    "runtimeBytes": 1630088,
+    "runtimeSHA256": "dd43d638abc015d90368a824459c919fe544cb4e93249045a12acd33b4b66b28",
+    "runtimeBytes": 2646312,
     "tris": 40198,
     "authoredBeforeVisibilitySHA256": "fac353a6ff10a46facbe2824050df9a10603ad7039355296a044c624731d9d52",
-    "visibilitySamplesPerPoint": 80
+    "visibilitySamplesPerPoint": 80,
+    "beforeV6OrphanCompactionSHA256": "03fa58b5be5627888bc010930b4f916e641c0142544dbdfd3f0330c746de7df6"
   }
 }

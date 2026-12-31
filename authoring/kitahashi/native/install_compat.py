@@ -10,7 +10,7 @@ from verify_cook import check
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def main():
  p=argparse.ArgumentParser();p.add_argument('dist',type=Path);p.add_argument('capture',type=Path);p.add_argument('compat',type=Path);p.add_argument('--authored-dist',type=Path);p.add_argument('--check-only',action='store_true');q=p.parse_args();dest,cap,stage=[x.resolve()for x in (q.dist,q.capture,q.compat)];original=json.loads((cap/'optical-lock.json').read_text());rr=json.loads((cap/'capture-report.json').read_text());r=json.loads((stage/'compat-report.json').read_text());actual=optical_lock(dest)
- assert r['canonicalGeometry']==original['canonicalGeometry'] and r['nativeCaptureDigest']==rr['geometryDigest']and r['captureSkyHash']==rr['skyHash'];assert r['DFG_Unchanged_GeometryIndependent']==sha(dest/'dc-ggx.bin.gz'), 'Geometry independent DFG unexpectedly changed'
+ assert r['canonicalGeometry']==original['canonicalGeometry'] and r['nativeCaptureDigest']==rr['geometryDigest']and r['captureSkyHash']==rr['skyHash'] and r.get('lightingProfile')==rr.get('lightingProfile');assert r['DFG_Unchanged_GeometryIndependent']==sha(dest/'dc-ggx.bin.gz'), 'Geometry independent DFG unexpectedly changed'
  if actual['canonicalGeometry']!=original['canonicalGeometry']:
   assert q.authored_dist,'Wrong baked geometry or sky';print('GPU source equivalence:',check(q.authored_dist,dest,original))
  oldmeta=json.loads((dest/'probe.json').read_text());newmeta=json.loads((stage/'probe.json').read_text());assert len(oldmeta['positions'])==len(newmeta['positions'])==32 and oldmeta['positions']==newmeta['positions'];assert oldmeta['width']==newmeta['width']==128 and oldmeta['height']==newmeta['height']==64

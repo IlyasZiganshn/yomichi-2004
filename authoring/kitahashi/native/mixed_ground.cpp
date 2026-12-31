@@ -16,7 +16,7 @@ int main(int argc,char**argv){try{if(argc!=8)throw std::runtime_error("mixed_gro
  parallel(size_t(H*L),threads,[&](size_t row){int layer=row/H,y=row%H;for(int x=0;x<W;x++){float u=(x+.5f)/W,v=(y+.5f)/H;float X=layer?-23+u*38:8+v*60,Z=layer?-74+v*39:4+u*32;V p{X,.82f,Z},down{0,-1,0};int skip=-1;
   for(int hop=0;hop<24;hop++){auto h=w.visible(p,down,skip);if(h.id<0)break;const auto& t=w.tri[h.id];const auto&m=w.mats[w.faces[h.id].mi];V q=p+down*h.t;
    if(q.y<-.30f||q.y>.8005f){outOfRange.fetch_add(1,std::memory_order_relaxed);break;}
-   if(m.alpha==3||m.alpha==2){p=q+down*bias;skip=h.id;continue;}
+   if(m.alpha==3||m.alpha==4||m.alpha==2){p=q+down*bias;skip=h.id;continue;}
    V n=t.n; // upward-facing renderer surface or explicitly double-sided sheet
    if(n.y<0&&m.ds)n=n*(-1);
    if(n.y<=.79){earlyOccluder.fetch_add(1,std::memory_order_relaxed);break;}

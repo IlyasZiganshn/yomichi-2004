@@ -7,6 +7,7 @@ import sys,struct,json,math,gzip,io,hashlib,collections
 import numpy as np
 from PIL import Image
 from road_optical import pack as pack_road
+from lighting_profile import pack as pack_profile
 from scipy.spatial.transform import Rotation
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'infra'))
 from models import av
@@ -29,8 +30,8 @@ def run(d,out):
  def ref(ix=-1,uv=0,ws=10497,wt=10497,sc=(1,1),rot=0,off=(0,0)):
   if uv not in (0,1):raise ValueError(f'Unshipped UV set {uv}')
   return binding.pack(ix,uv,ws,wt,sc[0]*math.cos(rot),-sc[1]*math.sin(rot),off[0],sc[0]*math.sin(rot),sc[1]*math.cos(rot),off[1])
- def mkt(name,alpha,double,foliage,unlit,legacy,tile,base,em,r,m,ns,cut,ior,mean,refs):
-  a=wb.pack(alpha,int(double),int(foliage),int(unlit),legacy,tile,*base,*em,r,m,ns,cut,ior,*mean,0)
+ def mkt(name,alpha,double,foliage,unlit,legacy,tile,base,em,r,m,ns,cut,ior,mean,refs,opticalDepth=0.):
+  a=wb.pack(alpha,int(double),int(foliage),int(unlit),legacy,tile,*base,*em,r,m,ns,cut,ior,*mean,opticalDepth)
   assert len(refs)==4;matbins.append(a+b''.join(refs));names.append(name);return len(matbins)-1
  with (out/'mixed.f32').open('wb') as tf,(out/'face-info.bin').open('wb') as ff:
   def write(pos,meta):
@@ -51,7 +52,11 @@ def run(d,out):
      bv=j['bufferViews'][im['bufferView']];start=bv.get('byteOffset',0);ims[i]=addimg(Image.open(io.BytesIO(b[start:start+bv['byteLength']])))
     tr=info.get('extensions',{}).get('KHR_texture_transform',{});return ref(ims[i],tr.get('texCoord',info.get('texCoord',0)),sam.get('wrapS',10497),sam.get('wrapT',10497),tr.get('scale',(1,1)),tr.get('rotation',0),tr.get('offset',(0,0)))
    for x in j.get('materials',[])+[{}]:
-    base=x.get('pbrMetallicRoughness',{});ext=x.get('extensions',{});em=np.array(x.get('emissiveFactor',[0]*3))*ext.get('KHR_materials_emissive_strength',{}).get('emissiveStrength',1);a={'MASK':1,'BLEND':2}.get(x.get('alphaMode'),0);nt=x.get('normalTexture',{});name=x.get('name','');local.append(mkt(model['id']+':'+name,a,x.get('doubleSided',False),a==1 and model['id'].startswith('nature-'),'KHR_materials_unlit'in ext,-1,-1,base.get('baseColorFactor',[1]*4),em,base.get('roughnessFactor',1),base.get('metallicFactor',1),nt.get('scale',1),x.get('alphaCutoff',.5),ext.get('KHR_materials_ior',{}).get('ior',1.5),[1]*3,[mapped(base.get('baseColorTexture')),mapped(base.get('metallicRoughnessTexture')),mapped(nt),mapped(x.get('emissiveTexture'))]))
+    base=x.get('pbrMetallicRoughness',{});ext=x.get('extensions',{});em=np.array(x.get('emissiveFactor',[0]*3))*ext.get('KHR_materials_emissive_strength',{}).get('emissiveStrength',1);a={'MASK':1,'BLEND':2}.get(x.get('alphaMode'),0);nt=x.get('normalTexture',{});name=x.get('name','');ior=ext.get('KHR_materials_ior',{}).get('ior',1.5);tau=0.;tag=x.get('extras',{}).get('yomichiDielectric');
+    if tag:
+     from thin_glass import verify_tag
+     ior,tau=verify_tag(model['id'],x);a=4
+    local.append(mkt(model['id']+':'+name,a,x.get('doubleSided',False),a==1 and model['id'].startswith('nature-'),'KHR_materials_unlit'in ext,-1,-1,base.get('baseColorFactor',[1]*4),em,base.get('roughnessFactor',1),base.get('metallicFactor',1),nt.get('scale',1),x.get('alphaCutoff',.5),ior,[1]*3,[mapped(base.get('baseColorTexture')),mapped(base.get('metallicRoughnessTexture')),mapped(nt),mapped(x.get('emissiveTexture'))],tau))
    def chunks(i,parent):
     node=j['nodes'][i];nt=parent@mat(node)
     for c in node.get('children',[]):yield from chunks(c,nt)
@@ -83,5 +88,6 @@ def run(d,out):
      write(pos,f);counts[model['id']]+=len(pos)
  with (out/'optical-materials.bin').open('wb') as f:f.write(struct.pack('<4I',0x324d484b,len(matbins),len(imgs),sum(counts.values()))+b''.join(matbins));[f.write(i) for i in imgs]
  road=pack_road(d,out,hashed)
- j={'inputDigest':crc.hexdigest(),'measuredRoad':road,'models':len(doc['models']),'instances':len(doc['instances']),'materials':len(matbins),'maps':len(imgs),'triangles':sum(counts.values()),'byModel':dict(counts),'materialNames':names,'maxMapDimension':256};(out/'capture-input.json').write_text(json.dumps(j,ensure_ascii=False,indent=1));print('Packed measured town',j['triangles'],'faces',j['materials'],'surface models',len(imgs),'sampled maps,key',j['inputDigest'][:16],flush=True);return j
+ profile=pack_profile(d,out,hashed);hashed(d/'sky-angular.bin.gz')
+ j={'inputDigest':crc.hexdigest(),'measuredRoad':road,'lightingProfile':profile,'models':len(doc['models']),'instances':len(doc['instances']),'materials':len(matbins),'maps':len(imgs),'triangles':sum(counts.values()),'byModel':dict(counts),'materialNames':names,'maxMapDimension':256};(out/'capture-input.json').write_text(json.dumps(j,ensure_ascii=False,indent=1));print('Packed measured town',j['triangles'],'faces',j['materials'],'surface models',len(imgs),'sampled maps,key',j['inputDigest'][:16],flush=True);return j
 if __name__=='__main__':run(*map(Path,sys.argv[1:3]))

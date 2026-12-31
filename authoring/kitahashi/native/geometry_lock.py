@@ -6,6 +6,7 @@ Usage: geometry_lock.py DIST OUTPUT; geometry_lock.py NEW_DIST --check SAVED_JSO
 import json,sys,pathlib,gzip,hashlib
 from pathlib import Path
 from road_optical import source_receipt as road_receipt
+from lighting_profile import source_receipt as lighting_receipt
 sha=lambda b:hashlib.sha256(b).hexdigest()
 def data(p):
  b=p.read_bytes();return gzip.decompress(b) if b[:2]==b'\x1f\x8b' else b
@@ -17,6 +18,8 @@ def optical_lock(d):
  ij={'staticGLBs':models,'placedTransforms':sha(enc(sorted(rows))),'legacyTriangles':sha(data(d/'scene.bin.gz')),'legacyMaps':{q.name:sha(data(q))for q in sorted((d/'maps').glob('*.webp'))},'baseCalibration':sha(enc(w['averages'])),'sky':sha(data(d/'sky-angular.bin.gz'))}
  measuredRoad=road_receipt(d)
  if measuredRoad:ij['measuredRoad']=measuredRoad
+ profile=lighting_receipt(d)
+ if profile:ij['lightingProfile']=profile
  # Measured optional display sky is versioned with its matching physical radiance.
  if (d/'sky-display.json').exists():
   q=json.loads((d/'sky-display.json').read_text());ij['skyDisplay']=sha(data(d/q['bin']));ij['skyDisplayLayout']=sha(enc(q))
