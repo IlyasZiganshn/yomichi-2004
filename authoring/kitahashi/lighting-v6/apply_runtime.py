@@ -96,7 +96,8 @@ def apply(stage,profile,receipt,diagnostic=False,compile_only=False):
 '''+s[b:]
  s=rep(s,"const shadow=head+sampling+`uniform float thinLevel;void main(){if((alphaThreshold>=0.||thinLevel>0.)&&baseColour().a<max(alphaThreshold,thinLevel))discard;}`;",'''const shadow=head+sampling+dielectricGLSL+`uniform float thinLevel,iThinIOR,iThinTau;uniform vec3 sunDir;void main(){float a=baseColour().a;if(iThinIOR>1.)a=1.-iThinRT(dot(normalize(wn),sunDir),iThinIOR,iThinTau).y;if((alphaThreshold>=0.||thinLevel>0.)&&a<max(alphaThreshold,thinLevel))discard;}`;''')
  s=rep(s,"townGLSL+mixedSunGLSL('mixedSunAtlas',true)+`", "townGLSL+mixedSunGLSL('mixedSunAtlas',true)+dielectricGLSL+`")
- s=rep(s,'in vec4 giFront,giBack;uniform mat4 oldLM;', 'in vec2 iChartUV;flat in float iChartEnabled;uniform highp sampler2DArray iContactAtlas;uniform float iThinIOR,iThinTau;uniform int iThinPass;uniform mat4 oldLM;')
+ s=rep(s,'in vec4 giFront,giBack;uniform mat4 oldLM;', 'in vec2 iChartUV;flat in float iChartEnabled;uniform highp sampler2DArray iContactAtlas;uniform float iThinIOR,iThinTau;uniform int iThinPass,iContactOn;uniform mat4 oldLM;')
+ s=rep(s,'float Vis=.5/max(.0001,nl*sqrt(nv*nv*(1.-a2)+a2)+nv*sqrt(nl*nl*(1.-a2)+a2));','float Vis=.5/max(.00001,nl*sqrt(nv*nv*(1.-a2)+a2)+nv*sqrt(nl*nl*(1.-a2)+a2));')
  s=rep(s,'outColour=vec4(C.rgb,alphaBlend==0?1.:C.a);',f'outColour=vec4(C.rgb*{scale},alphaBlend==0?1.:C.a);')
  # true sheet transport branch after actual matched visibility and spatial probe weights are available
  a=' vec2 nUV=yLatlong(N);vec3 E='
@@ -107,20 +108,22 @@ def apply(stage,profile,receipt,diagnostic=False,compile_only=False):
  vec2 nUV=yLatlong(N);vec3 E=''')
  a='''vec4 baked=gl_FrontFacing?giFront:giBack;float measured=smoothstep(.55,.999,baked.a);
  if(measured>.00001)E=mix(E,max(vec3(0.),baked.rgb/max(.001,baked.a)),measured);'''
- s=rep(s,a,'''vec4 baked=vec4(0.);if(iChartEnabled>.5&&all(greaterThanEqual(iChartUV,vec2(0.))))baked=texture(iContactAtlas,vec3(iChartUV,gl_FrontFacing?0.:1.));
+ s=rep(s,a,'''vec4 baked=vec4(0.);if(iContactOn!=0&&iChartEnabled>.5&&all(greaterThanEqual(iChartUV,vec2(0.))))baked=texture(iContactAtlas,vec3(iChartUV,gl_FrontFacing?0.:1.));
  // The measured field uses the actual authored smooth normal; reject extreme mapped normal deviation.
  baked*=smoothstep(.5,.8660254,dot(N,Ng));float measured=clamp(baked.a,0.,1.);E=E*(1.-measured)+baked.rgb;''')
  s=rep(s,'vec3 indirect=(ambient+sp)*ao;if(measured>.00001)indirect=ambient*mix(ao,1.,measured)+sp*ao;', 'vec3 measuredDiffuse=C.rgb*(1.-f0)*(1.-metal)*baked.rgb;vec3 indirect=(ambient-measuredDiffuse+sp)*ao+measuredDiffuse;')
  s=rep(s,'precalc&&precalc[row.id]?.sha256===row.sourceSha256?precalc[row.id]:null)', 'precalc&&precalc[row.id]?.sha256===row.sourceSha256?precalc[row.id]:null,row.sourceSha256||null,row.id,PROFILE.emissiveOverrides||[])')
  s=rep(s,"const [doc,irr]=await Promise.all([json(base),json(new URL('./irradiance.json',base))]);","const [doc,irr]=await Promise.all([json(base),json(new URL('./irradiance.json',base))]);const emKeys=new Set();for(const e of PROFILE.emissiveOverrides||[]){let k=e.modelId+'|'+e.materialName;if(emKeys.has(k)||!doc.models.some(m=>m.id===e.modelId))throw Error('Invalid optical luminaire registry '+k);emKeys.add(k);}")
  s=rep(s,'vertexGI=await loadVertexGI(g,doc,irr,base)','vertexGI=await loadContactAtlas(g,doc,irr,base)')
+ s=rep(s,"const flags=new URL(location.href).searchParams,exactBaseline=","const flags=new URL(location.href).searchParams,thinReference=flags.get('qa')==='1'&&flags.has('thinGlassReference'),contactReference=flags.get('qa')==='1'&&flags.has('noContactAtlas'),exactBaseline=")
+ s=rep(s,'town.bind(U);vertexGI.bind(U);bindShadow(pr);',"town.bind(U);vertexGI.bind(U);g.uniform1i(U('iContactOn'),contactReference?0:1);bindShadow(pr);")
  s=rep(s,'g.enableVertexAttribArray(14);g.vertexAttribPointer(14,1,g.FLOAT,false,120,116);g.vertexAttribDivisor(14,1);', '''g.enableVertexAttribArray(15);g.vertexAttribPointer(15,1,g.FLOAT,false,120,116);g.vertexAttribDivisor(15,1);
   if(geom.contactUV){let a=geom.contactUV;g.bindBuffer(g.ARRAY_BUFFER,a.buf);g.enableVertexAttribArray(14);g.vertexAttribPointer(14,2,a.type,a.norm,a.stride,a.off);}else g.disableVertexAttribArray(14);''')
  s=rep(s,'b.restoreDefault=()=>{if(!geom.attrs[2])','b.restoreDefault=()=>{if(!geom.contactUV)g.vertexAttrib2f(14,-1,-1);if(!geom.attrs[2])')
  s=rep(s,"g.uniform4fv(U('baseFactor'),m.base);", "g.uniform4fv(U('baseFactor'),m.base);g.uniform1f(U('iThinIOR'),m.thinDielectric?.ior||0);g.uniform1f(U('iThinTau'),m.thinDielectric?.opticalDepth[0]||0);g.uniform3fv(U('sunDir'),SUN);")
  s=rep(s,"let row={data:new Float32Array(","let row={matrix:m,data:new Float32Array(")
- s=rep(s,"if(blend){const list=[];for(let [b,rows]of ordered)for(let r of rows)list.push([b,[r],null,(r.center[0]-eye[0])**2+(r.center[1]-eye[1])**2+(r.center[2]-eye[2])**2]);ordered=list.sort((a,b)=>b[3]-a[3]);}",'''if(blend){const list=[];let dist=c=>(c[0]-eye[0])**2+(c[1]-eye[1])**2+(c[2]-eye[2])**2;for(let [b,rows]of ordered)for(let r of rows){if(b.geom.thinSheets){for(const q of b.geom.thinSheets){let c=transform(r.matrix,q.center);list.push([b,[r],{count:q.indexCount,ranges:[{first:q.firstIndex,count:q.indexCount}]},dist(c)]);}}else list.push([b,[r],null,dist(r.center)]);}ordered=list.sort((a,b)=>b[3]-a[3]);}''')
- s=rep(s,"let n=issue(b,rows,mirror,sub);\n   if(!mirror){lastTris",'''let n;if(blend&&b.geom.mat.thinDielectric){
+ s=rep(s,"if(blend){const list=[];for(let [b,rows]of ordered)for(let r of rows)list.push([b,[r],null,(r.center[0]-eye[0])**2+(r.center[1]-eye[1])**2+(r.center[2]-eye[2])**2]);ordered=list.sort((a,b)=>b[3]-a[3]);}",'''if(blend){const list=[];let dist=c=>(c[0]-eye[0])**2+(c[1]-eye[1])**2+(c[2]-eye[2])**2;for(let [b,rows]of ordered)for(let r of rows){if(b.geom.thinSheets&&!thinReference){for(const q of b.geom.thinSheets){let c=transform(r.matrix,q.center);list.push([b,[r],{count:q.indexCount,ranges:[{first:q.firstIndex,count:q.indexCount}]},dist(c)]);}}else list.push([b,[r],null,dist(r.center)]);}ordered=list.sort((a,b)=>b[3]-a[3]);}''')
+ s=rep(s,"let n=issue(b,rows,mirror,sub);\n   if(!mirror){lastTris",'''let n;if(blend&&b.geom.mat.thinDielectric&&!thinReference){
     // Far-to-near per sheet, transmission first then reflected radiance. Alpha channel untouched.
     g.uniform1i(U('iThinPass'),1);g.blendFuncSeparate(g.ZERO,g.SRC_COLOR,g.ZERO,g.ONE);n=issue(b,rows,mirror,sub);
     g.uniform1i(U('iThinPass'),2);g.blendFuncSeparate(g.ONE,g.ONE,g.ZERO,g.ONE);issue(b,rows,mirror,sub);
@@ -130,7 +133,7 @@ def apply(stage,profile,receipt,diagnostic=False,compile_only=False):
  # Bind optional exact physical disk softening mode. Diagnostic hard baseline uses old shader PCF.
  s=rep(s,"'iTexel','iHasThin'].map", "'iTexel','iHasThin','iSoftDisk'].map")
  s=rep(s,"g.uniform1i(l[7],thin.length>0?1:0);}","g.uniform1i(l[7],thin.length>0?1:0);g.uniform1i(l[8],flags.has('hardShadowReference')?0:1);}")
- s=rep(s,'surfaceIrradiance:vertexGI.stats()','contactAtlas:vertexGI.stats()')
+ s=rep(s,'surfaceIrradiance:vertexGI.stats()','contactAtlas:vertexGI.stats(),diagnosticContactOff:contactReference,diagnosticThinReference:thinReference')
  (stage/'imports-render.mjs').write_text(s)
  c=(stage/'cascade-shadow.mjs').read_text();c=rep(c,'uniform int iHasThin;','uniform int iHasThin,iSoftDisk;');c=rep(c,'float importedVisibility(vec3 wp,vec3 n){',(D/'soft-shadow.glsl').read_text()+'\nfloat importedVisibility(vec3 wp,vec3 n){');c=rep(c,'nearSun=iPCF(p,px,py,iNearRect,iTexel.x);','nearSun=iSoftPCF(p,px,py,iNearRect,iTexel.x,iLM);');c=rep(c,'farSun=iPCF(f,fx,fy,iFarRect,iTexel.y);','farSun=iSoftPCF(f,fx,fy,iFarRect,iTexel.y,iFarLM);');(stage/'cascade-shadow.mjs').write_text(c)
  # Strict exact source info and visual test hooks. Production final visibility index regenerated later.

@@ -1,19 +1,27 @@
-"""Reproduce V5 authored geometry and measured mixed-scene SH/legacy/direct fields.
-No publication. Requires Python/C++17/Node18+, etcpak==0.9.15 and bash.
-The optional transport-only fallback grouping requires its own real browser gate.
+"""Reproduce V6 physical-profile street from exact Aki5c base; never publish automatically.
+Python/C++17/Node18+, etcpak==0.9.15, bash; exact source assets and receipts.
 """
 from pathlib import Path
-import argparse,os,subprocess,sys
-R=Path(__file__).resolve().parent;K=R/'authoring/kitahashi';V=K/'engine-v5'
-p=argparse.ArgumentParser();p.add_argument('base',type=Path,help='Exact verified Aki5c generated with build.py or old release');p.add_argument('dist',type=Path);p.add_argument('work',type=Path);p.add_argument('--threads',type=int,default=4);p.add_argument('--seal',type=Path);p.add_argument('--packed-fallback',action='store_true',help='Optional lossless transport optimization; actual two-path browser validation required');a=p.parse_args();B,D,W=map(lambda x:x.resolve(),[a.base,a.dist,a.work])
-if D.exists() or W.exists():raise SystemExit('Choose fresh dist and work folders; existing copies are untouched')
-W.mkdir(parents=True);env=os.environ|{'OPENBLAS_NUM_THREADS':'1','OMP_NUM_THREADS':'1','THREADS':str(max(1,a.threads))}
+import argparse,os,subprocess,sys,shutil
+R=Path(__file__).resolve().parent;K=R/'authoring/kitahashi';T=K/'transport-v6';L=K/'lighting-v6'
+p=argparse.ArgumentParser();p.add_argument('base',type=Path);p.add_argument('dist',type=Path);p.add_argument('work',type=Path);p.add_argument('--threads',type=int,default=4,choices=range(1,5));p.add_argument('--mode',choices=['day','evening','night'],default='day');p.add_argument('--seal',type=Path);a=p.parse_args()
+B,D,W=map(lambda x:x.resolve(),[a.base,a.dist,a.work]);assert not D.exists() and not W.exists();W.mkdir(parents=True)
+env=os.environ|{'OPENBLAS_NUM_THREADS':'1','OMP_NUM_THREADS':'1','THREADS':str(a.threads)}
 def run(s,*args):subprocess.run([sys.executable,str(s),*map(str,args)],check=True,env=env,cwd=R)
 def sh(s,*args):subprocess.run(['bash',str(s),*map(str,args)],check=True,env=env,cwd=R)
-raw=W/'authored';bake=W/'native-captures';block=W/'texture-block-cache';block.mkdir();cache=W/'seal-cache'
-run(K/'hydrate_assets.py');run(K/'assemble.py',B,raw);run(K/'prepare_v5.py',raw)
-sh(V/'bake-sh-recipe.sh',raw,bake)
-sh(V/'finalize-sh-recipe.sh',raw,bake,K/'sky-measured',D,cache,block,'packed-fallback' if a.packed_fallback else 'keep-embedded')
+raw=W/'authored';pre=W/'prepared';bake=W/'native';block=W/'texture-block-cache';cache=W/'seal-cache';mirror=W/'source-assets'
+run(K/'hydrate_assets.py');run(K/'assemble.py',B,raw);run(K/'prepare_v6.py',raw,'--geometry-only','--work',W/'geometry-repair')
+run(T/'raw_source_mirror.py',raw,mirror)
+profile=L/a.mode
+if a.mode!='day':
+ # Separate emitter-aware native source overlay. Not a tint of the day bake.
+ profile=W/'lighting-profile';run(L/'make_luminaires.py',raw,L/a.mode,profile)
+ modeSource=W/'mode-source';shutil.copytree(R,modeSource,ignore=shutil.ignore_patterns('.git','__pycache__','*.pyc'));run(T/'apply_nee_overlay.py',modeSource)
+else:modeSource=R
+run(T/'prepare_v6.py',modeSource,raw,mirror,profile,pre)
+sh(T/'bake_v6.sh',modeSource,pre/'authored',bake,pre/'charts')
+sh(T/'bake_fine_walls.sh',modeSource,pre/'authored',bake)
+sh(L/'finalize_v6.sh',pre,bake,profile,D,cache,block)
 if a.seal:
  run(K/'seal_district.py',D,a.seal.resolve());run(K/'portable-web/stage.py',a.seal.resolve()/'pages')
-print('Build staged. Test actual ordinary access via python -m http.server --directory',D,'before publication.')
+print('Candidate staged. Test actual ordinary browser access, real full-map overlap and sustained play before publishing:',D)

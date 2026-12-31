@@ -43,6 +43,16 @@ ThinRT thinRT(float incidence,float ior,float tau){
  return {float(std::clamp(R,0.,1.)),float(std::clamp(T,0.,std::max(0.,1.-R)))};
 }
 struct EmissionMIS{V P;float pdf;bool active;};
+// Shared Cook-Torrance height-correlated Smith visibility for direct BRDF
+// and the importance-sampled opaque secondary lobe. GGX NDF half-vector
+// density is D*NoH, reflection density D*NoH/(4*VoH).
+float smithGGXVisibility(float nv,float nl,float a2){
+ return .5f/std::max(1e-5f,nl*std::sqrt(nv*nv*(1-a2)+a2)+nv*std::sqrt(nl*nl*(1-a2)+a2));
+}
+float smithGGXPathWeight(float nv,float nl,float nh,float vh,float a2,float branchProbability){
+ if(nv<=0||nl<=0||nh<=0||vh<=0||branchProbability<=0)return 0;
+ return 4.f*smithGGXVisibility(nv,nl,a2)*nl*vh/std::max(1e-8f,nh*branchProbability);
+}
 struct Scene:World{
  vector<MRFace> faces;vector<MRMat> mats;vector<Texture> tex;float lut[256];RoadOptical road;
  void setup(const string& scene,const string& side,const string& skyFile){mixedAllocationGuard(scene,side);load(scene,"-",skyFile,kMixedFaceLimit);for(int i=0;i<256;i++)lut[i]=linear(i/255.f);
@@ -87,8 +97,8 @@ struct Scene:World{
   }
   if(m.alpha==2&&g.next()>=alpha(h)){o=P+d*bias;skip=h.id;continue;}
   auto s=surface(h,d);if(s.unlit)return L+through*s.c*radianceScale;float ew=last.active?misPower(last.pdf,emitterPdf(h.id,last.P,P)):1.f;L=L+through*s.em*(radianceScale*ew);V n=s.n,ng=s.ng,Vw=d*(-1.f);float nv=std::max(.001f,dot(n,Vw)),aa=s.rough*s.rough,a2=aa*aa;V sd=sb.dir(g.next(),g.next(),std::tan(discRadius));float nl=std::max(0.f,dot(n,sd));
-  auto fr=[&](float vh){return s.F0+(unit-s.F0)*std::pow(1-sat(vh),5.f);};auto smith=[&](float x){return 2*x/std::max(.00001f,x+std::sqrt(a2+(1-a2)*x*x));};
-  if(nl>0&&dot(ng,sd)>0){V H=norm(Vw+sd);float nh=std::max(0.f,dot(n,H)),dn=nh*nh*(a2-1)+1,D=a2/(PI*std::max(1.e-12f,dn*dn)),vis=.5f/std::max(1e-5f,nl*std::sqrt(nv*nv*(1-a2)+a2)+nv*std::sqrt(nl*nl*(1-a2)+a2));V v=s.kd+fr(dot(Vw,H))*(PI*D*vis);L=L+through*(sunOverPi*v)*(nl*direct(P+ng*bias,sd,h.id));}
+  auto fr=[&](float vh){return s.F0+(unit-s.F0)*std::pow(1-sat(vh),5.f);};
+  if(nl>0&&dot(ng,sd)>0){V H=norm(Vw+sd);float nh=std::max(0.f,dot(n,H)),dn=nh*nh*(a2-1)+1,D=a2/(PI*std::max(1.e-12f,dn*dn)),vis=smithGGXVisibility(nv,nl,a2);V v=s.kd+fr(dot(Vw,H))*(PI*D*vis);L=L+through*(sunOverPi*v)*(nl*direct(P+ng*bias,sd,h.id));}
   if(lum(s.tr)>0.f&&dot(ng,sd)<0){L=L+through*s.tr*sunOverPi*(std::max(0.f,-dot(n,sd))*direct(P-ng*bias,sd,h.id));}
   // Continue to the next event for up to numDiffuse reflections. A missed last
   // ray contributes the physically visible sky; a hit at the cap emits only.
@@ -98,14 +108,14 @@ struct Scene:World{
   if(le.pdf>0&&le.tr>0){
    V f{};float cosine=0;float nl=dot(n,le.d);
    if(nl>0&&dot(ng,le.d)>0){
-    V H=norm(Vw+le.d);float nh=std::max(0.f,dot(n,H)),dn=nh*nh*(a2-1)+1,D=a2/(PI*std::max(1.e-12f,dn*dn)),vis=.5f/std::max(1e-5f,nl*std::sqrt(nv*nv*(1-a2)+a2)+nv*std::sqrt(nl*nl*(1-a2)+a2));
+    V H=norm(Vw+le.d);float nh=std::max(0.f,dot(n,H)),dn=nh*nh*(a2-1)+1,D=a2/(PI*std::max(1.e-12f,dn*dn)),vis=smithGGXVisibility(nv,nl,a2);
     f=s.kd*(1.f/PI)+fr(dot(Vw,H))*(D*vis);cosine=nl;
    }else if(lum(s.tr)>0.f&&dot(ng,le.d)<0){f=s.tr*(1.f/PI);cosine=std::max(0.f,-dot(n,le.d));}
    float bp=mixedPdf(n,ng,Vw,le.d,ps,pd,pt,a2),w=(scatters+1>=numDiffuse)?1.f:misPower(le.pdf,bp);
    L=L+through*le.L*f*(cosine*le.tr*w/le.pdf);
   }
   float which=g.next();bool tx=false;
-  if(which<ps){float u=g.next(),phi=TAU*g.next(),ct=std::sqrt((1-u)/(1+(a2-1)*u)),st=std::sqrt(std::max(0.f,1-ct*ct));Basis b(n);V H=norm(n*ct+(b.x*std::cos(phi)+b.y*std::sin(phi))*st);float vh=dot(Vw,H);d=H*(2*vh)-Vw;float no=dot(n,d);if(vh<=0||no<=0||dot(ng,d)<=0)break;through=through*fr(vh)*(smith(nv)*smith(no)*vh/std::max(1e-8f,nv*ct*ps));}
+  if(which<ps){float u=g.next(),phi=TAU*g.next(),ct=std::sqrt((1-u)/(1+(a2-1)*u)),st=std::sqrt(std::max(0.f,1-ct*ct));Basis b(n);V H=norm(n*ct+(b.x*std::cos(phi)+b.y*std::sin(phi))*st);float vh=dot(Vw,H);d=H*(2*vh)-Vw;float no=dot(n,d);if(vh<=0||no<=0||dot(ng,d)<=0)break;through=through*fr(vh)*smithGGXPathWeight(nv,no,ct,vh,a2,ps);}
   else if(which<ps+pd){d=Basis(n).dir(g.next(),g.next());if(dot(ng,d)<=0)break;through=through*s.kd*(1.f/pd);}else{d=Basis(ng*(-1.f)).dir(g.next(),g.next());through=through*s.tr*(1.f/pt);tx=true;}
   last={P,mixedPdf(n,ng,Vw,d,ps,pd,pt,a2),true};o=P+ng*(tx?-bias:bias);skip=h.id;if(++scatters>=numDiffuse){float tsky=direct(o,d,skip);return L+through*sky.at(d)*tsky;}if(scatters>2){float rr=std::min(.95f,std::max(.10f,std::max({through.x,through.y,through.z})));if(g.next()>rr)break;through=through*(1/rr);}
  }return L;}

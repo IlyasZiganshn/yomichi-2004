@@ -1,0 +1,203 @@
+{
+  "status": "PASS",
+  "assets": [
+    {
+      "model": "municipal-pole",
+      "before": {
+        "primitives": 1,
+        "triangles": 1216,
+        "degenerate": 0,
+        "zeroUV": 0,
+        "normalCornersOutOfTolerance": 0
+      },
+      "after": {
+        "primitives": 1,
+        "triangles": 1229,
+        "degenerate": 0,
+        "zeroUV": 0,
+        "normalCornersOutOfTolerance": 0
+      },
+      "exactOriginalMaterialTextureAndBinaryPrefix": true
+    },
+    {
+      "model": "district-road",
+      "before": {
+        "primitives": 7,
+        "triangles": 10230,
+        "degenerate": 0,
+        "zeroUV": 0,
+        "normalCornersOutOfTolerance": 0
+      },
+      "after": {
+        "primitives": 7,
+        "triangles": 10280,
+        "degenerate": 0,
+        "zeroUV": 0,
+        "normalCornersOutOfTolerance": 0
+      },
+      "exactOriginalMaterialTextureAndBinaryPrefix": true
+    },
+    {
+      "model": "green-booth",
+      "before": {
+        "primitives": 5,
+        "triangles": 6140,
+        "degenerate": 2,
+        "zeroUV": 14,
+        "normalCornersOutOfTolerance": 0
+      },
+      "after": {
+        "primitives": 5,
+        "triangles": 6148,
+        "degenerate": 2,
+        "zeroUV": 14,
+        "normalCornersOutOfTolerance": 0
+      },
+      "exactOriginalMaterialTextureAndBinaryPrefix": true
+    },
+    {
+      "model": "nature-planter",
+      "before": {
+        "primitives": 2,
+        "triangles": 1348,
+        "degenerate": 0,
+        "zeroUV": 0,
+        "normalCornersOutOfTolerance": 0
+      },
+      "after": {
+        "primitives": 2,
+        "triangles": 1330,
+        "degenerate": 0,
+        "zeroUV": 0,
+        "normalCornersOutOfTolerance": 0
+      },
+      "exactOriginalMaterialTextureAndBinaryPrefix": true
+    },
+    {
+      "model": "nature-potted-broadleaf",
+      "before": {
+        "primitives": 2,
+        "triangles": 1940,
+        "degenerate": 0,
+        "zeroUV": 0,
+        "normalCornersOutOfTolerance": 0
+      },
+      "after": {
+        "primitives": 2,
+        "triangles": 1910,
+        "degenerate": 0,
+        "zeroUV": 0,
+        "normalCornersOutOfTolerance": 0
+      },
+      "exactOriginalMaterialTextureAndBinaryPrefix": true
+    },
+    {
+      "model": "hoshino-crt",
+      "before": {
+        "primitives": 2,
+        "triangles": 3742,
+        "degenerate": 0,
+        "zeroUV": 0,
+        "normalCornersOutOfTolerance": 0
+      },
+      "after": {
+        "primitives": 2,
+        "triangles": 3716,
+        "degenerate": 0,
+        "zeroUV": 0,
+        "normalCornersOutOfTolerance": 0
+      },
+      "exactOriginalMaterialTextureAndBinaryPrefix": true
+    },
+    {
+      "model": "camera-asahi-h2",
+      "before": {
+        "primitives": 3,
+        "triangles": 5210,
+        "degenerate": 0,
+        "zeroUV": 49,
+        "normalCornersOutOfTolerance": 10660
+      },
+      "after": {
+        "primitives": 3,
+        "triangles": 5183,
+        "degenerate": 0,
+        "zeroUV": 49,
+        "normalCornersOutOfTolerance": 10654
+      },
+      "exactOriginalMaterialTextureAndBinaryPrefix": true
+    },
+    {
+      "model": "camera-olympus-film",
+      "before": {
+        "primitives": 4,
+        "triangles": 13748,
+        "degenerate": 1,
+        "zeroUV": 178,
+        "normalCornersOutOfTolerance": 28898
+      },
+      "after": {
+        "primitives": 4,
+        "triangles": 13727,
+        "degenerate": 1,
+        "zeroUV": 178,
+        "normalCornersOutOfTolerance": 28885
+      },
+      "exactOriginalMaterialTextureAndBinaryPrefix": true
+    },
+    {
+      "model": "hoshino-parcel",
+      "before": {
+        "primitives": 1,
+        "triangles": 1488,
+        "degenerate": 0,
+        "zeroUV": 0,
+        "normalCornersOutOfTolerance": 0
+      },
+      "after": {
+        "primitives": 1,
+        "triangles": 1446,
+        "degenerate": 0,
+        "zeroUV": 0,
+        "normalCornersOutOfTolerance": 0
+      },
+      "exactOriginalMaterialTextureAndBinaryPrefix": true
+    },
+    {
+      "model": "ky-shop",
+      "before": {
+        "primitives": 1,
+        "triangles": 42007,
+        "degenerate": 1,
+        "zeroUV": 84,
+        "normalCornersOutOfTolerance": 87623
+      },
+      "after": {
+        "primitives": 1,
+        "triangles": 42002,
+        "degenerate": 1,
+        "zeroUV": 84,
+        "normalCornersOutOfTolerance": 87623
+      },
+      "exactOriginalMaterialTextureAndBinaryPrefix": true
+    },
+    {
+      "model": "garden-bamboo-screen",
+      "before": {
+        "primitives": 1,
+        "triangles": 4272,
+        "degenerate": 0,
+        "zeroUV": 31,
+        "normalCornersOutOfTolerance": 0
+      },
+      "after": {
+        "primitives": 1,
+        "triangles": 4272,
+        "degenerate": 0,
+        "zeroUV": 31,
+        "normalCornersOutOfTolerance": 0
+      },
+      "exactOriginalMaterialTextureAndBinaryPrefix": true
+    }
+  ]
+}

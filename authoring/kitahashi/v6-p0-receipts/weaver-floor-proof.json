@@ -1,0 +1,49 @@
+{
+  "before": [
+    {
+      "ownerA": "1",
+      "ownerB": "2",
+      "matA": "1",
+      "matB": "2",
+      "category": "0",
+      "pairs": "4",
+      "sameWinding": "4",
+      "opposedWinding": "0",
+      "vertexDuplicates": "0",
+      "dynamicPairs": "0",
+      "sumOverlapM2": "0.000383477",
+      "maxPairAreaM2": "0.000340957",
+      "maxExactAreaM2": "0.000142669",
+      "triA": "3",
+      "triB": "39544",
+      "x": "-19.1247",
+      "y": "0.27",
+      "z": "-53.0807",
+      "minPlaneSeparationM": "9.48898e-05",
+      "maxPlaneSeparationM": "0.000281452"
+    },
+    {
+      "ownerA": "1",
+      "ownerB": "2",
+      "matA": "1",
+      "matB": "3",
+      "category": "0",
+      "pairs": "5",
+      "sameWinding": "5",
+      "opposedWinding": "0",
+      "vertexDuplicates": "0",
+      "dynamicPairs": "0",
+      "sumOverlapM2": "0.00579562",
+      "maxPairAreaM2": "0.00230623",
+      "maxExactAreaM2": "0.00161603",
+      "triA": "2",
+      "triB": "2421",
+      "x": "-17.4073",
+      "y": "0.27",
+      "z": "-50.7193",
+      "minPlaneSeparationM": "0.000143765",
+      "maxPlaneSeparationM": "0.000297068"
+    }
+  ],
+  "after": []
+}

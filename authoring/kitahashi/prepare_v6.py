@@ -10,14 +10,16 @@ W.mkdir(parents=True)
 def run(f,*args):subprocess.run([sys.executable,str(f),*map(str,args)],check=True)
 run(K/'prepare_v5.py',D)
 repair=K/'architecture-repair-v6';target=W/'scene-native-v6.bin.gz'
-run(repair/'native_repair_r3.py','apply',D/'scene.bin.gz',repair/'native-repair-r3.json','--out',target)
+run(repair/'apply_native_patch.py',D/'scene.bin.gz',repair/'native-repair-r5.json',K/'manifests',target)
 shutil.copy2(target,D/'scene.bin.gz')
 # Source-grounded fitted vegetation package is applied after the exact native repair.
+run(K/'props-contact-v6/install_contacts.py',D,'--check')
+run(K/'props-contact-v6/install_contacts.py',D)
 run(K/'nature-v6/apply.py',D)
 # Keep original 406979 canonical packed triangle IDs, but regenerate
 # actual conservative occlusion metadata from the new physical surfaces.
 run(K.parent/'visibility/prepare_occlusion.py',D,D/'opaque-rects.json')
-w=D/'world.json';j=json.loads(w.read_text());raw=gzip.decompress((D/'scene.bin.gz').read_bytes());v=np.frombuffer(raw,dtype=[('p','<f4',3),('n','i1',3),('flag','i1'),('uv','<f4',2),('c','u1',3),('tile','u1')]).reshape(-1,3);assert len(v)==406979;j['district']['oldTrianglesReplaced']=int((v['flag'][:,0]==-1).sum());j['build']='Аки и Кита-хаси · Август 2004 · Тихая прогулка';w.write_text(json.dumps(j,ensure_ascii=False,separators=(',',':')))
+w=D/'world.json';j=json.loads(w.read_text());raw=gzip.decompress((D/'scene.bin.gz').read_bytes());v=np.frombuffer(raw,dtype=[('p','<f4',3),('n','i1',3),('flag','i1'),('uv','<f4',2),('c','u1',3),('tile','u1')]).reshape(-1,3);assert len(v)==406979;j['district']['oldTrianglesReplaced']=int((v['flag'][:,0]==-1).sum());j['district']['onlineModelTypes']=len(json.loads((D/'imports/placements.json').read_text())['models']);j['build']='Аки и Кита-хаси · Август 2004 · Тихая прогулка';w.write_text(json.dumps(j,ensure_ascii=False,separators=(',',':')))
 # Stable authored sky and optical sun source; no runtime day/night color swap.
 profile=K/'lighting-v6'/a.profile
 for n in ['lighting-profile.json','sky-angular.bin.gz','sky-display.bin.gz','sky-display.json','sky-radiance.json']:shutil.copy2(profile/n,D/n)

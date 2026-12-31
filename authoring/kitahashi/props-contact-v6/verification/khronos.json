@@ -1,0 +1,107 @@
+{
+  "status": "PASS",
+  "results": [
+    {
+      "file": "infra/municipal-pole.glb",
+      "errors": 0,
+      "warnings": 0,
+      "sourceWarnings": 0,
+      "infos": 4,
+      "warningCodes": []
+    },
+    {
+      "file": "infra/district-road.glb",
+      "errors": 0,
+      "warnings": 5,
+      "sourceWarnings": 5,
+      "infos": 6,
+      "warningCodes": [
+        "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE"
+      ]
+    },
+    {
+      "file": "infra/green-booth.glb",
+      "errors": 0,
+      "warnings": 0,
+      "sourceWarnings": 0,
+      "infos": 8,
+      "warningCodes": []
+    },
+    {
+      "file": "nature/planter-ground-contact.glb",
+      "errors": 0,
+      "warnings": 2,
+      "sourceWarnings": 2,
+      "infos": 5,
+      "warningCodes": [
+        "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE"
+      ]
+    },
+    {
+      "file": "nature/potted-broadleaf-ground-contact.glb",
+      "errors": 0,
+      "warnings": 2,
+      "sourceWarnings": 2,
+      "infos": 5,
+      "warningCodes": [
+        "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE"
+      ]
+    },
+    {
+      "file": "district/hoshino-crt.glb",
+      "errors": 0,
+      "warnings": 1,
+      "sourceWarnings": 1,
+      "infos": 1,
+      "warningCodes": [
+        "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE"
+      ]
+    },
+    {
+      "file": "district/camera-asahi-h2.glb",
+      "errors": 0,
+      "warnings": 3,
+      "sourceWarnings": 3,
+      "infos": 1,
+      "warningCodes": [
+        "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE"
+      ]
+    },
+    {
+      "file": "district/camera-olympus-film.glb",
+      "errors": 0,
+      "warnings": 0,
+      "sourceWarnings": 0,
+      "infos": 4,
+      "warningCodes": []
+    },
+    {
+      "file": "district/hoshino-parcel.glb",
+      "errors": 0,
+      "warnings": 1,
+      "sourceWarnings": 1,
+      "infos": 2,
+      "warningCodes": [
+        "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE"
+      ]
+    },
+    {
+      "file": "district/shop.glb",
+      "errors": 0,
+      "warnings": 0,
+      "sourceWarnings": 0,
+      "infos": 1,
+      "warningCodes": []
+    },
+    {
+      "file": "courtyard/bamboo-screen.glb",
+      "errors": 0,
+      "warnings": 1,
+      "sourceWarnings": 1,
+      "infos": 1,
+      "warningCodes": [
+        "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE"
+      ]
+    }
+  ]
+}

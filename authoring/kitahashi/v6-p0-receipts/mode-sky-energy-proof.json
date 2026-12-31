@@ -1,0 +1,125 @@
+[
+  {
+    "mode": "day",
+    "profileSHA256": "4658d2ea090c6d2261b825e6b79baa2d95c9cedf8bbd3a176a1d487d90655a2e",
+    "solarElevationDegrees": 49.74238656944972,
+    "EoverPiSkyAngularRGB": [
+      1.186289556048534,
+      1.2511766172117673,
+      1.6134107002505553
+    ],
+    "EoverPiSkyDisplayRGB": [
+      1.1863131051128828,
+      1.2512132328408798,
+      1.613473907631234
+    ],
+    "maxRelativeCosineError": 3.917471511613818e-05,
+    "unscaledSkyHorizontalRGB": [
+      1.186289556048534,
+      1.2511766172117673,
+      1.6134107002505553
+    ],
+    "displayRadiancePeakRGB": [
+      236.125,
+      227.5,
+      225.625
+    ],
+    "displayRadianceMinRGB": [
+      0.13037109375,
+      0.20166015625,
+      0.45263671875
+    ],
+    "solarEoverPiRGB": [
+      3.791770896,
+      3.4980663,
+      2.849058445
+    ],
+    "starInfo": null
+  },
+  {
+    "mode": "evening-lit-preflight",
+    "profileSHA256": "42f4b040aab6ffb125fbcafba2f50e54dd32bcad717988eb2f908294c0b0fae0",
+    "solarElevationDegrees": 4.239805314295855,
+    "EoverPiSkyAngularRGB": [
+      0.06365957821684852,
+      0.07937572675722632,
+      0.09424705334283688
+    ],
+    "EoverPiSkyDisplayRGB": [
+      0.06360593415217547,
+      0.07935247015639578,
+      0.09424636212591934
+    ],
+    "maxRelativeCosineError": 0.0008433814452706282,
+    "unscaledSkyHorizontalRGB": [
+      0.06365957821684852,
+      0.07937572675722632,
+      0.09424705334283688
+    ],
+    "displayRadiancePeakRGB": [
+      5.25,
+      1.927734375,
+      0.3349609375
+    ],
+    "displayRadianceMinRGB": [
+      0.024993896484375,
+      0.035552978515625,
+      0.0347900390625
+    ],
+    "solarEoverPiRGB": [
+      2.060895767464486,
+      0.8787999029063165,
+      0.17712872625450188
+    ],
+    "starInfo": null
+  },
+  {
+    "mode": "night-lit-preflight",
+    "profileSHA256": "1a655d354044a934429a0019b04a0c1f78650a5a9c0abde89c76006a2e7d8f7e",
+    "solarElevationDegrees": -33.272058931387825,
+    "EoverPiSkyAngularRGB": [
+      7.783376161198757e-06,
+      7.728693028049595e-06,
+      7.659372554540056e-06
+    ],
+    "EoverPiSkyDisplayRGB": [
+      7.783423053268835e-06,
+      7.728491074830004e-06,
+      7.658163889701039e-06
+    ],
+    "maxRelativeCosineError": 0.00015782697477173438,
+    "unscaledSkyHorizontalRGB": [
+      3.0403813129682646e-08,
+      3.019020714081873e-08,
+      2.9919424041172095e-08
+    ],
+    "displayRadiancePeakRGB": [
+      0.006908416748046875,
+      0.006359100341796875,
+      0.005565643310546875
+    ],
+    "displayRadianceMinRGB": [
+      7.092952728271484e-06,
+      7.092952728271484e-06,
+      7.092952728271484e-06
+    ],
+    "solarEoverPiRGB": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "starInfo": {
+      "catalogueSHA256": "866d8d945a9062389c2a1cda6341e640a9043fea9f2ff1c0d980dca4ffa11b5d",
+      "visibleStars": 4262,
+      "catalogueTotal": 8920,
+      "maxMag": 6.5,
+      "integratedFluxSceneUnits": [
+        9.452995149920372e-09,
+        7.719839827630762e-09,
+        5.8350349966616465e-09
+      ],
+      "siderealTimeDegrees": 296.0300906979225,
+      "northPoleAltitudeDegrees": 35.01
+    }
+  }
+]

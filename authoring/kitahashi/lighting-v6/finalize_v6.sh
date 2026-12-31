@@ -29,8 +29,13 @@ PY
 else
   cp -a "$D" "$T";python "$E/seal_engine.py" "$T" --assets-dir "$A" --lighting "$B/main" --ground "$B/legacy-sun" --cache "$C"
 fi
-python "$N/install_fields.py" "$T" "$B/main" --legacy "$B/legacy" --ground "$B/legacy-sun" --authored-dist "$D" --check-only
-python "$N/install_fields.py" "$T" "$B/main" --legacy "$B/legacy" --ground "$B/legacy-sun" --authored-dist "$D"
+LEGACY="$B/legacy"; FINE_ARGS=()
+if [[ -f "$B/fine-walls/independent-receipt.json" && -d "$B/fine-walls/shipping-legacy" ]];then
+ python "$V6/verify_native_walls.py" "$D" "$B/main" "$B/legacy" "$B/fine-walls"
+ LEGACY="$B/fine-walls/shipping-legacy"; FINE_ARGS=(--fine-walls "$B/fine-walls")
+fi
+python "$N/install_fields.py" "$T" "$B/main" --legacy "$LEGACY" --ground "$B/legacy-sun" --authored-dist "$D" --check-only
+python "$N/install_fields.py" "$T" "$B/main" --legacy "$LEGACY" --ground "$B/legacy-sun" --authored-dist "$D"
 python "$N/install_compat.py" "$T" "$B/main" "$B/compat" --authored-dist "$D" --check-only
 python "$N/install_compat.py" "$T" "$B/main" "$B/compat" --authored-dist "$D"
 # Optional contact atlas can only ship with current physical independent receipt.
@@ -48,7 +53,7 @@ python "$F/install.py" "$T"
 python "$F/install-cascade.py" "$T"
 # Profile-aware SUN6 check (zero-sun night allowed only by exact physical receipt).
 SUN6="$C/install-mixed-sun-v6.py"
-if [[ ! -f "$SUN6" ]];then python "$V6/patch_mixed_sun_profile.py" "$F/install-mixed-sun.py" "$SUN6";fi
+rm -f "$SUN6"; python "$V6/patch_mixed_sun_profile.py" "$F/install-mixed-sun.py" "$SUN6"
 cp -a "$F/mixed-sun.mjs" "$C/mixed-sun.mjs"
 python "$SUN6" "$T" "$B/mixed-sun/mixed-ground.bin.gz" --check-only
 python "$SUN6" "$T" "$B/mixed-sun/mixed-ground.bin.gz"
@@ -72,11 +77,15 @@ PY
 for D0 in "$T" "$BACKUP";do
   # Exact complete current profile receipt; production cannot reuse old sky.
   R0="$C/physical-profile-receipt-$(basename "$D0").json"
-  python "$V6/seal_profile_receipt.py" "$D0" "$D" "$B" "$R0" --native-dir "$N" "${CONTACT_ARGS[@]}"
+  python "$V6/seal_profile_receipt.py" "$D0" "$D" "$B" "$R0" --native-dir "$N" "${CONTACT_ARGS[@]}" "${FINE_ARGS[@]}"
   python "$V6/apply_runtime.py" "$D0" "$P" --native-receipt "$R0"
+  if [[ "${#FINE_ARGS[@]}" -gt 0 ]];then python "$V6/apply_native_wall_atlas.py" "$D0";fi
   python "$S/ui-v6/install_ui.py" "$D0"
   python "$S/walk-v6/install_walk.py" "$D0"
   if [[ -f "$S/ui-v6/install_lighting_ui.py" ]];then python "$S/ui-v6/install_lighting_ui.py" "$D0";fi
+  python "$S/audio-v6/install_soundscape.py" "$D0"
+  cp "$V6/SKY-SOURCES.md" "$D0/SKY-SOURCES.md"
+  printf "\nPhysical sky provenance, catalogue and attribution: SKY-SOURCES.md\n" >> "$D0/CREDITS.txt"
   node "$F/pack-visibility.mjs" "$D0"
   node "$F/test-conservative.mjs"
   node "$V/check-metric-transforms.mjs" "$D0"
