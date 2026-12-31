@@ -1,6 +1,7 @@
 // Yomichi 2004, authored sound scene. All emitters use local, credited field
 // recordings; the scheduler never needs a network/audio provider during a walk.
-const NAMES=['cicada','leaf','ac','fridge','rail','rain','washer','drink',...Object.entries({asphalt:6,tile:6,wood:5,gravel:6,paper:3,door:2}).flatMap(([k,n])=>Array.from({length:n},(_,i)=>k+i))];
+const FIELD_INSECT="night-insects";
+const NAMES=[FIELD_INSECT,'leaf','ac','fridge','rail','rain','washer','drink',...Object.entries({asphalt:6,tile:6,wood:5,gravel:6,paper:3,door:2}).flatMap(([k,n])=>Array.from({length:n},(_,i)=>k+i))];
 // Crossing derivatives are local CC-BY recordings; see TRAIN-CREDITS.txt.
 NAMES.push('crossing-pass',...Array.from({length:6},(_,i)=>'crossing-pulse'+i));
 let crossingEnabled=false,lastCrossingKey='',rolling=null,crossingLast=null,lastPassCycle=-1;
@@ -34,18 +35,18 @@ function graphs(){master=gain(0);meter=ctx.createAnalyser();meter.fftSize=512;ma
 function removeLoop(id){let o=loops.get(id);if(!o)return;let t=ctx.currentTime;o.g.gain.cancelScheduledValues(t);o.g.gain.setTargetAtTime(0,t,.06);o.s.stop(t+.24);loops.delete(id)}
 function loop(id,k,p,ref,amp,bus,offset=0){let old=loops.get(id);if(!p){removeLoop(id);return}if(old){at(old.p,p);if(Math.abs(old.amp-amp)>.003){parm(old.g.gain,amp,.20);old.amp=amp}return}
  let b=buffers.get(k);if(!b)return;let s=ctx.createBufferSource(),g=gain(0),P=panner(p,ref);s.buffer=b;s.loop=true;s.connect(g);g.connect(P);P.connect(bus);s.onended=()=>{s.disconnect();g.disconnect();P.disconnect()};s.start(0,(offset+walkTime)%b.duration);parm(g.gain,amp,.25);loops.set(id,{s,g,p:P,amp})}
-function syncLoops(force=false){if(!ctx||!exterior)return;const trees=src.trees,a=trees[0],b=trees[Math.min(1,trees.length-1)];let g=.93*(1-rain*.8);
- loop('cicada','cicada',a,6,.45*g,exterior,.4);loop('leaves','leaf',b,6,.31,exterior,4.2);
- loop('ac','ac',src.ac,1.1,.40,exterior,2.7);loop('washer','washer',src.washer,1.6,room==='laundry'?.35:.135,world);
+function syncLoops(force=false){if(!ctx||!exterior)return;const trees=src.trees,a=trees[0],b=trees[Math.min(1,trees.length-1)];let g=0.35*(1-rain*.8);
+ loop('cicada',FIELD_INSECT,a,6,.45*g,exterior,.4);loop('leaves','leaf',b,6,.31,exterior,4.2);
+ loop('ac','ac',src.ac,1.1,.40,exterior,2.7);removeLoop('washer'); // laundry closes before this physical night profile
  loop('vending','fridge',src.vending,1.25,.40,exterior,1.85);
  // Different tree groups in the original rail/residential district and new arcade.
  // Phases and near-field gains differ, not doubled mono ambience at the listener.
  const extra=[
   ['north-canopy','leaf',[-6.95,3.6,-58.72],4.5,.24,1.8],
-  ['north-cicada','cicada',[2.86,3.7,-65.32],5.8,.36*g,9.3],
-  ['south-garden','cicada',[16.55,4.2,31.18],5.5,.35*g,6.2],
+  ['north-cicada',FIELD_INSECT,[2.86,3.7,-65.32],5.8,.36*g,9.3],
+  ['south-garden',FIELD_INSECT,[16.55,4.2,31.18],5.5,.35*g,6.2],
   ['arcade-edge','leaf',[29.8,3.2,10.9],6.4,.24,12.2],
-  ['eastern-cicada','cicada',[56.95,4.2,35.9],6.8,.32*g,18.6],
+  ['eastern-cicada',FIELD_INSECT,[56.95,4.2,35.9],6.8,.32*g,18.6],
   ['eastern-leaf','leaf',[42.2,4.5,10.2],6.2,.22,8.9],
   ['kitahashi-vending','fridge',[43.12,.72,21.83],1.15,.37,7.9],
   ['shop-unit','ac',[35.2,2.5,27.85],1.3,.24,10.4]
@@ -71,9 +72,10 @@ export function triggerAudio(kind,p){if(!ctx||!enabled)return false;const pos=po
  if(kind==='rail')return rail();
  return false // No synthetic UI click over unrelated world actions.
 }
-let pauseTimer;
+let pauseTimer,atmosphereVolume=1;
+export function setAtmosphereVolume(value){atmosphereVolume=clamp(finite(Number(value),1),0,1);if(ctx&&master&&enabled)parm(master.gain,atmosphereVolume,.055);return atmosphereVolume;}
 export function setAudioEnabled(value){enabled=!!value;clearTimeout(pauseTimer);if(!ctx)return;
- if(enabled){if(ctx.state==='suspended')ctx.resume().catch(()=>{});parm(master.gain,1,.055)}
+ if(enabled){if(ctx.state==='suspended')ctx.resume().catch(()=>{});parm(master.gain,atmosphereVolume,.055)}
  else{cancelPulses();parm(master.gain,0,.018);pauseTimer=setTimeout(()=>{if(!enabled&&ctx?.state==='running')ctx.suspend().catch(()=>{})},125);stepDist=0;lastUpdate=null}
 }
 export function updateAudio(state={}){if(state.crossing){crossingEnabled=true;}
@@ -97,7 +99,7 @@ export function updateAudio(state={}){if(state.crossing){crossingEnabled=true;}
  if(state.crossing)updateCrossingAudio(state.crossing);
  if(!crossingEnabled&&walkTime>=nextRail){nextRail=walkTime+(rail()?74+Math.random()*47:7)}
 }
-export function statusAudio(){let peak=0;if(meter){let a=new Float32Array(meter.fftSize);meter.getFloatTimeDomainData(a);peak=a.reduce((m,x)=>Math.max(m,Math.abs(x)),0)}return{crossing:crossingEnabled&&crossingLast?{phase:crossingLast.phase,pulse:crossingLast.pulse,train:!!rolling,queuedSignals:pulsePlan.size,trainOffset:rolling?rolling.lastOffset:null,sourceX:rolling?rolling.x:null}:null,state:ctx?.state||'idle',enabled,ready:buffers.size,expected:NAMES.length,errors:Object.fromEntries(errors),active:[...loops.keys()],events:{...seen},recent:[...lastEvents],player:{...loc},room,exteriorGain:exterior?.gain.value??1,peak,walkSeconds:walkTime}}
+export function statusAudio(){let peak=0;if(meter){let a=new Float32Array(meter.fftSize);meter.getFloatTimeDomainData(a);peak=a.reduce((m,x)=>Math.max(m,Math.abs(x)),0)}return{atmosphereVolume,crossing:crossingEnabled&&crossingLast?{phase:crossingLast.phase,pulse:crossingLast.pulse,train:!!rolling,queuedSignals:pulsePlan.size,trainOffset:rolling?rolling.lastOffset:null,sourceX:rolling?rolling.x:null}:null,state:ctx?.state||'idle',enabled,ready:buffers.size,expected:NAMES.length,errors:Object.fromEntries(errors),active:[...loops.keys()],events:{...seen},recent:[...lastEvents],player:{...loc},room,exteriorGain:exterior?.gain.value??1,peak,walkSeconds:walkTime}}
 
 // One recorded (not musical) signal pulse per visible alternating lamp phase.
 // One separately derived real rolling train pass. Source position is a continuous

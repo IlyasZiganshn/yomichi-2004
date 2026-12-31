@@ -14,7 +14,7 @@ export function installTouchHUD(doc=document,now=()=>performance.now()) {
     const sameTouch=e.pointerType!=='mouse'&&(e.pointerType==='touch'||e.sourceCapabilities?.firesTouchEvents||!e.pointerType);
     if(sameTouch){released=null;e.preventDefault();e.stopImmediatePropagation();}
   },true);
-  const ids=['shot','pause','full','journal','use','start'];
+  const ids=['shot','pause','full','journal','use','start','player-hud','player-cover','map-cover','journal-cover'];
   for(const id of ids) {
     const el=doc.getElementById(id);if(!el)continue;
     let press=null;

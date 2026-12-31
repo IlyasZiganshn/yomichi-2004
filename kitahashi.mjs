@@ -1,6 +1,6 @@
 // Locally persistent, optional neighbourhood story. No network or external telephone calls.
 const KEY='yomichi.kitahashi.postcard.1';const load=()=>{try {return JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch{return{}}};
-export function mountKitahashi(root,{inventory=()=>({}),afterClose=()=>{},audioEnabled=()=>true,onAction=()=>{}}={}){
+export function mountKitahashi(root,{inventory=()=>({}),afterClose=()=>{},dateLabel=()=> '12 августа 2004',audioEnabled=()=>true,onAction=()=>{}}={}){
  const D=document,el=(p,k,c,t)=>{const v=D.createElement(k);if(c)v.className=c;if(t!=null)v.textContent=t;p.append(v);return v},dlg=el(root,'dialog','kh-paper');dlg.setAttribute('aria-labelledby','kh-ttl');
  let state=load(),mode='',step='',digits='',coin=false,AC,prev=null,active=false;
  const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(state))}catch{}};
@@ -14,7 +14,7 @@ export function mountKitahashi(root,{inventory=()=>({}),afterClose=()=>{},audioE
  function draw(){
   if(mode==='kitahashi-journal'){
    const inv=inventory(), doneStory=!!state.completed;
-   text('Дневник прогулки · 12 августа 2004','На память о лете',doneStory?'История конверта закончена. Впереди ещё целый день в Аки и Кита-хаси. Загляни в цветочный двор за торговой улицей.':state.delivered?'Вернись в фотоателье Хосино за подписанным отпечатком.':inv.photo?'Покажи конверт хозяйке старой лавки на улице Кита-хаси.':'Загляни в фотоателье Хосино на старой улице Аки. Там ждёт конверт № 18.');
+   text('Дневник прогулки · '+dateLabel(),'На память о лете',doneStory?'История конверта закончена. Впереди ещё целый день в Аки и Кита-хаси. Загляни в цветочный двор за торговой улицей.':state.delivered?'Вернись в фотоателье Хосино за подписанным отпечатком.':inv.photo?'Сверь конверт со старой витриной на улице Кита-хаси.':'Загляни в фотоателье Хосино на старой улице Аки. Там ждёт конверт № 18.');
    let keeps={};try{keeps=JSON.parse(localStorage.getItem('yomichi.kitahashi.machines.1')||'{}')||{}}catch{}
    const list=el(details,'ul','kh-journal');for(const [label,ok] of [['Позвонить в фотоателье (необязательно)',state.called],['Получить конверт № 18',inv.photo],['Передать второй отпечаток',state.delivered],['Получить фото на память',state.completed],['Банка холодного чая',inv.vending],['Брелок «Ветряной колокольчик»',keeps.charm]])el(list,'li',ok?'kh-checked':'',`${ok?'✓':'○'}  ${label}`);
    button('Карта квартала',()=>{mode='kitahashi-map';draw()},false);done();return;
@@ -25,27 +25,27 @@ export function mountKitahashi(root,{inventory=()=>({}),afterClose=()=>{},audioE
   }
   if(mode==='kitahashi-shop'){
    if(state.delivered){
-    text('Старая лавка Сэки','Второй экземпляр','Хозяйка поставила копию под стекло рядом с кассой. На твоём конверте остался фиолетовый оттиск «北橋». У Хосино теперь можно получить ещё один отпечаток для себя.');
+    text('Старая лавка Сэки','Второй экземпляр','Копия под стеклом рядом с кассой. На твоём конверте остался фиолетовый оттиск «北橋». В фотоателье есть ещё один отпечаток на память.');
    }else if(step==='compare'){
-    text('Конверт № 18','Выцветший край прилавка','Ты прикладываешь снимок к стеклу. Вот выщербленный край доски. Вот ладонь у занавески. Хозяйка кивает: «Это мой отец, ещё до того, как заменили раму».');
-    button('Оставить хозяйке дубликат',()=>{state.delivered=true;state.stamp=Date.now();save();step='';onAction('receipt');draw()},true);
+    text('Конверт № 18','Выцветший край прилавка','Ты прикладываешь снимок к стеклу. Вот выщербленный край доски, вот старая деревянная рама. Рядом лежит штемпель и место для бумажной копии.');
+    button('Оставить дубликат у прилавка',()=>{state.delivered=true;state.stamp=Date.now();save();step='';onAction('receipt');draw()},true);
    }else if(inventory().photo){
-    text('Старая лавка Сэки','Тот самый прилавок','На контактном листе из фотоателье знакомая линия резного карниза. Из конверта выступает второй отпечаток. Хозяйка откладывает книгу счетов.');button('Сверить снимок с витриной',()=>{step='compare';onAction('photo-turn');draw()},true);
+    text('Старая лавка Сэки','Тот самый прилавок','На контактном листе из фотоателье знакомая линия резного карниза. Из конверта выступает второй отпечаток. Рядом раскрыта книга счетов.');button('Сверить снимок с витриной',()=>{step='compare';onAction('photo-turn');draw()},true);
    }else{
-    text('Старая лавка Сэки','Место под фотографию','У кассы остался прямоугольный след от рамки. «Хосино проявлял ту плёнку. Если идёшь к его фотоателье на старой улице, спроси про конверт № 18».');
+    text('Старая лавка Сэки','Место под фотографию','У кассы остался прямоугольный след от рамки. На бумажной записке: «Фотоателье на старой улице, конверт № 18».');
    }
    done();return;
   }
   if(mode==='kitahashi-call'){
-    if(step==='answered'){text('Книга у зелёного телефона','Фотоателье Хосино','После короткого гудка слышно, как на другом конце откладывают ножницы. «Да, конверт восемнадцать у нас. Старая улица, зелёная вывеска у поворота. Сегодня открыто».');done();return;}
+    if(step==='answered'){text('Книга у зелёного телефона','Фотоателье Хосино','Слышна запись автоответчика фотоателье: «Старая улица, зелёная вывеска у поворота. Отпечатки в конвертах на стойке».');done();return;}
     if(!coin){text('Зелёный уличный телефон','Записная книжка','Рядом с аппаратом открыта страница с местными номерами. «Фотоателье Хосино: 12-0418». В кармане есть монета в десять иен.');button('Снять трубку и опустить ¥10',()=>{coin=true;digits='';draw()},true);done();return;}
-    text('Хосино · 12-0418','Набрать местный номер',step==='busy'?'Никто не отвечает. Проверь местный номер на карточке.':'В трубке ровный гудок. На карточке карандашом: 12-0418.');
+    text('Хосино · 12-0418','Набрать местный номер',step==='busy'?'Линия занята. Проверь номер на карточке.':'В трубке ровный гудок. На карточке карандашом: 12-0418.');
     const read=el(details,'output','kh-digits',digits.replace(/^(\d{2})(\d)/,'$1-$2')||'—— —— ——');read.setAttribute('aria-label','Набранные цифры');const keypad=el(details,'div','kh-keypad');
     for(let key of '123456789*0#')button(key,()=>{if(digits.length>=6)digits='';if('*#'.includes(key)){digits='';step='';draw();return;}digits+=key;tone(key);if(digits.length===6){if(digits==='120418'){step='answered';state.called=true;save();}else{step='busy';}}draw()},false,keypad);
     done();return;
   }
   if(mode==='kitahashi-archive'){
-    text('Фотоателье Хосино','Отпечаток на память',state.completed?'На обороте подписано: «Кита-хаси, август 2004». Отпечаток и оттиск Сэки остаются с тобой, можно гулять дальше.':'Хосино замечает фиолетовый штамп. Он достаёт из сушилки ещё один отпечаток и ставит на обороте сегодняшнюю дату.');
+    text('Фотоателье Хосино','Отпечаток на память',state.completed?'На обороте подписано: «Кита-хаси, август 2004». Отпечаток и оттиск Сэки остаются с тобой, можно гулять дальше.':'На полке лежит дополнительный отпечаток с сегодняшней датой. На бумажной табличке: «На память».');
     if(!state.completed)button('Убрать подписанный отпечаток в конверт',()=>{state.completed=true;save();onAction('receipt');draw()},true);done();return;
   }
  }

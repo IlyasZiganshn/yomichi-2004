@@ -1,4 +1,6 @@
-import {loadVertexGI} from './vertex-gi.mjs';
+import {PROFILE} from './lighting-profile.mjs';
+import {loadContactAtlas} from './contact-atlas.mjs';
+import {thinRT,dielectricGLSL} from './thin-dielectric.mjs';
 import {mixedSunGLSL} from './mixed-sun.mjs';
 // Integrated licensed-model forward pass. One WebGL2 context, camera and linear
 // HDR target. A sun-depth receiver in the native stage preserves already baked
@@ -24,13 +26,9 @@ void main(){
  wt=vec4(mat3(worldM)*jT,tan4.w*pr.w);uv0=uvA;uv1=uvB;col=colour;field=pr;
  gl_Position=vM*p;
 }`;
-const vertex=depthVertex.replace('layout(location=13)in vec4 pr;','layout(location=13)in vec4 pr;layout(location=14)in float bakedBase;uniform highp sampler2D iVertexGI;')
- .replace('out vec3 wp,wn;out vec4 wt,col;out vec2 uv0,uv1;flat out vec4 field;',`out vec3 wp,wn;out vec4 wt,col;out vec2 uv0,uv1;flat out vec4 field;
- out vec4 giFront,giBack;
- vec4 iGISample(int k){ivec2 wh=textureSize(iVertexGI,0);return texelFetch(iVertexGI,ivec2(k%wh.x,k/wh.x),0);}
-`)
- .replace('gl_Position=vM*p;',`giFront=vec4(0.);giBack=vec4(0.);if(bakedBase>=0.){int at=int(bakedBase+.5)+2*gl_VertexID;giFront=iGISample(at);giBack=iGISample(at+1);}gl_Position=vM*p;
-`);
+const vertex=depthVertex.replace('layout(location=13)in vec4 pr;','layout(location=13)in vec4 pr;layout(location=14)in vec2 chartUV;layout(location=15)in float chartEnabled;')
+ .replace('out vec3 wp,wn;out vec4 wt,col;out vec2 uv0,uv1;flat out vec4 field;',`out vec3 wp,wn;out vec4 wt,col;out vec2 uv0,uv1;flat out vec4 field;out vec2 iChartUV;flat out float iChartEnabled;`)
+ .replace('gl_Position=vM*p;',`iChartUV=chartUV;iChartEnabled=chartEnabled;gl_Position=vM*p;`);
 const sampling=`
 in vec3 wp,wn;in vec4 wt,col;in vec2 uv0,uv1;flat in vec4 field;
 uniform ivec4 uvSet;uniform int uvEm;
@@ -40,9 +38,9 @@ uniform float alphaThreshold;
 vec2 tx(int i,int u){return (uvX[i]*vec3(u==0?uv0:uv1,1.)).xy;}
 vec4 baseColour(){return texture(baseTex,tx(0,uvSet.x))*baseFactor*col;}
 `;
-const shadow=head+sampling+`uniform float thinLevel;void main(){if((alphaThreshold>=0.||thinLevel>0.)&&baseColour().a<max(alphaThreshold,thinLevel))discard;}`;
-function makeFS(probeGLSL,skyGLSL,roughGLSL,dyn){return head+sampling+probeGLSL+skyGLSL+roughGLSL+dyn+importedShadowGLSL+townGLSL+mixedSunGLSL('mixedSunAtlas',true)+`
-in vec4 giFront,giBack;uniform mat4 oldLM;uniform highp sampler2DShadow oldShadow;uniform highp sampler2DArray diffuseSH;
+const shadow=head+sampling+dielectricGLSL+`uniform float thinLevel,iThinIOR,iThinTau;uniform vec3 sunDir;void main(){float a=baseColour().a;if(iThinIOR>1.)a=1.-iThinRT(dot(normalize(wn),sunDir),iThinIOR,iThinTau).y;if((alphaThreshold>=0.||thinLevel>0.)&&a<max(alphaThreshold,thinLevel))discard;}`;
+function makeFS(probeGLSL,skyGLSL,roughGLSL,dyn){return head+sampling+probeGLSL+skyGLSL+roughGLSL+dyn+importedShadowGLSL+townGLSL+mixedSunGLSL('mixedSunAtlas',true)+dielectricGLSL+`
+in vec2 iChartUV;flat in float iChartEnabled;uniform highp sampler2DArray iContactAtlas;uniform float iThinIOR,iThinTau;uniform int iThinPass,iContactOn;uniform mat4 oldLM;uniform highp sampler2DShadow oldShadow;uniform highp sampler2DArray diffuseSH;
 uniform vec4 clip;uniform vec3 eye,sunDir,sunRGB,emFactor;
 uniform vec4 material; // roughness factor, metalness factor, normal scale, occlusion strength
 uniform bool iNormalRG,iMetalRG;uniform float specF0;uniform int hasNormal,hasTangent,unlit,alphaBlend,isFoliage;out vec4 outColour;
@@ -57,7 +55,7 @@ vec3 normalAt(vec3 ng){if(hasNormal==0)return ng;
  return normalize(mat3(T,B,ng)*tn);}
 void main(){if(dot(clip,vec4(wp,1.))<0.)discard;
  vec4 C=baseColour();if(alphaThreshold>=0.&&C.a<alphaThreshold)discard;
- if(unlit!=0){outColour=vec4(C.rgb,alphaBlend==0?1.:C.a);return;}
+ if(unlit!=0){outColour=vec4(C.rgb*256.000000000000,alphaBlend==0?1.:C.a);return;}
  vec3 V=normalize(eye-wp),Ng=normalize(wn);if(!gl_FrontFacing)Ng=-Ng;vec3 N=normalAt(Ng);
  float nv=max(.0005,dot(N,V)),nl=max(dot(N,sunDir),0.);vec4 mr=texture(ormTex,tx(1,uvSet.y));
  float metal=clamp(material.y*(iMetalRG?mr.g:mr.b),0.,1.),r=clamp(material.x*(iMetalRG?mr.r:mr.g),.045,1.);
@@ -65,18 +63,23 @@ void main(){if(dot(clip,vec4(wp,1.))<0.)discard;
  float sigma=min(.16,.18*(dot(dFdx(N),dFdx(N))+dot(dFdy(N),dFdy(N))));r=clamp(sqrt(r*r+sigma),.045,1.);
  vec3 f0=mix(vec3(specF0),C.rgb,metal),h=normalize(sunDir+V);float nh=max(dot(N,h),0.),vh=max(dot(V,h),0.);
  float a=r*r,a2=a*a,d=nh*nh*(a2-1.)+1.,D=a2/max(3.141593*d*d,.0000001);
- float Vis=.5/max(.0001,nl*sqrt(nv*nv*(1.-a2)+a2)+nv*sqrt(nl*nl*(1.-a2)+a2));
+ float Vis=.5/max(.00001,nl*sqrt(nv*nv*(1.-a2)+a2)+nv*sqrt(nl*nl*(1.-a2)+a2));
  vec3 F=f0+(1.-f0)*pow(1.-vh,5.);
  vec2 disk=(alphaBlend!=0||isFoliage!=0)?vec2(1.,0.):yMixedSun(wp,Ng);
  float sunFraction=disk.y>.999?disk.x:mix(oldVisible(wp,Ng)*importedVisibility(wp,Ng),disk.x,disk.y);
  float sh=sunFraction*crossingVisibility(wp,Ng);
  vec3 direct=sunRGB*nl*sh*((1.-F)*(1.-metal)*C.rgb+3.141593*D*Vis*F);
  ivec4 ids=ivec4(0);vec4 weights=vec4(1.,0.,0.,0.);if(iTownActive)weights=iWeights(wp+Ng*.08,Ng,ids);
+ if(iThinPass!=0){vec2 rt=iThinRT(dot(Ng,V),iThinIOR,iThinTau);if(iThinPass==1){outColour=vec4(vec3(rt.y),0.);return;}
+  vec2 ab=texture(yDFG,vec2(nv,r)).rg;vec3 reflected=iSpec(ids,weights,wp,reflect(-V,N),r)*(rt.x*clamp(ab.x+ab.y,0.,1.));
+  float rr=iThinRT(vh,iThinIOR,iThinTau).x;vec3 directR=sunRGB*nl*sh*(3.141593*D*Vis*rr);
+  outColour=vec4(max(vec3(0.),reflected+directR),0.);return;}
  vec2 nUV=yLatlong(N);vec3 E=iTownActive?iDiffuse(diffuseSH,ids,weights,N):mix(texture(diffuseSH,vec3(nUV,field.x)).rgb,texture(diffuseSH,vec3(nUV,field.y)).rgb,field.z);
  // Perspective-correct irradiance evaluated at the authored smooth normal.
  // Exact two-sided surface selection. Only actual indirect diffuse changes.
- vec4 baked=gl_FrontFacing?giFront:giBack;float measured=smoothstep(.55,.999,baked.a);
- if(measured>.00001)E=mix(E,max(vec3(0.),baked.rgb/max(.001,baked.a)),measured);
+ vec4 baked=vec4(0.);if(iContactOn!=0&&iChartEnabled>.5&&all(greaterThanEqual(iChartUV,vec2(0.))))baked=texture(iContactAtlas,vec3(iChartUV,gl_FrontFacing?0.:1.));
+ // The measured field uses the actual authored smooth normal; reject extreme mapped normal deviation.
+ baked*=smoothstep(.5,.8660254,dot(N,Ng));float measured=clamp(baked.a,0.,1.);E=E*(1.-measured)+baked.rgb;
  float ao=mix(1.,texture(aoTex,tx(3,uvSet.w)).r,material.w);vec3 ambient=C.rgb*(1.-f0)*(1.-metal)*E;
  if(isFoliage!=0){vec2 bUV=yLatlong(-N);vec3 back=iTownActive?iDiffuse(diffuseSH,ids,weights,-N):mix(texture(diffuseSH,vec3(bUV,field.x)).rgb,texture(diffuseSH,vec3(bUV,field.y)).rgb,field.z);
   // Modest thin-leaf transmission; pigment determines absorption, no emission.
@@ -88,7 +91,7 @@ void main(){if(dot(clip,vec4(wp,1.))<0.)discard;
  // Measured diffuse already contains actual modeled contact occlusion.
  // Do not multiply it by the same authored macro-AO a second time.
  // Keep authored AO on probe-based specular and entirely unmeasured rows.
- vec3 indirect=(ambient+sp)*ao;if(measured>.00001)indirect=ambient*mix(ao,1.,measured)+sp*ao;
+ vec3 measuredDiffuse=C.rgb*(1.-f0)*(1.-metal)*baked.rgb;vec3 indirect=(ambient-measuredDiffuse+sp)*ao+measuredDiffuse;
  vec3 L=direct+indirect+emFactor*texture(emTex,tx(4,uvEm)).rgb;
  outColour=vec4(mix(max(vec3(0.),L),ySky(normalize(wp-eye)),1.-exp(-length(wp-eye)*.00085)),alphaBlend==0?1.:C.a);
 }`;}
@@ -114,7 +117,7 @@ function shTexture(g,doc){
 export async function createImportsRenderer(g,{program,measuredSun,blockerField,probeGLSL,skyGLSL,roughGLSL,dynamicShadowGLSL,optics,dielectric,moving,SUN,WHITE,lm,sm,sRes}){
  const base=new URL('./imports/placements.json',location.href);
  const json=async url=>{let r=await fetch(url);if(!r.ok)throw Error('Missing imported-model metadata '+url);return r.json();};
- const [doc,irr]=await Promise.all([json(base),json(new URL('./irradiance.json',base))]);
+ const [doc,irr]=await Promise.all([json(base),json(new URL('./irradiance.json',base))]);const emKeys=new Set();for(const e of PROFILE.emissiveOverrides||[]){let k=e.modelId+'|'+e.materialName;if(emKeys.has(k)||!doc.models.some(m=>m.id===e.modelId))throw Error('Invalid optical luminaire registry '+k);emKeys.add(k);}
  let precalc=null;
  if(doc.visibilityIndex&&globalThis.crypto?.subtle){const m=doc.visibilityIndex;if(m.url==='visibility-index.json.gz'){
   try{let r=await fetch(new URL(m.url,base));if(r.ok){let a=await r.arrayBuffer(),h=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',a))).map(v=>v.toString(16).padStart(2,'0')).join('');
@@ -125,9 +128,9 @@ export async function createImportsRenderer(g,{program,measuredSun,blockerField,
  // Avoid decoding fifty GLBs/textures concurrently on a phone. Duplicate
  // placements reuse the single, fully uploaded resource for that model.
  async function worker(){while(queue.length){const row=queue.shift();let u=new URL(row.url,base);if(u.origin!==location.origin)throw Error('Models must be bundled');
-  inFlight++;peakLoads=Math.max(peakLoads,inFlight);try{table.set(row.id,await loadGLTF(g,u.href,gpu,precalc&&precalc[row.id]?.sha256===row.sourceSha256?precalc[row.id]:null));}finally{inFlight--;}}}
+  inFlight++;peakLoads=Math.max(peakLoads,inFlight);try{table.set(row.id,await loadGLTF(g,u.href,gpu,precalc&&precalc[row.id]?.sha256===row.sourceSha256?precalc[row.id]:null,row.sourceSha256||null,row.id,PROFILE.emissiveOverrides||[]));}finally{inFlight--;}}}
  await Promise.all(Array.from({length:Math.min(4,queue.length)},worker));const loadMs=performance.now()-started;
- const flags=new URL(location.href).searchParams,exactBaseline=flags.has('exactBaseline'),disableVis=exactBaseline||flags.has('noOcclusion'),active=!!irr.radiance,fullFragment=makeFS(probeGLSL,skyGLSL,roughGLSL,dynamicShadowGLSL);
+ const flags=new URL(location.href).searchParams,thinReference=flags.get('qa')==='1'&&flags.has('thinGlassReference'),contactReference=flags.get('qa')==='1'&&flags.has('noContactAtlas'),exactBaseline=flags.has('exactBaseline'),disableVis=exactBaseline||flags.has('noOcclusion'),active=!!irr.radiance,fullFragment=makeFS(probeGLSL,skyGLSL,roughGLSL,dynamicShadowGLSL);
  // Explicit source specialization, not a driver-dependent promise that dead
  // code frees old sampler uniforms. Reuse identical GGX/lat-long formulas.
  const lat=probeGLSL.match(/vec2 yLatlong\(vec3 d\)\{[^}]+\}/)?.[0];
@@ -147,7 +150,7 @@ export async function createImportsRenderer(g,{program,measuredSun,blockerField,
  const mU=new Map(),oU=new Map(),dU=new Map(),mainU=n=>{if(!mU.has(n))mU.set(n,g.getUniformLocation(meshProgram,n));return mU.get(n);},opaqueU=n=>{if(!oU.has(n))oU.set(n,g.getUniformLocation(opaqueProgram,n));return oU.get(n);},zU=n=>{if(!dU.has(n))dU.set(n,g.getUniformLocation(depthProgram,n));return dU.get(n);};
  const pixel=(rgba)=>{let t=g.createTexture();g.bindTexture(g.TEXTURE_2D,t);g.texImage2D(g.TEXTURE_2D,0,g.RGBA8,1,1,0,g.RGBA,g.UNSIGNED_BYTE,new Uint8Array(rgba));g.texParameteri(g.TEXTURE_2D,g.TEXTURE_MIN_FILTER,g.NEAREST);return t;};
  const white=pixel([255,255,255,255]),neutral=pixel([128,128,255,255]),fallback=[white,white,neutral,white,white];
- const env=shTexture(g,irr),pfield=irr.positions,town=await createTownField(g,base,irr),vertexGI=await loadVertexGI(g,doc,irr,base);
+ const env=shTexture(g,irr),pfield=irr.positions,town=await createTownField(g,base,irr),vertexGI=await loadContactAtlas(g,doc,irr,base);
  const batches=[],byMesh=new Map(),polygons=[],bounds=[[Infinity,Infinity,Infinity],[-Infinity,-Infinity,-Infinity]];let triangles=0;
  function batch(geom,sign){if(!byMesh.has(geom))byMesh.set(geom,new Map());const m=byMesh.get(geom);if(m.has(sign))return m.get(sign);
   let v={geom,sign,rows:[],vao:g.createVertexArray(),ib:g.createBuffer()};m.set(sign,v);batches.push(v);return v;}
@@ -155,7 +158,7 @@ export async function createImportsRenderer(g,{program,measuredSun,blockerField,
   let y=ob.yaw||0,sc=ob.scale??1,world=ob.matrix||trs(ob.position||[0,0,0],ob.quaternion||[0,Math.sin(y/2),0,Math.cos(y/2)],Array.isArray(sc)?sc:[sc,sc,sc]);
   for(let node of model.nodes){let m=mul(world,node.matrix),{n,sign}=nmatrix(m),box=corners(node.geom.box,m),center=box[0].map((a,i)=>(a+box[1][i])/2);
    let near=pfield.map((q,i)=>[i,(q[0]-center[0])**2+(q[2]-center[2])**2+(.7*(q[1]-center[1]))**2]).sort((a,b)=>a[1]-b[1]);let b=near[1]||near[0],k=1/(1+Math.exp(Math.min(32,.16*(b[1]-near[0][1]))));
-   let row={data:new Float32Array([...m,...n,near[0][0],b[0],k,sign,vertexGI.offset(instanceIndex,ob.model,node)]),box,center,
+   let row={matrix:m,data:new Float32Array([...m,...n,near[0][0],b[0],k,sign,vertexGI.offset(instanceIndex,ob.model,node)]),box,center,
    packets:node.geom.prepared.packets.map(q=>({...q,box:preparedBounds(q.box,m)}))};
    row.dynamic=node.geom.mat.label==='Kitahashi | physical rotary grip';
    if(!row.dynamic)polygons.push(...worldPolygons(node.geom.prepared.polygons,m,node.geom.mat.double,sign));batch(node.geom,sign).rows.push(row);triangles+=node.geom.tri;
@@ -167,8 +170,9 @@ export async function createImportsRenderer(g,{program,measuredSun,blockerField,
   if(geom.ind)g.bindBuffer(g.ELEMENT_ARRAY_BUFFER,geom.ind.buf);
   g.bindBuffer(g.ARRAY_BUFFER,b.ib);b.staging=new Float32Array(b.rows.length*30);g.bufferData(g.ARRAY_BUFFER,b.staging.byteLength,g.DYNAMIC_DRAW);
   for(let i=6;i<=13;i++){let size=i<10||i===13?4:3,off=i<10?(i-6)*4:i<13?16+(i-10)*3:25;g.enableVertexAttribArray(i);g.vertexAttribPointer(i,size,g.FLOAT,false,120,off*4);g.vertexAttribDivisor(i,1);}
-  g.enableVertexAttribArray(14);g.vertexAttribPointer(14,1,g.FLOAT,false,120,116);g.vertexAttribDivisor(14,1);
-  b.last=[];b.restoreDefault=()=>{if(!geom.attrs[2])g.vertexAttrib2f(2,0,0);if(!geom.attrs[3])g.vertexAttrib2f(3,0,0);if(!geom.attrs[4])g.vertexAttrib4f(4,1,1,1,1);if(!geom.attrs[5])g.vertexAttrib4f(5,0,0,0,1);};
+  g.enableVertexAttribArray(15);g.vertexAttribPointer(15,1,g.FLOAT,false,120,116);g.vertexAttribDivisor(15,1);
+  if(geom.contactUV){let a=geom.contactUV;g.bindBuffer(g.ARRAY_BUFFER,a.buf);g.enableVertexAttribArray(14);g.vertexAttribPointer(14,2,a.type,a.norm,a.stride,a.off);}else g.disableVertexAttribArray(14);
+  b.last=[];b.restoreDefault=()=>{if(!geom.contactUV)g.vertexAttrib2f(14,-1,-1);if(!geom.attrs[2])g.vertexAttrib2f(2,0,0);if(!geom.attrs[3])g.vertexAttrib2f(3,0,0);if(!geom.attrs[4])g.vertexAttrib4f(4,1,1,1,1);if(!geom.attrs[5])g.vertexAttrib4f(5,0,0,0,1);};
  }g.bindVertexArray(null);
  const visibility=createVisibility(polygons,blockerField?.rectangles??[]);
  const multi=g.getExtension('WEBGL_multi_draw');
@@ -181,7 +185,7 @@ export async function createImportsRenderer(g,{program,measuredSun,blockerField,
  g.bindFramebuffer(g.FRAMEBUFFER,sf);g.framebufferTexture2D(g.FRAMEBUFFER,g.DEPTH_ATTACHMENT,g.TEXTURE_2D,is,0);g.drawBuffers([g.NONE]);g.readBuffer(g.NONE);if(g.checkFramebufferStatus(g.FRAMEBUFFER)!==g.FRAMEBUFFER_COMPLETE)throw Error('Import shadow framebuffer incomplete');
  function bind(i,type,t){g.activeTexture(g.TEXTURE0+i);g.bindTexture(type,t);}
  let crankAngle=0;function material(m,U,isDepth,hasTan){g.uniform1f(U('kitahashiCrankAngle'),m.label==='Kitahashi | physical rotary grip'?-crankAngle:0);
-  g.uniform4fv(U('baseFactor'),m.base);g.uniform1f(U('alphaThreshold'),m.mode==='MASK'?m.cut:-1);let all=[],uv=[];
+  g.uniform4fv(U('baseFactor'),m.base);g.uniform1f(U('iThinIOR'),m.thinDielectric?.ior||0);g.uniform1f(U('iThinTau'),m.thinDielectric?.opticalDepth[0]||0);g.uniform3fv(U('sunDir'),SUN);g.uniform1f(U('alphaThreshold'),m.mode==='MASK'?m.cut:-1);let all=[],uv=[];
   for(let i=0;i<(isDepth?1:5);i++){let map=m.maps[i];all.push(...(map?.mat||mat3Identity));uv.push(map?.uv||0);bind(slots[i],g.TEXTURE_2D,map?.tex||fallback[i]);}
   g.uniformMatrix3fv(U('uvX[0]'),false,all);g.uniform4i(U('uvSet'),uv[0],uv[1]||0,uv[2]||0,uv[3]||0);g.uniform1i(U('baseTex'),0);
   if(isDepth)return;g.uniform1i(U('uvEm'),uv[4]);for(let [i,n]of [[1,'ormTex'],[2,'normTex'],[3,'aoTex'],[4,'emTex']])g.uniform1i(U(n),slots[i]);
@@ -220,9 +224,9 @@ export async function createImportsRenderer(g,{program,measuredSun,blockerField,
  for(let i=0;i<4&&thin.length;i++)cast(atlas.thin[i],iLM,nearPlanes,thin,(i+.5)*.25,true);
  g.disable(g.POLYGON_OFFSET_FILL);g.frontFace(g.CCW);g.disable(g.CULL_FACE);g.bindVertexArray(null);g.bindFramebuffer(g.FRAMEBUFFER,null);
  const shadowUniform=new Map();
- function bindShadow(p){let l=shadowUniform.get(p);if(!l){l=['iShadow','iLM','iFarLM','iNearRect','iFarRect','iThinRects[0]','iTexel','iHasThin'].map(n=>g.getUniformLocation(p,n));shadowUniform.set(p,l);}
+ function bindShadow(p){let l=shadowUniform.get(p);if(!l){l=['iShadow','iLM','iFarLM','iNearRect','iFarRect','iThinRects[0]','iTexel','iHasThin','iSoftDisk'].map(n=>g.getUniformLocation(p,n));shadowUniform.set(p,l);}
   bind(5,g.TEXTURE_2D,is);g.uniform1i(l[0],5);g.uniformMatrix4fv(l[1],false,iLM);g.uniformMatrix4fv(l[2],false,iFarLM);
-  g.uniform4fv(l[3],nearRect);g.uniform4fv(l[4],farRect);g.uniform4fv(l[5],thinRects);g.uniform2f(l[6],1/atlas.near[2],1/atlas.far[2]);g.uniform1i(l[7],thin.length>0?1:0);}
+  g.uniform4fv(l[3],nearRect);g.uniform4fv(l[4],farRect);g.uniform4fv(l[5],thinRects);g.uniform2f(l[6],1/atlas.near[2],1/atlas.far[2]);g.uniform1i(l[7],thin.length>0?1:0);g.uniform1i(l[8],flags.has('hardShadowReference')?0:1);}
 
  const hasBlend=batches.some(b=>b.geom.mat.mode==='BLEND');
  function draw(vM,eye,clip,blend,mirror,cullM=vM){if(blend&&!hasBlend)return;
@@ -249,20 +253,25 @@ export async function createImportsRenderer(g,{program,measuredSun,blockerField,
   if(!ordered.length)return;
   g.enable(g.DEPTH_TEST);g.depthMask(!blend);if(blend){g.enable(g.BLEND);g.blendFunc(g.SRC_ALPHA,g.ONE_MINUS_SRC_ALPHA);}else g.disable(g.BLEND);
   function use(pr,U){
-   g.useProgram(pr);optics.bind(pr);dielectric.bind(pr);moving.bindShadow(pr);town.bind(U);vertexGI.bind(U);bindShadow(pr);bind(11,g.TEXTURE_2D_ARRAY,measuredSun);g.uniform1i(U('mixedSunAtlas'),11);bind(2,g.TEXTURE_2D,sm);g.uniform1i(U('oldShadow'),2);g.uniformMatrix4fv(U('oldLM'),false,lm);
+   g.useProgram(pr);optics.bind(pr);dielectric.bind(pr);moving.bindShadow(pr);town.bind(U);vertexGI.bind(U);g.uniform1i(U('iContactOn'),contactReference?0:1);bindShadow(pr);bind(11,g.TEXTURE_2D_ARRAY,measuredSun);g.uniform1i(U('mixedSunAtlas'),11);bind(2,g.TEXTURE_2D,sm);g.uniform1i(U('oldShadow'),2);g.uniformMatrix4fv(U('oldLM'),false,lm);
    bind(15,g.TEXTURE_2D_ARRAY,env);g.uniform1i(U('diffuseSH'),15);g.uniform3fv(U('sunDir'),SUN);g.uniform3fv(U('sunRGB'),WHITE);g.uniform3fv(U('eye'),eye);g.uniform4fv(U('clip'),clip);g.uniformMatrix4fv(U('vM'),false,vM);
   }
-  if(blend){const list=[];for(let [b,rows]of ordered)for(let r of rows)list.push([b,[r],null,(r.center[0]-eye[0])**2+(r.center[1]-eye[1])**2+(r.center[2]-eye[2])**2]);ordered=list.sort((a,b)=>b[3]-a[3]);}
+  if(blend){const list=[];let dist=c=>(c[0]-eye[0])**2+(c[1]-eye[1])**2+(c[2]-eye[2])**2;for(let [b,rows]of ordered)for(let r of rows){if(b.geom.thinSheets&&!thinReference){for(const q of b.geom.thinSheets){let c=transform(r.matrix,q.center);list.push([b,[r],{count:q.indexCount,ranges:[{first:q.firstIndex,count:q.indexCount}]},dist(c)]);}}else list.push([b,[r],null,dist(r.center)]);}ordered=list.sort((a,b)=>b[3]-a[3]);}
   let current=null,U=mainU,initialized=new Set(),lastMaterial=null,lastTangent=false;
   // Original primitive and instance order stays precisely as authored.
   for(let [b,rows,sub]of ordered){
    let pr=opaqueProgram!==meshProgram&&!mirror&&!blend&&b.geom.mat.mode==='OPAQUE'?opaqueProgram:meshProgram;
    if(pr!==current){current=pr;U=pr===opaqueProgram?opaqueU:mainU;lastMaterial=null;if(initialized.has(pr))g.useProgram(pr);else{initialized.add(pr);use(pr,U);}}
-   let tangent=!!b.geom.attrs[5];if(b.geom.mat!==lastMaterial||tangent!==lastTangent){material(b.geom.mat,U,false,tangent);lastMaterial=b.geom.mat;lastTangent=tangent;}let n=issue(b,rows,mirror,sub);
+   let tangent=!!b.geom.attrs[5];if(b.geom.mat!==lastMaterial||tangent!==lastTangent){material(b.geom.mat,U,false,tangent);lastMaterial=b.geom.mat;lastTangent=tangent;}let n;if(blend&&b.geom.mat.thinDielectric&&!thinReference){
+    // Far-to-near per sheet, transmission first then reflected radiance. Alpha channel untouched.
+    g.uniform1i(U('iThinPass'),1);g.blendFuncSeparate(g.ZERO,g.SRC_COLOR,g.ZERO,g.ONE);n=issue(b,rows,mirror,sub);
+    g.uniform1i(U('iThinPass'),2);g.blendFuncSeparate(g.ONE,g.ONE,g.ZERO,g.ONE);issue(b,rows,mirror,sub);
+    g.uniform1i(U('iThinPass'),0);g.blendFunc(g.SRC_ALPHA,g.ONE_MINUS_SRC_ALPHA);
+   }else{g.uniform1i(U('iThinPass'),0);n=issue(b,rows,mirror,sub);}
    if(!mirror){lastTris+=n;lastDraws++;if(!blend&&sub)visStats.packCalls+=multi?1:sub.ranges.length;}
   }
  g.frontFace(g.CCW);g.disable(g.CULL_FACE);g.disable(g.BLEND);g.depthMask(true);g.bindVertexArray(null);
  }
- return {crank:a=>{crankAngle=a},draw,bindShadow,occluded:box=>!disableVis&&!flags.has('noNativeOcclusion')&&visibility.hidden(box),stats:()=>({models:table.size,instances:doc.instances.length,peakLoads,loadMs:Math.round(loadMs),modelDecodedBytes:[...table.values()].reduce((a,m)=>a+m.rawBytes,0),textureStorage:gpu.stats(),surfaceIrradiance:vertexGI.stats(),primitives:batches.length,totalTriangles:triangles,visibleTriangles:lastTris,drawCalls:lastDraws,visibility:{...visStats,enabled:!disableVis,opaqueFast:opaqueProgram!==meshProgram,shaderSpecialized:fragment===activeFragment&&active},shadowDraws,shadowSize,shadowFarSize:atlas.far[2],shadowAtlas:[atlas.width,atlas.height],shadowNearTriangles,shadowFarTriangles,shadowNearDraws,shadowFarDraws,irradianceProbes:pfield.length,rangeAwareGGX:town.active,transmittingPrimitives:thin.length,reflectionCaptures:town.sites,
+ return {crank:a=>{crankAngle=a},draw,bindShadow,occluded:box=>!disableVis&&!flags.has('noNativeOcclusion')&&visibility.hidden(box),stats:()=>({models:table.size,instances:doc.instances.length,peakLoads,loadMs:Math.round(loadMs),modelDecodedBytes:[...table.values()].reduce((a,m)=>a+m.rawBytes,0),textureStorage:gpu.stats(),contactAtlas:vertexGI.stats(),diagnosticContactOff:contactReference,diagnosticThinReference:thinReference,primitives:batches.length,totalTriangles:triangles,visibleTriangles:lastTris,drawCalls:lastDraws,visibility:{...visStats,enabled:!disableVis,opaqueFast:opaqueProgram!==meshProgram,shaderSpecialized:fragment===activeFragment&&active},shadowDraws,shadowSize,shadowFarSize:atlas.far[2],shadowAtlas:[atlas.width,atlas.height],shadowNearTriangles,shadowFarTriangles,shadowNearDraws,shadowFarDraws,irradianceProbes:pfield.length,rangeAwareGGX:town.active,transmittingPrimitives:thin.length,reflectionCaptures:town.sites,
   textures:[...table.values()].reduce((a,m)=>a+m.textures,0),bounds})};
 }

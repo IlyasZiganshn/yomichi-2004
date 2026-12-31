@@ -80,8 +80,8 @@ void main(){if(dot(yClip,vec4(wP,1.))<0.)discard;bool glass=transparency<.5;if((
  if(onRail==1){vec2 ab=texture(yDFG,vec2(nv,r)).rg;indirectSpec=railRadiance(railS,reflect(-V,N),r)*(F0*ab.x+ab.y);}
  else{indirectSpec=yRoughLight(wP,N,V,nv,max(r,.32),F0);if(r<.32)indirectSpec+=movingReflection(wP,reflect(-V,N),r)*F0*(1.-r/.32);}
  vec3 L=C*(incoming+direct)*(1.-F0)*(1.-mr.y)+direct*PI*D*G*F/max(.002,4.*nl*nv)+indirectSpec;
- if(lightType==1&&headOn==1)L+=vec3(2.1,1.76,1.16);if(lightType==2&&tailOn==1)L+=vec3(1.8,.045,.018);
- if(lightType==3&&signalOn==1)L+=vec3(4.4,.09,.028);if(lightType==4&&signalOn==1)L+=vec3(3.2,.81,.10);
+ if(lightType==1&&headOn==1)L+=256.000000000000*vec3(2.1,1.76,1.16);if(lightType==2&&tailOn==1)L+=256.000000000000*vec3(1.8,.045,.018);
+ if(lightType==3&&signalOn==1)L+=256.000000000000*vec3(4.4,.09,.028);if(lightType==4&&signalOn==1)L+=256.000000000000*vec3(3.2,.81,.10);
  L=mix(L,ySky(normalize(wP-eye)),1.-exp(-length(wP-eye)*.00085));o=vec4(max(vec3(0.),L),1.);
 }`}
 const DEPTH=HEAD+`flat in float transparency;void main(){if(transparency<.5)discard;}`;

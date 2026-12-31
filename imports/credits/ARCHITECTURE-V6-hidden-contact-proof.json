@@ -1,0 +1,751 @@
+{
+  "models": [
+    {
+      "id": "aki-hoshino",
+      "target": "assets/architecture/aki-hoshino.glb",
+      "file": "aki-hoshino.glb",
+      "before_sha256": "f0449b4f59f466ef63fed79e6f569301dc97e11db7bc94d3a618f8f0ecd012b9",
+      "sha256": "e61601282a61948787dffbcfce724d7b6347b5eb715351af783bd27767519c12",
+      "bytes": 12680680,
+      "triangles_removed": 2,
+      "removed_area_m2": 0.028452247890744693,
+      "details": [
+        {
+          "mesh": 0,
+          "primitive": 2,
+          "material": "MAT_KK_Final_facade-copper-crown_cu_green",
+          "before": 7690,
+          "after": 7688,
+          "removed": 2,
+          "proof": [
+            {
+              "native_owner": 242,
+              "semantic": "E1 Hoshino Shashinkan | terrazzo public room",
+              "native_box": [
+                [
+                  3.6600000858306885,
+                  0.06499999761581421,
+                  3.187999963760376
+                ],
+                [
+                  9.4399995803833,
+                  0.14499999582767487,
+                  11.420000076293945
+                ]
+              ],
+              "axis": 1,
+              "plane": 0.14499999582767487,
+              "native_outward_sign": 1,
+              "source_faces": [
+                6666,
+                6667
+              ],
+              "hidden_area_m2": 0.028452247890744693,
+              "proof": "entire original triangle opposite orientation exactly inside real opaque closed native support, no exposed area removed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aki-imai",
+      "target": "assets/architecture/aki-imai.glb",
+      "file": "aki-imai.glb",
+      "before_sha256": "951a8367180756ed4212fa0f4d4e389b0c612c34aa39654c36f704e253c0aab2",
+      "sha256": "a83622e722f14703b27aa77fc4ffb45b322c943f5bb4061b710dbd6e879d3cca",
+      "bytes": 9656916,
+      "triangles_removed": 28,
+      "removed_area_m2": 0.03824533062081327,
+      "details": [
+        {
+          "mesh": 0,
+          "primitive": 6,
+          "material": "MAT_HSR_T_structure-ground_sash",
+          "before": 1504,
+          "after": 1500,
+          "removed": 4,
+          "proof": [
+            {
+              "native_owner": 452,
+              "semantic": "W1 Imai house | upper plaster band",
+              "native_box": [
+                [
+                  -5.630000114440918,
+                  2.5399999618530273,
+                  2.755000114440918
+                ],
+                [
+                  -5.449999809265137,
+                  3.049999952316284,
+                  11.494999885559082
+                ]
+              ],
+              "axis": 1,
+              "plane": 2.5399999618530273,
+              "native_outward_sign": -1,
+              "source_faces": [
+                98,
+                99,
+                414,
+                415
+              ],
+              "hidden_area_m2": 0.013148876313637925,
+              "proof": "entire original triangle opposite orientation exactly inside real opaque closed native support, no exposed area removed"
+            }
+          ]
+        },
+        {
+          "mesh": 0,
+          "primitive": 29,
+          "material": "MAT_DN_Final_diner-building_dark",
+          "before": 540,
+          "after": 532,
+          "removed": 8,
+          "proof": [
+            {
+              "native_owner": 426,
+              "semantic": "W1 Imai house | residence interior floor",
+              "native_box": [
+                [
+                  -8.84000015258789,
+                  0.06499999761581421,
+                  2.744999885559082
+                ],
+                [
+                  -5.449999809265137,
+                  0.23999999463558197,
+                  11.524999618530273
+                ]
+              ],
+              "axis": 1,
+              "plane": 0.23999999463558197,
+              "native_outward_sign": 1,
+              "source_faces": [
+                140,
+                141,
+                152,
+                153,
+                164,
+                165,
+                176,
+                177
+              ],
+              "hidden_area_m2": 0.007156677061900041,
+              "proof": "entire original triangle opposite orientation exactly inside real opaque closed native support, no exposed area removed"
+            }
+          ]
+        },
+        {
+          "mesh": 0,
+          "primitive": 31,
+          "material": "MAT_Chest_tansu",
+          "before": 16914,
+          "after": 16898,
+          "removed": 16,
+          "proof": [
+            {
+              "native_owner": 1722,
+              "semantic": "W1 Imai house | setback upstairs floor; true suspended assembly",
+              "native_box": [
+                [
+                  -8.75,
+                  3.0840001106262207,
+                  4.375
+                ],
+                [
+                  -6.110000133514404,
+                  3.2200000286102295,
+                  11.045000076293945
+                ]
+              ],
+              "axis": 1,
+              "plane": 3.2200000286102295,
+              "native_outward_sign": 1,
+              "source_faces": [
+                548,
+                549,
+                589,
+                590,
+                1028,
+                1029,
+                1048,
+                1049,
+                15716,
+                15717,
+                16032,
+                16033,
+                16298,
+                16299,
+                16406,
+                16407
+              ],
+              "hidden_area_m2": 0.017939777245275304,
+              "proof": "entire original triangle opposite orientation exactly inside real opaque closed native support, no exposed area removed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aki-hinata",
+      "target": "assets/architecture/aki-hinata.glb",
+      "file": "aki-hinata.glb",
+      "before_sha256": "8218fa810f9186b0ea3eff5e13f5a890ecd6ffefff3fd1e7e179d1747d45c3fa",
+      "sha256": "058ae18fe14cf32882e7123ab4f3e4058598a5ba8b4740bebc7e2b95bd7e706d",
+      "bytes": 2902896,
+      "triangles_removed": 4,
+      "removed_area_m2": 0.00773756067005381,
+      "details": [
+        {
+          "mesh": 0,
+          "primitive": 0,
+          "material": "MAT_CLS_Final_apartment_alu",
+          "before": 1550,
+          "after": 1546,
+          "removed": 4,
+          "proof": [
+            {
+              "native_owner": 513,
+              "semantic": "E3 Hinata laundry | laundry hall floor",
+              "native_box": [
+                [
+                  3.5799999237060547,
+                  0.06499999761581421,
+                  -10.074999809265137
+                ],
+                [
+                  8.020000457763672,
+                  0.14499999582767487,
+                  -4.034999847412109
+                ]
+              ],
+              "axis": 1,
+              "plane": 0.14499999582767487,
+              "native_outward_sign": 1,
+              "source_faces": [
+                364,
+                365,
+                376,
+                377
+              ],
+              "hidden_area_m2": 0.00773756067005381,
+              "proof": "entire original triangle opposite orientation exactly inside real opaque closed native support, no exposed area removed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aki-komatsu",
+      "target": "assets/architecture/aki-komatsu.glb",
+      "file": "aki-komatsu.glb",
+      "before_sha256": "af0af985997419bc4116de1781fb249ed6f074ccb3407fd63995e928757e5068",
+      "sha256": "ef61ab647720649235311f72f8c7dd055cfd48100611159589a0e7274d2bdee0",
+      "bytes": 6602976,
+      "triangles_removed": 84,
+      "removed_area_m2": 5.914361785404836,
+      "details": [
+        {
+          "mesh": 0,
+          "primitive": 0,
+          "material": "MAT_PF_Final_building_green",
+          "before": 1116,
+          "after": 1108,
+          "removed": 8,
+          "proof": [
+            {
+              "native_owner": 1069,
+              "semantic": "Komatsu family fruit shop | concrete threshold",
+              "native_box": [
+                [
+                  -5.570000171661377,
+                  0.0,
+                  -70.75499725341797
+                ],
+                [
+                  1.0700000524520874,
+                  0.20000000298023224,
+                  -64.54499816894531
+                ]
+              ],
+              "axis": 1,
+              "plane": 0.20000000298023224,
+              "native_outward_sign": 1,
+              "source_faces": [
+                32,
+                33,
+                34,
+                35,
+                52,
+                53,
+                54,
+                55
+              ],
+              "hidden_area_m2": 0.0010510927489385362,
+              "proof": "entire original triangle opposite orientation exactly inside real opaque closed native support, no exposed area removed"
+            }
+          ]
+        },
+        {
+          "mesh": 0,
+          "primitive": 1,
+          "material": "MAT_PF_Final_building_mortar",
+          "before": 404,
+          "after": 388,
+          "removed": 16,
+          "proof": [
+            {
+              "native_owner": 1069,
+              "semantic": "Komatsu family fruit shop | concrete threshold",
+              "native_box": [
+                [
+                  -5.570000171661377,
+                  0.0,
+                  -70.75499725341797
+                ],
+                [
+                  1.0700000524520874,
+                  0.20000000298023224,
+                  -64.54499816894531
+                ]
+              ],
+              "axis": 1,
+              "plane": 0.20000000298023224,
+              "native_outward_sign": 1,
+              "source_faces": [
+                64,
+                65,
+                76,
+                77,
+                152,
+                153,
+                164,
+                165,
+                284,
+                285,
+                296,
+                297,
+                316,
+                317,
+                328,
+                329
+              ],
+              "hidden_area_m2": 0.6215862249497808,
+              "proof": "entire original triangle opposite orientation exactly inside real opaque closed native support, no exposed area removed"
+            }
+          ]
+        },
+        {
+          "mesh": 0,
+          "primitive": 2,
+          "material": "Scanned stucco",
+          "before": 246,
+          "after": 232,
+          "removed": 14,
+          "proof": [
+            {
+              "native_owner": 1069,
+              "semantic": "Komatsu family fruit shop | concrete threshold",
+              "native_box": [
+                [
+                  -5.570000171661377,
+                  0.0,
+                  -70.75499725341797
+                ],
+                [
+                  1.0700000524520874,
+                  0.20000000298023224,
+                  -64.54499816894531
+                ]
+              ],
+              "axis": 1,
+              "plane": 0.20000000298023224,
+              "native_outward_sign": 1,
+              "source_faces": [
+                16,
+                17,
+                18,
+                19,
+                76,
+                77,
+                78,
+                79,
+                92,
+                93,
+                137,
+                138,
+                214,
+                215
+              ],
+              "hidden_area_m2": 4.751000150396494,
+              "proof": "entire original triangle opposite orientation exactly inside real opaque closed native support, no exposed area removed"
+            }
+          ]
+        },
+        {
+          "mesh": 0,
+          "primitive": 4,
+          "material": "Scanned plaster",
+          "before": 207,
+          "after": 195,
+          "removed": 12,
+          "proof": [
+            {
+              "native_owner": 1069,
+              "semantic": "Komatsu family fruit shop | concrete threshold",
+              "native_box": [
+                [
+                  -5.570000171661377,
+                  0.0,
+                  -70.75499725341797
+                ],
+                [
+                  1.0700000524520874,
+                  0.20000000298023224,
+                  -64.54499816894531
+                ]
+              ],
+              "axis": 1,
+              "plane": 0.20000000298023224,
+              "native_outward_sign": 1,
+              "source_faces": [
+                16,
+                17,
+                18,
+                19,
+                44,
+                45,
+                46,
+                47,
+                60,
+                61,
+                101,
+                102
+              ],
+              "hidden_area_m2": 0.19098371223303268,
+              "proof": "entire original triangle opposite orientation exactly inside real opaque closed native support, no exposed area removed"
+            }
+          ]
+        },
+        {
+          "mesh": 0,
+          "primitive": 5,
+          "material": "MAT_PF_Final_building_dark",
+          "before": 2704,
+          "after": 2680,
+          "removed": 24,
+          "proof": [
+            {
+              "native_owner": 1069,
+              "semantic": "Komatsu family fruit shop | concrete threshold",
+              "native_box": [
+                [
+                  -5.570000171661377,
+                  0.0,
+                  -70.75499725341797
+                ],
+                [
+                  1.0700000524520874,
+                  0.20000000298023224,
+                  -64.54499816894531
+                ]
+              ],
+              "axis": 1,
+              "plane": 0.20000000298023224,
+              "native_outward_sign": 1,
+              "source_faces": [
+                1650,
+                1651,
+                1662,
+                1663,
+                1674,
+                1675,
+                1686,
+                1687,
+                2572,
+                2573,
+                2584,
+                2585,
+                2596,
+                2597,
+                2608,
+                2609,
+                2664,
+                2665,
+                2676,
+                2677,
+                2688,
+                2689,
+                2700,
+                2701
+              ],
+              "hidden_area_m2": 0.2099055399345957,
+              "proof": "entire original triangle opposite orientation exactly inside real opaque closed native support, no exposed area removed"
+            }
+          ]
+        },
+        {
+          "mesh": 0,
+          "primitive": 7,
+          "material": "MAT_PF_Final_building_steel",
+          "before": 3700,
+          "after": 3698,
+          "removed": 2,
+          "proof": [
+            {
+              "native_owner": 1069,
+              "semantic": "Komatsu family fruit shop | concrete threshold",
+              "native_box": [
+                [
+                  -5.570000171661377,
+                  0.0,
+                  -70.75499725341797
+                ],
+                [
+                  1.0700000524520874,
+                  0.20000000298023224,
+                  -64.54499816894531
+                ]
+              ],
+              "axis": 1,
+              "plane": 0.20000000298023224,
+              "native_outward_sign": 1,
+              "source_faces": [
+                600,
+                601
+              ],
+              "hidden_area_m2": 0.12255363840768041,
+              "proof": "entire original triangle opposite orientation exactly inside real opaque closed native support, no exposed area removed"
+            }
+          ]
+        },
+        {
+          "mesh": 0,
+          "primitive": 10,
+          "material": "MAT_PF_Final_building_painted",
+          "before": 600,
+          "after": 592,
+          "removed": 8,
+          "proof": [
+            {
+              "native_owner": 1069,
+              "semantic": "Komatsu family fruit shop | concrete threshold",
+              "native_box": [
+                [
+                  -5.570000171661377,
+                  0.0,
+                  -70.75499725341797
+                ],
+                [
+                  1.0700000524520874,
+                  0.20000000298023224,
+                  -64.54499816894531
+                ]
+              ],
+              "axis": 1,
+              "plane": 0.20000000298023224,
+              "native_outward_sign": 1,
+              "source_faces": [
+                97,
+                101,
+                104,
+                106,
+                136,
+                137,
+                138,
+                139
+              ],
+              "hidden_area_m2": 0.01728142673431421,
+              "proof": "entire original triangle opposite orientation exactly inside real opaque closed native support, no exposed area removed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aki-nakatani",
+      "target": "assets/architecture/aki-nakatani.glb",
+      "file": "aki-nakatani.glb",
+      "before_sha256": "828bece98f36686160d66874989cc9b64647bac5c85730addfdb56e9633578f5",
+      "sha256": "62afa8f8f13dbd9c750b9a13a6fc50e5fe5a5157e4330be8f40ee238a65ceb6c",
+      "bytes": 6249036,
+      "triangles_removed": 2,
+      "removed_area_m2": 0.029828171229373975,
+      "details": [
+        {
+          "mesh": 0,
+          "primitive": 6,
+          "material": "MAT_HTB_T_exterior_trim",
+          "before": 448,
+          "after": 446,
+          "removed": 2,
+          "proof": [
+            {
+              "native_owner": 1274,
+              "semantic": "E2 Nakatani | kitchen and open genkan | over kitchen lights",
+              "native_box": [
+                [
+                  4.010000228881836,
+                  2.299999952316284,
+                  0.004999999888241291
+                ],
+                [
+                  4.239999771118164,
+                  2.7699999809265137,
+                  1.9550000429153442
+                ]
+              ],
+              "axis": 1,
+              "plane": 2.299999952316284,
+              "native_outward_sign": -1,
+              "source_faces": [
+                20,
+                21
+              ],
+              "hidden_area_m2": 0.029828171229373975,
+              "proof": "entire original triangle opposite orientation exactly inside real opaque closed native support, no exposed area removed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aki-arakawa",
+      "target": "assets/architecture/aki-arakawa.glb",
+      "file": "aki-arakawa.glb",
+      "before_sha256": "f96366039db8cb6c04865b4ea57232f8726b4afd89dedc649c1f828b32f63f86",
+      "sha256": "4caea23416cdd6429b3d816ab78854e24e5a1aa9e8d9ab2b8d45306c01a25890",
+      "bytes": 14524464,
+      "triangles_removed": 36,
+      "removed_area_m2": 0.004904448465908651,
+      "details": [
+        {
+          "mesh": 0,
+          "primitive": 11,
+          "material": "MAT_HSA_T_exterior_sash",
+          "before": 4800,
+          "after": 4788,
+          "removed": 12,
+          "proof": [
+            {
+              "native_owner": 1314,
+              "semantic": "W3 Arakawa | domestic garden loggia | timber frame infill at recessed rooms lime render core",
+              "native_box": [
+                [
+                  -5.074999809265137,
+                  0.34599998593330383,
+                  -10.180000305175781
+                ],
+                [
+                  -4.900000095367432,
+                  2.7100000381469727,
+                  -9.520000457763672
+                ]
+              ],
+              "axis": 2,
+              "plane": -9.520000457763672,
+              "native_outward_sign": 1,
+              "source_faces": [
+                4370,
+                4371,
+                4372,
+                4373,
+                4374,
+                4375
+              ],
+              "hidden_area_m2": 0.00041951958260266764,
+              "proof": "entire original triangle opposite orientation exactly inside real opaque closed native support, no exposed area removed"
+            },
+            {
+              "native_owner": 1355,
+              "semantic": "W3 Arakawa | domestic garden loggia | upstairs ends left lime render core",
+              "native_box": [
+                [
+                  -5.5,
+                  2.9000000953674316,
+                  -6.869999885559082
+                ],
+                [
+                  -5.329999923706055,
+                  4.869999885559082,
+                  -6.456999778747559
+                ]
+              ],
+              "axis": 2,
+              "plane": -6.869999885559082,
+              "native_outward_sign": -1,
+              "source_faces": [
+                4680,
+                4681,
+                4682,
+                4683,
+                4684,
+                4685
+              ],
+              "hidden_area_m2": 0.00040044118900084413,
+              "proof": "entire original triangle opposite orientation exactly inside real opaque closed native support, no exposed area removed"
+            }
+          ]
+        },
+        {
+          "mesh": 0,
+          "primitive": 32,
+          "material": "MAT_RTB_Baked_dining-4",
+          "before": 476,
+          "after": 452,
+          "removed": 24,
+          "proof": [
+            {
+              "native_owner": 1308,
+              "semantic": "W3 Arakawa | domestic garden loggia | ground floor rooms floor",
+              "native_box": [
+                [
+                  -9.6899995803833,
+                  0.32100000977516174,
+                  -10.289999961853027
+                ],
+                [
+                  -4.900000095367432,
+                  0.34599998593330383,
+                  -6.197000026702881
+                ]
+              ],
+              "axis": 1,
+              "plane": 0.34599998593330383,
+              "native_outward_sign": 1,
+              "source_faces": [
+                176,
+                177,
+                178,
+                179,
+                180,
+                181,
+                220,
+                221,
+                222,
+                223,
+                224,
+                225,
+                264,
+                265,
+                266,
+                267,
+                268,
+                269,
+                308,
+                309,
+                310,
+                311,
+                312,
+                313
+              ],
+              "hidden_area_m2": 0.004084487694305139,
+              "proof": "entire original triangle opposite orientation exactly inside real opaque closed native support, no exposed area removed"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "triangles_removed": 156
+}

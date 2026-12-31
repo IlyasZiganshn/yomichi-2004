@@ -1,1 +1,8 @@
-{"width":1536,"height":768,"encoding":"rgba16f-linear","bin":"sky-display.bin.gz","source":"kloofendal_48d_partly_cloudy_puresky","sha256":"b57bcfc9a4d536daa19a889cbd886b87304159721cfd0bad9dafb3edf2e99c67"}
+{
+  "width": 1536,
+  "height": 768,
+  "encoding": "rgba16f-linear",
+  "bin": "sky-display.bin.gz",
+  "source": "new-moon diffuse night airglow plus actual catalogued stellar flux, no fabricated moon or urban glow",
+  "sha256": "b37d6e18949edc9c42a63e7511a19a64254c4b3e92bedfac34179fd39c561e57"
+}
