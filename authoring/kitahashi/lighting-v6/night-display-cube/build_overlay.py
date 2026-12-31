@@ -1,0 +1,21 @@
+#!/usr/bin/env python3
+"""Create separate exact night display-only runtime overlay. No original runtime edits.
+Requires verified actual cube provenance and matching current baked physical profile.
+Only optical-module, atmosphere shader in render.js, new module and cube data are emitted.
+"""
+from pathlib import Path
+import argparse,json,hashlib,re,shutil
+D=Path(__file__).resolve().parent;SHA=lambda p:hashlib.file_digest(Path(p).open('rb'),'sha256').hexdigest()
+def once(s,a,b):assert s.count(a)==1,(s.count(a),a[:160]);return s.replace(a,b,1)
+def run(runtime,cube,out):
+ j=json.loads((cube/'night-sky-cube.json').read_text());p=json.loads((cube/'cube-proof.json').read_text());q=json.loads((runtime/'lighting-profile.json').read_text());assert p['status']=='PASS' and p['cubeMetadataSHA256']==SHA(cube/'night-sky-cube.json') and j['sha256']==p['cubeSHA256']==SHA(cube/j['bin']);assert j['profileSHA256']==SHA(runtime/'lighting-profile.json') and q['kind']=='night' and q['skyAngularSHA256']==SHA(runtime/'sky-angular.bin.gz')==j['sourceNativeSkyAngularSHA256'] and q['skyDisplaySHA256']==SHA(runtime/'sky-display.bin.gz')==j['sourceOriginalDisplaySHA256'] and j['inputDigest']==json.loads((runtime/'imports/irradiance.json').read_text())['inputDigest'];assert j['catalogueSHA256']==q['starInfo']['catalogueSHA256'] and j['displayOnly']
+ s=(runtime/'optical-module.js').read_text();r=(runtime/'render.js').read_text();s="import {PROFILE} from './lighting-profile.mjs';\nimport {loadNightSkyCube,nightSkyDisplayGLSL} from './night-sky-cube.mjs';\nexport {nightSkyDisplayGLSL};\n"+s
+ s=once(s,'let displaySky=skyTex;\n if(displayManifest){',"let displaySky=skyTex;\n const nightDisplay=PROFILE.kind==='night'?await loadNightSkyCube(g,PROFILE,'"+SHA(cube/'night-sky-cube.json')+"'):null;\n if(displayManifest&&!nightDisplay){")
+ s=once(s,'return {bindSky(p,display=false){g.activeTexture(g.TEXTURE7);',"return {nightSkyStats:()=>nightDisplay?.stats()||null,bindSky(p,display=false){if(display&&nightDisplay){nightDisplay.bind(p);return;}g.activeTexture(g.TEXTURE7);")
+ r=once(r,"import {probeGLSL,skyGLSL,loadOptics} from './optical-module.js';","import {probeGLSL,skyGLSL,nightSkyDisplayGLSL,loadOptics} from './optical-module.js';")
+ r=once(r,'const atmosphere=II+skyGLSL+`','const atmosphere=II+nightSkyDisplayGLSL+`');r=once(r,'vec3 s=ySky(d)+disk*vec3(','vec3 s=yNightSky(d)+disk*vec3(')
+ out.mkdir(exist_ok=False);(out/'optical-module.js').write_text(s);(out/'render.js').write_text(r);shutil.copyfile(D/'night-sky-cube.mjs',out/'night-sky-cube.mjs');shutil.copyfile(cube/'night-sky-cube.json',out/'night-sky-cube.json');shutil.copyfile(cube/j['bin'],out/j['bin']);receipt={'status':'SOURCE_OVERLAY_READY','profileSHA256':j['profileSHA256'],'nativeInputDigest':j['inputDigest'],'originalRuntimeSHA256':{name:SHA(runtime/name)for name in ['optical-module.js','render.js','sky-angular.bin.gz','sky-display.bin.gz','lighting-profile.json']},'overlaySHA256':{f.name:SHA(f)for f in out.iterdir()if f.is_file()},'cubeProofSHA256':SHA(cube/'cube-proof.json'),'notes':'Night display samplerCube replaces only atmospheric high-resolution draw. Existing low 96×48 yAngularSky native and all material/lighting shader source preserved. Source raw profile unchanged; rebuild final runtime manifest. Browser visual QA required.'};(out/'overlay-receipt.json').write_text(json.dumps(receipt,indent=2)+'\n');print(json.dumps(receipt,indent=2))
+ # independent exact atmosphere shader pair (actual source extracted; no browser).
+ shaders=out.parent/'egl-shaders';shaders.mkdir(exist_ok=False);atmos=re.search(r'const atmosphere=II\+nightSkyDisplayGLSL\+`(.*?)`;',r,re.S)[1];full=re.search(r'const full=II\+`(.*?)`;',r,re.S)[1];cubeGLSL=re.search(r'export const nightSkyDisplayGLSL=`(.*?)`;', (D/'night-sky-cube.mjs').read_text(),re.S)[1];prefix='#version 300 es\nprecision highp float;precision highp int;\n';(shaders/'atmosphere.vert').write_text(prefix+full);(shaders/'atmosphere.frag').write_text(prefix+cubeGLSL+atmos)
+if __name__=='__main__':
+ p=argparse.ArgumentParser();p.add_argument('runtime',type=Path);p.add_argument('cube',type=Path);p.add_argument('out',type=Path);a=p.parse_args();run(a.runtime,a.cube,a.out)
