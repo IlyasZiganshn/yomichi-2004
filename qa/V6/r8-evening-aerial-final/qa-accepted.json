@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "ordinaryGameplay": true,
+  "kind": "evening",
+  "profileSHA256": "42f4b040aab6ffb125fbcafba2f50e54dd32bcad717988eb2f908294c0b0fae0",
+  "opticalManifestSHA256": "b9f269be284039596aaa112638da1177b93c9fb4d486b03968586bb492573327",
+  "nativeReceiptSHA256": "b3aab251503cf4b6fd3cb0b393bee897f69ccb78768a33a4c384ca595e366b56",
+  "rawBrowserReportSHA256": "907695c3eacff9f28e81480f0705cbc84612fa344bd5c1ce3d72f4ea8aea09dc",
+  "rawBrowserReportFile": "report.json",
+  "portraitIndependentTechnicalReceiptSHA256": "1a5e2b2a05fa4b6b1beea6b8137348c004e1dc72b2e20db1505c813602381ddd",
+  "portraitRawReportSHA256": "f44fabf407ba3dd63ae351a759cc2d8a12192664d8defdc36917b8f49df6ad10",
+  "visualEvidenceSHA256": "9e040e8e717fa5585cbcd5a95b0bc9161e1a824cfbc757a9bc4315e7f263e4e0",
+  "visualReviewScope": "Actual six matched ordinary portrait views and three actual open-west wide views show physically occluded false orange veil removed; warm true sunset sky/sunlit roofs and lights retained, no new broad seam observed. Portrait raw report preserved, redundant non-runtime JSON fetch condition independently resolved.",
+  "limitations": [
+    "Reference model detail, thin edge alias in software and distant plain fa\u00e7ades still not identical to Afterlight.",
+    "Chromium touch emulation only, not physical iPhone/Safari or hardware FPS."
+  ]
+}

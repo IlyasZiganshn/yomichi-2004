@@ -13,16 +13,25 @@ import argparse,threading,time,json,math,os,sys,traceback,hashlib,wave,array,tem
 from playwright.sync_api import sync_playwright
 from PIL import Image,ImageStat,ImageDraw
 from walk_nav import Navigator
-from trusted_pointer_pitch import TrustedPitch,camera_pitch,EVENT_WITNESS
-P=argparse.ArgumentParser();P.add_argument('root',type=Path);P.add_argument('out',type=Path);P.add_argument('route',type=Path);P.add_argument('--browser',default=os.environ.get('YOMI_TEST_CHROMIUM') or ('/tmp/chromium' if Path('/tmp/chromium').exists() else None));P.add_argument('--url');P.add_argument('--expect-manifest');P.add_argument('--seconds',type=float,default=600);P.add_argument('--visibility',type=Path);P.add_argument('--mode',choices=['both','desktop','mobile'],default='both');P.add_argument('--w',type=int,default=720);P.add_argument('--h',type=int,default=480);P.add_argument('--risk-limit',type=int,default=0);a=P.parse_args()
+from trusted_pointer_pitch import TrustedPitch,camera_pitch,camera_yaw,angular_delta,EVENT_WITNESS
+P=argparse.ArgumentParser();P.add_argument('root',type=Path);P.add_argument('out',type=Path);P.add_argument('route',type=Path);P.add_argument('--browser',default=os.environ.get('YOMI_TEST_CHROMIUM') or ('/tmp/chromium' if Path('/tmp/chromium').exists() else None));P.add_argument('--url');P.add_argument('--expect-manifest');P.add_argument('--seconds',type=float,default=600);P.add_argument('--visibility',type=Path);P.add_argument('--mode',choices=['both','desktop','mobile'],default='both');P.add_argument('--w',type=int,default=720);P.add_argument('--h',type=int,default=480);P.add_argument('--risk-limit',type=int,default=0);P.add_argument('--matched-reference',type=Path,help='Previous immutable actual ordinary report, same exact world and scene; compare native ordinary views at prior actual eye');P.add_argument('--kosen-context',action='store_true',help='Additional safe actual west-side Kosen context view from public street, not a claim of entering the hall');a=P.parse_args()
 root=a.root.resolve();out=a.out.resolve();out.mkdir(exist_ok=True,parents=True);sha=lambda b:hashlib.sha256(b).hexdigest();world=json.load(open(root/'world.json'));route=json.load(open(a.route));assert route['staticallyConnected'] and len(route['route'])>=74,route.get('blockedGoals');assert route.get('worldSha256',sha((root/'world.json').read_bytes()))==sha((root/'world.json').read_bytes())
 placementDoc=json.load(open(root/'imports/placements.json'));forbidden=[x['id']for x in placementDoc['models']if x['id'] in ('resident','photographer','aki-photographer','kana-resident') or x.get('url','').startswith('residents/')];assert not forbidden,('unexpected placed people models',forbidden)
 R={'kind':'V6 exact no-actor public full-map ordinary desktop walk and 390x844 touch','passed':False,'physicalIPhoneSafariTested':False,'allVisualDefectsProvenAbsent':False,'visualReviewRequired':True,'privateDiagnosticRooms':route.get('nonpublicDiagnosticRooms',[]),'upperDiagnosticOnly':route.get('upperDiagnosticOnly',[]),'manifestExpected':a.expect_manifest,'files':{},'cases':{},'events':[],'photos':[]};t0=time.monotonic()
-W=['index.html','main.js','render.js','imports-render.mjs','imports-gltf.mjs','kitahashi.mjs','world.json','scene.bin.gz','imports/placements.json','touch-hud.mjs','walking.js','walk-motion.mjs','pocket-player.mjs','crossing.js','crossing-render.js','audio/game-audio.js','audio/street-interactions.js','garden-ground.mjs','lighting-profile.json','lighting-ui.mjs','manifest.sha256.json']
+W=['index.html','main.js','render.js','imports-render.mjs','imports-gltf.mjs','kitahashi.mjs','world.json','scene.bin.gz','imports/placements.json','touch-hud.mjs','walking.js','walk-motion.mjs','pocket-player.mjs','crossing.js','crossing-render.js','audio/game-audio.js','audio/street-interactions.js','garden-ground.mjs','lighting-profile.json','lighting-profile.mjs','lighting-ui.mjs','manifest.sha256.json','town-field.mjs','optical-module.js','surface-field.bin.gz','native-static-solar.json','imports/contact-atlas.json','imports/contact-atlas.bin.gz']
+OPTICAL_HTTP_CRITICAL={'surface-field.bin.gz','imports/contact-atlas.bin.gz','imports/contact-atlas.json','native-static-solar.json','town-field.mjs','optical-module.js','lighting-profile.mjs'}
 for n in W:
  if (root/n).is_file():R['files'][n]=sha((root/n).read_bytes())
 if not a.expect_manifest:assert 'manifest.sha256.json'in R['files'],'Final exact manifest required'
 else:assert R['files'].get('manifest.sha256.json')==a.expect_manifest
+MATCH={}
+if a.matched_reference:
+ prior=json.load(open(a.matched_reference));assert all(prior['files'][n]==R['files'][n]for n in ('world.json','scene.bin.gz')),'matched camera reference must have exact same physical world/scene'
+ files={'Komatsu open shop':'desktop-15-Komatsu-open-shop.png','Moriyama service room':'desktop-20-Moriyama-service-room.png','Hoshino actual public counter':'desktop-33-Hoshino-actual-public-counter.png'}
+ for label,n in files.items():
+  old=next(x for x in prior['photos']if x['file']==n);st=old['actualBefore'];oldFile=a.matched_reference.parent/n;assert sha(oldFile.read_bytes())==old['sha256']
+  MATCH[label]={'previousFile':n,'previousPhotoSHA256':old['sha256'],'previousNativeP':old['trustedNativeP'],'previousViewport':old['size'],'playerXZ':[st['x'],st['z']],'actualEyeXYZ':st['eye'],'actualFW':st['fw'],'yaw':camera_yaw(st),'pitch':camera_pitch(st)}
+ R['matchedVisualReference']={'previousManifest':prior['manifestExpected'],'previousRawReportSHA256':sha(a.matched_reference.read_bytes()),'sameExactGeometry':True,'requiredViews':MATCH,'ordinaryHighViewport':[720,480],'ordinaryPrimaryViewport':[a.w,a.h],'scope':'Real walk to prior actual eye, native pen/touch camera feedback, normal user-visible viewport resize + real render/meter settling. No hidden pose or exposure override. Actual live screenshot and native P. Approximate matched ordinary coordinates/angles reported, manual review mandatory.'}
 class H(SimpleHTTPRequestHandler):
  def log_message(self,*a):pass
 s=ThreadingHTTPServer(('127.0.0.1',0),partial(H,directory=str(root)));threading.Thread(target=s.serve_forever,daemon=True).start();url=a.url or f'http://127.0.0.1:{s.server_port}/';assert '?' not in url and '#'not in url
@@ -63,7 +72,7 @@ def add_context(b,mobile=False):
   if x.status>=400:q['bad'].append([x.status,x.url])
   path=urlsplit(x.url).path
   for name in R['files']:
-   if (name.endswith(('.js','.mjs','.json')) or name=='index.html') and (path.endswith('/'+name)or(name=='index.html'and path.endswith('/'))):observed[name]=x
+   if (name.endswith(('.js','.mjs','.json')) or name=='index.html' or name in OPTICAL_HTTP_CRITICAL) and (path.endswith('/'+name)or(name=='index.html'and path.endswith('/'))):observed[name]=x
  p.on('response',resp)
  loadStart=time.monotonic();p.goto(url,wait_until='domcontentloaded',timeout=90000);p.wait_for_function("document.querySelector('#start:not(:disabled)')?.textContent.includes('Начать')",timeout=240000);q['readySeconds']=round(time.monotonic()-loadStart,3);assert p.evaluate('!window.YomichiQA');assert p.url==url
  # Import and call only the already loaded public audio status observer; write
@@ -73,7 +82,8 @@ def add_context(b,mobile=False):
  assert q['manifestSha']==(a.expect_manifest or R['files']['manifest.sha256.json'])
  for name,x in list(observed.items()):
   h=sha(x.body());assert h==R['files'][name],('HTTP delivered different bytes',name,h,R['files'][name]);q['moduleBytes'][name]={'sha256':h,'status':x.status}
- required=['main.js','render.js','imports-render.mjs','imports-gltf.mjs','touch-hud.mjs','walk-motion.mjs','pocket-player.mjs','crossing.js','audio/game-audio.js']
+ required=['main.js','render.js','imports-render.mjs','imports-gltf.mjs','touch-hud.mjs','walk-motion.mjs','pocket-player.mjs','crossing.js','audio/game-audio.js']+sorted(OPTICAL_HTTP_CRITICAL.intersection(R['files']))
+ q['verifiedOpticalHttpBytes']={n:q['moduleBytes'].get(n)for n in sorted(OPTICAL_HTTP_CRITICAL.intersection(R['files']))}
  assert all(n in q['moduleBytes']for n in required),('missing actual HTTP module',[n for n in required if n not in q['moduleBytes']])
  return ctx,p,q
 def state(p):return p.evaluate("()=>{let a=__audioRead(),q=a.player,w=__fieldWitness;return {x:q.x,y:q.y,z:q.z,yaw:q.yaw,room:a.room,crossing:a.crossing,action:document.querySelector('#use').hidden?null:document.querySelector('#use').textContent,playing:document.querySelector('#cover').hidden,rendered:w.renderedS,unclamped:w.unclampedS,frames:w.frameCount,distance:w.distance,worstGap:w.worstGap,movingWorstGap:w.movingWorstGap,longGaps:w.longGaps,eye:w.p,fw:w.f,seq:w.seq,lo:w.lo,hi:w.hi,lost:w.lost,visibility:document.visibilityState}}")
@@ -194,6 +204,40 @@ def desktop(b):
   raise RuntimeError('ordinary route replan exhausted')
  def photo(label,native=True,pitch=.055):
   motion(set());aim_pitch(pitch);frames(1);r=take(p,q,'desktop-'+label,photo=native);r['requestedPitch']=pitch;r['actualPitch']=camera_pitch(r['actualBefore']);assert abs(r['actualPitch']-pitch)<.075,('framing drift at capture',label,r['actualPitch'],pitch);return r
+ def matched_photo(label,index):
+  ref=MATCH[label];nav(ref['playerXZ'],.085);motion(set());frames(3)
+  look=pointer.aim_view(ref['yaw'],ref['pitch']);frames(2)
+  def measure(st):
+   eye=st['eye']or [st['x'],st['y'],st['z']];de=math.dist(eye,ref['actualEyeXYZ']);f=st['fw'];g=ref['actualFW'];dot=sum(a*b for a,b in zip(f,g))/max(1e-10,math.sqrt(sum(a*a for a in f)*sum(b*b for b in g)));angle=math.acos(max(-1,min(1,dot)));return {'actualEyeXYZ':eye,'actualFW':f,'previousEyeXYZ':ref['actualEyeXYZ'],'previousFW':ref['actualFW'],'eyeDistanceM':de,'cameraAngleRad':angle,'withinApproxMatchedTolerance':de<=.15 and angle<=.06}
+  rr={'label':label,'reference':ref,'trustedLook':look,'low':None,'highLive':None,'highNativeP':None,'viewportResizeRestored':False,'ordinaryNoQA':True};q.setdefault('matchedVisualViews',[]).append(rr);save()
+  st=state(p);rr['lowFraming']=measure(st);rr['low']=take(p,q,f'desktop-{index:02d}-{label}',photo=ref['previousNativeP']);rr['lowFraming']=measure(rr['low']['actualBefore']);save()
+  # User-visible viewport resize only, preserve ordinary camera/player and
+  # natural adaptation. Capture actual live image before actual native P,
+  # then restore the low software endurance viewport. No special query.
+  priorSize=dict(p.viewport_size);before=state(p);tHigh=time.monotonic();p.set_viewport_size({'width':720,'height':480});pointer.update_viewport()
+  try:
+   p.wait_for_function('window.innerWidth===720&&window.innerHeight===480',timeout=15000)
+   if not p.evaluate("document.querySelector('#cover').hidden"):
+    rr['pausedOnViewportResize']=True;p.locator('#start').press('Enter');p.wait_for_function("document.querySelector('#cover').hidden",timeout=30000)
+   frames(4)
+   if math.hypot(angular_delta(ref['yaw']-camera_yaw(state(p))),ref['pitch']-camera_pitch(state(p)))>.035:rr['highTrustedLook']=pointer.aim_view(ref['yaw'],ref['pitch']);frames(2)
+   # Normal photo toast can obscure the scene; wait for the game's own timer,
+   # never hide/remove UI. If it remains visible, the live image records that.
+   try:p.wait_for_function("(document.querySelector('#toast')?.textContent||'').trim()===''||getComputedStyle(document.querySelector('#toast')).display==='none'",timeout=9000)
+   except Exception:rr['toastStillVisibleBeforeLive']=True
+   frames(1);rr['highMeterAdaptationWitness']={'realWallSeconds':time.monotonic()-tHigh,'actualCameraSeqDelta':state(p)['seq']-before['seq'],'ordinaryNoQA':not p.evaluate('!!window.YomichiQA'),'actualViewport':p.viewport_size.copy()}
+   rr['highLive']=take(p,q,'desktop-match-'+label+'-live-720',photo=False);rr['highLiveFraming']=measure(rr['highLive']['actualBefore']);rr['highNativeP']=take(p,q,'desktop-match-'+label+'-P-720',photo=True);rr['highNativePFraming']=measure(rr['highNativeP']['actualBefore']);assert rr['highLive']['size']==(720,480) and rr['highNativeP']['size']==(720,480)
+  finally:
+   p.set_viewport_size(priorSize);pointer.update_viewport();p.wait_for_function('v=>window.innerWidth===v[0]&&window.innerHeight===v[1]',arg=[priorSize['width'],priorSize['height']],timeout=15000)
+   if not p.evaluate("document.querySelector('#cover').hidden"):
+    rr['pausedOnViewportRestore']=True;p.locator('#start').press('Enter');p.wait_for_function("document.querySelector('#cover').hidden",timeout=30000)
+   frames(2);rr['viewportResizeRestored']=True;save()
+  rr['approxMatchedFramingPassed']=look['passed']and rr['lowFraming']['withinApproxMatchedTolerance']and rr['highLiveFraming']['withinApproxMatchedTolerance']and rr['highNativePFraming']['withinApproxMatchedTolerance']and rr['viewportResizeRestored'];ev('actual matched low+720 live/native P '+label,{'eyeErrorM':rr['highNativePFraming']['eyeDistanceM'],'cameraErrorRad':rr['highNativePFraming']['cameraAngleRad'],'framingPassed':rr['approxMatchedFramingPassed'],'realMeterAdaptation':rr['highMeterAdaptationWitness']});return rr
+ def kosen_context():
+  # Existing exact public-side read remains. Improve the *framing* with a
+  # safe public street view from farther west, not the previous wall close-up.
+  # The physical open hall is not claimed entered by this context photo.
+  nav([3.2,-33.7],.12);motion(set());frames(2);st=state(p);eye=st['eye']or [st['x'],st['y'],st['z']];target=[7.9,2.0,-32.4];dy=target[1]-eye[1];dx=target[0]-eye[0];dz=target[2]-eye[2];look=pointer.aim_view(math.atan2(dx,-dz),math.atan2(dy,math.hypot(dx,dz)));frames(2);row=take(p,q,'desktop-Kosen-public-context-ordinary',photo=True);q['kosenContextView']={'targetXYZ':target,'actualEyeXYZ':row['actualBefore']['eye'],'trustedAim':look,'photo':row['file'],'scope':'public west-side context, no inner hall traversal claim'};ev('actual Kosen public context photo',{'camera':row['actualBefore']['eye'],'target':target,'trustedAimPassed':look['passed']})
  def read_action(action,at=None):
   hit=next(x for x in world['actions']if x['label']==action);st=state(p);target=[hit['pos'][0],hit['pos'][2]]
   if at is not None:nav(at,.12)
@@ -291,7 +335,9 @@ def desktop(b):
    if label=='Green public phone booth':read_action(next(x['label']for x in world['actions']if x['action']=='dial'))
    if label=='Merchant actual tatami interior':read_action(next(x['label']for x in world['actions']if 'токонома'in x['label']))
    if label in screenshots:
-    photo(f'{i:02d}-{label}',native=label in native)
+    if label in MATCH:matched_photo(label,i)
+    else:photo(f'{i:02d}-{label}',native=label in native)
+    if label=='Kosen workshop approach' and a.kosen_context:kosen_context()
     if label=='Old Hoshino studio approach':
      # Revisit the prior visible seam using genuine player eye + trusted look.
      aim_yaw(1.471785);photo('01-Hoshino-ordinary-east-sky',native=True,pitch=.603);aim_pitch(.055)
@@ -300,6 +346,7 @@ def desktop(b):
    # Keep evidence of progress for slow software rendering, no hidden frame advance.
    q['heartbeat']=state(p);save()
   q['allPublicGoals']=len(q['goals'])==len(route['route']);assert q['allPublicGoals']
+  if MATCH:q['matchedVisualFramingAll']=len(q.get('matchedVisualViews',[]))==len(MATCH) and all(x.get('approxMatchedFramingPassed')for x in q.get('matchedVisualViews',[]));R['matchedVisualFramingPass']=q['matchedVisualFramingAll'];save()
   # Actual reachable close/material views from audited UV witness regions, not
   # direct pose injection. Exact final topology may require a nearby safe eye.
   visualClose=[('kyomanga-stucco-and-wood',[51.0,23.1],[51.029,.368,19.976],False),('kyorest-physical-trim',[37.5,23.9],[37.87,3.261,20.069],False),('florist-real-metal-and-photo-atlas',[5.8,17.9],[7.347,2.219,18.032],False),('parked-sedan-exterior',[-7.8,22.5],[-9.331,.54,22.613],True),('delivery-van-exterior',[4.4,1.0],[2.938,.535,.982],True)]
