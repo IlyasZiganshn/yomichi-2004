@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+  "versionGL": "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1",
+  "checks": [
+    {
+      "program": "tonemap",
+      "status": "PASS",
+      "activeSamplers": [
+        "scene",
+        "meter"
+      ],
+      "samplerCount": 2
+    }
+  ],
+  "maxFragmentUnits": 32
+}

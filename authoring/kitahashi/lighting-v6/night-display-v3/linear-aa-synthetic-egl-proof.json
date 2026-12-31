@@ -1,0 +1,154 @@
+{
+  "status": "SYNTHETIC_ACTUAL_GLES_READBACK",
+  "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+  "GL": "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1",
+  "note": "No actual town or browser visual claim; controlled synthetic geometry edge reconstruction, not added visibility. Reference 144 samples per target pixel; actual shader rendered RGBA8 from RGBA16F nearest geometry input, with same live AA uniforms.",
+  "results": [
+    {
+      "dimensions": [
+        144,
+        104
+      ],
+      "sourceDimensions": [
+        144,
+        104
+      ],
+      "transfer": "v2-exact",
+      "pureSkyPixelCount": 1705,
+      "pureSkyAA0Exact": true,
+      "oldSkyChangedVsAA0": 7,
+      "flatSurfaceCount": 806,
+      "flatSurfaceExact": true,
+      "actualRGBA8Readback": true,
+      "wireBoundary": {
+        "pixels": 542,
+        "oldMAE": 51.03479309788719,
+        "newMAE": 31.95182206990624,
+        "noAAMAE": 52.27854601125002
+      },
+      "brightSurfaceBoundary": {
+        "pixels": 892,
+        "oldMAE": 39.29251320629892,
+        "newMAE": 34.53500473172523,
+        "noAAMAE": 40.049631552905886
+      },
+      "allGeometryBoundary": {
+        "pixels": 610,
+        "oldMAE": 47.01270148261509,
+        "newMAE": 29.675184051014654,
+        "noAAMAE": 48.29827278505585
+      }
+    },
+    {
+      "dimensions": [
+        144,
+        104
+      ],
+      "sourceDimensions": [
+        144,
+        104
+      ],
+      "transfer": "shoulder",
+      "pureSkyPixelCount": 1705,
+      "pureSkyAA0Exact": true,
+      "oldSkyChangedVsAA0": 7,
+      "flatSurfaceCount": 806,
+      "flatSurfaceExact": true,
+      "actualRGBA8Readback": true,
+      "wireBoundary": {
+        "pixels": 542,
+        "oldMAE": 51.05726440350816,
+        "newMAE": 30.0734321665873,
+        "noAAMAE": 50.22661922745675
+      },
+      "brightSurfaceBoundary": {
+        "pixels": 892,
+        "oldMAE": 40.16412601746713,
+        "newMAE": 33.09173508941491,
+        "noAAMAE": 37.2330017345477
+      },
+      "allGeometryBoundary": {
+        "pixels": 610,
+        "oldMAE": 47.05779213385608,
+        "newMAE": 27.990355107609044,
+        "noAAMAE": 46.43150857348376
+      }
+    },
+    {
+      "dimensions": [
+        216,
+        156
+      ],
+      "sourceDimensions": [
+        144,
+        104
+      ],
+      "transfer": "v2-exact",
+      "pureSkyPixelCount": 3901,
+      "pureSkyAA0Exact": true,
+      "oldSkyChangedVsAA0": 51,
+      "flatSurfaceCount": 1789,
+      "flatSurfaceExact": true,
+      "actualRGBA8Readback": true,
+      "wireBoundary": {
+        "pixels": 899,
+        "oldMAE": 32.08645710339793,
+        "newMAE": 31.6979196937517,
+        "noAAMAE": 30.857916161541514
+      },
+      "brightSurfaceBoundary": {
+        "pixels": 1590,
+        "oldMAE": 29.654494605500513,
+        "newMAE": 29.137148482501882,
+        "noAAMAE": 27.288179105230352
+      },
+      "allGeometryBoundary": {
+        "pixels": 1208,
+        "oldMAE": 27.015748028098706,
+        "newMAE": 26.716760951872722,
+        "noAAMAE": 26.17041564126764
+      }
+    },
+    {
+      "dimensions": [
+        216,
+        156
+      ],
+      "sourceDimensions": [
+        144,
+        104
+      ],
+      "transfer": "shoulder",
+      "pureSkyPixelCount": 3901,
+      "pureSkyAA0Exact": true,
+      "oldSkyChangedVsAA0": 51,
+      "flatSurfaceCount": 1789,
+      "flatSurfaceExact": true,
+      "actualRGBA8Readback": true,
+      "wireBoundary": {
+        "pixels": 899,
+        "oldMAE": 29.681132762301946,
+        "newMAE": 28.97644962233642,
+        "noAAMAE": 28.395981595843523
+      },
+      "brightSurfaceBoundary": {
+        "pixels": 1590,
+        "oldMAE": 26.03007603804273,
+        "newMAE": 25.00943352199614,
+        "noAAMAE": 23.866388457007496
+      },
+      "allGeometryBoundary": {
+        "pixels": 1208,
+        "oldMAE": 25.172687379251776,
+        "newMAE": 24.63881970512091,
+        "noAAMAE": 24.301246672565174
+      }
+    }
+  ],
+  "shaderSHA256": {
+    "v2-exact": "8b695a5a23e31a95a71372a613dc0173708470b3397fc49978e6c5f1131b4c89",
+    "shoulder": "32690e9a3b4e4c4a6d99b547ff8cd43086ada5cf4ad5d22f3e3c0e66b840077f",
+    "aa-exact": "af4a5986fa71be12cd96b691f2850d8af3326d2fc0a84ac34a629e9fc0103b4b",
+    "both": "086c07608d68735807fb05e36f5ac18cd499c2f289a44b6447c3104445693929"
+  }
+}
