@@ -1,0 +1,108 @@
+{
+  "scope": "Actual source 160x32x24 SH samples prior to fp16 quantization; optional night clamp0; no exposure adjustment. Physical luminaire RGB/scale recovery independent. No browser.",
+  "sceneDigest": "ac4d94dcc7fd75168508338d29e6d8a08eb4e50d7bd79fade31d1f17ca881d78",
+  "profileSHA256": "1a655d354044a934429a0019b04a0c1f78650a5a9c0abde89c76006a2e7d8f7e",
+  "actualSHChannelCount": 368640,
+  "channelsFloorAffected": 176815,
+  "percentChannelsAffected": 47.96413845486111,
+  "negativeChannelsClippedBoth": 11468,
+  "positiveChannelsArtificiallyRaised": 165347,
+  "sourceLumaCdM2OldQuantilesMin10Median90P99Max": [
+    0.03538764985798129,
+    0.03538764985798129,
+    0.06148573402433597,
+    3.4356993755563807,
+    61.434415621803076,
+    148.57410670782224
+  ],
+  "sourceLumaCdM2ZeroFloorQuantilesMin10Median90P99Max": [
+    0.0,
+    2.6631124534304184e-05,
+    0.060266674599281825,
+    3.4356993755563807,
+    61.434415621803076,
+    148.57410670782224
+  ],
+  "artificialFloorCdM2": 0.0353876498579813,
+  "maxPhysicalLumaDeltaCdM2": 0.03538764985798129,
+  "litEmitterScaleAudit": [
+    {
+      "modelId": "aki-arakawa",
+      "materialName": "MAT_HSA_Lamp",
+      "expectedCdM2": 1450.9275561811892,
+      "recoveredCdM2": 1450.9275561811892,
+      "relativeError": 0.0
+    },
+    {
+      "modelId": "aki-hoshino",
+      "materialName": "MAT_KK_Lamp",
+      "expectedCdM2": 2684.4273308930033,
+      "recoveredCdM2": 2684.427330893003,
+      "relativeError": 1.6940199708635345e-16
+    },
+    {
+      "modelId": "aki-kikuya",
+      "materialName": "MAT_DN_Lamp",
+      "expectedCdM2": 6587.300163321554,
+      "recoveredCdM2": 6587.300163321554,
+      "relativeError": 0.0
+    },
+    {
+      "modelId": "aki-nakatani",
+      "materialName": "MAT_HTB_Lamp",
+      "expectedCdM2": 1230.4989588637266,
+      "recoveredCdM2": 1230.4989588637266,
+      "relativeError": 0.0
+    },
+    {
+      "modelId": "arcade-entry",
+      "materialName": "MAT_ARC_Lamp",
+      "expectedCdM2": 1898.2317076303896,
+      "recoveredCdM2": 1898.2317076303893,
+      "relativeError": 1.1978183407707816e-16
+    },
+    {
+      "modelId": "arcade-span",
+      "materialName": "MAT_ARC_Lamp",
+      "expectedCdM2": 1898.2318891882333,
+      "recoveredCdM2": 1898.231889188233,
+      "relativeError": 1.1978182262045284e-16
+    },
+    {
+      "modelId": "banner-light",
+      "materialName": "MAT_SG_Light_banner-lantern",
+      "expectedCdM2": 141.45652882158663,
+      "recoveredCdM2": 141.45652882158663,
+      "relativeError": 0.0
+    },
+    {
+      "modelId": "green-booth",
+      "materialName": "MAT_PhoneBooth_phone-booth-green_CeilingLight",
+      "expectedCdM2": 2272.7116892099943,
+      "recoveredCdM2": 2272.7116892099943,
+      "relativeError": 0.0
+    },
+    {
+      "modelId": "hoshino-twin-fluorescent",
+      "materialName": "Light",
+      "expectedCdM2": 8434.83085463095,
+      "recoveredCdM2": 8434.83085463095,
+      "relativeError": 0.0
+    },
+    {
+      "modelId": "kitahashi-gate",
+      "materialName": "MAT_ARC_Lamp",
+      "expectedCdM2": 5721.613685486197,
+      "recoveredCdM2": 5721.613685486196,
+      "relativeError": 1.589577262232872e-16
+    },
+    {
+      "modelId": "suzuran-light",
+      "materialName": "MAT_SG_Light_suzuran-three",
+      "expectedCdM2": 1601.2809245608687,
+      "recoveredCdM2": 1601.2809245608687,
+      "relativeError": 0.0
+    }
+  ],
+  "maxRelativeEmitterScaleError": 1.6940199708635345e-16
+}
