@@ -136,8 +136,9 @@
         0.05418411202068232,
         -0.994092743727044
       ],
-      "finding": "Visible regular left window-adjacent wall-edge sawtooth and diagonal mottling in adaptive ordinary 480 photo. Exact first opaque ray source x162..180 is imported E1 Hoshino Shashinkan west end party wall beige_wall_001, not the native Aki wall chart previously repaired. Actual x158 rays hit separate copper trim. Potential physical solar edge/shadow vs source field or low-resolution alias awaits matched high-resolution review. No claim resolved.",
-      "sourceRayProofSHA256": "3b2fe76e35356c428bac56617463696c327368d25a1a5fbf14c3cab2071b573e"
+      "finding": "Visible regular left window-adjacent wall-edge serration and diagonal mottling in adaptive ordinary 480 photo. Exact first opaque ray receiver is legacy/native owner245 E1 Hoshino Shashinkan west end party wall beige_wall_001 face13691, accepted native fine supplement group0, NOT imported and not previously rejected group2. x158 hits separate imported copper trim. Actual source base albedo almost constant and all 85/85 physical solar disk rays blocked on 17 sampled pixels. Bright near-edge pixels have lower current native fine E than adjacent darker pixels. Runtime direct-shadow leakage/edge sampling or other shader term is now a meaningful suspected cause, not yet proved by actual high-res shader ablation; visual review remains open.",
+      "sourceRayProofSHA256": "3b2fe76e35356c428bac56617463696c327368d25a1a5fbf14c3cab2071b573e",
+      "currentFieldSourceDiagnosisSHA256": "6624b1b3d1c0b7e5fa41ea0a549add971a41e64c835ea95dfe7afb80ad5a5c78"
     }
   ],
   "ordinaryRailVisual": {
