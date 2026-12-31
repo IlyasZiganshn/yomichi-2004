@@ -17,6 +17,12 @@ sha=lambda b:hashlib.sha256(b).hexdigest();fileSha=lambda f:sha(Path(f).read_byt
 for mode in modes:
  d=dirs[mode];mf=d/'manifest.sha256.json';ps=d/'lighting-profile.json';assert fileSha(mf)==expect[mode],('manifest',mode,fileSha(mf),expect[mode]);j=json.loads(ps.read_text());assert j['kind']==mode and j['localTime'].endswith('+09:00');clock=j['localTime'][11:16];profiles[mode]={'kind':mode,'localTime':j['localTime'],'clock':clock,'manifestSHA256':expect[mode],'profileSHA256':fileSha(ps),'photoName':'Yomichi-'+j['localTime'][:10]+'-'+clock.replace(':','')+'.png'}
 R['expectedProfiles']=profiles
+modeMF={k:json.load(open(v/'manifest.sha256.json'))for k,v in dirs.items()};canonicalTextures={n:v for n,v in modeMF['day']['files'].items()if n.startswith('imports/texture-pages/')};assert 'imports/texture-pages/index.json'in canonicalTextures
+for mode in modes:
+ p0=dirs[mode]/'imports/placements.json';doc0=json.load(open(p0));mf=modeMF[mode];assert fileSha(p0)==mf['files']['imports/placements.json']['sha256']
+ expectPath='texture-pages/index.json'if mode=='day'else '../../imports/texture-pages/index.json';assert doc0.get('textureStorage')==expectPath,(mode,doc0.get('textureStorage'),expectPath);assert (p0.parent/expectPath).resolve()==(root/'imports/texture-pages/index.json').resolve()
+ if mode!='day':assert mf.get('sharedAssets',{}).get('textureStorage')==expectPath and mf['sharedAssets'].get('canonicalSitePaths')==canonicalTextures,('nested canonical texture mapping mismatch',mode)
+R['canonicalSharedTextureManifest']={'rootPath':'imports/texture-pages/','count':len(canonicalTextures),'bytes':sum(x['bytes']for x in canonicalTextures.values()),'indexSHA256':canonicalTextures['imports/texture-pages/index.json']['sha256'],'allNestedMappingExactDeepEqual':True}
 class H(SimpleHTTPRequestHandler):
  def log_message(self,*a):pass
 srv=ThreadingHTTPServer(('127.0.0.1',0),partial(H,directory=str(root)));threading.Thread(target=srv.serve_forever,daemon=True).start();base=a.url or f'http://127.0.0.1:{srv.server_port}/';assert base.endswith('/')and not urlsplit(base).query and not urlsplit(base).fragment;R['rootURL']=base
@@ -24,7 +30,7 @@ OBS="""(()=>{let W=window.__selectorWitness={input:[],created:[],revoked:[],lost
 def save():R['elapsedWallSeconds']=time.monotonic()-t0;(out/'report.json').write_text(json.dumps(R,ensure_ascii=False,indent=2))
 def check(label,v,details=None,stage=None):
  row={'label':label,'passed':bool(v),'detail':details};(stage if stage is not None else R).setdefault('checks',[]).append(row);save();assert v,(label,details)
-def actual_identity(p):return p.evaluate("""async()=>{const get=async name=>{const r=await fetch(name,{cache:'no-store'});if(!r.ok)throw Error(name+' '+r.status);const a=await r.arrayBuffer(),p=await crypto.subtle.digest('SHA-256',a);return {sha:Array.from(new Uint8Array(p),x=>x.toString(16).padStart(2,'0')).join(''),text:new TextDecoder().decode(a)}};let [m,j,u]=await Promise.all([get('manifest.sha256.json'),get('lighting-profile.json'),get('pocket-player.mjs')]);return {manifestSHA256:m.sha,profileSHA256:j.sha,profile:JSON.parse(j.text),pocketPlayerSHA256:u.sha,delegatedAppClickSource:u.text.includes(\"add.addEventListener('click',()=>{choosing=true;try{files.click()}\")&&u.text.includes(\"files=$('music-files')\")}}""")
+def actual_identity(p):return p.evaluate("""async()=>{const get=async name=>{const r=await fetch(name,{cache:'no-store'});if(!r.ok)throw Error(name+' '+r.status);const a=await r.arrayBuffer(),p=await crypto.subtle.digest('SHA-256',a);return {sha:Array.from(new Uint8Array(p),x=>x.toString(16).padStart(2,'0')).join(''),text:new TextDecoder().decode(a)}};let [m,j,u,z]=await Promise.all([get('manifest.sha256.json'),get('lighting-profile.json'),get('pocket-player.mjs'),get('imports/placements.json')]);let mf=JSON.parse(m.text),pl=JSON.parse(z.text);return {manifestSHA256:m.sha,manifestSharedAssets:mf.sharedAssets||null,profileSHA256:j.sha,profile:JSON.parse(j.text),actualPlacementSHA256:z.sha,actualTextureStorage:pl.textureStorage,pocketPlayerSHA256:u.sha,delegatedAppClickSource:u.text.includes(\"add.addEventListener('click',()=>{choosing=true;try{files.click()}\")&&u.text.includes(\"files=$('music-files')\")}}""")
 def media(p):return p.evaluate("()=>{let m=document.querySelector('#local-media');return {paused:m.paused,t:m.currentTime,src:m.currentSrc||m.getAttribute('src')||null,items:document.querySelectorAll('#track-list li').length,duration:Number.isFinite(m.duration)?m.duration:null}}")
 def empty(m):return m['paused']and m['src']is None and m['items']==0
 def classify(w,sourceOK,actualLocal):
@@ -37,20 +43,41 @@ def classify(w,sourceOK,actualLocal):
 # Ephemeral local diagnostic non-musical signal, not part of the product.
 tmp=tempfile.TemporaryDirectory(prefix='yomichi-selector-audio-');tone=Path(tmp.name)/'selector-local-diagnostic.wav';sr=8000;n=sr*90
 with wave.open(str(tone),'wb')as f:f.setparams((1,2,sr,0,'NONE','not compressed'));f.writeframes(array.array('h',(int(900*math.sin(2*math.pi*419*i/sr)*min(1,i/(sr*.02),(n-i)/(sr*.02)))for i in range(n))).tobytes())
-allCreated=[];allRevoked=[]
+allCreated=[];allRevoked=[];textureResponses=[];textureBodiesVerified={}
+def observe_response(x):
+ R['http'].append([x.status,x.url]);
+ if '/imports/texture-pages/'in urlsplit(x.url).path:textureResponses.append(x)
+def actual_texture_stage(p,mode,stage,req_start,response_start):
+ # This inspects the ordinary loader's observed response bodies, not a new
+ # texture fetch; GPU upload was part of the genuine loading/start sequence.
+ # A genuine HTTP304 may reuse an earlier body verified in this same context.
+ canonicalPrefix=urljoin(base,'imports/texture-pages/');rq=[q for q in R['requests'][req_start:]if '/imports/texture-pages/'in urlsplit(q[1]).path];rs=textureResponses[response_start:];assert rq and rs and all(q[0]=='GET'and q[1].startswith(canonicalPrefix)and not urlsplit(q[1]).query for q in rq),('ordinary texture requests not canonical shared paths',mode,rq)
+ rows=[];seen=set()
+ for response in rs:
+  url=response.url;assert url.startswith(canonicalPrefix)and not urlsplit(url).query;rel='imports/texture-pages/'+unquote(urlsplit(url[len(canonicalPrefix):]).path);assert rel in canonicalTextures and urljoin(base,rel)==url,('unmanifested texture URL',url,rel);expected=canonicalTextures[rel]
+  try:
+   body=response.body();actualSHA=sha(body);actualSize=len(body);assert actualSHA==expected['sha256']and actualSize==expected['bytes'],('actual shared GPU page bytes differ',mode,rel,actualSHA,actualSize);textureBodiesVerified[rel]=actualSHA;how='actual ordinary response body SHA256';del body
+  except Exception:
+   assert response.status==304 and textureBodiesVerified.get(rel)==expected['sha256'],('unverified actual shared texture response',mode,rel,response.status);actualSHA=textureBodiesVerified[rel];actualSize=expected['bytes'];how='actual HTTP304 reuse of earlier independently verified same-context response'
+  rows.append({'url':url,'canonicalSitePath':rel,'status':response.status,'sha256':actualSHA,'bytes':actualSize,'proof':how});seen.add(url)
+ assert set(q[1]for q in rq)==seen and urljoin(base,'imports/texture-pages/index.json')in seen and len(seen)>1,('incomplete actual shared GPU page requests',mode,sorted(seen),rq)
+ stage['actualSharedTextureNetwork']={'allCanonicalSameOrigin':True,'allActualRequestedResponseBytesVerifiedOrPrior304':True,'count':len(seen),'bytes':sum(x['bytes']for x in rows),'responses':rows};return stage['actualSharedTextureNetwork']
 try:
  with sync_playwright()as pw:
   b=pw.chromium.launch(executable_path=a.browser,headless=True,args=['--no-sandbox','--no-zygote','--disable-dev-shm-usage','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--disable-gpu-watchdog'])
   try:
    ctx=b.new_context(viewport={'width':a.w,'height':a.h},device_scale_factor=1,accept_downloads=True);ctx.add_init_script(OBS);p=ctx.new_page();p.set_default_timeout(30000)
-   p.on('request',lambda x:R['requests'].append([x.method,x.url]));p.on('response',lambda x:R['http'].append([x.status,x.url]));p.on('requestfailed',lambda x:R['failures'].append([x.url,x.failure]));p.on('console',lambda x:R['errors'].append(x.text)if x.type=='error'else None);p.on('pageerror',lambda x:R['errors'].append(str(x)));p.on('framenavigated',lambda f:R['navigation'].append(f.url)if f==p.main_frame else None)
+   p.on('request',lambda x:R['requests'].append([x.method,x.url]));p.on('response',observe_response);p.on('requestfailed',lambda x:R['failures'].append([x.url,x.failure]));p.on('console',lambda x:R['errors'].append(x.text)if x.type=='error'else None);p.on('pageerror',lambda x:R['errors'].append(str(x)));p.on('framenavigated',lambda f:R['navigation'].append(f.url)if f==p.main_frame else None)
+   reqStart=0;texResponseStart=0
    p.goto(base,wait_until='domcontentloaded',timeout=90000)
    seq=['day','evening','night','day'];
    for idx,mode in enumerate(seq):
     label=f'{idx+1:02d}-{mode}';s={'label':label,'mode':mode,'checks':[]};R['stages'].append(s);ready=time.monotonic();expectedURL=urljoin(base,hrefs[mode]);p.wait_for_url(expectedURL,wait_until='domcontentloaded',timeout=90000);p.wait_for_function("document.querySelector('#start:not(:disabled)')?.textContent.includes('Начать')",timeout=240000);s['readySeconds']=time.monotonic()-ready
     check('ordinary exact mode path, no QA or query',p.url==expectedURL and not urlsplit(p.url).query and not p.evaluate('!!window.YomichiQA'),p.url,s)
     # Exact actual mode-local manifest + profile + file-player source bytes.
-    witness=actual_identity(p);pr=profiles[mode];s['actualIdentity']={k:v for k,v in witness.items()if k!='profile'};s['actualProfile']=witness['profile'];check('exact actual mode manifest/profile',witness['manifestSHA256']==pr['manifestSHA256']and witness['profileSHA256']==pr['profileSHA256']and witness['profile']['kind']==mode and witness['profile']['localTime']==pr['localTime'],s['actualIdentity'],s)
+    witness=actual_identity(p);pr=profiles[mode];s['actualIdentity']={k:v for k,v in witness.items()if k not in ('profile','manifestSharedAssets')};s['actualProfile']=witness['profile'];check('exact actual mode manifest/profile',witness['manifestSHA256']==pr['manifestSHA256']and witness['profileSHA256']==pr['profileSHA256']and witness['profile']['kind']==mode and witness['profile']['localTime']==pr['localTime'],s['actualIdentity'],s)
+    expectedStorage='texture-pages/index.json'if mode=='day'else '../../imports/texture-pages/index.json';check('actual HTTP mode placement points to exact common texture root and nested manifest references',witness['actualPlacementSHA256']==modeMF[mode]['files']['imports/placements.json']['sha256']and witness['actualTextureStorage']==expectedStorage and (witness['manifestSharedAssets'] is None if mode=='day'else witness['manifestSharedAssets']==modeMF[mode]['sharedAssets']),{'actualPlacementSHA256':witness['actualPlacementSHA256'],'actualTextureStorage':witness['actualTextureStorage'],'actualNestedManifestSharedAssetsMatches':True if mode=='day'else witness['manifestSharedAssets']==modeMF[mode]['sharedAssets']},s)
+    tex=actual_texture_stage(p,mode,s,reqStart,texResponseStart);check('actual ordinary GPU textures all fetched at same canonical root and hashes verified',tex['allCanonicalSameOrigin']and tex['allActualRequestedResponseBytesVerifiedOrPrior304'],{'count':tex['count'],'bytes':tex['bytes']},s)
     check('actual profile date UI',p.locator('#walk-time').get_attribute('datetime')==pr['localTime'] and p.locator('#plate-clock').inner_text()=='2004 · '+pr['clock'],{'time':p.locator('#walk-time').inner_text(),'plate':p.locator('#plate-clock').inner_text()},s)
     p.evaluate("async()=>{let m=await import(new URL('audio/game-audio.js',location.href));window.__selectorAudioRead=m.statusAudio}")
     check('fresh mode empty local playlist',empty(media(p)),media(p),s);check('new page has no prior file blob',p.evaluate('window.__selectorWitness.created.length===0'),None,s)
@@ -81,6 +108,7 @@ try:
      p.wait_for_function('v=>document.querySelector("#lighting-mode").value===v&&!document.querySelector("#lighting-apply").disabled',arg=target);note=p.locator('#lighting-note').inner_text();check('actual selector explicit reload and playlist-empty notice','Локальный плейлист после перехода будет пуст.'in note,note,s)
      s['beforeApplyMedia']=media(p);r0=p.evaluate('__selectorWitness');check('actual trusted native selector change',any(e[:3]==['change',True,'lighting-mode']for e in r0['input']),None,s)
     s['inputWitness']=p.evaluate('__selectorWitness');w=s['inputWitness'];selected=idx<3 and any(z[0]==s['localFilePlaying']['src']and z[1]==tone.name and z[2]==tone.stat().st_size for z in w['created']);s['inputTrust']=classify(w,witness['delegatedAppClickSource'],bool(selected));check('actual external controls trusted; only exact app file-picker click excluded',s['inputTrust']['externalControlsTrusted'],s['inputTrust'],s);allCreated.extend(z[0]for z in w['created']);allRevoked.extend(w['revoked']);s['passed']=True;save();print(label,'actual PASS',s['actualMovedM'],'m, clock',pr['clock'], 'manifest',pr['manifestSHA256'][:12],flush=True)
+    reqStart=len(R['requests']);texResponseStart=len(textureResponses)
     if idx<3:
      nextURL=urljoin(base,hrefs[target]);tr={'from':p.url,'target':target,'expectedURL':nextURL,'playlistBefore':s['beforeApplyMedia'],'visibleNotice':note,'selectedByTrustedKeys':True};R['transitions'].append(tr);save();p.locator('#lighting-apply').click();p.wait_for_url(nextURL,wait_until='domcontentloaded',timeout=90000);tr['actualURL']=p.url;save()
    assert R['navigation']==[urljoin(base,hrefs[z])for z in seq],R['navigation'];assert len(R['stages'])==4 and all(x['passed']for x in R['stages']);assert len(R['transitions'])==3 and all(x['actualURL']==x['expectedURL']for x in R['transitions']);assert len(allCreated)==3 and len(set(allCreated))==3

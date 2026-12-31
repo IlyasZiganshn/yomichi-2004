@@ -1,0 +1,3095 @@
+{
+  "scope": "Actual ordinary photo nearest opaque source ray attribution, 4 subpixel rays/pixel, alpha texture not sampled, no claim of shader cause.",
+  "file": "desktop-match-Komatsu-open-shop-P-720.png",
+  "photoSHA256": "0a0303d5fb79731b0c873e2827b87346c910116f6db6b2531abbc19dbc280b94",
+  "actualEyeXYZ": [
+    -2.035488158317653,
+    1.6049999999999995,
+    -65.74186902219888
+  ],
+  "actualFW": [
+    0.08711085499213456,
+    0.054173467216154826,
+    -0.9947245520204674
+  ],
+  "samples": [
+    {
+      "pixel": [
+        53,
+        15
+      ],
+      "actualRGB": [
+        105,
+        100,
+        91
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.579288808946199,
+            2.9799997576303303,
+            -67.89205450190023
+          ],
+          "distanceM": 2.9828245639801025
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.582435129687094,
+            2.979999759054285,
+            -67.89660730251302
+          ],
+          "distanceM": 2.9877359867095947
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.5764870377149363,
+            2.97999980050513,
+            -67.89180920566457
+          ],
+          "distanceM": 2.98119854927063
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.579627585927531,
+            2.97999976787282,
+            -67.89636145088042
+          ],
+          "distanceM": 2.9861059188842773
+        }
+      ]
+    },
+    {
+      "pixel": [
+        91,
+        14
+      ],
+      "actualRGB": [
+        105,
+        100,
+        93
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.360962656821953,
+            2.979999803640812,
+            -67.86443279927661
+          ],
+          "distanceM": 2.8553080558776855
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.363651110532726,
+            2.979999782175426,
+            -67.86891070251417
+          ],
+          "distanceM": 2.8598859310150146
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.358172220339003,
+            2.9799997871382753,
+            -67.86418840874472
+          ],
+          "distanceM": 2.8538320064544678
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.3608550210913366,
+            2.9799998017727463,
+            -67.86866586967635
+          ],
+          "distanceM": 2.8584063053131104
+        }
+      ]
+    },
+    {
+      "pixel": [
+        130,
+        14
+      ],
+      "actualRGB": [
+        83,
+        79,
+        73
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13380,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.1433098358069125,
+            2.979999786800859,
+            -67.84537229882365
+          ],
+          "distanceM": 2.74638295173645
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13380,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.145554642377208,
+            2.979999759491463,
+            -67.84981134202278
+          ],
+          "distanceM": 2.7506895065307617
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13380,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.140519452676265,
+            2.979999833392095,
+            -67.84512800503445
+          ],
+          "distanceM": 2.7450714111328125
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13380,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.1427585526150192,
+            2.9799997824931728,
+            -67.84956651413526
+          ],
+          "distanceM": 2.7493746280670166
+        }
+      ]
+    },
+    {
+      "pixel": [
+        169,
+        13
+      ],
+      "actualRGB": [
+        92,
+        86,
+        80
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13380,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.9220765365787944,
+            2.979999750782202,
+            -67.81756478990687
+          ],
+          "distanceM": 2.6429483890533447
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13380,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.9238631441998204,
+            2.9799997605519293,
+            -67.82192941624186
+          ],
+          "distanceM": 2.6469767093658447
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13380,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.9192974805057474,
+            2.97999984106824,
+            -67.8173215512688
+          ],
+          "distanceM": 2.6418263912200928
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13380,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.9210783616751343,
+            2.9799997191314738,
+            -67.82168548460861
+          ],
+          "distanceM": 2.6458516120910645
+        }
+      ]
+    },
+    {
+      "pixel": [
+        208,
+        13
+      ],
+      "actualRGB": [
+        92,
+        88,
+        80
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13380,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.705305650748395,
+            2.9799997804593428,
+            -67.79858159072226
+          ],
+          "distanceM": 2.5630736351013184
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13380,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.706652199912003,
+            2.9799997847120316,
+            -67.80290767194492
+          ],
+          "distanceM": 2.5668981075286865
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13380,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.7025265160546112,
+            2.9799997381448646,
+            -67.79833815251324
+          ],
+          "distanceM": 2.5621533393859863
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13380,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.7038674180931723,
+            2.9799997313834474,
+            -67.80266372303296
+          ],
+          "distanceM": 2.5659754276275635
+        }
+      ]
+    },
+    {
+      "pixel": [
+        248,
+        12
+      ],
+      "actualRGB": [
+        92,
+        87,
+        80
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13380,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.4811969542606747,
+            2.9799998350775727,
+            -67.77059047286579
+          ],
+          "distanceM": 2.4909820556640625
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13380,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.48208490976066,
+            2.979999724320974,
+            -67.77484229735234
+          ],
+          "distanceM": 2.4946048259735107
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13380,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.4784290196914727,
+            2.97999972508177,
+            -67.77034791780287
+          ],
+          "distanceM": 2.490290641784668
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13380,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.4793114431367727,
+            2.9799998126815446,
+            -67.77459954513091
+          ],
+          "distanceM": 2.4939119815826416
+        }
+      ]
+    },
+    {
+      "pixel": [
+        287,
+        12
+      ],
+      "actualRGB": [
+        92,
+        87,
+        79
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.26530082229505,
+            2.979999838583777,
+            -67.75168384031113
+          ],
+          "distanceM": 2.4459750652313232
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.265752306892937,
+            2.979999834431638,
+            -67.75589759639672
+          ],
+          "distanceM": 2.4494810104370117
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.262532916666067,
+            2.979999799300159,
+            -67.75144139010645
+          ],
+          "distanceM": 2.4455173015594482
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.2629788052994377,
+            2.97999979679783,
+            -67.75565465841063
+          ],
+          "distanceM": 2.449022054672241
+        }
+      ]
+    },
+    {
+      "pixel": [
+        327,
+        12
+      ],
+      "actualRGB": [
+        92,
+        88,
+        83
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.0438688907892657,
+            2.9799998190685075,
+            -67.73229238875061
+          ],
+          "distanceM": 2.419189929962158
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.043872677430647,
+            2.979999818567317,
+            -67.7364669438892
+          ],
+          "distanceM": 2.422625780105591
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.041100991709567,
+            2.9799998247892003,
+            -67.73205000424282
+          ],
+          "distanceM": 2.41898250579834
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.041099181722842,
+            2.9799997272274035,
+            -67.73622392854023
+          ],
+          "distanceM": 2.422417640686035
+        }
+      ]
+    },
+    {
+      "pixel": [
+        366,
+        11
+      ],
+      "actualRGB": [
+        95,
+        90,
+        86
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -1.8288329908201661,
+            2.979999761314377,
+            -67.70516288458639
+          ],
+          "distanceM": 2.4057958126068115
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -1.828403741834867,
+            2.979999790657039,
+            -67.70926603944348
+          ],
+          "distanceM": 2.40918231010437
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -1.826076207783202,
+            2.9799998206521865,
+            -67.70492155077044
+          ],
+          "distanceM": 2.405837297439575
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -1.8256414168844775,
+            2.9799997880313125,
+            -67.7090241310083
+          ],
+          "distanceM": 2.409223794937134
+        }
+      ]
+    },
+    {
+      "pixel": [
+        91,
+        44
+      ],
+      "actualRGB": [
+        97,
+        93,
+        86
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.544321994019703,
+            2.9799997297914045,
+            -68.16983703031526
+          ],
+          "distanceM": 3.172102212905884
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.5478109934131874,
+            2.9799998112093364,
+            -68.1756483200628
+          ],
+          "distanceM": 3.178211212158203
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.541143740739284,
+            2.9799998068648508,
+            -68.16955883033563
+          ],
+          "distanceM": 3.1703786849975586
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.5446252070121362,
+            2.9799997498382726,
+            -68.17536922898006
+          ],
+          "distanceM": 3.176482677459717
+        }
+      ]
+    },
+    {
+      "pixel": [
+        130,
+        43
+      ],
+      "actualRGB": [
+        101,
+        97,
+        88
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.2906256226356447,
+            2.979999743060577,
+            -68.1366851011997
+          ],
+          "distanceM": 3.0333378314971924
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.293512017879408,
+            2.979999809086995,
+            -68.14239286192644
+          ],
+          "distanceM": 3.0390398502349854
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.2874620144336184,
+            2.9799998191599553,
+            -68.13640818149959
+          ],
+          "distanceM": 3.031811475753784
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.290340955395793,
+            2.9799997305491344,
+            -68.14211503215436
+          ],
+          "distanceM": 3.037508964538574
+        }
+      ]
+    },
+    {
+      "pixel": [
+        169,
+        43
+      ],
+      "actualRGB": [
+        90,
+        84,
+        77
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13380,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.0438587853422474,
+            2.979999752774874,
+            -68.11507504434613
+          ],
+          "distanceM": 2.9222495555877686
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13380,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.0461747463714195,
+            2.979999824792483,
+            -68.12073286054627
+          ],
+          "distanceM": 2.927644968032837
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13380,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.0406951530376443,
+            2.9799998146169884,
+            -68.11479809884335
+          ],
+          "distanceM": 2.9209344387054443
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13380,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.043003745082084,
+            2.9799998105380787,
+            -68.12045514321093
+          ],
+          "distanceM": 2.926326036453247
+        }
+      ]
+    },
+    {
+      "pixel": [
+        189,
+        43
+      ],
+      "actualRGB": [
+        87,
+        82,
+        76
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13380,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.9173116686380545,
+            2.979999727656814,
+            -68.10399291208134
+          ],
+          "distanceM": 2.8719098567962646
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13380,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.919335103970056,
+            2.9799998113853077,
+            -68.10962513038245
+          ],
+          "distanceM": 2.8771650791168213
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13380,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.914148052946654,
+            2.979999824312884,
+            -68.10371602588536
+          ],
+          "distanceM": 2.8707122802734375
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13380,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.916164104575728,
+            2.9799997979883095,
+            -68.10934741464125
+          ],
+          "distanceM": 2.8759639263153076
+        }
+      ]
+    },
+    {
+      "pixel": [
+        228,
+        42
+      ],
+      "actualRGB": [
+        91,
+        87,
+        80
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.667658960627136,
+            2.979999792972876,
+            -68.0712955975365
+          ],
+          "distanceM": 2.777857542037964
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.6690986091918827,
+            2.9799998374052623,
+            -68.0768265933622
+          ],
+          "distanceM": 2.782824754714966
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.6645098104472424,
+            2.9799997969775442,
+            -68.07101982413182
+          ],
+          "distanceM": 2.7769112586975098
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.6659421679772857,
+            2.9799997435922596,
+            -68.07655001931481
+          ],
+          "distanceM": 2.7818756103515625
+        }
+      ]
+    },
+    {
+      "pixel": [
+        267,
+        42
+      ],
+      "actualRGB": [
+        86,
+        83,
+        78
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.4220251061511675,
+            2.979999801698799,
+            -68.04978475749583
+          ],
+          "distanceM": 2.7141315937042236
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.4228995314873494,
+            2.9799997732042174,
+            -68.05526613425381
+          ],
+          "distanceM": 2.718918561935425
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.4188759315476935,
+            2.9799997207470392,
+            -68.04950884144576
+          ],
+          "distanceM": 2.7134501934051514
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.4197431482889695,
+            2.979999826358653,
+            -68.05498980892924
+          ],
+          "distanceM": 2.718235492706299
+        }
+      ]
+    },
+    {
+      "pixel": [
+        307,
+        41
+      ],
+      "actualRGB": [
+        97,
+        92,
+        86
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.169507486060074,
+            2.9799997408156313,
+            -68.01693538234856
+          ],
+          "distanceM": 2.661674737930298
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.1697995489522297,
+            2.979999818298597,
+            -68.02231658697961
+          ],
+          "distanceM": 2.666290521621704
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.1663727331106153,
+            2.979999805140985,
+            -68.01666096901037
+          ],
+          "distanceM": 2.6612842082977295
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.166657611973538,
+            2.9799998413395503,
+            -68.02204147664878
+          ],
+          "distanceM": 2.6658987998962402
+        }
+      ]
+    },
+    {
+      "pixel": [
+        366,
+        41
+      ],
+      "actualRGB": [
+        92,
+        87,
+        81
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -1.7996059142370258,
+            2.9799997481993223,
+            -67.9845420629828
+          ],
+          "distanceM": 2.6411828994750977
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -1.79905072318326,
+            2.9799998352663275,
+            -67.98984908702076
+          ],
+          "distanceM": 2.645740270614624
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -1.796471142670701,
+            2.9799998199759905,
+            -67.98426766027957
+          ],
+          "distanceM": 2.6412317752838135
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -1.7959087840863366,
+            2.9799998345859167,
+            -67.98957393736528
+          ],
+          "distanceM": 2.64578914642334
+        }
+      ]
+    },
+    {
+      "pixel": [
+        52,
+        73
+      ],
+      "actualRGB": [
+        103,
+        97,
+        88
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -4.063949772955298,
+            2.979999799152874,
+            -68.5833872427826
+          ],
+          "distanceM": 3.7522668838500977
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -4.069376313352718,
+            2.9799997580974003,
+            -68.59121278496897
+          ],
+          "distanceM": 3.7611281871795654
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -4.060278003349793,
+            2.9799997942236,
+            -68.5830656859371
+          ],
+          "distanceM": 3.750039577484131
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -4.0656947003711865,
+            2.9799997605893136,
+            -68.59089038050193
+          ],
+          "distanceM": 3.758894205093384
+        }
+      ]
+    },
+    {
+      "pixel": [
+        91,
+        73
+      ],
+      "actualRGB": [
+        93,
+        86,
+        78
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.7775522715442955,
+            2.979999768873954,
+            -68.55830654127908
+          ],
+          "distanceM": 3.585767984390259
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.7822102662285615,
+            2.9799997993651326,
+            -68.56606491856671
+          ],
+          "distanceM": 3.5941264629364014
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.7738804816938956,
+            2.9799997470557225,
+            -68.55798494994055
+          ],
+          "distanceM": 3.583732843399048
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.7785286130021367,
+            2.979999770607516,
+            -68.56574244986643
+          ],
+          "distanceM": 3.592085123062134
+        }
+      ]
+    },
+    {
+      "pixel": [
+        130,
+        73
+      ],
+      "actualRGB": [
+        96,
+        90,
+        82
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.49115487112768,
+            2.9799998220781903,
+            -68.53322601035748
+          ],
+          "distanceM": 3.4352967739105225
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.4950441515305597,
+            2.979999793212528,
+            -68.5409169541227
+          ],
+          "distanceM": 3.4431958198547363
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.487483043686775,
+            2.979999760493794,
+            -68.53290433868536
+          ],
+          "distanceM": 3.433480978012085
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.491362506893288,
+            2.9799997668790352,
+            -68.54059449088398
+          ],
+          "distanceM": 3.4413745403289795
+        }
+      ]
+    },
+    {
+      "pixel": [
+        154,
+        72
+      ],
+      "actualRGB": [
+        97,
+        91,
+        82
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.3081322344141806,
+            2.9799998035302915,
+            -68.50261477182268
+          ],
+          "distanceM": 3.3364598751068115
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.311512217140364,
+            2.979999822707048,
+            -68.51018303347225
+          ],
+          "distanceM": 3.344013214111328
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.3044799595219265,
+            2.979999734223849,
+            -68.50229479819741
+          ],
+          "distanceM": 3.334803581237793
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.307850225553888,
+            2.9799997892193435,
+            -68.5098622777655
+          ],
+          "distanceM": 3.3423519134521484
+        }
+      ]
+    },
+    {
+      "pixel": [
+        174,
+        72
+      ],
+      "actualRGB": [
+        89,
+        84,
+        77
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13380,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.162043747531448,
+            2.9799997428473124,
+            -68.48982127107332
+          ],
+          "distanceM": 3.2727653980255127
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13380,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.1650337186536963,
+            2.9799997319602323,
+            -68.49735531989293
+          ],
+          "distanceM": 3.2801222801208496
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13380,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.158391552263013,
+            2.9799997618265017,
+            -68.48950147452629
+          ],
+          "distanceM": 3.2712414264678955
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13380,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.1613718361305554,
+            2.9799998270155843,
+            -68.49703482208885
+          ],
+          "distanceM": 3.2785937786102295
+        }
+      ]
+    },
+    {
+      "pixel": [
+        193,
+        72
+      ],
+      "actualRGB": [
+        91,
+        85,
+        77
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.0232597799095986,
+            2.979999800698809,
+            -68.47766767621515
+          ],
+          "distanceM": 3.217283248901367
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.025879271266521,
+            2.979999796061631,
+            -68.48516929345028
+          ],
+          "distanceM": 3.224468231201172
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.0196075186615996,
+            2.979999730383353,
+            -68.47734770184061
+          ],
+          "distanceM": 3.2158915996551514
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.022217269767373,
+            2.979999738967967,
+            -68.48484849126757
+          ],
+          "distanceM": 3.2230722904205322
+        }
+      ]
+    },
+    {
+      "pixel": [
+        218,
+        72
+      ],
+      "actualRGB": [
+        84,
+        80,
+        73
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.840649212495835,
+            2.9799997642654343,
+            -68.46167587983916
+          ],
+          "distanceM": 3.1521830558776855
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.8427812567087747,
+            2.9799998161906025,
+            -68.46913491903169
+          ],
+          "distanceM": 3.159165382385254
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.836997019695992,
+            2.9799997951875303,
+            -68.46135610651945
+          ],
+          "distanceM": 3.1509761810302734
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.8391193030362882,
+            2.9799998280111737,
+            -68.46881425418307
+          ],
+          "distanceM": 3.157954692840576
+        }
+      ]
+    },
+    {
+      "pixel": [
+        287,
+        81
+      ],
+      "actualRGB": [
+        86,
+        79,
+        72
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.3514753967528446,
+            2.9799998266141956,
+            -68.5559606741864
+          ],
+          "distanceM": 3.14794921875
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.3523432347580036,
+            2.9799997292517375,
+            -68.564060311818
+          ],
+          "distanceM": 3.1552789211273193
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.347639351155808,
+            2.9799998323876897,
+            -68.55562475247532
+          ],
+          "distanceM": 3.147266149520874
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.348496441584662,
+            2.9799997763971704,
+            -68.56372353302596
+          ],
+          "distanceM": 3.1545937061309814
+        }
+      ]
+    },
+    {
+      "pixel": [
+        332,
+        81
+      ],
+      "actualRGB": [
+        79,
+        75,
+        70
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.0062311756317794,
+            2.979999799608538,
+            -68.52572660219151
+          ],
+          "distanceM": 3.105051279067993
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.0061308829725024,
+            2.9799997422582503,
+            -68.53374153903047
+          ],
+          "distanceM": 3.1122400760650635
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.002395129596975,
+            2.979999766469318,
+            -68.52539060158598
+          ],
+          "distanceM": 3.1047885417938232
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.0022840782302485,
+            2.9799997753959784,
+            -68.53340473075714
+          ],
+          "distanceM": 3.1119766235351562
+        }
+      ]
+    },
+    {
+      "pixel": [
+        366,
+        80
+      ],
+      "actualRGB": [
+        100,
+        95,
+        87
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -1.747029700898657,
+            2.9799997428265215,
+            -68.48711368485526
+          ],
+          "distanceM": 3.0838613510131836
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -1.7462071400777794,
+            2.979999800178596,
+            -68.4949764743755
+          ],
+          "distanceM": 3.09093976020813
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -1.7432149726892148,
+            2.979999820863398,
+            -68.48677977550604
+          ],
+          "distanceM": 3.08392333984375
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -1.7423817931601562,
+            2.979999787784056,
+            -68.49464145283281
+          ],
+          "distanceM": 3.0910017490386963
+        }
+      ]
+    },
+    {
+      "pixel": [
+        52,
+        98
+      ],
+      "actualRGB": [
+        95,
+        90,
+        83
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -4.376365044796398,
+            2.979999834507454,
+            -69.03391703118652
+          ],
+          "distanceM": 4.267072677612305
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -4.383600998482697,
+            2.9799997483486678,
+            -69.04435190627458
+          ],
+          "distanceM": 4.279094696044922
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -4.372125910969865,
+            2.979999809983787,
+            -69.03354574313536
+          ],
+          "distanceM": 4.264461994171143
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -4.379348859868873,
+            2.979999803288745,
+            -69.04397965815515
+          ],
+          "distanceM": 4.276475429534912
+        }
+      ]
+    },
+    {
+      "pixel": [
+        91,
+        97
+      ],
+      "actualRGB": [
+        99,
+        92,
+        83
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -4.033408039480822,
+            2.9799998543124815,
+            -68.98446117903747
+          ],
+          "distanceM": 4.049285411834717
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -4.039542833795455,
+            2.979999737367393,
+            -68.99467933028501
+          ],
+          "distanceM": 4.060496807098389
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -4.02919494431812,
+            2.9799998256443985,
+            -68.98409216236625
+          ],
+          "distanceM": 4.046912670135498
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -4.035316967025357,
+            2.979999851272197,
+            -68.99430951405037
+          ],
+          "distanceM": 4.058116436004639
+        }
+      ]
+    },
+    {
+      "pixel": [
+        130,
+        97
+      ],
+      "actualRGB": [
+        84,
+        78,
+        70
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.704789797451249,
+            2.979999803548772,
+            -68.95568303273798
+          ],
+          "distanceM": 3.8737311363220215
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.709912395375139,
+            2.979999812554669,
+            -68.96581282459839
+          ],
+          "distanceM": 3.8843448162078857
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.700576690155457,
+            2.9799997590750924,
+            -68.95531397974192
+          ],
+          "distanceM": 3.8716111183166504
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13383,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.7056863524356727,
+            2.979999804097587,
+            -68.96544271908485
+          ],
+          "distanceM": 3.8822176456451416
+        }
+      ]
+    },
+    {
+      "pixel": [
+        149,
+        97
+      ],
+      "actualRGB": [
+        90,
+        84,
+        75
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.544693698327878,
+            2.979999741205182,
+            -68.94166282342256
+          ],
+          "distanceM": 3.795656204223633
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.5493231594999806,
+            2.979999817514644,
+            -68.951749580086
+          ],
+          "distanceM": 3.806002378463745
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.5404806461152916,
+            2.9799997421514486,
+            -68.94129387658232
+          ],
+          "distanceM": 3.7936718463897705
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.545097089846352,
+            2.979999783839691,
+            -68.95137941579432
+          ],
+          "distanceM": 3.804011106491089
+        }
+      ]
+    },
+    {
+      "pixel": [
+        169,
+        97
+      ],
+      "actualRGB": [
+        93,
+        87,
+        79
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.3761715850048697,
+            2.979999758239841,
+            -68.92690490119882
+          ],
+          "distanceM": 3.719208240509033
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.3802817862050563,
+            2.9799997500160966,
+            -68.93694599572224
+          ],
+          "distanceM": 3.7292909622192383
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.3719585261310607,
+            2.979999752505866,
+            -68.9265359388716
+          ],
+          "distanceM": 3.7173755168914795
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.376055793226527,
+            2.979999790526537,
+            -68.93657600417538
+          ],
+          "distanceM": 3.727452039718628
+        }
+      ]
+    },
+    {
+      "pixel": [
+        208,
+        97
+      ],
+      "actualRGB": [
+        94,
+        89,
+        81
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.047553474670968,
+            2.9799998222380477,
+            -68.89812702246647
+          ],
+          "distanceM": 3.588434934616089
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.0506513031648517,
+            2.9799998177022218,
+            -68.90807946934022
+          ],
+          "distanceM": 3.598064661026001
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.0433404070559824,
+            2.9799998029765176,
+            -68.89775802919375
+          ],
+          "distanceM": 3.5869243144989014
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -3.046425258845595,
+            2.9799998018748655,
+            -68.90770934721085
+          ],
+          "distanceM": 3.5965487957000732
+        }
+      ]
+    },
+    {
+      "pixel": [
+        267,
+        96
+      ],
+      "actualRGB": [
+        87,
+        83,
+        76
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.547309247546884,
+            2.979999745561625,
+            -68.83513401217608
+          ],
+          "distanceM": 3.4235761165618896
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.548856441183764,
+            2.9799997523678394,
+            -68.84483266419522
+          ],
+          "distanceM": 3.432572603225708
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.5431219157863154,
+            2.9799997477738507,
+            -68.8347673205424
+          ],
+          "distanceM": 3.422621250152588
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.5446562885213737,
+            2.9799997548023165,
+            -68.84446485030841
+          ],
+          "distanceM": 3.431614398956299
+        }
+      ]
+    },
+    {
+      "pixel": [
+        327,
+        96
+      ],
+      "actualRGB": [
+        78,
+        74,
+        69
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.044829338755842,
+            2.979999816880483,
+            -68.7911305771559
+          ],
+          "distanceM": 3.3449525833129883
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.0448380135211766,
+            2.9799997529431987,
+            -68.80069433986871
+          ],
+          "distanceM": 3.353673219680786
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.04064200600515,
+            2.979999828564403,
+            -68.79076390643472
+          ],
+          "distanceM": 3.344609260559082
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.040637860022806,
+            2.9799997709058466,
+            -68.80032656044341
+          ],
+          "distanceM": 3.3533287048339844
+        }
+      ]
+    },
+    {
+      "pixel": [
+        386,
+        95
+      ],
+      "actualRGB": [
+        88,
+        84,
+        81
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -1.5537051082735405,
+            2.979999748931443,
+            -68.72916907901696
+          ],
+          "distanceM": 3.323657751083374
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -1.552219140189452,
+            2.9799997385639583,
+            -68.73848618957277
+          ],
+          "distanceM": 3.332249641418457
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -1.549543162170527,
+            2.979999811339831,
+            -68.72880474307512
+          ],
+          "distanceM": 3.3239362239837646
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -1.548044531551276,
+            2.979999792199793,
+            -68.738120725777
+          ],
+          "distanceM": 3.332529067993164
+        }
+      ]
+    },
+    {
+      "pixel": [
+        287,
+        111
+      ],
+      "actualRGB": [
+        82,
+        78,
+        72
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.4138703309687455,
+            2.979999760227247,
+            -69.13829950144854
+          ],
+          "distanceM": 3.683685302734375
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.4151241321432577,
+            2.9799998043757556,
+            -69.1500013621208
+          ],
+          "distanceM": 3.694606065750122
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.4092608927711883,
+            2.979999774936003,
+            -69.13789587582846
+          ],
+          "distanceM": 3.682842493057251
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -2.410499137355838,
+            2.9799997621146446,
+            -69.14959623445951
+          ],
+          "distanceM": 3.6937599182128906
+        }
+      ]
+    },
+    {
+      "pixel": [
+        366,
+        110
+      ],
+      "actualRGB": [
+        80,
+        76,
+        71
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -1.6879577514840673,
+            2.9799997552151907,
+            -69.05177750392615
+          ],
+          "distanceM": 3.6009576320648193
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -1.6867720786469282,
+            2.9799998096464417,
+            -69.06311125083722
+          ],
+          "distanceM": 3.611492395401001
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -1.6833790769442047,
+            2.9799997667802627,
+            -69.05137656448437
+          ],
+          "distanceM": 3.601033926010132
+        },
+        {
+          "owner": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+          "model": "aki-komatsu",
+          "material": "MAT_PF_Final_building_white",
+          "sourceFace": 13379,
+          "geometryNormal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "hitXYZ": [
+            -1.6821780749704878,
+            2.979999802410088,
+            -69.06270892324414
+          ],
+          "distanceM": 3.6115689277648926
+        }
+      ]
+    }
+  ]
+}
