@@ -1,0 +1,56 @@
+{
+  "status": "SYNTHETIC_POLICY_CHECK_ONLY",
+  "sourceMeasuredMedianSkySceneY": 7.510185241699218e-06,
+  "sourceActualSuzuranLampSceneY": 45.249710873346324,
+  "scenarios": [
+    {
+      "case": "entire-sky",
+      "skyFraction": 1.0,
+      "oldTargetEV": 14.986423304968044,
+      "newTargetEV": 11.226860793280308,
+      "oldSky8": 135,
+      "newSky8": 36,
+      "oldRoadY0038": 255,
+      "newRoadY0038": 255,
+      "oldLamp8": 255,
+      "newLamp8": 255
+    },
+    {
+      "case": "sky-with-two-peripheral-fixtures",
+      "skyFraction": 0.9878787878787879,
+      "oldTargetEV": -2.3299116674547706,
+      "newTargetEV": 11.226860793280311,
+      "oldSky8": 0,
+      "newSky8": 36,
+      "oldRoadY0038": 21,
+      "newRoadY0038": 255,
+      "oldLamp8": 252,
+      "newLamp8": 255
+    },
+    {
+      "case": "lit-street-with-sky",
+      "skyFraction": 0.21212121212121213,
+      "oldTargetEV": -2.3299116674547706,
+      "newTargetEV": 1.6020883899892722,
+      "oldSky8": 0,
+      "newSky8": 0,
+      "oldRoadY0038": 21,
+      "newRoadY0038": 95,
+      "oldLamp8": 252,
+      "newLamp8": 255
+    },
+    {
+      "case": "lamp-gaze",
+      "skyFraction": 0.42424242424242425,
+      "oldTargetEV": -2.3299116674547715,
+      "newTargetEV": -5.821764763784446,
+      "oldSky8": 0,
+      "newSky8": 0,
+      "oldRoadY0038": 21,
+      "newRoadY0038": 2,
+      "oldLamp8": 252,
+      "newLamp8": 215
+    }
+  ],
+  "note": "Compositions are synthetic numerical stress tests, not inferred actual screenshots. Geometry luminances exemplify a physically plausible actual scene range; disclosed. No browser/walking claim."
+}
