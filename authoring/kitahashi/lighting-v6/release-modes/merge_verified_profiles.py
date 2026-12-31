@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Exact multi-profile Pages merger. Default duplicate complete verified mode roots.
 No render/scene edits; selector registry is produced ONLY by existing native+real
-ordinary QA proof generator. If and only if actual complete deployment exceeds
-1,000,000,000 bytes, optional --share-exact-textures moves only a byte-identical
+ordinary QA proof generator. Explicit --share-exact-textures reduces repeated downloads
+by moving only a byte-identical
 whole texture-pages tree into the already present day URL, via an explicit local
 relative textureStorage mapping. No symlinks, hard links, CDN, or unverified modes.
 Output is private candidate; actual combined desktop/touch/portable QA mandatory.
@@ -50,7 +50,7 @@ def plan(modes,hash_all=False):
  assert 'day'in rows
  # Actual combined manifests/selector/launcher add small overhead, counted exactly
  # during merge. Plan makes no admission/exposure from size alone.
- return {'publishedLimitBytes':LIMIT,'inputModeRuntimeBytes':total,'modeBytes':rows,'headroomBeforeManifestsAndLauncher':LIMIT-total,'strategy':'duplicate-first; share only exact whole texture page trees if final size exceeds limit'}
+ return {'publishedLimitBytes':LIMIT,'inputModeRuntimeBytes':total,'modeBytes':rows,'headroomBeforeManifestsAndLauncher':LIMIT-total,'strategy':'duplicate-first; optionally share exact whole texture page trees to reuse cache across modes'}
 
 def manifest_for(root,files,metadata):
  return {**metadata,'files':{n:{'bytes':(root/n).stat().st_size,'sha256':sha(root/n)}for n in sorted(files)}}
@@ -107,10 +107,11 @@ def merge(source,modes,out,permit_share=False):
  def rebuild_global():
   allpaths=all_runtime_paths(out);meta=mode_metadata(parsed['day']['mf']);meta['modes']=[{'id':kind,'entry':('index.html'if kind=='day'else kind+'/index.html'),'profileSHA256':sha(data['target']/'lighting-profile.json'),'localManifestSHA256':sha(data['target']/'manifest.sha256.json') if kind!='day'else None}for kind,data in parsed.items()];(out/'manifest.sha256.json').write_bytes(enc(manifest_for(out,allpaths,meta)))
  rebuild_global();before=size_total(out);shared=[]
- # Sharing ONLY when the completely materialized Pages path bytes exceed the
- # official published-site cap. Same-name whole index and all page bytes must
- # match. Never rewrite model GLBs, fallback group URLs, geometry, or optics.
- if before>LIMIT:
+ # Share only when explicitly enabled (mandatory if above the site cap).
+ # Same-name whole index and all page bytes must match exactly. This allows
+ # reuse of the large identical texture page URLs across mode reloads, without
+ # changing model GLBs, fallback group URLs, geometry, or optics.
+ if before>LIMIT or permit_share:
   if not permit_share:raise RuntimeError(f'Candidate {before} bytes exceeds GitHub Pages cap; choose explicit --share-exact-textures, no publication')
   day=parsed['day'];ref={n:v for n,v in day['mf']['files'].items()if n.startswith('imports/texture-pages/')};assert 'imports/texture-pages/index.json'in ref
   for kind,data in parsed.items():
