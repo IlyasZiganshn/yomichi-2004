@@ -1,0 +1,19 @@
+{
+  "night-insects.mp3": {
+    "title": "Suzumushi 06z3286.ogg",
+    "author": "ISAKA Yoji (Cory)",
+    "date": "2006-09-08",
+    "location": "Amarube, Hyogo, Japan",
+    "page": "https://commons.wikimedia.org/wiki/File:Suzumushi_06z3286.ogg",
+    "license": "https://creativecommons.org/licenses/by/2.1/jp/deed.en",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Suzumushi_06z3286.ogg",
+    "sourceSHA256": "ca483e519845458f458af35fcba35c26ee84f1691ddce73a8cd319a072a467be",
+    "runtimeSHA256": "63c2b795e026f60cbf2778a6ce455271006124ed1a7dbc69e394a0cb7b9ebd6c",
+    "sourceDuration": 16.0,
+    "loopDuration": 15.3,
+    "loopFadeSeconds": 0.7,
+    "rmsDbFS": -24.57733188882694,
+    "peak": 0.8799999952316284,
+    "changes": "mono downmix, 32kHz, actual-source equal-power seam crossfade, gain normalization, MP3 packaging; no new music"
+  }
+}

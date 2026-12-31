@@ -1,0 +1,38 @@
+{
+  "source": "clear spherical atmosphere single-scattering Rayleigh+Mie+ozone; actual Earth shadow, no LUT color grade; multiple scatter/clouds omitted",
+  "references": "SKY-SOURCES.md",
+  "detail": {
+    "file": "sky-display.bin.gz",
+    "size": [
+      1536,
+      768
+    ],
+    "sha256": "f60ecd937d25b6068daf05d894b45c0d57c382686f4ec1b25dfbcc149c2a1bd1"
+  },
+  "angular": {
+    "file": "sky-angular.bin.gz",
+    "size": [
+      96,
+      48
+    ],
+    "sha256": "8b51d590b5ab1b1ccaf73add8ebac0c858e1903d62af9249a6c32868ce399432"
+  },
+  "skyHorizontalRGB_EoverPi": [
+    0.06365981407725484,
+    0.07937532950179732,
+    0.09424728976618654
+  ],
+  "solarDirection": [
+    -0.9675468668382452,
+    0.07393104746833012,
+    -0.24163456021796764
+  ],
+  "solarEoverPi": [
+    2.060895767464486,
+    0.8787999029063165,
+    0.17712872625450188
+  ],
+  "radianceScale": 1,
+  "stars": null,
+  "localTime": "2004-08-16T18:20:00+09:00"
+}

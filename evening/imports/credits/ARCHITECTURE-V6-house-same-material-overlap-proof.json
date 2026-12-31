@@ -1,0 +1,103 @@
+{
+  "models": [
+    {
+      "model": "arch-house1",
+      "target": "architecture/house1.glb",
+      "sourceSHA256": "32e0b86e10e10d76591f151e9e5e620d65ff82db6a697f52165b3961c6101867",
+      "outputSHA256": "56dfbdbec314c87f92ae6b44c15af24221b7db11265a184ac5bd81f285d2ce93",
+      "originalTriangles": 1663,
+      "outputTriangles": 1667,
+      "untouchedOriginalFacesExact": 1661,
+      "affectedOriginalFaces": 2,
+      "originalSourceImageSHA256": [
+        "3403e527fabf36059bf885361a123afa2dadf077feed2d99322d9c1e256b0a27",
+        "903f7e7deb7b2c1d9f10897737e6a1076f3d58fb929d4c3c6051ee912fbc8047",
+        "ce37652bb472f8179cc726e6ade48126a577200e01350e85734903e0265de51d"
+      ],
+      "allOriginalPBRExact": true,
+      "allOriginalBinaryAttributesAndImageBytesPrefixExact": true,
+      "originalTexturesAndUVChartsRetained": true,
+      "trimmedSameFacingOverlapProjectedM2": 0.03258142292927052,
+      "pairedPhysicalSideAreaProjectedM2": 0.0,
+      "newFloat32CollapsedSourceAreaProjectedM2": 1.1133510097145463e-10,
+      "maxAffineSourceUVInterpolationResidual": 1.4233050238399159e-08,
+      "khronosErrors": 0,
+      "khronosWarnings": 1,
+      "originalKhronosWarnings": 1,
+      "newWarningCategories": []
+    },
+    {
+      "model": "arch-house2",
+      "target": "architecture/house2.glb",
+      "sourceSHA256": "f2c18e4e9c8db2b669918e165b703b795a2c31b9b81f2f6b81c4f634db2d4ea0",
+      "outputSHA256": "de18e056241893089bade64043924d24e265232cf2287cb52bdf59bf81796479",
+      "originalTriangles": 1996,
+      "outputTriangles": 2002,
+      "untouchedOriginalFacesExact": 1993,
+      "affectedOriginalFaces": 3,
+      "originalSourceImageSHA256": [
+        "3403e527fabf36059bf885361a123afa2dadf077feed2d99322d9c1e256b0a27",
+        "903f7e7deb7b2c1d9f10897737e6a1076f3d58fb929d4c3c6051ee912fbc8047",
+        "ce37652bb472f8179cc726e6ade48126a577200e01350e85734903e0265de51d"
+      ],
+      "allOriginalPBRExact": true,
+      "allOriginalBinaryAttributesAndImageBytesPrefixExact": true,
+      "originalTexturesAndUVChartsRetained": true,
+      "trimmedSameFacingOverlapProjectedM2": 0.07364638185180204,
+      "pairedPhysicalSideAreaProjectedM2": 0.0,
+      "newFloat32CollapsedSourceAreaProjectedM2": 1.0897341941845576e-08,
+      "maxAffineSourceUVInterpolationResidual": 2.882117633440373e-08,
+      "khronosErrors": 0,
+      "khronosWarnings": 1,
+      "originalKhronosWarnings": 1,
+      "newWarningCategories": []
+    },
+    {
+      "model": "arch-house3",
+      "target": "architecture/house3.glb",
+      "sourceSHA256": "758e5d8d164a21c203d97c46f20f53c8bc195f7b11f51aeed08009dd8a5f2801",
+      "outputSHA256": "47ddd5ecda1db7a627e8976a1d22edef5767f64e268b77b4ece4d401489f260c",
+      "originalTriangles": 2350,
+      "outputTriangles": 2380,
+      "untouchedOriginalFacesExact": 2340,
+      "affectedOriginalFaces": 10,
+      "originalSourceImageSHA256": [
+        "3403e527fabf36059bf885361a123afa2dadf077feed2d99322d9c1e256b0a27",
+        "903f7e7deb7b2c1d9f10897737e6a1076f3d58fb929d4c3c6051ee912fbc8047",
+        "92485c94458e6e530f7554e668cc4fc2d01dbc6490a62cb9e0b57e470ea7d115"
+      ],
+      "allOriginalPBRExact": true,
+      "allOriginalBinaryAttributesAndImageBytesPrefixExact": true,
+      "originalTexturesAndUVChartsRetained": true,
+      "trimmedSameFacingOverlapProjectedM2": 0.0,
+      "pairedPhysicalSideAreaProjectedM2": 0.6341787332209688,
+      "newFloat32CollapsedSourceAreaProjectedM2": 1.9889415618399425e-10,
+      "maxAffineSourceUVInterpolationResidual": 2.3168843288345897e-08,
+      "khronosErrors": 0,
+      "khronosWarnings": 2,
+      "originalKhronosWarnings": 1,
+      "newWarningCategories": []
+    }
+  ],
+  "inputScene": {
+    "sceneSha256": "bb9a5591beca67fd52f2baca6fc5407e6351ef0e9ffe8d794ef38cc211a3bd99",
+    "worldSha256": "ea2e5bd1ba4f83a185d554117da03f992d67d90fac7dbcee5d78b5aefca2ef06",
+    "placementsSha256": "2060871088e1c5ed2f046b2a1b06e472f55f89f679e0da80356051526dd1d5d1",
+    "eyeSHA256": "3324d9dc58b3f4c74268b02dee27e494b198ebe4b516e1f0ad84f3385fd67f69"
+  },
+  "actualWorldPlacements": 5,
+  "actualDirectWitnessesExactlyOneIntendedAtlasSurface": 14,
+  "opposedPairedPhysicalFragmentsNoBothFrontFacing": 24,
+  "targetedResidualPositiveAreaPairs": 0,
+  "reachableEyeSamples": 19840,
+  "originalGeometrySourceAttributionPreserved": true,
+  "proofFiles": {
+    "policy.json": "c15008631eb67a31bacf674ffb405d4e461369ff14109327afea10a0e56fc305",
+    "QA/source-repair-receipt.json": "abb45db941562075e32f52ef51e287b5b78e26d489e34a082b52301b4ae6f458",
+    "QA/exact-after-proof.json": "585e2061b836dad0ff1b4ce5f72ffd0ff315b62bd56d90c0be2088e635c8ac1e",
+    "QA/khronos.json": "4ceb9406f6e6367fb2ae3202f6d49c7939d5d22f534377a7f0d783de02627de2",
+    "QA/khronos-before.json": "f48070f5071462702e4d9da7863657c82d387900cfc8a5fe6fffee71b33b620c",
+    "QA/source-cases.json": "2095ea81cf77dabdda64b36b0b8c749639eb21224f13375dd6c2c1e36d03843a",
+    "QA/source-atlas-crops.jpg": "2bb5ab54e8c99715fcd745ffc226a663ceb6e0ce1e91e0ccafbc9764837fe04b"
+  }
+}

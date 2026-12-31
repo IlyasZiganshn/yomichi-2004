@@ -1,0 +1,932 @@
+{
+  "hoshino-crt": {
+    "id": "hoshino-crt",
+    "sourceKey": "crt",
+    "source": {
+      "creator": "fizyman",
+      "authorPage": "https://sketchfab.com/fizyman",
+      "title": "CRT Computer Monitor",
+      "sourcePage": "https://sketchfab.com/3d-models/crt-computer-monitor-f2ff0013f86e4cd0a2aee183a23bdfee",
+      "artistStatement": "Low Poly Retro CRT Monitor that is game ready with non-overlapping UVs and triangulated with 3742 Polygons/Tris.\n4096x4096 Texture maps include Color, Roughness, Metallic, Normal OpenGL, Ambient Occlusion.\nMonitor Shell and Screen glass comes with their own maps for seperate mate",
+      "license": "CC Attribution",
+      "licenseURL": "http://creativecommons.org/licenses/by/4.0/",
+      "archive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-114/f2ff0013f86e4cd0a2aee183a23bdfee.glb",
+      "sha256": "1311a8dca10b059c7b9cedbedd4e889d5318da851d606f0f6e19340fe2c4f90c",
+      "bytes": 3085020,
+      "triangles": 3742,
+      "metadataFile": "20.json"
+    },
+    "notes": "Artist-modelled actual PBR 1990s-style CRT, native source metric scale, all original glass and molded plastic geometry. Screen is deliberately off, not a UI overlay.",
+    "sha256": "955e83eeb87e9094cb9cd8a5c288c592bd5fe1350418702e6e761b4e83ec7d32",
+    "bytes": 707164,
+    "triangles": 3742,
+    "metricSize": [
+      0.405863,
+      0.432979,
+      0.420096
+    ],
+    "components": [
+      {
+        "name": "CRT_Monitor_monitor_glass_0",
+        "material": 0,
+        "bounds": [
+          [
+            -0.155215,
+            0.152389,
+            0.195698
+          ],
+          [
+            0.155215,
+            0.385164,
+            0.210048
+          ]
+        ],
+        "triangles": 192
+      },
+      {
+        "name": "CRT_Monitor_monitor_plastic_0",
+        "material": 1,
+        "bounds": [
+          [
+            -0.202931,
+            0.0,
+            -0.210048
+          ],
+          [
+            0.202931,
+            0.432979,
+            0.209378
+          ]
+        ],
+        "triangles": 3550
+      }
+    ],
+    "sourceMaps": [
+      {
+        "role": "occlusionTexture",
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "outputSize": [
+          512,
+          512
+        ],
+        "sourceSHA256": "6628ca3f2e6370f128e754013ab887d8d986bf32751d370a08a506d2f3adf612",
+        "outputSHA256": "2424c900b263991f294ebce8e530514f4f560d9a318501e68b83c16180edd81e"
+      },
+      {
+        "role": "baseColorTexture",
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "outputSize": [
+          1024,
+          1024
+        ],
+        "sourceSHA256": "76e755294c6f8f8989b80314eeb4ad6dd58cfda306159906dfab88c79454d1f2",
+        "outputSHA256": "9bafac33409e26af1dcf46cb083266dab1108789b6fc581a6c889b5d603e9ef0"
+      },
+      {
+        "role": "normalTexture",
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "outputSize": [
+          512,
+          512
+        ],
+        "sourceSHA256": "a75275c8c63fb9678b1bb6f5241e0e619a3fbfb9eb49a5d39f9f6510e60cfdc4",
+        "outputSHA256": "3b9a95dd222e83bf374425606f07accbb31d5bca96e567e023b7a4f75e8386d5"
+      },
+      {
+        "role": "occlusionTexture",
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "outputSize": [
+          512,
+          512
+        ],
+        "sourceSHA256": "5cda86082c1536b860f0209cd813461a81ede7adea78e9e38cd0717c97ee52bc",
+        "outputSHA256": "5836c95cee246758c71df111f54b3c7201c03b89f2f77f8c11af83b84de9d6c3"
+      },
+      {
+        "role": "baseColorTexture",
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "outputSize": [
+          1024,
+          1024
+        ],
+        "sourceSHA256": "6eaf45592c51b9dad2bcb2d763131a95c32477d7a75e7a7477268597da1cad9e",
+        "outputSHA256": "afbf102f27476e46c7566466d6c691effc5dd351e698d03d5328c0cf043a0657"
+      }
+    ]
+  },
+  "hoshino-stock-rack": {
+    "id": "hoshino-stock-rack",
+    "sourceKey": "rack",
+    "source": {
+      "creator": "Sebastian Webster",
+      "authorPage": "https://sketchfab.com/Sebastian.Hamish.Webster",
+      "title": "Modular Shelving Unit (Metal)",
+      "sourcePage": "https://sketchfab.com/3d-models/modular-shelving-unit-metal-6a1f71934d434585aa598b004f056ca9",
+      "artistStatement": "More models from the backlog coming up.\n\nModular Shelving Unit, parts are designed so you can piece them together to configure it how you want.\nModel is aimed to be lowpoly and is ready for use in any game engine. Comes with PBR materials",
+      "license": "CC Attribution",
+      "licenseURL": "http://creativecommons.org/licenses/by/4.0/",
+      "archive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-001/6a1f71934d434585aa598b004f056ca9.glb",
+      "sha256": "65f2c421426acdf1cc91d4e097e9e61fb4a06cf382461e37b08c8ca4bfb99800",
+      "bytes": 2850136,
+      "triangles": 6576,
+      "metadataFile": "47.json"
+    },
+    "notes": "Original modular metal rack and source support bracket/shelf geometry, one original upper module duplicated, native 3 boards + 1 matching board, calibrated 1m width x1.95m height x.37m depth.",
+    "sha256": "19620421856470ac742ca9f4e1fab03a70c248a21dd9cab3c7cd894ed4dca328",
+    "bytes": 682284,
+    "triangles": 8416,
+    "metricSize": [
+      1.0,
+      1.95,
+      0.37
+    ],
+    "components": [
+      {
+        "name": "Bracket_low.001_Tex13.001_0",
+        "material": 0,
+        "bounds": [
+          [
+            -0.489802,
+            0.705095,
+            -0.172589
+          ],
+          [
+            0.489802,
+            0.852025,
+            0.172589
+          ]
+        ],
+        "triangles": 1216
+      },
+      {
+        "name": "Bracket_low.002_Tex13.001_0",
+        "material": 0,
+        "bounds": [
+          [
+            -0.489802,
+            0.189005,
+            -0.172589
+          ],
+          [
+            0.489802,
+            0.335934,
+            0.172589
+          ]
+        ],
+        "triangles": 1216
+      },
+      {
+        "name": "Bracket_low.003_Tex13.001_0",
+        "material": 0,
+        "bounds": [
+          [
+            -0.489802,
+            1.181774,
+            -0.172589
+          ],
+          [
+            0.489802,
+            1.328704,
+            0.172589
+          ]
+        ],
+        "triangles": 1216
+      },
+      {
+        "name": "ShelvingUnit_poles_Square_low.001_Tex13.001_0",
+        "material": 0,
+        "bounds": [
+          [
+            -0.5,
+            0.0,
+            -0.185
+          ],
+          [
+            0.5,
+            1.95,
+            0.185
+          ]
+        ],
+        "triangles": 1056
+      },
+      {
+        "name": "ShelvingUnitShelf_1_low.001_Tex13.001_0",
+        "material": 0,
+        "bounds": [
+          [
+            -0.486078,
+            0.845153,
+            -0.175084
+          ],
+          [
+            0.486078,
+            0.871306,
+            0.175084
+          ]
+        ],
+        "triangles": 624
+      },
+      {
+        "name": "ShelvingUnitShelf_1_low.002_Tex13.001_0",
+        "material": 0,
+        "bounds": [
+          [
+            -0.486078,
+            0.329063,
+            -0.175084
+          ],
+          [
+            0.486078,
+            0.355215,
+            0.175084
+          ]
+        ],
+        "triangles": 624
+      },
+      {
+        "name": "ShelvingUnitShelf_1_low.003_Tex13.001_0",
+        "material": 0,
+        "bounds": [
+          [
+            -0.486078,
+            1.321833,
+            -0.175084
+          ],
+          [
+            0.486078,
+            1.347985,
+            0.175084
+          ]
+        ],
+        "triangles": 624
+      },
+      {
+        "name": "Bracket_low.003_Tex13.001_0 [modular upper shelf]",
+        "material": 0,
+        "bounds": [
+          [
+            -0.489802,
+            1.696754,
+            -0.172589
+          ],
+          [
+            0.489802,
+            1.843684,
+            0.172589
+          ]
+        ],
+        "triangles": 1216
+      },
+      {
+        "name": "ShelvingUnitShelf_1_low.003_Tex13.001_0 [modular upper shelf]",
+        "material": 0,
+        "bounds": [
+          [
+            -0.486078,
+            1.836813,
+            -0.175084
+          ],
+          [
+            0.486078,
+            1.862965,
+            0.175084
+          ]
+        ],
+        "triangles": 624
+      }
+    ],
+    "sourceMaps": [
+      {
+        "role": "normalTexture",
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "outputSize": [
+          512,
+          512
+        ],
+        "sourceSHA256": "c551ab73417469498e7901731eb2f5bd623d9fa6be717cd76b46a230006691c2",
+        "outputSHA256": "0022f85b2022224825079941098c08393bdec613cb3353db324edd995ffe77ad"
+      },
+      {
+        "role": "occlusionTexture",
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "outputSize": [
+          512,
+          512
+        ],
+        "sourceSHA256": "6b7f98617af0c612f9dcc10f6c9e68a17f4049524fb89e21c6ccb150ba045036",
+        "outputSHA256": "1e05b9bf9819b5435193be2f1724b18706625744524da2b52891626fb3d04fcb"
+      },
+      {
+        "role": "baseColorTexture",
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "outputSize": [
+          768,
+          768
+        ],
+        "sourceSHA256": "ae524658086438778a67876c3f7fa40d891d377af29effc80f285fb5c9b1a8a9",
+        "outputSHA256": "2330ea7c471fe6b44af132c0c5f8bcd8919c2042f0e40a4aefd306d16455f0fc"
+      }
+    ]
+  },
+  "hoshino-shipping-carton": {
+    "id": "hoshino-shipping-carton",
+    "sourceKey": "shipping",
+    "source": {
+      "creator": "3dhdscan",
+      "authorPage": "https://sketchfab.com/3dhdscan",
+      "title": "Cardboard transport shipping box",
+      "sourcePage": "https://sketchfab.com/3d-models/cardboard-transport-shipping-box-7ec06f3b181c47149d31b521b87ed799",
+      "artistStatement": "Cardboard transport shipping box.  A good reference or gameobject to a computer game. Photogrammetry from 171 photos.",
+      "license": "CC Attribution",
+      "licenseURL": "http://creativecommons.org/licenses/by/4.0/",
+      "archive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-043/7ec06f3b181c47149d31b521b87ed799.glb",
+      "sha256": "6f51781226c9001a3a6b09ff13a2968270eb398363bc61d1adaffe4f218d8078",
+      "bytes": 3282444,
+      "triangles": 29998,
+      "metadataFile": "59.json"
+    },
+    "notes": "Actual 3dhdscan scanned cardboard shipping carton, optimized source-index geometry with original scan texture; actual packing/storage, not claimed branded film.",
+    "sha256": "185e61c7e162d3aeb51045891b30bbb9e851561ecf8b71e9dd8ddd11885e5bfb",
+    "bytes": 472372,
+    "triangles": 3600,
+    "metricSize": [
+      0.286402,
+      0.130644,
+      0.122709
+    ],
+    "components": [
+      {
+        "name": "krabice_krabice_0",
+        "material": 0,
+        "bounds": [
+          [
+            -0.143201,
+            0.0,
+            -0.061354
+          ],
+          [
+            0.143201,
+            0.130644,
+            0.061354
+          ]
+        ],
+        "triangles": 3600
+      }
+    ],
+    "sourceMaps": [
+      {
+        "role": "normalTexture",
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "outputSize": [
+          512,
+          512
+        ],
+        "sourceSHA256": "61e50bcea2337de3c09ad23324adf7c7f0083bb81fdd530f8a35dfbfc990359b",
+        "outputSHA256": "39f1f62dd0e47a3ae3068be5a261384798a39d9dd7300dc0b725ec25290f3b00"
+      },
+      {
+        "role": "occlusionTexture",
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "outputSize": [
+          512,
+          512
+        ],
+        "sourceSHA256": "1f3fb089f0bb161ece11a8d7897708480c081ed75ad075e36aa0886d85b1125f",
+        "outputSHA256": "6b8ebd69103010f4b0fcc60ec045d4a3d558e45f93521a0532712f6b1a0c63ec"
+      },
+      {
+        "role": "baseColorTexture",
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "outputSize": [
+          768,
+          768
+        ],
+        "sourceSHA256": "62c24a2eca2168cea8fcd28e09d635cec54a18bd7ac6672e60f3c0f60c852917",
+        "outputSHA256": "7b56a91f2ed2f4edf1e20bb38a8ba70a995d48566298581ae5e0d627b43cc70b"
+      }
+    ]
+  },
+  "hoshino-parcel": {
+    "id": "hoshino-parcel",
+    "sourceKey": "parcel",
+    "source": {
+      "creator": "tblunden",
+      "authorPage": "https://sketchfab.com/tblunden",
+      "title": "Parcel 01",
+      "sourcePage": "https://sketchfab.com/3d-models/parcel-01-cbc949af3c3e4ece8c92ea7b6c141f84",
+      "artistStatement": "Scanned and processed **.fbx** parcel / cardboard box asset, ready to be used in a real-time scene.\n\nTexture sizes: **2048 x 2048**\nBoth standard PBR format and UE4 packed\n\nPoly Count: **720**",
+      "license": "CC Attribution",
+      "licenseURL": "http://creativecommons.org/licenses/by/4.0/",
+      "archive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-117/cbc949af3c3e4ece8c92ea7b6c141f84.glb",
+      "sha256": "6f9fc106130b1155294f041728f7c9dd12fad68ed09e3cfe06b8423e6a1846dc",
+      "bytes": 3233796,
+      "triangles": 1488,
+      "metadataFile": "66.json"
+    },
+    "notes": "Actual tblunden photogrammetric parcel with source color, normal and ORM; natural source metric scale, no recolor.",
+    "sha256": "b8a1b91fe1e20369dc8f25aa23e53d8816f93683ce8922571a0ead2471a64367",
+    "bytes": 374348,
+    "triangles": 1488,
+    "metricSize": [
+      0.25786,
+      0.140253,
+      0.319118
+    ],
+    "components": [
+      {
+        "name": "SM_Parcel_01_M_Parcel_01_0",
+        "material": 0,
+        "bounds": [
+          [
+            -0.12893,
+            0.0,
+            -0.159559
+          ],
+          [
+            0.12893,
+            0.140253,
+            0.159559
+          ]
+        ],
+        "triangles": 1488
+      }
+    ],
+    "sourceMaps": [
+      {
+        "role": "normalTexture",
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "outputSize": [
+          512,
+          512
+        ],
+        "sourceSHA256": "792e484263acebcb461b4ab1b737cc6b742b1943a13a596abcde3406422b197f",
+        "outputSHA256": "9dd18f178e1c88231fa270568d07370d80e03791cbd63646f3a2a1ad94ee1262"
+      },
+      {
+        "role": "occlusionTexture",
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "outputSize": [
+          512,
+          512
+        ],
+        "sourceSHA256": "741f7ab84b831fb20e7ff61ccfc961a233bc61bc27e73bfd671cbd76d84b1c8f",
+        "outputSHA256": "b935de11f5893cfd876f513f80a5aadd022b08a76a9623ff41d61c8384a74c55"
+      },
+      {
+        "role": "baseColorTexture",
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "outputSize": [
+          768,
+          768
+        ],
+        "sourceSHA256": "e1da3525eb366e130fc1d7583b2674ed7a4bfd435a622c35677b7a3e09fbda1a",
+        "outputSHA256": "019e5f570644614e95ade525d94aad6567a66867ebf0ae92694002b2b430c19c"
+      }
+    ]
+  },
+  "hoshino-archive-carton": {
+    "id": "hoshino-archive-carton",
+    "sourceKey": "cabinet-alt",
+    "source": {
+      "creator": "jimbogies",
+      "authorPage": "https://sketchfab.com/jimbogies",
+      "title": "Metal Shelving Unit",
+      "sourcePage": "https://sketchfab.com/3d-models/metal-shelving-unit-4a669b8a8a1d4ea0b9ec41b97ad34353",
+      "artistStatement": "Metal Shelving Unit",
+      "license": "CC Attribution",
+      "licenseURL": "http://creativecommons.org/licenses/by/4.0/",
+      "archive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-112/4a669b8a8a1d4ea0b9ec41b97ad34353.glb",
+      "sha256": "29bfde0c9a91e885b7296102d19a58abfb2b8a1154620ba7d358057ad84c241c",
+      "bytes": 3331528,
+      "triangles": 9008,
+      "metadataFile": "45.json"
+    },
+    "notes": "The first real source cardboard storage box (body, lid and front label components) extracted from artist-designed loaded archival cabinet; ordinary cartons, no fictional brand or exact Japanese labeling.",
+    "sha256": "2096a573340b6c5dcbac5a3e1681c9f8e7610f5202c03f550e2df1f50555ea9f",
+    "bytes": 23488,
+    "triangles": 258,
+    "metricSize": [
+      0.204837,
+      0.138139,
+      0.265
+    ],
+    "components": [
+      {
+        "name": "Material2",
+        "material": 2,
+        "bounds": [
+          [
+            -0.102419,
+            0.0,
+            -0.1325
+          ],
+          [
+            0.102419,
+            0.138139,
+            0.1325
+          ]
+        ],
+        "triangles": 154
+      },
+      {
+        "name": "Material2",
+        "material": 2,
+        "bounds": [
+          [
+            -0.099122,
+            0.136784,
+            -0.1325
+          ],
+          [
+            0.099122,
+            0.138139,
+            0.1325
+          ]
+        ],
+        "triangles": 18
+      },
+      {
+        "name": "Material2",
+        "material": 2,
+        "bounds": [
+          [
+            -0.027362,
+            0.084288,
+            0.120986
+          ],
+          [
+            0.048289,
+            0.108975,
+            0.128231
+          ]
+        ],
+        "triangles": 60
+      },
+      {
+        "name": "Material2",
+        "material": 2,
+        "bounds": [
+          [
+            -0.070363,
+            0.044047,
+            0.113801
+          ],
+          [
+            0.090611,
+            0.122923,
+            0.127319
+          ]
+        ],
+        "triangles": 26
+      }
+    ],
+    "sourceMaps": [
+      {
+        "role": "baseColorTexture",
+        "sourceSize": [
+          128,
+          128
+        ],
+        "outputSize": [
+          128,
+          128
+        ],
+        "sourceSHA256": "26d667e7a97f78a3955360c6cc04d167c8cc9e2ecd57bc4b3e2e0f5350dde3d2",
+        "outputSHA256": "65aa9339b4499b6f57a95d65fb51e21d4ab91d8048c7baa5b9bdb0c810713f9e"
+      }
+    ]
+  },
+  "hoshino-twin-fluorescent": {
+    "id": "hoshino-twin-fluorescent",
+    "sourceKey": "light-single",
+    "source": {
+      "creator": "aparksproject",
+      "authorPage": "https://sketchfab.com/aparksproject",
+      "title": "Fluorescent Ceiling Light01",
+      "sourcePage": "https://sketchfab.com/3d-models/fluorescent-ceiling-light01-30cbdec40e9743bab362ecde48f83507",
+      "artistStatement": "A simple factory, or hallway light. Simple texturing. Tried to find a free model but nothing really fitted my needs, so I modeled one really fast.\n\nLow Poly for games and fast scene implementation.",
+      "license": "CC Attribution",
+      "licenseURL": "http://creativecommons.org/licenses/by/4.0/",
+      "archive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-040/30cbdec40e9743bab362ecde48f83507.glb",
+      "sha256": "0376c7694f15776cd1aa1634c8acda707a8ea2b889356baa487084e1d33f0c91",
+      "bytes": 186000,
+      "triangles": 3956,
+      "metadataFile": "10.json"
+    },
+    "notes": "Artist-built exact twin tubes, metal reflector, housing, caps and sockets; converted centimeter unit to metre, omitted long hanging cables/clips for flush ceiling. Real source tubes off in daylight, no fake emissive or post effect. Clearcoat mapped to ordinary matte/metal PBR.",
+    "sha256": "dfea39457336e5dd91893f11807284851f5b04a7e9f1ff9c80090005fb7af65f",
+    "bytes": 104092,
+    "triangles": 2404,
+    "metricSize": [
+      1.2025,
+      0.071944,
+      0.150178
+    ],
+    "components": [
+      {
+        "name": "FluorescendTubes_WhiteAluminium_0",
+        "material": 1,
+        "bounds": [
+          [
+            -0.6,
+            0.0,
+            -0.057461
+          ],
+          [
+            0.6,
+            0.045489,
+            0.057667
+          ]
+        ],
+        "triangles": 288
+      },
+      {
+        "name": "Tips_Metal_0",
+        "material": 3,
+        "bounds": [
+          [
+            -0.59,
+            0.00225,
+            -0.055082
+          ],
+          [
+            0.59,
+            0.038136,
+            0.055417
+          ]
+        ],
+        "triangles": 768
+      },
+      {
+        "name": "Neon_Tubes_Light_0",
+        "material": 4,
+        "bounds": [
+          [
+            -0.57,
+            0.0025,
+            -0.054832
+          ],
+          [
+            0.57,
+            0.037886,
+            0.055167
+          ]
+        ],
+        "triangles": 192
+      },
+      {
+        "name": "Base_WhiteAluminium_0",
+        "material": 1,
+        "bounds": [
+          [
+            -0.6,
+            0.044806,
+            -0.075089
+          ],
+          [
+            0.6,
+            0.070579,
+            0.075038
+          ]
+        ],
+        "triangles": 252
+      },
+      {
+        "name": "Hangs_WhiteAluminium_0",
+        "material": 1,
+        "bounds": [
+          [
+            -0.560976,
+            0.069948,
+            -0.047597
+          ],
+          [
+            0.560976,
+            0.071944,
+            0.047409
+          ]
+        ],
+        "triangles": 256
+      },
+      {
+        "name": "Screws_WhiteAluminium_0",
+        "material": 1,
+        "bounds": [
+          [
+            -0.553476,
+            0.053479,
+            -0.040012
+          ],
+          [
+            0.553476,
+            0.055399,
+            0.039994
+          ]
+        ],
+        "triangles": 256
+      },
+      {
+        "name": "Aluminium_Base_Metal_0",
+        "material": 3,
+        "bounds": [
+          [
+            -0.5895,
+            0.044836,
+            -0.069245
+          ],
+          [
+            0.5895,
+            0.05502,
+            0.069322
+          ]
+        ],
+        "triangles": 16
+      },
+      {
+        "name": "Sides_WhiteAluminium_0",
+        "material": 1,
+        "bounds": [
+          [
+            -0.60125,
+            0.034806,
+            -0.075089
+          ],
+          [
+            0.60125,
+            0.070579,
+            0.075089
+          ]
+        ],
+        "triangles": 376
+      }
+    ],
+    "sourceMaps": []
+  },
+  "hoshino-nec-keyboard": {
+    "id": "hoshino-nec-keyboard",
+    "sourceKey": "nec-keyboard",
+    "source": {
+      "creator": "snacksthecat",
+      "authorPage": "https://sketchfab.com/snacksthecat",
+      "title": "NEC PC-8801 Keyboard (Photogrammetry Scan)",
+      "sourcePage": "https://sketchfab.com/3d-models/nec-pc-8801-keyboard-photogrammetry-scan-19c68c02349744e49125f4c1b506f2fc",
+      "artistStatement": "Created using Agisoft Metashape Standard v1.8.3 using 246 photos.\n\nI used a turntable workflow and put the camera on a rail slider that moves in order to preserve focus. This is a video of the capture process: https://www.youtube.com/watch?v=-qe1g5YuE2g",
+      "license": "CC Attribution",
+      "licenseURL": "http://creativecommons.org/licenses/by/4.0/",
+      "archive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-061/19c68c02349744e49125f4c1b506f2fc.glb",
+      "sha256": "cf9f7169eac6a5d450ea9387b460a48d65e3d04df338cad4fdd9ef4dcc7ea38d",
+      "bytes": 11430396,
+      "triangles": 350985,
+      "metadataFile": "nec-keyboard.json"
+    },
+    "notes": "Japanese NEC PC-8801 (1981-era) genuine artist photogrammetry from 246 photos, source UV/color retained; older kept terminal keyboard. Reoriented long axis to X, matte physical material rather than original unlit scan.",
+    "sha256": "f3acfa4a10dc2a64ebddbbcee1bfee6c18c631b824eb8e62d222509e43b52060",
+    "bytes": 799924,
+    "triangles": 7530,
+    "metricSize": [
+      0.46,
+      0.057496,
+      0.221344
+    ],
+    "components": [
+      {
+        "name": "Object_2",
+        "material": 0,
+        "bounds": [
+          [
+            -0.23,
+            0.000429,
+            -0.110672
+          ],
+          [
+            0.229241,
+            0.056794,
+            0.109472
+          ]
+        ],
+        "triangles": 2557
+      },
+      {
+        "name": "Object_3",
+        "material": 0,
+        "bounds": [
+          [
+            -0.223397,
+            0.004025,
+            -0.109028
+          ],
+          [
+            0.169003,
+            0.056638,
+            0.107302
+          ]
+        ],
+        "triangles": 1138
+      },
+      {
+        "name": "Object_4",
+        "material": 1,
+        "bounds": [
+          [
+            -0.229751,
+            0.0,
+            -0.110672
+          ],
+          [
+            0.23,
+            0.057496,
+            0.110672
+          ]
+        ],
+        "triangles": 2571
+      },
+      {
+        "name": "Object_5",
+        "material": 1,
+        "bounds": [
+          [
+            -0.22889,
+            0.004616,
+            -0.109955
+          ],
+          [
+            0.165658,
+            0.057309,
+            0.110135
+          ]
+        ],
+        "triangles": 1264
+      }
+    ],
+    "sourceMaps": [
+      {
+        "role": "baseColorTexture",
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "outputSize": [
+          1024,
+          1024
+        ],
+        "sourceSHA256": "c3bd790bb851958a24777ad1d61f3cffe4156018ea84cc62e7d7e5fbe2ce46a1",
+        "outputSHA256": "7b3892ccdafafa5ae266a135962898588923889956e2ea36bd88fd6c1f332eea"
+      },
+      {
+        "role": "baseColorTexture",
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "outputSize": [
+          1024,
+          1024
+        ],
+        "sourceSHA256": "48472dac708974698aa201cbe7f6054916acad84bcb96314bd0b746167901949",
+        "outputSHA256": "a1c1669b56e0c09d5bc4f9ae42dc7d34e405f812db608b3cbce0868ac29a2c7c"
+      }
+    ]
+  }
+}

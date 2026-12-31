@@ -1,0 +1,63 @@
+{
+  "garden-bamboo-lattice": {
+    "runtimeSHA256": "fb299d6cfdf72d5b8fc798d66dc05893c86267c811a78a4490fd062ca63ec866",
+    "runtimeBytes": 209392,
+    "tris": 3559
+  },
+  "garden-bamboo-screen": {
+    "runtimeSHA256": "01e619db80117c2b56e318e88f41008fb33f667ac19a6bf6e6fd47fe82abd43a",
+    "runtimeBytes": 250696,
+    "tris": 4272
+  },
+  "garden-climbing-ivy": {
+    "runtimeSHA256": "54e868e43b3cd9448183175ecda6ee5bef9e3f26b83e5300dd4c18ada142d9c9",
+    "runtimeBytes": 126468,
+    "tris": 1264,
+    "authoredBeforeVisibilitySHA256": "f90c24bac40b7719bd580f502b719e6347a2447d84cce4ccc59c26557255578b",
+    "visibilitySamplesPerPoint": 80,
+    "beforeV6OrphanCompactionSHA256": "e8596ac062a27ed5c82fc3ecc94ecbf713610c47f589978a15f7d2d4fd869252"
+  },
+  "garden-ground": {
+    "runtimeSHA256": "49acc1811e1f081be5e75e05bf3571000a0da2c6e7307d7cbad7aeb312dd9087",
+    "runtimeBytes": 2903740,
+    "tris": 4829
+  },
+  "garden-notice-inside": {
+    "runtimeSHA256": "98b780bd903874afedffcbdd984ba7e621381de4590a9b7e7cd32bca94e54ea1",
+    "runtimeBytes": 61560,
+    "tris": 2
+  },
+  "garden-notice-outside": {
+    "runtimeSHA256": "19cc58f940d4687fd042a4f776798b5f922b2d72c0b60a9c09aab1243cf3baac",
+    "runtimeBytes": 57760,
+    "tris": 2
+  },
+  "garden-pergola": {
+    "runtimeSHA256": "da576350ca2da61f987768614abd3c8410b5063aa8b8cd68565bb7cc8e80a1ae",
+    "runtimeBytes": 593908,
+    "tris": 8535
+  },
+  "garden-slatted-bench": {
+    "runtimeSHA256": "c8bcb5d4a07a2a5659ee5283a9fad759c468218795ee60a05790c625cf44a86b",
+    "runtimeBytes": 230020,
+    "tris": 4368
+  },
+  "garden-stone-basin": {
+    "runtimeSHA256": "e6cede8da065fea26cca8d14626c72fb9e3afd0c00e6b28a548029302fc80461",
+    "runtimeBytes": 132420,
+    "tris": 1720
+  },
+  "garden-street-board": {
+    "runtimeSHA256": "ab1afa000119db5f310ee3822705f08bf639ef1ec1d077b22f57cf75781af219",
+    "runtimeBytes": 158756,
+    "tris": 3388
+  },
+  "garden-summer-wisteria": {
+    "runtimeSHA256": "dd43d638abc015d90368a824459c919fe544cb4e93249045a12acd33b4b66b28",
+    "runtimeBytes": 2646312,
+    "tris": 40198,
+    "authoredBeforeVisibilitySHA256": "fac353a6ff10a46facbe2824050df9a10603ad7039355296a044c624731d9d52",
+    "visibilitySamplesPerPoint": 80,
+    "beforeV6OrphanCompactionSHA256": "03fa58b5be5627888bc010930b4f916e641c0142544dbdfd3f0330c746de7df6"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "higurashi.mp3": {
+    "title": "Tanna japonensis v01.ogg",
+    "author": "Σ64",
+    "date": "2011-07-17",
+    "location": "Asao, Kawasaki, Kanagawa, Japan",
+    "page": "https://commons.wikimedia.org/wiki/File:Tanna_japonensis_v01.ogg",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Tanna_japonensis_v01.ogg",
+    "sourceSHA256": "a2e3e32db6ab8c8b0d8bb5d9e02ddbbf3493e5c2f5d207381f8457dfb34b658e",
+    "runtimeSHA256": "4f5f84c85b235ee9022ba76905092908ff6488a62b1be0426ca3c8555ee4fb4b",
+    "sourceDuration": 96.27471875,
+    "loopDuration": 95.37471875,
+    "loopFadeSeconds": 0.9,
+    "rmsDbFS": -24.967969983163044,
+    "peak": 0.8799999952316284,
+    "changes": "mono downmix, 32kHz, actual-source equal-power seam crossfade, gain normalization, MP3 packaging; no new music"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "default": "day",
+  "profiles": [
+    {
+      "id": "day",
+      "href": "./",
+      "status": "PASS",
+      "localTime": "2004-08-16T14:30:00+09:00",
+      "profileSHA256": "4658d2ea090c6d2261b825e6b79baa2d95c9cedf8bbd3a176a1d487d90655a2e",
+      "nativeReceiptSHA256": "4012b1d760eb339467c1a04fdf1590b7eb6dd7bfc5c1a7446c0088693e394b56",
+      "opticalManifestSHA256": "40ad4df5db35454e6110b3e393acf6efeb2f66533b7f2b6c4b8b465724cc12b1",
+      "qaReportSHA256": "bfa0354a4ceb9e9ad57d4c51fc6e0d48712869e5f22b208b2f3b9c981e99a7d1"
+    },
+    {
+      "id": "evening",
+      "href": "evening/",
+      "status": "PASS",
+      "localTime": "2004-08-16T18:20:00+09:00",
+      "profileSHA256": "42f4b040aab6ffb125fbcafba2f50e54dd32bcad717988eb2f908294c0b0fae0",
+      "nativeReceiptSHA256": "b3aab251503cf4b6fd3cb0b393bee897f69ccb78768a33a4c384ca595e366b56",
+      "opticalManifestSHA256": "b9f269be284039596aaa112638da1177b93c9fb4d486b03968586bb492573327",
+      "qaReportSHA256": "eaaddb138ea5a2b2db1d5563da238c128c7a920940f17853cf8734042844db93"
+    },
+    {
+      "id": "night",
+      "href": "night/",
+      "status": "PASS",
+      "localTime": "2004-08-16T22:00:00+09:00",
+      "profileSHA256": "1a655d354044a934429a0019b04a0c1f78650a5a9c0abde89c76006a2e7d8f7e",
+      "nativeReceiptSHA256": "9d4f27e172375b3406421e6bac026e0f1e9d7c8bf4fc253fe89684fe8c8ef089",
+      "opticalManifestSHA256": "ade00068c0ecd0419b6c15cf32b96913cc85dd35a4d724629ba245d93e9807ba",
+      "qaReportSHA256": "0fcc8474efa1cc0f8b2b0aca5c02e8f7605ecb3a789215a0047ddba2d674c481"
+    }
+  ]
+}

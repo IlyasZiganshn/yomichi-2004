@@ -1,0 +1,118 @@
+{
+  "model": "arch-apartments",
+  "target": "architecture/apartments.glb",
+  "inputSHA256": "cb018338c4ceb1c74c5c4e5e47e501020d9e48a9888437f74e8a60fe84a6733e",
+  "outputSHA256": "b25b0507654d624b1ef76973174829784178639b006c4dcfc22e308d8b3bd7e8",
+  "originalTriangles": 9803,
+  "outputTriangles": 15712,
+  "oldPrimitiveCount": 14,
+  "newPrimitiveCount": 22,
+  "originalBytesPreservedAsGLBBinaryPrefix": true,
+  "allExistingPBRMaterialsUnchanged": true,
+  "unchangedOriginalFacesWithExactCornerAndMaterialProof": 8607,
+  "affectedOriginalFaces": 1196,
+  "sameFacingRemovedProjectedAreaM2": 0.12669735433827956,
+  "physicallyPairedProjectedAreaM2CountingBothSides": 470.55262405911594,
+  "collapsedFloat32ProjectedAreaM2": 1.3323976148301418e-06,
+  "method": "Original source material ownership from actual source geometric functions; trim only exact same-facing overlap shared polygon, isolate only genuine opposing overlap patch, standard glTF material culling. Original PBR and all unrelated geometry attributes byte exact; no vertex shift, arbitrary polygon offset, broad cull, or UV repaint.",
+  "exactInputScene": {
+    "worldSha256": "ea2e5bd1ba4f83a185d554117da03f992d67d90fac7dbcee5d78b5aefca2ef06",
+    "sceneSha256": "bb9a5591beca67fd52f2baca6fc5407e6351ef0e9ffe8d794ef38cc211a3bd99",
+    "placementsSha256": "2060871088e1c5ed2f046b2a1b06e472f55f89f679e0da80356051526dd1d5d1",
+    "placementsByOwner": {
+      "2817": {
+        "model": "arch-apartments",
+        "position": [
+          35.2,
+          0.075,
+          30.39
+        ],
+        "yaw": 3.141592653589793,
+        "scale": [
+          0.72,
+          1,
+          0.82
+        ],
+        "label": "Rented apartments above and behind the old arcade"
+      },
+      "2823": {
+        "model": "arch-apartments",
+        "position": [
+          8.4,
+          0.1,
+          37.2
+        ],
+        "yaw": 3.141592653589793,
+        "scale": [
+          0.8,
+          0.97,
+          0.81
+        ],
+        "label": "Residential silhouette beyond former yards"
+      }
+    },
+    "eyeSampleSHA256": "3324d9dc58b3f4c74268b02dee27e494b198ebe4b516e1f0ad84f3385fd67f69",
+    "sourceOwnersByOwner": {
+      "2817": {
+        "kind": "imported",
+        "label": "Rented apartments above and behind the old arcade",
+        "instance": 534,
+        "model": "arch-apartments",
+        "placement": {
+          "model": "arch-apartments",
+          "position": [
+            35.2,
+            0.075,
+            30.39
+          ],
+          "yaw": 3.141592653589793,
+          "scale": [
+            0.72,
+            1,
+            0.82
+          ],
+          "label": "Rented apartments above and behind the old arcade"
+        }
+      },
+      "2823": {
+        "kind": "imported",
+        "label": "Residential silhouette beyond former yards",
+        "instance": 540,
+        "model": "arch-apartments",
+        "placement": {
+          "model": "arch-apartments",
+          "position": [
+            8.4,
+            0.1,
+            37.2
+          ],
+          "yaw": 3.141592653589793,
+          "scale": [
+            0.8,
+            0.97,
+            0.81
+          ],
+          "label": "Residential silhouette beyond former yards"
+        }
+      }
+    }
+  },
+  "validator": "2.0.0-dev.3.10",
+  "khronosErrors": 0,
+  "khronosWarnings": 0,
+  "pairedOppositeActualFrontFacingWitnesses": 9239,
+  "bothFrontFacingReachableEyeSamples": 0,
+  "reachableEyeSampleCount": 19840,
+  "residualFloat32SeamPairCount": 273,
+  "residualLargestAreaM2": 4.18233028654e-07,
+  "residualMaxPixelAreaConservative1080FOV48": 0.004501379357678776,
+  "existingSourceLicenseAndAttributionUnchanged": true,
+  "proofFiles": {
+    "QA/source-repair-receipt.json": "f06857f0eb325580450a582a91840060c28b0550d2add542c233d60cee967a2a",
+    "QA/after-exact-pair-proof.json": "1bdf3884b23adca3b3807bde2aee967d337a335f6cd42b217a8be859e0ed0f01",
+    "QA/paired-front-proof.json": "e46010a358e3c0d08f8d570516a1fce981ac1f7066a2ee32dc210c782e0598a1",
+    "QA/residual-pixel-proof.json": "8f40183a7bb31a6c14741a11751520e42189b68f51ef080ad084b290aaf2fe7a",
+    "QA/khronos.json": "ee37ee91df63459cfeb30e5166ce1ba3d21ae48c597a9b97e3d9385650057c03",
+    "QA/target-pairs.json": "c1f58b1d0cb5dd541830b8b960d96ee959fc9e70183ee71c27a9ca1687db02e7"
+  }
+}

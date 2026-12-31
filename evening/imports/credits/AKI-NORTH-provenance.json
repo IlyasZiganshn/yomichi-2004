@@ -1,0 +1,954 @@
+[
+  {
+    "id": "aki-komatsu",
+    "title": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale",
+    "source": {
+      "slug": "town-produce-flower-shopfront",
+      "title": "Town Produce Flower Shopfront",
+      "description": "A realistic 3D model kit of a Japanese greengrocer and flower shop facade, with an awning. It is typical of local shopping streets and downtown neighborhoods. …",
+      "page": "https://3d.freegameui.net/en/models/town-produce-flower-shopfront",
+      "source": "https://3d-api.freegameui.net/files/models/town-produce-flower-shopfront/d1546df2af8c/glb.glb?dl=1",
+      "source_sha256": "d1546df2af8caa79eda49809226f06a623e0bdc7dfe8461190392bb81cea0917",
+      "bytes": 72322092,
+      "license": "CC0 1.0 Universal",
+      "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "license_page": "https://3d.freegameui.net/en/license",
+      "provider": "Free Game 3D Assets",
+      "source_preview": "https://3d-api.freegameui.net/files/models/town-produce-flower-shopfront/520a537e983c/poster.webp",
+      "asset_metadata": {
+        "generator": "Khronos glTF Blender I/O v5.2.40",
+        "version": "2.0",
+        "extras": {
+          "glb_slim": {
+            "version": 1,
+            "views_merged": true,
+            "oxipng_level": 2
+          }
+        }
+      }
+    },
+    "adapted_sha256": "45f45563a29f2eb1fba192def94cc04a00578f7c54a66cf3be38fb235758d700",
+    "bytes": 6545672,
+    "triangles": 21820,
+    "draws": 22,
+    "independently_measured_materials": [
+      {
+        "id": "plastered_wall",
+        "catalog": "https://polyhaven.com/a/plastered_wall",
+        "license": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "channel": "arm",
+        "file": "plastered_wall_arm.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plastered_wall/plastered_wall_arm_1k.jpg",
+        "sha256": "cd927f46fa85b7e5c1a9747b90258c505529d7347d5f4dd356ae0ed2bda34d4f",
+        "dimensions_metres": [
+          2.0,
+          2.0
+        ],
+        "authors": {
+          "Amal Kumar": "All"
+        },
+        "size": 624131,
+        "license_page": "https://polyhaven.com/license",
+        "page": "https://polyhaven.com/a/plastered_wall"
+      },
+      {
+        "id": "plastered_wall",
+        "catalog": "https://polyhaven.com/a/plastered_wall",
+        "license": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "channel": "diff",
+        "file": "plastered_wall_diff.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plastered_wall/plastered_wall_diff_1k.jpg",
+        "sha256": "73312ebb6eabc8e0a55addd8a82a8924bcd1e717b9488a887cc77f14b6ea554e",
+        "dimensions_metres": [
+          2.0,
+          2.0
+        ],
+        "authors": {
+          "Amal Kumar": "All"
+        },
+        "size": 617080,
+        "license_page": "https://polyhaven.com/license",
+        "page": "https://polyhaven.com/a/plastered_wall"
+      },
+      {
+        "id": "plastered_wall",
+        "catalog": "https://polyhaven.com/a/plastered_wall",
+        "license": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "channel": "nor_gl",
+        "file": "plastered_wall_nor_gl.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plastered_wall/plastered_wall_nor_gl_1k.jpg",
+        "sha256": "504e1f7baf4b68714c64b6670e7954bebe99efe31c49f7ce5a2089e4b76023b5",
+        "dimensions_metres": [
+          2.0,
+          2.0
+        ],
+        "authors": {
+          "Amal Kumar": "All"
+        },
+        "size": 1072153,
+        "license_page": "https://polyhaven.com/license",
+        "page": "https://polyhaven.com/a/plastered_wall"
+      }
+    ],
+    "position": [
+      -2.25,
+      0,
+      -64.67
+    ],
+    "yaw": 0,
+    "metric_adaptation": {
+      "donors": [
+        {
+          "slug": "town-produce-flower-shopfront",
+          "title": "Town Produce Flower Shopfront",
+          "description": "A realistic 3D model kit of a Japanese greengrocer and flower shop facade, with an awning. It is typical of local shopping streets and downtown neighborhoods. …",
+          "page": "https://3d.freegameui.net/en/models/town-produce-flower-shopfront",
+          "source": "https://3d-api.freegameui.net/files/models/town-produce-flower-shopfront/d1546df2af8c/glb.glb?dl=1",
+          "source_sha256": "d1546df2af8caa79eda49809226f06a623e0bdc7dfe8461190392bb81cea0917",
+          "bytes": 72322092,
+          "license": "CC0 1.0 Universal",
+          "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "license_page": "https://3d.freegameui.net/en/license",
+          "provider": "Free Game 3D Assets",
+          "source_preview": "https://3d-api.freegameui.net/files/models/town-produce-flower-shopfront/520a537e983c/poster.webp",
+          "asset_metadata": {
+            "generator": "Khronos glTF Blender I/O v5.2.40",
+            "version": "2.0",
+            "extras": {
+              "glb_slim": {
+                "version": 1,
+                "views_merged": true,
+                "oxipng_level": 2
+              }
+            }
+          }
+        },
+        {
+          "slug": "tokyo-machi-koba-workshop-kit",
+          "title": "Tokyo Machi Koba Workshop Kit",
+          "description": "A realistic 3D model kit of a small corrugated-metal machine workshop from Tokyo's old downtown, with a shutter and workshop equipment and props such as a lath…",
+          "page": "https://3d.freegameui.net/en/models/tokyo-machi-koba-workshop-kit",
+          "source": "https://3d-api.freegameui.net/files/models/tokyo-machi-koba-workshop-kit/e64c6683ee03/glb.glb?dl=1",
+          "source_sha256": "e64c6683ee038fb38eebbb2d18cfef20329152b80b6911cc320936c8afecced8",
+          "bytes": 125633484,
+          "license": "CC0 1.0 Universal",
+          "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "license_page": "https://3d.freegameui.net/en/license",
+          "provider": "Free Game 3D Assets",
+          "source_preview": "https://3d-api.freegameui.net/files/models/tokyo-machi-koba-workshop-kit/d42da6251f15/poster.webp",
+          "asset_metadata": {
+            "generator": "Khronos glTF Blender I/O v5.2.40",
+            "version": "2.0",
+            "extras": {
+              "glb_slim": {
+                "version": 1,
+                "views_merged": true,
+                "oxipng_level": 2
+              }
+            }
+          }
+        }
+      ],
+      "protected": "Existing floor, native cool stock platform/shelf, actual fruit, crates, price cards, shopkeeper and till actions are untouched. No duplicate produce, touch-screen or electronic point-of-sale from the donor.",
+      "sign": "小松青果店 / Komatsu greengrocer. Five separately extruded sign letters, 4 mm relief, Noto Serif CJK JP Bold (SIL OFL 1.1) against actual enamel face—not a billboard across the shop opening."
+    }
+  },
+  {
+    "id": "aki-moriyama",
+    "title": "Moriyama: folded-steel cycle works, full open machinery door, daylight lantern and live pump",
+    "source": {
+      "slug": "tokyo-machi-koba-workshop-kit",
+      "title": "Tokyo Machi Koba Workshop Kit",
+      "description": "A realistic 3D model kit of a small corrugated-metal machine workshop from Tokyo's old downtown, with a shutter and workshop equipment and props such as a lath…",
+      "page": "https://3d.freegameui.net/en/models/tokyo-machi-koba-workshop-kit",
+      "source": "https://3d-api.freegameui.net/files/models/tokyo-machi-koba-workshop-kit/e64c6683ee03/glb.glb?dl=1",
+      "source_sha256": "e64c6683ee038fb38eebbb2d18cfef20329152b80b6911cc320936c8afecced8",
+      "bytes": 125633484,
+      "license": "CC0 1.0 Universal",
+      "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "license_page": "https://3d.freegameui.net/en/license",
+      "provider": "Free Game 3D Assets",
+      "source_preview": "https://3d-api.freegameui.net/files/models/tokyo-machi-koba-workshop-kit/d42da6251f15/poster.webp",
+      "asset_metadata": {
+        "generator": "Khronos glTF Blender I/O v5.2.40",
+        "version": "2.0",
+        "extras": {
+          "glb_slim": {
+            "version": 1,
+            "views_merged": true,
+            "oxipng_level": 2
+          }
+        }
+      }
+    },
+    "adapted_sha256": "e3b8374f20d9250c4ef28c5bac5a3aca2cc82887acecc00f4f1e35f575f5cb8f",
+    "bytes": 2860860,
+    "triangles": 21200,
+    "draws": 17,
+    "independently_measured_materials": [],
+    "position": [
+      -15.56,
+      0,
+      -59.675
+    ],
+    "yaw": 1.5707963267948966,
+    "metric_adaptation": {
+      "donors": [
+        {
+          "slug": "tokyo-machi-koba-workshop-kit",
+          "title": "Tokyo Machi Koba Workshop Kit",
+          "description": "A realistic 3D model kit of a small corrugated-metal machine workshop from Tokyo's old downtown, with a shutter and workshop equipment and props such as a lath…",
+          "page": "https://3d.freegameui.net/en/models/tokyo-machi-koba-workshop-kit",
+          "source": "https://3d-api.freegameui.net/files/models/tokyo-machi-koba-workshop-kit/e64c6683ee03/glb.glb?dl=1",
+          "source_sha256": "e64c6683ee038fb38eebbb2d18cfef20329152b80b6911cc320936c8afecced8",
+          "bytes": 125633484,
+          "license": "CC0 1.0 Universal",
+          "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "license_page": "https://3d.freegameui.net/en/license",
+          "provider": "Free Game 3D Assets",
+          "source_preview": "https://3d-api.freegameui.net/files/models/tokyo-machi-koba-workshop-kit/d42da6251f15/poster.webp",
+          "asset_metadata": {
+            "generator": "Khronos glTF Blender I/O v5.2.40",
+            "version": "2.0",
+            "extras": {
+              "glb_slim": {
+                "version": 1,
+                "views_merged": true,
+                "oxipng_level": 2
+              }
+            }
+          }
+        }
+      ],
+      "protected": "Original physical workshop floor and paved apron, vise, working truing jig, tools, glazed folding entrance doors, family sign, active pump body/shaft/handle/hose, raw skylight glazing and splayed lightwell, worker route and all interaction records."
+    }
+  },
+  {
+    "id": "aki-tada",
+    "title": "Tada: 1979 surveyed two-floor home, working kitchen, private entry and occupied upper veranda",
+    "source": {
+      "slug": "house-tokyo-box-b-kit",
+      "title": "House Tokyo Box B Kit",
+      "description": "A realistic 3D model kit of a boxy, flat-roofed two-storey Japanese detached house, built with matching exterior and interior shells. It suits modern Tokyo res…",
+      "page": "https://3d.freegameui.net/en/models/house-tokyo-box-b-kit",
+      "source": "https://3d-api.freegameui.net/files/models/house-tokyo-box-b-kit/2517ae834a4e/glb.glb?dl=1",
+      "source_sha256": "2517ae834a4ec0118f956c8149b94fca67c75818bfabf81a321f4749bc27c92e",
+      "bytes": 74992716,
+      "license": "CC0 1.0 Universal",
+      "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "license_page": "https://3d.freegameui.net/en/license",
+      "provider": "Free Game 3D Assets",
+      "source_preview": "https://3d-api.freegameui.net/files/models/house-tokyo-box-b-kit/4f6259a35f2e/poster.webp",
+      "asset_metadata": {
+        "generator": "Khronos glTF Blender I/O v5.2.40",
+        "version": "2.0",
+        "extras": {
+          "glb_slim": {
+            "version": 1,
+            "views_merged": true,
+            "oxipng_level": 2
+          }
+        }
+      }
+    },
+    "adapted_sha256": "aa14581ec9001c733df906021ef82a46ca4041b39012ce60a647ad5806e0a3f0",
+    "bytes": 10467028,
+    "triangles": 71627,
+    "draws": 32,
+    "independently_measured_materials": [
+      {
+        "id": "grey_roof_01",
+        "author": "Rob Tuytel",
+        "license": "CC0-1.0",
+        "page": "https://polyhaven.com/a/grey_roof_01",
+        "license_page": "https://polyhaven.com/license",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/grey_roof_01/grey_roof_01_diff_4k.jpg",
+        "file": "grey_roof_01_diff.jpg",
+        "channel": "diff",
+        "size": 4371088,
+        "sha256": "599a76538d75cd814a8ade220100fdd5fb4fb57b0c66f16e567583dec0aed2b4",
+        "official_md5": "c06911e08bb6ae027accb340ddf8050d",
+        "source_uniform_mm": [
+          8000,
+          8000
+        ]
+      },
+      {
+        "id": "grey_roof_01",
+        "author": "Rob Tuytel",
+        "license": "CC0-1.0",
+        "page": "https://polyhaven.com/a/grey_roof_01",
+        "license_page": "https://polyhaven.com/license",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/grey_roof_01/grey_roof_01_nor_gl_4k.jpg",
+        "file": "grey_roof_01_nor_gl.jpg",
+        "channel": "nor_gl",
+        "size": 5893637,
+        "sha256": "83ec9317cb31828b49b49b5ef380ba3428dbba371b5306f179f5cb678bca4651",
+        "official_md5": "aadca8c47c3edc7e3b06b5e8c92411de",
+        "source_uniform_mm": [
+          8000,
+          8000
+        ]
+      },
+      {
+        "id": "grey_roof_01",
+        "author": "Rob Tuytel",
+        "license": "CC0-1.0",
+        "page": "https://polyhaven.com/a/grey_roof_01",
+        "license_page": "https://polyhaven.com/license",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/grey_roof_01/grey_roof_01_arm_4k.jpg",
+        "file": "grey_roof_01_arm.jpg",
+        "channel": "arm",
+        "size": 2635002,
+        "sha256": "f3c65bf1d0dffe577d11b81341f4f8c623cb6a4d2a6f7fc516b2a474a05cdb37",
+        "official_md5": "728121714a942e73b0644d5137894516",
+        "source_uniform_mm": [
+          8000,
+          8000
+        ]
+      },
+      {
+        "id": "plastered_wall",
+        "catalog": "https://polyhaven.com/a/plastered_wall",
+        "license": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "channel": "arm",
+        "file": "plastered_wall_arm.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plastered_wall/plastered_wall_arm_1k.jpg",
+        "sha256": "cd927f46fa85b7e5c1a9747b90258c505529d7347d5f4dd356ae0ed2bda34d4f",
+        "dimensions_metres": [
+          2.0,
+          2.0
+        ],
+        "authors": {
+          "Amal Kumar": "All"
+        },
+        "size": 624131,
+        "license_page": "https://polyhaven.com/license",
+        "page": "https://polyhaven.com/a/plastered_wall"
+      },
+      {
+        "id": "plastered_wall",
+        "catalog": "https://polyhaven.com/a/plastered_wall",
+        "license": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "channel": "diff",
+        "file": "plastered_wall_diff.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plastered_wall/plastered_wall_diff_1k.jpg",
+        "sha256": "73312ebb6eabc8e0a55addd8a82a8924bcd1e717b9488a887cc77f14b6ea554e",
+        "dimensions_metres": [
+          2.0,
+          2.0
+        ],
+        "authors": {
+          "Amal Kumar": "All"
+        },
+        "size": 617080,
+        "license_page": "https://polyhaven.com/license",
+        "page": "https://polyhaven.com/a/plastered_wall"
+      },
+      {
+        "id": "plastered_wall",
+        "catalog": "https://polyhaven.com/a/plastered_wall",
+        "license": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "channel": "nor_gl",
+        "file": "plastered_wall_nor_gl.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plastered_wall/plastered_wall_nor_gl_1k.jpg",
+        "sha256": "504e1f7baf4b68714c64b6670e7954bebe99efe31c49f7ce5a2089e4b76023b5",
+        "dimensions_metres": [
+          2.0,
+          2.0
+        ],
+        "authors": {
+          "Amal Kumar": "All"
+        },
+        "size": 1072153,
+        "license_page": "https://polyhaven.com/license",
+        "page": "https://polyhaven.com/a/plastered_wall"
+      },
+      {
+        "id": "rough_wood",
+        "channel": "arm",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_wood/rough_wood_arm_1k.jpg",
+        "license": "CC0-1.0",
+        "sha256": "3d64915bf2898e6068fa4a55f9ffdd3361170265b47e145852eb3ef5e6196560",
+        "file": "rough_wood_arm.jpg",
+        "size": 137749,
+        "license_page": "https://polyhaven.com/license",
+        "page": "https://polyhaven.com/a/rough_wood"
+      },
+      {
+        "id": "rough_wood",
+        "channel": "diff",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_wood/rough_wood_diff_1k.jpg",
+        "license": "CC0-1.0",
+        "sha256": "abc46d8e3163d911220f4ec3a4043b68d2b0c6d750513f80871211acfefb2a98",
+        "file": "rough_wood_diff.jpg",
+        "size": 567074,
+        "license_page": "https://polyhaven.com/license",
+        "page": "https://polyhaven.com/a/rough_wood"
+      },
+      {
+        "id": "rough_wood",
+        "channel": "nor_gl",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_wood/rough_wood_nor_gl_1k.jpg",
+        "license": "CC0-1.0",
+        "sha256": "3d1c6f098b66d93e52071b41834dd14a424d8cd2f7c4130c62dc062acfa65011",
+        "file": "rough_wood_nor_gl.jpg",
+        "size": 790334,
+        "license_page": "https://polyhaven.com/license",
+        "page": "https://polyhaven.com/a/rough_wood"
+      }
+    ],
+    "position": [
+      5.49,
+      0,
+      -58.1
+    ],
+    "yaw": -1.5707963267948966,
+    "metric_adaptation": {
+      "donors": [
+        {
+          "slug": "house-tokyo-box-b-kit",
+          "title": "House Tokyo Box B Kit",
+          "description": "A realistic 3D model kit of a boxy, flat-roofed two-storey Japanese detached house, built with matching exterior and interior shells. It suits modern Tokyo res…",
+          "page": "https://3d.freegameui.net/en/models/house-tokyo-box-b-kit",
+          "source": "https://3d-api.freegameui.net/files/models/house-tokyo-box-b-kit/2517ae834a4e/glb.glb?dl=1",
+          "source_sha256": "2517ae834a4ec0118f956c8149b94fca67c75818bfabf81a321f4749bc27c92e",
+          "bytes": 74992716,
+          "license": "CC0 1.0 Universal",
+          "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "license_page": "https://3d.freegameui.net/en/license",
+          "provider": "Free Game 3D Assets",
+          "source_preview": "https://3d-api.freegameui.net/files/models/house-tokyo-box-b-kit/4f6259a35f2e/poster.webp",
+          "asset_metadata": {
+            "generator": "Khronos glTF Blender I/O v5.2.40",
+            "version": "2.0",
+            "extras": {
+              "glb_slim": {
+                "version": 1,
+                "views_merged": true,
+                "oxipng_level": 2
+              }
+            }
+          }
+        },
+        {
+          "slug": "room-pot-pan-kit",
+          "title": "Room Pot Pan Kit",
+          "description": "A realistic 3D model kit of kitchen cookware, including saucepans, pots with lids, a frying pan and a kettle. Designed for Japanese kitchens in modern and Show…",
+          "page": "https://3d.freegameui.net/en/models/room-pot-pan-kit",
+          "source": "https://3d-api.freegameui.net/files/models/room-pot-pan-kit/ba81557b0b10/glb.glb?dl=1",
+          "source_sha256": "ba81557b0b102a3a0c0931d7cbd701cc701590fb5977c9e05771757c0448efa5",
+          "bytes": 1404260,
+          "license": "CC0 1.0 Universal",
+          "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "license_page": "https://3d.freegameui.net/en/license",
+          "provider": "Free Game 3D Assets",
+          "source_preview": "https://3d-api.freegameui.net/files/models/room-pot-pan-kit/d69c40598ca6/poster.webp",
+          "asset_metadata": {
+            "generator": "Khronos glTF Blender I/O v5.2.40",
+            "version": "2.0",
+            "extras": {
+              "glb_slim": {
+                "version": 1,
+                "views_merged": true,
+                "oxipng_level": 2
+              }
+            }
+          }
+        },
+        {
+          "slug": "room-dishes-kit",
+          "title": "Room Dishes Kit",
+          "description": "A realistic 3D model kit of Japanese tableware, including rice bowls, soup bowls, plates and donburi bowls. These small props suit kitchens, living rooms and t…",
+          "page": "https://3d.freegameui.net/en/models/room-dishes-kit",
+          "source": "https://3d-api.freegameui.net/files/models/room-dishes-kit/8c5157be1faf/glb.glb?dl=1",
+          "source_sha256": "8c5157be1faf8b666cde54743557f752694d3e517b16260f21eb19d3f39ff74f",
+          "bytes": 777868,
+          "license": "CC0 1.0 Universal",
+          "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "license_page": "https://3d.freegameui.net/en/license",
+          "provider": "Free Game 3D Assets",
+          "source_preview": "https://3d-api.freegameui.net/files/models/room-dishes-kit/769ef1c7d402/poster.webp",
+          "asset_metadata": {
+            "generator": "Khronos glTF Blender I/O v5.2.40",
+            "version": "2.0",
+            "extras": {
+              "glb_slim": {
+                "version": 1,
+                "views_merged": true,
+                "oxipng_level": 2
+              }
+            }
+          }
+        },
+        {
+          "slug": "house-shitamachi-rowhouse-kit",
+          "title": "House Shitamachi Rowhouse Kit",
+          "description": "A realistic 3D model kit of a Japanese shitamachi nagaya wooden rowhouse, with both exterior and interior shells. It evokes old downtown Tokyo alleys with tile…",
+          "page": "https://3d.freegameui.net/en/models/house-shitamachi-rowhouse-kit",
+          "source": "https://3d-api.freegameui.net/files/models/house-shitamachi-rowhouse-kit/d4896561afb0/glb.glb?dl=1",
+          "source_sha256": "d4896561afb06850bf0ca287246a4d971080f17b9d58cdafad416af4a14a4251",
+          "bytes": 117145408,
+          "license": "CC0 1.0 Universal",
+          "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "license_page": "https://3d.freegameui.net/en/license",
+          "provider": "Free Game 3D Assets",
+          "source_preview": "https://3d-api.freegameui.net/files/models/house-shitamachi-rowhouse-kit/03735291b55e/poster.webp",
+          "asset_metadata": {
+            "generator": "Khronos glTF Blender I/O v5.2.40",
+            "version": "2.0",
+            "extras": {
+              "glb_slim": {
+                "version": 1,
+                "views_merged": true,
+                "oxipng_level": 2
+              }
+            }
+          }
+        },
+        {
+          "slug": "room-futon-kit",
+          "title": "Room Futon Kit",
+          "description": "A realistic 3D model kit of Japanese bedding, with a futon set and pillow ready to lay out on the floor. It suits tatami rooms and bedrooms in modern, Showa-re…",
+          "page": "https://3d.freegameui.net/en/models/room-futon-kit",
+          "source": "https://3d-api.freegameui.net/files/models/room-futon-kit/c04087ca3104/glb.glb?dl=1",
+          "source_sha256": "c04087ca3104cc50d86f54896d100a1a1b7772be0906c0445f2571466839a997",
+          "bytes": 6629984,
+          "license": "CC0 1.0 Universal",
+          "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "license_page": "https://3d.freegameui.net/en/license",
+          "provider": "Free Game 3D Assets",
+          "source_preview": "https://3d-api.freegameui.net/files/models/room-futon-kit/86491ec6cfbf/poster.webp",
+          "asset_metadata": {
+            "generator": "Khronos glTF Blender I/O v5.2.40",
+            "version": "2.0",
+            "extras": {
+              "glb_slim": {
+                "version": 1
+              }
+            }
+          }
+        },
+        {
+          "slug": "room-table-clock-kit",
+          "title": "Room Table Clock Kit",
+          "description": "A realistic 3D model kit of table clocks and alarm clocks, including an analog bell-style clock. Small props for bedrooms, studies and living rooms in modern a…",
+          "page": "https://3d.freegameui.net/en/models/room-table-clock-kit",
+          "source": "https://3d-api.freegameui.net/files/models/room-table-clock-kit/a5a0e36158be/glb.glb?dl=1",
+          "source_sha256": "a5a0e36158be5ed3210efd7ff63a8059e8bcb2cc5eccb94e29043a86c133faef",
+          "bytes": 1122260,
+          "license": "CC0 1.0 Universal",
+          "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "license_page": "https://3d.freegameui.net/en/license",
+          "provider": "Free Game 3D Assets",
+          "source_preview": "https://3d-api.freegameui.net/files/models/room-table-clock-kit/7cc4930c3eb1/poster.webp",
+          "asset_metadata": {
+            "generator": "Khronos glTF Blender I/O v5.2.40",
+            "version": "2.0",
+            "extras": {
+              "glb_slim": {
+                "version": 1
+              }
+            }
+          }
+        }
+      ],
+      "protected": "The narrow private door is recessed at the back of the open porch. Native lower and upper family floors and the existing household kitchen cabinet, stainless worktop and both rear shelves remain.",
+      "survey": {
+        "id": "kyoh_data_data71__49",
+        "subject_gml_id": "bldg_4925edc1-fd03-4da9-a421-b676b7e55a83",
+        "year_of_construction": 1979,
+        "source": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data71.b3dm",
+        "official_tileset": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/tileset.json",
+        "license": "CC BY 4.0",
+        "license_page": "https://www.mlit.go.jp/plateau/faq/",
+        "license_uri": "https://creativecommons.org/licenses/by/4.0/",
+        "author": "City of Kyoto and Japan MLIT Project PLATEAU, 3D City Model of Kyoto, Higashiyama ward, FY2025",
+        "input_b3dm_sha256": "03381c7cdebd6ac0fe4f5e9640ca0aa73ce57754542f1bfd0e842f3bcb33139b",
+        "input_bytes": 3783788,
+        "group_id": 49,
+        "local_rotation_deg": -5.594,
+        "tile_latitude": 35.00705255508005,
+        "tile_longitude": 135.77425956112683,
+        "metric_bounds_native_xyz": [
+          [
+            -3.6572999954223633,
+            0.0,
+            -2.752000093460083
+          ],
+          [
+            3.6572999954223633,
+            6.514900207519531,
+            2.752000093460083
+          ]
+        ],
+        "source_material_roles": [
+          {
+            "name": "Survey surface 1",
+            "triangles": 2
+          },
+          {
+            "name": "Survey surface 3",
+            "triangles": 20
+          }
+        ],
+        "normalized_mesh": "kyoh_data_data71__49.glb",
+        "normalized_sha256": "2c6c1b9068b89d672c91bfe66f05f87fcc06f303a6cb23c85b2cee8e8e36c2c5",
+        "notes": "Only geometry and surface-role identifiers for this one original subject remain. Native projected area/coordinates and all imagery were removed. The 2025 survey is not represented as having been captured in 2004."
+      },
+      "tiled_survey": {
+        "measured_surface_triangles": 8,
+        "fitted_surface_area_m2": 38.535,
+        "separate_imported_kawara_triangles": 20169,
+        "tile_gauge_m": 0.26
+      }
+    }
+  },
+  {
+    "id": "aki-weaver",
+    "title": "Weaver home: 1907 measured compound, open summer screens and an actual timber loom in scanned domestic rooms",
+    "source": {
+      "slug": "house-shitamachi-rowhouse-kit",
+      "title": "House Shitamachi Rowhouse Kit",
+      "description": "A realistic 3D model kit of a Japanese shitamachi nagaya wooden rowhouse, with both exterior and interior shells. It evokes old downtown Tokyo alleys with tile…",
+      "page": "https://3d.freegameui.net/en/models/house-shitamachi-rowhouse-kit",
+      "source": "https://3d-api.freegameui.net/files/models/house-shitamachi-rowhouse-kit/d4896561afb0/glb.glb?dl=1",
+      "source_sha256": "d4896561afb06850bf0ca287246a4d971080f17b9d58cdafad416af4a14a4251",
+      "bytes": 117145408,
+      "license": "CC0 1.0 Universal",
+      "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "license_page": "https://3d.freegameui.net/en/license",
+      "provider": "Free Game 3D Assets",
+      "source_preview": "https://3d-api.freegameui.net/files/models/house-shitamachi-rowhouse-kit/03735291b55e/poster.webp",
+      "asset_metadata": {
+        "generator": "Khronos glTF Blender I/O v5.2.40",
+        "version": "2.0",
+        "extras": {
+          "glb_slim": {
+            "version": 1,
+            "views_merged": true,
+            "oxipng_level": 2
+          }
+        }
+      }
+    },
+    "adapted_sha256": "08905390ae2f82e64d2fe7dc472e2b1122477120f39e81411134e0175f9d44b9",
+    "bytes": 8519804,
+    "triangles": 105623,
+    "draws": 17,
+    "independently_measured_materials": [
+      {
+        "id": "grey_roof_01",
+        "author": "Rob Tuytel",
+        "license": "CC0-1.0",
+        "page": "https://polyhaven.com/a/grey_roof_01",
+        "license_page": "https://polyhaven.com/license",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/grey_roof_01/grey_roof_01_diff_4k.jpg",
+        "file": "grey_roof_01_diff.jpg",
+        "channel": "diff",
+        "size": 4371088,
+        "sha256": "599a76538d75cd814a8ade220100fdd5fb4fb57b0c66f16e567583dec0aed2b4",
+        "official_md5": "c06911e08bb6ae027accb340ddf8050d",
+        "source_uniform_mm": [
+          8000,
+          8000
+        ]
+      },
+      {
+        "id": "grey_roof_01",
+        "author": "Rob Tuytel",
+        "license": "CC0-1.0",
+        "page": "https://polyhaven.com/a/grey_roof_01",
+        "license_page": "https://polyhaven.com/license",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/grey_roof_01/grey_roof_01_nor_gl_4k.jpg",
+        "file": "grey_roof_01_nor_gl.jpg",
+        "channel": "nor_gl",
+        "size": 5893637,
+        "sha256": "83ec9317cb31828b49b49b5ef380ba3428dbba371b5306f179f5cb678bca4651",
+        "official_md5": "aadca8c47c3edc7e3b06b5e8c92411de",
+        "source_uniform_mm": [
+          8000,
+          8000
+        ]
+      },
+      {
+        "id": "grey_roof_01",
+        "author": "Rob Tuytel",
+        "license": "CC0-1.0",
+        "page": "https://polyhaven.com/a/grey_roof_01",
+        "license_page": "https://polyhaven.com/license",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/grey_roof_01/grey_roof_01_arm_4k.jpg",
+        "file": "grey_roof_01_arm.jpg",
+        "channel": "arm",
+        "size": 2635002,
+        "sha256": "f3c65bf1d0dffe577d11b81341f4f8c623cb6a4d2a6f7fc516b2a474a05cdb37",
+        "official_md5": "728121714a942e73b0644d5137894516",
+        "source_uniform_mm": [
+          8000,
+          8000
+        ]
+      },
+      {
+        "id": "plastered_wall",
+        "catalog": "https://polyhaven.com/a/plastered_wall",
+        "license": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "channel": "arm",
+        "file": "plastered_wall_arm.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plastered_wall/plastered_wall_arm_1k.jpg",
+        "sha256": "cd927f46fa85b7e5c1a9747b90258c505529d7347d5f4dd356ae0ed2bda34d4f",
+        "dimensions_metres": [
+          2.0,
+          2.0
+        ],
+        "authors": {
+          "Amal Kumar": "All"
+        },
+        "size": 624131,
+        "license_page": "https://polyhaven.com/license",
+        "page": "https://polyhaven.com/a/plastered_wall"
+      },
+      {
+        "id": "plastered_wall",
+        "catalog": "https://polyhaven.com/a/plastered_wall",
+        "license": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "channel": "diff",
+        "file": "plastered_wall_diff.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plastered_wall/plastered_wall_diff_1k.jpg",
+        "sha256": "73312ebb6eabc8e0a55addd8a82a8924bcd1e717b9488a887cc77f14b6ea554e",
+        "dimensions_metres": [
+          2.0,
+          2.0
+        ],
+        "authors": {
+          "Amal Kumar": "All"
+        },
+        "size": 617080,
+        "license_page": "https://polyhaven.com/license",
+        "page": "https://polyhaven.com/a/plastered_wall"
+      },
+      {
+        "id": "plastered_wall",
+        "catalog": "https://polyhaven.com/a/plastered_wall",
+        "license": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "channel": "nor_gl",
+        "file": "plastered_wall_nor_gl.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plastered_wall/plastered_wall_nor_gl_1k.jpg",
+        "sha256": "504e1f7baf4b68714c64b6670e7954bebe99efe31c49f7ce5a2089e4b76023b5",
+        "dimensions_metres": [
+          2.0,
+          2.0
+        ],
+        "authors": {
+          "Amal Kumar": "All"
+        },
+        "size": 1072153,
+        "license_page": "https://polyhaven.com/license",
+        "page": "https://polyhaven.com/a/plastered_wall"
+      },
+      {
+        "id": "rough_wood",
+        "channel": "arm",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_wood/rough_wood_arm_1k.jpg",
+        "license": "CC0-1.0",
+        "sha256": "3d64915bf2898e6068fa4a55f9ffdd3361170265b47e145852eb3ef5e6196560",
+        "file": "rough_wood_arm.jpg",
+        "size": 137749,
+        "license_page": "https://polyhaven.com/license",
+        "page": "https://polyhaven.com/a/rough_wood"
+      },
+      {
+        "id": "rough_wood",
+        "channel": "diff",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_wood/rough_wood_diff_1k.jpg",
+        "license": "CC0-1.0",
+        "sha256": "abc46d8e3163d911220f4ec3a4043b68d2b0c6d750513f80871211acfefb2a98",
+        "file": "rough_wood_diff.jpg",
+        "size": 567074,
+        "license_page": "https://polyhaven.com/license",
+        "page": "https://polyhaven.com/a/rough_wood"
+      },
+      {
+        "id": "rough_wood",
+        "channel": "nor_gl",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_wood/rough_wood_nor_gl_1k.jpg",
+        "license": "CC0-1.0",
+        "sha256": "3d1c6f098b66d93e52071b41834dd14a424d8cd2f7c4130c62dc062acfa65011",
+        "file": "rough_wood_nor_gl.jpg",
+        "size": 790334,
+        "license_page": "https://polyhaven.com/license",
+        "page": "https://polyhaven.com/a/rough_wood"
+      }
+    ],
+    "position": [
+      -16.56,
+      0,
+      -51.9
+    ],
+    "yaw": 1.5707963267948966,
+    "metric_adaptation": {
+      "donors": [
+        {
+          "slug": "house-shitamachi-rowhouse-kit",
+          "title": "House Shitamachi Rowhouse Kit",
+          "description": "A realistic 3D model kit of a Japanese shitamachi nagaya wooden rowhouse, with both exterior and interior shells. It evokes old downtown Tokyo alleys with tile…",
+          "page": "https://3d.freegameui.net/en/models/house-shitamachi-rowhouse-kit",
+          "source": "https://3d-api.freegameui.net/files/models/house-shitamachi-rowhouse-kit/d4896561afb0/glb.glb?dl=1",
+          "source_sha256": "d4896561afb06850bf0ca287246a4d971080f17b9d58cdafad416af4a14a4251",
+          "bytes": 117145408,
+          "license": "CC0 1.0 Universal",
+          "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "license_page": "https://3d.freegameui.net/en/license",
+          "provider": "Free Game 3D Assets",
+          "source_preview": "https://3d-api.freegameui.net/files/models/house-shitamachi-rowhouse-kit/03735291b55e/poster.webp",
+          "asset_metadata": {
+            "generator": "Khronos glTF Blender I/O v5.2.40",
+            "version": "2.0",
+            "extras": {
+              "glb_slim": {
+                "version": 1,
+                "views_merged": true,
+                "oxipng_level": 2
+              }
+            }
+          }
+        },
+        {
+          "slug": "room-fusuma-shoji-kit",
+          "title": "Room Fusuma Shoji Kit",
+          "description": "A realistic 3D model kit of Japanese sliding interior fittings, including fusuma, shoji screens, ranma transoms and the sills and lintels they run in. It is id…",
+          "page": "https://3d.freegameui.net/en/models/room-fusuma-shoji-kit",
+          "source": "https://3d-api.freegameui.net/files/models/room-fusuma-shoji-kit/a524f23f1a07/glb.glb?dl=1",
+          "source_sha256": "a524f23f1a0720f06b5f5b128e7c1debc612430a3e489afbe42bb2c1642bf276",
+          "bytes": 7740220,
+          "license": "CC0 1.0 Universal",
+          "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "license_page": "https://3d.freegameui.net/en/license",
+          "provider": "Free Game 3D Assets",
+          "source_preview": "https://3d-api.freegameui.net/files/models/room-fusuma-shoji-kit/6a0ba393e3fd/poster.webp",
+          "asset_metadata": {
+            "generator": "Khronos glTF Blender I/O v5.2.40",
+            "version": "2.0",
+            "extras": {
+              "glb_slim": {
+                "version": 1
+              }
+            }
+          }
+        },
+        {
+          "id": "12170f0a4259493f88c9402fda888cab",
+          "name": "Ichinoe Nanushi Yashiki scans with iPhone12 Pro",
+          "author": "seirogan",
+          "author_url": "https://sketchfab.com/seirogan",
+          "page": "https://sketchfab.com/3d-models/ichinoe-nanushi-yashiki-scans-with-iphone12-pro-12170f0a4259493f88c9402fda888cab",
+          "license": {
+            "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution",
+            "fullName": "Creative Commons Attribution",
+            "requirements": "Author must be credited. Commercial use is allowed.",
+            "url": "http://creativecommons.org/licenses/by/4.0/",
+            "slug": "by"
+          },
+          "source": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-058/12170f0a4259493f88c9402fda888cab.glb",
+          "desc": "Ichinoe Nanushi Yashiki is the residence of the Tajima family, who came here in the early Edo period to develop the new rice fields. Throughout the Edo period, the family served as the Nanushi of Ichinoe rice fields. The existing main building was reconstructed during the An'ei era (1772-1780).\nThe entire villa is surrounded by a moat and has a forest, fields, and garden in the style of a medieval lord.\nThe building was restored and repaired between 1989 and 1993, and opened to the public. The site was landscaped in 1998 and 1999, and the roof of the main building was replaced in 2006. The building became the property of Edogawa Ward in September 2011.\n\nIchinoe Nanushi Yashiki\n2-21-20 Harue-cho, Edogawa-ku\n\n![](https://pbs.twimg.com/media/E5xR4xiVoAQ93GX?format=jpg&name=large)",
+          "createdAt": "2021-06-06T12:20:34.494890",
+          "tags": [
+            "iphone",
+            "japan",
+            "lidar",
+            "apple",
+            "tokyo",
+            "japanese-culture",
+            "japanese-heritages",
+            "iphone12pro"
+          ],
+          "isDownloadable": true,
+          "source_sha256": "d012f5c5b5d5f372e56bd1a715bc78e5d113e84794a84f658e5a6334be58de57",
+          "source_bytes": 34394676,
+          "source_metadata_url": "https://api.sketchfab.com/v3/models/12170f0a4259493f88c9402fda888cab"
+        },
+        {
+          "id": "125efbea5a9c41a09469f6c4d40a7c66",
+          "name": "TRADITIONAL WEAVING MACHINE REPLICA",
+          "author": "eeelabvisual",
+          "author_url": "https://sketchfab.com/eeelabvisual",
+          "page": "https://sketchfab.com/3d-models/traditional-weaving-machine-replica-125efbea5a9c41a09469f6c4d40a7c66",
+          "source": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-141/125efbea5a9c41a09469f6c4d40a7c66.glb",
+          "license": {
+            "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution",
+            "fullName": "Creative Commons Attribution",
+            "requirements": "Author must be credited. Commercial use is allowed.",
+            "url": "http://creativecommons.org/licenses/by/4.0/",
+            "slug": "by"
+          },
+          "desc": "",
+          "tags": [],
+          "source_sha256": "c1fa1e5674159cae945cfe3501c5ead254ddffb7be89aa409c933deb39198509",
+          "source_bytes": 732724,
+          "source_metadata_url": "https://api.sketchfab.com/v3/models/125efbea5a9c41a09469f6c4d40a7c66",
+          "historical_note": "An original 3D drawing / reconstruction of a home loom. Not claimed to be a scan of a specific historical Japanese loom."
+        }
+      ],
+      "protected": "The original covered engawa, family entrance threshold, native raised room and gallery levels survive. The private door remains closed. A complete separately sourced loom replaces the four former primitive representations. No claim this machine comes from the Kyoto survey or represents a particular Japanese museum specimen.",
+      "survey": {
+        "id": "kyoh_data_data77__16",
+        "subject_gml_id": "bldg_212dc495-f2ba-4522-bee2-495fb08a8df1",
+        "year_of_construction": 1907,
+        "source": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data77.b3dm",
+        "official_tileset": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/tileset.json",
+        "license": "CC BY 4.0",
+        "license_page": "https://www.mlit.go.jp/plateau/faq/",
+        "license_uri": "https://creativecommons.org/licenses/by/4.0/",
+        "author": "City of Kyoto and Japan MLIT Project PLATEAU, 3D City Model of Kyoto, Higashiyama ward, FY2025",
+        "input_b3dm_sha256": "ce8f4ec3ddc36dacfa896f9bb951dead785f71df01820256800589c7d71fbbf9",
+        "input_bytes": 2108656,
+        "group_id": 16,
+        "local_rotation_deg": -7.767,
+        "tile_latitude": 35.00190830544548,
+        "tile_longitude": 135.77587999415536,
+        "metric_bounds_native_xyz": [
+          [
+            -5.809800148010254,
+            0.0,
+            -7.113500118255615
+          ],
+          [
+            5.809800148010254,
+            4.9475998878479,
+            7.113500118255615
+          ]
+        ],
+        "source_material_roles": [
+          {
+            "name": "Survey surface 0",
+            "triangles": 6
+          },
+          {
+            "name": "Survey surface 1",
+            "triangles": 86
+          }
+        ],
+        "normalized_mesh": "kyoh_data_data77__16.glb",
+        "normalized_sha256": "e111dbf66fce811754541c9d3d45407dee79a02bea883ec47ab620220a2533fb",
+        "notes": "Only geometry and surface-role identifiers for this one original subject remain. Native projected area/coordinates and all imagery were removed. The 2025 survey is not represented as having been captured in 2004."
+      },
+      "tiled_survey": {
+        "measured_surface_triangles": 19,
+        "fitted_surface_area_m2": 34.314,
+        "separate_imported_kawara_triangles": 23661,
+        "tile_gauge_m": 0.26
+      },
+      "loom_origin": "Original TRADITIONAL WEAVING MACHINE REPLICA by eeelabvisual, CC BY. Only wood structure and cloth survive; genuine 1.91 m machine, not a new CAD surrogate."
+    }
+  }
+]

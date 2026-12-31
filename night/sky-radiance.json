@@ -1,0 +1,50 @@
+{
+  "source": "new-moon diffuse night airglow plus actual catalogued stellar flux, no fabricated moon or urban glow",
+  "references": "SKY-SOURCES.md",
+  "detail": {
+    "file": "sky-display.bin.gz",
+    "size": [
+      1536,
+      768
+    ],
+    "sha256": "b37d6e18949edc9c42a63e7511a19a64254c4b3e92bedfac34179fd39c561e57"
+  },
+  "angular": {
+    "file": "sky-angular.bin.gz",
+    "size": [
+      96,
+      48
+    ],
+    "sha256": "a42e6982c99f9e82e631df53433707a6a12164cc2e7cce0aad07f12099c76cd8"
+  },
+  "skyHorizontalRGB_EoverPi": [
+    7.78377462409108e-06,
+    7.728802049516337e-06,
+    7.658423403132386e-06
+  ],
+  "solarDirection": [
+    -0.49099382042267586,
+    -0.5486151598677634,
+    -0.676717426013261
+  ],
+  "solarEoverPi": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "radianceScale": 256,
+  "stars": {
+    "catalogueSHA256": "866d8d945a9062389c2a1cda6341e640a9043fea9f2ff1c0d980dca4ffa11b5d",
+    "visibleStars": 4262,
+    "catalogueTotal": 8920,
+    "maxMag": 6.5,
+    "integratedFluxSceneUnits": [
+      9.452995149920372e-09,
+      7.719839827630762e-09,
+      5.8350349966616465e-09
+    ],
+    "siderealTimeDegrees": 296.0300906979225,
+    "northPoleAltitudeDegrees": 35.01
+  },
+  "localTime": "2004-08-16T22:00:00+09:00"
+}

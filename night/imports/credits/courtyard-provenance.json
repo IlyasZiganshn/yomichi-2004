@@ -1,0 +1,103 @@
+[
+  {
+    "name": "Town Bamboo Garden Fence Kit",
+    "source": "https://3d.freegameui.net/en/models/town-bamboo-garden-fence-kit",
+    "file": "https://3d-api.freegameui.net/files/models/town-bamboo-garden-fence-kit/937050b69a25/glb.glb?dl=1",
+    "sha256": "937050b69a25384ae0b030a65b6213389235003f2e0bcd27fa0e68f52492d8f1",
+    "bytes": 8014124,
+    "license": "CC0-1.0",
+    "author": "Free Game 3D Assets",
+    "licenseURL": "https://3d.freegameui.net/license"
+  },
+  {
+    "name": "Town Park Furniture Kit",
+    "source": "https://3d.freegameui.net/en/models/town-park-furniture-kit",
+    "file": "https://3d-api.freegameui.net/files/models/town-park-furniture-kit/254fb5f58657/glb.glb?dl=1",
+    "sha256": "254fb5f586579fa546f83bb548c5b485192909829fa7870a191e6ab030b0ac26",
+    "bytes": 71512152,
+    "license": "CC0-1.0",
+    "author": "Free Game 3D Assets",
+    "licenseURL": "https://3d.freegameui.net/license"
+  },
+  {
+    "name": "Town Shrine Stone Lantern Chozubachi",
+    "source": "https://3d.freegameui.net/en/models/town-shrine-stone-lantern-chozubachi",
+    "file": "https://3d-api.freegameui.net/files/models/town-shrine-stone-lantern-chozubachi/ed44c699d92e/glb.glb?dl=1",
+    "sha256": "ed44c699d92e38a83896b00cba41ecb4ca3ddead88f8756f5cd080fc14863304",
+    "bytes": 15198892,
+    "license": "CC0-1.0",
+    "author": "Free Game 3D Assets",
+    "licenseURL": "https://3d.freegameui.net/license"
+  },
+  {
+    "name": "Ivy ( Plants scan practice )",
+    "source": "https://sketchfab.com/3d-models/ivy-plants-scan-practice-101e9c1fa1cb43c7b9c33fdb3867830d",
+    "file": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-127/101e9c1fa1cb43c7b9c33fdb3867830d.glb",
+    "sha256": "ff810995a5e478d3834e22abfa7032f85e23ca4a857a6a2db597efe9d17b8b2e",
+    "bytes": 6461296,
+    "license": "CC-BY-4.0",
+    "author": "TRIANGLESCAN",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "modifications": "Photo-derived liana clipped from its wall; UV/color and scan depth projected onto reduced surface. Original Paris inclusion and cast pipe not used. No endorsement.",
+    "localVisibility": "Source-geometry, alpha-aware indirect visibility at 80 rays per point, without new diffuse colour or direct-light changes."
+  },
+  {
+    "name": "CC0 フジ 藤 Japanese Wisteria, Wisteria floribund",
+    "source": "https://sketchfab.com/3d-models/cc0-japanese-wisteria-wisteria-floribund-b1d89a4c913c4ca192533bbca8a4d448",
+    "file": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-135/b1d89a4c913c4ca192533bbca8a4d448.glb",
+    "sha256": "3dd3eba3969b6fe3f318afb50be1599f1723d32320b4422f26102354877959a2",
+    "bytes": 47898036,
+    "license": "CC0-1.0",
+    "author": "ffish.asia / floraZia.com",
+    "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modifications": "Leaf sample only, petiole and real scan-derived folds, reprojected LOD. No sampled purple flowers. New 3D branch network trained on a community trellis.",
+    "localVisibility": "Source-geometry, alpha-aware indirect visibility at 80 rays per point, without new diffuse colour or direct-light changes."
+  },
+  {
+    "name": "Gravel",
+    "source": "https://polyhaven.com/a/gravel",
+    "author": {
+      "Dimitrios Savva": "All"
+    },
+    "license": "CC0-1.0",
+    "licenseURL": "https://polyhaven.com/license",
+    "maps": {
+      "Diffuse": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel/gravel_diff_1k.jpg",
+        "sha256": "9f668e7926d2e8347eddc9090360da26848b55a12ba306e332cd08ac98c534cf",
+        "bytes": 925640
+      },
+      "nor_gl": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel/gravel_nor_gl_1k.jpg",
+        "sha256": "c991b6a99a0f29c5096d2d502b33a8bd98ff643c536987427ef31276c6183f04",
+        "bytes": 1527382
+      },
+      "arm": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel/gravel_arm_1k.jpg",
+        "sha256": "d22d09af12ba48d3d2ec7d055e85e1ac733647cf224ec1c46880d3a1114c1f87",
+        "bytes": 969636
+      },
+      "Displacement": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel/gravel_disp_1k.jpg",
+        "sha256": "3d66ce407d33319d72644277888a95a509118c5e5e686953acf66df7915ff57b",
+        "bytes": 689213
+      }
+    }
+  },
+  {
+    "name": "Brown Mud 03",
+    "author": "Poly Haven",
+    "source": "https://polyhaven.com/a/brown_mud_03",
+    "license": "CC0-1.0",
+    "licenseURL": "https://polyhaven.com/license",
+    "usage": "Registered brown soil diffuse/normal/ARM to real courtyard geometry; no weather filter."
+  },
+  {
+    "name": "Sakura Bark",
+    "author": "Charlotte Baglioni / Poly Haven",
+    "source": "https://polyhaven.com/a/sakura_bark",
+    "license": "CC0-1.0",
+    "licenseURL": "https://polyhaven.com/license",
+    "usage": "Metric bark detail on the woody stems; leaf photogrammetry is Japanese Wisteria floribunda, not cherry."
+  }
+]

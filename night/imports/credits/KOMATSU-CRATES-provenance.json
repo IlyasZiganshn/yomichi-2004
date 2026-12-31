@@ -1,0 +1,2248 @@
+{
+  "id": "komatsu-worn-crates",
+  "sourceGeometry": {
+    "file": "sources/northlane.json.gz",
+    "sha256": "8f838fdc113a103f244254873ead79f2e5959f35f973e668998db502a361006a",
+    "semanticGroups": {
+      "Komatsu family fruit shop | shop display trestle": 72,
+      "Komatsu family fruit shop | outdoor stepped display top": 24,
+      "Komatsu family fruit shop | low front crate lip": 24,
+      "Komatsu family fruit shop | higher rear crate lip": 24,
+      "Komatsu family fruit shop | separate seasonal tray divider": 120,
+      "Komatsu family fruit shop | rear stock crates bottom": 36,
+      "Komatsu family fruit shop | rear stock crates slatted front/back": 144,
+      "Komatsu family fruit shop | rear stock crates slatted ends": 144,
+      "Komatsu family fruit shop | rear stock crates cleat": 144
+    },
+    "oldBoxes": [
+      {
+        "group": "Komatsu family fruit shop | shop display trestle",
+        "bounds": [
+          [
+            -2.684,
+            0.015,
+            -63.915
+          ],
+          [
+            -2.616,
+            0.885,
+            -63.845
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | shop display trestle",
+        "bounds": [
+          [
+            -2.684,
+            0.015,
+            -63.185
+          ],
+          [
+            -2.616,
+            0.885,
+            -63.115
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | shop display trestle",
+        "bounds": [
+          [
+            -0.834,
+            0.015,
+            -63.915
+          ],
+          [
+            -0.766,
+            0.885,
+            -63.845
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | shop display trestle",
+        "bounds": [
+          [
+            -0.834,
+            0.015,
+            -63.185
+          ],
+          [
+            -0.766,
+            0.885,
+            -63.115
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | shop display trestle",
+        "bounds": [
+          [
+            0.516,
+            0.015,
+            -63.915
+          ],
+          [
+            0.584,
+            0.885,
+            -63.845
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | shop display trestle",
+        "bounds": [
+          [
+            0.516,
+            0.015,
+            -63.185
+          ],
+          [
+            0.584,
+            0.885,
+            -63.115
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | outdoor stepped display top",
+        "bounds": [
+          [
+            -2.94,
+            0.8135,
+            -63.37
+          ],
+          [
+            0.74,
+            0.8945,
+            -63.01
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | outdoor stepped display top",
+        "bounds": [
+          [
+            -2.94,
+            0.9835,
+            -63.74
+          ],
+          [
+            0.74,
+            1.0645,
+            -63.38
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | low front crate lip",
+        "bounds": [
+          [
+            -2.955,
+            0.892,
+            -63.0245
+          ],
+          [
+            0.755,
+            0.942,
+            -63.0035
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | low front crate lip",
+        "bounds": [
+          [
+            -2.955,
+            1.062,
+            -63.3945
+          ],
+          [
+            0.755,
+            1.112,
+            -63.3735
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | higher rear crate lip",
+        "bounds": [
+          [
+            -2.955,
+            0.89,
+            -63.3765
+          ],
+          [
+            0.755,
+            1.016,
+            -63.3535
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | higher rear crate lip",
+        "bounds": [
+          [
+            -2.955,
+            1.06,
+            -63.7465
+          ],
+          [
+            0.755,
+            1.186,
+            -63.7235
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | separate seasonal tray divider",
+        "bounds": [
+          [
+            -2.8875,
+            0.8895,
+            -63.365
+          ],
+          [
+            -2.8665,
+            0.9825,
+            -63.015
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | separate seasonal tray divider",
+        "bounds": [
+          [
+            -2.1745,
+            0.8895,
+            -63.365
+          ],
+          [
+            -2.1535,
+            0.9825,
+            -63.015
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | separate seasonal tray divider",
+        "bounds": [
+          [
+            -1.4615,
+            0.8895,
+            -63.365
+          ],
+          [
+            -1.4405,
+            0.9825,
+            -63.015
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | separate seasonal tray divider",
+        "bounds": [
+          [
+            -0.7485,
+            0.8895,
+            -63.365
+          ],
+          [
+            -0.7275,
+            0.9825,
+            -63.015
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | separate seasonal tray divider",
+        "bounds": [
+          [
+            -0.0355,
+            0.8895,
+            -63.365
+          ],
+          [
+            -0.0145,
+            0.9825,
+            -63.015
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | separate seasonal tray divider",
+        "bounds": [
+          [
+            -2.8875,
+            1.0595,
+            -63.735
+          ],
+          [
+            -2.8665,
+            1.1525,
+            -63.385
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | separate seasonal tray divider",
+        "bounds": [
+          [
+            -2.1745,
+            1.0595,
+            -63.735
+          ],
+          [
+            -2.1535,
+            1.1525,
+            -63.385
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | separate seasonal tray divider",
+        "bounds": [
+          [
+            -1.4615,
+            1.0595,
+            -63.735
+          ],
+          [
+            -1.4405,
+            1.1525,
+            -63.385
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | separate seasonal tray divider",
+        "bounds": [
+          [
+            -0.7485,
+            1.0595,
+            -63.735
+          ],
+          [
+            -0.7275,
+            1.1525,
+            -63.385
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | separate seasonal tray divider",
+        "bounds": [
+          [
+            -0.0355,
+            1.0595,
+            -63.735
+          ],
+          [
+            -0.0145,
+            1.1525,
+            -63.385
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates bottom",
+        "bounds": [
+          [
+            -3.935,
+            0.19,
+            -70.065
+          ],
+          [
+            -3.345,
+            0.26,
+            -69.595
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates bottom",
+        "bounds": [
+          [
+            -3.245,
+            0.19,
+            -70.065
+          ],
+          [
+            -2.655,
+            0.26,
+            -69.595
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates bottom",
+        "bounds": [
+          [
+            -2.555,
+            0.19,
+            -70.065
+          ],
+          [
+            -1.965,
+            0.26,
+            -69.595
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted front/back",
+        "bounds": [
+          [
+            -3.935,
+            0.2545,
+            -70.0755
+          ],
+          [
+            -3.345,
+            0.3255,
+            -70.0545
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted front/back",
+        "bounds": [
+          [
+            -3.935,
+            0.3445,
+            -70.0755
+          ],
+          [
+            -3.345,
+            0.4155,
+            -70.0545
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted front/back",
+        "bounds": [
+          [
+            -3.935,
+            0.2545,
+            -69.6055
+          ],
+          [
+            -3.345,
+            0.3255,
+            -69.5845
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted front/back",
+        "bounds": [
+          [
+            -3.935,
+            0.3445,
+            -69.6055
+          ],
+          [
+            -3.345,
+            0.4155,
+            -69.5845
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted front/back",
+        "bounds": [
+          [
+            -3.245,
+            0.2545,
+            -70.0755
+          ],
+          [
+            -2.655,
+            0.3255,
+            -70.0545
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted front/back",
+        "bounds": [
+          [
+            -3.245,
+            0.3445,
+            -70.0755
+          ],
+          [
+            -2.655,
+            0.4155,
+            -70.0545
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted front/back",
+        "bounds": [
+          [
+            -3.245,
+            0.2545,
+            -69.6055
+          ],
+          [
+            -2.655,
+            0.3255,
+            -69.5845
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted front/back",
+        "bounds": [
+          [
+            -3.245,
+            0.3445,
+            -69.6055
+          ],
+          [
+            -2.655,
+            0.4155,
+            -69.5845
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted front/back",
+        "bounds": [
+          [
+            -2.555,
+            0.2545,
+            -70.0755
+          ],
+          [
+            -1.965,
+            0.3255,
+            -70.0545
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted front/back",
+        "bounds": [
+          [
+            -2.555,
+            0.3445,
+            -70.0755
+          ],
+          [
+            -1.965,
+            0.4155,
+            -70.0545
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted front/back",
+        "bounds": [
+          [
+            -2.555,
+            0.2545,
+            -69.6055
+          ],
+          [
+            -1.965,
+            0.3255,
+            -69.5845
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted front/back",
+        "bounds": [
+          [
+            -2.555,
+            0.3445,
+            -69.6055
+          ],
+          [
+            -1.965,
+            0.4155,
+            -69.5845
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted ends",
+        "bounds": [
+          [
+            -3.9465,
+            0.2545,
+            -70.065
+          ],
+          [
+            -3.9235,
+            0.3255,
+            -69.595
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted ends",
+        "bounds": [
+          [
+            -3.9465,
+            0.3445,
+            -70.065
+          ],
+          [
+            -3.9235,
+            0.4155,
+            -69.595
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted ends",
+        "bounds": [
+          [
+            -3.3565,
+            0.2545,
+            -70.065
+          ],
+          [
+            -3.3335,
+            0.3255,
+            -69.595
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted ends",
+        "bounds": [
+          [
+            -3.3565,
+            0.3445,
+            -70.065
+          ],
+          [
+            -3.3335,
+            0.4155,
+            -69.595
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted ends",
+        "bounds": [
+          [
+            -3.2565,
+            0.2545,
+            -70.065
+          ],
+          [
+            -3.2335,
+            0.3255,
+            -69.595
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted ends",
+        "bounds": [
+          [
+            -3.2565,
+            0.3445,
+            -70.065
+          ],
+          [
+            -3.2335,
+            0.4155,
+            -69.595
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted ends",
+        "bounds": [
+          [
+            -2.6665,
+            0.2545,
+            -70.065
+          ],
+          [
+            -2.6435,
+            0.3255,
+            -69.595
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted ends",
+        "bounds": [
+          [
+            -2.6665,
+            0.3445,
+            -70.065
+          ],
+          [
+            -2.6435,
+            0.4155,
+            -69.595
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted ends",
+        "bounds": [
+          [
+            -2.5665,
+            0.2545,
+            -70.065
+          ],
+          [
+            -2.5435,
+            0.3255,
+            -69.595
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted ends",
+        "bounds": [
+          [
+            -2.5665,
+            0.3445,
+            -70.065
+          ],
+          [
+            -2.5435,
+            0.4155,
+            -69.595
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted ends",
+        "bounds": [
+          [
+            -1.9765,
+            0.2545,
+            -70.065
+          ],
+          [
+            -1.9535,
+            0.3255,
+            -69.595
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted ends",
+        "bounds": [
+          [
+            -1.9765,
+            0.3445,
+            -70.065
+          ],
+          [
+            -1.9535,
+            0.4155,
+            -69.595
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates cleat",
+        "bounds": [
+          [
+            -3.928,
+            0.19,
+            -70.0452
+          ],
+          [
+            -3.883,
+            0.43,
+            -70.0002
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates cleat",
+        "bounds": [
+          [
+            -3.928,
+            0.19,
+            -69.6598
+          ],
+          [
+            -3.883,
+            0.43,
+            -69.6148
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates cleat",
+        "bounds": [
+          [
+            -3.397,
+            0.19,
+            -70.0452
+          ],
+          [
+            -3.352,
+            0.43,
+            -70.0002
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates cleat",
+        "bounds": [
+          [
+            -3.397,
+            0.19,
+            -69.6598
+          ],
+          [
+            -3.352,
+            0.43,
+            -69.6148
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates cleat",
+        "bounds": [
+          [
+            -3.238,
+            0.19,
+            -70.0452
+          ],
+          [
+            -3.193,
+            0.43,
+            -70.0002
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates cleat",
+        "bounds": [
+          [
+            -3.238,
+            0.19,
+            -69.6598
+          ],
+          [
+            -3.193,
+            0.43,
+            -69.6148
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates cleat",
+        "bounds": [
+          [
+            -2.707,
+            0.19,
+            -70.0452
+          ],
+          [
+            -2.662,
+            0.43,
+            -70.0002
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates cleat",
+        "bounds": [
+          [
+            -2.707,
+            0.19,
+            -69.6598
+          ],
+          [
+            -2.662,
+            0.43,
+            -69.6148
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates cleat",
+        "bounds": [
+          [
+            -2.548,
+            0.19,
+            -70.0452
+          ],
+          [
+            -2.503,
+            0.43,
+            -70.0002
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates cleat",
+        "bounds": [
+          [
+            -2.548,
+            0.19,
+            -69.6598
+          ],
+          [
+            -2.503,
+            0.43,
+            -69.6148
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates cleat",
+        "bounds": [
+          [
+            -2.017,
+            0.19,
+            -70.0452
+          ],
+          [
+            -1.972,
+            0.43,
+            -70.0002
+          ]
+        ]
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates cleat",
+        "bounds": [
+          [
+            -2.017,
+            0.19,
+            -69.6598
+          ],
+          [
+            -1.972,
+            0.43,
+            -69.6148
+          ]
+        ]
+      }
+    ]
+  },
+  "materials": [
+    {
+      "id": "rough_wood",
+      "catalog": "https://polyhaven.com/a/rough_wood",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "channel": "Diffuse",
+      "file": "rough_wood_diff.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_wood/rough_wood_diff_1k.jpg",
+      "sha256": "abc46d8e3163d911220f4ec3a4043b68d2b0c6d750513f80871211acfefb2a98",
+      "dimensions_metres": [
+        0.5,
+        0.5
+      ],
+      "authors": {
+        "Rob Tuytel": "All"
+      }
+    },
+    {
+      "id": "rough_wood",
+      "catalog": "https://polyhaven.com/a/rough_wood",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "channel": "nor_gl",
+      "file": "rough_wood_nor_gl.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_wood/rough_wood_nor_gl_1k.jpg",
+      "sha256": "3d1c6f098b66d93e52071b41834dd14a424d8cd2f7c4130c62dc062acfa65011",
+      "dimensions_metres": [
+        0.5,
+        0.5
+      ],
+      "authors": {
+        "Rob Tuytel": "All"
+      }
+    },
+    {
+      "id": "rough_wood",
+      "catalog": "https://polyhaven.com/a/rough_wood",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "channel": "arm",
+      "file": "rough_wood_arm.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_wood/rough_wood_arm_1k.jpg",
+      "sha256": "3d64915bf2898e6068fa4a55f9ffdd3361170265b47e145852eb3ef5e6196560",
+      "dimensions_metres": [
+        0.5,
+        0.5
+      ],
+      "authors": {
+        "Rob Tuytel": "All"
+      }
+    }
+  ],
+  "sourceAssetClaim": "Reconstructed existing original native crate geometry, not an external crate/model; only genuine scanned CC0 timber maps external. Exact unmodified JPEG PBR maps, 0.5m scale, grain-oriented per board.",
+  "adaptedGeometry": {
+    "beveledClosedBoxes": 64,
+    "triangles": 2816,
+    "meshWorldBounds": [
+      [
+        [
+          -2.955,
+          0.015,
+          -63.7465
+        ],
+        [
+          0.755,
+          1.186,
+          -63.0035
+        ]
+      ],
+      [
+        [
+          -3.9465,
+          0.19,
+          -70.0755
+        ],
+        [
+          -1.9535,
+          0.43,
+          -69.5845
+        ]
+      ]
+    ],
+    "boxes": [
+      {
+        "group": "Komatsu family fruit shop | shop display trestle",
+        "bounds": [
+          [
+            -2.684,
+            0.015,
+            -63.595
+          ],
+          [
+            -2.616,
+            0.9955,
+            -63.525
+          ]
+        ],
+        "chamfer": 0.002,
+        "physicalChange": "rear support now directly under 1.0645m shelf; old phantom gap removed",
+        "grainAxis": "y"
+      },
+      {
+        "group": "Komatsu family fruit shop | shop display trestle",
+        "bounds": [
+          [
+            -2.684,
+            0.015,
+            -63.185
+          ],
+          [
+            -2.616,
+            0.885,
+            -63.115
+          ]
+        ],
+        "chamfer": 0.002,
+        "physicalChange": "original dimensions",
+        "grainAxis": "y"
+      },
+      {
+        "group": "Komatsu family fruit shop | shop display trestle",
+        "bounds": [
+          [
+            -0.834,
+            0.015,
+            -63.595
+          ],
+          [
+            -0.766,
+            0.9955,
+            -63.525
+          ]
+        ],
+        "chamfer": 0.002,
+        "physicalChange": "rear support now directly under 1.0645m shelf; old phantom gap removed",
+        "grainAxis": "y"
+      },
+      {
+        "group": "Komatsu family fruit shop | shop display trestle",
+        "bounds": [
+          [
+            -0.834,
+            0.015,
+            -63.185
+          ],
+          [
+            -0.766,
+            0.885,
+            -63.115
+          ]
+        ],
+        "chamfer": 0.002,
+        "physicalChange": "original dimensions",
+        "grainAxis": "y"
+      },
+      {
+        "group": "Komatsu family fruit shop | shop display trestle",
+        "bounds": [
+          [
+            0.516,
+            0.015,
+            -63.595
+          ],
+          [
+            0.584,
+            0.9955,
+            -63.525
+          ]
+        ],
+        "chamfer": 0.002,
+        "physicalChange": "rear support now directly under 1.0645m shelf; old phantom gap removed",
+        "grainAxis": "y"
+      },
+      {
+        "group": "Komatsu family fruit shop | shop display trestle",
+        "bounds": [
+          [
+            0.516,
+            0.015,
+            -63.185
+          ],
+          [
+            0.584,
+            0.885,
+            -63.115
+          ]
+        ],
+        "chamfer": 0.002,
+        "physicalChange": "original dimensions",
+        "grainAxis": "y"
+      },
+      {
+        "group": "Komatsu family fruit shop | outdoor stepped display top",
+        "bounds": [
+          [
+            -2.94,
+            0.8135,
+            -63.37
+          ],
+          [
+            0.74,
+            0.8945,
+            -63.01
+          ]
+        ],
+        "chamfer": 0.002,
+        "physicalChange": "original dimensions",
+        "grainAxis": "x"
+      },
+      {
+        "group": "Komatsu family fruit shop | outdoor stepped display top",
+        "bounds": [
+          [
+            -2.94,
+            0.9835,
+            -63.74
+          ],
+          [
+            0.74,
+            1.0645,
+            -63.38
+          ]
+        ],
+        "chamfer": 0.002,
+        "physicalChange": "original dimensions",
+        "grainAxis": "x"
+      },
+      {
+        "group": "Komatsu family fruit shop | low front crate lip",
+        "bounds": [
+          [
+            -2.955,
+            0.892,
+            -63.0245
+          ],
+          [
+            0.755,
+            0.942,
+            -63.0035
+          ]
+        ],
+        "chamfer": 0.002,
+        "physicalChange": "original dimensions",
+        "grainAxis": "x"
+      },
+      {
+        "group": "Komatsu family fruit shop | low front crate lip",
+        "bounds": [
+          [
+            -2.955,
+            1.062,
+            -63.3945
+          ],
+          [
+            0.755,
+            1.112,
+            -63.3735
+          ]
+        ],
+        "chamfer": 0.002,
+        "physicalChange": "original dimensions",
+        "grainAxis": "x"
+      },
+      {
+        "group": "Komatsu family fruit shop | higher rear crate lip",
+        "bounds": [
+          [
+            -2.955,
+            0.89,
+            -63.3765
+          ],
+          [
+            0.755,
+            1.016,
+            -63.3535
+          ]
+        ],
+        "chamfer": 0.002,
+        "physicalChange": "original dimensions",
+        "grainAxis": "x"
+      },
+      {
+        "group": "Komatsu family fruit shop | higher rear crate lip",
+        "bounds": [
+          [
+            -2.955,
+            1.06,
+            -63.7465
+          ],
+          [
+            0.755,
+            1.186,
+            -63.7235
+          ]
+        ],
+        "chamfer": 0.002,
+        "physicalChange": "original dimensions",
+        "grainAxis": "x"
+      },
+      {
+        "group": "Komatsu family fruit shop | separate seasonal tray divider",
+        "bounds": [
+          [
+            -2.8875,
+            0.8895,
+            -63.365
+          ],
+          [
+            -2.8665,
+            0.9825,
+            -63.015
+          ]
+        ],
+        "chamfer": 0.002,
+        "physicalChange": "original dimensions",
+        "grainAxis": "z"
+      },
+      {
+        "group": "Komatsu family fruit shop | separate seasonal tray divider",
+        "bounds": [
+          [
+            -2.1745,
+            0.8895,
+            -63.365
+          ],
+          [
+            -2.1535,
+            0.9825,
+            -63.015
+          ]
+        ],
+        "chamfer": 0.002,
+        "physicalChange": "original dimensions",
+        "grainAxis": "z"
+      },
+      {
+        "group": "Komatsu family fruit shop | separate seasonal tray divider",
+        "bounds": [
+          [
+            -1.4615,
+            0.8895,
+            -63.365
+          ],
+          [
+            -1.4405,
+            0.9825,
+            -63.015
+          ]
+        ],
+        "chamfer": 0.002,
+        "physicalChange": "original dimensions",
+        "grainAxis": "z"
+      },
+      {
+        "group": "Komatsu family fruit shop | separate seasonal tray divider",
+        "bounds": [
+          [
+            -0.7485,
+            0.8895,
+            -63.365
+          ],
+          [
+            -0.7275,
+            0.9825,
+            -63.015
+          ]
+        ],
+        "chamfer": 0.002,
+        "physicalChange": "original dimensions",
+        "grainAxis": "z"
+      },
+      {
+        "group": "Komatsu family fruit shop | separate seasonal tray divider",
+        "bounds": [
+          [
+            -0.0355,
+            0.8895,
+            -63.365
+          ],
+          [
+            -0.0145,
+            0.9825,
+            -63.015
+          ]
+        ],
+        "chamfer": 0.002,
+        "physicalChange": "original dimensions",
+        "grainAxis": "z"
+      },
+      {
+        "group": "Komatsu family fruit shop | separate seasonal tray divider",
+        "bounds": [
+          [
+            -2.8875,
+            1.0595,
+            -63.735
+          ],
+          [
+            -2.8665,
+            1.1525,
+            -63.385
+          ]
+        ],
+        "chamfer": 0.002,
+        "physicalChange": "original dimensions",
+        "grainAxis": "z"
+      },
+      {
+        "group": "Komatsu family fruit shop | separate seasonal tray divider",
+        "bounds": [
+          [
+            -2.1745,
+            1.0595,
+            -63.735
+          ],
+          [
+            -2.1535,
+            1.1525,
+            -63.385
+          ]
+        ],
+        "chamfer": 0.002,
+        "physicalChange": "original dimensions",
+        "grainAxis": "z"
+      },
+      {
+        "group": "Komatsu family fruit shop | separate seasonal tray divider",
+        "bounds": [
+          [
+            -1.4615,
+            1.0595,
+            -63.735
+          ],
+          [
+            -1.4405,
+            1.1525,
+            -63.385
+          ]
+        ],
+        "chamfer": 0.002,
+        "physicalChange": "original dimensions",
+        "grainAxis": "z"
+      },
+      {
+        "group": "Komatsu family fruit shop | separate seasonal tray divider",
+        "bounds": [
+          [
+            -0.7485,
+            1.0595,
+            -63.735
+          ],
+          [
+            -0.7275,
+            1.1525,
+            -63.385
+          ]
+        ],
+        "chamfer": 0.002,
+        "physicalChange": "original dimensions",
+        "grainAxis": "z"
+      },
+      {
+        "group": "Komatsu family fruit shop | separate seasonal tray divider",
+        "bounds": [
+          [
+            -0.0355,
+            1.0595,
+            -63.735
+          ],
+          [
+            -0.0145,
+            1.1525,
+            -63.385
+          ]
+        ],
+        "chamfer": 0.002,
+        "physicalChange": "original dimensions",
+        "grainAxis": "z"
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates bottom",
+        "bounds": [
+          [
+            -3.935,
+            0.19,
+            -70.065
+          ],
+          [
+            -3.345,
+            0.26,
+            -69.595
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "original dimensions",
+        "grainAxis": "x"
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates bottom",
+        "bounds": [
+          [
+            -3.245,
+            0.19,
+            -70.065
+          ],
+          [
+            -2.655,
+            0.26,
+            -69.595
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "original dimensions",
+        "grainAxis": "x"
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates bottom",
+        "bounds": [
+          [
+            -2.555,
+            0.19,
+            -70.065
+          ],
+          [
+            -1.965,
+            0.26,
+            -69.595
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "original dimensions",
+        "grainAxis": "x"
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted front/back",
+        "bounds": [
+          [
+            -3.935,
+            0.2545,
+            -70.0755
+          ],
+          [
+            -3.345,
+            0.3255,
+            -70.0545
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "original dimensions",
+        "grainAxis": "x"
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted front/back",
+        "bounds": [
+          [
+            -3.935,
+            0.3445,
+            -70.0755
+          ],
+          [
+            -3.345,
+            0.4155,
+            -70.0545
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "original dimensions",
+        "grainAxis": "x"
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted front/back",
+        "bounds": [
+          [
+            -3.935,
+            0.2545,
+            -69.6055
+          ],
+          [
+            -3.345,
+            0.3255,
+            -69.5845
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "original dimensions",
+        "grainAxis": "x"
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted front/back",
+        "bounds": [
+          [
+            -3.935,
+            0.3445,
+            -69.6055
+          ],
+          [
+            -3.345,
+            0.4155,
+            -69.5845
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "original dimensions",
+        "grainAxis": "x"
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted front/back",
+        "bounds": [
+          [
+            -3.245,
+            0.2545,
+            -70.0755
+          ],
+          [
+            -2.655,
+            0.3255,
+            -70.0545
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "original dimensions",
+        "grainAxis": "x"
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted front/back",
+        "bounds": [
+          [
+            -3.245,
+            0.3445,
+            -70.0755
+          ],
+          [
+            -2.655,
+            0.4155,
+            -70.0545
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "original dimensions",
+        "grainAxis": "x"
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted front/back",
+        "bounds": [
+          [
+            -3.245,
+            0.2545,
+            -69.6055
+          ],
+          [
+            -2.655,
+            0.3255,
+            -69.5845
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "original dimensions",
+        "grainAxis": "x"
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted front/back",
+        "bounds": [
+          [
+            -3.245,
+            0.3445,
+            -69.6055
+          ],
+          [
+            -2.655,
+            0.4155,
+            -69.5845
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "original dimensions",
+        "grainAxis": "x"
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted front/back",
+        "bounds": [
+          [
+            -2.555,
+            0.2545,
+            -70.0755
+          ],
+          [
+            -1.965,
+            0.3255,
+            -70.0545
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "original dimensions",
+        "grainAxis": "x"
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted front/back",
+        "bounds": [
+          [
+            -2.555,
+            0.3445,
+            -70.0755
+          ],
+          [
+            -1.965,
+            0.4155,
+            -70.0545
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "original dimensions",
+        "grainAxis": "x"
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted front/back",
+        "bounds": [
+          [
+            -2.555,
+            0.2545,
+            -69.6055
+          ],
+          [
+            -1.965,
+            0.3255,
+            -69.5845
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "original dimensions",
+        "grainAxis": "x"
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted front/back",
+        "bounds": [
+          [
+            -2.555,
+            0.3445,
+            -69.6055
+          ],
+          [
+            -1.965,
+            0.4155,
+            -69.5845
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "original dimensions",
+        "grainAxis": "x"
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted ends",
+        "bounds": [
+          [
+            -3.9465,
+            0.2545,
+            -70.065
+          ],
+          [
+            -3.9235,
+            0.3255,
+            -69.595
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "original dimensions",
+        "grainAxis": "z"
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted ends",
+        "bounds": [
+          [
+            -3.9465,
+            0.3445,
+            -70.065
+          ],
+          [
+            -3.9235,
+            0.4155,
+            -69.595
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "original dimensions",
+        "grainAxis": "z"
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted ends",
+        "bounds": [
+          [
+            -3.3565,
+            0.2545,
+            -70.065
+          ],
+          [
+            -3.3335,
+            0.3255,
+            -69.595
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "original dimensions",
+        "grainAxis": "z"
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted ends",
+        "bounds": [
+          [
+            -3.3565,
+            0.3445,
+            -70.065
+          ],
+          [
+            -3.3335,
+            0.4155,
+            -69.595
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "original dimensions",
+        "grainAxis": "z"
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted ends",
+        "bounds": [
+          [
+            -3.2565,
+            0.2545,
+            -70.065
+          ],
+          [
+            -3.2335,
+            0.3255,
+            -69.595
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "original dimensions",
+        "grainAxis": "z"
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted ends",
+        "bounds": [
+          [
+            -3.2565,
+            0.3445,
+            -70.065
+          ],
+          [
+            -3.2335,
+            0.4155,
+            -69.595
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "original dimensions",
+        "grainAxis": "z"
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted ends",
+        "bounds": [
+          [
+            -2.6665,
+            0.2545,
+            -70.065
+          ],
+          [
+            -2.6435,
+            0.3255,
+            -69.595
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "original dimensions",
+        "grainAxis": "z"
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted ends",
+        "bounds": [
+          [
+            -2.6665,
+            0.3445,
+            -70.065
+          ],
+          [
+            -2.6435,
+            0.4155,
+            -69.595
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "original dimensions",
+        "grainAxis": "z"
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted ends",
+        "bounds": [
+          [
+            -2.5665,
+            0.2545,
+            -70.065
+          ],
+          [
+            -2.5435,
+            0.3255,
+            -69.595
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "original dimensions",
+        "grainAxis": "z"
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted ends",
+        "bounds": [
+          [
+            -2.5665,
+            0.3445,
+            -70.065
+          ],
+          [
+            -2.5435,
+            0.4155,
+            -69.595
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "original dimensions",
+        "grainAxis": "z"
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted ends",
+        "bounds": [
+          [
+            -1.9765,
+            0.2545,
+            -70.065
+          ],
+          [
+            -1.9535,
+            0.3255,
+            -69.595
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "original dimensions",
+        "grainAxis": "z"
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates slatted ends",
+        "bounds": [
+          [
+            -1.9765,
+            0.3445,
+            -70.065
+          ],
+          [
+            -1.9535,
+            0.4155,
+            -69.595
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "original dimensions",
+        "grainAxis": "z"
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates cleat",
+        "bounds": [
+          [
+            -3.928,
+            0.19,
+            -70.0452
+          ],
+          [
+            -3.883,
+            0.43,
+            -70.0002
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "original dimensions",
+        "grainAxis": "y"
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates cleat",
+        "bounds": [
+          [
+            -3.928,
+            0.19,
+            -69.6598
+          ],
+          [
+            -3.883,
+            0.43,
+            -69.6148
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "original dimensions",
+        "grainAxis": "y"
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates cleat",
+        "bounds": [
+          [
+            -3.397,
+            0.19,
+            -70.0452
+          ],
+          [
+            -3.352,
+            0.43,
+            -70.0002
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "original dimensions",
+        "grainAxis": "y"
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates cleat",
+        "bounds": [
+          [
+            -3.397,
+            0.19,
+            -69.6598
+          ],
+          [
+            -3.352,
+            0.43,
+            -69.6148
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "original dimensions",
+        "grainAxis": "y"
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates cleat",
+        "bounds": [
+          [
+            -3.238,
+            0.19,
+            -70.0452
+          ],
+          [
+            -3.193,
+            0.43,
+            -70.0002
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "original dimensions",
+        "grainAxis": "y"
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates cleat",
+        "bounds": [
+          [
+            -3.238,
+            0.19,
+            -69.6598
+          ],
+          [
+            -3.193,
+            0.43,
+            -69.6148
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "original dimensions",
+        "grainAxis": "y"
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates cleat",
+        "bounds": [
+          [
+            -2.707,
+            0.19,
+            -70.0452
+          ],
+          [
+            -2.662,
+            0.43,
+            -70.0002
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "original dimensions",
+        "grainAxis": "y"
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates cleat",
+        "bounds": [
+          [
+            -2.707,
+            0.19,
+            -69.6598
+          ],
+          [
+            -2.662,
+            0.43,
+            -69.6148
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "original dimensions",
+        "grainAxis": "y"
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates cleat",
+        "bounds": [
+          [
+            -2.548,
+            0.19,
+            -70.0452
+          ],
+          [
+            -2.503,
+            0.43,
+            -70.0002
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "original dimensions",
+        "grainAxis": "y"
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates cleat",
+        "bounds": [
+          [
+            -2.548,
+            0.19,
+            -69.6598
+          ],
+          [
+            -2.503,
+            0.43,
+            -69.6148
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "original dimensions",
+        "grainAxis": "y"
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates cleat",
+        "bounds": [
+          [
+            -2.017,
+            0.19,
+            -70.0452
+          ],
+          [
+            -1.972,
+            0.43,
+            -70.0002
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "original dimensions",
+        "grainAxis": "y"
+      },
+      {
+        "group": "Komatsu family fruit shop | rear stock crates cleat",
+        "bounds": [
+          [
+            -2.017,
+            0.19,
+            -69.6598
+          ],
+          [
+            -1.972,
+            0.43,
+            -69.6148
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "original dimensions",
+        "grainAxis": "y"
+      },
+      {
+        "group": "Komatsu | mortised under-frame stretcher",
+        "bounds": [
+          [
+            -2.675,
+            0.475,
+            -63.56
+          ],
+          [
+            -2.625,
+            0.529,
+            -63.15
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "connects existing support pair; no altered shelf/price geometry",
+        "grainAxis": "z"
+      },
+      {
+        "group": "Komatsu | mortised under-frame stretcher",
+        "bounds": [
+          [
+            -0.825,
+            0.475,
+            -63.56
+          ],
+          [
+            -0.775,
+            0.529,
+            -63.15
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "connects existing support pair; no altered shelf/price geometry",
+        "grainAxis": "z"
+      },
+      {
+        "group": "Komatsu | mortised under-frame stretcher",
+        "bounds": [
+          [
+            0.525,
+            0.475,
+            -63.56
+          ],
+          [
+            0.575,
+            0.529,
+            -63.15
+          ]
+        ],
+        "chamfer": 0.0015,
+        "physicalChange": "connects existing support pair; no altered shelf/price geometry",
+        "grainAxis": "z"
+      }
+    ],
+    "origin": [
+      -1.1,
+      0.0,
+      -63.19
+    ],
+    "solidReplacements": [
+      [
+        -2.65,
+        -63.56,
+        0.068,
+        0.07,
+        0.9955,
+        0.015,
+        "Komatsu reclaimed timber stand | support 1"
+      ],
+      [
+        -2.65,
+        -63.15,
+        0.068,
+        0.07,
+        0.885,
+        0.015,
+        "Komatsu reclaimed timber stand | support 2"
+      ],
+      [
+        -0.8,
+        -63.56,
+        0.068,
+        0.07,
+        0.9955,
+        0.015,
+        "Komatsu reclaimed timber stand | support 3"
+      ],
+      [
+        -0.8,
+        -63.15,
+        0.068,
+        0.07,
+        0.885,
+        0.015,
+        "Komatsu reclaimed timber stand | support 4"
+      ],
+      [
+        0.55,
+        -63.56,
+        0.068,
+        0.07,
+        0.9955,
+        0.015,
+        "Komatsu reclaimed timber stand | support 5"
+      ],
+      [
+        0.55,
+        -63.15,
+        0.068,
+        0.07,
+        0.885,
+        0.015,
+        "Komatsu reclaimed timber stand | support 6"
+      ]
+    ]
+  },
+  "bytes": 1785580,
+  "adaptedSHA256": "433c06b4496dcfd228521fb20d3146ca9e61b14b76b715ee5088e26e9b3a2d32",
+  "shelfTopHeights": [
+    0.8945,
+    1.0645
+  ],
+  "preservedSemantics": [
+    "Komatsu family fruit shop | paper price card",
+    "Komatsu family fruit shop | price in yen",
+    "Komatsu family fruit shop | store real shelf"
+  ],
+  "removedSolids": [
+    "Komatsu family fruit shop | shop display trestle"
+  ]
+}

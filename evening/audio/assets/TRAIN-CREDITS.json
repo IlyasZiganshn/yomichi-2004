@@ -1,0 +1,94 @@
+{
+  "title": "Railroad Crossing Japan",
+  "author": "MrAuralization",
+  "source": "https://freesound.org/people/MrAuralization/sounds/162068/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "source_file": "https://cdn.freesound.org/previews/162/162068_2843367-hq.mp3",
+  "source_sha256": "56f91ccb7d84c3c249b950ab1460a8bd12eb8543add1aeddc65cc989594f1e79",
+  "outputs": {
+    "crossing-pulse0.mp3": {
+      "start": 2.4,
+      "seconds": 0.442,
+      "edit": "pulse",
+      "fade": [
+        0.009,
+        0.014
+      ],
+      "sha256": "a3f232979b0eb882922ba719e761d8ff70f28ba5f1f4b07b5dd3f07286da1da8",
+      "rms_dbfs": -15.999999999999998,
+      "peak": 0.674319908134867
+    },
+    "crossing-pulse1.mp3": {
+      "start": 2.85,
+      "seconds": 0.442,
+      "edit": "pulse",
+      "fade": [
+        0.009,
+        0.014
+      ],
+      "sha256": "0db8ccf6844a7a8c80e4bbd7b9347fc34396c0b0dc4ac0a87c479456ff52d876",
+      "rms_dbfs": -16.0,
+      "peak": 0.6902337743473143
+    },
+    "crossing-pulse2.mp3": {
+      "start": 3.3,
+      "seconds": 0.442,
+      "edit": "pulse",
+      "fade": [
+        0.009,
+        0.014
+      ],
+      "sha256": "8f70117484020a869b2a2717ebb060ecf0a1de8d59e51c96cd00aef2b2870e5b",
+      "rms_dbfs": -16.0,
+      "peak": 0.698980635110347
+    },
+    "crossing-pulse3.mp3": {
+      "start": 3.75,
+      "seconds": 0.442,
+      "edit": "pulse",
+      "fade": [
+        0.009,
+        0.014
+      ],
+      "sha256": "4b2f72c52aa50a57590cc64cf654e19b22f8e34e55c5dd316d26a2dfc99c2a31",
+      "rms_dbfs": -15.999999999999998,
+      "peak": 0.6689745827730035
+    },
+    "crossing-pulse4.mp3": {
+      "start": 4.2,
+      "seconds": 0.442,
+      "edit": "pulse",
+      "fade": [
+        0.009,
+        0.014
+      ],
+      "sha256": "2de26ece1cb30c16401d46845393beb5ef950d9c714de31fd893e6bbc27a61e6",
+      "rms_dbfs": -16.0,
+      "peak": 0.6681186003496165
+    },
+    "crossing-pulse5.mp3": {
+      "start": 4.66,
+      "seconds": 0.442,
+      "edit": "pulse",
+      "fade": [
+        0.009,
+        0.014
+      ],
+      "sha256": "4a271d4a8a49cdfb876a8ccd65e3a16bd066ccc3589460d6e4f454461571758a",
+      "rms_dbfs": -16.0,
+      "peak": 0.6810123845895846
+    },
+    "crossing-pass.mp3": {
+      "start": 50.0,
+      "seconds": 18.2446875,
+      "edit": "pass",
+      "fade": [
+        0.62,
+        0.9
+      ],
+      "sha256": "169e334e53b4849d32aa99196460e0e3a467cd6a9c010e3786d6c7e634fb2e7d",
+      "rms_dbfs": -23.20079740630209,
+      "peak": 0.8200000000000001
+    }
+  }
+}

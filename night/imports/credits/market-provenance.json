@@ -1,0 +1,176 @@
+[
+  {
+    "id": "market-bento",
+    "title": "Unagyu-bento",
+    "creator": "ddd",
+    "creatorUrl": "https://sketchfab.com/endonoriko",
+    "source": "https://sketchfab.com/3d-models/unagyu-bento-3dc49a977873417088384f5ae78c5a6c",
+    "historicalArchive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-143/3dc49a977873417088384f5ae78c5a6c.glb",
+    "sourceSHA256": "3b2046b8af313f1a7e26b62ea14fae5e31ff397a57059027e26335c580444e24",
+    "adaptedSHA256": "4f18c0b17a2d614c84aa7e4716626a0b541961fe1381b82c74835db6599d2087",
+    "archiveEmbeddedLicense": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "isDownloadableVerified": true,
+    "bytes": 211868,
+    "triangles": 5998,
+    "bounds": [
+      [
+        -0.110107421875,
+        0.0,
+        -0.077392578125
+      ],
+      [
+        0.1099853515625,
+        0.06201171875,
+        0.077392578125
+      ]
+    ],
+    "changes": "Scaled to a physical specimen; grounded, seam-aware simplification preserving the original base-colour and normal maps, quantized and texture-compressed offline. Historic food and packaging retained; local stall placements original."
+  },
+  {
+    "id": "market-goya",
+    "title": "Goya02",
+    "creator": "ddd",
+    "creatorUrl": "https://sketchfab.com/endonoriko",
+    "source": "https://sketchfab.com/3d-models/goya02-d3f5697b227a45ebb3171adb8520c71d",
+    "historicalArchive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-060/d3f5697b227a45ebb3171adb8520c71d.glb",
+    "sourceSHA256": "19f727a59ee5340f4aac304118ffc547fdc0fa982a9486346058f44b05e1d0fe",
+    "adaptedSHA256": "56d94a6aa051e478bf6719cfc814f7703530268ba66b4a8d6b84be5c69318a02",
+    "archiveEmbeddedLicense": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "isDownloadableVerified": true,
+    "bytes": 169680,
+    "triangles": 2898,
+    "bounds": [
+      [
+        -0.1268310546875,
+        0.0,
+        -0.0247802734375
+      ],
+      [
+        0.126953125,
+        0.0328369140625,
+        0.0250244140625
+      ]
+    ],
+    "changes": "Scaled to a physical specimen; grounded, seam-aware simplification preserving the original base-colour and normal maps, quantized and texture-compressed offline. Historic food and packaging retained; local stall placements original."
+  },
+  {
+    "id": "market-kosui",
+    "title": "Japanese Pear (幸水）",
+    "creator": "STUDIO DUCKBILL",
+    "creatorUrl": "https://sketchfab.com/DuckbillStudio",
+    "source": "https://sketchfab.com/3d-models/japanese-pear-4acb1491549f4543a0433e58dd397d96",
+    "historicalArchive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-050/4acb1491549f4543a0433e58dd397d96.glb",
+    "sourceSHA256": "0d67acbb8a94a7ef8400c3a1a090fb08ec2e07cb140d23915506a296d5b572a6",
+    "adaptedSHA256": "e86ba6adeae25cee91ecb5c3625c027212217a3342407bd667a8d3ccc15cfb95",
+    "archiveEmbeddedLicense": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "isDownloadableVerified": true,
+    "bytes": 97652,
+    "triangles": 440,
+    "bounds": [
+      [
+        -0.04736328125,
+        -0.000244140625,
+        -0.045166015625
+      ],
+      [
+        0.0474853515625,
+        0.076416015625,
+        0.044921875
+      ]
+    ],
+    "changes": "Scaled to a physical specimen; grounded, seam-aware simplification preserving the original base-colour and normal maps, quantized and texture-compressed offline. Historic food and packaging retained; local stall placements original."
+  },
+  {
+    "id": "market-lanterns",
+    "title": "Japanese lanterns",
+    "creator": "ddd",
+    "creatorUrl": "https://sketchfab.com/endonoriko",
+    "source": "https://sketchfab.com/3d-models/japanese-lanterns-2223168472a04ad2b20e2f56c2f8626e",
+    "historicalArchive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-118/2223168472a04ad2b20e2f56c2f8626e.glb",
+    "sourceSHA256": "b9189e8e3c242af49f769b122acb7a47913cc0cafdfe814407e749f178a43c9a",
+    "adaptedSHA256": "afd6b7ccd367d5e3649c43a5d164d4addf20a22030644aa38e0e0b241af5c725",
+    "archiveEmbeddedLicense": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "isDownloadableVerified": true,
+    "bytes": 157416,
+    "triangles": 3899,
+    "bounds": [
+      [
+        -0.1658935546875,
+        0.0,
+        -0.16259765625
+      ],
+      [
+        0.166259765625,
+        0.3599853515625,
+        0.163330078125
+      ]
+    ],
+    "changes": "Scaled to a physical specimen; grounded, seam-aware simplification preserving the original base-colour and normal maps, quantized and texture-compressed offline. Historic food and packaging retained; local stall placements original."
+  },
+  {
+    "id": "market-momo",
+    "title": "Japanese Peach",
+    "creator": "STUDIO DUCKBILL",
+    "creatorUrl": "https://sketchfab.com/DuckbillStudio",
+    "source": "https://sketchfab.com/3d-models/japanese-peach-8cf8ce4a480e43dbafa390ae5394c627",
+    "historicalArchive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-155/8cf8ce4a480e43dbafa390ae5394c627.glb",
+    "sourceSHA256": "2acd9162ec3017201b9bfc8304144d15c8827d990d04f548e3feaf0a26285c4d",
+    "adaptedSHA256": "a6fefb0d2ccb21cc850b9b2d70925131413b805aeaf7abb111c19c0f16b6a612",
+    "archiveEmbeddedLicense": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "isDownloadableVerified": true,
+    "bytes": 120264,
+    "triangles": 460,
+    "bounds": [
+      [
+        -0.044921875,
+        -0.000244140625,
+        -0.043212890625
+      ],
+      [
+        0.0450439453125,
+        0.0789794921875,
+        0.0433349609375
+      ]
+    ],
+    "changes": "Scaled to a physical specimen; grounded, seam-aware simplification preserving the original base-colour and normal maps, quantized and texture-compressed offline. Historic food and packaging retained; local stall placements original."
+  },
+  {
+    "id": "market-onigiri",
+    "title": "Onigiri-Japanese rice ball",
+    "creator": "ddd",
+    "creatorUrl": "https://sketchfab.com/endonoriko",
+    "source": "https://sketchfab.com/3d-models/onigiri-japanese-rice-ball-96101ed596804c628ca06b9435c1fbdd",
+    "historicalArchive": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-000/96101ed596804c628ca06b9435c1fbdd.glb",
+    "sourceSHA256": "84b6ecc39cbf89ba20ebfe96dba344db7284cf0a47883c863fc58fdf97dadde4",
+    "adaptedSHA256": "fa93f8012f3ed40104976ebf178c3f44094e30b435d69d01f3d81a101c43d5f2",
+    "archiveEmbeddedLicense": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "isDownloadableVerified": true,
+    "bytes": 219128,
+    "triangles": 3898,
+    "bounds": [
+      [
+        -0.1474609375,
+        -0.0001220703125,
+        -0.0206298828125
+      ],
+      [
+        0.1475830078125,
+        0.06201171875,
+        0.020751953125
+      ]
+    ],
+    "changes": "Scaled to a physical specimen; grounded, seam-aware simplification preserving the original base-colour and normal maps, quantized and texture-compressed offline. Historic food and packaging retained; local stall placements original."
+  }
+]

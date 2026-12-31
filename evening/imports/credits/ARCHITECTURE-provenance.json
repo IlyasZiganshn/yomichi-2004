@@ -1,0 +1,1777 @@
+{
+  "title": "Yomichi CC BY architectural and photographic assets",
+  "license_text": "https://creativecommons.org/licenses/by/4.0/",
+  "models": [
+    {
+      "id": "83dd4074df0046e5849e51af005a8623",
+      "name": "Japanese Apartaments",
+      "author": "terran4627",
+      "author_url": "https://sketchfab.com/terran4627",
+      "page": "https://sketchfab.com/3d-models/japanese-apartaments-83dd4074df0046e5849e51af005a8623",
+      "license": {
+        "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+        "label": "CC Attribution",
+        "fullName": "Creative Commons Attribution",
+        "requirements": "Author must be credited. Commercial use is allowed.",
+        "url": "http://creativecommons.org/licenses/by/4.0/",
+        "slug": "by"
+      },
+      "source": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-143/83dd4074df0046e5849e51af005a8623.glb",
+      "desc": "This is a typical Japanese department of anime or movies, it has several separate parts to be able to paint it to taste",
+      "createdAt": "2022-08-19T21:54:21.898848",
+      "tags": [],
+      "isDownloadable": true,
+      "source_sha256": "a38952d40987066826eacdea038697ccdec884455f4dc757b4dfac2bad178ad9",
+      "source_bytes": 573508,
+      "source_metadata_url": "https://api.sketchfab.com/v3/models/83dd4074df0046e5849e51af005a8623",
+      "adapted_file": "apartments.glb",
+      "adapted_bytes": 380236,
+      "adapted_sha256": "b41c88b064fb401641ab3124cbf6533992101e080e6f7e6c37cf2092d1272d7e",
+      "triangles_before": 9810,
+      "triangles": 9810,
+      "draws": 10,
+      "bounds_min": [
+        -6.074999809265137,
+        0.0,
+        -9.59386157989502
+      ],
+      "bounds_max": [
+        6.074999809265137,
+        5.841646671295166,
+        0.0
+      ],
+      "source_front_angle_degrees": 180,
+      "source_uniform_metric_scale": 0.2473282366991043,
+      "source_pivot_rotated_xyz": [
+        0.09399986267089844,
+        -11.809502601623535,
+        19.39499855041504
+      ],
+      "texture_sources": [],
+      "modifications": "Metric rescale and floor/front pivot, baked transforms, local PBR texture sampling, texture optimization and WebGL batches. No footage, no screenshots or extra music."
+    },
+    {
+      "id": "1367d6766ff444a9a80a8183195ab80b",
+      "name": "Japanese Flower Store",
+      "author": "Siavash Shahlaei",
+      "author_url": "https://sketchfab.com/rxiny",
+      "page": "https://sketchfab.com/3d-models/japanese-flower-store-1367d6766ff444a9a80a8183195ab80b",
+      "license": {
+        "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+        "label": "CC Attribution",
+        "fullName": "Creative Commons Attribution",
+        "requirements": "Author must be credited. Commercial use is allowed.",
+        "url": "http://creativecommons.org/licenses/by/4.0/",
+        "slug": "by"
+      },
+      "source": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-003/1367d6766ff444a9a80a8183195ab80b.glb",
+      "desc": "Minimal japanese flower shop",
+      "createdAt": "2019-12-12T21:07:02.697205",
+      "tags": [
+        "cute",
+        "japan",
+        "lowpoly",
+        "building"
+      ],
+      "isDownloadable": true,
+      "source_sha256": "37304a094b238e553d750ec4634d8828f9a6de87ad70e3b1a8e042e441e46e6f",
+      "source_bytes": 1038188,
+      "source_metadata_url": "https://api.sketchfab.com/v3/models/1367d6766ff444a9a80a8183195ab80b",
+      "adapted_file": "flowers.glb",
+      "adapted_bytes": 626628,
+      "adapted_sha256": "4dd7b2ebb119fd73109264d145358c4188439d392ac83e042c085b526a4432f1",
+      "triangles_before": 10848,
+      "triangles": 10848,
+      "draws": 10,
+      "bounds_min": [
+        -3.0999999046325684,
+        0.0,
+        -6.688776016235352
+      ],
+      "bounds_max": [
+        3.0999999046325684,
+        6.801950454711914,
+        0.0
+      ],
+      "source_front_angle_degrees": -30,
+      "source_uniform_metric_scale": 4.859530448913574,
+      "source_pivot_rotated_xyz": [
+        -0.0325598418712616,
+        -0.01526035275310278,
+        0.862454354763031
+      ],
+      "texture_sources": [],
+      "modifications": "Metric rescale and floor/front pivot, baked transforms, local PBR texture sampling, texture optimization and WebGL batches. Source display base or museum environment removed. No footage, no screenshots or extra music."
+    },
+    {
+      "id": "d70c112324a44ed9ac48da9010bc26b1",
+      "name": "平和会館",
+      "author": "村井宗明 東武トップツアーズ CDO",
+      "author_url": "https://sketchfab.com/muraimuneaki3",
+      "page": "https://sketchfab.com/3d-models/d70c112324a44ed9ac48da9010bc26b1",
+      "license": {
+        "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+        "label": "CC Attribution",
+        "fullName": "Creative Commons Attribution",
+        "requirements": "Author must be credited. Commercial use is allowed.",
+        "url": "http://creativecommons.org/licenses/by/4.0/",
+        "slug": "by"
+      },
+      "source": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-111/d70c112324a44ed9ac48da9010bc26b1.glb",
+      "desc": "北九州市の魚町銀天街　\n　SDGｓを進める商店街\n\nMAP情報＋メタバース＋NFT\n・「MAPベース地域振興情報発信プラットフォーム」大日本印刷株式会社\n・「東武メタバース」東武トップツアーズ株式会社",
+      "createdAt": "2022-09-08T15:16:07.791255",
+      "tags": [
+        "shop",
+        "japanese"
+      ],
+      "isDownloadable": true,
+      "source_sha256": "4a99572db23c7138907d8c90a79669c7f2b397e85d3e5c5705383dd1d7de2ee4",
+      "source_bytes": 14803712,
+      "source_metadata_url": "https://api.sketchfab.com/v3/models/d70c112324a44ed9ac48da9010bc26b1",
+      "adapted_file": "heiwa.glb",
+      "adapted_bytes": 1872668,
+      "adapted_sha256": "88d4db087ea999e3c7fbdce855cd13f446aa2f1af0bb4cd10140f78ca7bd9d1f",
+      "triangles_before": 178924,
+      "triangles": 34357,
+      "draws": 1,
+      "bounds_min": [
+        -2.7997047901153564,
+        0.00026044296100735664,
+        -4.145749092102051
+      ],
+      "bounds_max": [
+        2.7999093532562256,
+        2.915832281112671,
+        0.0
+      ],
+      "source_front_angle_degrees": 0,
+      "source_uniform_metric_scale": 0.9432034492492676,
+      "source_pivot_rotated_xyz": [
+        8.082389831542969e-05,
+        0.009134506806731224,
+        2.1935009956359863
+      ],
+      "texture_sources": [],
+      "modifications": "Metric rescale and floor/front pivot, baked transforms, local PBR texture sampling, texture optimization and WebGL batches. Source display base or museum environment removed. No footage, no screenshots or extra music."
+    },
+    {
+      "id": "d690f83d8e8d48e6a532bebe84901595",
+      "name": "Japanese Residential Home 01",
+      "author": "Morrissey Alexander",
+      "author_url": "https://sketchfab.com/reckzilla",
+      "page": "https://sketchfab.com/3d-models/japanese-residential-home-01-d690f83d8e8d48e6a532bebe84901595",
+      "license": {
+        "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+        "label": "CC Attribution",
+        "fullName": "Creative Commons Attribution",
+        "requirements": "Author must be credited. Commercial use is allowed.",
+        "url": "http://creativecommons.org/licenses/by/4.0/",
+        "slug": "by"
+      },
+      "source": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-139/d690f83d8e8d48e6a532bebe84901595.glb",
+      "desc": "3D Low Poly recreation of a Japanese Style Home. Textured using a shared atlas texture sheet that will be used on several more buildings. Textures are PBR and realistic in style. Keep your eyes open for a video on how to utilize the texture atlas sheet yourself!",
+      "createdAt": "2019-05-22T17:48:02.726043",
+      "tags": [
+        "assets",
+        "japan",
+        "textures",
+        "3dart",
+        "alexander",
+        "atlas",
+        "ready",
+        "single",
+        "realistic",
+        "low-poly-model",
+        "asset",
+        "3d",
+        "texture",
+        "pbr",
+        "low",
+        "poly",
+        "model",
+        "house",
+        "building",
+        "japanese",
+        "morrissey"
+      ],
+      "isDownloadable": true,
+      "source_sha256": "4b9da064413b82ac366eca50b2de1362e4d80325e47df6243a91fc383926130e",
+      "source_bytes": 3143056,
+      "source_metadata_url": "https://api.sketchfab.com/v3/models/d690f83d8e8d48e6a532bebe84901595",
+      "adapted_file": "house1.glb",
+      "adapted_bytes": 463220,
+      "adapted_sha256": "32e0b86e10e10d76591f151e9e5e620d65ff82db6a697f52165b3961c6101867",
+      "triangles_before": 1665,
+      "triangles": 1663,
+      "draws": 1,
+      "bounds_min": [
+        -2.825000047683716,
+        0.0,
+        -6.413815021514893
+      ],
+      "bounds_max": [
+        2.825000047683716,
+        5.67934513092041,
+        0.0
+      ],
+      "source_front_angle_degrees": 90,
+      "source_uniform_metric_scale": 0.006962541025131941,
+      "source_pivot_rotated_xyz": [
+        0.0,
+        -1.934112548828125,
+        460.59442138671875
+      ],
+      "texture_sources": [],
+      "modifications": "Metric rescale and floor/front pivot, baked transforms, local PBR texture sampling, texture optimization and WebGL batches. No footage, no screenshots or extra music."
+    },
+    {
+      "id": "c31697f09152453cb3ed215482e7a810",
+      "name": "Japanese Residential Home 02",
+      "author": "Morrissey Alexander",
+      "author_url": "https://sketchfab.com/reckzilla",
+      "page": "https://sketchfab.com/3d-models/japanese-residential-home-02-c31697f09152453cb3ed215482e7a810",
+      "license": {
+        "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+        "label": "CC Attribution",
+        "fullName": "Creative Commons Attribution",
+        "requirements": "Author must be credited. Commercial use is allowed.",
+        "url": "http://creativecommons.org/licenses/by/4.0/",
+        "slug": "by"
+      },
+      "source": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-133/c31697f09152453cb3ed215482e7a810.glb",
+      "desc": "3D Low Poly recreation of a Japanese Style Home. Textured using a shared atlas texture sheet that will be used on several more buildings. Textures are PBR and realistic in style. Keep your eyes open for a video on how to utilize the texture atlas sheet yourself! There is no interior and there are no plans for interiors.",
+      "createdAt": "2019-05-22T18:15:28.902980",
+      "tags": [
+        "assets",
+        "japan",
+        "3dart",
+        "atlas",
+        "low-poly-model",
+        "game",
+        "3d",
+        "art",
+        "texture",
+        "pbr",
+        "gameart",
+        "low",
+        "poly",
+        "house",
+        "japanese"
+      ],
+      "isDownloadable": true,
+      "source_sha256": "72a828d0624ff73d9c4441010637255db1f38be521634562f2892d66c9bdbf1f",
+      "source_bytes": 3157272,
+      "source_metadata_url": "https://api.sketchfab.com/v3/models/c31697f09152453cb3ed215482e7a810",
+      "adapted_file": "house2.glb",
+      "adapted_bytes": 451200,
+      "adapted_sha256": "f2c18e4e9c8db2b669918e165b703b795a2c31b9b81f2f6b81c4f634db2d4ea0",
+      "triangles_before": 1996,
+      "triangles": 1996,
+      "draws": 1,
+      "bounds_min": [
+        -2.799999952316284,
+        0.0,
+        -7.606384754180908
+      ],
+      "bounds_max": [
+        2.799999952316284,
+        6.549273490905762,
+        0.0
+      ],
+      "source_front_angle_degrees": 90,
+      "source_uniform_metric_scale": 0.009316893294453621,
+      "source_pivot_rotated_xyz": [
+        0.0,
+        -0.22655487060546875,
+        408.20391845703125
+      ],
+      "texture_sources": [],
+      "modifications": "Metric rescale and floor/front pivot, baked transforms, local PBR texture sampling, texture optimization and WebGL batches. No footage, no screenshots or extra music."
+    },
+    {
+      "id": "1c53f4f37fc44c32a8874464025aea48",
+      "name": "Japanese Residential Home 03",
+      "author": "Morrissey Alexander",
+      "author_url": "https://sketchfab.com/reckzilla",
+      "page": "https://sketchfab.com/3d-models/japanese-residential-home-03-1c53f4f37fc44c32a8874464025aea48",
+      "license": {
+        "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+        "label": "CC Attribution",
+        "fullName": "Creative Commons Attribution",
+        "requirements": "Author must be credited. Commercial use is allowed.",
+        "url": "http://creativecommons.org/licenses/by/4.0/",
+        "slug": "by"
+      },
+      "source": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-123/1c53f4f37fc44c32a8874464025aea48.glb",
+      "desc": "UPDATE: I will make some more of these but I plan to improve the quality. Thank you all for the likes!\n\n3D Low Poly recreation of a Japanese Style Home. Textured using a shared atlas texture sheet that will be used on several more buildings. Textures are PBR and realistic in style. Keep your eyes open for a video on how to utilize the texture atlas sheet yourself! There is no interior and there are no plans for interiors.",
+      "createdAt": "2019-06-19T16:53:41.525432",
+      "tags": [
+        "assets",
+        "japan",
+        "3dart",
+        "nihon",
+        "game",
+        "art",
+        "lowpoly",
+        "gameart",
+        "low",
+        "poly",
+        "mobile",
+        "house"
+      ],
+      "isDownloadable": true,
+      "source_sha256": "9a79f2b6e35dbad3a5a81c1577ed971aa809168f7e0e803eb19c7770f27172e8",
+      "source_bytes": 3262424,
+      "source_metadata_url": "https://api.sketchfab.com/v3/models/1c53f4f37fc44c32a8874464025aea48",
+      "adapted_file": "house3.glb",
+      "adapted_bytes": 501392,
+      "adapted_sha256": "758e5d8d164a21c203d97c46f20f53c8bc195f7b11f51aeed08009dd8a5f2801",
+      "triangles_before": 2350,
+      "triangles": 2350,
+      "draws": 1,
+      "bounds_min": [
+        -4.550000190734863,
+        0.0,
+        -9.382548332214355
+      ],
+      "bounds_max": [
+        4.550000190734863,
+        5.628487586975098,
+        0.0
+      ],
+      "source_front_angle_degrees": 90,
+      "source_uniform_metric_scale": 0.007948494516313076,
+      "source_pivot_rotated_xyz": [
+        239.4720001220703,
+        0.39947420358657837,
+        372.8275146484375
+      ],
+      "texture_sources": [],
+      "modifications": "Metric rescale and floor/front pivot, baked transforms, local PBR texture sampling, texture optimization and WebGL batches. No footage, no screenshots or extra music."
+    },
+    {
+      "id": "58a9edfc71ab4adc869061d4e5e862d1",
+      "name": "[DAE] Final Assignment Milestone: House",
+      "author": "Joan Tieu",
+      "author_url": "https://sketchfab.com/JoanTieu",
+      "page": "https://sketchfab.com/3d-models/dae-final-assignment-milestone-house-58a9edfc71ab4adc869061d4e5e862d1",
+      "license": {
+        "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+        "label": "CC Attribution",
+        "fullName": "Creative Commons Attribution",
+        "requirements": "Author must be credited. Commercial use is allowed.",
+        "url": "http://creativecommons.org/licenses/by/4.0/",
+        "slug": "by"
+      },
+      "source": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-159/58a9edfc71ab4adc869061d4e5e862d1.glb",
+      "desc": "For my Endassignment Diorama a japanese traditional House as my Mainbuilding",
+      "createdAt": "2021-12-16T22:52:38.047573",
+      "tags": [
+        "asian",
+        "tradition",
+        "house",
+        "japanese"
+      ],
+      "isDownloadable": true,
+      "source_sha256": "b55036705b646b8f51d931bef67f0378aadb49c328f102c1b0e2d0caf005b690",
+      "source_bytes": 4040756,
+      "source_metadata_url": "https://api.sketchfab.com/v3/models/58a9edfc71ab4adc869061d4e5e862d1",
+      "adapted_file": "inn.glb",
+      "adapted_bytes": 2189444,
+      "adapted_sha256": "55ac1bd6fd88ec9da060c49bdcead89d8c64e0d0d5bb4854d8d836dfe6d32aa1",
+      "triangles_before": 5411,
+      "triangles": 5411,
+      "draws": 8,
+      "bounds_min": [
+        -3.6500000953674316,
+        0.0,
+        -5.14314079284668
+      ],
+      "bounds_max": [
+        3.6500000953674316,
+        3.97890567779541,
+        0.0
+      ],
+      "source_front_angle_degrees": 0,
+      "source_uniform_metric_scale": 0.4802028238773346,
+      "source_pivot_rotated_xyz": [
+        -0.9750664234161377,
+        -0.14983204007148743,
+        2.975602865219116
+      ],
+      "texture_sources": [],
+      "modifications": "Metric rescale and floor/front pivot, baked transforms, local PBR texture sampling, texture optimization and WebGL batches. No footage, no screenshots or extra music."
+    },
+    {
+      "id": "1eb730eb199b4d4290bbdbfc52b50794",
+      "name": "Cityscene Kyoto: Modern Karate Dojo",
+      "author": "Mikail Karaca",
+      "author_url": "https://sketchfab.com/Xavaltir",
+      "page": "https://sketchfab.com/3d-models/cityscene-kyoto-modern-karate-dojo-1eb730eb199b4d4290bbdbfc52b50794",
+      "license": {
+        "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+        "label": "CC Attribution",
+        "fullName": "Creative Commons Attribution",
+        "requirements": "Author must be credited. Commercial use is allowed.",
+        "url": "http://creativecommons.org/licenses/by/4.0/",
+        "slug": "by"
+      },
+      "source": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-066/1eb730eb199b4d4290bbdbfc52b50794.glb",
+      "desc": "This is a house i made for my Kyoto Cityscene, the goal was to work in the style of half life and not to have stylized work. Ive been working on this for a while now but i'm pretty satisfied with the results. This is what my progress of 4 months looks like :)\n\nIf you enjoy this model, please check out my other models on my profile and my cityscene where this model will be featured.",
+      "createdAt": "2020-01-27T06:02:30.815261",
+      "tags": [
+        "dae",
+        "cityscene",
+        "Kyoto",
+        "daehowest",
+        "2020",
+        "igp",
+        "halflife2",
+        "3dsmax",
+        "house",
+        "daehowest2019-2020",
+        "cityscene-dae-kyoto"
+      ],
+      "isDownloadable": true,
+      "source_sha256": "1cb6351ca274769e0a1f64dd51977923e4895301c59fbf8872e195f1c5d19590",
+      "source_bytes": 7349520,
+      "source_metadata_url": "https://api.sketchfab.com/v3/models/1eb730eb199b4d4290bbdbfc52b50794",
+      "adapted_file": "kyodojo.glb",
+      "adapted_bytes": 3692128,
+      "adapted_sha256": "ef599042140727e689990a97aa1f77156900659f7e91969e0cfbeec72246bead",
+      "triangles_before": 4558,
+      "triangles": 4558,
+      "draws": 16,
+      "bounds_min": [
+        -4.474999904632568,
+        0.0,
+        -8.405912399291992
+      ],
+      "bounds_max": [
+        4.474999904632568,
+        5.9570183753967285,
+        0.0
+      ],
+      "source_front_angle_degrees": 0,
+      "source_uniform_metric_scale": 9.320273399353027,
+      "source_pivot_rotated_xyz": [
+        0.2902354300022125,
+        -0.07843318581581116,
+        0.05104205384850502
+      ],
+      "texture_sources": [],
+      "modifications": "Metric rescale and floor/front pivot, baked transforms, local PBR texture sampling, texture optimization and WebGL batches. No footage, no screenshots or extra music."
+    },
+    {
+      "id": "4a1896335609420c8b581f55b526a544",
+      "name": "Kyoto Cityscene: Old Manga | Internet Cafe",
+      "author": "Mikail Karaca",
+      "author_url": "https://sketchfab.com/Xavaltir",
+      "page": "https://sketchfab.com/3d-models/kyoto-cityscene-old-manga-internet-cafe-4a1896335609420c8b581f55b526a544",
+      "license": {
+        "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+        "label": "CC Attribution",
+        "fullName": "Creative Commons Attribution",
+        "requirements": "Author must be credited. Commercial use is allowed.",
+        "url": "http://creativecommons.org/licenses/by/4.0/",
+        "slug": "by"
+      },
+      "source": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-093/4a1896335609420c8b581f55b526a544.glb",
+      "desc": "This is a house i made for my Kyoto Cityscene, the goal was to work in the style of half life and not to have stylized work. Ive been working on this for a while now but i’m pretty satisfied with the results. This is what my progress of 4 months looks like :)\n\nIf you enjoy this model, please check out my other models on my profile and my cityscene where this model will be featured.",
+      "createdAt": "2020-01-27T17:33:10.135321",
+      "tags": [
+        "dae",
+        "cityscene",
+        "Kyoto",
+        "daehowest",
+        "2020",
+        "igp",
+        "halflife2",
+        "daehowest2019-2020",
+        "kyoto-japan-cityscene",
+        "cityscene-dae-kyoto",
+        "kyoto-cityscene-howest-dae-japan",
+        "cityscene-3dlowpoly"
+      ],
+      "isDownloadable": true,
+      "source_sha256": "8a0f6b647eb0c4da30fa4b67477a729e0747ef86434e57facec8b46e145cd6c4",
+      "source_bytes": 8554240,
+      "source_metadata_url": "https://api.sketchfab.com/v3/models/4a1896335609420c8b581f55b526a544",
+      "adapted_file": "kyomanga.glb",
+      "adapted_bytes": 4523212,
+      "adapted_sha256": "1029d2d01bf00b8dc4fa741b37fe8d58699be4a7cfc827e4a8e897df6bbe4054",
+      "triangles_before": 1736,
+      "triangles": 1736,
+      "draws": 14,
+      "bounds_min": [
+        -3.325000047683716,
+        0.0,
+        -7.503018856048584
+      ],
+      "bounds_max": [
+        3.325000047683716,
+        7.33708381652832,
+        0.0
+      ],
+      "source_front_angle_degrees": 0,
+      "source_uniform_metric_scale": 0.009898772463202477,
+      "source_pivot_rotated_xyz": [
+        306.2204284667969,
+        -15.419190406799316,
+        101.1033935546875
+      ],
+      "texture_sources": [],
+      "modifications": "Metric rescale and floor/front pivot, baked transforms, local PBR texture sampling, texture optimization and WebGL batches. No footage, no screenshots or extra music."
+    },
+    {
+      "id": "219daec3b3bc443cba6fd350eba5cbf4",
+      "name": "Kyoto Cityscene: Restaurant",
+      "author": "Mikail Karaca",
+      "author_url": "https://sketchfab.com/Xavaltir",
+      "page": "https://sketchfab.com/3d-models/kyoto-cityscene-restaurant-219daec3b3bc443cba6fd350eba5cbf4",
+      "license": {
+        "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+        "label": "CC Attribution",
+        "fullName": "Creative Commons Attribution",
+        "requirements": "Author must be credited. Commercial use is allowed.",
+        "url": "http://creativecommons.org/licenses/by/4.0/",
+        "slug": "by"
+      },
+      "source": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-092/219daec3b3bc443cba6fd350eba5cbf4.glb",
+      "desc": "This is a house i made for my Kyoto Cityscene, the goal was to work in the style of half life and not to have stylized work. Ive been working on this for a while now but i’m pretty satisfied with the results. This is what my progress of 4 months looks like :)\n\nIf you enjoy this model, please check out my other models on my profile and my cityscene where this model will be featured.",
+      "createdAt": "2020-01-27T16:49:26.889553",
+      "tags": [
+        "dae",
+        "cityscene",
+        "Kyoto",
+        "daehowest",
+        "2020",
+        "igp",
+        "halflife2",
+        "3dsmax",
+        "kyoto-japan-cityscene",
+        "cityscene-dae-kyoto",
+        "kyoto-cityscene-howest-dae-japan",
+        "cityscene-3dlowpoly"
+      ],
+      "isDownloadable": true,
+      "source_sha256": "2cba0b63f3031db559d9863c150553bbf7dac8a95e078373bab8477767ed8ace",
+      "source_bytes": 8069172,
+      "source_metadata_url": "https://api.sketchfab.com/v3/models/219daec3b3bc443cba6fd350eba5cbf4",
+      "adapted_file": "kyorest.glb",
+      "adapted_bytes": 2973116,
+      "adapted_sha256": "bb583fffbca795eee93c2d1dd30d19c0a14f09869f90bafa30dee3483a02a7b2",
+      "triangles_before": 1700,
+      "triangles": 1700,
+      "draws": 13,
+      "bounds_min": [
+        -4.175000190734863,
+        0.0,
+        -7.721656799316406
+      ],
+      "bounds_max": [
+        4.175000190734863,
+        6.116689682006836,
+        0.0
+      ],
+      "source_front_angle_degrees": 0,
+      "source_uniform_metric_scale": 0.009837708435952663,
+      "source_pivot_rotated_xyz": [
+        69.58102416992188,
+        -3.9003143310546875,
+        59.59041213989258
+      ],
+      "texture_sources": [],
+      "modifications": "Metric rescale and floor/front pivot, baked transforms, local PBR texture sampling, texture optimization and WebGL batches. No footage, no screenshots or extra music."
+    },
+    {
+      "id": "b29af0089ec64705992db7d052dd25ca",
+      "name": "House",
+      "author": "Tired_Jacs",
+      "author_url": "https://sketchfab.com/Tired_Jacs",
+      "page": "https://sketchfab.com/3d-models/house-b29af0089ec64705992db7d052dd25ca",
+      "license": {
+        "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+        "label": "CC Attribution",
+        "fullName": "Creative Commons Attribution",
+        "requirements": "Author must be credited. Commercial use is allowed.",
+        "url": "http://creativecommons.org/licenses/by/4.0/",
+        "slug": "by"
+      },
+      "source": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-011/b29af0089ec64705992db7d052dd25ca.glb",
+      "desc": "A small house inspired by Machiya townhomes made for Assignment 6 of DIG 4780C for UCF.",
+      "createdAt": "2021-04-26T13:54:48.749018",
+      "tags": [
+        "amateur",
+        "japanese-house",
+        "substancepainter",
+        "substance",
+        "maya",
+        "house",
+        "japanese",
+        "machiya"
+      ],
+      "isDownloadable": true,
+      "source_sha256": "54d6999f945403294935c425229d615658b60eb755814e9b77bb0f9f6dd2af07",
+      "source_bytes": 15686976,
+      "source_metadata_url": "https://api.sketchfab.com/v3/models/b29af0089ec64705992db7d052dd25ca",
+      "adapted_file": "machiya.glb",
+      "adapted_bytes": 3226572,
+      "adapted_sha256": "3487a562b1e49441f1c4ae1e4dce4d7d1c84db57a212d509448c2f277a4c3ef3",
+      "triangles_before": 131868,
+      "triangles": 42713,
+      "draws": 10,
+      "bounds_min": [
+        -3.0,
+        0.0,
+        -6.012004375457764
+      ],
+      "bounds_max": [
+        3.0,
+        6.351912021636963,
+        0.0
+      ],
+      "source_front_angle_degrees": 180,
+      "source_uniform_metric_scale": 0.8732051849365234,
+      "source_pivot_rotated_xyz": [
+        -0.009768247604370117,
+        0.028421830385923386,
+        4.013293743133545
+      ],
+      "texture_sources": [],
+      "modifications": "Metric rescale and floor/front pivot, baked transforms, local PBR texture sampling, texture optimization and WebGL batches. No footage, no screenshots or extra music."
+    },
+    {
+      "id": "78396a70304b412d9bc8e3955891f6cd",
+      "name": "Japanese Store",
+      "author": "Nick.Stark",
+      "author_url": "https://sketchfab.com/Nick.Stark",
+      "page": "https://sketchfab.com/3d-models/japanese-store-78396a70304b412d9bc8e3955891f6cd",
+      "license": {
+        "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+        "label": "CC Attribution",
+        "fullName": "Creative Commons Attribution",
+        "requirements": "Author must be credited. Commercial use is allowed.",
+        "url": "http://creativecommons.org/licenses/by/4.0/",
+        "slug": "by"
+      },
+      "source": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-038/78396a70304b412d9bc8e3955891f6cd.glb",
+      "desc": "Made in Blender and Textured in Substance Painter.  Reference used off of Art Station.",
+      "createdAt": "2018-03-26T21:35:31.970049",
+      "tags": [
+        "substance",
+        "blender",
+        "building",
+        "japanese"
+      ],
+      "isDownloadable": true,
+      "source_sha256": "766b9e2e626d06c492bc286811e8148f894c0f7a69b2a6f9895dc552ae8c7bfa",
+      "source_bytes": 2864008,
+      "source_metadata_url": "https://api.sketchfab.com/v3/models/78396a70304b412d9bc8e3955891f6cd",
+      "adapted_file": "store.glb",
+      "adapted_bytes": 1397520,
+      "adapted_sha256": "8ba7200c66cf4c0c789eba0778ed37b044607c9ae7b61b84d69f49f33bfc120e",
+      "triangles_before": 6192,
+      "triangles": 6192,
+      "draws": 1,
+      "bounds_min": [
+        -2.174999952316284,
+        0.0,
+        -6.996745586395264
+      ],
+      "bounds_max": [
+        2.174999952316284,
+        6.9410552978515625,
+        0.0
+      ],
+      "source_front_angle_degrees": 0,
+      "source_uniform_metric_scale": 0.017562294378876686,
+      "source_pivot_rotated_xyz": [
+        154.1637725830078,
+        8.770025253295898,
+        601.5000610351562
+      ],
+      "texture_sources": [],
+      "modifications": "Metric rescale and floor/front pivot, baked transforms, local PBR texture sampling, texture optimization and WebGL batches. No footage, no screenshots or extra music."
+    },
+    {
+      "id": "9b3c5076541148fca229edeb1a1b07ef",
+      "name": "Japanese Restaurant",
+      "author": "annzep",
+      "author_url": "https://sketchfab.com/annzep",
+      "page": "https://sketchfab.com/3d-models/japanese-restaurant-9b3c5076541148fca229edeb1a1b07ef",
+      "license": {
+        "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+        "label": "CC Attribution",
+        "fullName": "Creative Commons Attribution",
+        "requirements": "Author must be credited. Commercial use is allowed.",
+        "url": "http://creativecommons.org/licenses/by/4.0/",
+        "slug": "by"
+      },
+      "source": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-126/9b3c5076541148fca229edeb1a1b07ef.glb",
+      "desc": "",
+      "createdAt": "2019-11-22T13:23:00.043289",
+      "tags": [
+        "japan",
+        "restaurant",
+        "japanese-food",
+        "xyz-school",
+        "japanese",
+        "xyzhomework"
+      ],
+      "isDownloadable": true,
+      "source_sha256": "a52037c3597388e4dd0c6dd9092b4ffe559a74ea8b6aa0a01fe9965d1ea01ac4",
+      "source_bytes": 6098056,
+      "source_metadata_url": "https://api.sketchfab.com/v3/models/9b3c5076541148fca229edeb1a1b07ef",
+      "adapted_file": "takeout.glb",
+      "adapted_bytes": 1897184,
+      "adapted_sha256": "f2ac8b538909b207c931d37673a41ab6adb62055ff402964c1d7ae81bb1e5f25",
+      "triangles_before": 115268,
+      "triangles": 52781,
+      "draws": 48,
+      "bounds_min": [
+        -2.9000000953674316,
+        0.0,
+        -4.294675827026367
+      ],
+      "bounds_max": [
+        2.9000000953674316,
+        3.7002828121185303,
+        0.0
+      ],
+      "source_front_angle_degrees": 0,
+      "source_uniform_metric_scale": 0.2942328453063965,
+      "source_pivot_rotated_xyz": [
+        0.20167160034179688,
+        -0.16393999755382538,
+        6.450360298156738
+      ],
+      "texture_sources": [],
+      "modifications": "Metric rescale and floor/front pivot, baked transforms, local PBR texture sampling, texture optimization and WebGL batches. No footage, no screenshots or extra music."
+    },
+    {
+      "id": "782403f71c8b48bc878e28c19dd8d20d",
+      "name": "Japanese low poly building",
+      "author": "NemerionRae",
+      "author_url": "https://sketchfab.com/NemerionRae",
+      "page": "https://sketchfab.com/3d-models/japanese-low-poly-building-782403f71c8b48bc878e28c19dd8d20d",
+      "license": {
+        "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+        "label": "CC Attribution",
+        "fullName": "Creative Commons Attribution",
+        "requirements": "Author must be credited. Commercial use is allowed.",
+        "url": "http://creativecommons.org/licenses/by/4.0/",
+        "slug": "by"
+      },
+      "source": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-119/782403f71c8b48bc878e28c19dd8d20d.glb",
+      "desc": "Low poly japanese building that I created while studying Blender.",
+      "createdAt": "2022-03-27T12:20:05.654879",
+      "tags": [
+        "japan",
+        "store",
+        "archetecture",
+        "diorama",
+        "traditional",
+        "wooden-house",
+        "low-poly",
+        "blender",
+        "lowpoly",
+        "low",
+        "poly",
+        "house",
+        "building",
+        "street",
+        "shop",
+        "japanese"
+      ],
+      "isDownloadable": true,
+      "source_sha256": "6fa5f57e2666dd244a137c4512b9d4d5af5f70cd8c3287d6c0c108096051fe26",
+      "source_bytes": 12278052,
+      "source_metadata_url": "https://api.sketchfab.com/v3/models/782403f71c8b48bc878e28c19dd8d20d",
+      "adapted_file": "timber.glb",
+      "adapted_bytes": 1935080,
+      "adapted_sha256": "023b4ce0207603a131950734a33fb63dabaf2cf56424a33645bcee047c8660c7",
+      "triangles_before": 264881,
+      "triangles": 51484,
+      "draws": 20,
+      "bounds_min": [
+        -2.200000047683716,
+        0.0,
+        -4.969836235046387
+      ],
+      "bounds_max": [
+        2.200000047683716,
+        5.035643577575684,
+        0.0
+      ],
+      "source_front_angle_degrees": 90,
+      "source_uniform_metric_scale": 0.87095707654953,
+      "source_pivot_rotated_xyz": [
+        0.0,
+        0.26553210616111755,
+        3.1129462718963623
+      ],
+      "texture_sources": [],
+      "modifications": "Metric rescale and floor/front pivot, baked transforms, local PBR texture sampling, texture optimization and WebGL batches. No footage, no screenshots or extra music."
+    },
+    {
+      "id": "2f1124bd921540d7816391f79eb436ea",
+      "name": "Japanese Village House",
+      "author": "tris.blend",
+      "author_url": "https://sketchfab.com/tris09",
+      "page": "https://sketchfab.com/3d-models/japanese-village-house-2f1124bd921540d7816391f79eb436ea",
+      "license": {
+        "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+        "label": "CC Attribution",
+        "fullName": "Creative Commons Attribution",
+        "requirements": "Author must be credited. Commercial use is allowed.",
+        "url": "http://creativecommons.org/licenses/by/4.0/",
+        "slug": "by"
+      },
+      "source": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-062/2f1124bd921540d7816391f79eb436ea.glb",
+      "desc": "Just a quick practice made in a few hours. Not realistic (as this is a mashed together version of many collected reference images) and definitely not optimized but maybe someone will find this useful. :)\n\nOpen for everyone, for everything. **CC** **Attribution**",
+      "createdAt": "2022-03-29T19:48:40.788646",
+      "tags": [
+        "urban",
+        "asia",
+        "asian",
+        "old",
+        "woodenhouse",
+        "edo-period",
+        "house",
+        "wood",
+        "building",
+        "village",
+        "japanese"
+      ],
+      "isDownloadable": true,
+      "source_sha256": "b630687308410ad72ed97c4a5e42c0696058ac2e49e06601849cf95a2b3cbe2a",
+      "source_bytes": 15772220,
+      "source_metadata_url": "https://api.sketchfab.com/v3/models/2f1124bd921540d7816391f79eb436ea",
+      "adapted_file": "village.glb",
+      "adapted_bytes": 7190032,
+      "adapted_sha256": "07f25108bea762924a935480712a19a26ba956118642333b4fd4409593e31f8e",
+      "triangles_before": 344452,
+      "triangles": 112815,
+      "draws": 6,
+      "bounds_min": [
+        -4.550000190734863,
+        0.0,
+        -6.055375099182129
+      ],
+      "bounds_max": [
+        4.550000190734863,
+        3.9486353397369385,
+        0.0
+      ],
+      "source_front_angle_degrees": 0,
+      "source_uniform_metric_scale": 0.7978953123092651,
+      "source_pivot_rotated_xyz": [
+        -0.01273345947265625,
+        -0.14099931716918945,
+        4.116275310516357
+      ],
+      "texture_sources": [
+        "beige_wall_001",
+        "grey_roof_tiles",
+        "japanese_cedar_planks",
+        "japanese_wooden_wall",
+        "plastered_wall"
+      ],
+      "modifications": "Metric rescale and floor/front pivot, baked transforms, local PBR texture sampling, texture optimization and WebGL batches. Original roof, wood, foundations and glazing remapped with metric, tileable photographic CC0 materials. No footage, no screenshots or extra music."
+    },
+    {
+      "adapted_file": "chuo-open.glb",
+      "name": "Restored merchant house + walk-in matted tatami receiving room",
+      "sources": [
+        {
+          "id": "72a5c25fb9dc42ebb82004a0c72af5a3",
+          "name": "Chuo Store",
+          "author": "gabriel.lugarinho",
+          "author_url": "https://sketchfab.com/gabriel.lugarinho",
+          "page": "https://sketchfab.com/3d-models/chuo-store-72a5c25fb9dc42ebb82004a0c72af5a3",
+          "license": {
+            "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution",
+            "fullName": "Creative Commons Attribution",
+            "requirements": "Author must be credited. Commercial use is allowed.",
+            "url": "http://creativecommons.org/licenses/by/4.0/",
+            "slug": "by"
+          },
+          "source": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-026/72a5c25fb9dc42ebb82004a0c72af5a3.glb",
+          "desc": "Japanese House modeled in blender - No Texture yet\n\nModel based on Store building found at Chuo in Tokyo. Google Street View was used for reference.",
+          "createdAt": "2021-04-09T13:17:53.564354",
+          "tags": [
+            "tokyo",
+            "architecture",
+            "3d",
+            "blender",
+            "house",
+            "japanese"
+          ],
+          "isDownloadable": true,
+          "source_sha256": "33aaf31184f2f1a34cba03beea36da641c9e05ba70895860c49cd00093d87645",
+          "source_bytes": 20017804,
+          "source_metadata_url": "https://api.sketchfab.com/v3/models/72a5c25fb9dc42ebb82004a0c72af5a3",
+          "adapted_file": "chuo.glb",
+          "adapted_bytes": 7883352,
+          "adapted_sha256": "d854eda18db9167ac0034422090c14e0128ea77e0e16cd63b9fe1c4fd045604a",
+          "triangles_before": 427934,
+          "triangles": 157473,
+          "draws": 7,
+          "bounds_min": [
+            -4.024594783782959,
+            0.0,
+            -4.754080295562744
+          ],
+          "bounds_max": [
+            4.023323059082031,
+            7.617528438568115,
+            -1.9201456424866592e-08
+          ],
+          "source_front_angle_degrees": 0,
+          "source_uniform_metric_scale": 0.6442939639091492,
+          "source_pivot_rotated_xyz": [
+            1.7379956245422363,
+            -0.12299466133117676,
+            0.41450032591819763
+          ],
+          "texture_sources": [
+            "concrete_floor_02",
+            "grey_roof_tiles",
+            "japanese_cedar_planks",
+            "japanese_wooden_wall",
+            "plastered_wall"
+          ],
+          "modifications": "Metric rescale and floor/front pivot, baked transforms, local PBR texture sampling, texture optimization and WebGL batches. Original roof, wood, foundations and glazing remapped with metric, tileable photographic CC0 materials. Source display base or museum environment removed. No footage, no screenshots or extra music."
+        },
+        {
+          "id": "bf21c91be2d149aab7f2d96b3a1cf5b9",
+          "name": "Alcove in an old house",
+          "author": "seirogan",
+          "author_url": "https://sketchfab.com/seirogan",
+          "page": "https://sketchfab.com/3d-models/alcove-in-an-old-house-bf21c91be2d149aab7f2d96b3a1cf5b9",
+          "license": {
+            "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+            "label": "CC Attribution",
+            "fullName": "Creative Commons Attribution",
+            "requirements": "Author must be credited. Commercial use is allowed.",
+            "url": "http://creativecommons.org/licenses/by/4.0/",
+            "slug": "by"
+          },
+          "source": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-073/bf21c91be2d149aab7f2d96b3a1cf5b9.glb",
+          "desc": "Alcove in an old house scans with iPhone12 Pro\n\nIchinoe Nanushi Yashiki is the residence of the Tajima family, who established new rice fields in this area in the early Edo period. The Tajima family had been the masters of the Ichinoe rice fields for generations.\n\nThe current main building was reconstructed during the An'ei era (1772-1780), but the house with its forest and moat still retains its original appearance.\nThe grounds and the main building are open to the public, and various events are held according to the season.\n\nIchinoe Nanushi Yashiki\n2-21-20 Harue-cho, Edogawa-ku\n\n![](https://pbs.twimg.com/media/E5BTyCXVcAAVnM_?format=jpg&name=large)",
+          "createdAt": "2021-06-17T07:24:09.467362",
+          "tags": [
+            "iphone",
+            "japan",
+            "lidar",
+            "apple",
+            "tokyo",
+            "alcove",
+            "japanese-culture",
+            "japanese-heritages",
+            "iphone12pro"
+          ],
+          "isDownloadable": true,
+          "source_sha256": "77e20bca90819756fe293849b1b7e6b3d41ad69c56676ac8812208a97d984946",
+          "source_bytes": 19835440,
+          "source_metadata_url": "https://api.sketchfab.com/v3/models/bf21c91be2d149aab7f2d96b3a1cf5b9",
+          "adapted_file": "alcove.glb",
+          "adapted_bytes": 1720000,
+          "adapted_sha256": "22257deb0965019054c7d38080321d05cca903f9773d15644b4f0e65297d1e2d",
+          "triangles_before": 640144,
+          "triangles": 47537,
+          "draws": 1,
+          "bounds_min": [
+            -2.1990396976470947,
+            0.0,
+            -5.453426837921143
+          ],
+          "bounds_max": [
+            2.200000047683716,
+            2.369969367980957,
+            -0.01056299451738596
+          ],
+          "source_front_angle_degrees": 180,
+          "source_uniform_metric_scale": 0.9602794051170349,
+          "source_pivot_rotated_xyz": [
+            -0.40299999713897705,
+            -0.034999456256628036,
+            3.2279999256134033
+          ],
+          "texture_sources": [],
+          "modifications": "Metric rescale and floor/front pivot, baked transforms, local PBR texture sampling, texture optimization and WebGL batches. No footage, no screenshots or extra music."
+        }
+      ],
+      "contributing_authors": [
+        "gabriel.lugarinho",
+        "seirogan"
+      ],
+      "remix_license": "CC BY 4.0",
+      "adapted_sha256": "533b8dd6162fee6136a9656e02efa1994f2363b705eb949896e00ead1fd0be97",
+      "adapted_bytes": 8817728,
+      "triangles": 181809,
+      "draws": 8,
+      "bounds": [
+        [
+          -4.024594783782959,
+          -0.03123895637691021,
+          -4.754080295562744
+        ],
+        [
+          4.023323059082031,
+          7.617528438568115,
+          -1.9201456424866592e-08
+        ]
+      ],
+      "change": "Actual 1.26m wide opening through ground-floor front mesh and a cropped Japanese tatami room scan, not an overlay or background; metric, recalibrated wood colour, preserved authored geometry and UVs.",
+      "later_revision": {
+        "provenance": "MERCHANT-provenance.json",
+        "release_sha256": "35905fceb9b350e84eab864b35f992fab7fc18592eab2c04049c47622ed21873",
+        "previous_record_is_source_lineage": true
+      }
+    },
+    {
+      "name": "3D city model of Kyoto (2025), gate parcel adaptation",
+      "author": "City of Kyoto / Project PLATEAU (MLIT), Japan",
+      "source_metadata_url": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/tileset.json",
+      "page": "https://www.mlit.go.jp/plateau/",
+      "license": {
+        "label": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "license_confirmation": "https://www.mlit.go.jp/plateau/faq/",
+      "adapted_file": "kyoto-gate.glb",
+      "adapted_sha256": "a36176d6a78b7eb7bede3a3195227d8f500aee800da066199e04d33d21af6226",
+      "adapted_bytes": 295484,
+      "triangles": 1458,
+      "draws": 3,
+      "texture_sources": [
+        "plastered_wall",
+        "grey_roof_tiles"
+      ],
+      "buildings": [
+        {
+          "id": "kyoh_data_data79__110",
+          "gml_id": "bldg_5fa98946-18f5-4d9a-b44a-08fe76d5dbfc",
+          "year": 1950,
+          "nt": 484,
+          "url": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data79.b3dm",
+          "position": [
+            16.65,
+            0.075,
+            15.65
+          ],
+          "street": "gate",
+          "label": "Tobacco-lane neighbour",
+          "footprint_metres": [
+            6.57,
+            9.08
+          ],
+          "height_metres": 6.45,
+          "facade_rotation": [
+            180,
+            0
+          ],
+          "tile_sha256": "f5f0edb1f57e9b51af07df634c0ce4be1eb1b21a136ba9d0a25c8522b9d24822"
+        },
+        {
+          "id": "kyoh_data_data71__57",
+          "gml_id": "bldg_535c214f-e9c6-4b81-867b-28322016b126",
+          "year": 1987,
+          "nt": 974,
+          "url": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data71.b3dm",
+          "position": [
+            18.14,
+            0.075,
+            31.83
+          ],
+          "street": "gate",
+          "label": "Timber arcade residence",
+          "footprint_metres": [
+            6.18,
+            9.15
+          ],
+          "height_metres": 6.57,
+          "facade_rotation": [
+            0,
+            180
+          ],
+          "tile_sha256": "03381c7cdebd6ac0fe4f5e9640ca0aa73ce57754542f1bfd0e842f3bcb33139b"
+        }
+      ],
+      "modifications": "Selected real construction dates to 2004, converted surveyed geometry from ECEF to level, oriented and fitted houses to fictional lots; re-atlased facade images. Replaced directional roof photographs and untextured party walls with metric CC0 scans. 2025 measurement is not evidence of an unchanged facade since 2004.",
+      "later_revision": {
+        "provenance": "GATE-provenance.json",
+        "previous_record_is_source_lineage": true
+      }
+    },
+    {
+      "name": "3D city model of Kyoto (2025), south parcel adaptation",
+      "author": "City of Kyoto / Project PLATEAU (MLIT), Japan",
+      "source_metadata_url": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/tileset.json",
+      "page": "https://www.mlit.go.jp/plateau/",
+      "license": {
+        "label": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "license_confirmation": "https://www.mlit.go.jp/plateau/faq/",
+      "adapted_file": "kyoto-south.glb",
+      "adapted_sha256": "008fca29321cf734f5bcf886cf45b3abba74c6a417d1867773d44dd94ab53564",
+      "adapted_bytes": 284696,
+      "triangles": 1232,
+      "draws": 3,
+      "texture_sources": [
+        "plastered_wall",
+        "grey_roof_tiles"
+      ],
+      "buildings": [
+        {
+          "id": "kyoh_data_data79__27",
+          "gml_id": "bldg_139159c7-6c96-4ec9-be78-fe77ec7af1d5",
+          "year": 1923,
+          "nt": 798,
+          "url": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data79.b3dm",
+          "position": [
+            -1.77,
+            0.075,
+            33.3
+          ],
+          "street": "south",
+          "label": "Residence before the junction",
+          "footprint_metres": [
+            8.62,
+            6.65
+          ],
+          "height_metres": 6.71,
+          "facade_rotation": [
+            180,
+            180
+          ],
+          "tile_sha256": "f5f0edb1f57e9b51af07df634c0ce4be1eb1b21a136ba9d0a25c8522b9d24822"
+        },
+        {
+          "id": "kyoh_data_data79__219",
+          "gml_id": "bldg_d52a6a1c-5b89-430f-9ab5-5f5875b4c67b",
+          "year": 1988,
+          "nt": 434,
+          "url": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data79.b3dm",
+          "position": [
+            11.39,
+            0.075,
+            34.35
+          ],
+          "street": "south",
+          "label": "Small south-corner house",
+          "footprint_metres": [
+            7.02,
+            5.42
+          ],
+          "height_metres": 5.68,
+          "facade_rotation": [
+            0,
+            180
+          ],
+          "tile_sha256": "f5f0edb1f57e9b51af07df634c0ce4be1eb1b21a136ba9d0a25c8522b9d24822"
+        }
+      ],
+      "modifications": "Selected real construction dates to 2004, converted surveyed geometry from ECEF to level, oriented and fitted houses to fictional lots; re-atlased facade images. Replaced directional roof photographs and untextured party walls with metric CC0 scans. 2025 measurement is not evidence of an unchanged facade since 2004."
+    },
+    {
+      "name": "3D city model of Kyoto (2025), north parcel adaptation",
+      "author": "City of Kyoto / Project PLATEAU (MLIT), Japan",
+      "source_metadata_url": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/tileset.json",
+      "page": "https://www.mlit.go.jp/plateau/",
+      "license": {
+        "label": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "license_confirmation": "https://www.mlit.go.jp/plateau/faq/",
+      "adapted_file": "kyoto-north.glb",
+      "adapted_sha256": "a3fea56f63be0bc0a5223e0fb92e743e059de70187ea321124fd84c140bd331e",
+      "adapted_bytes": 483748,
+      "triangles": 3054,
+      "draws": 3,
+      "texture_sources": [
+        "plastered_wall",
+        "grey_roof_tiles"
+      ],
+      "buildings": [
+        {
+          "id": "kyoh_data_data72__105",
+          "gml_id": "bldg_d32a92d7-a2dc-4822-aa7c-c9220c74a1fb",
+          "year": 1872,
+          "nt": 336,
+          "url": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data72.b3dm",
+          "position": [
+            -11.02,
+            0.075,
+            -69.37
+          ],
+          "street": "north",
+          "label": "North lane townhouse",
+          "footprint_metres": [
+            5.82,
+            6.65
+          ],
+          "height_metres": 5.26,
+          "facade_rotation": [
+            0,
+            0
+          ],
+          "tile_sha256": "560ceed84f479f866fe036c51dbb4dca962f1bbd2fa10f1e6e0bd3a111b40b9d"
+        },
+        {
+          "id": "kyoh_data_data79__154",
+          "gml_id": "bldg_98c9aa76-5c33-40f8-8a3e-afd7d75c5baf",
+          "year": 1973,
+          "nt": 2358,
+          "url": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data79.b3dm",
+          "position": [
+            1.2,
+            0.075,
+            -79
+          ],
+          "street": "north",
+          "label": "Former shop behind the fruit seller",
+          "footprint_metres": [
+            9.17,
+            7.16
+          ],
+          "height_metres": 6.48,
+          "facade_rotation": [
+            0,
+            0
+          ],
+          "tile_sha256": "f5f0edb1f57e9b51af07df634c0ce4be1eb1b21a136ba9d0a25c8522b9d24822"
+        },
+        {
+          "id": "kyoh_data_data71__52",
+          "gml_id": "bldg_4c0e1486-4c99-4a99-8071-5392aeb3a43e",
+          "year": 1958,
+          "nt": 360,
+          "url": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data71.b3dm",
+          "position": [
+            13.45,
+            0.075,
+            -74
+          ],
+          "street": "north",
+          "label": "Residence behind the drying lane",
+          "footprint_metres": [
+            6.2,
+            7.25
+          ],
+          "height_metres": 5.83,
+          "facade_rotation": [
+            0,
+            0
+          ],
+          "tile_sha256": "03381c7cdebd6ac0fe4f5e9640ca0aa73ce57754542f1bfd0e842f3bcb33139b"
+        }
+      ],
+      "modifications": "Selected real construction dates to 2004, converted surveyed geometry from ECEF to level, oriented and fitted houses to fictional lots; re-atlased facade images. Replaced directional roof photographs and untextured party walls with metric CC0 scans. 2025 measurement is not evidence of an unchanged facade since 2004."
+    },
+    {
+      "name": "3D city model of Kyoto (2025), northwest parcel adaptation",
+      "author": "City of Kyoto / Project PLATEAU (MLIT), Japan",
+      "source_metadata_url": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/tileset.json",
+      "page": "https://www.mlit.go.jp/plateau/",
+      "license": {
+        "label": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "license_confirmation": "https://www.mlit.go.jp/plateau/faq/",
+      "adapted_file": "kyoto-northwest.glb",
+      "adapted_sha256": "c4ac4fa3138d0065ba6fd6bb35f4665f8d8a52694d16a2cc7bdfc3f8d49ca8b4",
+      "adapted_bytes": 278292,
+      "triangles": 1248,
+      "draws": 3,
+      "texture_sources": [
+        "plastered_wall",
+        "grey_roof_tiles"
+      ],
+      "buildings": [
+        {
+          "id": "kyoh_data_data72__119",
+          "gml_id": "bldg_f3aa4ce1-0bbd-4117-b5c5-123f5a2ce271",
+          "year": 1870,
+          "nt": 630,
+          "url": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data72.b3dm",
+          "position": [
+            -28.35,
+            0.035,
+            -58.25
+          ],
+          "street": "northwest",
+          "label": "Old workshop house beyond the garden",
+          "footprint_metres": [
+            12.05,
+            7.1
+          ],
+          "height_metres": 7.38,
+          "facade_rotation": [
+            0,
+            90
+          ],
+          "tile_sha256": "560ceed84f479f866fe036c51dbb4dca962f1bbd2fa10f1e6e0bd3a111b40b9d"
+        },
+        {
+          "id": "kyoh_data_data79__6",
+          "gml_id": "bldg_03808349-df63-41d3-95c5-7b44abc008fd",
+          "year": 1991,
+          "nt": 618,
+          "url": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data79.b3dm",
+          "position": [
+            -29.75,
+            0.035,
+            -46.87
+          ],
+          "street": "northwest",
+          "label": "Northern family house toward the tracks",
+          "footprint_metres": [
+            10,
+            8.77
+          ],
+          "height_metres": 6.01,
+          "facade_rotation": [
+            0,
+            90
+          ],
+          "tile_sha256": "f5f0edb1f57e9b51af07df634c0ce4be1eb1b21a136ba9d0a25c8522b9d24822"
+        }
+      ],
+      "modifications": "Selected real construction dates to 2004, converted surveyed geometry from ECEF to level, oriented and fitted houses to fictional lots; re-atlased facade images. Replaced directional roof photographs and untextured party walls with metric CC0 scans. 2025 measurement is not evidence of an unchanged facade since 2004."
+    },
+    {
+      "name": "3D city model of Kyoto (2025), northeast parcel adaptation",
+      "author": "City of Kyoto / Project PLATEAU (MLIT), Japan",
+      "source_metadata_url": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/tileset.json",
+      "page": "https://www.mlit.go.jp/plateau/",
+      "license": {
+        "label": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "license_confirmation": "https://www.mlit.go.jp/plateau/faq/",
+      "adapted_file": "kyoto-northeast.glb",
+      "adapted_sha256": "d7c614c72b58a6f9d0417d1c199c1def35f229af86f15f703a0da09478615c87",
+      "adapted_bytes": 291956,
+      "triangles": 1310,
+      "draws": 4,
+      "texture_sources": [
+        "plastered_wall",
+        "grey_roof_tiles",
+        "japanese_wooden_wall"
+      ],
+      "buildings": [
+        {
+          "id": "kyoh_data_data79__157",
+          "gml_id": "bldg_9c34c912-345c-416f-9e10-4a8a889c657a",
+          "year": 1988,
+          "nt": 758,
+          "url": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data79.b3dm",
+          "position": [
+            19.6,
+            0.035,
+            -56.2
+          ],
+          "street": "northeast",
+          "label": "Merchant yard to the east",
+          "footprint_metres": [
+            13.3,
+            10.19
+          ],
+          "height_metres": 7.67,
+          "facade_rotation": [
+            180,
+            -90
+          ],
+          "tile_sha256": "f5f0edb1f57e9b51af07df634c0ce4be1eb1b21a136ba9d0a25c8522b9d24822"
+        },
+        {
+          "id": "kyoh_data_data71__184",
+          "gml_id": "bldg_fff75572-645f-435c-a7bd-56ba5662d129",
+          "year": 1932,
+          "nt": 552,
+          "url": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data71.b3dm",
+          "position": [
+            20.17,
+            0.035,
+            -44.9
+          ],
+          "street": "northeast",
+          "label": "Second-floor rooms by the eastern approach",
+          "footprint_metres": [
+            12.02,
+            8.98
+          ],
+          "height_metres": 8.51,
+          "facade_rotation": [
+            0,
+            -90
+          ],
+          "tile_sha256": "03381c7cdebd6ac0fe4f5e9640ca0aa73ce57754542f1bfd0e842f3bcb33139b"
+        }
+      ],
+      "modifications": "Selected real construction dates to 2004, converted surveyed geometry from ECEF to level, oriented and fitted houses to fictional lots; re-atlased facade images. Replaced directional roof photographs and untextured party walls with metric CC0 scans. 2025 measurement is not evidence of an unchanged facade since 2004."
+    },
+    {
+      "name": "3D city model of Kyoto (2025), west parcel adaptation",
+      "author": "City of Kyoto / Project PLATEAU (MLIT), Japan",
+      "source_metadata_url": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/tileset.json",
+      "page": "https://www.mlit.go.jp/plateau/",
+      "license": {
+        "label": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "license_confirmation": "https://www.mlit.go.jp/plateau/faq/",
+      "adapted_file": "kyoto-west.glb",
+      "adapted_sha256": "0829bf5ec09c6b8bc4691f1fa1c8595c175901cfc94f9bbd1c4f23cdff7251e9",
+      "adapted_bytes": 339448,
+      "triangles": 1688,
+      "draws": 3,
+      "texture_sources": [
+        "plastered_wall",
+        "grey_roof_tiles"
+      ],
+      "buildings": [
+        {
+          "id": "kyoh_data_data79__156",
+          "gml_id": "bldg_9a2c6a35-d3ed-4461-ace6-7b171884701a",
+          "year": 1988,
+          "nt": 648,
+          "url": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data79.b3dm",
+          "position": [
+            -21.88,
+            0.035,
+            -14.5
+          ],
+          "street": "west",
+          "label": "West rear housing",
+          "footprint_metres": [
+            10.95,
+            7.07
+          ],
+          "height_metres": 6.91,
+          "facade_rotation": [
+            180,
+            90
+          ],
+          "tile_sha256": "f5f0edb1f57e9b51af07df634c0ce4be1eb1b21a136ba9d0a25c8522b9d24822"
+        },
+        {
+          "id": "kyoh_data_data72__18",
+          "gml_id": "bldg_29f0be91-0fa4-4e57-9b48-11effcdba6f3",
+          "year": 1989,
+          "nt": 548,
+          "url": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data72.b3dm",
+          "position": [
+            -20.71,
+            0.035,
+            -3.9
+          ],
+          "street": "west",
+          "label": "West rear timber home",
+          "footprint_metres": [
+            10.81,
+            7.83
+          ],
+          "height_metres": 6.35,
+          "facade_rotation": [
+            0,
+            90
+          ],
+          "tile_sha256": "560ceed84f479f866fe036c51dbb4dca962f1bbd2fa10f1e6e0bd3a111b40b9d"
+        },
+        {
+          "id": "kyoh_data_data71__31",
+          "gml_id": "bldg_28d4c9fc-daee-40d8-a00c-ea3b69569285",
+          "year": 1973,
+          "nt": 492,
+          "url": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data71.b3dm",
+          "position": [
+            -23.25,
+            0.035,
+            6.73
+          ],
+          "street": "west",
+          "label": "West end apartments",
+          "footprint_metres": [
+            11.36,
+            6.12
+          ],
+          "height_metres": 8.74,
+          "facade_rotation": [
+            0,
+            90
+          ],
+          "tile_sha256": "03381c7cdebd6ac0fe4f5e9640ca0aa73ce57754542f1bfd0e842f3bcb33139b"
+        }
+      ],
+      "modifications": "Selected real construction dates to 2004, converted surveyed geometry from ECEF to level, oriented and fitted houses to fictional lots; re-atlased facade images. Replaced directional roof photographs and untextured party walls with metric CC0 scans. 2025 measurement is not evidence of an unchanged facade since 2004."
+    },
+    {
+      "name": "3D city model of Kyoto (2025), east parcel adaptation",
+      "author": "City of Kyoto / Project PLATEAU (MLIT), Japan",
+      "source_metadata_url": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/tileset.json",
+      "page": "https://www.mlit.go.jp/plateau/",
+      "license": {
+        "label": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "license_confirmation": "https://www.mlit.go.jp/plateau/faq/",
+      "adapted_file": "kyoto-east.glb",
+      "adapted_sha256": "d4f95338aa4a7ee9c45de51288190c6a593c40effa6dcbd59e315e92f40ae0cb",
+      "adapted_bytes": 246860,
+      "triangles": 860,
+      "draws": 4,
+      "texture_sources": [
+        "plastered_wall",
+        "grey_roof_tiles",
+        "japanese_wooden_wall"
+      ],
+      "buildings": [
+        {
+          "id": "kyoh_data_data72__101",
+          "gml_id": "bldg_c21ad159-690f-49bc-bd97-cd565e5eb020",
+          "year": 1872,
+          "nt": 492,
+          "url": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data72.b3dm",
+          "position": [
+            22.27,
+            0.035,
+            -12.3
+          ],
+          "street": "east",
+          "label": "Eastern tiled duplex",
+          "footprint_metres": [
+            6.84,
+            13.69
+          ],
+          "height_metres": 7.47,
+          "facade_rotation": [
+            0,
+            -90
+          ],
+          "tile_sha256": "560ceed84f479f866fe036c51dbb4dca962f1bbd2fa10f1e6e0bd3a111b40b9d"
+        },
+        {
+          "id": "kyoh_data_data71__156",
+          "gml_id": "bldg_db9d1228-85e7-42ec-abd7-361d53600b0f",
+          "year": 1872,
+          "nt": 368,
+          "url": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data71.b3dm",
+          "position": [
+            22.8,
+            0.035,
+            1.57
+          ],
+          "street": "east",
+          "label": "Eastern family home and shutter bay",
+          "footprint_metres": [
+            10.86,
+            7.15
+          ],
+          "height_metres": 7.2,
+          "facade_rotation": [
+            0,
+            -90
+          ],
+          "tile_sha256": "03381c7cdebd6ac0fe4f5e9640ca0aa73ce57754542f1bfd0e842f3bcb33139b"
+        }
+      ],
+      "modifications": "Selected real construction dates to 2004, converted surveyed geometry from ECEF to level, oriented and fitted houses to fictional lots; re-atlased facade images. Replaced directional roof photographs and untextured party walls with metric CC0 scans. 2025 measurement is not evidence of an unchanged facade since 2004."
+    },
+    {
+      "name": "3D city model of Kyoto (2025), exchange parcel adaptation",
+      "author": "City of Kyoto / Project PLATEAU (MLIT), Japan",
+      "source_metadata_url": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/tileset.json",
+      "page": "https://www.mlit.go.jp/plateau/",
+      "license": {
+        "label": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "license_confirmation": "https://www.mlit.go.jp/plateau/faq/",
+      "adapted_file": "kyoto-exchange.glb",
+      "adapted_sha256": "b48eeaeb8305c9a69f4318bcf7fab454f6e4842eaa13a14bff3e214a72e8c53a",
+      "adapted_bytes": 299940,
+      "triangles": 1294,
+      "draws": 3,
+      "texture_sources": [
+        "plastered_wall",
+        "grey_roof_tiles"
+      ],
+      "buildings": [
+        {
+          "id": "kyoh_data_data72__96",
+          "gml_id": "bldg_b871ee42-0f99-491b-aeb7-7d42071a039d",
+          "year": 2001,
+          "nt": 640,
+          "url": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data72.b3dm",
+          "position": [
+            36.27,
+            0.035,
+            7.8
+          ],
+          "street": "exchange",
+          "label": "Tiled house beyond merchants",
+          "footprint_metres": [
+            10.62,
+            6.25
+          ],
+          "height_metres": 7.13,
+          "facade_rotation": [
+            180,
+            0
+          ],
+          "tile_sha256": "560ceed84f479f866fe036c51dbb4dca962f1bbd2fa10f1e6e0bd3a111b40b9d"
+        },
+        {
+          "id": "kyoh_data_data79__226",
+          "gml_id": "bldg_d943b70a-6441-4443-a7d3-2137954ec013",
+          "year": 1991,
+          "nt": 378,
+          "url": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data79.b3dm",
+          "position": [
+            48.47,
+            0.035,
+            7.01
+          ],
+          "street": "exchange",
+          "label": "Gabled house behind manga cafe",
+          "footprint_metres": [
+            7.37,
+            7.13
+          ],
+          "height_metres": 7.44,
+          "facade_rotation": [
+            180,
+            0
+          ],
+          "tile_sha256": "f5f0edb1f57e9b51af07df634c0ce4be1eb1b21a136ba9d0a25c8522b9d24822"
+        },
+        {
+          "id": "kyoh_data_data71__65",
+          "gml_id": "bldg_61cad527-9eef-42fc-b926-2e4a894c015f",
+          "year": 1980,
+          "nt": 276,
+          "url": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data71.b3dm",
+          "position": [
+            59.12,
+            0.035,
+            6.52
+          ],
+          "street": "exchange",
+          "label": "Eastern rear-store dwelling",
+          "footprint_metres": [
+            7.77,
+            8.28
+          ],
+          "height_metres": 7.32,
+          "facade_rotation": [
+            0,
+            0
+          ],
+          "tile_sha256": "03381c7cdebd6ac0fe4f5e9640ca0aa73ce57754542f1bfd0e842f3bcb33139b"
+        }
+      ],
+      "modifications": "Selected real construction dates to 2004, converted surveyed geometry from ECEF to level, oriented and fitted houses to fictional lots; re-atlased facade images. Replaced directional roof photographs and untextured party walls with metric CC0 scans. 2025 measurement is not evidence of an unchanged facade since 2004."
+    },
+    {
+      "name": "3D city model of Kyoto (2025), exchange-south parcel adaptation",
+      "author": "City of Kyoto / Project PLATEAU (MLIT), Japan",
+      "source_metadata_url": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/tileset.json",
+      "page": "https://www.mlit.go.jp/plateau/",
+      "license": {
+        "label": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "license_confirmation": "https://www.mlit.go.jp/plateau/faq/",
+      "adapted_file": "kyoto-exchange-south.glb",
+      "adapted_sha256": "b6fec6b497fbf3003f60d42f8a7d3a038b2a4b4bc03986b9718976d872f03025",
+      "adapted_bytes": 456296,
+      "triangles": 2740,
+      "draws": 3,
+      "texture_sources": [
+        "plastered_wall",
+        "grey_roof_tiles"
+      ],
+      "buildings": [
+        {
+          "id": "kyoh_data_data79__240",
+          "gml_id": "bldg_eaf1480b-7d33-4a7f-a2d0-70a64c4a55b3",
+          "year": 1990,
+          "nt": 1360,
+          "url": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data79.b3dm",
+          "position": [
+            26.17,
+            0.035,
+            44.99
+          ],
+          "street": "exchange-south",
+          "label": "Apartment yard beyond the dojo",
+          "footprint_metres": [
+            10.77,
+            8.84
+          ],
+          "height_metres": 6.76,
+          "facade_rotation": [
+            0,
+            180
+          ],
+          "tile_sha256": "f5f0edb1f57e9b51af07df634c0ce4be1eb1b21a136ba9d0a25c8522b9d24822"
+        },
+        {
+          "id": "kyoh_data_data71__1",
+          "gml_id": "bldg_03d2e209-2ce2-4356-896a-4c7caf33a9b9",
+          "year": 1991,
+          "nt": 370,
+          "url": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data71.b3dm",
+          "position": [
+            43.72,
+            0.035,
+            43.1
+          ],
+          "street": "exchange-south",
+          "label": "Rear housing in southern lane",
+          "footprint_metres": [
+            6.7,
+            9.68
+          ],
+          "height_metres": 8.14,
+          "facade_rotation": [
+            0,
+            180
+          ],
+          "tile_sha256": "03381c7cdebd6ac0fe4f5e9640ca0aa73ce57754542f1bfd0e842f3bcb33139b"
+        },
+        {
+          "id": "kyoh_data_data72__4",
+          "gml_id": "bldg_0c84748c-8983-4b5d-89a0-7950b5ab2b70",
+          "year": 1983,
+          "nt": 1010,
+          "url": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data72.b3dm",
+          "position": [
+            57.56,
+            0.035,
+            42.8
+          ],
+          "street": "exchange-south",
+          "label": "Southern timber duplex",
+          "footprint_metres": [
+            12.98,
+            10.66
+          ],
+          "height_metres": 7.44,
+          "facade_rotation": [
+            180,
+            180
+          ],
+          "tile_sha256": "560ceed84f479f866fe036c51dbb4dca962f1bbd2fa10f1e6e0bd3a111b40b9d"
+        }
+      ],
+      "modifications": "Selected real construction dates to 2004, converted surveyed geometry from ECEF to level, oriented and fitted houses to fictional lots; re-atlased facade images. Replaced directional roof photographs and untextured party walls with metric CC0 scans. 2025 measurement is not evidence of an unchanged facade since 2004."
+    }
+  ]
+}

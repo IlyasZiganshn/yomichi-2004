@@ -14,6 +14,8 @@ allowed=frozenset(meta)|{mf}
 class Serve(BaseHTTPRequestHandler):
  def do_GET(self):
   k=unquote(urlsplit(self.path).path).lstrip('/') or 'index.html'
+  # Mode navigation from sealed day/evening/night roots uses a trailing slash.
+  if k.endswith('/') and k+'index.html' in allowed:k+='index.html'
   if k not in allowed:return self.send_error(404)
   f=root/k
   self.send_response(200);self.send_header('Content-Type',{'.html':'text/html; charset=utf-8','.css':'text/css','.js':'text/javascript','.mjs':'text/javascript','.json':'application/json','.gz':'application/gzip','.webp':'image/webp','.wav':'audio/wav','.ogg':'audio/ogg','.opus':'audio/ogg','.mp3':'audio/mpeg','.txt':'text/plain; charset=utf-8'}.get(f.suffix,'application/octet-stream'));self.send_header('Content-Length',str(f.stat().st_size));self.send_header('X-Content-Type-Options','nosniff');self.send_header('Cache-Control','no-cache');self.end_headers()
