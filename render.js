@@ -1,3 +1,4 @@
+import {aerialPerspectiveGLSL} from './aerial-perspective.mjs';
 import {PROFILE} from './lighting-profile.mjs';
 import {mixedSunGLSL} from './mixed-sun.mjs';
 import {frameTiming} from './frame-timing.mjs';
@@ -19,7 +20,7 @@ gl_Position=mvp*vec4(p,1.);}`;
 const material= `in vec2 yBary;in vec3 p;in vec3 n;in vec3 clr;in vec2 uv;flat in int kind;flat in int tile;flat in int tri;
 uniform highp sampler2DArray colorTex;uniform highp sampler2DArray surfaceTex;uniform vec3 mean[24];`;
 const depths=II+material+`void main(){if(kind==1)discard;if(kind==2&&tile>=8&&texture(colorTex,vec3(uv,float(tile))).a<.5)discard;}`;
-const lit=II+material+roadGLSL+probeGLSL+roughGLSL+skyGLSL+planarGLSL+dynamicShadowGLSL+importedShadowGLSL+`uniform highp sampler2DShadow sm;uniform highp sampler2DArray yGroundSun;uniform vec2 yGroundZ;uniform float yGroundWest;uniform highp sampler2D irradiance;uniform highp sampler2D ySurface;uniform vec3 eye;uniform mat4 lm;uniform vec3 sunDir;uniform vec3 sunRGB;uniform float sRes;uniform int triCount;uniform float atmWet;uniform int transparentOnly;
+const lit=II+material+roadGLSL+probeGLSL+roughGLSL+skyGLSL+planarGLSL+dynamicShadowGLSL+importedShadowGLSL+aerialPerspectiveGLSL+`uniform highp sampler2DShadow sm;uniform highp sampler2DArray yGroundSun;uniform vec2 yGroundZ;uniform float yGroundWest;uniform highp sampler2D irradiance;uniform highp sampler2D ySurface;uniform vec3 eye;uniform mat4 lm;uniform vec3 sunDir;uniform vec3 sunRGB;uniform float sRes;uniform int triCount;uniform float atmWet;uniform int transparentOnly;
 out vec4 outColor;
 ${mixedSunGLSL('yGroundSun')}
 const float PI=3.14159265;
@@ -50,7 +51,7 @@ if(kind==2){L+=vec3(.024,.084,.010)*(opposite.rgb+sunRGB*max(dot(-N,sunDir),0.)*
 if(kind!=4&&kind!=1)L+=yRoughLightSide(p,N,dot(n,V)<0.?-normalize(n):normalize(n),V,nv,r,F0);
 if(kind==4){vec3 R=reflect(-V,N);vec3 glossy=yReflection(p,R,r);vec3 Fv=F0+(1.-F0)*pow(1.-nv,5.);L+=glossy*Fv;}
 if(kind==1){float f=.04258+.95742*pow(1.-nv,5.);float R=2.*f/(1.+f);vec3 capture=yMirroredGlass(p,V,N,.07);float T=(1.-R)*.994;outColor=vec4(capture*R/max(1.-T,.00001),1.-T);return;}
-float depth=length(p-eye);L=mix(L,sky(normalize(p-eye)),1.-exp(-depth*.00085));outColor=vec4(max(L,vec3(0.)),1.);}`;
+L=yLocalAir(L,p,eye,sunDir,sunRGB,sm,lm);outColor=vec4(max(L,vec3(0.)),1.);}`;
 const full=II+`out vec2 uv;void main(){vec2 p=vec2(float((gl_VertexID<<1)&2),float(gl_VertexID&2));uv=p;gl_Position=vec4(p*2.-1.,0.,1.);}`;
 const atmosphere=II+skyGLSL+`in vec2 uv;out vec4 o;uniform vec3 fw,rt,up,sunDir;uniform float aspect,tanF;void main(){vec2 k=uv*2.-1.;vec3 d=normalize(fw+rt*k.x*tanF*aspect+up*k.y*tanF);float g=max(dot(d,sunDir),0.);
 float antialias=max(.0000004,fwidth(g));float disk=smoothstep(.99998922-antialias,.99998922+antialias,g);

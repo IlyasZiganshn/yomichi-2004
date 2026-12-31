@@ -1,3 +1,4 @@
+import {aerialPerspectiveGLSL} from './aerial-perspective.mjs';
 import {cascadeShadowGLSL} from './cascade-shadow.mjs';
 import {railLightGLSL,loadRailLighting} from './rail-light.mjs';
 // Dynamic rolling stock and four physical gate arms. Same world/view clip,
@@ -47,7 +48,7 @@ float crossingVisibility(vec3 P,vec3 N){
  float s=0.;for(int x=-1;x<=1;x++)for(int y=-1;y<=1;y++)s+=texture(crossingSM,vec3((p.xy+vec2(x,y)/crossingSRes)*vec2(.8,1.),p.z-.0005));return person*s/9.;
 }
 `;
-function fragment(probe,sky,rough){return HEAD+probe+sky+rough+railLightGLSL+dynamicShadowGLSL+cascadeShadowGLSL+`
+function fragment(probe,sky,rough){return HEAD+probe+sky+rough+railLightGLSL+dynamicShadowGLSL+cascadeShadowGLSL+aerialPerspectiveGLSL+`
 in vec3 wP,wN;in vec4 col;in vec2 mr;in float railS;flat in int onRail;flat in int lightType;flat in float transparency;
 uniform vec3 sunDir,sunRGB,eye;uniform mat4 lm;uniform highp sampler2DShadow sm;uniform float sRes;uniform vec4 yClip;
 uniform int transparentOnly,headOn,tailOn,signalOn;uniform ivec2 dynamicProbes;out vec4 o;
@@ -82,7 +83,7 @@ void main(){if(dot(yClip,vec4(wP,1.))<0.)discard;bool glass=transparency<.5;if((
  vec3 L=C*(incoming+direct)*(1.-F0)*(1.-mr.y)+direct*PI*D*G*F/max(.002,4.*nl*nv)+indirectSpec;
  if(lightType==1&&headOn==1)L+=vec3(2.1,1.76,1.16);if(lightType==2&&tailOn==1)L+=vec3(1.8,.045,.018);
  if(lightType==3&&signalOn==1)L+=vec3(4.4,.09,.028);if(lightType==4&&signalOn==1)L+=vec3(3.2,.81,.10);
- L=mix(L,ySky(normalize(wP-eye)),1.-exp(-length(wP-eye)*.00085));o=vec4(max(vec3(0.),L),1.);
+ L=yLocalAir(L,wP,eye,sunDir,sunRGB,sm,lm);o=vec4(max(vec3(0.),L),1.);
 }`}
 const DEPTH=HEAD+`flat in float transparency;void main(){if(transparency<.5)discard;}`;
 function meshBuilder(){const a=[];const material=(r,g,b,rough,metal,flag=0)=>[r,g,b,255,Math.round(rough*255),Math.round(metal*255),flag,0];

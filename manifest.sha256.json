@@ -14,6 +14,10 @@
       "bytes": 5679,
       "sha256": "45ab72eb04e5187658614bf349cc10e571a427675f8af4e223f6bccdf73d2dec"
     },
+    "aerial-perspective.mjs": {
+      "bytes": 2832,
+      "sha256": "832374d316d1829b15f590da568ce2adddee549efde6584bf9ae5171f5f4c354"
+    },
     "audio/assets/CREDITS.txt": {
       "bytes": 2240,
       "sha256": "71d13f8583d7c4ad5cc10658f12b0c6db1edf2a65601dbb957b62e25b1cfcfd3"
@@ -255,8 +259,8 @@
       "sha256": "f2952c2c5295cb2e8128b31a7e37cfb0db274fc4024267513067d66162301462"
     },
     "crossing-render.js": {
-      "bytes": 18853,
-      "sha256": "0d4d3ad18afce9677fd8427ae212d418a21fc7e6ca7aba731c4a5e4bc165fe44"
+      "bytes": 18917,
+      "sha256": "7154d5d5042f677f3d5271a3c897edf9ab457b2ad18cb275a33ac38db972d0ba"
     },
     "crossing.js": {
       "bytes": 8681,
@@ -291,8 +295,8 @@
       "sha256": "8b088b698d748822a812cdf82d85aa1cc480593ae194136ca711ff1a31fadcde"
     },
     "imports-render.mjs": {
-      "bytes": 29355,
-      "sha256": "aef1b97ca7c551f9ffddf6430051d7c2e8e2cfeda66f54445527609d25b59384"
+      "bytes": 29429,
+      "sha256": "284df56e5e82761a7e5e3426fa488206cc189231c0e2409a7dcebe7da7850edb"
     },
     "imports/architecture/aki-arakawa.glb.gz": {
       "bytes": 1492501,
@@ -1975,8 +1979,8 @@
       "sha256": "061ed4ae7f8682ee7ff4fcf593f24da50f99afa6e665c7bef26a41cda6031d60"
     },
     "render.js": {
-      "bytes": 25594,
-      "sha256": "e9fdc9426e9b6aa8619ad4fb5923647857e02a27e2229f15a5506371fabc22c0"
+      "bytes": 25642,
+      "sha256": "045865a54e824845e39b12b7156adea527c7c4e463c96aa353a2798d0162e0f3"
     },
     "rolling/rail-field.bin.gz": {
       "bytes": 2809597,
