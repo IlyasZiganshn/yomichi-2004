@@ -1,4 +1,4 @@
-name: R17b physical light D3D11 regression
+name: R18 indexed edge D3D11 regression
 on:
   push:
     branches: ['qa/r16-d3d11']
@@ -14,13 +14,13 @@ jobs:
       matrix:
         include:
           - label: day
-            ref: 11e60b90f1baa5ab44bd6d1c8f09e17f929bd03b
+            ref: d5d425666b0a030978facd21beae9e5c5435e55e
             mode: ''
           - label: evening
-            ref: 11e60b90f1baa5ab44bd6d1c8f09e17f929bd03b
+            ref: d5d425666b0a030978facd21beae9e5c5435e55e
             mode: evening/
           - label: night
-            ref: 11e60b90f1baa5ab44bd6d1c8f09e17f929bd03b
+            ref: d5d425666b0a030978facd21beae9e5c5435e55e
             mode: night/
     steps:
       - name: Preserve exact published bytes on Windows
