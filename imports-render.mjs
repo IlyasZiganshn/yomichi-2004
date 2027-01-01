@@ -1,3 +1,4 @@
+import {createFacadeSurfaces} from './facade-surfaces.mjs?v=r14';
 import {graphicsBudget,assertGraphics,drainGpu} from './gpu-budget.mjs?v=r11';
 import {PROFILE} from './lighting-profile.mjs';
 import {loadContactAtlas} from './contact-atlas.mjs';
@@ -6,10 +7,10 @@ import {mixedSunGLSL} from './mixed-sun.mjs';
 // Integrated licensed-model forward pass. One WebGL2 context, camera and linear
 // HDR target. A sun-depth receiver in the native stage preserves already baked
 // soft penumbrae and permits the *new* geometry to shadow the *old* road.
-import {prepareGpuSurfaces} from './gpu-surfaces.mjs?v=r11';
+import {prepareGpuSurfaces} from './gpu-surfaces.mjs?v=r14';
 import {townGLSL,createTownField} from './town-field.mjs?v=r13';
 import {worldPolygons,preparedBounds,createVisibility,spans} from './visibility.mjs';
-import {loadGLTF,trs,nmatrix,corners,transform,I} from './imports-gltf.mjs?v=r11';
+import {loadGLTF,trs,nmatrix,corners,transform,I} from './imports-gltf.mjs?v=r14';
 import {mul,look,ortho,normalize} from './math.js';
 const head='#version 300 es\nprecision highp float;precision highp int;\n';
 import {cascadeShadowGLSL,shadowAtlasLayout,PLAYABLE_SHADOW_RECEIVERS} from './cascade-shadow.mjs?v=r12';
@@ -116,7 +117,7 @@ function shTexture(g,doc){
  for(let [name,v]of [[g.TEXTURE_MIN_FILTER,g.LINEAR],[g.TEXTURE_MAG_FILTER,g.LINEAR],[g.TEXTURE_WRAP_S,g.REPEAT],[g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE]])g.texParameteri(g.TEXTURE_2D_ARRAY,name,v);return t;
 }
 export async function createImportsRenderer(g,{program,measuredSun,blockerField,probeGLSL,skyGLSL,roughGLSL,dynamicShadowGLSL,optics,dielectric,moving,SUN,WHITE,lm,sm,sRes}){
- const base=new URL('./imports/placements.json',location.href);
+ const base=new URL('./imports/placements.json?v=r14',location.href);
  const json=async url=>{let r=await fetch(url);if(!r.ok)throw Error('Missing imported-model metadata '+url);return r.json();};
  const [doc,irr]=await Promise.all([json(base),json(new URL('./irradiance.json',base))]);const emKeys=new Set();for(const e of PROFILE.emissiveOverrides||[]){let k=e.modelId+'|'+e.materialName;if(emKeys.has(k)||!doc.models.some(m=>m.id===e.modelId))throw Error('Invalid optical luminaire registry '+k);emKeys.add(k);}
  let precalc=null;
@@ -125,12 +126,12 @@ export async function createImportsRenderer(g,{program,measuredSun,blockerField,
    if(h===m.sha256){if(new Uint8Array(a)[0]===31)a=await new Response(new Blob([a]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();let v=JSON.parse(new TextDecoder().decode(a));if(v.version===1)precalc=v.models;}}
   }catch(e){console.warn('Visibility metadata unavailable; exact runtime preparation used.');}
  }}
- const gpu=await prepareGpuSurfaces(g,doc,base);const table=new Map(),queue=[...doc.models];const started=performance.now();let inFlight=0,peakLoads=0;
+ const gpu=await prepareGpuSurfaces(g,doc,base);gpu.facade=await createFacadeSurfaces(g,gpu,doc,base);const table=new Map(),queue=[...doc.models];const started=performance.now();let inFlight=0,peakLoads=0;
  // Avoid decoding fifty GLBs/textures concurrently on a phone. Duplicate
  // placements reuse the single, fully uploaded resource for that model.
  async function worker(){let count=0,loadedBytes=0;while(queue.length&&!g.isContextLost()){const row=queue.shift();let u=new URL(row.url,base);if(u.origin!==location.origin)throw Error('Models must be bundled');
   inFlight++;peakLoads=Math.max(peakLoads,inFlight);try{const model=await loadGLTF(g,u.href,gpu,precalc&&precalc[row.id]?.sha256===row.sourceSha256?precalc[row.id]:null,row.sourceSha256||null,row.id,PROFILE.emissiveOverrides||[]);table.set(row.id,model);loadedBytes+=model.rawBytes;count++;if(count>=8||loadedBytes>=12*1024*1024){await drainGpu(g,'пакет моделей');count=loadedBytes=0;}}finally{inFlight--;}}}
- await Promise.all(Array.from({length:Math.min(graphicsBudget(g).decodeWorkers,queue.length)},worker));assertGraphics(g,'загрузка моделей');const loadMs=performance.now()-started;
+ await Promise.all(Array.from({length:Math.min(graphicsBudget(g).decodeWorkers,queue.length)},worker));gpu.facade.assertUsed();assertGraphics(g,'загрузка моделей');const loadMs=performance.now()-started;
  const flags=new URL(location.href).searchParams,thinReference=flags.get('qa')==='1'&&flags.has('thinGlassReference'),contactReference=flags.get('qa')==='1'&&flags.has('noContactAtlas'),exactBaseline=flags.has('exactBaseline'),disableVis=exactBaseline||flags.has('noOcclusion'),active=!!irr.radiance,fullFragment=makeFS(probeGLSL,skyGLSL,roughGLSL,dynamicShadowGLSL);
  // Explicit source specialization, not a driver-dependent promise that dead
  // code frees old sampler uniforms. Reuse identical GGX/lat-long formulas.
@@ -284,6 +285,6 @@ export async function createImportsRenderer(g,{program,measuredSun,blockerField,
   }
  g.frontFace(g.CCW);g.disable(g.CULL_FACE);g.disable(g.BLEND);g.depthMask(true);g.bindVertexArray(null);
  }
- return {crank:a=>{crankAngle=a},draw,bindShadow,streamStep:gpu.step,needsDetail:gpu.hasPending,refreshDetails:eye=>{nextDetail=0;requestDetail(eye,[])},occluded:box=>!disableVis&&!flags.has('noNativeOcclusion')&&visibility.hidden(box),stats:()=>({models:table.size,instances:doc.instances.length,peakLoads,loadMs:Math.round(loadMs),modelDecodedBytes:[...table.values()].reduce((a,m)=>a+m.rawBytes,0),textureStorage:gpu.stats(),contactAtlas:vertexGI.stats(),diagnosticContactOff:contactReference,diagnosticThinReference:thinReference,primitives:batches.length,totalTriangles:triangles,visibleTriangles:lastTris,drawCalls:lastDraws,visibility:{...visStats,enabled:!disableVis,opaqueFast:opaqueProgram!==meshProgram,shaderSpecialized:fragment===activeFragment&&active},shadowDraws,shadowSize,shadowFarSize:atlas.far[2],shadowAtlas:[atlas.width,atlas.height],shadowNearTriangles,shadowFarTriangles,shadowNearDraws,shadowFarDraws,irradianceProbes:pfield.length,rangeAwareGGX:town.active,transmittingPrimitives:thin.length,reflectionCaptures:town.sites,
+ return {crank:a=>{crankAngle=a},draw,bindShadow,streamStep:gpu.step,needsDetail:gpu.hasPending,refreshDetails:eye=>{nextDetail=0;requestDetail(eye,[])},occluded:box=>!disableVis&&!flags.has('noNativeOcclusion')&&visibility.hidden(box),stats:()=>({facades:gpu.facade.stats(),models:table.size,instances:doc.instances.length,peakLoads,loadMs:Math.round(loadMs),modelDecodedBytes:[...table.values()].reduce((a,m)=>a+m.rawBytes,0),textureStorage:gpu.stats(),contactAtlas:vertexGI.stats(),diagnosticContactOff:contactReference,diagnosticThinReference:thinReference,primitives:batches.length,totalTriangles:triangles,visibleTriangles:lastTris,drawCalls:lastDraws,visibility:{...visStats,enabled:!disableVis,opaqueFast:opaqueProgram!==meshProgram,shaderSpecialized:fragment===activeFragment&&active},shadowDraws,shadowSize,shadowFarSize:atlas.far[2],shadowAtlas:[atlas.width,atlas.height],shadowNearTriangles,shadowFarTriangles,shadowNearDraws,shadowFarDraws,irradianceProbes:pfield.length,rangeAwareGGX:town.active,transmittingPrimitives:thin.length,reflectionCaptures:town.sites,
   textures:[...table.values()].reduce((a,m)=>a+m.textures,0),bounds})};
 }

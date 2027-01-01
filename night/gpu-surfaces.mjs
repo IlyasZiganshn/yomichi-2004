@@ -29,7 +29,7 @@ export async function prepareGpuSurfaces(g,doc,base){
    }
   }
   const byPage=meta.pages.map(()=>[]);
-  for(const[id,rec]of Object.entries(meta.records)){const first=firstFor(rec,edgeCap);for(const[n,off,a,b]of segments(rec))if(b>first)byPage[n].push([id,rec,a,b,off,first]);}
+  for(const[id,rec]of Object.entries(meta.records)){const first=firstFor(rec,budget.compatible?edgeCap:Math.max(edgeCap,rec.baseEdge||0));for(const[n,off,a,b]of segments(rec))if(b>first)byPage[n].push([id,rec,a,b,off,first]);}
   // Sequential page upload with GPU fence before the next page: bounded
   // inflated data and driver command queue, not all pages resident at once.
   for(let pg=0;pg<byPage.length;pg++){if(!byPage[pg].length)continue;const b=await pageData(pg);
@@ -54,8 +54,8 @@ export async function prepareGpuSurfaces(g,doc,base){
  }
  // The no-ETC engine path loads each image once, and stores only compact
  // source blobs for larger maps. It uses the exact same budget and eviction.
- function registerFallback(baseTex,blob,sourceW,sourceH,isSrgb,s){
-  const maxEdge=Math.max(sourceW,sourceH),baseEdge=Math.min(maxEdge,edgeCap);cache.register(baseTex,{baseEdge,maxEdge,spec:cap=>{
+ function registerFallback(baseTex,blob,sourceW,sourceH,isSrgb,s,actualBaseEdge=null){
+  const maxEdge=Math.max(sourceW,sourceH),baseEdge=actualBaseEdge??Math.min(maxEdge,edgeCap);cache.register(baseTex,{baseEdge,maxEdge,spec:cap=>{
    const scale=Math.min(1,cap/maxEdge),w=Math.max(1,Math.round(sourceW*scale)),h=Math.max(1,Math.round(sourceH*scale));
    if(Math.max(w,h)<=baseEdge)return null;
    return{edge:Math.max(w,h),cost:cache.sizeEstimate(w,h),load:async()=>{const b=await createImageBitmap(blob,{colorSpaceConversion:'none',premultiplyAlpha:'none',imageOrientation:'none',resizeWidth:w,resizeHeight:h,resizeQuality:'high'});return{upload:gl=>{gl.texImage2D(gl.TEXTURE_2D,0,isSrgb?gl.SRGB8_ALPHA8:gl.RGBA8,gl.RGBA,gl.UNSIGNED_BYTE,b);gl.generateMipmap(gl.TEXTURE_2D);sampler(gl,s);},dispose:()=>b.close()};}};

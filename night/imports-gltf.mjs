@@ -1,3 +1,4 @@
+import {metricFacadeUV,seamMetricFacade} from './facade-surfaces.mjs?v=r14';
 import {verifiedFallbackImage} from './verified-fallback.mjs';
 // Small offline-first glTF 2 static renderer loader. No remote dependencies.
 // Original scene/mesh hierarchy, normalized integer attributes, sparse
@@ -75,10 +76,10 @@ export async function loadGLTF(g,modelURL,surfaces,precalc=null,expectedSourceSh
   if(!textureCache.has(key))textureCache.set(key,(async()=>{
    if(block)return block;
    const shared=surfaces?.fallback,sharedKey=packed&&[packed.id,isSrgb,sam.minFilter||9987,sam.magFilter||9729,sam.wrapS||10497,sam.wrapT||10497].join('/');
-   const decode=async()=>{const bitmapOptions={colorSpaceConversion:'none',premultiplyAlpha:'none',imageOrientation:'none'},blob=await imageBlob(i);let b=await createImageBitmap(blob,bitmapOptions);const sourceW=b.width,sourceH=b.height,edge=surfaces?.edgeCap||2048;if(Math.max(b.width,b.height)>edge){const scale=edge/Math.max(b.width,b.height),small=await createImageBitmap(b,{...bitmapOptions,resizeWidth:Math.max(1,Math.round(b.width*scale)),resizeHeight:Math.max(1,Math.round(b.height*scale)),resizeQuality:'high'});b.close();b=small;}const t=g.createTexture();g.bindTexture(g.TEXTURE_2D,t);
+   const decode=async()=>{const bitmapOptions={colorSpaceConversion:'none',premultiplyAlpha:'none',imageOrientation:'none'},blob=await imageBlob(i);let b=await createImageBitmap(blob,bitmapOptions);const sourceW=b.width,sourceH=b.height,edge=isSrgb&&(/^(arch-house|arch-kyoto-|arch-kyomanga|arch-kyorest|arch-kyodojo|arch-flowers|ky-shop|arch-store)/.test(expectedModelId||''))?Math.max(surfaces?.edgeCap||384,(/^(ky-shop|arch-store)$/.test(expectedModelId||'')&&/^(Original|Fictional|Four original|Handlettered)/i.test(d.images[i].name||''))?1024:512):surfaces?.edgeCap||2048;if(Math.max(b.width,b.height)>edge){const scale=edge/Math.max(b.width,b.height),small=await createImageBitmap(b,{...bitmapOptions,resizeWidth:Math.max(1,Math.round(b.width*scale)),resizeHeight:Math.max(1,Math.round(b.height*scale)),resizeQuality:'high'});b.close();b=small;}const actualEdge=Math.max(b.width,b.height),t=g.createTexture();g.bindTexture(g.TEXTURE_2D,t);
     g.texImage2D(g.TEXTURE_2D,0,isSrgb?g.SRGB8_ALPHA8:g.RGBA8,g.RGBA,g.UNSIGNED_BYTE,b);b.close();g.generateMipmap(g.TEXTURE_2D);
     for(const [k,v]of [[g.TEXTURE_MIN_FILTER,sam.minFilter||9987],[g.TEXTURE_MAG_FILTER,sam.magFilter||9729],[g.TEXTURE_WRAP_S,sam.wrapS||10497],[g.TEXTURE_WRAP_T,sam.wrapT||10497]])g.texParameteri(g.TEXTURE_2D,k,v);
-    if(aniso)g.texParameterf(g.TEXTURE_2D,aniso.TEXTURE_MAX_ANISOTROPY_EXT,maxAniso);surfaces?.registerFallback?.(t,blob,sourceW,sourceH,isSrgb,sam);return t;};
+    if(aniso)g.texParameterf(g.TEXTURE_2D,aniso.TEXTURE_MAX_ANISOTROPY_EXT,maxAniso);surfaces?.registerFallback?.(t,blob,sourceW,sourceH,isSrgb,sam,actualEdge);return t;};
    if(!sharedKey||!shared)return decode();if(!shared.has(sharedKey))shared.set(sharedKey,decode());return shared.get(sharedKey);
   })());
   let transform=info.extensions?.KHR_texture_transform||{},uv=transform.texCoord??info.texCoord??0;if(uv>1)throw Error('Only TEXCOORD_0 and 1 are mapped');
@@ -91,15 +92,29 @@ export async function loadGLTF(g,modelURL,surfaces,precalc=null,expectedSourceSh
   return {label:m.name||'material',thinDielectric:m.extras?.yomichiDielectric||null,mode:m.alphaMode||'OPAQUE',cut:m.alphaCutoff??.5,double:!!m.doubleSided,base:p.baseColorFactor||[1,1,1,1],metal:p.metallicFactor??1,rough:p.roughnessFactor??1,normal:m.normalTexture?.scale??1,ao:m.occlusionTexture?.strength??1,
    em:emit.map(x=>x*256.000000000000),ior:m.extensions?.KHR_materials_ior?.ior??1.5,unlit:!!m.extensions?.KHR_materials_unlit,
    maps:await Promise.all([texture(p.baseColorTexture,'s'),texture(p.metallicRoughnessTexture,'m'),texture(m.normalTexture,'n'),texture(m.occlusionTexture,'a'),texture(m.emissiveTexture,'s')])};};
- const mats=await Promise.all([...(d.materials||[]),{}].map(makeMaterial));if(usedEmissive.size!==localEmissive.length)throw Error('Unmatched actual luminaire source: '+expectedModelId);g.bindVertexArray(null);
+ const mats=await Promise.all([...(d.materials||[]),{}].map(makeMaterial));if(surfaces?.facade)for(let i=0;i<mats.length;i++)mats[i]=surfaces.facade.material(expectedModelId,mats[i]);if(usedEmissive.size!==localEmissive.length)throw Error('Unmatched actual luminaire source: '+expectedModelId);g.bindVertexArray(null);
  const cache=new Map(),nodes=[];
- function primitive(mi,pi){let key=mi+':'+pi;if(cache.has(key))return cache.get(key);const v=d.meshes[mi].primitives[pi];let a=v.attributes,mode=v.mode??4;
+ function primitive(mi,pi,mt){let key=mi+':'+pi;const v=d.meshes[mi].primitives[pi],mat=mats[v.material??mats.length-1],cacheKey=mat.facadeMetric?key+':'+Array.from(mt).join(','):key;if(cache.has(cacheKey))return cache.get(cacheKey);let a=v.attributes,mode=v.mode??4;
   if(![4,5,6].includes(mode))throw Error('Non-triangle primitive; export renderable meshes only');
   if(v.targets?.length)throw Error('Morph target present; apply static shape before export');
   let ids=['POSITION','NORMAL','TEXCOORD_0','TEXCOORD_1','COLOR_0','TANGENT'],at=ids.map(k=>a[k]===undefined?null:attr(a[k]));
   const positions=d.accessors[a.POSITION];let box=positions.min&&positions.max?[positions.min,positions.max]:null;
   if(!box||!at[1]||positions.normalized){const pos=readAccessor(a.POSITION);if(!box||positions.normalized){box=[[Infinity,Infinity,Infinity],[-Infinity,-Infinity,-Infinity]];for(let i=0;i<pos.length;i++){let j=i%3;box[0][j]=Math.min(box[0][j],pos[i]);box[1][j]=Math.max(box[1][j],pos[i]);}}if(!at[1])at[1]={buf:createBuffer(autoNormals(pos,v.indices===undefined?null:readAccessor(v.indices,false),mode),g.ARRAY_BUFFER),size:3,type:g.FLOAT,norm:false,off:0,stride:0};}
-  const ind=v.indices===undefined?null:attr(v.indices,g.ELEMENT_ARRAY_BUFFER),n=ind?ind.count:at[0].count;
+  let seamIndices=null;
+  if(mat.facadeMetric){
+   if(a.NORMAL===undefined)throw Error('Facade chart requires authored normals: '+mat.label);
+   const p=readAccessor(a.POSITION),nor=readAccessor(a.NORMAL),oldIndices=v.indices===undefined?null:readAccessor(v.indices,false);
+   let nuv;
+   if(mode===4&&oldIndices&&a._YOMI_LIGHT_UV===undefined){
+    const chart=seamMetricFacade(p,mt,mat.facadeMetric,oldIndices);nuv=chart.uv;
+    if(chart.changed){
+     for(let k=0;k<ids.length;k++)if(k!==3&&a[ids[k]]!==undefined){const data=readAccessor(a[ids[k]]),dim=at[k].size,arr=new Float32Array(chart.orig.length*dim);for(let j=0;j<chart.orig.length;j++)arr.set(data.subarray(chart.orig[j]*dim,chart.orig[j]*dim+dim),j*dim);at[k]={buf:createBuffer(arr,g.ARRAY_BUFFER),size:dim,type:g.FLOAT,norm:false,off:0,stride:0,count:chart.orig.length};}
+     seamIndices={buf:createBuffer(chart.newIds,g.ELEMENT_ARRAY_BUFFER),size:1,type:g.UNSIGNED_INT,norm:false,off:0,stride:0,count:chart.newIds.length};
+    }
+   }else nuv=metricFacadeUV(p,nor,mt,nmatrix(mt).n,mat.facadeMetric,oldIndices);
+   at[3]={buf:createBuffer(nuv,g.ARRAY_BUFFER),size:2,type:g.FLOAT,norm:false,off:0,stride:0,count:nuv.length/2};
+  }
+  const ind=seamIndices||(v.indices===undefined?null:attr(v.indices,g.ELEMENT_ARRAY_BUFFER)),n=ind?ind.count:at[0].count;
   let contactUV=null;if(a._YOMI_LIGHT_UV!==undefined){const i=a._YOMI_LIGHT_UV,ac=d.accessors[i];if(ac.type!=='VEC2'||ac.componentType!==5126||ac.normalized||ac.sparse||ac.count!==at[0].count)throw Error('Invalid measured chart UV accessor');const U=readAccessor(i);for(let k=0;k<U.length;k+=2)if(!((U[k]===-1&&U[k+1]===-1)||(Number.isFinite(U[k])&&Number.isFinite(U[k+1])&&U[k]>=0&&U[k]<=1&&U[k+1]>=0&&U[k+1]<=1)))throw Error('Invalid chart UV bounds');contactUV={...attr(i),accessor:i};}
   let out={attrs:at,mat:mats[v.material??mats.length-1],mode,ind,count:n,tri:mode===4?n/3:n-2,box,contactUV,thinSheets:v.extras?.yomichiDielectricSheets||null};
   if(out.mat.thinDielectric){const t=out.mat.thinDielectric,list=out.thinSheets;if(!['Hoshino fixed display / single actual dielectric surface','Recess glass'].includes(out.mat.label)||t.sheetCount!==(out.mat.label==='Recess glass'?48:4)||t.sourceMaterialName!==out.mat.label||t.sourceTopology!=='single-open-plane'||Math.abs(t.sourceAlpha-out.mat.base[3])>1e-7||t.version!==1||t.kind!=='clear-thin-sheet'||out.mat.mode!=='BLEND'||mode!==4||!out.mat.double||!Number.isFinite(t.ior)||t.ior<1.01||t.ior>2.5||!Array.isArray(t.opticalDepth)||t.opticalDepth.length!==3||!t.opticalDepth.every(x=>Number.isFinite(x)&&x>=0&&Math.abs(x-t.opticalDepth[0])<1e-8)||!Array.isArray(list)||list.length*6!==n||list.length!==t.sheetCount)throw Error('Invalid measured thin sheet metadata');for(let j=0;j<list.length;j++){let q=list[j];if(q.firstIndex!==j*6||q.indexCount!==6||!Array.isArray(q.center)||q.center.length!==3||!q.center.every(Number.isFinite))throw Error('Invalid thin dielectric sheet ranges');}}
@@ -111,10 +126,10 @@ export async function loadGLTF(g,modelURL,surfaces,precalc=null,expectedSourceSh
    if(!valid||(next!==0&&next!==out.count)||saved.polygons.some(p=>!(p.length===3||p.length===4)||p.some(v=>v.length!==3||!v.every(Number.isFinite))))saved=null;
   }
   out.prepared=mode===4&&(occluder||part)?(saved||prepareRigidGeometry(readAccessor(a.POSITION),v.indices===undefined?null:readAccessor(v.indices,false),out.tri,occluder,part)):{packets:[],polygons:[]};
-  cache.set(key,out);return out;
+  cache.set(cacheKey,out);return out;
  }
  function walk(i,parent){const nd=d.nodes[i],mt=mul(parent,nd.matrix||trs(nd.translation,nd.rotation,nd.scale));if(nd.skin!==undefined)throw Error('Skinned model requires a posed static export');
-  if(nd.mesh!==undefined)for(let j=0;j<d.meshes[nd.mesh].primitives.length;j++)nodes.push({geom:primitive(nd.mesh,j),matrix:mt,nodeIndex:i,meshIndex:nd.mesh,primitiveIndex:j});
+  if(nd.mesh!==undefined)for(let j=0;j<d.meshes[nd.mesh].primitives.length;j++)nodes.push({geom:primitive(nd.mesh,j,mt),matrix:mt,nodeIndex:i,meshIndex:nd.mesh,primitiveIndex:j});
   for(let c of nd.children||[])walk(c,mt);}
  let s=d.scenes?.[d.scene??0];if(!s)throw Error('glTF has no scene');for(let n of s.nodes||[])walk(n,I());if(!nodes.length)throw Error('No playable mesh in '+modelURL);return {nodes,label:modelURL,textures:textureCache.size,rawBytes:raw.byteLength,transportBytes};
 }
