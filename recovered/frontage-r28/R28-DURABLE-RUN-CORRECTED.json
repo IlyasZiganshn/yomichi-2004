@@ -1,0 +1,23 @@
+{
+  "sourceCommit": "cd5950a95268c269bfa25776fed371cac3ecbacd",
+  "sourceBranch": "recovery/r28-integrated-source",
+  "correctedQACommit": "975d9284a8baa66723f6631f31988a3827df67f6",
+  "failedBeforePhysicalCheckoutRun": 53218867329,
+  "failedReason": "Truncated commit reference; source branch actual SHA has 40 chars. No physical work from failed run. Corrected checkout now verified.",
+  "run": 53219244656,
+  "jobs": {
+    "day": 164805707359,
+    "evening": 164805707438,
+    "night": 164805707131,
+    "direct": 164805707500
+  },
+  "outputBranches": [
+    "recovery/r28-physical-day-53219244656",
+    "recovery/r28-physical-evening-53219244656",
+    "recovery/r28-physical-night-53219244656",
+    "recovery/r28-direct-53219244656"
+  ],
+  "publicStill": "c9b91696458b7a91a01a6283a5f51f06c8e575a3",
+  "sourceGeometryDiagnosticRoute": "116/116, 212.795 seconds, 280.614m, GL0, audio47, no errors; physical final still pending.",
+  "R29": "Separate offline 31 actual planar facade charts, 1359m2, actual 136239 receiver jobs, 3.8um corner error. No integration into R28."
+}

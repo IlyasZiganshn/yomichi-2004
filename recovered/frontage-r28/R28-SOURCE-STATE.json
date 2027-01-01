@@ -30,5 +30,6 @@
   "scoutMinimumFirstHitRatio": 0.832424,
   "scoutMaximumNearHitRatio": 0.177083,
   "nativeFaceLimit": 4500000,
-  "memoryBudgetLimitMiB": 1536
+  "memoryBudgetLimitMiB": 1536,
+  "correctedQACommit": "975d9284a8baa66723f6631f31988a3827df67f6"
 }

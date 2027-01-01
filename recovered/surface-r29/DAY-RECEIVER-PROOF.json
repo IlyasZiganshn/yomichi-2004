@@ -1,0 +1,231 @@
+{
+  "scope": "Exact physical R28 opaque facade source receiver positions from current packed world triangles. All exact source corner matches, front layers only. No runtime integration.",
+  "sourceInputDigest": "89532d199b430cf33df8d3a9f5f57e217627da6946e35f97add97441fe77797c",
+  "sourceCanonicalGeometry": "59140a7c484f1df7d9ee322add3e220d7eeb3e790de27d2e98c362cf988454e9",
+  "receiverCount": 136239,
+  "atlas": [
+    1024,
+    1024
+  ],
+  "faceCornerMaxErrorM": 3.814697265625e-06,
+  "jobsSHA256": "3af442f71ca4cdf8f498f25cd86b7c20769eebc080152d688c42a658868022d8",
+  "charts": [
+    {
+      "chart": 0,
+      "house": "kyoh_data_data75__71",
+      "model": "horizon-west",
+      "side": 0,
+      "actualReceivers": 1410
+    },
+    {
+      "chart": 1,
+      "house": "kyoh_data_data75__71",
+      "model": "horizon-west",
+      "side": 1,
+      "actualReceivers": 4725
+    },
+    {
+      "chart": 2,
+      "house": "kyoh_data_data75__71",
+      "model": "horizon-west",
+      "side": 2,
+      "actualReceivers": 2279
+    },
+    {
+      "chart": 3,
+      "house": "kyoh_data_data75__71",
+      "model": "horizon-west",
+      "side": 3,
+      "actualReceivers": 4725
+    },
+    {
+      "chart": 4,
+      "house": "kyoh_data_data75__201",
+      "model": "horizon-west",
+      "side": 0,
+      "actualReceivers": 2539
+    },
+    {
+      "chart": 5,
+      "house": "kyoh_data_data75__201",
+      "model": "horizon-west",
+      "side": 1,
+      "actualReceivers": 6757
+    },
+    {
+      "chart": 6,
+      "house": "kyoh_data_data75__201",
+      "model": "horizon-west",
+      "side": 2,
+      "actualReceivers": 4037
+    },
+    {
+      "chart": 7,
+      "house": "kyoh_data_data75__201",
+      "model": "horizon-west",
+      "side": 3,
+      "actualReceivers": 6757
+    },
+    {
+      "chart": 8,
+      "house": "kyoh_data_data75__126",
+      "model": "horizon-west",
+      "side": 0,
+      "actualReceivers": 1738
+    },
+    {
+      "chart": 9,
+      "house": "kyoh_data_data75__126",
+      "model": "horizon-west",
+      "side": 1,
+      "actualReceivers": 5861
+    },
+    {
+      "chart": 10,
+      "house": "kyoh_data_data75__126",
+      "model": "horizon-west",
+      "side": 2,
+      "actualReceivers": 2300
+    },
+    {
+      "chart": 11,
+      "house": "kyoh_data_data75__126",
+      "model": "horizon-west",
+      "side": 3,
+      "actualReceivers": 5861
+    },
+    {
+      "chart": 12,
+      "house": "kyoh_data_data75__13",
+      "model": "horizon-west",
+      "side": 1,
+      "actualReceivers": 8525
+    },
+    {
+      "chart": 13,
+      "house": "kyoh_data_data75__13",
+      "model": "horizon-west",
+      "side": 2,
+      "actualReceivers": 2048
+    },
+    {
+      "chart": 14,
+      "house": "kyoh_data_data75__13",
+      "model": "horizon-west",
+      "side": 3,
+      "actualReceivers": 8525
+    },
+    {
+      "chart": 15,
+      "house": "kyoh_data_data79__107",
+      "model": "horizon-southwest",
+      "side": 0,
+      "actualReceivers": 1674
+    },
+    {
+      "chart": 16,
+      "house": "kyoh_data_data79__107",
+      "model": "horizon-southwest",
+      "side": 1,
+      "actualReceivers": 6695
+    },
+    {
+      "chart": 17,
+      "house": "kyoh_data_data79__107",
+      "model": "horizon-southwest",
+      "side": 3,
+      "actualReceivers": 6695
+    },
+    {
+      "chart": 18,
+      "house": "kyoh_data_data75__133",
+      "model": "horizon-west",
+      "side": 2,
+      "actualReceivers": 3101
+    },
+    {
+      "chart": 19,
+      "house": "kyoh_data_data75__133",
+      "model": "horizon-west",
+      "side": 3,
+      "actualReceivers": 8234
+    },
+    {
+      "chart": 20,
+      "house": "kyoh_data_data75__64",
+      "model": "horizon-west",
+      "side": 2,
+      "actualReceivers": 3101
+    },
+    {
+      "chart": 21,
+      "house": "kyoh_data_data75__64",
+      "model": "horizon-west",
+      "side": 3,
+      "actualReceivers": 7596
+    },
+    {
+      "chart": 22,
+      "house": "kyoh_data_data80__43",
+      "model": "horizon-southwest",
+      "side": 0,
+      "actualReceivers": 1399
+    },
+    {
+      "chart": 23,
+      "house": "kyoh_data_data80__43",
+      "model": "horizon-southwest",
+      "side": 1,
+      "actualReceivers": 4692
+    },
+    {
+      "chart": 24,
+      "house": "kyoh_data_data80__43",
+      "model": "horizon-southwest",
+      "side": 3,
+      "actualReceivers": 4692
+    },
+    {
+      "chart": 25,
+      "house": "kyoh_data_data80__68",
+      "model": "horizon-southwest",
+      "side": 0,
+      "actualReceivers": 1379
+    },
+    {
+      "chart": 26,
+      "house": "kyoh_data_data80__68",
+      "model": "horizon-southwest",
+      "side": 1,
+      "actualReceivers": 6093
+    },
+    {
+      "chart": 27,
+      "house": "kyoh_data_data80__68",
+      "model": "horizon-southwest",
+      "side": 3,
+      "actualReceivers": 6093
+    },
+    {
+      "chart": 28,
+      "house": "kyoh_data_data80__71",
+      "model": "horizon-southwest",
+      "side": 0,
+      "actualReceivers": 1997
+    },
+    {
+      "chart": 29,
+      "house": "kyoh_data_data79__146",
+      "model": "horizon-southwest",
+      "side": 0,
+      "actualReceivers": 2765
+    },
+    {
+      "chart": 30,
+      "house": "kyoh_data_data75__144",
+      "model": "horizon-west",
+      "side": 2,
+      "actualReceivers": 1946
+    }
+  ]
+}
