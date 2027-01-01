@@ -7,7 +7,7 @@ import {mixedSunGLSL} from './mixed-sun.mjs';
 // HDR target. A sun-depth receiver in the native stage preserves already baked
 // soft penumbrae and permits the *new* geometry to shadow the *old* road.
 import {prepareGpuSurfaces} from './gpu-surfaces.mjs?v=r11';
-import {townGLSL,createTownField} from './town-field.mjs?v=r12';
+import {townGLSL,createTownField} from './town-field.mjs?v=r13';
 import {worldPolygons,preparedBounds,createVisibility,spans} from './visibility.mjs';
 import {loadGLTF,trs,nmatrix,corners,transform,I} from './imports-gltf.mjs?v=r11';
 import {mul,look,ortho,normalize} from './math.js';

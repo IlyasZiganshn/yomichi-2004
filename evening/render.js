@@ -4,7 +4,7 @@ import {PROFILE} from './lighting-profile.mjs';
 import {mixedSunGLSL} from './mixed-sun.mjs';
 import {frameTiming} from './frame-timing.mjs';
 import {createDayRoad,roadGLSL} from './day-road.mjs';
-import {createImportsRenderer, importedShadowGLSL} from './imports-render.mjs?v=r12';
+import {createImportsRenderer, importedShadowGLSL} from './imports-render.mjs?v=r13';
 import {createCrossingRenderer,dynamicShadowGLSL} from './crossing-render.js?v=r12';
 import {packets}from './chunks.js';
 import {planarGLSL,makePlanars} from './planars.mjs?v=r12';

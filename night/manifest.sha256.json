@@ -300,7 +300,7 @@
     },
     "imports-render.mjs": {
       "bytes": 31063,
-      "sha256": "f9d11e965a2ff8fa4123151cbbfd54aa886a04a6b463d6813ec60eb291190244"
+      "sha256": "fb11b9239aa320c0e18a53f581b5f2c69e168ce8ce30b32674cdb0c933ea088b"
     },
     "imports/architecture/aki-arakawa.glb.gz": {
       "bytes": 1492501,
@@ -1220,7 +1220,7 @@
     },
     "index.html": {
       "bytes": 13446,
-      "sha256": "237f6be51353babaac5054bee85fa8a4a8a762806bd6f2167d635c56d6ae3f88"
+      "sha256": "1f5cf5249c5a0710af2d61155424fb6b8867aa260a6f703bfc53064ceb79e3f6"
     },
     "kitahashi.css": {
       "bytes": 2714,
@@ -1256,7 +1256,7 @@
     },
     "main.js": {
       "bytes": 19367,
-      "sha256": "952f798fe1a7b7479ed2fa9fc59c533eef0bf0c6ebd2d299c29c48310c06fa28"
+      "sha256": "96cb01150d7596953e9d041921c1ef75ea095ae0aa5c872aa843264c3de907c8"
     },
     "maps/0-c.webp": {
       "bytes": 528,
@@ -1548,7 +1548,7 @@
     },
     "render.js": {
       "bytes": 28610,
-      "sha256": "6c7d29b5f8caab02ff296a6d099361d0e4fc666fe364a99144354fd028821bcc"
+      "sha256": "97152872b821e2838995f369b1a530148487be5c22c126f01b7773ca5fc1bf0a"
     },
     "rolling/rail-field.bin.gz": {
       "bytes": 638385,
@@ -1639,8 +1639,8 @@
       "sha256": "d6389a867751fcb3d317114ae74d9aed447ec2edb0e7d1ed3af249a55f51685e"
     },
     "town-field.mjs": {
-      "bytes": 8093,
-      "sha256": "4b8a38639ac7aede780a2d37452bb48ae9863012ab2c4b62432ba0b5a1a9572b"
+      "bytes": 9358,
+      "sha256": "e7fa132f826902edf866da56afee237e41782eb34464ecbcea09a7f4818ca2f1"
     },
     "verified-fallback.mjs": {
       "bytes": 1570,
