@@ -1,0 +1,90 @@
+name: R25 physical evening and night recovery
+on:
+  push:
+    branches: [qa/r25-physical-linux]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  physical:
+    name: Physical ${{ matrix.mode }}
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [evening, night]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      MODE: ${{ matrix.mode }}
+    steps:
+      - name: Checkout exact recovered R25 source and day
+        uses: actions/checkout@v4
+        with:
+          ref: e14eee389813f892b7e8749d8178b36b0582de64
+          path: r25-architecture
+          fetch-depth: 1
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore exact archived solver and day physical proof
+        shell: bash
+        run: |
+          set -euo pipefail
+          base=https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/d198cb405f9e94d83a264ce8385033403d051320/recovered/architecture-r25
+          curl -fLsS "$base/R25-reproducible-bake-recovery.tar.gz" -o tools.tar.gz
+          echo '83bbcd75add2ce671a503725b2cbfb88c14bbc1a7de64a2223920398481f9af3  tools.tar.gz' | sha256sum -c -
+          tar xzf tools.tar.gz
+          curl -fLsS "$base/R25-day-physical-proof.tar.gz" -o day-provenance.tar.gz
+          echo 'db6e6cd58354317765ce60e3ff67790d7d0eb8fc04476d03ed4a0759a43d0e07  day-provenance.tar.gz' | sha256sum -c -
+          tar xzf day-provenance.tar.gz
+          python -m pip install numpy scipy pillow
+          g++ -O3 -std=c++17 -pthread r25-bake-tools/src/authoring/kitahashi/native/district_probes.cpp -o r25-bake-tools/district-probes
+          g++ -O3 -std=c++17 -pthread r25-bake-tools/src/authoring/kitahashi/contact-atlas/chart_samples.cpp -o r25-bake-tools/chart-samples
+      - name: Actual physical source probes and contact witnesses
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -u r25-bake-tools/production.py r25-architecture "$MODE" "r25-bake/$MODE" --threads 4 --spp 64 --points-reference r25-bake/day/points-receipt.json | tee "r25-bake/$MODE-trace.log"
+          python -u r25-bake-tools/contact_rebake.py r25-architecture "$MODE" "r25-bake/$MODE" "r25-bake/contact-$MODE" --threads 4 --spp 128 | tee "r25-bake/$MODE-contact.log"
+          python r25-bake-tools/install_manifest.py r25-architecture "$MODE" "r25-bake/$MODE" "r25-bake/contact-$MODE" "r25-bake/$MODE-install.json"
+          python architecture-r25/install-gi.py "$MODE"
+      - name: Verify unchanged astronomical display for night
+        if: matrix.mode == 'night'
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p r24-meadow/night
+          p=https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/df6cad1ea0bc04fcc4ef6f83e86e586e178c58b7/night
+          for f in lighting-profile.json sky-angular.bin.gz sky-display.bin.gz night-sky-cube.bin.gz sky-radiance.json; do curl -fLsS "$p/$f" -o "r24-meadow/night/$f"; done
+          python architecture-r25/rebind-night.py
+      - name: Package exact mode files and receipts (not deployment)
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import os,json,hashlib,shutil
+          from pathlib import Path
+          m=os.environ['MODE'];r=Path('r25-architecture');d=Path('r25-bake')
+          installed=json.load(open(d/(m+'-installed.json')));p=json.load(open(d/m/'capture-input.json'));q=json.load(open(d/m/'points-receipt.json'));c=json.load(open(r/m/'imports/contact-atlas.json'));i=json.load(open(r/m/'imports/irradiance.json'))
+          assert p['triangles']==4279113 and len(q['positions'])==236 and not q['relocations']
+          assert p['inputDigest']==installed['newPhysicalInputDigest']==i['inputDigest']==c['inputDigest']
+          assert c['validTexels']>10000
+          names=['imports/irradiance.json','imports/district-specular.bin.gz','imports/contact-atlas.json','imports/contact-atlas.bin.gz','imports/placements.json','render.js','imports-render.mjs','contact-atlas.mjs','town-field.mjs']
+          if m=='night':names+=['night-sky-cube.json','night-sky-cube.mjs','optical-module.js']
+          out=r/'recovery-proof'/('r25-'+m);out.mkdir(parents=True,exist_ok=True)
+          for f in [d/(m+'-installed.json'),d/(m+'-install.json'),d/m/'capture-input.json',d/m/'capture-report.json',d/m/'points-receipt.json',d/m/'probe-install-manifest.json',d/('contact-'+m)/'chart-reconstruction-receipt.json',d/('contact-'+m)/'independent-evidence.json',d/('contact-'+m)/'seam-receipt.json']:
+            shutil.copyfile(f,out/f.name)
+          if m=='night':shutil.copyfile(d/'night-sky-rebind.json',out/'night-sky-rebind.json')
+          files=[]
+          for n in names:
+            f=r/m/n;b=f.read_bytes();files.append({'path':str(f.relative_to(r)),'sha256':hashlib.sha256(b).hexdigest(),'bytes':len(b)})
+          (out/'mode-delta.json').write_text(json.dumps({'base':'e14eee389813f892b7e8749d8178b36b0582de64','mode':m,'inputDigest':p['inputDigest'],'canonicalGeometry':p['canonicalGeometry'],'files':files},indent=2))
+          PY
+          git -C r25-architecture config user.name 'Yomichi physical QA'
+          git -C r25-architecture config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git -C r25-architecture add -- "$MODE" "recovery-proof/r25-$MODE"
+          git -C r25-architecture commit -m "R25 actual $MODE physical source transport and verified contacts; not deployed"
+          git -C r25-architecture push origin "HEAD:refs/heads/recovery/r25-physical-$MODE"
+          echo "Recovery branch only: recovery/r25-physical-$MODE"
