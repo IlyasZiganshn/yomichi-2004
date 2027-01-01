@@ -1,9 +1,9 @@
-import {compatible,graphicsBudget,assertGraphics} from './gpu-budget.mjs?v=r10';
+import {compatible,graphicsBudget,assertGraphics,drainGpu} from './gpu-budget.mjs?v=r11';
 import {PROFILE} from './lighting-profile.mjs';
 import {mixedSunGLSL} from './mixed-sun.mjs';
 import {frameTiming} from './frame-timing.mjs';
 import {createDayRoad,roadGLSL} from './day-road.mjs';
-import {createImportsRenderer, importedShadowGLSL} from './imports-render.mjs?v=r10';
+import {createImportsRenderer, importedShadowGLSL} from './imports-render.mjs?v=r11';
 import {createCrossingRenderer,dynamicShadowGLSL} from './crossing-render.js';
 import {packets}from './chunks.js';
 import {planarGLSL,makePlanars} from './planars.mjs';
@@ -118,7 +118,7 @@ void main(){vec2 m=texture(meter,vec2(.5)).rg;float autoEV=(m.x+m.y/255.)*30.000
 o=vec4(reconstructEdge(uv*viewUV,scale),1.);}`;
 function program(g,v,f){let p=g.createProgram();for(const [type,src]of [[g.VERTEX_SHADER,v],[g.FRAGMENT_SHADER,f]]){let s=g.createShader(type);g.shaderSource(s,src);g.compileShader(s);if(!g.getShaderParameter(s,g.COMPILE_STATUS))throw Error(g.getShaderInfoLog(s));g.attachShader(p,s);}g.linkProgram(p);if(!g.getProgramParameter(p,g.LINK_STATUS))throw Error(g.getProgramInfoLog(p));return p}
 async function bytes(url){let r=await fetch(url);if(!r.ok)throw Error(r.status+' '+url);let b=await r.arrayBuffer();if(url.endsWith('.gz')&&new Uint8Array(b)[0]==31)b=await new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();return b}
-export async function openScene(canvas,notify){const g=canvas.getContext('webgl2',{alpha:false,antialias:false,depth:true,powerPreference:compatible?'default':'high-performance',preserveDrawingBuffer:false});if(!g)throw Error('Для этой версии нужен WebGL 2. Включите аппаратное ускорение браузера.');const budget=graphicsBudget(g);let hdr=!!g.getExtension('EXT_color_buffer_float');if(PROFILE.kind==='night'&&!hdr)throw Error('Ночной режим требует HDR WebGL2');
+export async function openScene(canvas,notify){const g=canvas.getContext('webgl2',{alpha:false,antialias:false,depth:true,powerPreference:'default',preserveDrawingBuffer:false});if(!g)throw Error('Для этой версии нужен WebGL 2. Включите аппаратное ускорение браузера.');const budget=graphicsBudget(g);let hdr=!!g.getExtension('EXT_color_buffer_float');if(PROFILE.kind==='night'&&!hdr)throw Error('Ночной режим требует HDR WebGL2');
 const gsBytes=await bytes('imports/ground-receivers.bin.gz'),hSun=new DataView(gsBytes);const sw=hSun.getUint32(4,true),shh=hSun.getUint32(8,true);
 const gm=hSun.getUint32(0,true),glayers=gm===0x364e5553?6:(gm===0x344e5553||gm===0x354e5553)?4:gm===0x324e5553?2:1;
 if((gm!==0x314e5553&&gm!==0x324e5553&&gm!==0x344e5553&&gm!==0x354e5553&&gm!==0x364e5553)||gsBytes.byteLength!==12+sw*shh*2*glayers)throw Error('Неверная карта солнечного диска');
@@ -159,12 +159,12 @@ let frameFence=null,waitedFrames=0,queuedDt=0;const timing=frameTiming(g,new URL
 function draw(c,time,dt=1/60,immediate=false){
  if(g.isContextLost())return false;
  if(frameFence){
-  if(immediate||time===0)g.finish();
+  if(immediate||time===0&&new URL(location.href).searchParams.has('qa'))g.finish();
   const check=g.clientWaitSync(frameFence,0,0);
   if(check===g.TIMEOUT_EXPIRED&&!immediate&&time!==0){waitedFrames++;queuedDt+=dt;return false;}
   g.deleteSync(frameFence);frameFence=null;timing.completed();
  }
- timing.frameBegin();dt+=queuedDt;queuedDt=0;let cap=Math.min(devicePixelRatio||1,1.35),desired=cap*(c.scale||1),bound=Math.min(1,Math.sqrt(budget.displayPixels/Math.max(1,canvas.clientWidth*canvas.clientHeight*desired*desired))),eff=desired*bound,w=Math.max(2,Math.round(canvas.clientWidth*eff*(c.pixelScale||1))),h=Math.max(2,Math.round(canvas.clientHeight*eff*(c.pixelScale||1)));const Wd=Math.max(w,Math.round(canvas.clientWidth*eff)),Hd=Math.max(h,Math.round(canvas.clientHeight*eff));resize(w,h,Wd,Hd);let P=[c.x,c.y,c.z],cp=Math.cos(c.pitch),f=normalize([Math.sin(c.yaw)*cp,Math.sin(c.pitch),-Math.cos(c.yaw)*cp]),rt=normalize(cross(f,[0,1,0])),up=cross(rt,f);let mvp=mul(persp(c.fov*Math.PI/180,w/h),look(P,f));g.disable(g.BLEND);bindTex(0,g.TEXTURE_2D_ARRAY,arrays[0]);bindTex(1,g.TEXTURE_2D_ARRAY,arrays[1]);bindTex(3,g.TEXTURE_2D,rad);
+ imports.streamStep();timing.frameBegin();dt+=queuedDt;queuedDt=0;let cap=Math.min(devicePixelRatio||1,1.35),desired=cap*(c.scale||1),bound=Math.min(1,Math.sqrt(budget.displayPixels/Math.max(1,canvas.clientWidth*canvas.clientHeight*desired*desired))),eff=desired*bound,w=Math.max(2,Math.round(canvas.clientWidth*eff*(c.pixelScale||1))),h=Math.max(2,Math.round(canvas.clientHeight*eff*(c.pixelScale||1)));const Wd=Math.max(w,Math.round(canvas.clientWidth*eff)),Hd=Math.max(h,Math.round(canvas.clientHeight*eff));resize(w,h,Wd,Hd);let P=[c.x,c.y,c.z],cp=Math.cos(c.pitch),f=normalize([Math.sin(c.yaw)*cp,Math.sin(c.pitch),-Math.cos(c.yaw)*cp]),rt=normalize(cross(f,[0,1,0])),up=cross(rt,f);let mvp=mul(persp(c.fov*Math.PI/180,w/h),look(P,f));g.disable(g.BLEND);bindTex(0,g.TEXTURE_2D_ARRAY,arrays[0]);bindTex(1,g.TEXTURE_2D_ARRAY,arrays[1]);bindTex(3,g.TEXTURE_2D,rad);
 if(Math.hypot(c.x+16.034,c.z+60.945)<6&&Math.abs((c.repair?.offsetY||0)-lastRepairShadow)>.095){lastRepairShadow=c.repair?.offsetY||0;sfDirty=true;}
 timing.begin('shadow');if(sfDirty){g.bindFramebuffer(g.FRAMEBUFFER,sf);g.viewport(0,0,Nres,Nres);g.enable(g.DEPTH_TEST);g.depthMask(true);g.clear(g.DEPTH_BUFFER_BIT);g.useProgram(depth);g.uniform1i(U(depth,'colorTex'),0);g.uniformMatrix4fv(U(depth,'mvp'),false,lm);g.uniform1f(U(depth,'time'),0);g.uniform1f(U(depth,'repairStroke'),c.repair?.offsetY||0);g.bindVertexArray(va);groups.draw(0,lm);sfDirty=false;}
 imports.crank(c.crankAngle||0);moving.renderShadow(c.crossing);timing.end('shadow');
@@ -179,4 +179,4 @@ if(W.glassCount){g.uniform1i(U(main,'transparentOnly'),1);g.enable(g.BLEND);g.bl
 imports.draw(mvp,P,[0,0,0,0],true,false);
 if(samples>1){g.bindFramebuffer(g.READ_FRAMEBUFFER,multiFbo);g.bindFramebuffer(g.DRAW_FRAMEBUFFER,target);g.blitFramebuffer(0,0,w,h,0,0,w,h,g.COLOR_BUFFER_BIT,g.NEAREST);}
 timing.end('main');timing.begin('post');optics.meter(ct,dt,viewUV);g.viewport(0,0,aw,ah);g.bindFramebuffer(g.FRAMEBUFFER,null);g.disable(g.DEPTH_TEST);g.bindVertexArray(null);g.useProgram(ton);optics.bindMeter(ton);bindTex(4,g.TEXTURE_2D,ct);g.uniform1i(U(ton,'scene'),4);g.uniform2fv(U(ton,'viewUV'),viewUV);g.uniform1f(U(ton,'exposure'),c.lockExposure??-1);const yAAFlags=new URL(location.href).searchParams;g.uniform1f(U(ton,'yScreenAA'),yAAFlags.get('qa')==='1'&&yAAFlags.has('noScreenAA')?0:PROFILE.kind==='night'?.45:samples>1?.45:1.);g.drawArrays(g.TRIANGLES,0,3);frames++;timing.end('post');frameFence=g.fenceSync(g.SYNC_GPU_COMMANDS_COMPLETE,0);g.flush();timing.submittedFrame();return true;}
-return {world:W,draw,lightingProfile:PROFILE,frameTiming:timing.stats,resetTiming:timing.reset,readMeter:()=>optics.readMeter(),diagnostics:()=>({frames,waitedFrames,hdr,tris:W.tris,bytes:W.vertexBytes,visibleTris:drawn,spatialCells:groups.count,mirrors:mirrors.stats(),staticCulling:groups.stats(),fb:[ww,hh],display:[aw,ah],hdrSamples:samples,nativeWallAtlas:{encoding:isFine?'YFS3':'YFS2',charts:sk,fineCharts,width:sw0,height:sh0},displayAllocations:allocs,people:{active:0},crossing:moving.diagnostics(),imports:imports.stats(),frameTiming:timing.stats(),contextLost:g.isContextLost(),glError:g.getError()})};}
+return {world:W,draw,needsDetail:imports.needsDetail,firstFrame:async c=>{if(!draw(c,0,0))throw Error('WebGL не отправил первый кадр');await drainGpu(g,'первый кадр');imports.refreshDetails([c.x,c.y,c.z]);return true;},lightingProfile:PROFILE,frameTiming:timing.stats,resetTiming:timing.reset,readMeter:()=>optics.readMeter(),diagnostics:()=>({frames,waitedFrames,hdr,tris:W.tris,bytes:W.vertexBytes,visibleTris:drawn,spatialCells:groups.count,mirrors:mirrors.stats(),staticCulling:groups.stats(),fb:[ww,hh],display:[aw,ah],hdrSamples:samples,nativeWallAtlas:{encoding:isFine?'YFS3':'YFS2',charts:sk,fineCharts,width:sw0,height:sh0},displayAllocations:allocs,people:{active:0},crossing:moving.diagnostics(),imports:imports.stats(),frameTiming:timing.stats(),contextLost:g.isContextLost(),glError:g.getError()})};}

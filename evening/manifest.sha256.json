@@ -274,6 +274,10 @@
       "bytes": 29986,
       "sha256": "769d922ed9a43c0536e9a58a98a539530cb3d4c4000aa9b1d26993c071529f90"
     },
+    "detail-cache.mjs": {
+      "bytes": 4385,
+      "sha256": "6d67b39a07fcf06d51e83ae2fa3488bdae85c923c2c39cd29733aa4faf5011bb"
+    },
     "frame-timing.mjs": {
       "bytes": 1593,
       "sha256": "81613977b82bbf49769e479a80d378e5fc34e712a55784293f8e22bb7b68127f"
@@ -283,24 +287,24 @@
       "sha256": "566af216d94437c9456e628b18205daa002d826d1bc5b740f1fcdcba7e9612d0"
     },
     "gpu-budget.mjs": {
-      "bytes": 1683,
-      "sha256": "2dc6f8b875c0908c4d24c7bb88f3451f41c2fc3f9ad1d7fbc53084134aa375ce"
+      "bytes": 2970,
+      "sha256": "66791e46d637a252a7ebdd9081fc4425d3ac4c7528e91b0d72dc0964e5dd8c36"
     },
     "gpu-surfaces.mjs": {
-      "bytes": 4148,
-      "sha256": "1ec25e4d06cd3e8c19fd1034157bfccbb9d5102038eff0196a8de9e4e3b64ffb"
+      "bytes": 6643,
+      "sha256": "13cae7667eb91ded7a8d8d26ba112800972d8e0f5fb569a07704914537d7d755"
     },
     "ground-sun.bin.gz": {
       "bytes": 477523,
       "sha256": "6f98f8717a64eba31a4626c05b0798b77ca23dfe005640b73fadb3c1f4a5795d"
     },
     "imports-gltf.mjs": {
-      "bytes": 16208,
-      "sha256": "6004eb2644af466ffa9af5651a54c631911e9cfe96850a4e9deaf5cef6934fd1"
+      "bytes": 16315,
+      "sha256": "1f8eb263da17bbed0411d0266088a5ba0c40994f57b72e14b3e36bb825f8f8e7"
     },
     "imports-render.mjs": {
-      "bytes": 29666,
-      "sha256": "0212f02f3defa927e851e4bdc31e255c1f18c7b8cb4d68b53d75f1550d778271"
+      "bytes": 31085,
+      "sha256": "7a305cd27edd773ea1b7f85f673d3c3428308ee094a814b49ac56c1d5c541211"
     },
     "imports/architecture/aki-arakawa.glb.gz": {
       "bytes": 1492501,
@@ -1220,7 +1224,7 @@
     },
     "index.html": {
       "bytes": 13446,
-      "sha256": "ca3f2dfc332e0d7f0bd517e3cd62dd5ea33c0c4d520327031430c8c4963d30e4"
+      "sha256": "b9f153b45c47b22102273a9c84416c031f1b3d9ad5ce2c6521378bd7952160af"
     },
     "kitahashi.css": {
       "bytes": 2714,
@@ -1255,8 +1259,8 @@
       "sha256": "3384f0f140ccdb761a067c4911dfbe992f946adb5a2a71ddc75eb2a60779b10d"
     },
     "main.js": {
-      "bytes": 18157,
-      "sha256": "b1cdd5e87aaf77b71816a4bdd4bfd6787275f5f007f8379869d14f9f8e6e270b"
+      "bytes": 19367,
+      "sha256": "a3f908c23ab83d5c8413bfd9ae8f7c0ea47d9787cb7f345ea2b1270e0e6f09fa"
     },
     "maps/0-c.webp": {
       "bytes": 528,
@@ -1535,8 +1539,8 @@
       "sha256": "061ed4ae7f8682ee7ff4fcf593f24da50f99afa6e665c7bef26a41cda6031d60"
     },
     "render.js": {
-      "bytes": 26160,
-      "sha256": "4268b82757adc9a3c62206b190ef79dfa88270b4765ab9009abc3c246dfac47d"
+      "bytes": 26435,
+      "sha256": "d10130c57868acdb98ebc5a6d68280090efc23322ba816931e365f55054e6021"
     },
     "rolling/rail-field.bin.gz": {
       "bytes": 2809597,
