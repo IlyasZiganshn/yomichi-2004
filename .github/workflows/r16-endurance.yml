@@ -1,4 +1,4 @@
-name: R19 physical source ordinary ten-minute walk
+name: R19b verified sky binding ordinary ten-minute walk
 on:
   push:
     branches: ['qa/r16-d3d11']
@@ -14,7 +14,7 @@ jobs:
         run: git config --global core.autocrlf false
       - uses: actions/checkout@v4
         with:
-          ref: 19bf3ba81d5cd804c7c7ca697943327052155c91
+          ref: b8c3ba7eeb3c78b6f71ab07a4cdf38e4e6716f10
           fetch-depth: 1
           persist-credentials: false
       - uses: actions/setup-python@v5

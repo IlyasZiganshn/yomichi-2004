@@ -1,4 +1,4 @@
-name: R19 physical source D3D11 regression
+name: R19b verified sky binding D3D11 regression
 on:
   push:
     branches: ['qa/r16-d3d11']
@@ -14,13 +14,13 @@ jobs:
       matrix:
         include:
           - label: day
-            ref: 19bf3ba81d5cd804c7c7ca697943327052155c91
+            ref: b8c3ba7eeb3c78b6f71ab07a4cdf38e4e6716f10
             mode: ''
           - label: evening
-            ref: 19bf3ba81d5cd804c7c7ca697943327052155c91
+            ref: b8c3ba7eeb3c78b6f71ab07a4cdf38e4e6716f10
             mode: evening/
           - label: night
-            ref: 19bf3ba81d5cd804c7c7ca697943327052155c91
+            ref: b8c3ba7eeb3c78b6f71ab07a4cdf38e4e6716f10
             mode: night/
     steps:
       - name: Preserve exact published bytes on Windows
