@@ -7,7 +7,7 @@ permissions:
   contents: write
 env:
   OPENBLAS_NUM_THREADS: '1'
-  SOURCE: cd5950a95268c269bfa25776fed371cacd
+  SOURCE: cd5950a95268c269bfa25776fed371cac3ecbacd
 jobs:
   physical:
     name: Physical ${{ matrix.mode }}
@@ -22,7 +22,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: cd5950a95268c269bfa25776fed371cacd
+          ref: cd5950a95268c269bfa25776fed371cac3ecbacd
           path: r28-architecture
           fetch-depth: 1
       - uses: actions/setup-python@v5
@@ -101,7 +101,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: cd5950a95268c269bfa25776fed371cacd
+          ref: cd5950a95268c269bfa25776fed371cac3ecbacd
           path: r28-architecture
           fetch-depth: 1
       - uses: actions/setup-python@v5
