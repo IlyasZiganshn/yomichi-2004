@@ -1,0 +1,68 @@
+{
+  "base": "e14eee389813f892b7e8749d8178b36b0582de64",
+  "mode": "night",
+  "inputDigest": "0d179e6836ff4c0c18052cc48f7a81c9590f508b93e0bae34185bc601e2013eb",
+  "canonicalGeometry": "8e6646f13bfab0cf797b975ce7b1772d706cf664201854d6c26ac6f37e0609e9",
+  "files": [
+    {
+      "path": "night/imports/irradiance.json",
+      "sha256": "3ffee8fe3ce1ba4d41490b7d26d7fd5ef05da47b650925cfc601884db61d193a",
+      "bytes": 60089
+    },
+    {
+      "path": "night/imports/district-specular.bin.gz",
+      "sha256": "f407c36656d45027dc5c4c64dca4bd746c1400f46bc27e48053b20127b12e9ef",
+      "bytes": 3326578
+    },
+    {
+      "path": "night/imports/contact-atlas.json",
+      "sha256": "aac364caeb8d4a74ff873dcac542b344216ec20d52feb4a8a259b11922602daf",
+      "bytes": 11793
+    },
+    {
+      "path": "night/imports/contact-atlas.bin.gz",
+      "sha256": "7390323f4958fdf7671ba9ae73cd7c0eaa85fc0c49df6f03e46c969f54eb90b7",
+      "bytes": 37643
+    },
+    {
+      "path": "night/imports/placements.json",
+      "sha256": "2d6e2c06079cb36ccaa30d7cc7387eb8c161438f13f8fdaf670e8c78cc0151b8",
+      "bytes": 156564
+    },
+    {
+      "path": "night/render.js",
+      "sha256": "7e968e0bced59bb2f4716a343bd0e2175f940c1dbd86c0f8bc13f4489ea0dbd7",
+      "bytes": 30265
+    },
+    {
+      "path": "night/imports-render.mjs",
+      "sha256": "cfa26a48e8bfb4284ee2226245ee551d384d66c691e766c46a9fb805f4412405",
+      "bytes": 36301
+    },
+    {
+      "path": "night/contact-atlas.mjs",
+      "sha256": "0f867df1261b888d7be217c60cd6a168b79701dc1b6c83ee8e741bed652cf5d2",
+      "bytes": 4427
+    },
+    {
+      "path": "night/town-field.mjs",
+      "sha256": "61cea4c1714ead424ad8a17000868512396d96f61f9c545a67fa6f83f0772d34",
+      "bytes": 9865
+    },
+    {
+      "path": "night/night-sky-cube.json",
+      "sha256": "ee02d73b130c8038cc466b6d0f2d2c7b729020a196ffd46761b4fb81a945f1df",
+      "bytes": 1516
+    },
+    {
+      "path": "night/night-sky-cube.mjs",
+      "sha256": "84d3a01008f64abaa29e14d62639285a6d72a36440b02854b72983bd1229dd76",
+      "bytes": 3556
+    },
+    {
+      "path": "night/optical-module.js",
+      "sha256": "6bf5f00652db9c44034c40f8aa8af9994a783eefecdf5ce7287fc08ffd735833",
+      "bytes": 10929
+    }
+  ]
+}

@@ -2,14 +2,14 @@ import {constEdgeSky} from '../edge-light-coeff.mjs';
 import {createFacadeSurfaces} from './facade-surfaces.mjs?v=r16';
 import {graphicsBudget,assertGraphics,drainGpu} from './gpu-budget.mjs?v=r11';
 import {PROFILE} from './lighting-profile.mjs';
-import {loadContactAtlas} from './contact-atlas.mjs?v=r24phys';
+import {loadContactAtlas} from './contact-atlas.mjs?v=r25phys';
 import {thinRT,dielectricGLSL} from './thin-dielectric.mjs';
 import {mixedSunGLSL} from './mixed-sun.mjs?v=r22south';
 // Integrated licensed-model forward pass. One WebGL2 context, camera and linear
 // HDR target. A sun-depth receiver in the native stage preserves already baked
 // soft penumbrae and permits the *new* geometry to shadow the *old* road.
 import {prepareGpuSurfaces} from './gpu-surfaces.mjs?v=r14';
-import {townGLSL,createTownField} from './town-field.mjs?v=r24phys';
+import {townGLSL,createTownField} from './town-field.mjs?v=r25phys';
 import {worldPolygons,preparedBounds,createVisibility,spans} from './visibility.mjs';
 import {loadGLTF,trs,nmatrix,corners,transform,I} from './imports-gltf.mjs?v=r24phys';
 import {mul,look,ortho,normalize} from './math.js';
@@ -148,9 +148,9 @@ function shTexture(g,doc){
  for(let [name,v]of [[g.TEXTURE_MIN_FILTER,g.LINEAR],[g.TEXTURE_MAG_FILTER,g.LINEAR],[g.TEXTURE_WRAP_S,g.REPEAT],[g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE]])g.texParameteri(g.TEXTURE_2D_ARRAY,name,v);return t;
 }
 export async function createImportsRenderer(g,{program,measuredSun,blockerField,probeGLSL,skyGLSL,roughGLSL,dynamicShadowGLSL,optics,dielectric,moving,SUN,WHITE,lm,sm,sRes}){
- const base=new URL('./imports/placements.json?v=r25services',location.href);
+ const base=new URL('./imports/placements.json?v=r25phys',location.href);
  const json=async url=>{let r=await fetch(url);if(!r.ok)throw Error('Missing imported-model metadata '+url);return r.json();};
- const [doc,irr]=await Promise.all([json(base),json(new URL('./irradiance.json?v=r25services',base))]);
+ const [doc,irr]=await Promise.all([json(base),json(new URL('./irradiance.json?v=r25phys',base))]);
  const glassRef=doc.glassRegistry,glassExpected='75ead80b8a9d3ad25780f4f91f767be2166fedeb438cca4c90fe879f7ad8fce0';
  if(!glassRef||glassRef.sha256!==glassExpected||glassRef.version!==1||irr.glassRegistrySHA256!==glassExpected||!['glass-registry.json','../../imports/glass-registry.json'].includes(glassRef.url))throw Error('Glass registry does not match physical transport');
  const grURL=new URL(glassRef.url,base);grURL.searchParams.set('v','r25services');

@@ -12,7 +12,7 @@ import {loadKosenMask} from '../kosen-static.mjs?v=r24phys';
 import {planarGLSL,makePlanars} from './planars.mjs?v=r12';
 import {daylightGain,transferGLSL} from './photographic.mjs';
 import {roughGLSL,loadRough} from './rough-ibl.mjs?v=r12';
-import {probeGLSL,skyGLSL,nightSkyDisplayGLSL,loadOptics} from './optical-module.js?v=r24phys';
+import {probeGLSL,skyGLSL,nightSkyDisplayGLSL,loadOptics} from './optical-module.js?v=r25phys';
 import {normalize,cross,mul,look,persp,ortho}from './math.js';
 const SUN=normalize(PROFILE.solarDirection),WHITE=PROFILE.solarEoverPi;const II='#version 300 es\nprecision highp float;precision highp int;\n';
 const unpack=II+`layout(location=0)in vec3 aPos;layout(location=1)in vec4 aNormFlag;layout(location=2)in vec2 aUv;layout(location=3)in vec4 aColorTile;
