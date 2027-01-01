@@ -1,0 +1,129 @@
+name: R17b ordinary boundary witness
+on:
+  push:
+    branches: ['qa/r16-d3d11']
+    paths: ['.github/workflows/r17-boundary-witness.yml']
+permissions:
+  contents: read
+jobs:
+  boundary:
+    runs-on: windows-latest
+    timeout-minutes: 23
+    steps:
+      - name: Keep exact runtime bytes
+        run: git config --global core.autocrlf false
+      - uses: actions/checkout@v4
+        with:
+          ref: 11e60b90f1baa5ab44bd6d1c8f09e17f929bd03b
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install playwright Pillow
+          python -m playwright install chromium
+      - name: Ordinary Start WASD and native P witness
+        shell: pwsh
+        env:
+          PYTHONUTF8: '1'
+        run: |
+          @'
+          import json,os,sys,math,time,http.server,threading,mimetypes,base64,io
+          from pathlib import Path
+          from PIL import Image
+          from playwright.sync_api import sync_playwright
+          sys.stdout.reconfigure(encoding='utf-8',errors='replace')
+          mimetypes.add_type('text/javascript','.mjs');mimetypes.add_type('text/javascript','.js')
+          class Quiet(http.server.SimpleHTTPRequestHandler):
+              extensions_map={**http.server.SimpleHTTPRequestHandler.extensions_map,'.mjs':'text/javascript','.js':'text/javascript'}
+              def log_message(self,*args):pass
+          server=http.server.ThreadingHTTPServer(('127.0.0.1',0),Quiet)
+          threading.Thread(target=server.serve_forever,daemon=True).start()
+          out=Path('boundary-witness');out.mkdir(exist_ok=True)
+          with sync_playwright() as p:
+              b=p.chromium.launch(headless=True,args=['--use-gl=angle','--use-angle=d3d11-warp','--ignore-gpu-blocklist'])
+              page=b.new_page(viewport={'width':800,'height':500},accept_downloads=True)
+              page.add_init_script("""window.__loss=[];for(const k of ['webglcontextlost','webglcontextcreationerror'])document.addEventListener(k,e=>window.__loss.push(k),true);""")
+              errors=[];http=[];page.on('pageerror',lambda e:errors.append(str(e)));page.on('console',lambda m:errors.append(m.text) if m.type=='error' else None);page.on('response',lambda r:http.append((r.status,r.url)) if r.status>=400 else None)
+              page.goto('http://127.0.0.1:%s/'%server.server_port,wait_until='domcontentloaded',timeout=60000)
+              page.wait_for_function("document.querySelector('#start').textContent.includes('Начать прогулку') && !document.querySelector('#start').disabled",timeout=240000)
+              renderer=page.evaluate("""()=>{const g=document.querySelector('#world').getContext('webgl2'),e=g.getExtension('WEBGL_debug_renderer_info');return g.getParameter(e.UNMASKED_RENDERER_WEBGL)}""")
+              assert 'Direct3D11' in renderer,renderer
+              page.locator('#start').click(timeout=120000)
+              page.evaluate("async()=>{const m=await import('./audio/game-audio.js');window.__qaReadAudio=m.statusAudio}")
+              page.wait_for_function("typeof __qaReadAudio==='function' && __qaReadAudio().player && __qaReadAudio().state==='running' && __qaReadAudio().walkSeconds>0 && document.querySelector('#cover').hidden",timeout=120000)
+              def read():return page.evaluate("""()=>({player:__qaReadAudio().player,playing:document.querySelector('#cover').hidden&&!document.hidden,loss:window.__loss.slice(),walkSeconds:__qaReadAudio().walkSeconds})""")
+              def pos():return read()['player']
+              def delta(a,b):return (a-b+math.pi)%(2*math.pi)-math.pi
+              held=set()
+              def keys(wanted):
+                  global held
+                  for k in held-wanted:page.keyboard.up(k)
+                  for k in wanted-held:page.keyboard.down(k)
+                  held=wanted
+              def wait(ms=140):
+                  page.wait_for_timeout(ms)
+                  s=read();assert s['playing'] and not s['loss'] and not errors and not http,(s,errors,http)
+              def turn(angle,limit=20):
+                  begin=time.monotonic()
+                  while time.monotonic()-begin<limit:
+                      err=delta(angle,pos()['yaw'])
+                      if abs(err)<.10:break
+                      keys({'ArrowRight'} if err>0 else {'ArrowLeft'});wait(90)
+                  keys(set());return pos()
+              def nav(gx,gz,limit=95,tol=.55):
+                  begin=time.monotonic()
+                  while time.monotonic()-begin<limit:
+                      a=pos();dist=math.hypot(gx-a['x'],gz-a['z'])
+                      if dist<tol:break
+                      err=delta(math.atan2(gx-a['x'],-(gz-a['z'])),a['yaw'])
+                      if abs(err)>.30:keys({'ArrowRight'}if err>0 else {'ArrowLeft'})
+                      else:keys({'w','Shift'} if dist>4 and abs(err)<.12 else {'w'} if abs(err)<.14 else {'w','ArrowRight' if err>0 else 'ArrowLeft'})
+                      wait()
+                  keys(set());a=pos();return {'target':[gx,gz],'position':a,'distance':math.hypot(gx-a['x'],gz-a['z'])}
+              def photo(name):
+                  keys(set());wait(300)
+                  with page.expect_download(timeout=60000) as shot:page.keyboard.press('p')
+                  path=out/(name+'.png');shot.value.save_as(str(path))
+                  im=Image.open(path).convert('RGB');im.thumbnail((420,263))
+                  f=io.BytesIO();im.save(f,'JPEG',quality=58,optimize=True)
+                  print('WITNESS_IMAGE '+name+' '+base64.b64encode(f.getvalue()).decode(),flush=True)
+                  return {'filename':shot.value.suggested_filename,'position':pos()}
+              def probe(name,angle,limit=14):
+                  turn(angle);before=photo(name+'-approach');a=pos();start=time.monotonic();lastProgress=start;old=a;steps=[]
+                  while time.monotonic()-start<limit:
+                      keys({'w'});wait(260);q=pos();moves=math.hypot(q['x']-old['x'],q['z']-old['z'])
+                      if moves>.012:lastProgress=time.monotonic()
+                      steps.append([round(time.monotonic()-start,2),q['x'],q['z'],q['yaw']]);old=q
+                      if time.monotonic()-lastProgress>3.4:break
+                  keys(set());end=photo(name+'-stop');q=pos()
+                  result={'name':name,'before':before,'end':end,'distance':math.hypot(q['x']-a['x'],q['z']-a['z']),'stationarySeconds':time.monotonic()-lastProgress,'samples':steps}
+                  print('BOUNDARY_PROBE '+json.dumps(result),flush=True)
+                  return result
+              reports=[];routes=[]
+              reports.append(probe('market-south',math.pi))
+              routes.append(nav(10.6,23.5,55))
+              routes.append(nav(0,23.5,70))
+              if routes[-1]['distance']<1.1:reports.append(probe('central-south',math.pi))
+              routes.append(nav(0,23.5,45))
+              routes.append(nav(0,2,100))
+              if routes[-1]['distance']<1.1:reports.append(probe('central-west',-math.pi/2,35))
+              # Old Inn positive control reachable through ordinary route only.
+              routes.append(nav(0,2,80))
+              routes.append(nav(0,23.5,100))
+              routes.append(nav(63,23.95,180))
+              if routes[-1]['distance']<1.5:reports.append(probe('east-inn',math.pi/2))
+              keys(set());state=read();result={'renderer':renderer,'reports':reports,'routes':routes,'errors':errors,'http':http,'loss':state['loss'],'playing':state['playing']}
+              (out/'report.json').write_text(json.dumps(result,indent=2));print('BOUNDARY_RESULT '+json.dumps({'reports':[{k:v for k,v in r.items() if k!='samples'} for r in reports],'routes':routes,'errors':errors,'http':http,'loss':state['loss']}),flush=True)
+              assert reports and not errors and not http and not state['loss'] and state['playing']
+              b.close()
+          server.shutdown()
+          '@ | Set-Content -Encoding UTF8 boundary.py
+          python -u boundary.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r17b-ordinary-boundary-witness
+          path: boundary-witness/
+          retention-days: 14
