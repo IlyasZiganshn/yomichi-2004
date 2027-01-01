@@ -1,0 +1,48 @@
+{
+  "candidate": "11e60b90f1baa5ab44bd6d1c8f09e17f929bd03b",
+  "run": 53183731231,
+  "results": [
+    {
+      "job": 164693090654,
+      "mode": "night/",
+      "metres": 8.808156,
+      "errors": [],
+      "httpErrors": [],
+      "contextEvents": [],
+      "renderer": {
+        "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "lost": false,
+        "error": 0
+      }
+    },
+    {
+      "job": 164693090913,
+      "mode": "day",
+      "metres": 9.576756000000014,
+      "errors": [],
+      "httpErrors": [],
+      "contextEvents": [],
+      "renderer": {
+        "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "lost": false,
+        "error": 0
+      }
+    },
+    {
+      "job": 164693090996,
+      "mode": "evening/",
+      "metres": 9.308478000000092,
+      "errors": [],
+      "httpErrors": [],
+      "contextEvents": [],
+      "renderer": {
+        "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "lost": false,
+        "error": 0
+      }
+    }
+  ]
+}
