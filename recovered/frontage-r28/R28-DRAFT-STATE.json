@@ -1,0 +1,55 @@
+{
+  "status": "Uninstalled three authentic lower machiya eaves, exposed support rafters and two actual summer reed screens. Exact source mounting and glTF zero errors. Other-world, self/coplanar, body graph and actual fresh visual/physical light still required.",
+  "models": {
+    "horizon-west": {
+      "source": "6650b0cb627ea3bd97dfdb281d8d314fb1404312a7e7068670dfeeee59084832",
+      "draftSHA256": "6eae3047d0e2b60d2d67ec99a7371794c42acd27de7b8ae5e4443b69907d8e47",
+      "newFaces": 2056,
+      "sourceBeamMounts": 66,
+      "unknownSourceCrossings": 0,
+      "gltfErrors": 0,
+      "gltfWarnings": 0,
+      "houses": [
+        {
+          "house": "kyoh_data_data75__71",
+          "anchorProof": true,
+          "notchForExistingPipe": null,
+          "sourceBracketCount": 7,
+          "reedCount": 89,
+          "addedFaces": 2056
+        }
+      ]
+    },
+    "horizon-southwest": {
+      "source": "3e4b59672ccc34106f0aac62ffb7a5bc6d8d36f4d2c9de2093b5b9f682c1359c",
+      "draftSHA256": "4f31a9c27718466efa53702e8b2c46bdd07de57466a93620675ff29980536f1a",
+      "newFaces": 2150,
+      "sourceBeamMounts": 92,
+      "unknownSourceCrossings": 0,
+      "gltfErrors": 0,
+      "gltfWarnings": 0,
+      "houses": [
+        {
+          "house": "kyoh_data_data80__43",
+          "anchorProof": true,
+          "notchForExistingPipe": null,
+          "sourceBracketCount": 6,
+          "reedCount": 0,
+          "addedFaces": 140
+        },
+        {
+          "house": "kyoh_data_data80__68",
+          "anchorProof": true,
+          "notchForExistingPipe": [
+            -1.6866296772400295,
+            -1.5866296772400295,
+            5.350961565657993
+          ],
+          "sourceBracketCount": 5,
+          "reedCount": 89,
+          "addedFaces": 2010
+        }
+      ]
+    }
+  }
+}
