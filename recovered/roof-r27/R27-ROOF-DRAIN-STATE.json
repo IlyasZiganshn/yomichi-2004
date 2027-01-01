@@ -1,0 +1,41 @@
+{
+  "status": "Uninstalled R27 corrected roof and 15 actual drainage runs; source cross checked; glTF errors zero. New-new coplanar/self, other-world and ground navigation, fresh physical fields and actual match still pending.",
+  "models": {
+    "horizon-west": {
+      "source": "22a714407788dcd5eaf9e543248ebf64106526a6a6adb3a203f378a43e015431",
+      "roofSHA256": "25eb1aa3b7b53cbd9eaa01a8e880d72166015a6ad71279b22ab0c4d0d1ef3b32",
+      "finalDraftSHA256": "6650b0cb627ea3bd97dfdb281d8d314fb1404312a7e7068670dfeeee59084832",
+      "roofFaces": 109904,
+      "drainFaces": 9448,
+      "drainageRuns": 10,
+      "sealedGutterFacesRemoved": 120,
+      "drainVsActualRoofAndSourceUnknown": 0,
+      "roofVsActualSourceUnknown": 0,
+      "roofStructuralContacts": {
+        "new physical fascia mount": 380,
+        "exact walltop joint": 25
+      },
+      "previousR26FasciaMounts": 148,
+      "validatorErrors": 0,
+      "validatorWarnings": 0
+    },
+    "horizon-southwest": {
+      "source": "df875d8c14b984f12872600adab4c6d408be9a651f44f523f44a11206dcfb295",
+      "roofSHA256": "b0e6f53a6264958f888bbe0485674d260c2602937b1681bff068c5a21d475206",
+      "finalDraftSHA256": "3e4b59672ccc34106f0aac62ffb7a5bc6d8d36f4d2c9de2093b5b9f682c1359c",
+      "roofFaces": 37088,
+      "drainFaces": 4362,
+      "drainageRuns": 5,
+      "sealedGutterFacesRemoved": 60,
+      "drainVsActualRoofAndSourceUnknown": 0,
+      "roofVsActualSourceUnknown": 0,
+      "roofStructuralContacts": {
+        "new physical fascia mount": 148,
+        "exact walltop joint": 12
+      },
+      "previousR26FasciaMounts": 52,
+      "validatorErrors": 0,
+      "validatorWarnings": 0
+    }
+  }
+}
