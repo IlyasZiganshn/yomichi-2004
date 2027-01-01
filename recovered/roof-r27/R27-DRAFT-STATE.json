@@ -1,0 +1,36 @@
+{
+  "status": "Uninstalled draft: six source-verified roof reconstructions, exact original 50 roof/gable faces removed per house, zero glTF errors/warnings. No Afterlight or final visual claim. Old horizontal gutters and new valley discharge still require source-corrected physical plumbing; review coplanar & self intersections, surrounding world, visual and route before physical transport.",
+  "scope": "Preserved actual surveyed footprint and maximum roof height, reconstructed twin gable volumes with real Japanese 53A J profile tile dimensions from manufacturer and government references.",
+  "models": {
+    "horizon-west": {
+      "sourceSHA256": "22a714407788dcd5eaf9e543248ebf64106526a6a6adb3a203f378a43e015431",
+      "newSHA256": "5cf14cba855a8284239aab6f8435c291a6f4993092e938e0ac36d2b6c0cc5a75",
+      "newFaces": 109904,
+      "removedOldFaces": 200,
+      "physicalTiles": 5392,
+      "houses": 4,
+      "gltfErrors": 0,
+      "gltfWarnings": 0,
+      "oldSourceContacts": {
+        "needs gutter source correction": 68,
+        "exact original walltop joint": 25
+      },
+      "intentionalR26Mounts": 148
+    },
+    "horizon-southwest": {
+      "sourceSHA256": "df875d8c14b984f12872600adab4c6d408be9a651f44f523f44a11206dcfb295",
+      "newSHA256": "f1381488098bb9219ef7650b90ce711baffb78245b620d4521e28b2c5b780c4e",
+      "newFaces": 37088,
+      "removedOldFaces": 100,
+      "physicalTiles": 1808,
+      "houses": 2,
+      "gltfErrors": 0,
+      "gltfWarnings": 0,
+      "oldSourceContacts": {
+        "needs gutter source correction": 35,
+        "exact original walltop joint": 12
+      },
+      "intentionalR26Mounts": 52
+    }
+  }
+}
