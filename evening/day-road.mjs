@@ -4,6 +4,22 @@
 export const roadGLSL=`
 uniform highp sampler2DArray dayRoadColor;
 uniform highp sampler2DArray dayRoadSurface;
+// Source aspect signage atlas; explicit derivatives and extruded borders avoid FXC gradient loops or mip bleeding.
+vec3 ySignPaint(vec2 q,int tile,vec2 dx,vec2 dy){
+ vec4 r=vec4(16.,16.,992.,108.);
+ if(tile==15)r=vec4(16.,172.,768.,105.);
+ else if(tile==16)r=vec4(16.,312.,768.,82.);
+ else if(tile==17)r=vec4(816.,172.,128.,256.);
+ else if(tile==18)r=vec4(816.,460.,160.,288.);
+ else if(tile==19)r=vec4(16.,440.,768.,256.);
+ vec2 scale=(r.zw-vec2(1.))/1024.;
+ vec2 tex=(r.xy+vec2(.5))/1024.+clamp(q,vec2(0.),vec2(1.))*scale;
+ vec2 gx=dx*scale,gy=dy*scale;
+ float span=max(length(gx),length(gy));
+ float factor=min(1.,(8./1024.)/max(span,.000001));
+ return textureGrad(dayRoadColor,vec3(tex,2.),gx*factor,gy*factor).rgb;
+}
+
 void measurePavement(vec3 p,vec3 geom,vec3 measuredOverall,vec3 oldC,vec3 oldN,inout vec3 C,inout vec3 N,inout vec3 scalar){
  vec2 road=vec2(p.x,-p.z),fieldUV=(p.xz-vec2(-23.,-76.))/vec2(46.,112.);
  // Authoring mask Y is geographic +Z, raw image rows are uploaded without vertical flip.
@@ -38,9 +54,9 @@ void measurePavement(vec3 p,vec3 geom,vec3 measuredOverall,vec3 oldC,vec3 oldN,i
 }`;
 export async function createDayRoad(g){
  const root=new URL('./materials/road/',location.href);
- let ents=[['surface0-color.webp','surface1-color.webp'],['surface0-nrough.webp','surface1-nrough.webp','civil-field.webp']];
+ let ents=[['surface0-color.webp','surface1-color.webp','sign-originals-r16.webp'],['surface0-nrough.webp','surface1-nrough.webp','civil-field.webp']];
  const aniso=g.getExtension('EXT_texture_filter_anisotropic');
- const tex=await Promise.all(ents.map(async(list,j)=>{let images=await Promise.all(list.map(async n=>{let resp=await fetch(new URL(n,root));if(!resp.ok)throw Error('Материал дорожного покрытия недоступен: '+n);return createImageBitmap(await resp.blob(),{colorSpaceConversion:'none',premultiplyAlpha:'none',imageOrientation:'none'});}));
+ const tex=await Promise.all(ents.map(async(list,j)=>{let images=await Promise.all(list.map(async n=>{let resp=await fetch(new URL(n,root));if(!resp.ok)throw Error('Материал дорожного покрытия недоступен: '+n);let blob=await resp.blob();if(n==='sign-originals-r16.webp'){const a=await blob.arrayBuffer(),h=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',a)),v=>v.toString(16).padStart(2,'0')).join('');if(h!=='fd42366daf762f302b0d3eb54464a64850d3ddc713cbba8bdc120b3cccac1a35')throw Error('Sign atlas hash mismatch');}return createImageBitmap(blob,{colorSpaceConversion:'none',premultiplyAlpha:'none',imageOrientation:'none'});}));
  let t=g.createTexture();g.bindTexture(g.TEXTURE_2D_ARRAY,t);g.texStorage3D(g.TEXTURE_2D_ARRAY,11,j===0?g.SRGB8_ALPHA8:g.RGBA8,1024,1024,list.length);
  images.forEach((im,i)=>{if(im.width!==1024||im.height!==1024)throw Error('Invalid metric road map');g.texSubImage3D(g.TEXTURE_2D_ARRAY,0,0,0,i,1024,1024,1,g.RGBA,g.UNSIGNED_BYTE,im);im.close();});
  g.generateMipmap(g.TEXTURE_2D_ARRAY);g.texParameteri(g.TEXTURE_2D_ARRAY,g.TEXTURE_MIN_FILTER,g.LINEAR_MIPMAP_LINEAR);g.texParameteri(g.TEXTURE_2D_ARRAY,g.TEXTURE_MAG_FILTER,g.LINEAR);if(aniso)g.texParameterf(g.TEXTURE_2D_ARRAY,aniso.TEXTURE_MAX_ANISOTROPY_EXT,Math.min(8,g.getParameter(aniso.MAX_TEXTURE_MAX_ANISOTROPY_EXT)));return t;}));

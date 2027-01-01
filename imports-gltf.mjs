@@ -1,4 +1,4 @@
-import {metricFacadeUV,seamMetricFacade} from './facade-surfaces.mjs?v=r14';
+import {metricFacadeUV,seamMetricFacade} from './facade-surfaces.mjs?v=r16';
 import {verifiedFallbackImage} from './verified-fallback.mjs';
 // Small offline-first glTF 2 static renderer loader. No remote dependencies.
 // Original scene/mesh hierarchy, normalized integer attributes, sparse
@@ -96,9 +96,13 @@ export async function loadGLTF(g,modelURL,surfaces,precalc=null,expectedSourceSh
   return {tex:await textureCache.get(key),gpuRole:block?role:null,uv,mat:[sx*c,sx*s,0,-sy*s,sy*c,0,ox,oy,1]};
  }
  const localEmissive=emissiveOverrides.filter(e=>e.modelId===expectedModelId),usedEmissive=new Set();
+ // Only clear, physically closed pane sets with audited manifold box topology.
+ // Preserve geometry, depth behavior, and prior measured single-sheet path.
+ const actualClosedClear=new Set(['aki-hinata|MAT_CLS_Glass','aki-arakawa|MAT_HSA_Glass','aki-kikuya|MAT_DN_Glass','aki-hoshino|MAT_KK_Glass','aki-komatsu|MAT_PF_Glass','arch-takeout|lambert3']);
+
  const makeMaterial=async m=>{let p=m.pbrMetallicRoughness||{};let rawEmission=m.emissiveFactor||[0,0,0],oldStrength=m.extensions?.KHR_materials_emissive_strength?.emissiveStrength??1,emit=rawEmission.map(x=>x*oldStrength);let e=localEmissive.find(x=>x.materialName===m.name);
   if(e){if(usedEmissive.has(e.materialName)||e.originalEmissiveStrength!==oldStrength||!rawEmission.every((x,i)=>x===e.originalEmissiveFactor[i])||!Array.isArray(e.emissionRGB)||e.emissionRGB.length!==3||!e.emissionRGB.every(x=>Number.isFinite(x)&&x>=0))throw Error('Actual luminaire source material mismatch: '+expectedModelId+'/'+m.name);usedEmissive.add(e.materialName);emit=e.emissionRGB;}
-  return {label:m.name||'material',thinDielectric:m.extras?.yomichiDielectric||null,mode:m.alphaMode||'OPAQUE',cut:m.alphaCutoff??.5,double:!!m.doubleSided,base:p.baseColorFactor||[1,1,1,1],metal:p.metallicFactor??1,rough:p.roughnessFactor??1,normal:m.normalTexture?.scale??1,ao:m.occlusionTexture?.strength??1,
+  return {label:m.name||'material',closedClear:actualClosedClear.has(expectedModelId+'|'+m.name)&&m.alphaMode==='BLEND'&&!m.extras?.yomichiDielectric,thinDielectric:m.extras?.yomichiDielectric||null,mode:m.alphaMode||'OPAQUE',cut:m.alphaCutoff??.5,double:!!m.doubleSided,base:p.baseColorFactor||[1,1,1,1],metal:p.metallicFactor??1,rough:p.roughnessFactor??1,normal:m.normalTexture?.scale??1,ao:m.occlusionTexture?.strength??1,
    em:emit.map(x=>x*1.000000000000),ior:m.extensions?.KHR_materials_ior?.ior??1.5,unlit:!!m.extensions?.KHR_materials_unlit,
    maps:await Promise.all([texture(p.baseColorTexture,'s'),texture(p.metallicRoughnessTexture,'m'),texture(m.normalTexture,'n'),texture(m.occlusionTexture,'a'),texture(m.emissiveTexture,'s')])};};
  const mats=await Promise.all([...(d.materials||[]),{}].map(makeMaterial));if(surfaces?.facade)for(let i=0;i<mats.length;i++)mats[i]=surfaces.facade.material(expectedModelId,mats[i]);if(usedEmissive.size!==localEmissive.length)throw Error('Unmatched actual luminaire source: '+expectedModelId);g.bindVertexArray(null);

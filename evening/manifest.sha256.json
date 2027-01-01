@@ -1,5 +1,5 @@
 {
-  "build": "Аки и Кита-хаси · Август 2004 · Тихая прогулка",
+  "build": "Yomichi 2004 R16 architecture",
   "entry": "index.html",
   "files": {
     ".nojekyll": {
@@ -7,8 +7,8 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "CREDITS.txt": {
-      "bytes": 4832,
-      "sha256": "1a05d5bbdf29abe82bd0c0a5b0aebeaa17571fcd0c6613b275efd31895742870"
+      "bytes": 6052,
+      "sha256": "ef33e18ff7e9694b25359b1d187b7995e61410535d6eb77fedbf4665fd644bdf"
     },
     "SKY-SOURCES.md": {
       "bytes": 5679,
@@ -251,8 +251,8 @@
       "sha256": "649368ba2b847bbaf3d916dace57e3227726e813b4d1bb300d794b1f138f22a6"
     },
     "chunks.js": {
-      "bytes": 2794,
-      "sha256": "a438762f5cc62e23ee19f16836a92468c39ff537745f3ae968d679a884c042a7"
+      "bytes": 2826,
+      "sha256": "4a1e7bff1faf7b3ab770ec2fafe72dba7f56991df6b0601644af64a5c8cc5140"
     },
     "contact-atlas.mjs": {
       "bytes": 4401,
@@ -267,8 +267,8 @@
       "sha256": "3f82dc0b0d64bfe91be2890349d0c7243174392d8978b13d16f253aa69745259"
     },
     "day-road.mjs": {
-      "bytes": 4450,
-      "sha256": "3f7975e935efc7e0ae4f11a111ccbd3bf430e0ec47f8f7dc132e075b19fd31c1"
+      "bytes": 5509,
+      "sha256": "d569a05b7371e26ae221d23d15955d7f0381760f53ac4c9f09c876ad37e19a4f"
     },
     "dc-ggx.bin.gz": {
       "bytes": 29986,
@@ -279,8 +279,8 @@
       "sha256": "6d67b39a07fcf06d51e83ae2fa3488bdae85c923c2c39cd29733aa4faf5011bb"
     },
     "facade-surfaces.mjs": {
-      "bytes": 7618,
-      "sha256": "614c685923fcb634dc5b391f3866ff6f7bb918c954e5b146dd8c1519ed3db1b3"
+      "bytes": 7624,
+      "sha256": "c068ac08d717a56aee76ccc0455b604b5461e6864c5b0e9ee708abce9f5ed881"
     },
     "frame-timing.mjs": {
       "bytes": 1593,
@@ -303,12 +303,12 @@
       "sha256": "6f98f8717a64eba31a4626c05b0798b77ca23dfe005640b73fadb3c1f4a5795d"
     },
     "imports-gltf.mjs": {
-      "bytes": 18809,
-      "sha256": "66987aaa0fa5984bb2f8aa3b95d8efc8f79a5734ddab6082552fb194a506d022"
+      "bytes": 19278,
+      "sha256": "19484ac6a6921bd4bc0a113c78bb28a62705fd1e27cb299b002020aebade83b6"
     },
     "imports-render.mjs": {
-      "bytes": 31318,
-      "sha256": "fc9e5bc8d83be8cb6afe93d86fe024698cf1a0fffb3695fa524da5fc5f8b4958"
+      "bytes": 31970,
+      "sha256": "01d9a7f77ce8e7ad28e179e75a62b122be74e098a8b3b4b159683940aec37cda"
     },
     "imports/architecture/aki-arakawa.glb.gz": {
       "bytes": 1492501,
@@ -939,8 +939,8 @@
       "sha256": "c0005d024808ddaa669f98f42931ce7be1cde444ce817e05610d29922ed0a29c"
     },
     "imports/ground-receivers.bin.gz": {
-      "bytes": 334932,
-      "sha256": "fc6d955ae182aa24b8c3166db8403ac1162aa693fb4091966632cc29d11150d8"
+      "bytes": 305589,
+      "sha256": "f34955a4db9af23b617132a6e855eee8cfd561d5a0f532a461cc7ec4ab6ca057"
     },
     "imports/infra/arcade-entry.glb.gz": {
       "bytes": 611612,
@@ -991,8 +991,8 @@
       "sha256": "53cc7a0e10d18980a3bdb253e51cac7224442a26b8b0f13e5a45c4d1f6ddb0bc"
     },
     "imports/mixed-ground-report.json": {
-      "bytes": 3216,
-      "sha256": "efbcfc944d5d278e31a61aebbe4076546e284b3f0b7e45af077e0b1dbff1eb98"
+      "bytes": 21671,
+      "sha256": "98235fedeab149eebd069ad1c90b36f76bdaa1e26aebd7b35220f119de7a9717"
     },
     "imports/nature/bonsai.glb.gz": {
       "bytes": 390207,
@@ -1191,8 +1191,8 @@
       "sha256": "7e1cd7c3254bd2d40c89db37c2e923089ff272879f6d3ceffabf4bfaf1eb3490"
     },
     "imports/placements.json": {
-      "bytes": 145215,
-      "sha256": "6f21d0ffeb7f56e7737e1e22f577133f0e75e10a1e52afb9adde39ce150f3371"
+      "bytes": 144041,
+      "sha256": "093e72a39e997ff91e1e6af0579d490fb74420734e2a0fc849f0db1a6263da56"
     },
     "imports/texture-fallback/03579cbecf3f11b1b2050d109301e64345d5dc3c71caebe22e71698ea152cc05.bin": {
       "bytes": 4181085,
@@ -1232,7 +1232,7 @@
     },
     "index.html": {
       "bytes": 13446,
-      "sha256": "74f1e1380fe5b5f0181937ca37310287254cf178e6e0116c4e1efcda65e4ea20"
+      "sha256": "6835629fee86a24a68cf51ce4aa6fa9f01e1f90992b2d7e677093f6afb4e0410"
     },
     "kitahashi.css": {
       "bytes": 2714,
@@ -1268,7 +1268,7 @@
     },
     "main.js": {
       "bytes": 19367,
-      "sha256": "fe0436c05b386a916d9693ff8e252a48bd24808ad2e279dc421d4cba907aab93"
+      "sha256": "0d914b87ddd174c1781ce4fb793326bb5297ac0d022ea7a44de29b39cd34b2d9"
     },
     "maps/0-c.webp": {
       "bytes": 528,
@@ -1474,6 +1474,10 @@
       "bytes": 77418,
       "sha256": "0783f817aa3098108e49daef5ef538453dff55964d3a04311a96b86e2b140077"
     },
+    "materials/road/sign-originals-r16.webp": {
+      "bytes": 206218,
+      "sha256": "fd42366daf762f302b0d3eb54464a64850d3ddc713cbba8bdc120b3cccac1a35"
+    },
     "materials/road/surface0-color.webp": {
       "bytes": 354200,
       "sha256": "3bedf0a1530f6e97e7f16cfbba78a2a5ae7a56feb1c28b4d26d0ea72f6e4c5e9"
@@ -1547,8 +1551,8 @@
       "sha256": "061ed4ae7f8682ee7ff4fcf593f24da50f99afa6e665c7bef26a41cda6031d60"
     },
     "render.js": {
-      "bytes": 26728,
-      "sha256": "cf79cec496b6f83494a804c81ab24b484faba1e585ac436efecc0824b2e97fa2"
+      "bytes": 26987,
+      "sha256": "05913487e01c19dac4f561c0005b3a46ca49fb08eb452e05fc06026667777b3f"
     },
     "rolling/rail-field.bin.gz": {
       "bytes": 2809597,
@@ -1667,52 +1671,284 @@
   "sharedAssets": {
     "canonicalSitePaths": {
       "district-edge.mjs": {
-        "bytes": 8032,
-        "sha256": "9054f40f138743e25ca32b3ffb18c9d96baf4f7ac474061964929ae23496711b"
+        "bytes": 15582,
+        "sha256": "b64616ff25c90d8df8c91b586768c78cff8902396cab162192008d6c8eb823e0"
       },
       "edge-layout.json": {
-        "bytes": 25258,
-        "sha256": "f0b42b5f3490a77e79c495253ee163fd938f35fa6128eaf3437e85e0f0eb5893"
+        "bytes": 160564,
+        "sha256": "5224e5ed8cebdd1682ac3d15162e72d850ebf47fff777bcca88c939b2f840b84"
       },
       "edge-light-coeff.mjs": {
         "bytes": 1094,
         "sha256": "5b704d39dcd86448055d44d723f92e03a63e43e7abcc508e88281ccfc048a429"
       },
+      "edge-materials/agedWood-base.webp": {
+        "bytes": 51220,
+        "sha256": "f10dbf1579d686e7b2967004b5629d3575ac3ed71855dc9d5bc2577b3650c37b"
+      },
+      "edge-materials/agedWood-packed.webp": {
+        "bytes": 438016,
+        "sha256": "5ba665d2ccc70a663cf3ae2ff70142c6d4e26b7dda698733aa060886bd336f07"
+      },
+      "edge-materials/cedar-base.webp": {
+        "bytes": 53120,
+        "sha256": "141d1265750ea9fe2b1081bda81bb39b64df6107d5315fbf363be765d21c6366"
+      },
+      "edge-materials/cedar-packed.webp": {
+        "bytes": 403760,
+        "sha256": "917ed36139cb5c2bfee7837b1f42bb2956e0c71c631bc287354f2cc564516f0c"
+      },
+      "edge-materials/flatMetal-base.webp": {
+        "bytes": 53818,
+        "sha256": "cc39978106e2ad0d88d2f3885e9d7f87e8fda67ce5b4ce59d41765992834d4f2"
+      },
+      "edge-materials/flatMetal-packed.webp": {
+        "bytes": 294758,
+        "sha256": "7a265344df52ceca5e9faf50b785a7227537fcccb4dd9fa0a4ae4161fdd20423"
+      },
+      "edge-materials/materials.json": {
+        "bytes": 10728,
+        "sha256": "cb1e7f7bc2783fdb576777df69f52145bc7808270baf037d86dc60819322cac4"
+      },
+      "edge-materials/paintedMetal-base.webp": {
+        "bytes": 21988,
+        "sha256": "43acdde50b0873066c4a68febb759480fb81545c3ca0b8bf9ef3efe1436ff948"
+      },
+      "edge-materials/paintedMetal-packed.webp": {
+        "bytes": 46570,
+        "sha256": "b9045db2e299ef16aaf2ed89cbd9486bd489e81e2d827b26a37598696c9fee57"
+      },
+      "edge-materials/plaster-base.webp": {
+        "bytes": 50352,
+        "sha256": "3eefab34a47de3ec3568dfe6d6b09a03b78b1f7b25c8c5dfd215030cb5556ada"
+      },
+      "edge-materials/plaster-packed.webp": {
+        "bytes": 355650,
+        "sha256": "9859c4958e2ec026a13b8a5525e3795d19c96bc497a65b8dac5a25c44f1faa2e"
+      },
+      "edge-materials/roof-base.webp": {
+        "bytes": 23354,
+        "sha256": "b6d39dd2a70bd12961721a8fae969d8b1896407f02dd1377756b1e4c0ea606eb"
+      },
+      "edge-materials/roof-packed.webp": {
+        "bytes": 87448,
+        "sha256": "1bf886ac8f71615c4e1c72bf68f29a31625a3a784f0ad99342369520048a25c7"
+      },
+      "edge-materials/white-base.webp": {
+        "bytes": 88074,
+        "sha256": "0631e259714bff7ff0ee0077f3f6dcbd312630bf721c503e78b4b47b9476f020"
+      },
+      "edge-materials/white-packed.webp": {
+        "bytes": 415616,
+        "sha256": "a1c85677cb2187a7da54572c379fdae8ff693881ab633dbfe3911fb17331e8f6"
+      },
+      "edge-materials/yakisugi-base.webp": {
+        "bytes": 12784,
+        "sha256": "2e0b6df8ab5cf6d2c207394a1420e9d8c269d1de6d87c5966b1735b2a2d15d9b"
+      },
+      "edge-materials/yakisugi-packed.webp": {
+        "bytes": 291536,
+        "sha256": "31f625436568407aa5e34452a02a6a3321a93d37aecee36e59259a6a1c761ff4"
+      },
       "edge-scene.bin.gz": {
-        "bytes": 1019009,
-        "sha256": "3d8122f0d856cdc9cc28bc4dd09342b1c4b8b82dee639d821aaf53594f9385af"
+        "bytes": 5799343,
+        "sha256": "a70e8079cf9ddf1adab0c1e7b5cc63fe8053dd85911e957f6c9dd519fe9307da"
+      },
+      "imports/architecture/aki-arakawa-r16.glb.gz": {
+        "bytes": 1499155,
+        "sha256": "5e5cb08ed8b08aa83223a296aae6746b3673a87df5d110db4853def08786e013"
+      },
+      "imports/architecture/aki-hinata-r16.glb.gz": {
+        "bytes": 206123,
+        "sha256": "ac003713da17f03b8f20610494ca3b308640e143793bb45441f5944162bad8a5"
+      },
+      "imports/architecture/aki-hoshino-r16.glb.gz": {
+        "bytes": 8399383,
+        "sha256": "6cfb738dc1deb7a66b93ecf1b2f3e3c12795236f346fb2123a1b5d0a3389fed4"
+      },
+      "imports/architecture/aki-imai-r16.glb.gz": {
+        "bytes": 1650097,
+        "sha256": "e8a92190497e735bb16b276fbc31d4d2da23b24d3068d4cad869461666bc79e1"
+      },
+      "imports/architecture/aki-kikuya-r16.glb.gz": {
+        "bytes": 2011410,
+        "sha256": "20eca0f49b55f42907d60408a3b63b49ecfef118ca47fec283d63e72a8154290"
+      },
+      "imports/architecture/aki-komatsu-r16.glb.gz": {
+        "bytes": 505279,
+        "sha256": "d5dd307e76673317ee116e4db2d784ba862fa33b3d335976bdac99ece29e9ef4"
+      },
+      "imports/architecture/aki-moriyama-r16.glb.gz": {
+        "bytes": 859452,
+        "sha256": "e37ae58062434aba626ca88093894e99e12271e0d1ab273901989cd98c8ba957"
+      },
+      "imports/architecture/aki-nakatani-r16.glb.gz": {
+        "bytes": 674615,
+        "sha256": "7a266e05c2a30792298b50541d0d85a0f7b7c3583ac0fd35f8a38bb46a2f7b3a"
+      },
+      "imports/architecture/aki-tada-r16.glb.gz": {
+        "bytes": 1624395,
+        "sha256": "f7d537f021acaae7b9c6e670e3c6e1f845e4f032ee14980bbfc6d6cb53f903e5"
+      },
+      "imports/architecture/aki-weaver-r16.glb.gz": {
+        "bytes": 4420230,
+        "sha256": "239e3174890acc21a8013eb2cc375b1b0e54e6eb2bc12c5c5455ac4b3e951cbc"
+      },
+      "imports/architecture/apartments-r16.glb.gz": {
+        "bytes": 155802,
+        "sha256": "ee55da9da9cd2ca81dab85c31a161532bcfc46e56b8e77e3a6eaea061664aaae"
+      },
+      "imports/architecture/chuo-r16.glb.gz": {
+        "bytes": 5753925,
+        "sha256": "6f47810b191470ef489448fff2c82587ff435a11bcdc0691cad56c24845c2fa0"
+      },
+      "imports/architecture/flowers-r16.glb.gz": {
+        "bytes": 302011,
+        "sha256": "854f0162e11532e11093374b53db36676ac1e5e0bbbc9390f6d2387fd0f9bb3b"
+      },
+      "imports/architecture/heiwa-r16.glb.gz": {
+        "bytes": 436778,
+        "sha256": "557028a6a520224b75ae5a518a0a84ace5cee083e08f65bd1a49b27866910249"
+      },
+      "imports/architecture/horizon-north-r16.glb.gz": {
+        "bytes": 1218609,
+        "sha256": "0258dfbbf4b7f1cae97507bf35a9f1dbaeb3bc625140ab0357b7158a441c3b4e"
+      },
+      "imports/architecture/horizon-southeast-r16.glb.gz": {
+        "bytes": 1154848,
+        "sha256": "117f3ea98a25352d3c2856b54de20e3b223b92e113dff0824e924bc27aff47b7"
+      },
+      "imports/architecture/horizon-southwest-r16.glb.gz": {
+        "bytes": 875250,
+        "sha256": "f2002904febb7a0758dcdef4c75504a68f100c25326d154808e5819c9dc485e8"
+      },
+      "imports/architecture/horizon-west-r16.glb.gz": {
+        "bytes": 1229809,
+        "sha256": "311c01e2d95940e33a4c007948490ee5eee76b4cd962a8d7fa653cb71af41c00"
+      },
+      "imports/architecture/house1-r16.glb.gz": {
+        "bytes": 196288,
+        "sha256": "2ffd3f4b5e9c1ce5d73e18a1ab443d07d0a4b8d1edebf5e316dcdb13b38a9f27"
+      },
+      "imports/architecture/house2-r16.glb.gz": {
+        "bytes": 98895,
+        "sha256": "48bf1a2d544141ad7f00d3eaeea7aa475399ee19e7b8577f4fc64aab938e97d5"
+      },
+      "imports/architecture/house3-r16.glb.gz": {
+        "bytes": 95881,
+        "sha256": "b86a5690b038e0eb6d6628759ee0697726473b7e98ba815c286149ec36ef24fd"
+      },
+      "imports/architecture/inn-r16.glb.gz": {
+        "bytes": 364597,
+        "sha256": "fca3706e222b835fbfe3d37cb8ffde54c38fdfb7093518690f0a81784c2d4f4a"
+      },
+      "imports/architecture/kosen-legacy-rebuild.glb.gz": {
+        "bytes": 411408,
+        "sha256": "df878bf1d11711e6c1b7c62499ef72cffa86e0cb65ca189579c21ef47e975d14"
+      },
+      "imports/architecture/kyodojo-r16.glb.gz": {
+        "bytes": 434525,
+        "sha256": "a3743b5284099d1e95dde742504f7d64859f867f0a1d6b98452c9365ca7c11aa"
+      },
+      "imports/architecture/kyomanga-r16.glb.gz": {
+        "bytes": 283973,
+        "sha256": "bf5ba647d4d2f56eef6ebd985f610bb0bcc4acdfb97908bc6c9e26b3e175705a"
+      },
+      "imports/architecture/kyorest-r16.glb.gz": {
+        "bytes": 570829,
+        "sha256": "729ae16db3d708da817d1e799c7d9e6884eeaa87d612f325265a03118aef12eb"
       },
       "imports/architecture/kyoto-east-r15.glb.gz": {
         "bytes": 57613,
         "sha256": "4f17993b2be447c021b41ab6e34b642a7097f266c7b4a9bdd1da788836a6d686"
       },
+      "imports/architecture/kyoto-east-r16.glb.gz": {
+        "bytes": 185092,
+        "sha256": "509b800832f9d3f66392528bf390b7570853a2d1934aa08a4d0df91388f54daa"
+      },
       "imports/architecture/kyoto-exchange-r15.glb.gz": {
         "bytes": 80077,
         "sha256": "55672df090bd91ea5358b4bbdcff321a4f694a7d3f48f60c0a5c2f624cf1baec"
+      },
+      "imports/architecture/kyoto-exchange-r16.glb.gz": {
+        "bytes": 229736,
+        "sha256": "41ce092c0c489a80cf5650f6bc797d9daaab29c563072cc5e3408dff3e47bca9"
       },
       "imports/architecture/kyoto-exchange-south-r15.glb.gz": {
         "bytes": 171413,
         "sha256": "fc67b3ba1fbfa2cd3a427874075e60b4c0fa09fc6eb44dadc53c935379e2f1aa"
       },
+      "imports/architecture/kyoto-exchange-south-r16.glb.gz": {
+        "bytes": 272964,
+        "sha256": "b8cd15124f9d8b1838a9fb90b4bb27a8e0fa30ddabc83ba89f56fad96d4cdf1b"
+      },
+      "imports/architecture/kyoto-gate-r16.glb.gz": {
+        "bytes": 2419978,
+        "sha256": "08187626d8b20182a79b8f7b4ea66d61c437b96fc62e64c0b55457e49708a873"
+      },
       "imports/architecture/kyoto-north-r15.glb.gz": {
         "bytes": 192862,
         "sha256": "87fa67cb39483aa1416ec6ccab1c3a9ac22de0ebeec8fda3a09d6743a5329e17"
+      },
+      "imports/architecture/kyoto-north-r16.glb.gz": {
+        "bytes": 213860,
+        "sha256": "984bd128d2d33a4edfffd0b6fd6adbe0890c3c8e3573ed28aff36b271d81e28f"
       },
       "imports/architecture/kyoto-northeast-r15.glb.gz": {
         "bytes": 80540,
         "sha256": "706c94ac8ee2bd9445c2a5a097392e9a9653a76f2793ef72649bbc45e23cdc0f"
       },
+      "imports/architecture/kyoto-northeast-r16.glb.gz": {
+        "bytes": 172280,
+        "sha256": "979f1c2bf318ccc3b50656b3388e142aa1526504a5d4eea964f6f7c9dd800ab4"
+      },
       "imports/architecture/kyoto-northwest-r15.glb.gz": {
         "bytes": 86082,
         "sha256": "63049b1d3ac478b0ccc7394e0cff771c0f44a0704c839772f70ba780e1b0188f"
+      },
+      "imports/architecture/kyoto-northwest-r16.glb.gz": {
+        "bytes": 161460,
+        "sha256": "b9b50946c740d0792fe074452bd930fcdd7de32d6455166875e2fea9f2d4b049"
       },
       "imports/architecture/kyoto-south-r15.glb.gz": {
         "bytes": 116891,
         "sha256": "26bf8bc60f21ef14a6169d96debb514cfa4cd4aa1a7d4132722ecf6130430d4c"
       },
+      "imports/architecture/kyoto-south-r16.glb.gz": {
+        "bytes": 152855,
+        "sha256": "fb6ebdfe337b943edea11f52f856989f694e375747b5abc172e7faa55ddcd813"
+      },
       "imports/architecture/kyoto-west-r15.glb.gz": {
         "bytes": 106332,
         "sha256": "dd1705b1b58c28d4963887e64f4382b0732120cd28aa9cb827dd9010df1a071f"
+      },
+      "imports/architecture/kyoto-west-r16.glb.gz": {
+        "bytes": 266744,
+        "sha256": "8b896f91d2e3f2309f1d6061e6fc42073e6abbe06d3457d466a9f9293435646b"
+      },
+      "imports/architecture/machiya-r16.glb.gz": {
+        "bytes": 2884843,
+        "sha256": "999da2ae45a4fcdfb31c64ed87916f03d7ac5888aa32a556790c0189d6a74bc0"
+      },
+      "imports/architecture/store-r16.glb.gz": {
+        "bytes": 8525707,
+        "sha256": "910dd10c9c059a9ca3903dcd7f08b82ae78578e908247254b6bcc7e9406b2f1a"
+      },
+      "imports/architecture/takeout-r16.glb.gz": {
+        "bytes": 812396,
+        "sha256": "6428a7f66dd2842348ea9a7081446883100098e7037d4cb179d88fdd114e75e7"
+      },
+      "imports/architecture/timber-r16.glb.gz": {
+        "bytes": 1286169,
+        "sha256": "7925ea2de8abdefd8156679328b1b32afa71a5c47f4d6923b10939a2c63ee17c"
+      },
+      "imports/architecture/village-r16.glb.gz": {
+        "bytes": 2951629,
+        "sha256": "d465534dcfd4534e81fe17a33317c998310c06d882a11f7be3ddacb3a0531464"
+      },
+      "imports/district/ky-shop-r16.glb.gz": {
+        "bytes": 5041580,
+        "sha256": "82b47345b3365dc93eaacf3ffa898f7edec26888fa14900306b30ed42f863984"
       },
       "imports/facade-model-maps/154ce2551d48e50df2fe7cf4cd6eb7503e895885510ea6053d59acda6c626669.jpg": {
         "bytes": 131531,
@@ -1834,9 +2070,17 @@
         "bytes": 406004,
         "sha256": "0d5979844bbbb56fb0a3fa8a203ff54b3e8d0fd66772f9297ca2b181eb3e76a6"
       },
+      "imports/facade-surfaces/grayMetal-base.webp": {
+        "bytes": 828470,
+        "sha256": "b06e5836637bc8457391271feff3508ac96693347ec05916bdedc9e754e11a25"
+      },
+      "imports/facade-surfaces/greenMetal-base.webp": {
+        "bytes": 778118,
+        "sha256": "1d1cd0e32590ee3437047f9a14fa36356f7fda5f8b71f836f3edb2aebb59beea"
+      },
       "imports/facade-surfaces/materials.json": {
-        "bytes": 58019,
-        "sha256": "908de1bb9bb0562040f98b9b187af638be1722abd2126c0b3c3ea78f39eefc74"
+        "bytes": 24532,
+        "sha256": "1f62367bb4b499d03bcc0438630afd1ffceb0c72f1ee0435c714e704673ee431"
       },
       "imports/facade-surfaces/paintedMetal-base.webp": {
         "bytes": 112058,
@@ -2349,6 +2593,18 @@
       "imports/texture-pages/tier-2-75.bin.gz": {
         "bytes": 1052430,
         "sha256": "bc9d71da7ae33c65eeaa34f73744915f918b3b703ae9a0d268121a24821734e4"
+      },
+      "imports/visibility-index-r16.json.gz": {
+        "bytes": 1771548,
+        "sha256": "d9bad6a47998bd8a185c94407711ed5a92e432c69cac2b29df5e44c7bf9e3c20"
+      },
+      "kosen-static-mask.json": {
+        "bytes": 7557,
+        "sha256": "87fb3c173bfcb94b8c33720e185ec792eed07ba9e9376261ca468e3729c11a27"
+      },
+      "kosen-static.mjs": {
+        "bytes": 1646,
+        "sha256": "1d3e352afa2f38e915a3617012f13fd6b11aecb7c2b7fb451fd832454923d2f5"
       }
     },
     "textureStorage": "../../imports/texture-pages/index.json?v=r14"

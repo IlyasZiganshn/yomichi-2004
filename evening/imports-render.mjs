@@ -1,4 +1,4 @@
-import {createFacadeSurfaces} from './facade-surfaces.mjs?v=r14';
+import {createFacadeSurfaces} from './facade-surfaces.mjs?v=r16';
 import {graphicsBudget,assertGraphics,drainGpu} from './gpu-budget.mjs?v=r11';
 import {aerialPerspectiveGLSL} from './aerial-perspective.mjs?v=r12';
 import {PROFILE} from './lighting-profile.mjs';
@@ -11,7 +11,7 @@ import {mixedSunGLSL} from './mixed-sun.mjs';
 import {prepareGpuSurfaces} from './gpu-surfaces.mjs?v=r14';
 import {townGLSL,createTownField} from './town-field.mjs?v=r13';
 import {worldPolygons,preparedBounds,createVisibility,spans} from './visibility.mjs';
-import {loadGLTF,trs,nmatrix,corners,transform,I} from './imports-gltf.mjs?v=r15';
+import {loadGLTF,trs,nmatrix,corners,transform,I} from './imports-gltf.mjs?v=r16';
 import {mul,look,ortho,normalize} from './math.js';
 const head='#version 300 es\nprecision highp float;precision highp int;\n';
 import {cascadeShadowGLSL,shadowAtlasLayout,PLAYABLE_SHADOW_RECEIVERS} from './cascade-shadow.mjs?v=r12';
@@ -43,7 +43,7 @@ vec4 baseColour(){return texture(baseTex,tx(0,uvSet.x))*baseFactor*col;}
 `;
 const shadow=head+sampling+dielectricGLSL+`uniform float thinLevel,iThinIOR,iThinTau;uniform vec3 sunDir;void main(){float a=baseColour().a;if(iThinIOR>1.)a=1.-iThinRT(dot(normalize(wn),sunDir),iThinIOR,iThinTau).y;if((alphaThreshold>=0.||thinLevel>0.)&&a<max(alphaThreshold,thinLevel))discard;}`;
 function makeFS(probeGLSL,skyGLSL,roughGLSL,dyn){return head+sampling+probeGLSL+skyGLSL+roughGLSL+dyn+importedShadowGLSL+aerialPerspectiveGLSL+townGLSL+mixedSunGLSL('mixedSunAtlas',true)+dielectricGLSL+`
-in vec2 iChartUV;flat in float iChartEnabled;uniform highp sampler2DArray iContactAtlas;uniform float iThinIOR,iThinTau;uniform int iThinPass,iContactOn;uniform mat4 oldLM;uniform highp sampler2D oldShadow;uniform highp sampler2DArray diffuseSH;
+in vec2 iChartUV;flat in float iChartEnabled;uniform highp sampler2DArray iContactAtlas;uniform float iThinIOR,iThinTau;uniform int iThinPass,iContactOn,iClosedClear;uniform mat4 oldLM;uniform highp sampler2D oldShadow;uniform highp sampler2DArray diffuseSH;
 uniform vec4 clip;uniform vec3 eye,sunDir,sunRGB,emFactor;
 uniform vec4 material; // roughness factor, metalness factor, normal scale, occlusion strength
 uniform bool iNormalRG,iMetalRG;uniform float specF0;uniform int hasNormal,hasTangent,unlit,alphaBlend,isFoliage;out vec4 outColour;
@@ -94,6 +94,15 @@ void main(){if(dot(clip,vec4(wp,1.))<0.)discard;
  // Measured diffuse already contains actual modeled contact occlusion.
  // Do not multiply it by the same authored macro-AO a second time.
  // Keep authored AO on probe-based specular and entirely unmeasured rows.
+ // Closed clear glass draws one Fresnel interface per actual face.
+ // The prior diffuse-alpha path gave glass a cloudy opaque surface and stamped the solar shadow on it.
+ // Thin dielectric sheets keep their separate already measured two-pass path.
+ if(iClosedClear==1){
+  float slab=iThinRT(dot(Ng,V),1.5,0.).x;
+  float fresnel=slab/max(.0001,2.-slab),opacity=clamp(fresnel+.002*(1.-fresnel),.001,1.);
+  vec3 specDirect=sunRGB*nl*sh*(3.141593*D*Vis*F);
+  outColour=vec4(max(vec3(0.),(sp+specDirect)/opacity),opacity);return;
+ }
  vec3 measuredDiffuse=C.rgb*(1.-f0)*(1.-metal)*baked.rgb;vec3 indirect=(ambient-measuredDiffuse+sp)*ao+measuredDiffuse;
  vec3 L=direct+indirect+emFactor*texture(emTex,tx(4,uvEm)).rgb;
  outColour=vec4(yLocalAir(max(vec3(0.),L),wp,eye,sunDir,sunRGB,oldShadow,oldLM),alphaBlend==0?1.:C.a);
@@ -118,11 +127,11 @@ function shTexture(g,doc){
  for(let [name,v]of [[g.TEXTURE_MIN_FILTER,g.LINEAR],[g.TEXTURE_MAG_FILTER,g.LINEAR],[g.TEXTURE_WRAP_S,g.REPEAT],[g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE]])g.texParameteri(g.TEXTURE_2D_ARRAY,name,v);return t;
 }
 export async function createImportsRenderer(g,{program,measuredSun,blockerField,probeGLSL,skyGLSL,roughGLSL,dynamicShadowGLSL,optics,dielectric,moving,SUN,WHITE,lm,sm,sRes}){
- const base=new URL('./imports/placements.json?v=r15',location.href);
+ const base=new URL('./imports/placements.json?v=r16',location.href);
  const json=async url=>{let r=await fetch(url);if(!r.ok)throw Error('Missing imported-model metadata '+url);return r.json();};
  const [doc,irr]=await Promise.all([json(base),json(new URL('./irradiance.json',base))]);const emKeys=new Set();for(const e of PROFILE.emissiveOverrides||[]){let k=e.modelId+'|'+e.materialName;if(emKeys.has(k)||!doc.models.some(m=>m.id===e.modelId))throw Error('Invalid optical luminaire registry '+k);emKeys.add(k);}
  let precalc=null;
- if(doc.visibilityIndex&&globalThis.crypto?.subtle){const m=doc.visibilityIndex;if(m.url==='visibility-index.json.gz'){
+ if(doc.visibilityIndex&&globalThis.crypto?.subtle){const m=doc.visibilityIndex;if(['visibility-index-r16.json.gz','../../imports/visibility-index-r16.json.gz'].includes(m.url)){
   try{let r=await fetch(new URL(m.url,base));if(r.ok){let a=await r.arrayBuffer(),h=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',a))).map(v=>v.toString(16).padStart(2,'0')).join('');
    if(h===m.sha256){if(new Uint8Array(a)[0]===31)a=await new Response(new Blob([a]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();let v=JSON.parse(new TextDecoder().decode(a));if(v.version===1)precalc=v.models;}}
   }catch(e){console.warn('Visibility metadata unavailable; exact runtime preparation used.');}
@@ -195,7 +204,7 @@ export async function createImportsRenderer(g,{program,measuredSun,blockerField,
   g.uniform4f(U('material'),m.rough,m.metal,m.normal,m.ao);g.uniform3fv(U('emFactor'),m.em);g.uniform1f(U('specF0'),((1-m.ior)/(1+m.ior))**2);
   g.uniform1i(U('iNormalRG'),m.maps[2]?.gpuRole==='n'?1:0);g.uniform1i(U('iMetalRG'),m.maps[1]?.gpuRole==='m'?1:0);g.uniform1i(U('unlit'),m.unlit?1:0);g.uniform1i(U('hasNormal'),m.maps[2]?1:0);
   const tm=m.maps[2];g.uniform1i(U('hasTangent'),hasTan&&(!tm||(tm.uv===0&&tm.mat[1]===0&&tm.mat[3]===0&&tm.mat[0]>0&&tm.mat[4]>0))?1:0);
-  g.uniform1i(U('alphaBlend'),m.mode==='BLEND'?1:0);g.uniform1i(U('isFoliage'),m.mode==='MASK'&&m.double&&m.metal<.25?1:0);
+  g.uniform1i(U('alphaBlend'),m.mode==='BLEND'?1:0);g.uniform1i(U('iClosedClear'),m.closedClear?1:0);g.uniform1i(U('isFoliage'),m.mode==='MASK'&&m.double&&m.metal<.25?1:0);
  }
  let lastTris=0,lastDraws=0,shadowDraws=0;
  function issue(b,rows,mirror,sub=null){if(!rows.length)return 0;g.bindVertexArray(b.vao);b.restoreDefault();
