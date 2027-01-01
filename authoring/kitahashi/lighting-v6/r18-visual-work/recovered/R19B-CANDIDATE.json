@@ -1,0 +1,52 @@
+{
+  "candidate": "b8c3ba7eeb3c78b6f71ab07a4cdf38e4e6716f10",
+  "branch": "recovery/r19b-physical-candidate",
+  "manifestSHA256": "e3ee51098667b548da44ba65f534d8d1dd64e117585d39a08ecf57ecaacd5396",
+  "changedPaths": 76,
+  "qaCommit": "e3221a8040598ba78e9d3242a517d8f4ee19c934",
+  "windowsRuns": [
+    {
+      "id": 53189794128,
+      "name": "R19b verified sky binding ordinary ten-minute walk",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 53189794138,
+      "name": "R19b verified sky binding D3D11 regression",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "windowsStartup": [
+    {
+      "id": 164712278078,
+      "name": "startup (evening, b8c3ba7eeb3c78b6f71ab07a4cdf38e4e6716f10, evening/)",
+      "status": "success",
+      "lines": [
+        "2027-01-01T19:46:00.1346525Z R16_WALK_RESULT {\"mode\": \"evening/\", \"metres\": 8.697806999999981, \"errors\": [], \"httpErrors\": [], \"contextEvents\": [], \"renderer\": {\"renderer\": \"ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)\", \"version\": \"WebGL 2.0 (OpenGL ES 3.0 Chromium)\", \"lost\": false, \"error\": 0}}\r",
+        "2027-01-01T19:46:00.1447091Z PASS evening/ [] boot+walk seconds 66.51\r"
+      ]
+    },
+    {
+      "id": 164712278291,
+      "name": "startup (day, b8c3ba7eeb3c78b6f71ab07a4cdf38e4e6716f10)",
+      "status": "success",
+      "lines": [
+        "2027-01-01T19:46:21.3486177Z R16_WALK_RESULT {\"mode\": \"day\", \"metres\": 8.088234000000126, \"errors\": [], \"httpErrors\": [], \"contextEvents\": [], \"renderer\": {\"renderer\": \"ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)\", \"version\": \"WebGL 2.0 (OpenGL ES 3.0 Chromium)\", \"lost\": false, \"error\": 0}}\r",
+        "2027-01-01T19:46:21.3535691Z PASS day [] boot+walk seconds 82.92\r"
+      ]
+    },
+    {
+      "id": 164712278294,
+      "name": "startup (night, b8c3ba7eeb3c78b6f71ab07a4cdf38e4e6716f10, night/)",
+      "status": "success",
+      "lines": [
+        "2027-01-01T19:46:09.1504020Z R16_WALK_RESULT {\"mode\": \"night/\", \"metres\": 10.216890000000024, \"errors\": [], \"httpErrors\": [], \"contextEvents\": [], \"renderer\": {\"renderer\": \"ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)\", \"version\": \"WebGL 2.0 (OpenGL ES 3.0 Chromium)\", \"lost\": false, \"error\": 0}}\r",
+        "2027-01-01T19:46:09.1754695Z PASS night/ [] boot+walk seconds 72.42\r"
+      ]
+    }
+  ],
+  "localNight": "actual pass 2.7329m 47/47 zero errors; SwiftShader",
+  "status": "all three Windows ordinary modes PASS; endurance still running; no publication yet"
+}

@@ -1,0 +1,14 @@
+{
+  "cases": 1000000,
+  "FresnelIOR": 1.5,
+  "RplusTMax": 0.9999999363166345,
+  "Rmin": 0.06232332646429016,
+  "Tmin": 6.056142331450039e-10,
+  "Tmax": 0.9230683739475012,
+  "float64EquationMaxAbs": 3.552713678800501e-15,
+  "HDR16FTwoPassErrorP99": 0.006207326157286286,
+  "HDR16FOnePassErrorP99": 0.0038255312985614504,
+  "oneVsTwoAbsP99": 0.0078125,
+  "oneVsTwoMaxAbs": 0.015625,
+  "scope": "Mathematical/half-float reference only; actual GPU blend, visual and Windows compilation QA remain required."
+}

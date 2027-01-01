@@ -1,0 +1,12 @@
+{
+  "models": 23,
+  "materialRows": 24,
+  "sheetCount": 985,
+  "sha256": "57ff2bba271313962599527a4c5db8839446777826e319f8eef8bead5a49cf91",
+  "bytes": 242895,
+  "sources": [
+    "https://github.com/KhronosGroup/glTF/blob/main/extensions/2.0/Khronos/KHR_materials_transmission/README.md",
+    "https://github.com/KhronosGroup/glTF/blob/main/extensions/2.0/Khronos/KHR_materials_volume/README.md"
+  ],
+  "excluded": "Horizon mass sheets for visibility budget, ambiguous mixed topology incl Tada, frosted/curtains, no name-only classification. No old physical source bytes changed."
+}
