@@ -1,4 +1,4 @@
-name: R21 native concrete side return ordinary ten-minute walk
+name: R24 southern district ordinary ten-minute walk
 on:
   push:
     branches: ['qa/r16-d3d11']
@@ -14,7 +14,7 @@ jobs:
         run: git config --global core.autocrlf false
       - uses: actions/checkout@v4
         with:
-          ref: 2bdab4d822e88bfb04467eda061d5da7bac3fccb
+          ref: df6cad1ea0bc04fcc4ef6f83e86e586e178c58b7
           fetch-depth: 1
           persist-credentials: false
       - uses: actions/setup-python@v5
@@ -54,7 +54,7 @@ jobs:
               page.wait_for_function("typeof __qaReadAudio==='function' && __qaReadAudio().player && __qaReadAudio().state==='running' && __qaReadAudio().walkSeconds>0 && document.querySelector('#cover').hidden",timeout=120000)
               def read():return page.evaluate("""()=>({player:__qaReadAudio().player,playing:document.querySelector('#cover').hidden&&!document.hidden,loss:window.__loss.slice(),walkSeconds:__qaReadAudio().walkSeconds,ready:__qaReadAudio().ready,expected:__qaReadAudio().expected})""")
               def delta(a,b):return (a-b+math.pi)%(2*math.pi)-math.pi
-              goals=[(21,23.95),(54,23.95),(32,23.95),(12,23.95),(1,23.95),(1,8),(0,3.8),(0,-3.2),(1,-12),(0,-3.2),(0,3.8),(1,8),(1,23.95),(40,23.95)]
+              goals=[(10.650,23.950),(10.650,25.650),(10.650,26.550),(10.650,28.050),(10.650,28.950),(9.750,28.950),(7.850,30.950),(6.050,33.050),(4.150,35.050),(2.850,36.850),(2.850,39.550),(2.850,42.250),(2.450,44.950),(1.550,47.550),(1.050,48.750),(-0.350,46.350),(-0.950,45.350),(-3.650,45.350),(-6.350,45.350),(-9.050,44.750),(-9.250,44.650),(-11.950,44.650),(-14.650,44.650),(-17.350,44.650),(-19.450,44.250),(-20.250,44.250),(-20.250,41.550),(-20.250,38.850),(-20.150,38.550),(-20.150,35.850),(-19.750,33.150),(-18.750,31.050),(-18.750,28.850),(-16.050,28.850),(-13.350,28.850),(-10.650,28.850),(-10.350,28.850),(-7.650,28.850),(-4.950,28.850),(-3.350,28.850),(-0.650,28.850),(0.750,28.850),(0.750,26.150),(0.750,25.850),(0.750,24.950),(0.750,26.850),(0.750,28.850),(-1.950,28.850),(-4.650,28.850),(-7.350,28.850),(-10.050,28.850),(-10.350,28.850),(-13.050,28.850),(-15.750,28.850),(-18.450,28.850),(-18.750,28.850),(-18.750,31.050),(-18.750,33.750),(-19.150,36.450),(-20.150,38.550),(-20.150,41.250),(-20.150,43.950),(-20.150,46.650),(-20.250,47.050),(-20.350,49.750),(-22.050,51.950),(-23.250,54.450),(-23.750,55.450),(-26.450,55.450),(-29.150,55.450),(-31.850,55.450),(-34.550,56.050),(-35.250,56.350),(-36.750,54.150),(-36.750,51.450),(-36.750,48.750),(-36.750,46.050),(-37.050,44.850),(-38.950,42.950),(-40.850,40.950),(-40.950,40.650),(-40.950,37.950),(-40.950,35.250),(-40.950,32.550),(-40.950,29.850),(-41.250,27.150),(-41.250,24.450),(-41.250,21.750),(-41.250,19.150),(-38.550,19.150),(-36.750,19.750),(-34.350,21.050),(-33.950,21.250),(-31.350,20.250),(-29.250,18.550),(-27.350,18.150),(-25.950,18.150),(-24.850,18.050),(-22.150,18.050),(-19.450,18.050),(-16.950,18.050),(-15.150,18.050),(-13.950,18.050),(-11.250,18.050),(-8.550,18.050),(-7.950,18.050),(-5.250,18.050),(-2.550,18.050),(-0.950,18.050),(-0.350,20.750),(0.450,23.350),(1.050,23.950),(3.750,23.950),(6.450,23.950),(9.150,23.950),(10.650,23.950)]
               held=set()
               def keys(wanted):
                   global held
@@ -67,21 +67,25 @@ jobs:
                   s=read();pos=s['player'];assert s['playing'] and not s['loss'],s
                   moved+=math.hypot(pos['x']-prev['x'],pos['z']-prev['z']);prev=pos
                   gx,gz=goals[goal%len(goals)];dist=math.hypot(gx-pos['x'],gz-pos['z'])
-                  threshold=.42 if gx==0 and gz in (3.8,-3.2) else 1.35
+                  threshold=.29
                   if dist<threshold:
                       passed.append([goal,gx,gz,round(time.monotonic()-begin,2)])
                       goal+=1;gx,gz=goals[goal%len(goals)]
                   target=math.atan2(gx-pos['x'],-(gz-pos['z']));err=delta(target,pos['yaw'])
-                  if abs(err)>.35:keys({'ArrowRight'}if err>0 else {'ArrowLeft'})
-                  else:keys({'w','Shift'} if abs(err)<.15 else {'w','ArrowRight' if err>0 else 'ArrowLeft'})
-                  page.wait_for_timeout(180)
+                  wanted=set()
+                  if err>.12:wanted.add('ArrowRight')
+                  if err<-.12:wanted.add('ArrowLeft')
+                  if abs(err)<.32:
+                      wanted.add('w')
+                      if dist>1.15 and abs(err)<.18:wanted.add('Shift')
+                  keys(wanted);page.wait_for_timeout(90)
                   elapsed=time.monotonic()-begin
                   if elapsed-lastLog>=30:
                       print('ENDURANCE',round(elapsed,2),'distance',round(moved,2),'goals',len(passed),'position',pos['x'],pos['z'],flush=True);lastLog=elapsed
                   assert not errors and not http,(errors,http)
-              keys(set());s=read();result={'seconds':time.monotonic()-begin,'distanceMetres':moved,'goals':passed,'renderer':render,'playing':s['playing'],'contextLoss':s['loss'],'pageErrors':errors,'httpErrors':http,'simulationWalkSeconds':s['walkSeconds'],'audioReady':s['ready'],'audioExpected':s['expected']}
+              keys(set());s=read();result={'glError':page.evaluate("()=>document.querySelector('#world').getContext('webgl2').getError()"),'seconds':time.monotonic()-begin,'distanceMetres':moved,'goals':passed,'renderer':render,'playing':s['playing'],'contextLoss':s['loss'],'pageErrors':errors,'httpErrors':http,'simulationWalkSeconds':s['walkSeconds'],'audioReady':s['ready'],'audioExpected':s['expected']}
               print('ENDURANCE_RESULT',json.dumps(result),flush=True)
-              assert result['seconds']>=600 and moved>=30 and len(passed)>=1 and s['playing'] and not s['loss'] and not errors and not http,result
+              assert result['glError']==0 and result['seconds']>=600 and moved>=190 and len(passed)>=116 and s['ready']==s['expected']==47 and s['playing'] and not s['loss'] and not errors and not http,result
               b.close()
           server.shutdown()
           '@ | Set-Content -Encoding UTF8 endurance.py

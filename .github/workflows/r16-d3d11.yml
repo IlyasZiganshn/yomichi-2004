@@ -1,4 +1,4 @@
-name: R21 native concrete side return D3D11 regression
+name: R24 native ground and source trees D3D11 regression
 on:
   push:
     branches: ['qa/r16-d3d11']
@@ -14,13 +14,13 @@ jobs:
       matrix:
         include:
           - label: day
-            ref: 2bdab4d822e88bfb04467eda061d5da7bac3fccb
+            ref: df6cad1ea0bc04fcc4ef6f83e86e586e178c58b7
             mode: ''
           - label: evening
-            ref: 2bdab4d822e88bfb04467eda061d5da7bac3fccb
+            ref: df6cad1ea0bc04fcc4ef6f83e86e586e178c58b7
             mode: evening/
           - label: night
-            ref: 2bdab4d822e88bfb04467eda061d5da7bac3fccb
+            ref: df6cad1ea0bc04fcc4ef6f83e86e586e178c58b7
             mode: night/
     steps:
       - name: Preserve exact published bytes on Windows
