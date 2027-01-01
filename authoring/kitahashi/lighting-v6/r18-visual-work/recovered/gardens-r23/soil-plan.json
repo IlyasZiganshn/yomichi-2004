@@ -1,0 +1,802 @@
+{
+  "refs": [
+    "https://fukakusa-archives.city.kyoto.lg.jp/archive/024-002/ historic private yard fence with taller vegetation behind it, 1971 photo as reference only",
+    "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/05/bunka_03.pdf Matsukamo low-density residential garden greenery, mixed older homes",
+    "https://www.mlit.go.jp/crd/townscape/keikan/pdf/keikanhou-gaiyou050901.pdf 2005 period-near courtyard plantings and urban potted plants"
+  ],
+  "sites": [
+    {
+      "model": "nature-v6-understory-lanceolate",
+      "position": [
+        -16.3949,
+        -0.0505,
+        14.3
+      ],
+      "scale": 0.68,
+      "yaw": 0.0,
+      "privateParcelSegment": 0,
+      "sourceGround": [
+        -0.048500001430511475,
+        "legacy",
+        6,
+        56
+      ],
+      "neighborGround": [
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ]
+      ],
+      "scope": "source soil candidate; model exact root and canopy intersections, visual assessment pending"
+    },
+    {
+      "model": "nature-v6-understory-upright",
+      "position": [
+        -18.2282,
+        -0.0505,
+        14.3
+      ],
+      "scale": 0.76,
+      "yaw": 2.4,
+      "privateParcelSegment": 0,
+      "sourceGround": [
+        -0.048500001430511475,
+        "legacy",
+        6,
+        56
+      ],
+      "neighborGround": [
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ]
+      ],
+      "scope": "source soil candidate; model exact root and canopy intersections, visual assessment pending"
+    },
+    {
+      "model": "nature-v6-fern-compact",
+      "position": [
+        -21.1051,
+        -0.0505,
+        14.3
+      ],
+      "scale": 0.84,
+      "yaw": 4.7999,
+      "privateParcelSegment": 0,
+      "sourceGround": [
+        -0.048500001430511475,
+        "legacy",
+        6,
+        56
+      ],
+      "neighborGround": [
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ]
+      ],
+      "scope": "source soil candidate; model exact root and canopy intersections, visual assessment pending"
+    },
+    {
+      "model": "nature-v6-fern-spreading",
+      "position": [
+        -22.9385,
+        -0.0505,
+        14.3
+      ],
+      "scale": 0.93,
+      "yaw": 0.9199,
+      "privateParcelSegment": 0,
+      "sourceGround": [
+        -0.048500001430511475,
+        "legacy",
+        6,
+        56
+      ],
+      "neighborGround": [
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ]
+      ],
+      "scope": "source soil candidate; model exact root and canopy intersections, visual assessment pending"
+    },
+    {
+      "model": "nature-v6-fern-little",
+      "position": [
+        -24.7718,
+        -0.0505,
+        13.4
+      ],
+      "scale": 0.68,
+      "yaw": 3.3198,
+      "privateParcelSegment": 0,
+      "sourceGround": [
+        -0.048500001430511475,
+        "legacy",
+        6,
+        56
+      ],
+      "neighborGround": [
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ]
+      ],
+      "scope": "source soil candidate; model exact root and canopy intersections, visual assessment pending"
+    },
+    {
+      "model": "nature-v6-understory-lanceolate",
+      "position": [
+        -26.6051,
+        -0.0505,
+        13.4
+      ],
+      "scale": 0.76,
+      "yaw": 5.7198,
+      "privateParcelSegment": 0,
+      "sourceGround": [
+        -0.048500001430511475,
+        "legacy",
+        6,
+        56
+      ],
+      "neighborGround": [
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ]
+      ],
+      "scope": "source soil candidate; model exact root and canopy intersections, visual assessment pending"
+    },
+    {
+      "model": "nature-v6-fern-compact",
+      "position": [
+        -28.3543,
+        -0.0505,
+        14.5945
+      ],
+      "scale": 0.84,
+      "yaw": 1.8398,
+      "privateParcelSegment": 1,
+      "sourceGround": [
+        -0.048500001430511475,
+        "legacy",
+        6,
+        56
+      ],
+      "neighborGround": [
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ]
+      ],
+      "scope": "source soil candidate; model exact root and canopy intersections, visual assessment pending"
+    },
+    {
+      "model": "nature-v6-fern-spreading",
+      "position": [
+        -44.4709,
+        0.07915,
+        18.9846
+      ],
+      "scale": 0.93,
+      "yaw": 4.2397,
+      "privateParcelSegment": 6,
+      "sourceGround": [
+        0.0811512359414272,
+        "legacy",
+        6,
+        40789
+      ],
+      "neighborGround": [
+        [
+          0.08477281567053453,
+          "legacy",
+          6,
+          40789
+        ],
+        [
+          0.07752965621231986,
+          "legacy",
+          6,
+          40789
+        ],
+        [
+          0.08114467879265025,
+          "legacy",
+          6,
+          40789
+        ],
+        [
+          0.08115779309020416,
+          "legacy",
+          6,
+          40789
+        ]
+      ],
+      "scope": "source soil candidate; model exact root and canopy intersections, visual assessment pending"
+    },
+    {
+      "model": "nature-v6-understory-upright",
+      "position": [
+        -44.9026,
+        0.08241,
+        30.4024
+      ],
+      "scale": 0.68,
+      "yaw": 0.3597,
+      "privateParcelSegment": 8,
+      "sourceGround": [
+        0.08441371048547595,
+        "legacy",
+        6,
+        40791
+      ],
+      "neighborGround": [
+        [
+          0.08685854321649392,
+          "legacy",
+          6,
+          40750
+        ],
+        [
+          0.0826078395789618,
+          "legacy",
+          6,
+          40791
+        ],
+        [
+          0.0851843325194221,
+          "legacy",
+          6,
+          40791
+        ],
+        [
+          0.0836430884515298,
+          "legacy",
+          6,
+          40791
+        ]
+      ],
+      "scope": "source soil candidate; model exact root and canopy intersections, visual assessment pending"
+    },
+    {
+      "model": "nature-v6-fern-spreading",
+      "position": [
+        -44.2193,
+        0.06443,
+        32.2797
+      ],
+      "scale": 0.76,
+      "yaw": 2.7596,
+      "privateParcelSegment": 9,
+      "sourceGround": [
+        0.06642994547183648,
+        "legacy",
+        6,
+        40792
+      ],
+      "neighborGround": [
+        [
+          0.06834865793877487,
+          "legacy",
+          6,
+          40791
+        ],
+        [
+          0.0628249956414591,
+          "legacy",
+          6,
+          40792
+        ],
+        [
+          0.06681330533610627,
+          "legacy",
+          6,
+          40792
+        ],
+        [
+          0.06577216499831456,
+          "legacy",
+          6,
+          40791
+        ]
+      ],
+      "scope": "source soil candidate; model exact root and canopy intersections, visual assessment pending"
+    },
+    {
+      "model": "nature-v6-fern-compact",
+      "position": [
+        -43.9802,
+        0.0064,
+        43.036
+      ],
+      "scale": 0.84,
+      "yaw": 5.1596,
+      "privateParcelSegment": 12,
+      "sourceGround": [
+        0.008404203062064831,
+        "legacy",
+        6,
+        40791
+      ],
+      "neighborGround": [
+        [
+          0.010210073968578967,
+          "legacy",
+          6,
+          40791
+        ],
+        [
+          0.006598332155550668,
+          "legacy",
+          6,
+          40791
+        ],
+        [
+          0.009174825096010988,
+          "legacy",
+          6,
+          40791
+        ],
+        [
+          0.007633581028118661,
+          "legacy",
+          6,
+          40791
+        ]
+      ],
+      "scope": "source soil candidate; model exact root and canopy intersections, visual assessment pending"
+    },
+    {
+      "model": "nature-v6-fern-spreading",
+      "position": [
+        -42.5469,
+        -0.01685,
+        44.2026
+      ],
+      "scale": 0.93,
+      "yaw": 1.2796,
+      "privateParcelSegment": 12,
+      "sourceGround": [
+        -0.014845623641985287,
+        "legacy",
+        6,
+        40791
+      ],
+      "neighborGround": [
+        [
+          -0.01303975273547113,
+          "legacy",
+          6,
+          40791
+        ],
+        [
+          -0.01665149454849943,
+          "legacy",
+          6,
+          40791
+        ],
+        [
+          -0.014075001608039137,
+          "legacy",
+          6,
+          40791
+        ],
+        [
+          -0.015616245675931437,
+          "legacy",
+          6,
+          40791
+        ]
+      ],
+      "scope": "source soil candidate; model exact root and canopy intersections, visual assessment pending"
+    },
+    {
+      "model": "nature-v6-understory-lanceolate",
+      "position": [
+        -41.0022,
+        -0.06814,
+        55.1731
+      ],
+      "scale": 0.68,
+      "yaw": 3.6795,
+      "privateParcelSegment": 13,
+      "sourceGround": [
+        -0.06614474103233352,
+        "legacy",
+        6,
+        40794
+      ],
+      "neighborGround": [
+        [
+          -0.06430040851463273,
+          "legacy",
+          6,
+          40794
+        ],
+        [
+          -0.0679890735500343,
+          "legacy",
+          6,
+          40794
+        ],
+        [
+          -0.06645470123349685,
+          "legacy",
+          6,
+          40794
+        ],
+        [
+          -0.06583478083117017,
+          "legacy",
+          6,
+          40794
+        ]
+      ],
+      "scope": "source soil candidate; model exact root and canopy intersections, visual assessment pending"
+    },
+    {
+      "model": "nature-v6-fern-little",
+      "position": [
+        -34.6009,
+        -0.148,
+        60.3637
+      ],
+      "scale": 0.76,
+      "yaw": 6.0795,
+      "privateParcelSegment": 16,
+      "sourceGround": [
+        -0.1459999978542328,
+        "legacy",
+        6,
+        40877
+      ],
+      "neighborGround": [
+        [
+          -0.1459999978542328,
+          "legacy",
+          6,
+          40877
+        ],
+        [
+          -0.1459999978542328,
+          "legacy",
+          6,
+          40878
+        ],
+        [
+          -0.1459999978542328,
+          "legacy",
+          6,
+          40877
+        ],
+        [
+          -0.1459999978542328,
+          "legacy",
+          6,
+          40877
+        ]
+      ],
+      "scope": "source soil candidate; model exact root and canopy intersections, visual assessment pending"
+    },
+    {
+      "model": "nature-v6-understory-lanceolate",
+      "position": [
+        -32.4967,
+        -0.148,
+        60.2751
+      ],
+      "scale": 0.84,
+      "yaw": 2.1994,
+      "privateParcelSegment": 16,
+      "sourceGround": [
+        -0.1459999978542328,
+        "legacy",
+        6,
+        40919
+      ],
+      "neighborGround": [
+        [
+          -0.1459999978542328,
+          "legacy",
+          6,
+          40919
+        ],
+        [
+          -0.1459999978542328,
+          "legacy",
+          6,
+          40919
+        ],
+        [
+          -0.1459999978542328,
+          "legacy",
+          6,
+          40919
+        ],
+        [
+          -0.1459999978542328,
+          "legacy",
+          6,
+          40919
+        ]
+      ],
+      "scope": "source soil candidate; model exact root and canopy intersections, visual assessment pending"
+    },
+    {
+      "model": "nature-v6-understory-upright",
+      "position": [
+        -30.4448,
+        -0.148,
+        60.1887
+      ],
+      "scale": 0.93,
+      "yaw": 4.5994,
+      "privateParcelSegment": 16,
+      "sourceGround": [
+        -0.1459999978542328,
+        "legacy",
+        6,
+        40920
+      ],
+      "neighborGround": [
+        [
+          -0.1459999978542328,
+          "legacy",
+          6,
+          40920
+        ],
+        [
+          -0.1459999978542328,
+          "legacy",
+          6,
+          40920
+        ],
+        [
+          -0.1459999978542328,
+          "legacy",
+          6,
+          40920
+        ],
+        [
+          -0.1459999978542328,
+          "legacy",
+          6,
+          40920
+        ]
+      ],
+      "scope": "source soil candidate; model exact root and canopy intersections, visual assessment pending"
+    },
+    {
+      "model": "nature-v6-fern-compact",
+      "position": [
+        -28.4328,
+        -0.148,
+        59.2031
+      ],
+      "scale": 0.68,
+      "yaw": 0.7194,
+      "privateParcelSegment": 16,
+      "sourceGround": [
+        -0.1459999978542328,
+        "legacy",
+        6,
+        40961
+      ],
+      "neighborGround": [
+        [
+          -0.1459999978542328,
+          "legacy",
+          6,
+          40961
+        ],
+        [
+          -0.1459999978542328,
+          "legacy",
+          6,
+          40961
+        ],
+        [
+          -0.1459999978542328,
+          "legacy",
+          6,
+          40961
+        ],
+        [
+          -0.1459999978542328,
+          "legacy",
+          6,
+          40961
+        ]
+      ],
+      "scope": "source soil candidate; model exact root and canopy intersections, visual assessment pending"
+    },
+    {
+      "model": "nature-v6-understory-lanceolate",
+      "position": [
+        -17.6401,
+        -0.148,
+        56.1821
+      ],
+      "scale": 0.76,
+      "yaw": 3.1193,
+      "privateParcelSegment": 18,
+      "sourceGround": [
+        -0.1459999978542328,
+        "legacy",
+        6,
+        41003
+      ],
+      "neighborGround": [
+        [
+          -0.1459999978542328,
+          "legacy",
+          6,
+          41003
+        ],
+        [
+          -0.1459999978542328,
+          "legacy",
+          6,
+          41003
+        ],
+        [
+          -0.1459999978542328,
+          "legacy",
+          6,
+          41003
+        ],
+        [
+          -0.1459999978542328,
+          "legacy",
+          6,
+          41003
+        ]
+      ],
+      "scope": "source soil candidate; model exact root and canopy intersections, visual assessment pending"
+    }
+  ],
+  "status": "offline source-backed proposed vegetation; no source placement change until exact model intersection and current R22 accepted. Existing source CC0 Poly Haven actual fern02/shrub02 credited; no protected visual copied."
+}

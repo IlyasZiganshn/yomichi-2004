@@ -1,0 +1,1674 @@
+{
+  "accepted": [
+    {
+      "model": "nature-v6-understory-lanceolate",
+      "position": [
+        -16.3949,
+        -0.0505,
+        14.3
+      ],
+      "scale": 0.68,
+      "yaw": 0.0,
+      "privateParcelSegment": 0,
+      "sourceGround": [
+        -0.048500001430511475,
+        "legacy",
+        6,
+        56
+      ],
+      "neighborGround": [
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ]
+      ],
+      "scope": "source soil candidate; model exact root and canopy intersections, visual assessment pending",
+      "sourceModelSHA256": "24fcc3e1e09acb15b9a3868dc03393092d147be6951a05772f280db049776e9b",
+      "candidateSourceTriCount": 2,
+      "actualPlantTriangles": 5242,
+      "actualBounds": [
+        [
+          -16.543785120749472,
+          -0.0505,
+          14.00693781733513
+        ],
+        [
+          -16.073273523950576,
+          0.3575000162124634,
+          14.483397898674012
+        ]
+      ],
+      "strictContacts": [
+        {
+          "plantTri": 623,
+          "sourceIndex": 56,
+          "sourceUpNormal": 1.0,
+          "point": [
+            -16.395568213885376,
+            -0.048500001430511475,
+            14.299541541546061
+          ],
+          "lengthM": 0.0006322960743192781
+        }
+      ],
+      "unclassified": []
+    },
+    {
+      "model": "nature-v6-understory-upright",
+      "position": [
+        -18.2282,
+        -0.0505,
+        14.3
+      ],
+      "scale": 0.76,
+      "yaw": 2.4,
+      "privateParcelSegment": 0,
+      "sourceGround": [
+        -0.048500001430511475,
+        "legacy",
+        6,
+        56
+      ],
+      "neighborGround": [
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ]
+      ],
+      "scope": "source soil candidate; model exact root and canopy intersections, visual assessment pending",
+      "sourceModelSHA256": "a0db44eb48bec37b5d4e3b84717cb928fdf93db11aca37259c949f32fb91f2d9",
+      "candidateSourceTriCount": 2,
+      "actualPlantTriangles": 5188,
+      "actualBounds": [
+        [
+          -18.461992726908463,
+          -0.0505,
+          14.233919074185271
+        ],
+        [
+          -18.050142010327995,
+          0.4358999891281128,
+          14.701731011346855
+        ]
+      ],
+      "strictContacts": [
+        {
+          "plantTri": 1820,
+          "sourceIndex": 56,
+          "sourceUpNormal": 1.0,
+          "point": [
+            -18.229106406819795,
+            -0.048500001430511475,
+            14.298382594185872
+          ],
+          "lengthM": 0.0007169284274199766
+        },
+        {
+          "plantTri": 1821,
+          "sourceIndex": 56,
+          "sourceUpNormal": 1.0,
+          "point": [
+            -18.22896949291178,
+            -0.048500001430511475,
+            14.299161914758061
+          ],
+          "lengthM": 0.0008790944171712511
+        }
+      ],
+      "unclassified": []
+    },
+    {
+      "model": "nature-v6-fern-compact",
+      "position": [
+        -21.1051,
+        -0.0505,
+        14.3
+      ],
+      "scale": 0.84,
+      "yaw": 4.7999,
+      "privateParcelSegment": 0,
+      "sourceGround": [
+        -0.048500001430511475,
+        "legacy",
+        6,
+        56
+      ],
+      "neighborGround": [
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ]
+      ],
+      "scope": "source soil candidate; model exact root and canopy intersections, visual assessment pending",
+      "sourceModelSHA256": "1f9b03cb1a79df96cd7fd24a873ba7fb60d0b9e890df8d705e3dea78bf92299d",
+      "candidateSourceTriCount": 2,
+      "actualPlantTriangles": 816,
+      "actualBounds": [
+        [
+          -21.307730098023164,
+          -0.0505,
+          14.056258264333524
+        ],
+        [
+          -20.822570762341755,
+          0.1284935493469238,
+          14.538620860988484
+        ]
+      ],
+      "strictContacts": [
+        {
+          "plantTri": 4,
+          "sourceIndex": 56,
+          "sourceUpNormal": 1.0,
+          "point": [
+            -21.10706931369446,
+            -0.048500001430511475,
+            14.251765154036104
+          ],
+          "lengthM": 0.004011100697084359
+        },
+        {
+          "plantTri": 5,
+          "sourceIndex": 56,
+          "sourceUpNormal": 1.0,
+          "point": [
+            -21.10910156494582,
+            -0.048500001430511475,
+            14.258418463000979
+          ],
+          "lengthM": 0.009907763172976418
+        },
+        {
+          "plantTri": 490,
+          "sourceIndex": 56,
+          "sourceUpNormal": 1.0,
+          "point": [
+            -21.078447695135257,
+            -0.048500001430511475,
+            14.32247373402276
+          ],
+          "lengthM": 0.002588203745982123
+        }
+      ],
+      "unclassified": []
+    },
+    {
+      "model": "nature-v6-fern-little",
+      "position": [
+        -24.7718,
+        -0.0505,
+        13.4
+      ],
+      "scale": 0.68,
+      "yaw": 3.3198,
+      "privateParcelSegment": 0,
+      "sourceGround": [
+        -0.048500001430511475,
+        "legacy",
+        6,
+        56
+      ],
+      "neighborGround": [
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ]
+      ],
+      "scope": "source soil candidate; model exact root and canopy intersections, visual assessment pending",
+      "sourceModelSHA256": "39a095f243a3662882c681e6211378cbe0005b3a889a23590e7429d191ae4fa6",
+      "candidateSourceTriCount": 2,
+      "actualPlantTriangles": 784,
+      "actualBounds": [
+        [
+          -24.939325735874714,
+          -0.0505,
+          13.168026035029586
+        ],
+        [
+          -24.56004660192773,
+          0.1445264096260071,
+          13.597627501252818
+        ]
+      ],
+      "strictContacts": [
+        {
+          "plantTri": 682,
+          "sourceIndex": 56,
+          "sourceUpNormal": 1.0,
+          "point": [
+            -24.770782635602743,
+            -0.048500001430511475,
+            13.40085293514036
+          ],
+          "lengthM": 0.004905677464499172
+        }
+      ],
+      "unclassified": []
+    },
+    {
+      "model": "nature-v6-understory-lanceolate",
+      "position": [
+        -26.6051,
+        -0.0505,
+        13.4
+      ],
+      "scale": 0.76,
+      "yaw": 5.7198,
+      "privateParcelSegment": 0,
+      "sourceGround": [
+        -0.048500001430511475,
+        "legacy",
+        6,
+        56
+      ],
+      "neighborGround": [
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ]
+      ],
+      "scope": "source soil candidate; model exact root and canopy intersections, visual assessment pending",
+      "sourceModelSHA256": "24fcc3e1e09acb15b9a3868dc03393092d147be6951a05772f280db049776e9b",
+      "candidateSourceTriCount": 2,
+      "actualPlantTriangles": 5242,
+      "actualBounds": [
+        [
+          -26.72998041385684,
+          -0.0505,
+          13.205266219564622
+        ],
+        [
+          -26.257771913396333,
+          0.405500018119812,
+          13.70212411992554
+        ]
+      ],
+      "strictContacts": [
+        {
+          "plantTri": 620,
+          "sourceIndex": 56,
+          "sourceUpNormal": 1.0,
+          "point": [
+            -26.606208223237022,
+            -0.048500001430511475,
+            13.398478204909955
+          ],
+          "lengthM": 0.000975422596104881
+        },
+        {
+          "plantTri": 623,
+          "sourceIndex": 56,
+          "sourceUpNormal": 1.0,
+          "point": [
+            -26.605466926480823,
+            -0.048500001430511475,
+            13.399080740557858
+          ],
+          "lengthM": 0.0006647723115290179
+        }
+      ],
+      "unclassified": []
+    },
+    {
+      "model": "nature-v6-fern-compact",
+      "position": [
+        -28.3543,
+        -0.0505,
+        14.5945
+      ],
+      "scale": 0.84,
+      "yaw": 1.8398,
+      "privateParcelSegment": 1,
+      "sourceGround": [
+        -0.048500001430511475,
+        "legacy",
+        6,
+        56
+      ],
+      "neighborGround": [
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ]
+      ],
+      "scope": "source soil candidate; model exact root and canopy intersections, visual assessment pending",
+      "sourceModelSHA256": "1f9b03cb1a79df96cd7fd24a873ba7fb60d0b9e890df8d705e3dea78bf92299d",
+      "candidateSourceTriCount": 2,
+      "actualPlantTriangles": 816,
+      "actualBounds": [
+        [
+          -28.60056827371253,
+          -0.0505,
+          14.345699168829954
+        ],
+        [
+          -28.146675410615625,
+          0.1284935493469238,
+          14.844211817681465
+        ]
+      ],
+      "strictContacts": [
+        {
+          "plantTri": 4,
+          "sourceIndex": 56,
+          "sourceUpNormal": 1.0,
+          "point": [
+            -28.343656742612332,
+            -0.048500001430511475,
+            14.6415871493485
+          ],
+          "lengthM": 0.00401110069708745
+        },
+        {
+          "plantTri": 5,
+          "sourceIndex": 56,
+          "sourceUpNormal": 1.0,
+          "point": [
+            -28.342858778711555,
+            -0.048500001430511475,
+            14.63467630143064
+          ],
+          "lengthM": 0.009907763172974893
+        },
+        {
+          "plantTri": 490,
+          "sourceIndex": 56,
+          "sourceUpNormal": 1.0,
+          "point": [
+            -28.38457101260786,
+            -0.048500001430511475,
+            14.577206074152361
+          ],
+          "lengthM": 0.0025882037459811907
+        }
+      ],
+      "unclassified": []
+    },
+    {
+      "model": "nature-v6-fern-spreading",
+      "position": [
+        -44.4709,
+        0.07915,
+        18.9846
+      ],
+      "scale": 0.93,
+      "yaw": 4.2397,
+      "privateParcelSegment": 6,
+      "sourceGround": [
+        0.0811512359414272,
+        "legacy",
+        6,
+        40789
+      ],
+      "neighborGround": [
+        [
+          0.08477281567053453,
+          "legacy",
+          6,
+          40789
+        ],
+        [
+          0.07752965621231986,
+          "legacy",
+          6,
+          40789
+        ],
+        [
+          0.08114467879265025,
+          "legacy",
+          6,
+          40789
+        ],
+        [
+          0.08115779309020416,
+          "legacy",
+          6,
+          40789
+        ]
+      ],
+      "scope": "source soil candidate; model exact root and canopy intersections, visual assessment pending",
+      "sourceModelSHA256": "a425011ae8eb04499f2b6e278c20da2a6b990a4e84b2f1097fad6ae38819527b",
+      "candidateSourceTriCount": 5,
+      "actualPlantTriangles": 2384,
+      "actualBounds": [
+        [
+          -45.08330988394521,
+          0.07915,
+          18.922375487792966
+        ],
+        [
+          -44.227285907271366,
+          0.47690607854127887,
+          19.869685669720536
+        ]
+      ],
+      "strictContacts": [
+        {
+          "plantTri": 1946,
+          "sourceIndex": 40789,
+          "sourceUpNormal": 0.9997086633044016,
+          "point": [
+            -44.60680755382392,
+            0.08444834664302067,
+            19.352456033552237
+          ],
+          "lengthM": 0.01301853468744764
+        }
+      ],
+      "unclassified": []
+    },
+    {
+      "model": "nature-v6-understory-upright",
+      "position": [
+        -44.9026,
+        0.08241,
+        30.4024
+      ],
+      "scale": 0.68,
+      "yaw": 0.3597,
+      "privateParcelSegment": 8,
+      "sourceGround": [
+        0.08441371048547595,
+        "legacy",
+        6,
+        40791
+      ],
+      "neighborGround": [
+        [
+          0.08685854321649392,
+          "legacy",
+          6,
+          40750
+        ],
+        [
+          0.0826078395789618,
+          "legacy",
+          6,
+          40791
+        ],
+        [
+          0.0851843325194221,
+          "legacy",
+          6,
+          40791
+        ],
+        [
+          0.0836430884515298,
+          "legacy",
+          6,
+          40791
+        ]
+      ],
+      "scope": "source soil candidate; model exact root and canopy intersections, visual assessment pending",
+      "sourceModelSHA256": "a0db44eb48bec37b5d4e3b84717cb928fdf93db11aca37259c949f32fb91f2d9",
+      "candidateSourceTriCount": 4,
+      "actualPlantTriangles": 5188,
+      "actualBounds": [
+        [
+          -45.27435592454117,
+          0.08241,
+          30.162233182634132
+        ],
+        [
+          -44.813749393729644,
+          0.517609990272522,
+          30.547401387036327
+        ]
+      ],
+      "strictContacts": [
+        {
+          "plantTri": 1820,
+          "sourceIndex": 40791,
+          "sourceUpNormal": 0.9999143437167509,
+          "point": [
+            -44.90110497810518,
+            0.08439613608537576,
+            30.40230013031114
+          ],
+          "lengthM": 0.0007196594201263117
+        }
+      ],
+      "unclassified": []
+    },
+    {
+      "model": "nature-v6-fern-spreading",
+      "position": [
+        -44.2193,
+        0.06443,
+        32.2797
+      ],
+      "scale": 0.76,
+      "yaw": 2.7596,
+      "privateParcelSegment": 9,
+      "sourceGround": [
+        0.06642994547183648,
+        "legacy",
+        6,
+        40792
+      ],
+      "neighborGround": [
+        [
+          0.06834865793877487,
+          "legacy",
+          6,
+          40791
+        ],
+        [
+          0.0628249956414591,
+          "legacy",
+          6,
+          40792
+        ],
+        [
+          0.06681330533610627,
+          "legacy",
+          6,
+          40792
+        ],
+        [
+          0.06577216499831456,
+          "legacy",
+          6,
+          40791
+        ]
+      ],
+      "scope": "source soil candidate; model exact root and canopy intersections, visual assessment pending",
+      "sourceModelSHA256": "a425011ae8eb04499f2b6e278c20da2a6b990a4e84b2f1097fad6ae38819527b",
+      "candidateSourceTriCount": 2,
+      "actualPlantTriangles": 2384,
+      "actualBounds": [
+        [
+          -44.93787693157583,
+          0.06443,
+          31.805792220588604
+        ],
+        [
+          -44.1550504824143,
+          0.38947797816276547,
+          32.506616908523505
+        ]
+      ],
+      "strictContacts": [
+        {
+          "plantTri": 1946,
+          "sourceIndex": 40791,
+          "sourceUpNormal": 0.9999143437167509,
+          "point": [
+            -44.52963709180792,
+            0.07070247139474434,
+            32.197248359267206
+          ],
+          "lengthM": 0.015407708968571614
+        },
+        {
+          "plantTri": 1952,
+          "sourceIndex": 40791,
+          "sourceUpNormal": 0.9999143437167509,
+          "point": [
+            -44.48787102599826,
+            0.07001384273848049,
+            32.23341417608357
+          ],
+          "lengthM": 0.0027545717476415432
+        },
+        {
+          "plantTri": 1953,
+          "sourceIndex": 40791,
+          "sourceUpNormal": 0.9999143437167509,
+          "point": [
+            -44.48660912073157,
+            0.06999326847133121,
+            32.23446177403554
+          ],
+          "lengthM": 0.0005479525790152857
+        }
+      ],
+      "unclassified": []
+    },
+    {
+      "model": "nature-v6-fern-compact",
+      "position": [
+        -43.9802,
+        0.0064,
+        43.036
+      ],
+      "scale": 0.84,
+      "yaw": 5.1596,
+      "privateParcelSegment": 12,
+      "sourceGround": [
+        0.008404203062064831,
+        "legacy",
+        6,
+        40791
+      ],
+      "neighborGround": [
+        [
+          0.010210073968578967,
+          "legacy",
+          6,
+          40791
+        ],
+        [
+          0.006598332155550668,
+          "legacy",
+          6,
+          40791
+        ],
+        [
+          0.009174825096010988,
+          "legacy",
+          6,
+          40791
+        ],
+        [
+          0.007633581028118661,
+          "legacy",
+          6,
+          40791
+        ]
+      ],
+      "scope": "source soil candidate; model exact root and canopy intersections, visual assessment pending",
+      "sourceModelSHA256": "1f9b03cb1a79df96cd7fd24a873ba7fb60d0b9e890df8d705e3dea78bf92299d",
+      "candidateSourceTriCount": 2,
+      "actualPlantTriangles": 816,
+      "actualBounds": [
+        [
+          -44.21641148607607,
+          0.0064,
+          42.750157234502424
+        ],
+        [
+          -43.74286351541454,
+          0.1853935493469238,
+          43.28851755870556
+        ]
+      ],
+      "strictContacts": [
+        {
+          "plantTri": 4,
+          "sourceIndex": 40791,
+          "sourceUpNormal": 0.9999143437167509,
+          "point": [
+            -43.99872901062924,
+            0.008858375907134203,
+            42.990948122449424
+          ],
+          "lengthM": 0.004963872179514545
+        },
+        {
+          "plantTri": 5,
+          "sourceIndex": 40791,
+          "sourceUpNormal": 0.9999143437167509,
+          "point": [
+            -43.99823729641068,
+            0.00880954707210613,
+            42.99930027508596
+          ],
+          "lengthM": 0.011776048759052539
+        },
+        {
+          "plantTri": 490,
+          "sourceIndex": 40791,
+          "sourceUpNormal": 0.9999143437167509,
+          "point": [
+            -43.94664491700747,
+            0.007939511614910487,
+            43.04774963154422
+          ],
+          "lengthM": 0.0009085149642710325
+        }
+      ],
+      "unclassified": []
+    },
+    {
+      "model": "nature-v6-fern-spreading",
+      "position": [
+        -42.5469,
+        -0.01685,
+        44.2026
+      ],
+      "scale": 0.93,
+      "yaw": 1.2796,
+      "privateParcelSegment": 12,
+      "sourceGround": [
+        -0.014845623641985287,
+        "legacy",
+        6,
+        40791
+      ],
+      "neighborGround": [
+        [
+          -0.01303975273547113,
+          "legacy",
+          6,
+          40791
+        ],
+        [
+          -0.01665149454849943,
+          "legacy",
+          6,
+          40791
+        ],
+        [
+          -0.014075001608039137,
+          "legacy",
+          6,
+          40791
+        ],
+        [
+          -0.015616245675931437,
+          "legacy",
+          6,
+          40791
+        ]
+      ],
+      "scope": "source soil candidate; model exact root and canopy intersections, visual assessment pending",
+      "sourceModelSHA256": "a425011ae8eb04499f2b6e278c20da2a6b990a4e84b2f1097fad6ae38819527b",
+      "candidateSourceTriCount": 67,
+      "actualPlantTriangles": 2384,
+      "actualBounds": [
+        [
+          -42.85638632613966,
+          -0.01685,
+          43.33588935883864
+        ],
+        [
+          -42.00429355452291,
+          0.3809060785412789,
+          44.296988409036985
+        ]
+      ],
+      "strictContacts": [
+        {
+          "plantTri": 1946,
+          "sourceIndex": 40791,
+          "sourceUpNormal": 0.9999143437167509,
+          "point": [
+            -42.47856422908931,
+            -0.01368814355815405,
+            43.817237197577654
+          ],
+          "lengthM": 0.007754471561241268
+        }
+      ],
+      "unclassified": []
+    },
+    {
+      "model": "nature-v6-understory-lanceolate",
+      "position": [
+        -41.0022,
+        -0.06814,
+        55.1731
+      ],
+      "scale": 0.68,
+      "yaw": 3.6795,
+      "privateParcelSegment": 13,
+      "sourceGround": [
+        -0.06614474103233352,
+        "legacy",
+        6,
+        40794
+      ],
+      "neighborGround": [
+        [
+          -0.06430040851463273,
+          "legacy",
+          6,
+          40794
+        ],
+        [
+          -0.0679890735500343,
+          "legacy",
+          6,
+          40794
+        ],
+        [
+          -0.06645470123349685,
+          "legacy",
+          6,
+          40794
+        ],
+        [
+          -0.06583478083117017,
+          "legacy",
+          6,
+          40794
+        ]
+      ],
+      "scope": "source soil candidate; model exact root and canopy intersections, visual assessment pending",
+      "sourceModelSHA256": "24fcc3e1e09acb15b9a3868dc03393092d147be6951a05772f280db049776e9b",
+      "candidateSourceTriCount": 3,
+      "actualPlantTriangles": 5242,
+      "actualBounds": [
+        [
+          -41.335259981719446,
+          -0.06814,
+          55.04118070166876
+        ],
+        [
+          -40.832321386875094,
+          0.3398600162124634,
+          55.5010132389838
+        ]
+      ],
+      "strictContacts": [
+        {
+          "plantTri": 620,
+          "sourceIndex": 40794,
+          "sourceUpNormal": 0.9999222837770524,
+          "point": [
+            -41.00050668772376,
+            -0.06616635801614618,
+            55.172820232635935
+          ],
+          "lengthM": 0.0005059147819753291
+        },
+        {
+          "plantTri": 623,
+          "sourceIndex": 40794,
+          "sourceUpNormal": 0.9999222837770524,
+          "point": [
+            -41.00138259729577,
+            -0.06615490439599893,
+            55.173151160656616
+          ],
+          "lengthM": 0.0006402108819015222
+        }
+      ],
+      "unclassified": []
+    },
+    {
+      "model": "nature-v6-fern-little",
+      "position": [
+        -34.6009,
+        -0.148,
+        60.3637
+      ],
+      "scale": 0.76,
+      "yaw": 6.0795,
+      "privateParcelSegment": 16,
+      "sourceGround": [
+        -0.1459999978542328,
+        "legacy",
+        6,
+        40877
+      ],
+      "neighborGround": [
+        [
+          -0.1459999978542328,
+          "legacy",
+          6,
+          40877
+        ],
+        [
+          -0.1459999978542328,
+          "legacy",
+          6,
+          40878
+        ],
+        [
+          -0.1459999978542328,
+          "legacy",
+          6,
+          40877
+        ],
+        [
+          -0.1459999978542328,
+          "legacy",
+          6,
+          40877
+        ]
+      ],
+      "scope": "source soil candidate; model exact root and canopy intersections, visual assessment pending",
+      "sourceModelSHA256": "39a095f243a3662882c681e6211378cbe0005b3a889a23590e7429d191ae4fa6",
+      "candidateSourceTriCount": 4,
+      "actualPlantTriangles": 784,
+      "actualBounds": [
+        [
+          -34.83502035438858,
+          -0.148,
+          60.16755493453727
+        ],
+        [
+          -34.404303827553335,
+          0.06997069311141968,
+          60.60162149129045
+        ]
+      ],
+      "strictContacts": [
+        {
+          "plantTri": 682,
+          "sourceIndex": 40877,
+          "sourceUpNormal": 1.0,
+          "point": [
+            -34.60152620586262,
+            -0.1459999978542328,
+            60.362529358641005
+          ],
+          "lengthM": 0.004905686236545383
+        }
+      ],
+      "unclassified": []
+    },
+    {
+      "model": "nature-v6-understory-lanceolate",
+      "position": [
+        -32.4967,
+        -0.148,
+        60.2751
+      ],
+      "scale": 0.84,
+      "yaw": 2.1994,
+      "privateParcelSegment": 16,
+      "sourceGround": [
+        -0.1459999978542328,
+        "legacy",
+        6,
+        40919
+      ],
+      "neighborGround": [
+        [
+          -0.1459999978542328,
+          "legacy",
+          6,
+          40919
+        ],
+        [
+          -0.1459999978542328,
+          "legacy",
+          6,
+          40919
+        ],
+        [
+          -0.1459999978542328,
+          "legacy",
+          6,
+          40919
+        ],
+        [
+          -0.1459999978542328,
+          "legacy",
+          6,
+          40919
+        ]
+      ],
+      "scope": "source soil candidate; model exact root and canopy intersections, visual assessment pending",
+      "sourceModelSHA256": "24fcc3e1e09acb15b9a3868dc03393092d147be6951a05772f280db049776e9b",
+      "candidateSourceTriCount": 2,
+      "actualPlantTriangles": 5242,
+      "actualBounds": [
+        [
+          -32.89760270763026,
+          -0.148,
+          59.87313824733337
+        ],
+        [
+          -32.34593642682738,
+          0.3560000200271606,
+          60.483433225126525
+        ]
+      ],
+      "strictContacts": [
+        {
+          "plantTri": 620,
+          "sourceIndex": 40919,
+          "sourceUpNormal": 1.0,
+          "point": [
+            -32.49610286657114,
+            -0.1459999978542328,
+            60.277327672267205
+          ],
+          "lengthM": 0.0009754243403015776
+        },
+        {
+          "plantTri": 621,
+          "sourceIndex": 40919,
+          "sourceUpNormal": 1.0,
+          "point": [
+            -32.49651488860155,
+            -0.1459999978542328,
+            60.276554364858924
+          ],
+          "lengthM": 0.0007906084935992115
+        }
+      ],
+      "unclassified": []
+    },
+    {
+      "model": "nature-v6-understory-upright",
+      "position": [
+        -30.4448,
+        -0.148,
+        60.1887
+      ],
+      "scale": 0.93,
+      "yaw": 4.5994,
+      "privateParcelSegment": 16,
+      "sourceGround": [
+        -0.1459999978542328,
+        "legacy",
+        6,
+        40920
+      ],
+      "neighborGround": [
+        [
+          -0.1459999978542328,
+          "legacy",
+          6,
+          40920
+        ],
+        [
+          -0.1459999978542328,
+          "legacy",
+          6,
+          40920
+        ],
+        [
+          -0.1459999978542328,
+          "legacy",
+          6,
+          40920
+        ],
+        [
+          -0.1459999978542328,
+          "legacy",
+          6,
+          40920
+        ]
+      ],
+      "scope": "source soil candidate; model exact root and canopy intersections, visual assessment pending",
+      "sourceModelSHA256": "a0db44eb48bec37b5d4e3b84717cb928fdf93db11aca37259c949f32fb91f2d9",
+      "candidateSourceTriCount": 2,
+      "actualPlantTriangles": 5188,
+      "actualBounds": [
+        [
+          -30.58924289144185,
+          -0.148,
+          59.77443624032454
+        ],
+        [
+          -30.11704610788368,
+          0.4471999866962433,
+          60.36701676976129
+        ]
+      ],
+      "strictContacts": [
+        {
+          "plantTri": 1820,
+          "sourceIndex": 40920,
+          "sourceUpNormal": 1.0,
+          "point": [
+            -30.445978977181273,
+            -0.1459999978542328,
+            60.19105631257413
+          ],
+          "lengthM": 0.000716929709393617
+        },
+        {
+          "plantTri": 1821,
+          "sourceIndex": 40920,
+          "sourceUpNormal": 1.0,
+          "point": [
+            -30.445409313870318,
+            -0.1459999978542328,
+            60.190461289493875
+          ],
+          "lengthM": 0.0009445203439147179
+        }
+      ],
+      "unclassified": []
+    },
+    {
+      "model": "nature-v6-fern-compact",
+      "position": [
+        -28.4328,
+        -0.148,
+        59.2031
+      ],
+      "scale": 0.68,
+      "yaw": 0.7194,
+      "privateParcelSegment": 16,
+      "sourceGround": [
+        -0.1459999978542328,
+        "legacy",
+        6,
+        40961
+      ],
+      "neighborGround": [
+        [
+          -0.1459999978542328,
+          "legacy",
+          6,
+          40961
+        ],
+        [
+          -0.1459999978542328,
+          "legacy",
+          6,
+          40961
+        ],
+        [
+          -0.1459999978542328,
+          "legacy",
+          6,
+          40961
+        ],
+        [
+          -0.1459999978542328,
+          "legacy",
+          6,
+          40961
+        ]
+      ],
+      "scope": "source soil candidate; model exact root and canopy intersections, visual assessment pending",
+      "sourceModelSHA256": "1f9b03cb1a79df96cd7fd24a873ba7fb60d0b9e890df8d705e3dea78bf92299d",
+      "candidateSourceTriCount": 2,
+      "actualPlantTriangles": 816,
+      "actualBounds": [
+        [
+          -28.694478588918198,
+          -0.148,
+          59.01488613662909
+        ],
+        [
+          -28.234460545421893,
+          -0.003100460052490206,
+          59.417783046038615
+        ]
+      ],
+      "strictContacts": [
+        {
+          "plantTri": 4,
+          "sourceIndex": 40961,
+          "sourceUpNormal": 1.0,
+          "point": [
+            -28.463898916277888,
+            -0.1459999978542328,
+            59.22734643171364
+          ],
+          "lengthM": 0.004011107869498304
+        },
+        {
+          "plantTri": 5,
+          "sourceIndex": 40961,
+          "sourceUpNormal": 1.0,
+          "point": [
+            -28.45732987185101,
+            -0.1459999978542328,
+            59.225056367581715
+          ],
+          "lengthM": 0.00990778088945195
+        },
+        {
+          "plantTri": 490,
+          "sourceIndex": 40961,
+          "sourceUpNormal": 1.0,
+          "point": [
+            -28.43078112243942,
+            -0.1459999978542328,
+            59.175527370636075
+          ],
+          "lengthM": 0.003495418675322297
+        }
+      ],
+      "unclassified": []
+    },
+    {
+      "model": "nature-v6-understory-lanceolate",
+      "position": [
+        -17.6401,
+        -0.148,
+        56.1821
+      ],
+      "scale": 0.76,
+      "yaw": 3.1193,
+      "privateParcelSegment": 18,
+      "sourceGround": [
+        -0.1459999978542328,
+        "legacy",
+        6,
+        41003
+      ],
+      "neighborGround": [
+        [
+          -0.1459999978542328,
+          "legacy",
+          6,
+          41003
+        ],
+        [
+          -0.1459999978542328,
+          "legacy",
+          6,
+          41003
+        ],
+        [
+          -0.1459999978542328,
+          "legacy",
+          6,
+          41003
+        ],
+        [
+          -0.1459999978542328,
+          "legacy",
+          6,
+          41003
+        ]
+      ],
+      "scope": "source soil candidate; model exact root and canopy intersections, visual assessment pending",
+      "sourceModelSHA256": "24fcc3e1e09acb15b9a3868dc03393092d147be6951a05772f280db049776e9b",
+      "candidateSourceTriCount": 13,
+      "actualPlantTriangles": 5242,
+      "actualBounds": [
+        [
+          -17.996711024398905,
+          -0.148,
+          55.97425727221132
+        ],
+        [
+          -17.47578354448398,
+          0.30800001811981204,
+          56.505851594685126
+        ]
+      ],
+      "strictContacts": [
+        {
+          "plantTri": 620,
+          "sourceIndex": 41003,
+          "sourceUpNormal": 1.0,
+          "point": [
+            -17.6383662587907,
+            -0.1459999978542328,
+            56.18283358437728
+          ],
+          "lengthM": 0.0009754243403010568
+        },
+        {
+          "plantTri": 623,
+          "sourceIndex": 41003,
+          "sourceUpNormal": 1.0,
+          "point": [
+            -17.639312002161937,
+            -0.1459999978542328,
+            56.18269894497887
+          ],
+          "lengthM": 0.0006647796215671441
+        }
+      ],
+      "unclassified": []
+    }
+  ],
+  "rejected": [
+    {
+      "model": "nature-v6-fern-spreading",
+      "position": [
+        -22.9385,
+        -0.0505,
+        14.3
+      ],
+      "scale": 0.93,
+      "yaw": 0.9199,
+      "privateParcelSegment": 0,
+      "sourceGround": [
+        -0.048500001430511475,
+        "legacy",
+        6,
+        56
+      ],
+      "neighborGround": [
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ],
+        [
+          -0.048500001430511475,
+          "legacy",
+          6,
+          56
+        ]
+      ],
+      "scope": "source soil candidate; model exact root and canopy intersections, visual assessment pending",
+      "sourceModelSHA256": "a425011ae8eb04499f2b6e278c20da2a6b990a4e84b2f1097fad6ae38819527b",
+      "candidateSourceTriCount": 11,
+      "actualPlantTriangles": 2384,
+      "actualBounds": [
+        [
+          -23.14556868703833,
+          -0.0505,
+          13.42474960349024
+        ],
+        [
+          -22.27711388639825,
+          0.3472560785412789,
+          14.391311439047291
+        ]
+      ],
+      "strictContacts": [
+        {
+          "plantTri": 638,
+          "sourceIndex": 3701332,
+          "sourceUpNormal": 0.034971649624540135,
+          "point": [
+            -22.776273113519185,
+            0.18019285569958243,
+            13.458550146616052
+          ],
+          "lengthM": 0.004545063204702756
+        },
+        {
+          "plantTri": 639,
+          "sourceIndex": 3701332,
+          "sourceUpNormal": 0.034971649624540135,
+          "point": [
+            -22.7845997033225,
+            0.18242553902553452,
+            13.465435813948059
+          ],
+          "lengthM": 0.017521784070862613
+        },
+        {
+          "plantTri": 640,
+          "sourceIndex": 3701332,
+          "sourceUpNormal": 0.034971649624540135,
+          "point": [
+            -22.79410752769907,
+            0.18027372161284252,
+            13.47351306613712
+          ],
+          "lengthM": 0.011006802881215489
+        },
+        {
+          "plantTri": 641,
+          "sourceIndex": 3701332,
+          "sourceUpNormal": 0.034971649624540135,
+          "point": [
+            -22.798866893977596,
+            0.17192504818385812,
+            13.477888506735475
+          ],
+          "lengthM": 0.010294100683327792
+        },
+        {
+          "plantTri": 644,
+          "sourceIndex": 3701332,
+          "sourceUpNormal": 0.034971649624540135,
+          "point": [
+            -22.815879726601533,
+            0.17691796001602306,
+            13.491937562136364
+          ],
+          "lengthM": 0.0009007982564301725
+        },
+        {
+          "plantTri": 645,
+          "sourceIndex": 3701332,
+          "sourceUpNormal": 0.034971649624540135,
+          "point": [
+            -22.808155619134606,
+            0.17207954837000283,
+            13.485676533035257
+          ],
+          "lengthM": 0.021217195872668685
+        },
+        {
+          "plantTri": 646,
+          "sourceIndex": 3701332,
+          "sourceUpNormal": 0.034971649624540135,
+          "point": [
+            -22.82039804444434,
+            0.16178843408655016,
+            13.496420480950778
+          ],
+          "lengthM": 0.002247389090145661
+        },
+        {
+          "plantTri": 647,
+          "sourceIndex": 3701332,
+          "sourceUpNormal": 0.034971649624540135,
+          "point": [
+            -22.81799475237747,
+            0.169863172658109,
+            13.494034768307614
+          ],
+          "lengthM": 0.015457919813972522
+        },
+        {
+          "plantTri": 1946,
+          "sourceIndex": 56,
+          "sourceUpNormal": 1.0,
+          "point": [
+            -22.738484530831897,
+            -0.048500001430511475,
+            13.964006660771636
+          ],
+          "lengthM": 0.004905680679681301
+        }
+      ],
+      "unclassified": [
+        {
+          "plantTri": 638,
+          "sourceIndex": 3701332,
+          "sourceUpNormal": 0.034971649624540135,
+          "point": [
+            -22.776273113519185,
+            0.18019285569958243,
+            13.458550146616052
+          ],
+          "lengthM": 0.004545063204702756
+        },
+        {
+          "plantTri": 639,
+          "sourceIndex": 3701332,
+          "sourceUpNormal": 0.034971649624540135,
+          "point": [
+            -22.7845997033225,
+            0.18242553902553452,
+            13.465435813948059
+          ],
+          "lengthM": 0.017521784070862613
+        },
+        {
+          "plantTri": 640,
+          "sourceIndex": 3701332,
+          "sourceUpNormal": 0.034971649624540135,
+          "point": [
+            -22.79410752769907,
+            0.18027372161284252,
+            13.47351306613712
+          ],
+          "lengthM": 0.011006802881215489
+        },
+        {
+          "plantTri": 641,
+          "sourceIndex": 3701332,
+          "sourceUpNormal": 0.034971649624540135,
+          "point": [
+            -22.798866893977596,
+            0.17192504818385812,
+            13.477888506735475
+          ],
+          "lengthM": 0.010294100683327792
+        },
+        {
+          "plantTri": 644,
+          "sourceIndex": 3701332,
+          "sourceUpNormal": 0.034971649624540135,
+          "point": [
+            -22.815879726601533,
+            0.17691796001602306,
+            13.491937562136364
+          ],
+          "lengthM": 0.0009007982564301725
+        },
+        {
+          "plantTri": 645,
+          "sourceIndex": 3701332,
+          "sourceUpNormal": 0.034971649624540135,
+          "point": [
+            -22.808155619134606,
+            0.17207954837000283,
+            13.485676533035257
+          ],
+          "lengthM": 0.021217195872668685
+        },
+        {
+          "plantTri": 646,
+          "sourceIndex": 3701332,
+          "sourceUpNormal": 0.034971649624540135,
+          "point": [
+            -22.82039804444434,
+            0.16178843408655016,
+            13.496420480950778
+          ],
+          "lengthM": 0.002247389090145661
+        },
+        {
+          "plantTri": 647,
+          "sourceIndex": 3701332,
+          "sourceUpNormal": 0.034971649624540135,
+          "point": [
+            -22.81799475237747,
+            0.169863172658109,
+            13.494034768307614
+          ],
+          "lengthM": 0.015457919813972522
+        }
+      ]
+    }
+  ],
+  "scope": "actual source/route/parcel mesh and other plant intersections; allow only intended near-root horizontal source ground contacts; no placement into live candidate yet."
+}
