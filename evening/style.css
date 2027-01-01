@@ -127,3 +127,12 @@ legend{padding:0 7px 0 0;font-size:.73rem;color:var(--tone);font-weight:600}
 @media(max-width:540px){#cover{padding:max(10px,env(safe-area-inset-top)) max(10px,env(safe-area-inset-right)) max(10px,env(safe-area-inset-bottom)) max(10px,env(safe-area-inset-left));background:rgba(19,26,22,.09)}.walk-sheet{width:min(100%,390px);padding:17px 19px 12px;margin:auto}.walk-title-row{margin-top:14px}.walk-title-row h1{font-size:2.12rem}.walk-subtitle{margin-bottom:12px}.kanji-title{font-size:1.6rem}#walk-description{margin:12px 0}.walk-tools{top:calc(env(safe-area-inset-top) + 8px);right:calc(env(safe-area-inset-right) + 8px)}#plate{gap:5px}#plate small{font-size:.67rem}}
 @media(max-height:540px){#cover{align-items:flex-start;padding-top:max(9px,env(safe-area-inset-top));padding-bottom:max(9px,env(safe-area-inset-bottom))}.walk-sheet{margin:0;padding:11px 18px}.edition{padding-bottom:5px}.walk-title-row{margin-top:9px}.walk-title-row h1{font-size:1.85rem}.walk-subtitle{margin:4px 0 8px}.walk-date{padding:6px 0}#walk-description{margin:8px 0}.main-action{min-height:44px;padding:7px 12px}.walk-nav button,.sheet-section summary{min-height:44px}.pocket-dialog{padding:11px 14px}.pocket-top{margin-bottom:6px}.transport{margin:7px 0}.touch #stick{bottom:calc(env(safe-area-inset-bottom) + 38px)}.touch #toast{bottom:calc(env(safe-area-inset-bottom) + 140px)}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+/* Quiet walk: all controls stay keyboard-accessible; touch layout remains unchanged. */
+@media (pointer:fine) and (hover:hover){
+ #hud .walk-tools,#hud #plate{transition:opacity .25s ease}
+ #hud[data-quiet-view="1"] .walk-tools,#hud[data-quiet-view="1"] #plate{opacity:0;pointer-events:none}
+ #hud[data-quiet-view="1"] .walk-tools:focus-within{opacity:1;pointer-events:auto}
+}
+@media (pointer:coarse),(hover:none){.quiet-hud-setting{display:none}}
+@media (prefers-reduced-motion:reduce){#hud .walk-tools,#hud #plate{transition:none}}
