@@ -12,7 +12,20 @@ export async function loadWalkSupport(contract) {
  if(w!==630||h!==480||Math.abs(p-.1)>1e-6||ox!==-47||oz!==13||24+w*h*3!==b.byteLength)throw Error('Неподдерживаемая сетка геометрии улиц');
  const flags=new Uint8Array(b,24+2*w*h,w*h),hs=new Int16Array(b,24,w*h);
  const idx=(x,z)=>{let i=Math.floor((z-oz)/p),j=Math.floor((x-ox)/p);return i>=0&&i<h&&j>=0&&j<w?i*w+j:-1};
- function reachable(x,z){let i=idx(x,z);return i>=0&&(flags[i]&1)!==0;}
+ function reachable(x,z){
+  const i=idx(x,z);if(i<0)return false;if(flags[i]&1)return true;
+  // A source-clear legacy interface cell can straddle the continuous legacy
+  // radius while its sampled center is still classified old. Admit only
+  // physically supported/free old cells sharing a height-valid neighbor with
+  // the actual new connected component; no expansion past a visible barrier.
+  if((flags[i]&14)!==14)return false;
+  const row=Math.floor(i/w),col=i%w;
+  for(let dy=-1;dy<=1;dy++)for(let dx=-1;dx<=1;dx++){
+   const y=row+dy,z0=col+dx;if(y<0||y>=h||z0<0||z0>=w)continue;const q=y*w+z0;
+   if((flags[q]&1)&&Math.abs(hs[q]-hs[i])<=160)return true;
+  }
+  return false;
+ }
  function support(x,z) {
   let i=idx(x,z);if(i<0||!(flags[i]&2)||hs[i]===-32768)return null;
   // Interpolate only nearby supported points with monotonic low steps;
@@ -25,5 +38,17 @@ export async function loadWalkSupport(contract) {
  }
  function canStep(x,z,oldX,oldZ){if(!reachable(x,z))return false;let a=support(x,z),b=support(oldX,oldZ);return a!==null&&(b===null||Math.abs(a-b)<=.161);}
  function surfaceAt(x,z){let i=idx(x,z);return i>=0&&(flags[i]&16)?'asphalt':'gravel';}
- return {reachable,support,canStep,surfaceAt,sha256:sha};
+ const fr=await fetch(new URL('./fence-collision-r22.json?v=r22south',import.meta.url));
+ if(!fr.ok)throw Error('Не удалось загрузить физические ограды');
+ const fb=await fr.arrayBuffer(), fsha=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',fb)),x=>x.toString(16).padStart(2,'0')).join('');
+ if(fsha!=='9eb6eaaa60e004d0e938ccac870b339956e550f5d276c80da9a78844a2aeba71')throw Error('Неверная геометрия оград');
+ const fd=JSON.parse(new TextDecoder().decode(fb));if(fd.version!==1||fd.bodyRadiusM!==.21)throw Error('Неверный формат оград');
+ const bins=new Map(),key=(ix,iz)=>ix+','+iz;
+ for(const p of fd.segments){const [ax,az,bx,bz,r]=p,rad=r+.21,dx=bx-ax,dz=bz-az;
+  const row={ax,az,dx,dz,den:dx*dx+dz*dz,rad2:rad*rad};
+  for(let x=Math.floor(Math.min(ax,bx)-rad);x<=Math.floor(Math.max(ax,bx)+rad);x++)
+   for(let z=Math.floor(Math.min(az,bz)-rad);z<=Math.floor(Math.max(az,bz)+rad);z++){const k=key(x,z),list=bins.get(k);if(list)list.push(row);else bins.set(k,[row]);}}
+ function blocksFence(x,z){const a=bins.get(key(Math.floor(x),Math.floor(z)));if(!a)return false;
+  for(const q of a){const t=q.den>1e-12?Math.max(0,Math.min(1,((x-q.ax)*q.dx+(z-q.az)*q.dz)/q.den)):0;const dx=x-q.ax-t*q.dx,dz=z-q.az-t*q.dz;if(dx*dx+dz*dz<q.rad2)return true;}return false;}
+ return {reachable,support,canStep,surfaceAt,blocksFence,sha256:sha};
 }
