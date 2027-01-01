@@ -1,5 +1,5 @@
 {
-  "build": "Yomichi 2004 R17 physical light",
+  "build": "Yomichi 2004 R16 architecture",
   "entry": "index.html",
   "files": {
     ".nojekyll": {
@@ -1227,8 +1227,8 @@
       "sha256": "c342deda5bccd10cc9e5f69e7a1dddb9963b82a92f0a6ef74009e875ba92992c"
     },
     "index.html": {
-      "bytes": 14516,
-      "sha256": "fb799df738116614b04f0f80d115abf411291e16b4938d25eb8dbcc0191fbfca"
+      "bytes": 14519,
+      "sha256": "227c45f55097530535039ca376760e1c3f4cd2c1085114850f9e8504038abd1b"
     },
     "kitahashi.css": {
       "bytes": 2714,
@@ -1263,8 +1263,8 @@
       "sha256": "3384f0f140ccdb761a067c4911dfbe992f946adb5a2a71ddc75eb2a60779b10d"
     },
     "main.js": {
-      "bytes": 20315,
-      "sha256": "03411bac7b2d605418de5d0db36a3e72e1ee5237eacb28f555868b48fb0741a5"
+      "bytes": 20318,
+      "sha256": "743aae4aac03def81378a6796ef30e0e7705e04668de99c20c2dc45e6c651293"
     },
     "maps/0-c.webp": {
       "bytes": 528,
@@ -1559,8 +1559,8 @@
       "sha256": "061ed4ae7f8682ee7ff4fcf593f24da50f99afa6e665c7bef26a41cda6031d60"
     },
     "render.js": {
-      "bytes": 29192,
-      "sha256": "fcb6d2aac2546200447bbc43c19c1db763891cc3d3e76b0b2a2945a145489a72"
+      "bytes": 29200,
+      "sha256": "43cc4c1083aedfaefc412490097f921e0ae234edf035f9d13b228e3cb88162b3"
     },
     "rolling/rail-field.bin.gz": {
       "bytes": 638385,
@@ -1679,8 +1679,8 @@
   "sharedAssets": {
     "canonicalSitePaths": {
       "district-edge.mjs": {
-        "bytes": 15582,
-        "sha256": "b64616ff25c90d8df8c91b586768c78cff8902396cab162192008d6c8eb823e0"
+        "bytes": 16592,
+        "sha256": "749002ef7293e699d10d54559776ac060eab99ee23ed4d5c35bc84e45bfa4570"
       },
       "edge-layout.json": {
         "bytes": 160564,

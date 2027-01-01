@@ -1,4 +1,4 @@
-import {createDistrictEdge} from '../district-edge.mjs?v=edge16';
+import {createDistrictEdge} from '../district-edge.mjs?v=edge18-indexed';
 import {compatible,graphicsBudget,assertGraphics,drainGpu} from './gpu-budget.mjs?v=r11';
 import {PROFILE} from './lighting-profile.mjs';
 import {mixedSunGLSL} from './mixed-sun.mjs';
