@@ -5491,8 +5491,8 @@
       "sha256": "c342deda5bccd10cc9e5f69e7a1dddb9963b82a92f0a6ef74009e875ba92992c"
     },
     "night/index.html": {
-      "bytes": 14521,
-      "sha256": "ae1f3e0005240ea737fca57109672e86cbb48760babd39e2338b1e8490c5f8ac"
+      "bytes": 14516,
+      "sha256": "f71d0578847279ff60b621650f34deb75508ea97d39cd72f411255ff2de70418"
     },
     "night/kitahashi.css": {
       "bytes": 2714,
@@ -5527,12 +5527,12 @@
       "sha256": "3384f0f140ccdb761a067c4911dfbe992f946adb5a2a71ddc75eb2a60779b10d"
     },
     "night/main.js": {
-      "bytes": 20320,
-      "sha256": "5b6c0dbd459dc4a0e4d9bb4c6f299ee2d1ae863c318d91f6859c97f65cfd2eb1"
+      "bytes": 20315,
+      "sha256": "16e11ffc953fb92c25cc726173e7476c69070f8cf7f1b171db2f89b4da54a07c"
     },
     "night/manifest.sha256.json": {
       "bytes": 112310,
-      "sha256": "0ba6bbed8e8b15a304a4a52bda4a0a779858c50a4dde5593cdab578b3d7fe4de"
+      "sha256": "7b29e586d301f548fe1e83aef1542437f12970f57f2853d944b18a6c05cb4dfe"
     },
     "night/maps/0-c.webp": {
       "bytes": 528,
@@ -5776,11 +5776,11 @@
     },
     "night/night-sky-cube.json": {
       "bytes": 1516,
-      "sha256": "0bd47ceeb29094b8fd769d3c350c78361217cbd022a06c56c3e919498f0492b8"
+      "sha256": "41e6f2c766f06a9ddc7a1a20029fff7790ba26e22c1f84a7b324a707498e65ee"
     },
     "night/night-sky-cube.mjs": {
-      "bytes": 3543,
-      "sha256": "6ecb56a558e85b4a540e8791291157a37b002629e56c0df6cd622614f9d97585"
+      "bytes": 3550,
+      "sha256": "6fc681468901bf2f56c47cb97eefebe212c961b6d90830a519aa9075643227b5"
     },
     "night/occluders.mjs": {
       "bytes": 1912,
@@ -5792,7 +5792,7 @@
     },
     "night/optical-module.js": {
       "bytes": 10926,
-      "sha256": "ab35d5b54a388558b0cc8f76cfd35d35a2215bedff4b155ca1a6a2613339f6dc"
+      "sha256": "49dc26b95d28f1375fb7a062d8b6df609bb92e9ee72f12d5450f184fa2c1101b"
     },
     "night/photographic.mjs": {
       "bytes": 802,
@@ -5828,7 +5828,7 @@
     },
     "night/render.js": {
       "bytes": 29206,
-      "sha256": "87232f98420711a49aa3113bbc389f53720a71f8c1f25916411ba15f539bde48"
+      "sha256": "a25c263c25974c56f365645d3dc96b0247723caca2a1ee9ca5b38baaa347ab9f"
     },
     "night/rolling/rail-field.bin.gz": {
       "bytes": 638385,
@@ -6113,7 +6113,7 @@
     {
       "entry": "night/index.html",
       "id": "night",
-      "localManifestSHA256": "0ba6bbed8e8b15a304a4a52bda4a0a779858c50a4dde5593cdab578b3d7fe4de",
+      "localManifestSHA256": "7b29e586d301f548fe1e83aef1542437f12970f57f2853d944b18a6c05cb4dfe",
       "profileSHA256": "1a655d354044a934429a0019b04a0c1f78650a5a9c0abde89c76006a2e7d8f7e"
     },
     {
