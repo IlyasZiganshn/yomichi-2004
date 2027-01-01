@@ -1,0 +1,36 @@
+{
+  "status": "Uninstalled R26 draft. Local/whole-world source cross and glTF validation pass; physical support/route/visual/transport have NOT been accepted. Independent new-new noncoplanar and ground outlet clearance still required.",
+  "parentSourceRepository": "abf68951c3f5831a6dc135a919d67a478db89340",
+  "models": {
+    "horizon-west": {
+      "newFaces": 13970,
+      "candidateSHA256": "1bbf5984a5c4cc3e6f200a6b2cfbb7441171e4ac55bd8ded5b59e9fb1a7d9ec7",
+      "oldGutterFacesRemoved": 100,
+      "retainedSourceBufferExact": true,
+      "wallAndFasciaAttachmentCrossings": 779,
+      "unknownOldModelCrossings": 0,
+      "unknownOtherWorldCrossings": 0,
+      "sameFacingCoplanarPairs": 0,
+      "oppositeFacingJointPairs": 440,
+      "validationErrors": 0,
+      "validationWarnings": 0
+    },
+    "horizon-southwest": {
+      "newFaces": 10400,
+      "candidateSHA256": "df875d8c14b984f12872600adab4c6d408be9a651f44f523f44a11206dcfb295",
+      "oldGutterFacesRemoved": 80,
+      "retainedSourceBufferExact": true,
+      "wallAndFasciaAttachmentCrossings": 578,
+      "unknownOldModelCrossings": 0,
+      "unknownOtherWorldCrossings": 0,
+      "sameFacingCoplanarPairs": 0,
+      "oppositeFacingJointPairs": 304,
+      "validationErrors": 0,
+      "validationWarnings": 0
+    }
+  },
+  "eligibleStreetFrontages": 12,
+  "confirmedDrainageCandidates": 9,
+  "roofStructureStudy": 6,
+  "source": "actual R25 mesh plus PLATEAU architecture adaptation and official Japanese gutter and roof documentation"
+}
