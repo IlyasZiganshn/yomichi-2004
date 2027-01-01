@@ -1,0 +1,310 @@
+{
+  "candidate": "11e60b90f1baa5ab44bd6d1c8f09e17f929bd03b",
+  "site": "https://ilyasziganshn.github.io/yomichi-2004/",
+  "checked": 43,
+  "verified": 43,
+  "seconds": 8.957431589999942,
+  "rows": [
+    {
+      "path": "CREDITS.txt",
+      "status": 200,
+      "bytes": 6433,
+      "sha256": "12e3875d1f61e4576fc4fd2ee101e92bd02746686359711546b7ea170b13da70",
+      "verified": true
+    },
+    {
+      "path": "available-lighting-profiles.json",
+      "status": 200,
+      "bytes": 2478,
+      "sha256": "017580b3fab1ec8ac2db1bc01ff8743b7d22f92326dc20b2b87a7b4b01cbe635",
+      "verified": true
+    },
+    {
+      "path": "contact-atlas.mjs",
+      "status": 200,
+      "bytes": 4419,
+      "sha256": "bf81fb6b707cd01647c6d086d08738cc1e788aec57053b67ffec5c8ba6c5be9f",
+      "verified": true
+    },
+    {
+      "path": "evening/CREDITS.txt",
+      "status": 200,
+      "bytes": 6827,
+      "sha256": "3e9d0bb3981b93e06a8e830aa3733bec79bb2c896ad31fd84f7b125dd117e6ca",
+      "verified": true
+    },
+    {
+      "path": "evening/contact-atlas.mjs",
+      "status": 200,
+      "bytes": 4419,
+      "sha256": "bf81fb6b707cd01647c6d086d08738cc1e788aec57053b67ffec5c8ba6c5be9f",
+      "verified": true
+    },
+    {
+      "path": "evening/imports-render.mjs",
+      "status": 200,
+      "bytes": 31982,
+      "sha256": "66e820b46312d42161383f8359936a0ddf2031c4e5b8847068970806b2dea032",
+      "verified": true
+    },
+    {
+      "path": "evening/imports/contact-atlas.bin.gz",
+      "status": 200,
+      "bytes": 86260,
+      "sha256": "84de27e7e0d27775d114175f29c9e860909941899008b4c9f068f8389850d2fe",
+      "verified": true
+    },
+    {
+      "path": "evening/imports/contact-atlas.json",
+      "status": 200,
+      "bytes": 11793,
+      "sha256": "05f5a6f9c8d6a084568ea271cd1eb32ca3754c0f7d6b35e620ec8c636dfbb73e",
+      "verified": true
+    },
+    {
+      "path": "evening/imports/district-specular.bin.gz",
+      "status": 200,
+      "bytes": 2760474,
+      "sha256": "ca7f94b748d21d2425a869ca63b420d925ff88b91fd17a3831f5faf762cb986d",
+      "verified": true
+    },
+    {
+      "path": "evening/imports/irradiance.json",
+      "status": 200,
+      "bytes": 43700,
+      "sha256": "d4a057aa2d3a75dcc00df35b9e66c25907425cbb0365482bbdb019eed4868563",
+      "verified": true
+    },
+    {
+      "path": "evening/imports/placements.json",
+      "status": 200,
+      "bytes": 147739,
+      "sha256": "65306bf0b4eaea38c9c0396e6fabebba856825f02bad246fbbd672287fd206d6",
+      "verified": true
+    },
+    {
+      "path": "evening/index.html",
+      "status": 200,
+      "bytes": 14515,
+      "sha256": "7980e503822a76e5a99aa4c6872423780acd8f1be320c53e42472dbd990142a9",
+      "verified": true
+    },
+    {
+      "path": "evening/main.js",
+      "status": 200,
+      "bytes": 20314,
+      "sha256": "e9f9304d3a793c3f2ae6c65bf9428383bc2dabeee4f7b825c8640b30c4566fc1",
+      "verified": true
+    },
+    {
+      "path": "evening/manifest.sha256.json",
+      "status": 200,
+      "bytes": 106677,
+      "sha256": "fbb6efcb2b6de91c031c35be45f0472fce5dfefd70788013ea0815ea7018d8cf",
+      "verified": true
+    },
+    {
+      "path": "evening/render.js",
+      "status": 200,
+      "bytes": 27054,
+      "sha256": "5066a199079d185cbe20f35499bef8cceebc070fe589333bdfb2389522da6882",
+      "verified": true
+    },
+    {
+      "path": "evening/town-field.mjs",
+      "status": 200,
+      "bytes": 9747,
+      "sha256": "02947fa90a288e4c29cf7acee22a6c19efdf7281dc7ea43d0f05983eddbc7667",
+      "verified": true
+    },
+    {
+      "path": "imports-render.mjs",
+      "status": 200,
+      "bytes": 31902,
+      "sha256": "b4542341f13926d57e9c2dda62b6fa0cded656113031c6ee6958ce6e9a9fc33f",
+      "verified": true
+    },
+    {
+      "path": "imports/contact-atlas.bin.gz",
+      "status": 200,
+      "bytes": 8907,
+      "sha256": "7c7ddb22248a276b4a3a72cd3da298af8cc9b38ab636e8908630952239d0f823",
+      "verified": true
+    },
+    {
+      "path": "imports/contact-atlas.json",
+      "status": 200,
+      "bytes": 11792,
+      "sha256": "6302b89174f5793fec94ab9434a680b252a55b7a64b365c3c3d460c1b81c2829",
+      "verified": true
+    },
+    {
+      "path": "imports/district-specular.bin.gz",
+      "status": 200,
+      "bytes": 2873554,
+      "sha256": "cf29ac71afcc75193f8661b1d02b0593ffa0d520f9e400804e651d88bf8ca845",
+      "verified": true
+    },
+    {
+      "path": "imports/irradiance.json",
+      "status": 200,
+      "bytes": 44397,
+      "sha256": "0591a94eca9b3400abc97df764a97dd28ffb5f73674fd4ed12e2f1f573591d16",
+      "verified": true
+    },
+    {
+      "path": "imports/placements.json",
+      "status": 200,
+      "bytes": 146969,
+      "sha256": "4d949dfc84e07a57ffcae16bce01dc60f5d927a3219f1c2a9544ba9ee132dfe7",
+      "verified": true
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "bytes": 14514,
+      "sha256": "a9e3c4cd6671920e6d29b560c1dd7b5d53c002430a6ae84946c147de25580703",
+      "verified": true
+    },
+    {
+      "path": "main.js",
+      "status": 200,
+      "bytes": 20314,
+      "sha256": "e9f9304d3a793c3f2ae6c65bf9428383bc2dabeee4f7b825c8640b30c4566fc1",
+      "verified": true
+    },
+    {
+      "path": "manifest.sha256.json",
+      "status": 200,
+      "bytes": 238115,
+      "sha256": "bbd34cb5f0093f1e6b8f3d000928faf901eee9ca55c650280fb52ef7b1a5abd3",
+      "verified": true
+    },
+    {
+      "path": "night/CREDITS.txt",
+      "status": 200,
+      "bytes": 6832,
+      "sha256": "1d3b2f38677376ddd07b9d2dda40ef50a5594e643f4440ba868c2cb042680bc6",
+      "verified": true
+    },
+    {
+      "path": "night/contact-atlas.mjs",
+      "status": 200,
+      "bytes": 4419,
+      "sha256": "bf81fb6b707cd01647c6d086d08738cc1e788aec57053b67ffec5c8ba6c5be9f",
+      "verified": true
+    },
+    {
+      "path": "night/imports-render.mjs",
+      "status": 200,
+      "bytes": 31904,
+      "sha256": "d38e66883ead5916a9ff7881d430f85da5087216db371d584efe774c5814b331",
+      "verified": true
+    },
+    {
+      "path": "night/imports/contact-atlas.bin.gz",
+      "status": 200,
+      "bytes": 37525,
+      "sha256": "505e6dc73389e455e8d5ab12b8200b36888bd424213d682093de41487eeb931d",
+      "verified": true
+    },
+    {
+      "path": "night/imports/contact-atlas.json",
+      "status": 200,
+      "bytes": 11793,
+      "sha256": "33f39fd2fb2c0ac292e7e475f21470436c8dc77fd7b58490ed22b47d21c025cf",
+      "verified": true
+    },
+    {
+      "path": "night/imports/district-specular.bin.gz",
+      "status": 200,
+      "bytes": 2223356,
+      "sha256": "c7ebe03f3fbc26c9162d6cd753d566f4e3ffd8e6991f435caf9dcd6788e8b707",
+      "verified": true
+    },
+    {
+      "path": "night/imports/irradiance.json",
+      "status": 200,
+      "bytes": 40146,
+      "sha256": "1828c8a01733a88cbaf674e5fadaa1d451cd22968f1bd457521e869b1242e579",
+      "verified": true
+    },
+    {
+      "path": "night/imports/placements.json",
+      "status": 200,
+      "bytes": 147739,
+      "sha256": "e1ea847cc580894d54857f84bd2b57e9d3d25d9d3a87ac3624237bd21f31ca26",
+      "verified": true
+    },
+    {
+      "path": "night/index.html",
+      "status": 200,
+      "bytes": 14516,
+      "sha256": "fb799df738116614b04f0f80d115abf411291e16b4938d25eb8dbcc0191fbfca",
+      "verified": true
+    },
+    {
+      "path": "night/main.js",
+      "status": 200,
+      "bytes": 20315,
+      "sha256": "03411bac7b2d605418de5d0db36a3e72e1ee5237eacb28f555868b48fb0741a5",
+      "verified": true
+    },
+    {
+      "path": "night/manifest.sha256.json",
+      "status": 200,
+      "bytes": 106955,
+      "sha256": "8994447e35d5346246df076e6fde086403b7def5f2a9e9798202d66d60a5bda3",
+      "verified": true
+    },
+    {
+      "path": "night/render.js",
+      "status": 200,
+      "bytes": 29192,
+      "sha256": "fcb6d2aac2546200447bbc43c19c1db763891cc3d3e76b0b2a2945a145489a72",
+      "verified": true
+    },
+    {
+      "path": "night/town-field.mjs",
+      "status": 200,
+      "bytes": 9747,
+      "sha256": "02947fa90a288e4c29cf7acee22a6c19efdf7281dc7ea43d0f05983eddbc7667",
+      "verified": true
+    },
+    {
+      "path": "render.js",
+      "status": 200,
+      "bytes": 29250,
+      "sha256": "befb9cfe468c644bdb5d3629ae32a06b9f71e1d4ab41806ba901ee9b007c0e36",
+      "verified": true
+    },
+    {
+      "path": "town-field.mjs",
+      "status": 200,
+      "bytes": 9747,
+      "sha256": "02947fa90a288e4c29cf7acee22a6c19efdf7281dc7ea43d0f05983eddbc7667",
+      "verified": true
+    },
+    {
+      "path": "night/night-sky-cube.json",
+      "status": 200,
+      "bytes": 1516,
+      "sha256": "0bd47ceeb29094b8fd769d3c350c78361217cbd022a06c56c3e919498f0492b8",
+      "verified": true
+    },
+    {
+      "path": "night/night-sky-cube.mjs",
+      "status": 200,
+      "bytes": 3543,
+      "sha256": "6ecb56a558e85b4a540e8791291157a37b002629e56c0df6cd622614f9d97585",
+      "verified": true
+    },
+    {
+      "path": "night/optical-module.js",
+      "status": 200,
+      "bytes": 10926,
+      "sha256": "ab35d5b54a388558b0cc8f76cfd35d35a2215bedff4b155ca1a6a2613339f6dc",
+      "verified": true
+    }
+  ]
+}
