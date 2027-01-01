@@ -1,0 +1,202 @@
+{
+  "models": {
+    "kyoto-east": {
+      "rawSha256": "4b4de045d7961e541d5ae5102b871f5b5d612e756e6d92f7584567bb2ab0cbf7",
+      "gzipSha256": "4f17993b2be447c021b41ab6e34b642a7097f266c7b4a9bdd1da788836a6d686",
+      "decodedBytes": 213940,
+      "transferBytes": 57613,
+      "oldSha256": "2e2b1b6ae2b401cb5f33a31f475907777b1fa4b60cc3f9bb0eaa0b54002aef2f",
+      "atlasTriangles": 668,
+      "atlasAreaM2": 373.77069091796875,
+      "totalTriangles": 860,
+      "validatorErrors": 0,
+      "validatorWarnings": 0,
+      "newCollapsedUV": 0,
+      "splitCoplanarCrossMaterialPairs": 0,
+      "positionNormalCornersExact": true
+    },
+    "kyoto-exchange-south": {
+      "rawSha256": "3bfbd9166e600946a39dcafd5746f041718aa72672c37776e66667a7fb79b6c2",
+      "gzipSha256": "fc67b3ba1fbfa2cd3a427874075e60b4c0fa09fc6eb44dadc53c935379e2f1aa",
+      "decodedBytes": 583164,
+      "transferBytes": 171413,
+      "oldSha256": "d5305179840d20bb4377e14ca7db84dd4f6370f7cebbb51992cb9f31dcc0f623",
+      "atlasTriangles": 1803,
+      "atlasAreaM2": 579.1630859375,
+      "totalTriangles": 2740,
+      "validatorErrors": 0,
+      "validatorWarnings": 0,
+      "newCollapsedUV": 0,
+      "splitCoplanarCrossMaterialPairs": 0,
+      "positionNormalCornersExact": true
+    },
+    "kyoto-exchange": {
+      "rawSha256": "d615fb748e4c59a5193e3bac8904521fb565d97f0e275b4490cfc891c04483ad",
+      "gzipSha256": "55672df090bd91ea5358b4bbdcff321a4f694a7d3f48f60c0a5c2f624cf1baec",
+      "decodedBytes": 279492,
+      "transferBytes": 80077,
+      "oldSha256": "3c6559b557a129d232d93ccc211c96c63115aafe54047be8dc6c7090c2f32d9b",
+      "atlasTriangles": 817,
+      "atlasAreaM2": 403.4898986816406,
+      "totalTriangles": 1294,
+      "validatorErrors": 0,
+      "validatorWarnings": 0,
+      "newCollapsedUV": 0,
+      "splitCoplanarCrossMaterialPairs": 0,
+      "positionNormalCornersExact": true
+    },
+    "kyoto-north": {
+      "rawSha256": "3e3ec30bdd0c28c127706d93f23bd7ddccb973bbcd78cf6d7c8f72640d1ea7ca",
+      "gzipSha256": "87fa67cb39483aa1416ec6ccab1c3a9ac22de0ebeec8fda3a09d6743a5329e17",
+      "decodedBytes": 690148,
+      "transferBytes": 192862,
+      "oldSha256": "54968bfbb80151534a633e67b9ba51b487d45685ea7b95fac6ac7c443ac76b71",
+      "atlasTriangles": 2282,
+      "atlasAreaM2": 285.4648742675781,
+      "totalTriangles": 3054,
+      "validatorErrors": 0,
+      "validatorWarnings": 0,
+      "newCollapsedUV": 0,
+      "splitCoplanarCrossMaterialPairs": 0,
+      "positionNormalCornersExact": true
+    },
+    "kyoto-northeast": {
+      "rawSha256": "266e0f55e7c0d58115477b4c963d2bc5c9e547cbce5b98fb981aee0ae04554f8",
+      "gzipSha256": "706c94ac8ee2bd9445c2a5a097392e9a9653a76f2793ef72649bbc45e23cdc0f",
+      "decodedBytes": 282684,
+      "transferBytes": 80540,
+      "oldSha256": "2f1e0c49d31287afb54d4c9223cbc37f56a9707a6a9cb3a9e8e29edb151911ab",
+      "atlasTriangles": 801,
+      "atlasAreaM2": 204.29937744140625,
+      "totalTriangles": 1310,
+      "validatorErrors": 0,
+      "validatorWarnings": 0,
+      "newCollapsedUV": 0,
+      "splitCoplanarCrossMaterialPairs": 0,
+      "positionNormalCornersExact": true
+    },
+    "kyoto-northwest": {
+      "rawSha256": "5859b7c3b7b6e95d03f5c69bd1e8cd5adcfb184207de0170af0a4e65d3440e86",
+      "gzipSha256": "63049b1d3ac478b0ccc7394e0cff771c0f44a0704c839772f70ba780e1b0188f",
+      "decodedBytes": 311004,
+      "transferBytes": 86082,
+      "oldSha256": "18d1ed4529731cb28d88934ef22a825f4bde2c81f66900f6d396b80d452866cc",
+      "atlasTriangles": 772,
+      "atlasAreaM2": 270.07672119140625,
+      "totalTriangles": 1322,
+      "validatorErrors": 0,
+      "validatorWarnings": 0,
+      "newCollapsedUV": 0,
+      "splitCoplanarCrossMaterialPairs": 0,
+      "positionNormalCornersExact": true
+    },
+    "kyoto-south": {
+      "rawSha256": "3cbe7bc3c18399f1c321b174d48dfde71ea4d9fd21796bf664b93679989f3760",
+      "gzipSha256": "8240391b07a6cd57aa2643d462a6b06197f1dd7ab204ac4cd152f42f4622db5f",
+      "decodedBytes": 316020,
+      "transferBytes": 95593,
+      "oldSha256": "9cbfee8e0f09d5795d04131c4a12b2fd8f617696386051dc8e011a851abb9225",
+      "atlasTriangles": 850,
+      "atlasAreaM2": 210.79568481445312,
+      "totalTriangles": 1287,
+      "validatorErrors": 0,
+      "validatorWarnings": 0,
+      "newCollapsedUV": 0,
+      "splitCoplanarCrossMaterialPairs": 0,
+      "positionNormalCornersExact": true
+    },
+    "kyoto-west": {
+      "rawSha256": "6958dc1aa9ee33176ce43251759c05dbbfdb8354dc72d34abdcecdf8a6efc408",
+      "gzipSha256": "dd1705b1b58c28d4963887e64f4382b0732120cd28aa9cb827dd9010df1a071f",
+      "decodedBytes": 372520,
+      "transferBytes": 106332,
+      "oldSha256": "ff8e6c139d8054e303db6b2a7905cc2d2d0643b4a116b4493451be86d1592816",
+      "atlasTriangles": 1120,
+      "atlasAreaM2": 250.88946533203125,
+      "totalTriangles": 1688,
+      "validatorErrors": 0,
+      "validatorWarnings": 0,
+      "newCollapsedUV": 0,
+      "splitCoplanarCrossMaterialPairs": 0,
+      "positionNormalCornersExact": true
+    }
+  },
+  "sourceAtlasTriangles": 9113,
+  "sourceAtlasAreaM2": 2577.9497985839844,
+  "allTriangles": 13555,
+  "totalTransferBytes": 870512,
+  "sharedMaps": {
+    "154ce2551d48e50df2fe7cf4cd6eb7503e895885510ea6053d59acda6c626669.jpg": {
+      "sha256": "154ce2551d48e50df2fe7cf4cd6eb7503e895885510ea6053d59acda6c626669",
+      "bytes": 131531
+    },
+    "1791105a8944bbf7bd06f953ad87c23801eee5391a911cde6e885f688db1551c.jpg": {
+      "sha256": "1791105a8944bbf7bd06f953ad87c23801eee5391a911cde6e885f688db1551c",
+      "bytes": 465170
+    },
+    "19c6b17a1a56f2f6ee5c3b6e377942b3e8d201a8714262bd1de5817fc62707aa.jpg": {
+      "sha256": "19c6b17a1a56f2f6ee5c3b6e377942b3e8d201a8714262bd1de5817fc62707aa",
+      "bytes": 271851
+    },
+    "25d32eb41961309b062dfc8af75be5741ea4d4e4ef37a531433a282b166d2afb.jpg": {
+      "sha256": "25d32eb41961309b062dfc8af75be5741ea4d4e4ef37a531433a282b166d2afb",
+      "bytes": 616928
+    },
+    "280c7ceadc05828146e481cd5879ef3b2e50033d86839b1dda44979a1d6819d8.jpg": {
+      "sha256": "280c7ceadc05828146e481cd5879ef3b2e50033d86839b1dda44979a1d6819d8",
+      "bytes": 671196
+    },
+    "2c435c341707709fbbf8a4dbbaa5ed32a7f3a50c48ed0a5ef33d9121a51f62ed.jpg": {
+      "sha256": "2c435c341707709fbbf8a4dbbaa5ed32a7f3a50c48ed0a5ef33d9121a51f62ed",
+      "bytes": 750939
+    },
+    "34f222768e255adcc3edf0baabdeba98a42a22c31a553f6ef48cabf0523f5c09.jpg": {
+      "sha256": "34f222768e255adcc3edf0baabdeba98a42a22c31a553f6ef48cabf0523f5c09",
+      "bytes": 596010
+    },
+    "3b65de91d65be6680b9ee4e626aa581d4676212f525f88f7f6f2cc07fc2edabf.jpg": {
+      "sha256": "3b65de91d65be6680b9ee4e626aa581d4676212f525f88f7f6f2cc07fc2edabf",
+      "bytes": 423639
+    },
+    "47d511a95b922bece5e7c8eea2ffce58ff36e7cda5045666f4cbc8b577d49d47.jpg": {
+      "sha256": "47d511a95b922bece5e7c8eea2ffce58ff36e7cda5045666f4cbc8b577d49d47",
+      "bytes": 382709
+    },
+    "581af89bd8a00b907c2d2725d368bf7621ba4a1119731c0da54365169a63773a.jpg": {
+      "sha256": "581af89bd8a00b907c2d2725d368bf7621ba4a1119731c0da54365169a63773a",
+      "bytes": 550200
+    },
+    "720b13e27b736d10b1a2202c270829e860aa54db682aaf043628dea7413820c3.jpg": {
+      "sha256": "720b13e27b736d10b1a2202c270829e860aa54db682aaf043628dea7413820c3",
+      "bytes": 896226
+    },
+    "795643995a32a5bc7a5bc64968160cbefa661169788042c378cc0292d8c38bbb.jpg": {
+      "sha256": "795643995a32a5bc7a5bc64968160cbefa661169788042c378cc0292d8c38bbb",
+      "bytes": 391913
+    },
+    "7a47ae7b3e057eb8ce217dc36f4a00c7efad34fb2ec14cc3f2b2a4d31dac9bb8.jpg": {
+      "sha256": "7a47ae7b3e057eb8ce217dc36f4a00c7efad34fb2ec14cc3f2b2a4d31dac9bb8",
+      "bytes": 504692
+    },
+    "a3e549da4d0e91cb51c0f2052b174f12cc7dfeaf87c8433ad44198d0937063bb.jpg": {
+      "sha256": "a3e549da4d0e91cb51c0f2052b174f12cc7dfeaf87c8433ad44198d0937063bb",
+      "bytes": 496698
+    },
+    "aa3635d3f71879a87d992f473cdfcd7f72f6a43658c3d6126f6e1b9f025fc80f.jpg": {
+      "sha256": "aa3635d3f71879a87d992f473cdfcd7f72f6a43658c3d6126f6e1b9f025fc80f",
+      "bytes": 667690
+    },
+    "b49f5e914e063aae9f552c9ea5580a88e5008820d1e6ca7e1f3f7e99296122c7.jpg": {
+      "sha256": "b49f5e914e063aae9f552c9ea5580a88e5008820d1e6ca7e1f3f7e99296122c7",
+      "bytes": 386185
+    },
+    "d68ee6f967db452b5ca90b4453399f0d8f0af5c16f1526b2c4491826056fb6de.jpg": {
+      "sha256": "d68ee6f967db452b5ca90b4453399f0d8f0af5c16f1526b2c4491826056fb6de",
+      "bytes": 366896
+    },
+    "fc4594a37ff89f5a9b1c66e53feadf34cf7661ef8cc91ee57757e9cac9829112.jpg": {
+      "sha256": "fc4594a37ff89f5a9b1c66e53feadf34cf7661ef8cc91ee57757e9cac9829112",
+      "bytes": 834056
+    }
+  }
+}

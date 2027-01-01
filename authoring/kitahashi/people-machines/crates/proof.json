@@ -1,0 +1,139 @@
+{
+  "scope": "actual GLB + measured semantic bounds + fruit vertices + isolated staged manifests; not a browser/optical acceptance",
+  "actualTriangles": [
+    1100,
+    1716
+  ],
+  "oldTrianglesReplaced": 732,
+  "sourceImages": [
+    {
+      "name": "rough_wood_diff.jpg",
+      "sha256": "abc46d8e3163d911220f4ec3a4043b68d2b0c6d750513f80871211acfefb2a98",
+      "medianRGB": [
+        107.0,
+        98.0,
+        87.0
+      ],
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "name": "rough_wood_nor_gl.jpg",
+      "sha256": "3d1c6f098b66d93e52071b41834dd14a424d8cd2f7c4130c62dc062acfa65011",
+      "medianRGB": [
+        124.0,
+        124.0,
+        250.0
+      ],
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "name": "rough_wood_arm.jpg",
+      "sha256": "3d64915bf2898e6068fa4a55f9ffdd3361170265b47e145852eb3ef5e6196560",
+      "medianRGB": [
+        205.0,
+        128.0,
+        0.0
+      ],
+      "size": [
+        1024,
+        1024
+      ]
+    }
+  ],
+  "actualFruitInstances": 76,
+  "maximumFruitContactErrorMetres": 6.484374999171649e-07,
+  "minimumFruitFootprintMarginMetres": 0.0520010176311132,
+  "shelfTopHeights": [
+    0.8945,
+    1.0645
+  ],
+  "priceCardsAndYenRetained": true,
+  "originalFruitPlacementsIdentical": true,
+  "supportOverlapMetres": [
+    0.0715,
+    0.0715,
+    0.0715,
+    0.012,
+    0.012,
+    0.012
+  ],
+  "unchangedAction": {
+    "pos": [
+      -1.15,
+      1.13,
+      -62.72
+    ],
+    "action": "read",
+    "range": 1.6,
+    "front": [
+      0,
+      0,
+      1
+    ],
+    "label": "Рассмотреть августовский прилавок",
+    "text": "На деревянных ящиках лежат груши наси и последние августовские персики. Рядом от руки отмечена цена за штуку."
+  },
+  "exactOtherModelPlacements": true,
+  "newSolids": [
+    [
+      -2.65,
+      -63.56,
+      0.068,
+      0.07,
+      0.9955,
+      0.015,
+      "Komatsu reclaimed timber stand | support 1"
+    ],
+    [
+      -2.65,
+      -63.15,
+      0.068,
+      0.07,
+      0.885,
+      0.015,
+      "Komatsu reclaimed timber stand | support 2"
+    ],
+    [
+      -0.8,
+      -63.56,
+      0.068,
+      0.07,
+      0.9955,
+      0.015,
+      "Komatsu reclaimed timber stand | support 3"
+    ],
+    [
+      -0.8,
+      -63.15,
+      0.068,
+      0.07,
+      0.885,
+      0.015,
+      "Komatsu reclaimed timber stand | support 4"
+    ],
+    [
+      0.55,
+      -63.56,
+      0.068,
+      0.07,
+      0.9955,
+      0.015,
+      "Komatsu reclaimed timber stand | support 5"
+    ],
+    [
+      0.55,
+      -63.15,
+      0.068,
+      0.07,
+      0.885,
+      0.015,
+      "Komatsu reclaimed timber stand | support 6"
+    ]
+  ]
+}

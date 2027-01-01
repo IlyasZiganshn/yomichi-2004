@@ -1,0 +1,227 @@
+[
+  {
+    "a": 532,
+    "b": 517,
+    "idA": "arch-kyodojo",
+    "idB": "power-lines",
+    "labelA": "Neighborhood dojo",
+    "labelB": "Seven sagging conductors between ceramic insulators",
+    "area": 5.444455536379564,
+    "height": 0.8376252174377443,
+    "lo": [
+      21.691500163078306,
+      5.109899997711182,
+      26.82116000004113
+    ],
+    "hi": [
+      30.10849983692169,
+      5.947525215148926,
+      27.468000411987305
+    ],
+    "triA": 4,
+    "triB": 0,
+    "strictCrossingPairs": 0,
+    "materialCounts": [],
+    "largest": []
+  },
+  {
+    "a": 534,
+    "b": 549,
+    "idA": "arch-apartments",
+    "idB": "arch-kyoto-exchange-south",
+    "labelA": "Rented apartments above and behind the old arcade",
+    "labelB": "exchange-south surveyed Kyoto neighbourhood",
+    "area": 5.191105204084124,
+    "height": 5.732063293457031,
+    "lo": [
+      30.884008979797365,
+      0.075,
+      37.470000152587886
+    ],
+    "hi": [
+      39.41751712799073,
+      5.807063293457031,
+      38.07832033157349
+    ],
+    "triA": 2194,
+    "triB": 0,
+    "strictCrossingPairs": 0,
+    "materialCounts": [],
+    "largest": []
+  },
+  {
+    "a": 532,
+    "b": 510,
+    "idA": "arch-kyodojo",
+    "idB": "arcade-span",
+    "labelA": "Neighborhood dojo",
+    "labelB": "",
+    "area": 2.8567939165563985,
+    "height": 5.872525215148926,
+    "lo": [
+      21.83900026321411,
+      0.075,
+      26.82116000004113
+    ],
+    "hi": [
+      27.240999736785888,
+      5.947525215148926,
+      27.35000009536743
+    ],
+    "triA": 2033,
+    "triB": 1130,
+    "strictCrossingPairs": 0,
+    "materialCounts": [],
+    "largest": []
+  },
+  {
+    "a": 539,
+    "b": 550,
+    "idA": "arch-house2",
+    "idB": "horizon-west",
+    "labelA": "Western end view: neighboring lane",
+    "labelB": "Surveyed west block: 17 constructions",
+    "area": 2.4883150254114526,
+    "height": 6.946628665924073,
+    "lo": [
+      -26.378600025177004,
+      0.1,
+      20.85379442691803
+    ],
+    "hi": [
+      -26.0,
+      7.046628665924072,
+      27.426205573081972
+    ],
+    "triA": 1188,
+    "triB": 0,
+    "strictCrossingPairs": 0,
+    "materialCounts": [],
+    "largest": []
+  },
+  {
+    "a": 532,
+    "b": 519,
+    "idA": "arch-kyodojo",
+    "idB": "municipal-pole",
+    "labelA": "Neighborhood dojo",
+    "labelB": "Concrete pole and ceramic insulators",
+    "area": 0.9188399999588341,
+    "height": 5.872525215148926,
+    "lo": [
+      21.899999999993877,
+      0.075,
+      26.82116000004113
+    ],
+    "hi": [
+      22.90000000000612,
+      5.947525215148926,
+      27.740000000002446
+    ],
+    "triA": 881,
+    "triB": 14,
+    "strictCrossingPairs": 0,
+    "materialCounts": [],
+    "largest": []
+  },
+  {
+    "a": 533,
+    "b": 534,
+    "idA": "arch-heiwa",
+    "idB": "arch-apartments",
+    "labelA": "Old shopping arcade food counter",
+    "labelB": "Rented apartments above and behind the old arcade",
+    "area": 0.771483343244995,
+    "height": 2.795474495887756,
+    "lo": [
+      32.65259996414185,
+      0.075,
+      30.463800002932548
+    ],
+    "hi": [
+      37.747400035858156,
+      2.8704744958877564,
+      30.615225639343265
+    ],
+    "triA": 558,
+    "triB": 914,
+    "strictCrossingPairs": 0,
+    "materialCounts": [],
+    "largest": []
+  },
+  {
+    "a": 361,
+    "b": 528,
+    "idA": "ky-shop",
+    "idB": "arch-house1",
+    "labelA": "Hoshikawa | Historic Showa corner counter",
+    "labelB": "Residence behind historic tobacco counter",
+    "area": 0.22754413195025336,
+    "height": 2.634000015258789,
+    "lo": [
+      29.915999960899352,
+      0.075,
+      18.874999957084654
+    ],
+    "hi": [
+      32.910000038146975,
+      2.709000015258789,
+      18.950999999195336
+    ],
+    "triA": 1410,
+    "triB": 52,
+    "strictCrossingPairs": 0,
+    "materialCounts": [],
+    "largest": []
+  },
+  {
+    "a": 532,
+    "b": 509,
+    "idA": "arch-kyodojo",
+    "idB": "arcade-entry",
+    "labelA": "Neighborhood dojo",
+    "labelB": "",
+    "area": 0.08781430228339104,
+    "height": 5.872525215148926,
+    "lo": [
+      21.691500163078306,
+      0.075,
+      26.82116000004113
+    ],
+    "hi": [
+      21.851499962806702,
+      5.947525215148926,
+      27.370000076293945
+    ],
+    "triA": 75,
+    "triB": 158,
+    "strictCrossingPairs": 0,
+    "materialCounts": [],
+    "largest": []
+  },
+  {
+    "a": 532,
+    "b": 511,
+    "idA": "arch-kyodojo",
+    "idB": "suzuran-light",
+    "labelA": "Neighborhood dojo",
+    "labelB": "",
+    "area": 0.010399604391068351,
+    "height": 4.820000171661377,
+    "lo": [
+      28.56562849410355,
+      0.076,
+      26.82116000004113
+    ],
+    "hi": [
+      30.10849983692169,
+      4.896000171661377,
+      26.82932675911229
+    ],
+    "triA": 6,
+    "triB": 57,
+    "strictCrossingPairs": 0,
+    "materialCounts": [],
+    "largest": []
+  }
+]

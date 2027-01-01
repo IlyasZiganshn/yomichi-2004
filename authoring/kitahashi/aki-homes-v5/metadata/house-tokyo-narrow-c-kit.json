@@ -1,0 +1,25 @@
+{
+  "slug": "house-tokyo-narrow-c-kit",
+  "title": "House Tokyo Narrow C Kit",
+  "description": "A realistic 3D model kit of a narrow three-storey Japanese detached house with a gable roof, including exterior and interior shells. It captures the compact ur…",
+  "page": "https://3d.freegameui.net/en/models/house-tokyo-narrow-c-kit",
+  "source": "https://3d-api.freegameui.net/files/models/house-tokyo-narrow-c-kit/648b7b908233/glb.glb?dl=1",
+  "source_sha256": "648b7b908233e7663c68e2e57ff7c31cc89ef0609425f49eaf1912cf57bdae54",
+  "bytes": 100057112,
+  "license": "CC0 1.0 Universal",
+  "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "license_page": "https://3d.freegameui.net/en/license",
+  "provider": "Free Game 3D Assets",
+  "source_preview": "https://3d-api.freegameui.net/files/models/house-tokyo-narrow-c-kit/d17ad6625ac9/poster.webp",
+  "asset_metadata": {
+    "generator": "Khronos glTF Blender I/O v5.2.40",
+    "version": "2.0",
+    "extras": {
+      "glb_slim": {
+        "version": 1,
+        "views_merged": true,
+        "oxipng_level": 2
+      }
+    }
+  }
+}

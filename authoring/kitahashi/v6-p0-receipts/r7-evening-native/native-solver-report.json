@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "source": {
+    "authoring/kitahashi/native/mixed_bsdf.inc": "27ad307d9a173c330e294d3fc1063598e18011dcb8701219f5a31cbb8addd57d",
+    "authoring/kitahashi/native/district_probes.cpp": "2ab1eb39f1c3ac471984fbde00ff14b45efc89385eb20f17740d966eb12cb41e",
+    "authoring/kitahashi/native/legacy_receiver.cpp": "abf51b6dcefa346b63998a6b7f6cae1c9cd2beaecab669848657358ebd16cfe7",
+    "authoring/kitahashi/native/compat_sun.cpp": "fbbc7ccacaeae716d1537fc63e3c45d47bf8b93d8415008a45c27aca1d47bddf",
+    "authoring/kitahashi/native/mixed_ground.cpp": "04959e308723c1ece8f2d4e30a3ec203a656fd2839b603481ce469ee2e4cefad",
+    "authoring/kitahashi/native/rebuild_ground.cpp": "a5a81b683bb1ac06ed6bd56065a4d53b3682347f7e6d447a854f3e1c20cc3752",
+    "authoring/kitahashi/native/lighting_profile.py": "98a8b1ed76eefbeb61b1df91246b03ebf53d9c31f673ce4a5e1fe7588ee64063",
+    "authoring/kitahashi/native/pack_mixed.py": "330918e16304f4c7a7c0b8b5d162a2b21bf5eaacbb898d1f4b626a2cafb76ba6",
+    "native/transport.cpp": "4360143996998beac7abd7ed7c269be3ec49c877d24f2a6e0dd0596d1fe8070f",
+    "native/photo.inc": "7ff0efaebbc2d8c7419ea538051b7575f844bfd83ec3d4a9f96cecca8c4e9f76",
+    "native/ground.inc": "3b50bb7a9661ce122281f8b5daa2b59f9773fc2f33a217d711d44280ad92b2ef",
+    "authoring/kitahashi/native/road_material.inc": "37a54d01da8e58ac289d6c394d29f7ccefe80a2ab85116cc19889254929bb55a",
+    "authoring/kitahashi/native/emitter_nee.inc": "25bbc7aad4b05b9b1ed5d54b0522bad03da923ba45c16a338441db1be61dbe1d"
+  },
+  "executables": {
+    "compat/compat-sun": "7d6a9d39d708e777c8211e631ab32dc022adad5a28477f9f71b87e6175734e36",
+    "main/district-probes": "1dc88f10a312488224b532619e581c4c8d97ac367b0196b9e641660a6b7354cd",
+    "mixed-sun/mixed-ground": "9f3216210fa8e6c82bfd4b175c5fdec9da1f146e68a270792151467755e424d9",
+    "legacy-sun/rebuild-ground": "53d870bc859253052fc2f9dc44a9dd2be4503afd0f03cdadd6bf3ad3e52882ce",
+    "legacy/legacylight": "d675ea5d803835f4c1044bd34413d23042f1e310ae3f7de91fc2cda94879f14e"
+  }
+}

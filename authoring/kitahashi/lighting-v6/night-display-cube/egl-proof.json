@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+  "versionGL": "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1",
+  "checks": [
+    {
+      "program": "atmosphere",
+      "status": "PASS",
+      "activeSamplers": [
+        "yNightSkyCube"
+      ],
+      "samplerCount": 1
+    }
+  ],
+  "maxFragmentUnits": 32
+}

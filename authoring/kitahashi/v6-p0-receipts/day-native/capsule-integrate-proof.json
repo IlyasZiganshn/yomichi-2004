@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "runtimeDecodedSHA256": "fcda8610573af79221076f924cbaee9428d6eb60f9e49c9cb64e48b0577191c2",
+  "runtimeTransferSHA256": "a69dbc0d22fb38c6a61197bf692c02d1a6eb3b1496dcfbf42437876e1d379e8a",
+  "runtimeTransferBytes": 376052,
+  "placementRow": {
+    "id": "ky-capsule",
+    "url": "district/capsule.glb.gz",
+    "adaptedSourceSha256": "59f0d6f4c422fc534f055e8331569fddf89780d24e04a3b8aa317faf0623cce0",
+    "sourceSha256": "fcda8610573af79221076f924cbaee9428d6eb60f9e49c9cb64e48b0577191c2",
+    "decodedBytes": 768776,
+    "transferBytes": 376052
+  },
+  "syntaxChecks": 4,
+  "actualIntegrateUnchanged": true,
+  "sourceCloneOnly": true
+}

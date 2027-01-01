@@ -1,0 +1,510 @@
+{
+  "models": [
+    {
+      "id": "district-road",
+      "url": "infra/district-road.glb"
+    },
+    {
+      "id": "kitahashi-gate",
+      "url": "infra/kitahashi-gate.glb"
+    },
+    {
+      "id": "arcade-entry",
+      "url": "infra/arcade-entry.glb"
+    },
+    {
+      "id": "arcade-span",
+      "url": "infra/arcade-span.glb"
+    },
+    {
+      "id": "suzuran-light",
+      "url": "infra/suzuran-light.glb"
+    },
+    {
+      "id": "banner-light",
+      "url": "infra/banner-light.glb"
+    },
+    {
+      "id": "kitahashi-map",
+      "url": "infra/kitahashi-map.glb"
+    },
+    {
+      "id": "green-booth",
+      "url": "infra/green-booth.glb"
+    },
+    {
+      "id": "municipal-pole",
+      "url": "infra/municipal-pole.glb"
+    },
+    {
+      "id": "power-lines",
+      "url": "infra/power-lines.glb"
+    }
+  ],
+  "instances": [
+    {
+      "model": "district-road",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "model": "kitahashi-gate",
+      "position": [
+        18.2,
+        0.045,
+        23.95
+      ],
+      "yaw": 0,
+      "scale": [
+        1,
+        0.73,
+        1
+      ]
+    },
+    {
+      "model": "arcade-entry",
+      "position": [
+        20.05,
+        0.045,
+        23.95
+      ],
+      "yaw": 0,
+      "scale": [
+        1,
+        0.73,
+        1
+      ]
+    },
+    {
+      "model": "arcade-span",
+      "position": [
+        24.54,
+        0.045,
+        23.95
+      ],
+      "yaw": 0,
+      "scale": [
+        1,
+        0.73,
+        1
+      ]
+    },
+    {
+      "model": "suzuran-light",
+      "position": [
+        29.4,
+        0.076,
+        26.28
+      ],
+      "yaw": 3.14,
+      "scale": 1
+    },
+    {
+      "model": "banner-light",
+      "position": [
+        37.1,
+        0.076,
+        21.72
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "model": "suzuran-light",
+      "position": [
+        45.35,
+        0.076,
+        26.18
+      ],
+      "yaw": 3.14,
+      "scale": 1
+    },
+    {
+      "model": "banner-light",
+      "position": [
+        53.6,
+        0.076,
+        21.78
+      ],
+      "yaw": 0,
+      "scale": 1
+    },
+    {
+      "model": "kitahashi-map",
+      "position": [
+        13.6,
+        0.055,
+        21.59
+      ],
+      "yaw": -0.2,
+      "scale": 1
+    },
+    {
+      "model": "green-booth",
+      "position": [
+        25.45,
+        0.035,
+        21.9
+      ],
+      "yaw": 0,
+      "scale": 1,
+      "label": "Green public phone booth, door propped open"
+    },
+    {
+      "model": "power-lines",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "scale": 1,
+      "label": "Seven sagging conductors between ceramic insulators"
+    },
+    {
+      "model": "municipal-pole",
+      "position": [
+        8.4,
+        0.075,
+        26.3
+      ],
+      "yaw": 1.57079632679,
+      "scale": 1,
+      "label": "Concrete pole and ceramic insulators"
+    },
+    {
+      "model": "municipal-pole",
+      "position": [
+        22.4,
+        0.085,
+        26.49
+      ],
+      "yaw": 1.57079632679,
+      "scale": 1,
+      "label": "Concrete pole and ceramic insulators"
+    },
+    {
+      "model": "municipal-pole",
+      "position": [
+        38.55,
+        0.085,
+        26.57
+      ],
+      "yaw": 1.57079632679,
+      "scale": 1,
+      "label": "Concrete pole and ceramic insulators"
+    },
+    {
+      "model": "municipal-pole",
+      "position": [
+        55.65,
+        0.085,
+        26.51
+      ],
+      "yaw": 1.57079632679,
+      "scale": 1,
+      "label": "Concrete pole and ceramic insulators"
+    }
+  ],
+  "solids": [
+    [
+      18.2,
+      20.73,
+      0.22,
+      0.22,
+      6.2,
+      0.01,
+      "Kitahashi | arcade footing"
+    ],
+    [
+      18.2,
+      27.17,
+      0.22,
+      0.22,
+      6.2,
+      0.01,
+      "Kitahashi | arcade footing"
+    ],
+    [
+      20.1,
+      20.73,
+      0.22,
+      0.22,
+      6.2,
+      0.01,
+      "Kitahashi | arcade footing"
+    ],
+    [
+      20.1,
+      27.17,
+      0.22,
+      0.22,
+      6.2,
+      0.01,
+      "Kitahashi | arcade footing"
+    ],
+    [
+      25.4,
+      20.73,
+      0.22,
+      0.22,
+      6.2,
+      0.01,
+      "Kitahashi | arcade footing"
+    ],
+    [
+      25.4,
+      27.17,
+      0.22,
+      0.22,
+      6.2,
+      0.01,
+      "Kitahashi | arcade footing"
+    ],
+    [
+      29.4,
+      26.28,
+      0.34,
+      0.34,
+      4.82,
+      0.01,
+      "Kitahashi | suzuran streetlight"
+    ],
+    [
+      37.1,
+      21.72,
+      0.34,
+      0.34,
+      4.82,
+      0.01,
+      "Kitahashi | suzuran streetlight"
+    ],
+    [
+      45.35,
+      26.18,
+      0.34,
+      0.34,
+      4.82,
+      0.01,
+      "Kitahashi | suzuran streetlight"
+    ],
+    [
+      53.6,
+      21.78,
+      0.34,
+      0.34,
+      4.82,
+      0.01,
+      "Kitahashi | suzuran streetlight"
+    ],
+    [
+      13.6,
+      21.59,
+      1.32,
+      0.31,
+      2,
+      0.01,
+      "Kitahashi | public area map"
+    ],
+    [
+      8.4,
+      26.3,
+      0.4,
+      0.4,
+      10,
+      0.075,
+      "Kitahashi | utility pole"
+    ],
+    [
+      22.4,
+      26.49,
+      0.4,
+      0.4,
+      10,
+      0.085,
+      "Kitahashi | utility pole"
+    ],
+    [
+      38.55,
+      26.57,
+      0.4,
+      0.4,
+      10,
+      0.085,
+      "Kitahashi | utility pole"
+    ],
+    [
+      55.65,
+      26.51,
+      0.4,
+      0.4,
+      10,
+      0.085,
+      "Kitahashi | utility pole"
+    ],
+    [
+      25.45,
+      21.53,
+      0.79,
+      0.075,
+      2.08,
+      0.035,
+      "Kitahashi | booth back"
+    ],
+    [
+      25.065,
+      22.16,
+      0.073,
+      1.24,
+      2.08,
+      0.035,
+      "Kitahashi | booth left and open door"
+    ],
+    [
+      25.835,
+      21.9,
+      0.073,
+      0.78,
+      2.08,
+      0.035,
+      "Kitahashi | booth right"
+    ]
+  ],
+  "extraWalk": [
+    [
+      13,
+      23.95,
+      3.04
+    ],
+    [
+      15,
+      23.95,
+      3.04
+    ],
+    [
+      17,
+      23.95,
+      3.04
+    ],
+    [
+      19,
+      23.95,
+      3.04
+    ],
+    [
+      21,
+      23.95,
+      3.04
+    ],
+    [
+      23,
+      23.95,
+      3.04
+    ],
+    [
+      25,
+      23.95,
+      3.04
+    ],
+    [
+      27,
+      23.95,
+      3.04
+    ],
+    [
+      29,
+      23.95,
+      3.04
+    ],
+    [
+      31,
+      23.95,
+      3.04
+    ],
+    [
+      33,
+      23.95,
+      3.04
+    ],
+    [
+      35,
+      23.95,
+      3.04
+    ],
+    [
+      37,
+      23.95,
+      3.04
+    ],
+    [
+      39,
+      23.95,
+      3.04
+    ],
+    [
+      41,
+      23.95,
+      3.04
+    ],
+    [
+      43,
+      23.95,
+      3.04
+    ],
+    [
+      45,
+      23.95,
+      3.04
+    ],
+    [
+      47,
+      23.95,
+      3.04
+    ],
+    [
+      49,
+      23.95,
+      3.04
+    ],
+    [
+      51,
+      23.95,
+      3.04
+    ],
+    [
+      53,
+      23.95,
+      3.04
+    ],
+    [
+      55,
+      23.95,
+      3.04
+    ],
+    [
+      57,
+      23.95,
+      3.04
+    ],
+    [
+      59,
+      23.95,
+      3.04
+    ],
+    [
+      61,
+      23.95,
+      3.04
+    ],
+    [
+      63,
+      23.95,
+      3.04
+    ]
+  ]
+}

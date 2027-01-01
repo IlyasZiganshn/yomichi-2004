@@ -1,0 +1,125 @@
+{
+  "etc": {
+    "initial": {
+      "gpuFormat": "ETC2/EAC",
+      "gpuTextures": 721,
+      "blockBytes": 54357896,
+      "transferPageBytes": 31527846,
+      "maxTextureEdge": 384,
+      "softwareTier": true,
+      "sharedFallbackTextures": 0,
+      "detailPageBytes": 0,
+      "decodedPageCacheBytes": 12849552,
+      "detail": {
+        "enabled": true,
+        "eligible": 562,
+        "residentEstimate": 0,
+        "peakEstimate": 0,
+        "budget": 67108864,
+        "uploads": 0,
+        "evictions": 0,
+        "failed": 0,
+        "wantCalls": 1736,
+        "knownRequests": 1222,
+        "wantedEntries": 356,
+        "pending": true,
+        "detailTextures": 0,
+        "maxResidentEdge": 0
+      }
+    },
+    "actual": {
+      "gpuFormat": "ETC2/EAC",
+      "gpuTextures": 721,
+      "blockBytes": 54357896,
+      "transferPageBytes": 31527846,
+      "maxTextureEdge": 384,
+      "softwareTier": true,
+      "sharedFallbackTextures": 0,
+      "detailPageBytes": 44622712,
+      "decodedPageCacheBytes": 16322424,
+      "detail": {
+        "enabled": true,
+        "eligible": 562,
+        "residentEstimate": 33554424,
+        "peakEstimate": 33554424,
+        "budget": 67108864,
+        "uploads": 6,
+        "evictions": 0,
+        "failed": 0,
+        "wantCalls": 6926,
+        "knownRequests": 4877,
+        "wantedEntries": 358,
+        "pending": true,
+        "detailTextures": 6,
+        "maxResidentEdge": 1024
+      }
+    },
+    "distance": 2.677838999999996
+  },
+  "restore": {
+    "sameDocument": true,
+    "cameraDelta": 0.0,
+    "continuedDistance": 2.1837390000000334,
+    "newBudget": 33554432
+  },
+  "fallback": {
+    "initial": {
+      "gpuFormat": "embedded",
+      "gpuTextures": 0,
+      "blockBytes": 0,
+      "transferPageBytes": 0,
+      "maxTextureEdge": 384,
+      "softwareTier": true,
+      "sharedFallbackTextures": 642,
+      "detailPageBytes": 0,
+      "decodedPageCacheBytes": 0,
+      "detail": {
+        "enabled": true,
+        "eligible": 290,
+        "residentEstimate": 0,
+        "peakEstimate": 0,
+        "budget": 67108864,
+        "uploads": 0,
+        "evictions": 0,
+        "failed": 0,
+        "wantCalls": 1736,
+        "knownRequests": 638,
+        "wantedEntries": 175,
+        "pending": true,
+        "detailTextures": 0,
+        "maxResidentEdge": 0
+      }
+    },
+    "actual": {
+      "gpuFormat": "embedded",
+      "gpuTextures": 0,
+      "blockBytes": 0,
+      "transferPageBytes": 0,
+      "maxTextureEdge": 384,
+      "softwareTier": true,
+      "sharedFallbackTextures": 642,
+      "detailPageBytes": 0,
+      "decodedPageCacheBytes": 0,
+      "detail": {
+        "enabled": true,
+        "eligible": 290,
+        "residentEstimate": 2796200,
+        "peakEstimate": 2796200,
+        "budget": 67108864,
+        "uploads": 2,
+        "evictions": 0,
+        "failed": 0,
+        "wantCalls": 3472,
+        "knownRequests": 1276,
+        "wantedEntries": 175,
+        "pending": true,
+        "detailTextures": 2,
+        "maxResidentEdge": 512
+      }
+    },
+    "distance": 3.324377999999943
+  },
+  "errors": [],
+  "httpErrors": [],
+  "console": []
+}

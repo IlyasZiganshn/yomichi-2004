@@ -1,0 +1,1172 @@
+[
+  {
+    "model": "arch-apartments",
+    "material": "Union1Mtl.001",
+    "area": 244.97780837217064,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 314,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-apartments",
+    "material": "Union1Mtl.001 | exact paired overlap physical side",
+    "area": 233.97094782130893,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 459,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-apartments",
+    "material": "Union1Mtl.003",
+    "area": 65.39380712792847,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 3093,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-apartments",
+    "material": "Union1Mtl.004",
+    "area": 437.36308159226826,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 24,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-apartments",
+    "material": "Union1Mtl.005",
+    "area": 18.793868111364937,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 121,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-apartments",
+    "material": "Union1Mtl.005 | actual paired physical side",
+    "area": 0.47503235260741583,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 37,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-apartments",
+    "material": "Union1Mtl.006",
+    "area": 7.851891622108698,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 409,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-apartments",
+    "material": "Union1Mtl.006 | actual paired physical side",
+    "area": 0.475033278297768,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 37,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-apartments",
+    "material": "Union1Mtl.008",
+    "area": 6.713870461669558,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 1514,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-apartments",
+    "material": "Union1Mtl.008 | actual paired physical side",
+    "area": 6.8336514577070595,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 2895,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-apartments",
+    "material": "Union1Mtl.009",
+    "area": 243.8435234204312,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 30,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-apartments",
+    "material": "Union1Mtl.009 | exact paired overlap physical side",
+    "area": 228.90139684045735,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 12,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-apartments",
+    "material": "Union1Mtl.010",
+    "area": 1.8058460070998017,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 329,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-inn",
+    "material": "WoodPlanks_01_tex",
+    "area": 54.594283604577484,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 8.000464343566641,
+    "distortedArea": 0.0,
+    "triangles": 3370,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-inn",
+    "material": "WoodenWall_01_tex",
+    "area": 44.82000692501457,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 34,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-inn",
+    "material": "Walls_01_tex",
+    "area": 26.548756936796465,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 81,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-inn",
+    "material": "Rooftop_01_tex",
+    "area": 87.30414810293132,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.12152180740181139,
+    "distortedArea": 0.0,
+    "triangles": 272,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-takeout",
+    "material": "lambert35",
+    "area": 45.39424642405365,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 12,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-takeout",
+    "material": "lambert12",
+    "area": 36.61202963784438,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 186,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-takeout",
+    "material": "lambert31",
+    "area": 75.68165470007114,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 130,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-takeout",
+    "material": "lambert33",
+    "area": 14.47168613310763,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.43781669767102865,
+    "distortedArea": 0.0,
+    "triangles": 1475,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-takeout",
+    "material": "lambert32",
+    "area": 39.02706354550197,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.005921116760280873,
+    "distortedArea": 0.0,
+    "triangles": 1277,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-takeout",
+    "material": "lambert34",
+    "area": 3.7438566347958964,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 44,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-takeout",
+    "material": "lambert44",
+    "area": 2.3293646789924045,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 44,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-takeout",
+    "material": "lambert36",
+    "area": 1.2904049856684552,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.7483482438117182,
+    "distortedArea": 0.0,
+    "triangles": 66,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-takeout",
+    "material": "lambert1",
+    "area": 7.567513982561518,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.009466933607073055,
+    "distortedArea": 0.0,
+    "triangles": 100,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-takeout",
+    "material": "lambert40",
+    "area": 11.626154056876835,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 36,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-takeout",
+    "material": "lambert41",
+    "area": 20.75784111376903,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.1278463533787287,
+    "distortedArea": 0.0,
+    "triangles": 2716,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-takeout",
+    "material": "lambert42",
+    "area": 12.72189650606554,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.08126639805436935,
+    "distortedArea": 0.0,
+    "triangles": 1706,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-takeout",
+    "material": "phong4",
+    "area": 12.500601757067487,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 9.224651797918945,
+    "distortedArea": 0.0,
+    "triangles": 5566,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-timber",
+    "material": "Wood_4",
+    "area": 10.580503833821531,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.4770329543369908,
+    "distortedArea": 0.0,
+    "triangles": 1340,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-timber",
+    "material": "Wood_3",
+    "area": 3.9596480413382347,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.39813379838595,
+    "distortedArea": 0.0,
+    "triangles": 746,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-timber",
+    "material": "Wood_2",
+    "area": 62.85431215506884,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 1.349018115225788,
+    "distortedArea": 0.0,
+    "triangles": 6876,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-timber",
+    "material": "Dark_Wood",
+    "area": 171.78329783306384,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.48185145779164235,
+    "distortedArea": 0.0,
+    "triangles": 3270,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-timber",
+    "material": "Wood_5",
+    "area": 65.121536592513,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.3537036181828479,
+    "distortedArea": 0.0,
+    "triangles": 17257,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-timber",
+    "material": "Wood_Light",
+    "area": 1.9521009396668871,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 12,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-timber",
+    "material": "Wood_6",
+    "area": 2.3730379948924436,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 913,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-timber",
+    "material": "Grey_ground_2",
+    "area": 5.914682904671725,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.04000382195356555,
+    "distortedArea": 0.0,
+    "triangles": 967,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-timber",
+    "material": "Grey_ground_3",
+    "area": 2.846347048431338,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.013290369559792481,
+    "distortedArea": 0.0,
+    "triangles": 405,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-timber",
+    "material": "Dark_Wood_2",
+    "area": 12.093358859363152,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 54,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-timber",
+    "material": "Grey_ground",
+    "area": 48.91010270066366,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 12,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-kyoto-gate",
+    "material": "Measured boards",
+    "area": 150.94265981609072,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0030856395966634468,
+    "distortedArea": 0.0,
+    "triangles": 4262,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-kyoto-gate",
+    "material": "Measured plaster-n",
+    "area": 202.32119414043444,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 5238,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-kyoto-gate",
+    "material": "Measured plaster-n | proven paired physical side",
+    "area": 1.328205938131878,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 1332,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-kyoto-gate",
+    "material": "Measured aged",
+    "area": 69.6636899000427,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 2797,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-kyoto-gate",
+    "material": "Measured cedar",
+    "area": 87.22823714178719,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 2291,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-kyoto-gate",
+    "material": "Measured plaster-s",
+    "area": 66.20595757919034,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 1808,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-kyoto-south",
+    "material": "Measured plaster",
+    "area": 119.86348819137395,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 245,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-kyoto-south",
+    "material": "Measured plaster | proven paired physical side",
+    "area": 3.533400280624342,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 57,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-kyoto-south",
+    "material": "Measured tile",
+    "area": 81.71559730800685,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 135,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-kyoto-north",
+    "material": "Measured plaster",
+    "area": 326.236586317138,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 651,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-kyoto-north",
+    "material": "Measured tile",
+    "area": 163.9813319242428,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 121,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-kyoto-northwest",
+    "material": "Measured plaster",
+    "area": 281.6507760405335,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 314,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-kyoto-northwest",
+    "material": "Measured plaster | proven paired physical side",
+    "area": 5.186251916113631,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 73,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-kyoto-northwest",
+    "material": "Measured tile",
+    "area": 178.17718573770554,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 163,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-kyoto-northeast",
+    "material": "Measured plaster",
+    "area": 350.0851737870886,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 244,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-kyoto-northeast",
+    "material": "Measured tile",
+    "area": 229.86566408056555,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 69,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-kyoto-northeast",
+    "material": "Measured board",
+    "area": 235.35174240599358,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 196,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-kyoto-west",
+    "material": "Measured plaster",
+    "area": 653.3419183449873,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 487,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-kyoto-west",
+    "material": "Measured plaster | actual paired physical side",
+    "area": 3.977056200719393,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 4,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-kyoto-west",
+    "material": "Measured tile",
+    "area": 242.67158310820696,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 77,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-kyoto-east",
+    "material": "Measured plaster",
+    "area": 83.59424852433139,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 29,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-kyoto-east",
+    "material": "Measured tile",
+    "area": 203.6180253505815,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 72,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-kyoto-east",
+    "material": "Measured board",
+    "area": 163.5505593652507,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 91,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-kyoto-exchange",
+    "material": "Measured plaster",
+    "area": 347.11296098009143,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 402,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-kyoto-exchange",
+    "material": "Measured tile",
+    "area": 215.59105786837023,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 75,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-kyoto-exchange-south",
+    "material": "Measured plaster",
+    "area": 395.18516523985124,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 729,
+    "degUvFaces": 0
+  },
+  {
+    "model": "arch-kyoto-exchange-south",
+    "material": "Measured tile",
+    "area": 219.3308975529505,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 208,
+    "degUvFaces": 0
+  },
+  {
+    "model": "horizon-west",
+    "material": "Measured party",
+    "area": 2376.6869778046475,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 105,
+    "degUvFaces": 0
+  },
+  {
+    "model": "horizon-west",
+    "material": "Measured roof",
+    "area": 1345.8162364608356,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 123,
+    "degUvFaces": 0
+  },
+  {
+    "model": "horizon-north",
+    "material": "Measured party",
+    "area": 2046.7066168843312,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 91,
+    "degUvFaces": 0
+  },
+  {
+    "model": "horizon-north",
+    "material": "Measured roof",
+    "area": 1860.3656488526042,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 140,
+    "degUvFaces": 0
+  },
+  {
+    "model": "horizon-southwest",
+    "material": "Measured party",
+    "area": 1547.1346160926832,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 77,
+    "degUvFaces": 0
+  },
+  {
+    "model": "horizon-southwest",
+    "material": "Measured roof",
+    "area": 788.5451599747548,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 105,
+    "degUvFaces": 0
+  },
+  {
+    "model": "horizon-southeast",
+    "material": "Measured party",
+    "area": 2030.5875713500352,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 73,
+    "degUvFaces": 0
+  },
+  {
+    "model": "horizon-southeast",
+    "material": "Measured roof",
+    "area": 1221.371402016716,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 116,
+    "degUvFaces": 0
+  },
+  {
+    "model": "aki-hinata",
+    "material": "Scanned plaster",
+    "area": 1.0715397381537457,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 12,
+    "degUvFaces": 0
+  },
+  {
+    "model": "aki-hoshino",
+    "material": "Scanned timber",
+    "area": 12.710794680874676,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 720,
+    "degUvFaces": 0
+  },
+  {
+    "model": "aki-hoshino",
+    "material": "Scanned plaster",
+    "area": 198.27194040948672,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 7231,
+    "degUvFaces": 0
+  },
+  {
+    "model": "aki-hoshino",
+    "material": "Scanned plaster | actual paired physical side",
+    "area": 22.642607611259056,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 7758,
+    "degUvFaces": 0
+  },
+  {
+    "model": "aki-hoshino",
+    "material": "MAT_KK_Final_structure-upper_tin",
+    "area": 24.390458969676722,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 13944,
+    "degUvFaces": 0
+  },
+  {
+    "model": "aki-hoshino",
+    "material": "MAT_KK_Final_roof-gable_tin",
+    "area": 11.596079413812156,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 7348,
+    "degUvFaces": 0
+  },
+  {
+    "model": "aki-hoshino",
+    "material": "MAT_KB_T_roof-tin_roof_tin",
+    "area": 46.82478564866744,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 2575,
+    "degUvFaces": 0
+  },
+  {
+    "model": "aki-kikuya",
+    "material": "Scanned timber",
+    "area": 96.41379876294187,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.08734514379022411,
+    "distortedArea": 0.0,
+    "triangles": 7486,
+    "degUvFaces": 0
+  },
+  {
+    "model": "aki-kikuya",
+    "material": "Scanned timber | actual paired physical side",
+    "area": 2.488990176261967,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 2019,
+    "degUvFaces": 0
+  },
+  {
+    "model": "aki-kikuya",
+    "material": "Scanned stucco",
+    "area": 108.1194145387189,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.35153232526320743,
+    "distortedArea": 0.0,
+    "triangles": 4087,
+    "degUvFaces": 0
+  },
+  {
+    "model": "aki-kikuya",
+    "material": "Scanned stucco | actual paired physical side",
+    "area": 2.073332680693465,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 388,
+    "degUvFaces": 0
+  },
+  {
+    "model": "aki-kikuya",
+    "material": "Scanned plaster",
+    "area": 2.7708843312610765,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 64,
+    "degUvFaces": 0
+  },
+  {
+    "model": "aki-imai",
+    "material": "Scanned stucco",
+    "area": 111.40051284937829,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 1067,
+    "degUvFaces": 0
+  },
+  {
+    "model": "aki-imai",
+    "material": "Scanned timber",
+    "area": 63.214537876578454,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 3272,
+    "degUvFaces": 0
+  },
+  {
+    "model": "aki-imai",
+    "material": "MAT_HSR_T_facade-clapboard-ground_clap",
+    "area": 22.803016383824648,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 504,
+    "degUvFaces": 0
+  },
+  {
+    "model": "aki-nakatani",
+    "material": "Scanned stucco",
+    "area": 23.8253897301824,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 52,
+    "degUvFaces": 0
+  },
+  {
+    "model": "aki-nakatani",
+    "material": "MAT_HTB_T_exterior_clad",
+    "area": 16.66619202959717,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 1071,
+    "degUvFaces": 0
+  },
+  {
+    "model": "aki-nakatani",
+    "material": "MAT_HTB_T_exterior_concrete",
+    "area": 2.6266225810367976,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 44,
+    "degUvFaces": 0
+  },
+  {
+    "model": "aki-nakatani",
+    "material": "Scanned timber",
+    "area": 22.18563167381459,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 280,
+    "degUvFaces": 0
+  },
+  {
+    "model": "aki-nakatani",
+    "material": "MAT_HSR_T_pent-eave-tin_tinroof",
+    "area": 20.147947601158375,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 212,
+    "degUvFaces": 0
+  },
+  {
+    "model": "aki-arakawa",
+    "material": "MAT_HSA_T_exterior_concrete",
+    "area": 10.20253089013535,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 472,
+    "degUvFaces": 0
+  },
+  {
+    "model": "aki-arakawa",
+    "material": "MAT_HSA_T_exterior_cedar",
+    "area": 18.44894904794226,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 168,
+    "degUvFaces": 0
+  },
+  {
+    "model": "aki-arakawa",
+    "material": "MAT_HNC_T_exterior_upper",
+    "area": 6.71579798739501,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 180,
+    "degUvFaces": 0
+  },
+  {
+    "model": "aki-arakawa",
+    "material": "MAT_HNC_T_exterior_concrete",
+    "area": 7.174797877096495,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 12,
+    "degUvFaces": 0
+  },
+  {
+    "model": "aki-arakawa",
+    "material": "MAT_HNC_T_exterior_cedar",
+    "area": 6.744603523556361,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 144,
+    "degUvFaces": 0
+  },
+  {
+    "model": "aki-komatsu",
+    "material": "Scanned stucco",
+    "area": 147.38982716908467,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 232,
+    "degUvFaces": 0
+  },
+  {
+    "model": "aki-komatsu",
+    "material": "Scanned plaster",
+    "area": 89.5169064255664,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 195,
+    "degUvFaces": 0
+  },
+  {
+    "model": "aki-komatsu",
+    "material": "MAT_PF_Final_building_white",
+    "area": 82.84724824843072,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 776,
+    "degUvFaces": 0
+  },
+  {
+    "model": "aki-komatsu",
+    "material": "MAT_PF_Final_building_roof",
+    "area": 75.80172628859582,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 36,
+    "degUvFaces": 0
+  },
+  {
+    "model": "aki-moriyama",
+    "material": "MAT_KB_T_roof-tin_roof_tin",
+    "area": 43.840700312344595,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 1574,
+    "degUvFaces": 0
+  },
+  {
+    "model": "aki-moriyama",
+    "material": "MAT_KB_T_cladding-tin_tin",
+    "area": 112.68750129339973,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.006031138277908273,
+    "distortedArea": 0.0,
+    "triangles": 13719,
+    "degUvFaces": 0
+  },
+  {
+    "model": "aki-moriyama",
+    "material": "MAT_KB_T_shutter-open_shutter",
+    "area": 13.633352866575567,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 532,
+    "degUvFaces": 0
+  },
+  {
+    "model": "aki-tada",
+    "material": "Scanned stucco",
+    "area": 11.882342671301604,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 18,
+    "degUvFaces": 0
+  },
+  {
+    "model": "aki-tada",
+    "material": "MAT_HTB_T_exterior_clad",
+    "area": 69.90882652425915,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.04256194580940499,
+    "distortedArea": 0.0,
+    "triangles": 2872,
+    "degUvFaces": 0
+  },
+  {
+    "model": "aki-tada",
+    "material": "MAT_HTB_T_exterior_upper",
+    "area": 87.22564500508042,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.22659748413627168,
+    "distortedArea": 0.0,
+    "triangles": 1064,
+    "degUvFaces": 0
+  },
+  {
+    "model": "aki-tada",
+    "material": "MAT_HTB_T_exterior_concrete",
+    "area": 11.415844493806903,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 132,
+    "degUvFaces": 0
+  },
+  {
+    "model": "aki-tada",
+    "material": "Scanned timber",
+    "area": 24.837826908673193,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 412,
+    "degUvFaces": 0
+  },
+  {
+    "model": "aki-tada",
+    "material": "MAT_HSR_T_pent-eave-tin_tinroof",
+    "area": 16.355275485450946,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 212,
+    "degUvFaces": 0
+  },
+  {
+    "model": "aki-weaver",
+    "material": "Scanned stucco",
+    "area": 54.77270354994831,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 58,
+    "degUvFaces": 0
+  },
+  {
+    "model": "aki-weaver",
+    "material": "Scanned timber",
+    "area": 35.777652896713796,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 1376,
+    "degUvFaces": 0
+  },
+  {
+    "model": "aki-weaver",
+    "material": "MAT_HSR_T_facade-clapboard-ground_clap",
+    "area": 11.998324826139708,
+    "degenerateUVArea": 0.0,
+    "mixedAxisArea": 0.0,
+    "distortedArea": 0.0,
+    "triangles": 448,
+    "degUvFaces": 0
+  }
+]

@@ -1,0 +1,402 @@
+[
+  {
+    "path": "architecture/flowers.glb",
+    "inputSha256": "4dd7b2ebb119fd73109264d145358c4188439d392ac83e042c085b526a4432f1",
+    "outputSha256": "49e2830137e284abaecf2438cb02a5dc94bb89968889c0f93333b36e5d5a155e",
+    "repairedPrimitive": 1,
+    "repairedFaces": 16,
+    "sourceAreaM2": 2.308280621373729,
+    "newMinUVArea": 0.027517551033344745,
+    "actualSharedEdgePatches": 8,
+    "patchCount": 8,
+    "allPositionNormalAndFaceOrderExact": true,
+    "unaffectedUvAndSourceImagesMaterialsExact": true,
+    "patches": [
+      {
+        "repairedFaces": [
+          0,
+          1
+        ],
+        "adjacentValidSourceFace": 4,
+        "actualSharedEdge": true,
+        "sharedEdgeM": 3.408207377257453,
+        "sourceGradientUvPerM": [
+          0.613334524493746,
+          0.4137653910852056
+        ],
+        "foldAngleRad": 1.570785125389055
+      },
+      {
+        "repairedFaces": [
+          2,
+          3
+        ],
+        "adjacentValidSourceFace": 12,
+        "actualSharedEdge": true,
+        "sharedEdgeM": 3.4082073754193294,
+        "sourceGradientUvPerM": [
+          0.6585892560613059,
+          0.44429493951978355
+        ],
+        "foldAngleRad": 1.5707955468482833
+      },
+      {
+        "repairedFaces": [
+          6,
+          7
+        ],
+        "adjacentValidSourceFace": 5,
+        "actualSharedEdge": true,
+        "sharedEdgeM": 5.5205589202563345,
+        "sourceGradientUvPerM": [
+          0.6133344901727887,
+          0.4137653811032159
+        ],
+        "foldAngleRad": 1.5707961665343322
+      },
+      {
+        "repairedFaces": [
+          8,
+          9
+        ],
+        "adjacentValidSourceFace": 4,
+        "actualSharedEdge": true,
+        "sharedEdgeM": 5.520558210857344,
+        "sourceGradientUvPerM": [
+          0.613334524493746,
+          0.4137653910852056
+        ],
+        "foldAngleRad": 1.5707962897777605
+      },
+      {
+        "repairedFaces": [
+          10,
+          11
+        ],
+        "adjacentValidSourceFace": 5,
+        "actualSharedEdge": true,
+        "sharedEdgeM": 3.4082073736112393,
+        "sourceGradientUvPerM": [
+          0.6133344901727887,
+          0.4137653811032159
+        ],
+        "foldAngleRad": 1.5707954818142826
+      },
+      {
+        "repairedFaces": [
+          14,
+          15
+        ],
+        "adjacentValidSourceFace": 12,
+        "actualSharedEdge": true,
+        "sharedEdgeM": 5.520558681848808,
+        "sourceGradientUvPerM": [
+          0.6585892560613059,
+          0.44429493951978355
+        ],
+        "foldAngleRad": 1.5707963018377633
+      },
+      {
+        "repairedFaces": [
+          16,
+          17
+        ],
+        "adjacentValidSourceFace": 13,
+        "actualSharedEdge": true,
+        "sharedEdgeM": 5.520559039460099,
+        "sourceGradientUvPerM": [
+          0.6585892906832427,
+          0.44429495392660495
+        ],
+        "foldAngleRad": 1.5707963011354849
+      },
+      {
+        "repairedFaces": [
+          18,
+          19
+        ],
+        "adjacentValidSourceFace": 13,
+        "actualSharedEdge": true,
+        "sharedEdgeM": 3.408207377257453,
+        "sourceGradientUvPerM": [
+          0.6585892906832427,
+          0.44429495392660495
+        ],
+        "foldAngleRad": 1.5707937892070662
+      }
+    ],
+    "sourceVertexCount": 40,
+    "newVertexCount": 40,
+    "newSplitVertices": 32
+  },
+  {
+    "path": "architecture/kyomanga.glb",
+    "inputSha256": "7a568993c3595f7aea1b0025341e04d1c363118277e1983d1b1343f8a0eba60e",
+    "outputSha256": "6a38a8e50c9146dfcf780a73b20292218fc86b6befc1019ad688e745e49f34dc",
+    "repairedPrimitive": 4,
+    "repairedFaces": 36,
+    "sourceAreaM2": 1.0701525024503311,
+    "newMinUVArea": 0.0010835694232689264,
+    "actualSharedEdgePatches": 18,
+    "patchCount": 18,
+    "allPositionNormalAndFaceOrderExact": true,
+    "unaffectedUvAndSourceImagesMaterialsExact": true,
+    "patches": [
+      {
+        "repairedFaces": [
+          14,
+          15
+        ],
+        "adjacentValidSourceFace": 2,
+        "actualSharedEdge": true,
+        "sharedEdgeM": 0.7617801725864434,
+        "sourceGradientUvPerM": [
+          1.186790209868446,
+          0.9700206359227375
+        ],
+        "foldAngleRad": 1.5707961191536843
+      },
+      {
+        "repairedFaces": [
+          22,
+          23
+        ],
+        "adjacentValidSourceFace": 18,
+        "actualSharedEdge": true,
+        "sharedEdgeM": 0.7617801725865926,
+        "sourceGradientUvPerM": [
+          1.1867902098682137,
+          0.9700206359227371
+        ],
+        "foldAngleRad": 1.5707961310804062
+      },
+      {
+        "repairedFaces": [
+          45,
+          46
+        ],
+        "adjacentValidSourceFace": 11,
+        "actualSharedEdge": true,
+        "sharedEdgeM": 0.14483070373535156,
+        "sourceGradientUvPerM": [
+          0.5904851017148757,
+          1.3087634617030803
+        ],
+        "foldAngleRad": 1.5707963106624818
+      },
+      {
+        "repairedFaces": [
+          47,
+          48
+        ],
+        "adjacentValidSourceFace": 9,
+        "actualSharedEdge": true,
+        "sharedEdgeM": 3.6947131156921404,
+        "sourceGradientUvPerM": [
+          0.45651265587945833,
+          1.0435073938198862
+        ],
+        "foldAngleRad": 1.5707958954734549
+      },
+      {
+        "repairedFaces": [
+          49,
+          50
+        ],
+        "adjacentValidSourceFace": 10,
+        "actualSharedEdge": true,
+        "sharedEdgeM": 0.14483070373535156,
+        "sourceGradientUvPerM": [
+          0.5904851017148757,
+          1.3087637703633468
+        ],
+        "foldAngleRad": 1.5707963106624818
+      },
+      {
+        "repairedFaces": [
+          51,
+          52
+        ],
+        "adjacentValidSourceFace": 10,
+        "actualSharedEdge": true,
+        "sharedEdgeM": 3.694713115692139,
+        "sourceGradientUvPerM": [
+          0.5904851017148757,
+          1.3087637703633468
+        ],
+        "foldAngleRad": 1.5707963267948966
+      },
+      {
+        "repairedFaces": [
+          53,
+          54
+        ],
+        "adjacentValidSourceFace": 34,
+        "actualSharedEdge": true,
+        "sharedEdgeM": 0.142525210986372,
+        "sourceGradientUvPerM": [
+          7.653635736280541,
+          0.7043727014187502
+        ],
+        "foldAngleRad": 1.570796245993251
+      },
+      {
+        "repairedFaces": [
+          55,
+          56
+        ],
+        "adjacentValidSourceFace": 33,
+        "actualSharedEdge": true,
+        "sharedEdgeM": 5.9013255834580685,
+        "sourceGradientUvPerM": [
+          7.653647084407621,
+          0.7043726871903442
+        ],
+        "foldAngleRad": 1.5707909395274842
+      },
+      {
+        "repairedFaces": [
+          57,
+          58
+        ],
+        "adjacentValidSourceFace": 33,
+        "actualSharedEdge": true,
+        "sharedEdgeM": 0.14252506196503856,
+        "sourceGradientUvPerM": [
+          7.653647084407621,
+          0.7043726871903442
+        ],
+        "foldAngleRad": 1.5707961247948228
+      },
+      {
+        "repairedFaces": [
+          59,
+          60
+        ],
+        "adjacentValidSourceFace": 31,
+        "actualSharedEdge": true,
+        "sharedEdgeM": 5.901325464248701,
+        "sourceGradientUvPerM": [
+          1.1323822031071769,
+          0.3521863507093749
+        ],
+        "foldAngleRad": 5.379566403063952e-06
+      },
+      {
+        "repairedFaces": [
+          61,
+          62
+        ],
+        "adjacentValidSourceFace": 41,
+        "actualSharedEdge": true,
+        "sharedEdgeM": 5.901324629783636,
+        "sourceGradientUvPerM": [
+          2.8432712287381094,
+          2.3438784583177745
+        ],
+        "foldAngleRad": 1.5707963267947616
+      },
+      {
+        "repairedFaces": [
+          63,
+          64
+        ],
+        "adjacentValidSourceFace": 41,
+        "actualSharedEdge": true,
+        "sharedEdgeM": 0.1776529699573979,
+        "sourceGradientUvPerM": [
+          2.8432712287381094,
+          2.3438784583177745
+        ],
+        "foldAngleRad": 1.5707962863940386
+      },
+      {
+        "repairedFaces": [
+          65,
+          66
+        ],
+        "adjacentValidSourceFace": 42,
+        "actualSharedEdge": true,
+        "sharedEdgeM": 5.901324033737185,
+        "sourceGradientUvPerM": [
+          2.8432702679519233,
+          2.3438784914737765
+        ],
+        "foldAngleRad": 1.5707949847474254
+      },
+      {
+        "repairedFaces": [
+          67,
+          68
+        ],
+        "adjacentValidSourceFace": 42,
+        "actualSharedEdge": true,
+        "sharedEdgeM": 0.17765286564842964,
+        "sourceGradientUvPerM": [
+          2.8432702679519233,
+          2.3438784914737765
+        ],
+        "foldAngleRad": 1.570796326794856
+      },
+      {
+        "repairedFaces": [
+          69,
+          70
+        ],
+        "adjacentValidSourceFace": 43,
+        "actualSharedEdge": true,
+        "sharedEdgeM": 5.687928676605226,
+        "sourceGradientUvPerM": [
+          3.2181753104414392,
+          2.506401238037018
+        ],
+        "foldAngleRad": 1.5707934541667785
+      },
+      {
+        "repairedFaces": [
+          71,
+          72
+        ],
+        "adjacentValidSourceFace": 44,
+        "actualSharedEdge": true,
+        "sharedEdgeM": 0.16599370539188385,
+        "sourceGradientUvPerM": [
+          3.218175310440562,
+          2.506401413546119
+        ],
+        "foldAngleRad": 1.5707962429617148
+      },
+      {
+        "repairedFaces": [
+          73,
+          74
+        ],
+        "adjacentValidSourceFace": 44,
+        "actualSharedEdge": true,
+        "sharedEdgeM": 5.687928676605249,
+        "sourceGradientUvPerM": [
+          3.218175310440562,
+          2.506401413546119
+        ],
+        "foldAngleRad": 1.5707940180038376
+      },
+      {
+        "repairedFaces": [
+          75,
+          76
+        ],
+        "adjacentValidSourceFace": 43,
+        "actualSharedEdge": true,
+        "sharedEdgeM": 0.1659933477647001,
+        "sourceGradientUvPerM": [
+          3.2181753104414392,
+          2.506401238037018
+        ],
+        "foldAngleRad": 1.5707963267948213
+      }
+    ],
+    "sourceVertexCount": 147,
+    "newVertexCount": 147,
+    "newSplitVertices": 72
+  }
+]

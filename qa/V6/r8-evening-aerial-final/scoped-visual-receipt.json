@@ -1,0 +1,294 @@
+{
+  "status": "PASS_SCOPED_ACTUAL_EVENING_AERIAL_CORRECTION",
+  "manifestSHA256": "b9f269be284039596aaa112638da1177b93c9fb4d486b03968586bb492573327",
+  "profileSHA256": "42f4b040aab6ffb125fbcafba2f50e54dd32bcad717988eb2f908294c0b0fae0",
+  "nativeReceiptSHA256": "b3aab251503cf4b6fd3cb0b393bee897f69ccb78768a33a4c384ca595e366b56",
+  "actualWideBrowserReportSHA256": "907695c3eacff9f28e81480f0705cbc84612fa344bd5c1ce3d72f4ea8aea09dc",
+  "actualWideBrowserPassed": true,
+  "actualOrdinaryRawReportSHA256": "f44fabf407ba3dd63ae351a759cc2d8a12192664d8defdc36917b8f49df6ad10",
+  "actualOrdinaryRawBrowserPassed": false,
+  "ordinaryTechnicalIndependentReceiptSHA256": "1a5e2b2a05fa4b6b1beea6b8137348c004e1dc72b2e20db1505c813602381ddd",
+  "ordinaryTechnicalStatus": "TECHNICAL_PASS_WITH_REDUNDANT_HARNESS_CHECK_EXPLAINED",
+  "actualVisualMetricsSHA256": "9e040e8e717fa5585cbcd5a95b0bc9161e1a824cfbc757a9bc4315e7f263e4e0",
+  "actualWideViewCount": 3,
+  "ordinaryPhotoCount": 6,
+  "actualVisualInspection": {
+    "scope": "Matched current actual wide and portrait gate, west horizon, high sky, reverse market and actual suzuran fixtures. Raw no-query ordinary browser photos, no hidden time or forced EV.",
+    "result": "Former unphysical broad orange veil no longer visibly obscures source walls, glazing or shaded road. Actual warm narrow sunset opening, illuminated left roofs and warm electric light globes remain; high sky gradient unchanged. No new broad visible seam in these inspected views.",
+    "remainingReferenceGaps": "Plain distant blank walls, existing low polygon/texture detail and pixel alias continue; no universal defect-free or Afterlight parity claim.",
+    "physicalIPhoneSafariTested": false
+  },
+  "metrics": [
+    {
+      "group": "wide",
+      "file": "01-actual-west-horizon.png",
+      "region": "west shadow façade interior",
+      "kind": "shadow",
+      "xyxy": [
+        337,
+        343,
+        455,
+        408
+      ],
+      "before": {
+        "rgbMedian": [
+          157.0,
+          117.0,
+          67.0
+        ],
+        "lumaMedian": 121.42179999999999,
+        "lumaP10P90": [
+          96.43099999999998,
+          152.40279999999998
+        ],
+        "warmChromaMedian": 0.269891278703995,
+        "orangePixelFraction": 0.9522816166883964,
+        "nearWhiteFraction": 0.0
+      },
+      "after": {
+        "rgbMedian": [
+          56.0,
+          55.0,
+          50.0
+        ],
+        "lumaMedian": 54.8516,
+        "lumaP10P90": [
+          37.3582,
+          78.3542
+        ],
+        "warmChromaMedian": 0.017316017316017316,
+        "orangePixelFraction": 0.0,
+        "nearWhiteFraction": 0.0
+      },
+      "deltaWarmChroma": -0.25257526138797765,
+      "deltaOrangeFraction": -0.9522816166883964,
+      "lumaRatio": 0.45174425020877634
+    },
+    {
+      "group": "wide",
+      "file": "01-actual-west-horizon.png",
+      "region": "west shaded road foreground",
+      "kind": "shadow",
+      "xyxy": [
+        244,
+        459,
+        416,
+        538
+      ],
+      "before": {
+        "rgbMedian": [
+          103.0,
+          79.0,
+          63.0
+        ],
+        "lumaMedian": 83.3349,
+        "lumaP10P90": [
+          74.471,
+          91.0194
+        ],
+        "warmChromaMedian": 0.15476190476190477,
+        "orangePixelFraction": 0.5310568148366206,
+        "nearWhiteFraction": 0.0
+      },
+      "after": {
+        "rgbMedian": [
+          65.0,
+          72.0,
+          79.0
+        ],
+        "lumaMedian": 71.2298,
+        "lumaP10P90": [
+          58.8728,
+          78.0894
+        ],
+        "warmChromaMedian": -0.06770833333333333,
+        "orangePixelFraction": 0.0,
+        "nearWhiteFraction": 0.0
+      },
+      "deltaWarmChroma": -0.22247023809523808,
+      "deltaOrangeFraction": -0.5310568148366206,
+      "lumaRatio": 0.8547415308592198
+    },
+    {
+      "group": "wide",
+      "file": "02-actual-west-open-sky.png",
+      "region": "western high open sky",
+      "kind": "sky",
+      "xyxy": [
+        260,
+        80,
+        510,
+        470
+      ],
+      "before": {
+        "rgbMedian": [
+          106.0,
+          123.0,
+          144.0
+        ],
+        "lumaMedian": 120.902,
+        "lumaP10P90": [
+          102.97019999999999,
+          153.6172
+        ],
+        "warmChromaMedian": -0.10270270270270271,
+        "orangePixelFraction": 0.0,
+        "nearWhiteFraction": 0.0
+      },
+      "after": {
+        "rgbMedian": [
+          106.0,
+          123.0,
+          144.0
+        ],
+        "lumaMedian": 120.902,
+        "lumaP10P90": [
+          102.97019999999999,
+          153.6172
+        ],
+        "warmChromaMedian": -0.10270270270270271,
+        "orangePixelFraction": 0.0,
+        "nearWhiteFraction": 0.0
+      },
+      "deltaWarmChroma": 0.0,
+      "deltaOrangeFraction": 0.0,
+      "lumaRatio": 1.0
+    },
+    {
+      "group": "ordinary",
+      "file": "06-alley-reverse.png",
+      "region": "reverse shaded asphalt",
+      "kind": "shadow",
+      "xyxy": [
+        80,
+        544,
+        320,
+        690
+      ],
+      "before": {
+        "rgbMedian": [
+          119.0,
+          86.0,
+          57.0
+        ],
+        "lumaMedian": 91.0664,
+        "lumaP10P90": [
+          73.66760000000001,
+          118.4704
+        ],
+        "warmChromaMedian": 0.22761194029850745,
+        "orangePixelFraction": 0.9040810502283105,
+        "nearWhiteFraction": 0.0
+      },
+      "after": {
+        "rgbMedian": [
+          42.0,
+          46.0,
+          50.0
+        ],
+        "lumaMedian": 45.4384,
+        "lumaP10P90": [
+          41.647,
+          62.28999999999999
+        ],
+        "warmChromaMedian": -0.047619047619047616,
+        "orangePixelFraction": 0.0,
+        "nearWhiteFraction": 0.0
+      },
+      "deltaWarmChroma": -0.27523098791755507,
+      "deltaOrangeFraction": -0.9040810502283105,
+      "lumaRatio": 0.4989590013440742
+    },
+    {
+      "group": "ordinary",
+      "file": "06-alley-reverse.png",
+      "region": "reverse green booth lower glazing",
+      "kind": "shadow",
+      "xyxy": [
+        242,
+        480,
+        317,
+        555
+      ],
+      "before": {
+        "rgbMedian": [
+          176.0,
+          131.0,
+          89.0
+        ],
+        "lumaMedian": 137.1042,
+        "lumaP10P90": [
+          127.8956,
+          150.71280000000002
+        ],
+        "warmChromaMedian": 0.22401847575057737,
+        "orangePixelFraction": 1.0,
+        "nearWhiteFraction": 0.0
+      },
+      "after": {
+        "rgbMedian": [
+          71.0,
+          78.0,
+          77.0
+        ],
+        "lumaMedian": 76.51180000000001,
+        "lumaP10P90": [
+          62.357,
+          95.79659999999998
+        ],
+        "warmChromaMedian": -0.024096385542168676,
+        "orangePixelFraction": 0.0,
+        "nearWhiteFraction": 0.0
+      },
+      "deltaWarmChroma": -0.24811486129274604,
+      "deltaOrangeFraction": -1.0,
+      "lumaRatio": 0.5580558436575977
+    },
+    {
+      "group": "ordinary",
+      "file": "04-physical-suzuran-lamp.png",
+      "region": "nearest actual warm luminaire globe",
+      "kind": "emitter",
+      "xyxy": [
+        94,
+        220,
+        123,
+        254
+      ],
+      "before": {
+        "rgbMedian": [
+          255.0,
+          237.0,
+          221.0
+        ],
+        "lumaMedian": 239.67159999999998,
+        "lumaP10P90": [
+          238.81199999999998,
+          240.45899999999997
+        ],
+        "warmChromaMedian": 0.047685834502103785,
+        "orangePixelFraction": 0.30730223123732253,
+        "nearWhiteFraction": 0.0
+      },
+      "after": {
+        "rgbMedian": [
+          255.0,
+          235.0,
+          218.0
+        ],
+        "lumaMedian": 238.02459999999996,
+        "lumaP10P90": [
+          225.38849999999996,
+          238.81199999999998
+        ],
+        "warmChromaMedian": 0.052259887005649715,
+        "orangePixelFraction": 0.8580121703853956,
+        "nearWhiteFraction": 0.0
+      },
+      "deltaWarmChroma": 0.004574052503545929,
+      "deltaOrangeFraction": 0.550709939148073,
+      "lumaRatio": 0.9931280969459877
+    }
+  ],
+  "browserReleased": true
+}

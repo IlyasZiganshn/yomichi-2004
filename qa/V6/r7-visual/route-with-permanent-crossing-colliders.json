@@ -1,0 +1,1969 @@
+{
+  "world": "actual source yomichi/v6-r7-day-pages/world.json",
+  "worldSha256": "054ae87b9c0dddfa3c1fff274452be944458589b189b03dc794560dd49acb421",
+  "ordinaryStart": [
+    -0.28,
+    14.15
+  ],
+  "permanentCrossingCollisionReceipt": {
+    "crossingSourceSHA256": "3f82dc0b0d64bfe91be2890349d0c7243174392d8978b13d16f253aa69745259",
+    "fenceRectangles": [
+      [
+        -27.82,
+        -15.95,
+        -3.82
+      ],
+      [
+        -27.82,
+        3.82,
+        15.95
+      ],
+      [
+        -31.65,
+        3.82,
+        15.95
+      ],
+      [
+        -31.65,
+        -15.95,
+        -10.8
+      ],
+      [
+        -31.65,
+        -4.1,
+        -3.77
+      ]
+    ],
+    "gatePivots": [
+      [
+        -3.5,
+        1.15,
+        -27.82
+      ],
+      [
+        3.6,
+        1.15,
+        -32
+      ]
+    ],
+    "staticCollisionRows": [
+      [
+        -9.885,
+        -27.82,
+        12.129999999999999,
+        0.08,
+        1.0,
+        0.0,
+        "crossing.js actual permanent flank fence"
+      ],
+      [
+        9.885,
+        -27.82,
+        12.129999999999999,
+        0.08,
+        1.0,
+        0.0,
+        "crossing.js actual permanent flank fence"
+      ],
+      [
+        9.885,
+        -31.65,
+        12.129999999999999,
+        0.08,
+        1.0,
+        0.0,
+        "crossing.js actual permanent flank fence"
+      ],
+      [
+        -13.375,
+        -31.65,
+        5.149999999999999,
+        0.08,
+        1.0,
+        0.0,
+        "crossing.js actual permanent flank fence"
+      ],
+      [
+        -3.9349999999999996,
+        -31.65,
+        0.3299999999999996,
+        0.08,
+        1.0,
+        0.0,
+        "crossing.js actual permanent flank fence"
+      ],
+      [
+        -3.5,
+        -27.82,
+        0.47,
+        0.46,
+        1.0,
+        0.0,
+        "crossing.js actual permanent cabinet envelope"
+      ],
+      [
+        3.5,
+        -27.82,
+        0.47,
+        0.46,
+        1.0,
+        0.0,
+        "crossing.js actual permanent cabinet envelope"
+      ],
+      [
+        -3.6,
+        -32,
+        0.47,
+        0.46,
+        1.0,
+        0.0,
+        "crossing.js actual permanent cabinet envelope"
+      ],
+      [
+        3.6,
+        -32,
+        0.47,
+        0.46,
+        1.0,
+        0.0,
+        "crossing.js actual permanent cabinet envelope"
+      ]
+    ],
+    "dynamicRailStateLiveOnly": true
+  },
+  "route": [
+    {
+      "label": "Aki old entrance",
+      "requested": [
+        -0.28,
+        14.15
+      ],
+      "walkGoal": [
+        -0.28,
+        14.15
+      ],
+      "offsetM": 0,
+      "heading": 0,
+      "waypoints": [
+        [
+          -0.28,
+          14.15
+        ]
+      ],
+      "plannedWalkMeters": 0.0
+    },
+    {
+      "label": "Old Hoshino studio approach",
+      "requested": [
+        0.0,
+        8.48
+      ],
+      "walkGoal": [
+        0.0,
+        8.48
+      ],
+      "offsetM": 0,
+      "heading": 1.5707963267948966,
+      "waypoints": [
+        [
+          0.0,
+          8.48
+        ]
+      ],
+      "plannedWalkMeters": 5.676909370423312
+    },
+    {
+      "label": "Aki west residential frontage",
+      "requested": [
+        -1.5,
+        5.8
+      ],
+      "walkGoal": [
+        -1.5,
+        5.8
+      ],
+      "offsetM": 0,
+      "heading": -1.5707963267948966,
+      "waypoints": [
+        [
+          -1.5,
+          5.8
+        ]
+      ],
+      "plannedWalkMeters": 3.071221255461743
+    },
+    {
+      "label": "Old street laundry / ramen",
+      "requested": [
+        0.0,
+        -5.0
+      ],
+      "walkGoal": [
+        0.0,
+        -5.0
+      ],
+      "offsetM": 0,
+      "heading": 1.5707963267948966,
+      "waypoints": [
+        [
+          0.0,
+          -5.0
+        ]
+      ],
+      "plannedWalkMeters": 10.90366910723175
+    },
+    {
+      "label": "Northern alley",
+      "requested": [
+        0.0,
+        -20.3
+      ],
+      "walkGoal": [
+        0.0,
+        -20.3
+      ],
+      "offsetM": 0,
+      "heading": 3.141592653589793,
+      "waypoints": [
+        [
+          0.0,
+          -20.3
+        ]
+      ],
+      "plannedWalkMeters": 15.3
+    },
+    {
+      "label": "Crossing southern gate",
+      "requested": [
+        0.0,
+        -26.3
+      ],
+      "walkGoal": [
+        0.0,
+        -26.3
+      ],
+      "offsetM": 0,
+      "heading": 0,
+      "waypoints": [
+        [
+          0.0,
+          -26.3
+        ]
+      ],
+      "plannedWalkMeters": 6.0
+    },
+    {
+      "label": "Crossing northern gate",
+      "requested": [
+        0.0,
+        -33.5
+      ],
+      "walkGoal": [
+        0.0,
+        -33.5
+      ],
+      "offsetM": 0,
+      "heading": 3.141592653589793,
+      "waypoints": [
+        [
+          0.0,
+          -33.5
+        ]
+      ],
+      "plannedWalkMeters": 7.199999999999999
+    },
+    {
+      "label": "Kosen workshop approach",
+      "requested": [
+        5.8,
+        -33.2
+      ],
+      "walkGoal": [
+        5.8,
+        -33.2
+      ],
+      "offsetM": 0,
+      "heading": 1.5707963267948966,
+      "waypoints": [
+        [
+          5.8,
+          -33.2
+        ]
+      ],
+      "plannedWalkMeters": 5.807753438292641
+    },
+    {
+      "label": "North east approach",
+      "requested": [
+        0.0,
+        -38.9
+      ],
+      "walkGoal": [
+        0.0,
+        -38.9
+      ],
+      "offsetM": 0,
+      "heading": 0,
+      "waypoints": [
+        [
+          4.160000000000217,
+          -34.15999999999849
+        ],
+        [
+          0.0,
+          -38.9
+        ]
+      ],
+      "plannedWalkMeters": 8.206915480991473
+    },
+    {
+      "label": "East residential bend",
+      "requested": [
+        3.05,
+        -41.05
+      ],
+      "walkGoal": [
+        3.05,
+        -41.05
+      ],
+      "offsetM": 0,
+      "heading": 0,
+      "waypoints": [
+        [
+          3.05,
+          -41.05
+        ]
+      ],
+      "plannedWalkMeters": 3.731621631409057
+    },
+    {
+      "label": "East lane middle",
+      "requested": [
+        3.45,
+        -46.5
+      ],
+      "walkGoal": [
+        3.45,
+        -46.5
+      ],
+      "offsetM": 0,
+      "heading": 1.5707963267948966,
+      "waypoints": [
+        [
+          3.45,
+          -46.5
+        ]
+      ],
+      "plannedWalkMeters": 5.464659184249283
+    },
+    {
+      "label": "East neck",
+      "requested": [
+        2.15,
+        -51.3
+      ],
+      "walkGoal": [
+        2.15,
+        -51.3
+      ],
+      "offsetM": 0,
+      "heading": 0,
+      "waypoints": [
+        [
+          2.15,
+          -51.3
+        ]
+      ],
+      "plannedWalkMeters": 4.97292670366254
+    },
+    {
+      "label": "Tada porch",
+      "requested": [
+        4.94,
+        -58.61
+      ],
+      "walkGoal": [
+        4.94,
+        -58.61
+      ],
+      "offsetM": 0,
+      "heading": 1.5707963267948966,
+      "waypoints": [
+        [
+          4.94,
+          -58.61
+        ]
+      ],
+      "plannedWalkMeters": 7.824333837458626
+    },
+    {
+      "label": "Tada porch return",
+      "requested": [
+        4.94,
+        -58.61
+      ],
+      "walkGoal": [
+        4.94,
+        -58.61
+      ],
+      "offsetM": 0,
+      "heading": 3.141592653589793,
+      "waypoints": [
+        [
+          4.94,
+          -58.61
+        ]
+      ],
+      "plannedWalkMeters": 0.0
+    },
+    {
+      "label": "North fruit front",
+      "requested": [
+        -1.15,
+        -61.8
+      ],
+      "walkGoal": [
+        -1.15,
+        -61.8
+      ],
+      "offsetM": 0,
+      "heading": 0,
+      "waypoints": [
+        [
+          -1.15,
+          -61.8
+        ]
+      ],
+      "plannedWalkMeters": 6.874896362855224
+    },
+    {
+      "label": "Komatsu open shop",
+      "requested": [
+        -2.02,
+        -65.9
+      ],
+      "walkGoal": [
+        -2.02,
+        -65.9
+      ],
+      "offsetM": 0,
+      "heading": 0,
+      "waypoints": [
+        [
+          -3.279999999999845,
+          -62.83999999999958
+        ],
+        [
+          -3.279999999999845,
+          -64.03999999999962
+        ],
+        [
+          -2.67999999999984,
+          -64.39999999999964
+        ],
+        [
+          -2.02,
+          -65.9
+        ]
+      ],
+      "plannedWalkMeters": 5.908831790138835
+    },
+    {
+      "label": "Komatsu return",
+      "requested": [
+        -1.15,
+        -61.8
+      ],
+      "walkGoal": [
+        -1.15,
+        -61.8
+      ],
+      "offsetM": 0,
+      "heading": 3.141592653589793,
+      "waypoints": [
+        [
+          -2.919999999999842,
+          -64.03999999999962
+        ],
+        [
+          -3.279999999999845,
+          -64.03999999999962
+        ],
+        [
+          -3.279999999999845,
+          -62.71999999999957
+        ],
+        [
+          -1.15,
+          -61.8
+        ]
+      ],
+      "plannedWalkMeters": 6.066495000336322
+    },
+    {
+      "label": "North market turn",
+      "requested": [
+        -8.1,
+        -62.5
+      ],
+      "walkGoal": [
+        -8.1,
+        -62.5
+      ],
+      "offsetM": 0,
+      "heading": 1.5707963267948966,
+      "waypoints": [
+        [
+          -8.1,
+          -62.5
+        ]
+      ],
+      "plannedWalkMeters": 6.985162847063767
+    },
+    {
+      "label": "Northern west lane",
+      "requested": [
+        -12.95,
+        -60.0
+      ],
+      "walkGoal": [
+        -12.95,
+        -60.0
+      ],
+      "offsetM": 0,
+      "heading": -1.5707963267948966,
+      "waypoints": [
+        [
+          -12.95,
+          -60.0
+        ]
+      ],
+      "plannedWalkMeters": 5.456418239101544
+    },
+    {
+      "label": "Moriyama pump apron",
+      "requested": [
+        -15.35,
+        -60.94
+      ],
+      "walkGoal": [
+        -15.35,
+        -60.94
+      ],
+      "offsetM": 0,
+      "heading": -1.5707963267948966,
+      "waypoints": [
+        [
+          -15.35,
+          -60.94
+        ]
+      ],
+      "plannedWalkMeters": 2.577518186162805
+    },
+    {
+      "label": "Moriyama service room",
+      "requested": [
+        -16.1,
+        -60.95
+      ],
+      "walkGoal": [
+        -16.1,
+        -60.95
+      ],
+      "offsetM": 0,
+      "heading": -1.5707963267948966,
+      "waypoints": [
+        [
+          -16.1,
+          -60.95
+        ]
+      ],
+      "plannedWalkMeters": 0.7500666637039689
+    },
+    {
+      "label": "Moriyama bench bay",
+      "requested": [
+        -19.08,
+        -59.425
+      ],
+      "walkGoal": [
+        -19.08,
+        -59.425
+      ],
+      "offsetM": 0,
+      "heading": -1.5707963267948966,
+      "waypoints": [
+        [
+          -17.439999999999962,
+          -60.919999999999504
+        ],
+        [
+          -19.08,
+          -59.425
+        ]
+      ],
+      "plannedWalkMeters": 3.5594853907261754
+    },
+    {
+      "label": "Moriyama door return",
+      "requested": [
+        -15.35,
+        -60.94
+      ],
+      "walkGoal": [
+        -15.35,
+        -60.94
+      ],
+      "offsetM": 0,
+      "heading": 1.5707963267948966,
+      "waypoints": [
+        [
+          -17.31999999999996,
+          -60.919999999999504
+        ],
+        [
+          -15.35,
+          -60.94
+        ]
+      ],
+      "plannedWalkMeters": 4.279349233227413
+    },
+    {
+      "label": "West north lane",
+      "requested": [
+        -12.7,
+        -59.0
+      ],
+      "walkGoal": [
+        -12.7,
+        -59.0
+      ],
+      "offsetM": 0,
+      "heading": 0,
+      "waypoints": [
+        [
+          -12.7,
+          -59.0
+        ]
+      ],
+      "plannedWalkMeters": 3.284219846478002
+    },
+    {
+      "label": "Weaver engawa",
+      "requested": [
+        -15.92,
+        -51.55
+      ],
+      "walkGoal": [
+        -15.92,
+        -51.55
+      ],
+      "offsetM": 0,
+      "heading": -1.5707963267948966,
+      "waypoints": [
+        [
+          -15.92,
+          -51.55
+        ]
+      ],
+      "plannedWalkMeters": 8.116088959591316
+    },
+    {
+      "label": "Weaver porch return",
+      "requested": [
+        -15.92,
+        -51.55
+      ],
+      "walkGoal": [
+        -15.92,
+        -51.55
+      ],
+      "offsetM": 0,
+      "heading": 1.5707963267948966,
+      "waypoints": [
+        [
+          -15.92,
+          -51.55
+        ]
+      ],
+      "plannedWalkMeters": 0.0
+    },
+    {
+      "label": "North west bend",
+      "requested": [
+        -12.5,
+        -44.0
+      ],
+      "walkGoal": [
+        -12.5,
+        -44.0
+      ],
+      "offsetM": 0,
+      "heading": 3.141592653589793,
+      "waypoints": [
+        [
+          -12.5,
+          -44.0
+        ]
+      ],
+      "plannedWalkMeters": 8.288479957145336
+    },
+    {
+      "label": "West rail approach",
+      "requested": [
+        -11.48,
+        -39.67
+      ],
+      "walkGoal": [
+        -11.48,
+        -39.67
+      ],
+      "offsetM": 0,
+      "heading": 1.5707963267948966,
+      "waypoints": [
+        [
+          -11.48,
+          -39.67
+        ]
+      ],
+      "plannedWalkMeters": 4.448516606690368
+    },
+    {
+      "label": "North rail forecourt",
+      "requested": [
+        -6.5,
+        -39.08
+      ],
+      "walkGoal": [
+        -6.5,
+        -39.08
+      ],
+      "offsetM": 0,
+      "heading": 1.5707963267948966,
+      "waypoints": [
+        [
+          -6.5,
+          -39.08
+        ]
+      ],
+      "plannedWalkMeters": 5.014828013003039
+    },
+    {
+      "label": "Crossing north return",
+      "requested": [
+        0.0,
+        -33.2
+      ],
+      "walkGoal": [
+        0.0,
+        -33.2
+      ],
+      "offsetM": 0,
+      "heading": 3.141592653589793,
+      "waypoints": [
+        [
+          0.0,
+          -33.2
+        ]
+      ],
+      "plannedWalkMeters": 8.76495293769453
+    },
+    {
+      "label": "Crossing south return",
+      "requested": [
+        0.0,
+        -25.7
+      ],
+      "walkGoal": [
+        0.0,
+        -25.7
+      ],
+      "offsetM": 0,
+      "heading": 3.141592653589793,
+      "waypoints": [
+        [
+          0.0,
+          -25.7
+        ]
+      ],
+      "plannedWalkMeters": 7.5000000000000036
+    },
+    {
+      "label": "Aki mixed street",
+      "requested": [
+        0.0,
+        0.0
+      ],
+      "walkGoal": [
+        0.0,
+        0.0
+      ],
+      "offsetM": 0,
+      "heading": 3.141592653589793,
+      "waypoints": [
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "plannedWalkMeters": 25.7
+    },
+    {
+      "label": "Hoshino studio door",
+      "requested": [
+        4.47,
+        8.48
+      ],
+      "walkGoal": [
+        4.47,
+        8.48
+      ],
+      "offsetM": 0,
+      "heading": 0,
+      "waypoints": [
+        [
+          0.800000000000189,
+          3.400000000002933
+        ],
+        [
+          3.440000000000211,
+          8.440000000003124
+        ],
+        [
+          4.47,
+          8.48
+        ]
+      ],
+      "plannedWalkMeters": 10.213195649464012
+    },
+    {
+      "label": "Hoshino actual public counter",
+      "requested": [
+        4.47,
+        6.33
+      ],
+      "walkGoal": [
+        4.47,
+        6.33
+      ],
+      "offsetM": 0,
+      "heading": 0,
+      "waypoints": [
+        [
+          4.47,
+          6.33
+        ]
+      ],
+      "plannedWalkMeters": 2.1500000000000004
+    },
+    {
+      "label": "Hoshino exit",
+      "requested": [
+        4.47,
+        8.48
+      ],
+      "walkGoal": [
+        4.47,
+        8.48
+      ],
+      "offsetM": 0,
+      "heading": 3.141592653589793,
+      "waypoints": [
+        [
+          4.47,
+          8.48
+        ]
+      ],
+      "plannedWalkMeters": 2.1500000000000004
+    },
+    {
+      "label": "Main Aki south junction",
+      "requested": [
+        0.0,
+        23.95
+      ],
+      "walkGoal": [
+        0.0,
+        23.95
+      ],
+      "offsetM": 0,
+      "heading": 1.5707963267948966,
+      "waypoints": [
+        [
+          2.720000000000205,
+          9.520000000003165
+        ],
+        [
+          0.0,
+          23.95
+        ]
+      ],
+      "plannedWalkMeters": 16.71982353567696
+    },
+    {
+      "label": "Trade market spawn",
+      "requested": [
+        10.6,
+        23.95
+      ],
+      "walkGoal": [
+        10.6,
+        23.95
+      ],
+      "offsetM": 0,
+      "heading": 1.5707963267948966,
+      "waypoints": [
+        [
+          10.6,
+          23.95
+        ]
+      ],
+      "plannedWalkMeters": 10.6
+    },
+    {
+      "label": "Kitahashi gate map",
+      "requested": [
+        13.6,
+        23.05
+      ],
+      "walkGoal": [
+        13.6,
+        23.05
+      ],
+      "offsetM": 0,
+      "heading": 0,
+      "waypoints": [
+        [
+          13.6,
+          23.05
+        ]
+      ],
+      "plannedWalkMeters": 3.1320919526731648
+    },
+    {
+      "label": "Flower garden authored route 01",
+      "requested": [
+        12.29,
+        23.62
+      ],
+      "walkGoal": [
+        12.29,
+        23.62
+      ],
+      "offsetM": 0,
+      "heading": null,
+      "waypoints": [
+        [
+          12.29,
+          23.62
+        ]
+      ],
+      "plannedWalkMeters": 1.4286357128393514
+    },
+    {
+      "label": "Flower garden authored route 02",
+      "requested": [
+        12.53,
+        22.22
+      ],
+      "walkGoal": [
+        12.53,
+        22.22
+      ],
+      "offsetM": 0,
+      "heading": null,
+      "waypoints": [
+        [
+          12.53,
+          22.22
+        ]
+      ],
+      "plannedWalkMeters": 1.4204224723651784
+    },
+    {
+      "label": "Flower garden authored route 03",
+      "requested": [
+        12.46,
+        21.34
+      ],
+      "walkGoal": [
+        12.46,
+        21.34
+      ],
+      "offsetM": 0,
+      "heading": null,
+      "waypoints": [
+        [
+          12.46,
+          21.34
+        ]
+      ],
+      "plannedWalkMeters": 0.8827797007181339
+    },
+    {
+      "label": "Flower garden authored route 04",
+      "requested": [
+        13.13,
+        20.88
+      ],
+      "walkGoal": [
+        13.13,
+        20.88
+      ],
+      "offsetM": 0,
+      "heading": null,
+      "waypoints": [
+        [
+          13.13,
+          20.88
+        ]
+      ],
+      "plannedWalkMeters": 0.8127115109311549
+    },
+    {
+      "label": "Flower garden authored route 05",
+      "requested": [
+        13.17,
+        19.86
+      ],
+      "walkGoal": [
+        13.17,
+        19.86
+      ],
+      "offsetM": 0,
+      "heading": null,
+      "waypoints": [
+        [
+          13.17,
+          19.86
+        ]
+      ],
+      "plannedWalkMeters": 1.020784012413987
+    },
+    {
+      "label": "Flower garden authored route 06",
+      "requested": [
+        13.18,
+        18.35
+      ],
+      "walkGoal": [
+        13.18,
+        18.35
+      ],
+      "offsetM": 0,
+      "heading": null,
+      "waypoints": [
+        [
+          13.18,
+          18.35
+        ]
+      ],
+      "plannedWalkMeters": 1.5100331122197268
+    },
+    {
+      "label": "Flower garden authored route 07",
+      "requested": [
+        13.18,
+        15.22
+      ],
+      "walkGoal": [
+        13.18,
+        15.22
+      ],
+      "offsetM": 0,
+      "heading": null,
+      "waypoints": [
+        [
+          13.18,
+          15.22
+        ]
+      ],
+      "plannedWalkMeters": 3.130000000000001
+    },
+    {
+      "label": "Flower garden authored route 08",
+      "requested": [
+        13.04,
+        14.22
+      ],
+      "walkGoal": [
+        13.04,
+        14.22
+      ],
+      "offsetM": 0,
+      "heading": null,
+      "waypoints": [
+        [
+          13.04,
+          14.22
+        ]
+      ],
+      "plannedWalkMeters": 1.009752444909147
+    },
+    {
+      "label": "Flower garden authored route 09",
+      "requested": [
+        12.65,
+        12.8
+      ],
+      "walkGoal": [
+        12.65,
+        12.8
+      ],
+      "offsetM": 0,
+      "heading": null,
+      "waypoints": [
+        [
+          12.65,
+          12.8
+        ]
+      ],
+      "plannedWalkMeters": 1.4725827650763808
+    },
+    {
+      "label": "Flower garden authored route 10",
+      "requested": [
+        12.62,
+        11.36
+      ],
+      "walkGoal": [
+        12.62,
+        11.36
+      ],
+      "offsetM": 0,
+      "heading": null,
+      "waypoints": [
+        [
+          12.62,
+          11.36
+        ]
+      ],
+      "plannedWalkMeters": 1.4403124660989377
+    },
+    {
+      "label": "Flower garden authored route 11",
+      "requested": [
+        12.61,
+        10.23
+      ],
+      "walkGoal": [
+        12.61,
+        10.23
+      ],
+      "offsetM": 0,
+      "heading": null,
+      "waypoints": [
+        [
+          12.61,
+          10.23
+        ]
+      ],
+      "plannedWalkMeters": 1.1300442469213308
+    },
+    {
+      "label": "Flower garden authored route 12",
+      "requested": [
+        12.97,
+        9.36
+      ],
+      "walkGoal": [
+        12.97,
+        9.36
+      ],
+      "offsetM": 0,
+      "heading": null,
+      "waypoints": [
+        [
+          12.97,
+          9.36
+        ]
+      ],
+      "plannedWalkMeters": 0.9415412895885144
+    },
+    {
+      "label": "Flower garden authored route 13",
+      "requested": [
+        14.0,
+        8.75
+      ],
+      "walkGoal": [
+        14.0,
+        8.75
+      ],
+      "offsetM": 0,
+      "heading": null,
+      "waypoints": [
+        [
+          14.0,
+          8.75
+        ]
+      ],
+      "plannedWalkMeters": 1.1970797801316326
+    },
+    {
+      "label": "Flower garden authored route 14",
+      "requested": [
+        16.12,
+        8.75
+      ],
+      "walkGoal": [
+        16.12,
+        8.75
+      ],
+      "offsetM": 0,
+      "heading": null,
+      "waypoints": [
+        [
+          16.12,
+          8.75
+        ]
+      ],
+      "plannedWalkMeters": 2.120000000000001
+    },
+    {
+      "label": "Flower garden authored route 15",
+      "requested": [
+        18.02,
+        8.75
+      ],
+      "walkGoal": [
+        18.02,
+        8.75
+      ],
+      "offsetM": 0,
+      "heading": null,
+      "waypoints": [
+        [
+          18.02,
+          8.75
+        ]
+      ],
+      "plannedWalkMeters": 1.8999999999999986
+    },
+    {
+      "label": "Flower garden authored route 16",
+      "requested": [
+        19.12,
+        9.04
+      ],
+      "walkGoal": [
+        19.12,
+        9.04
+      ],
+      "offsetM": 0,
+      "heading": null,
+      "waypoints": [
+        [
+          19.12,
+          9.04
+        ]
+      ],
+      "plannedWalkMeters": 1.1375851616472512
+    },
+    {
+      "label": "Flower garden authored route 17",
+      "requested": [
+        20.02,
+        10.04
+      ],
+      "walkGoal": [
+        20.02,
+        10.04
+      ],
+      "offsetM": 0,
+      "heading": null,
+      "waypoints": [
+        [
+          20.02,
+          10.04
+        ]
+      ],
+      "plannedWalkMeters": 1.34536240470737
+    },
+    {
+      "label": "Flower garden authored route 18",
+      "requested": [
+        20.44,
+        11.5
+      ],
+      "walkGoal": [
+        20.44,
+        11.5
+      ],
+      "offsetM": 0,
+      "heading": null,
+      "waypoints": [
+        [
+          20.44,
+          11.5
+        ]
+      ],
+      "plannedWalkMeters": 1.5192103211866368
+    },
+    {
+      "label": "Flower garden authored route 19",
+      "requested": [
+        20.45,
+        14.59
+      ],
+      "walkGoal": [
+        20.45,
+        14.59
+      ],
+      "offsetM": 0,
+      "heading": null,
+      "waypoints": [
+        [
+          20.45,
+          14.59
+        ]
+      ],
+      "plannedWalkMeters": 3.090016181187406
+    },
+    {
+      "label": "Flower garden authored route 20",
+      "requested": [
+        20.13,
+        16.02
+      ],
+      "walkGoal": [
+        20.13,
+        16.02
+      ],
+      "offsetM": 0,
+      "heading": null,
+      "waypoints": [
+        [
+          20.13,
+          16.02
+        ]
+      ],
+      "plannedWalkMeters": 1.465366848267013
+    },
+    {
+      "label": "Flower garden authored route 21",
+      "requested": [
+        20.12,
+        17.64
+      ],
+      "walkGoal": [
+        20.12,
+        17.64
+      ],
+      "offsetM": 0,
+      "heading": null,
+      "waypoints": [
+        [
+          20.12,
+          17.64
+        ]
+      ],
+      "plannedWalkMeters": 1.6200308639035255
+    },
+    {
+      "label": "Flower garden authored route 22",
+      "requested": [
+        20.42,
+        19.34
+      ],
+      "walkGoal": [
+        20.42,
+        19.34
+      ],
+      "offsetM": 0,
+      "heading": null,
+      "waypoints": [
+        [
+          20.42,
+          19.34
+        ]
+      ],
+      "plannedWalkMeters": 1.7262676501632064
+    },
+    {
+      "label": "Flower garden authored route 23",
+      "requested": [
+        20.92,
+        20.3
+      ],
+      "walkGoal": [
+        20.92,
+        20.3
+      ],
+      "offsetM": 0,
+      "heading": null,
+      "waypoints": [
+        [
+          20.92,
+          20.3
+        ]
+      ],
+      "plannedWalkMeters": 1.0824047302187854
+    },
+    {
+      "label": "Flower garden authored route 24",
+      "requested": [
+        21.41,
+        21.38
+      ],
+      "walkGoal": [
+        21.41,
+        21.38
+      ],
+      "offsetM": 0,
+      "heading": null,
+      "waypoints": [
+        [
+          21.41,
+          21.38
+        ]
+      ],
+      "plannedWalkMeters": 1.1859595271340395
+    },
+    {
+      "label": "Flower garden authored route 25",
+      "requested": [
+        21.52,
+        23.77
+      ],
+      "walkGoal": [
+        21.52,
+        23.77
+      ],
+      "offsetM": 0,
+      "heading": null,
+      "waypoints": [
+        [
+          21.52,
+          23.77
+        ]
+      ],
+      "plannedWalkMeters": 2.3925300416086737
+    },
+    {
+      "label": "East market front",
+      "requested": [
+        18.0,
+        23.95
+      ],
+      "walkGoal": [
+        18.0,
+        23.95
+      ],
+      "offsetM": 0,
+      "heading": 1.5707963267948966,
+      "waypoints": [
+        [
+          18.0,
+          23.95
+        ]
+      ],
+      "plannedWalkMeters": 3.524599268001966
+    },
+    {
+      "label": "Green public phone booth",
+      "requested": [
+        25.45,
+        22.18
+      ],
+      "walkGoal": [
+        25.45,
+        22.18
+      ],
+      "offsetM": 0,
+      "heading": 0,
+      "waypoints": [
+        [
+          25.40000000000039,
+          23.08000000000368
+        ],
+        [
+          25.45,
+          22.18
+        ]
+      ],
+      "plannedWalkMeters": 8.35235419914539
+    },
+    {
+      "label": "Trading alley centre",
+      "requested": [
+        31.48,
+        23.95
+      ],
+      "walkGoal": [
+        31.48,
+        23.95
+      ],
+      "offsetM": 0,
+      "heading": 1.5707963267948966,
+      "waypoints": [
+        [
+          25.6400000000004,
+          22.720000000003665
+        ],
+        [
+          31.48,
+          23.95
+        ]
+      ],
+      "plannedWalkMeters": 6.540574529493227
+    },
+    {
+      "label": "Second street shop",
+      "requested": [
+        39.4,
+        24.1
+      ],
+      "walkGoal": [
+        39.4,
+        24.1
+      ],
+      "offsetM": 0,
+      "heading": 1.5707963267948966,
+      "waypoints": [
+        [
+          39.4,
+          24.1
+        ]
+      ],
+      "plannedWalkMeters": 7.9214203271888035
+    },
+    {
+      "label": "Trading alley snack machines",
+      "requested": [
+        43.1,
+        23.95
+      ],
+      "walkGoal": [
+        43.1,
+        23.95
+      ],
+      "offsetM": 0,
+      "heading": 1.5707963267948966,
+      "waypoints": [
+        [
+          43.1,
+          23.95
+        ]
+      ],
+      "plannedWalkMeters": 3.703039292257108
+    },
+    {
+      "label": "Merchant alley door",
+      "requested": [
+        56.19,
+        18.81
+      ],
+      "walkGoal": [
+        56.19,
+        18.81
+      ],
+      "offsetM": 0,
+      "heading": 0,
+      "waypoints": [
+        [
+          54.08000000000064,
+          22.240000000003647
+        ],
+        [
+          56.84000000000066,
+          20.320000000003574
+        ],
+        [
+          56.72000000000065,
+          19.480000000003542
+        ],
+        [
+          56.19,
+          18.81
+        ]
+      ],
+      "plannedWalkMeters": 16.177311622657633
+    },
+    {
+      "label": "Merchant actual tatami interior",
+      "requested": [
+        57.16,
+        18.55
+      ],
+      "walkGoal": [
+        57.16,
+        18.55
+      ],
+      "offsetM": 0,
+      "heading": 0,
+      "waypoints": [
+        [
+          57.16,
+          18.55
+        ]
+      ],
+      "plannedWalkMeters": 1.0042410069301078
+    },
+    {
+      "label": "Merchant exit",
+      "requested": [
+        56.19,
+        18.81
+      ],
+      "walkGoal": [
+        56.19,
+        18.81
+      ],
+      "offsetM": 0,
+      "heading": 3.141592653589793,
+      "waypoints": [
+        [
+          56.19,
+          18.81
+        ]
+      ],
+      "plannedWalkMeters": 1.0042410069301078
+    },
+    {
+      "label": "East trail endpoint",
+      "requested": [
+        61.4,
+        23.95
+      ],
+      "walkGoal": [
+        61.4,
+        23.95
+      ],
+      "offsetM": 0,
+      "heading": -1.5707963267948966,
+      "waypoints": [
+        [
+          60.80000000000069,
+          23.6800000000037
+        ],
+        [
+          61.4,
+          23.95
+        ]
+      ],
+      "plannedWalkMeters": 7.363844296833064
+    },
+    {
+      "label": "Trade alley reverse",
+      "requested": [
+        54.0,
+        23.95
+      ],
+      "walkGoal": [
+        54.0,
+        23.95
+      ],
+      "offsetM": 0,
+      "heading": -1.5707963267948966,
+      "waypoints": [
+        [
+          54.0,
+          23.95
+        ]
+      ],
+      "plannedWalkMeters": 7.399999999999999
+    },
+    {
+      "label": "Return central lane",
+      "requested": [
+        12.0,
+        23.95
+      ],
+      "walkGoal": [
+        12.0,
+        23.95
+      ],
+      "offsetM": 0,
+      "heading": -1.5707963267948966,
+      "waypoints": [
+        [
+          12.0,
+          23.95
+        ]
+      ],
+      "plannedWalkMeters": 42.0
+    }
+  ],
+  "blockedGoals": [],
+  "actionReachability": [
+    {
+      "label": "Осмотреть переулок",
+      "target": [
+        2,
+        -20.9
+      ],
+      "reachable": true,
+      "eye": [
+        2.000000000000199,
+        -20.95999999999799
+      ],
+      "distanceM": 0.05999999999799144,
+      "allowedRangeM": 2.1
+    },
+    {
+      "label": "Осмотреть жилую улицу",
+      "target": [
+        -2.1,
+        6.21
+      ],
+      "reachable": true,
+      "eye": [
+        -2.079999999999835,
+        6.160000000003038
+      ],
+      "distanceM": 0.053851648068585924,
+      "allowedRangeM": 2.3
+    },
+    {
+      "label": "Забрать отпечатки",
+      "target": [
+        4.82,
+        5.04
+      ],
+      "reachable": true,
+      "eye": [
+        4.640000000000221,
+        5.080000000002997
+      ],
+      "distanceM": 0.18439088914629254,
+      "allowedRangeM": 1.65
+    },
+    {
+      "label": "Прочесть обеденное меню",
+      "target": [
+        -4.42,
+        -2.0349999999999997
+      ],
+      "reachable": true,
+      "eye": [
+        -4.239999999999853,
+        -1.9999999999972715
+      ],
+      "distanceM": 0.18337120820958766,
+      "allowedRangeM": 1.65
+    },
+    {
+      "label": "Осмотреть мастерскую",
+      "target": [
+        -3.79,
+        10.915
+      ],
+      "reachable": true,
+      "eye": [
+        -3.639999999999848,
+        10.96000000000322
+      ],
+      "distanceM": 0.15660459763472948,
+      "allowedRangeM": 1.65
+    },
+    {
+      "label": "Прочесть объявление",
+      "target": [
+        4.16,
+        -8.525
+      ],
+      "reachable": true,
+      "eye": [
+        4.160000000000217,
+        -8.479999999997517
+      ],
+      "distanceM": 0.045000000002483276,
+      "allowedRangeM": 1.65
+    },
+    {
+      "label": "Выбрать напиток",
+      "target": [
+        3.67,
+        -3.4624999999999995
+      ],
+      "reachable": true,
+      "eye": [
+        3.440000000000211,
+        -3.439999999997326
+      ],
+      "distanceM": 0.23109792296778275,
+      "allowedRangeM": 1.45
+    },
+    {
+      "label": "Заглянуть в мастерскую",
+      "target": [
+        7.09,
+        -33.2
+      ],
+      "reachable": true,
+      "eye": [
+        6.200000000000234,
+        -33.199999999998454
+      ],
+      "distanceM": 0.8899999999997661,
+      "allowedRangeM": 1.4
+    },
+    {
+      "label": "Рассмотреть августовский прилавок",
+      "target": [
+        -1.15,
+        -62.72
+      ],
+      "reachable": true,
+      "eye": [
+        -1.119999999999827,
+        -62.71999999999957
+      ],
+      "distanceM": 0.030000000000173,
+      "allowedRangeM": 1.6
+    },
+    {
+      "label": "Подкачать велосипед",
+      "target": [
+        -16.034,
+        -60.945
+      ],
+      "reachable": true,
+      "eye": [
+        -15.99999999999995,
+        -60.919999999999504
+      ],
+      "distanceM": 0.04220189569235139,
+      "allowedRangeM": 1.37
+    },
+    {
+      "label": "Рассмотреть карту квартала",
+      "target": [
+        13.6,
+        21.88
+      ],
+      "reachable": true,
+      "eye": [
+        13.640000000000299,
+        22.000000000003638
+      ],
+      "distanceM": 0.12649110641028205,
+      "allowedRangeM": 1.7
+    },
+    {
+      "label": "Рассмотреть прилавок лавки",
+      "target": [
+        31.48,
+        21.49
+      ],
+      "reachable": true,
+      "eye": [
+        31.520000000000444,
+        21.640000000003624
+      ],
+      "distanceM": 0.15524174696621793,
+      "allowedRangeM": 1.47
+    },
+    {
+      "label": "Снять трубку уличного телефона",
+      "target": [
+        25.45,
+        22.04
+      ],
+      "reachable": true,
+      "eye": [
+        25.40000000000039,
+        22.000000000003638
+      ],
+      "distanceM": 0.06403124237175072,
+      "allowedRangeM": 1.28
+    },
+    {
+      "label": "Рассмотреть токонома",
+      "target": [
+        56.05,
+        17.56
+      ],
+      "reachable": true,
+      "eye": [
+        56.000000000000654,
+        17.56000000000347
+      ],
+      "distanceM": 0.04999999999934346,
+      "allowedRangeM": 1.5
+    },
+    {
+      "label": "Прочесть указатель в цветочный двор",
+      "target": [
+        11.97,
+        21.06
+      ],
+      "reachable": true,
+      "eye": [
+        11.960000000000278,
+        21.160000000003606
+      ],
+      "distanceM": 0.10049875621477083,
+      "allowedRangeM": 1.3
+    },
+    {
+      "label": "Посмотреть расписание полива",
+      "target": [
+        20.7,
+        10.54
+      ],
+      "reachable": true,
+      "eye": [
+        20.60000000000035,
+        10.480000000003201
+      ],
+      "distanceM": 0.11661903789495807,
+      "allowedRangeM": 1.4
+    }
+  ],
+  "nonpublicDiagnosticRooms": [
+    {
+      "label": "Tada kitchen",
+      "probe": [
+        6.79,
+        -57.96
+      ],
+      "status": "intentionally nonpublic diagnostic/capture viewpoint",
+      "geometryOwnerConfirmation": "actual private family room behind entrance; public verandah remains walkable"
+    },
+    {
+      "label": "Komatsu stock room",
+      "probe": [
+        -4.26,
+        -69.45
+      ],
+      "status": "intentionally nonpublic diagnostic/capture viewpoint",
+      "geometryOwnerConfirmation": "staff-only receiving room behind public sales counter"
+    },
+    {
+      "label": "Weaver loom room",
+      "probe": [
+        -17.46,
+        -52.16
+      ],
+      "status": "intentionally nonpublic diagnostic/capture viewpoint",
+      "geometryOwnerConfirmation": "private historic family loom room behind real entry"
+    },
+    {
+      "label": "Weaver recess",
+      "probe": [
+        -18.59,
+        -50.07
+      ],
+      "status": "intentionally nonpublic diagnostic/capture viewpoint",
+      "geometryOwnerConfirmation": "private domestic timber recess, viewed from engawa/window"
+    }
+  ],
+  "upperDiagnosticOnly": [
+    {
+      "position": [
+        7.01,
+        3.96,
+        -58.28
+      ],
+      "label": "Tada upper family room"
+    }
+  ],
+  "plannedRouteMeters": 385.67346997458793,
+  "staticallyConnected": true,
+  "reusedExactGeometryRouteFromWorldSha256": "ea2e5bd1ba4f83a185d554117da03f992d67d90fac7dbcee5d78b5aefca2ef06",
+  "exactCollisionAndActionRangeTopologyIdentical": true,
+  "physicalTopologySha256": "fde1d4ac0ef7dadf37346b894f055e0f8800b6be3f96d31f343f759be7dc628d",
+  "routeCorrection": "Exact runtime permanent crossing fence/cabinet rectangles plus analytic swept segment against expanded world-solids AABBs (fine 1cm district union), all legitimate goals and 16 actions unchanged vs corrected V1. Dynamic gates still actual live. Kosen public eye moved correctly."
+}

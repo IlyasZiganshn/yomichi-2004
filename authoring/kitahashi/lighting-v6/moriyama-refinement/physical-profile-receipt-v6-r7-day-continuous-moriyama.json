@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "status": "PASS",
+  "profileSHA256": "4658d2ea090c6d2261b825e6b79baa2d95c9cedf8bbd3a176a1d487d90655a2e",
+  "kind": "day",
+  "nativeInputDigest": "ea9afb33245f772fe9ec57d74860df0fbfdcd6fece4d4454e780b202f4c6e2a0",
+  "canonicalGeometry": "a54527b526373460a9831ea0b1e4cc8842052a755ee88ed276d73863420d755e",
+  "staticGeometrySHA256": "8f471dcee4c1f5cfb4bd4612049d6a176113d973b3ecfcb5e5d9e8bfe10d8e55",
+  "contactAtlasAccepted": true,
+  "nativeFineWallsAccepted": true,
+  "nativeFineWallsReportSHA256": "95ef3612174c26108a487ae0ab13fd39cc8a130c47279a0bdf2fc817048d3fe8",
+  "nativeReports": {
+    "native-solver-report.json": "bb02cac592099662a0392032f5a9b55c86adcaed78036b647c4ecf20dabb840a",
+    "main/capture-report.json": "9a34841bb545b324b038c4a5417d942bd395da9953ef8b6f23a221b8e2cfc9e4",
+    "main/optical-lock.json": "e1fad9f66b3110dfe749405498a507d190312eb97f7089172885d521242b9fb4",
+    "legacy/legacy-field-report.json": "37ee0707e8159748025f1009c0973fac1e3eb91c946dab873b715ddb867a298c",
+    "compat/compat-report.json": "4fc186d8227ac00e8f9f76da2e15ada7a3904a475675b6015501ee3367d4a850",
+    "legacy-sun/ground-report.json": "96c4cb00f4e0a86cb9b508939659bb5a632e025502b26676867c22a52a291e4f",
+    "mixed-sun/mixed-ground-report.json": "b4fdb0600f1ea86311b36d22ef5cef691933a62f3cc9e97f8f42c062bd7722a9"
+  },
+  "files": {
+    "light.bin.gz": "b667793291a148c376f518bba04bf9883b1e4c547a8367eedde974cf58471fd7",
+    "leaf-back.bin.gz": "ab5cca556ddcf9c0d30dba87cde8cf5f8b62b23625fc910ad8ad36b7170ed0aa",
+    "surface-field.bin.gz": "c0d324f3ceba81b43d2e8800022d6d1ad6f66de26f49a25e223eb841202d9a13",
+    "probe.json": "b61e46a35312cddd26fb7ecf5fa6cb44e3f5f60376ae785b1759ff79481079f3",
+    "probe.bin.gz": "3be29384db43a4dbf7e608d7d37e65a06cbcdf5d6b485f38c939b6862a0d42bb",
+    "rough-ibl.bin.gz": "c57b7d7a1b0cbab7004e0fc362894db1c31222d55a06d03b1229a55c7c337fa5",
+    "rolling/rail-field.bin.gz": "5eae459baee3a0e229ba3fe182758a0f52340346d3346959db4f893dc2c4c7e7",
+    "rolling/rail-sun-volume.bin.gz": "a810122857a56255695dcc398a8f25cf8f2beb4aebb2b8058bbe163b359731a1",
+    "dc-ggx.bin.gz": "769d922ed9a43c0536e9a58a98a539530cb3d4c4000aa9b1d26993c071529f90",
+    "imports/ground-receivers.bin.gz": "602d4358679dc96b58cc7dd3bf2aac8208dde715707f64270b36f7e712df4bc9",
+    "imports/irradiance.json": "229dbb6cc5c3eec21210101dd1f9616d040fca658b35dcae511491c201f53140",
+    "imports/district-specular.bin.gz": "e10b551c54ac11104109da4fd0a8f8ed60cee5b3d5bc50b9d567a4821715c557",
+    "imports/contact-atlas.json": "5185484b2c7bd19a78c04c72d29d9c41aa6ce856e887136f4a71f5ed62f45035",
+    "imports/contact-atlas.bin.gz": "67a742e2757c75051546cdf4e32e48835a417afca639df7fa974764e337f869c"
+  },
+  "nativeFineWallsSupplementSHA256": "8e579023f69c0471d0bc0c9a7770928bb781eca14aa55c7b987a593652253db1",
+  "nativeFineWallsSupplementAcceptedGroups": [
+    1,
+    0
+  ],
+  "nativeFineWallsSupplementTriangleIds": [
+    13690,
+    13691,
+    13700,
+    13701
+  ],
+  "nativeFineWallsBaselineReceiptSHA256": "6f08c9b0ff5462a57d67dc5043e7fb3ce47651e9cbb8e52eadd5da06b14068e5",
+  "nativeFineWallsMoriyamaRefinementSHA256": "2b621339825faae4b57d4731f385efeb23fa580a51212fb37b29f73adaadc0c5",
+  "nativeFineWallsMoriyamaRefinementTriangleIds": [
+    195125,
+    195126
+  ],
+  "nativeFineWallsMoriyamaBaselineReceiptSHA256": "23c8ef578d7451580ac802d8f469a24ad7023009a4a1a5ea5d7d549bb7429a54"
+}

@@ -1,0 +1,228 @@
+{
+  "scope": "Independent desktop technical receipt from exact immutable completed ordinary R7 raw observations. Original raw report passed=false due overbroad trust assertion; this explicitly reclassifies only one source-proven app-internal delegated file-input click, not hidden gameplay. Portrait separate; visual risks across map remain open.",
+  "rawOriginalReportSHA256": "7a83cd6c1a5860a852ce93e010ecb6d2f35de8901ff347386dcafcdd23b4aee5",
+  "rawReportPassed": false,
+  "rawDesktopPassed": false,
+  "rawOriginalAllTrusted": false,
+  "desktopTechnicalPassedAfterNarrowHarnessClassification": true,
+  "checks": {
+    "originalRawPreservedFailedOnlyOverbroadTrust": true,
+    "exactManifestAndRuntime": true,
+    "oneSourceProvenDelegatedFileInputOnly": true,
+    "strictGenuineOrdinaryEndurance": true,
+    "allPublicGoalsActual": true,
+    "all16ActualActions": true,
+    "actualRailGateAndVisibleTrain": true,
+    "pumpAndGarden": true,
+    "allCloseMaterialFrames": true,
+    "actualMapDecoded": true,
+    "userFileCameraPauseResumeActual": true,
+    "cloudNativeLookControls": true,
+    "noUnexplainedNetworkOrErrors": true,
+    "webGL2NoErrorsOrLoss": true,
+    "allRuntimeAudioDecoded": true,
+    "noNavigationStalls": true
+  },
+  "manifestSHA256": "391b2130740a0ca50b04847c6ee7bade486161ca96c50e562afb2983a1312bf2",
+  "routeSHA256": "741189a8ea706445db8bf80c69eb25fb50a7af0f0a487037da812a57c4610ba2",
+  "sourceProof": {
+    "deliveredPocketPlayerSHA256": "d20f7fa6a8f8645ae8c6fc0ba0d1e2e476cc75d181ac2e644ac5118df4d93352",
+    "sourceAnchor": "add button trusted click handler calls files.click() on hidden music-files input",
+    "inputEventCount": 15765,
+    "knownDelegatedAppEventIndex": 24,
+    "priorActualTrustedButton": [
+      "click",
+      true,
+      "add-music",
+      "mouse"
+    ],
+    "appGeneratedClick": [
+      "click",
+      false,
+      "music-files",
+      ""
+    ],
+    "followingActualTrustedFileChange": [
+      "change",
+      true,
+      "music-files",
+      ""
+    ],
+    "actualSelectedDiagnosticFileBytes": 1440044,
+    "actualLocalPlayback": {
+      "paused": false,
+      "t": 0.211403,
+      "duration": 90,
+      "src": "blob:http://127.0.0.1:40959/ba2de92e-aa49-4945-8d6a-ccf24323d1e9",
+      "items": 1,
+      "open": true
+    },
+    "allOtherInputEntriesTrusted": true,
+    "expectedRevokedLocalFileAbortCount": 1
+  },
+  "actualDesktop": {
+    "strictForegroundRenderedSeconds": 769.9531999999992,
+    "strictFinalForegroundRenderedSeconds": 773.4697999999993,
+    "rawForegroundSecondsFinal": 781.2355999999995,
+    "actualRenderedFramesFinal": 1227,
+    "actualDistanceMeters": 570.9499618465006,
+    "movingWorstRenderedGapSeconds": 1.9998999999999652,
+    "movingGapsOver2Seconds": 0,
+    "allRenderWorstGapSeconds": 7.9331,
+    "publicGoalsActual": 74,
+    "uniqueActionLabelsActual": 16,
+    "actualActionEntries": 18,
+    "gardenActualGoals": 25,
+    "photosActual": 63,
+    "actualHTTP200": 328,
+    "actualLocalAudioBlob206": 2,
+    "jsErrors": 0,
+    "webGL2ContextLoss": 0,
+    "audioDecoded": 47,
+    "actualRenderer": {
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "glError": 0,
+      "contextLost": false
+    },
+    "cameraMotionActual": {
+      "movingSamples": 613,
+      "stillSamples": 612,
+      "movingVerticalDeltaMaxM": 0.02695055342503805,
+      "stillMedianVerticalDeltaM": 0.0,
+      "source": "actual WebGL main eye uniform vs public audio player; reflection camera >.22m away excluded"
+    },
+    "firstPersonCameraPhysicalHardwareTested": false,
+    "noPeopleLoadsActual": true
+  },
+  "railActual": {
+    "samples": 75,
+    "closedMinimumZ": -27.259443213421655,
+    "visibleNativePFile": "desktop-visible-train-at-road.png",
+    "visibleNativePSHA256": "cc108da08b4f46d56dd22740b80357e4fe359262eaf9f0c340068880471d3dc5",
+    "actualSourceXAtCapture": 0.26485000000122305,
+    "manuallyReviewedVisibleWagonAcrossFrame": true
+  },
+  "uvCloseViews": [
+    {
+      "label": "kyomanga-stucco-and-wood",
+      "wantedEye": [
+        51.0,
+        23.1
+      ],
+      "actualEye": [
+        50.960000000000605,
+        23.08000000000368
+      ],
+      "offsetM": 0.044721359547810216,
+      "photo": "desktop-uv-close-kyomanga-stucco-and-wood.png",
+      "targetXYZ": [
+        51.029,
+        0.368,
+        19.976
+      ],
+      "actualTargetAngleRad": 0.09868144380461794,
+      "framedWithin30Deg": true,
+      "actualCrouch": false
+    },
+    {
+      "label": "kyorest-physical-trim",
+      "wantedEye": [
+        37.5,
+        23.9
+      ],
+      "actualEye": [
+        37.52000000000049,
+        23.92000000000371
+      ],
+      "offsetM": 0.02828427125043568,
+      "photo": "desktop-uv-close-kyorest-physical-trim.png",
+      "targetXYZ": [
+        37.87,
+        3.261,
+        20.069
+      ],
+      "actualTargetAngleRad": 0.09938587750356984,
+      "framedWithin30Deg": true,
+      "actualCrouch": false
+    },
+    {
+      "label": "florist-real-metal-and-photo-atlas",
+      "wantedEye": [
+        5.8,
+        17.9
+      ],
+      "actualEye": [
+        5.840000000000231,
+        17.920000000003483
+      ],
+      "offsetM": 0.04472135955176082,
+      "photo": "desktop-uv-close-florist-real-metal-and-photo-atlas.png",
+      "targetXYZ": [
+        7.347,
+        2.219,
+        18.032
+      ],
+      "actualTargetAngleRad": 0.0966539310342507,
+      "framedWithin30Deg": true,
+      "actualCrouch": false
+    },
+    {
+      "label": "parked-sedan-exterior",
+      "wantedEye": [
+        -7.8,
+        22.5
+      ],
+      "actualEye": [
+        -7.839999999999883,
+        22.480000000003656
+      ],
+      "offsetM": 0.04472135954825588,
+      "photo": "desktop-uv-close-parked-sedan-exterior.png",
+      "targetXYZ": [
+        -9.331,
+        0.54,
+        22.613
+      ],
+      "actualTargetAngleRad": 0.021868606685892102,
+      "framedWithin30Deg": true,
+      "actualCrouch": true
+    },
+    {
+      "label": "delivery-van-exterior",
+      "wantedEye": [
+        4.4,
+        1.0
+      ],
+      "actualEye": [
+        3.680000000000213,
+        1.0000000000028422
+      ],
+      "offsetM": 0.7199999999997875,
+      "photo": "desktop-uv-close-delivery-van-exterior.png",
+      "targetXYZ": [
+        2.938,
+        0.535,
+        0.982
+      ],
+      "actualTargetAngleRad": 0.08596341314680969,
+      "framedWithin30Deg": true,
+      "actualCrouch": true
+    }
+  ],
+  "finiteStaticVisibilityReceipt": {
+    "rawWorldSha256": "ea2e5bd1ba4f83a185d554117da03f992d67d90fac7dbcee5d78b5aefca2ef06",
+    "actualRuntimeWorldSha256": "054ae87b9c0dddfa3c1fff274452be944458589b189b03dc794560dd49acb421",
+    "sameSceneCompressedSha256": true,
+    "rawPlacementSha256": "2060871088e1c5ed2f046b2a1b06e472f55f89f679e0da80356051526dd1d5d1",
+    "runtimePlacementSha256": "954427b8d86c7a41e4c7944e429bfa9b518afa2f035345cef9f21812eb56894f",
+    "classificationCounts": {
+      "SAMPLED_OCCLUDED_UNRESOLVED": 127,
+      "UNRESOLVED": 28,
+      "CONTINUOUS_BOX_OR_CULL_PROOF": 25
+    },
+    "finiteUnresolvedNotUniversalProof": true
+  },
+  "physicalIPhoneSafariTested": false,
+  "globallyVisualAccepted": false,
+  "noAfterlightParityClaim": true
+}

@@ -1,0 +1,38 @@
+{
+  "driverSnapshotsCompared": 14400,
+  "simulatedSeconds": 480,
+  "trainVisibleFrames": 2196,
+  "fullyClosedArmSamples": 6520,
+  "phases": [
+    "idle",
+    "warning",
+    "lowering",
+    "closed",
+    "passing",
+    "clearing",
+    "opening",
+    "departing"
+  ],
+  "signalActiveFrames": 2398,
+  "trainHeadings": [
+    1,
+    -1
+  ],
+  "intactEventSequence": 200,
+  "pivotHeight": 1.15,
+  "tipLength": 3.45,
+  "tipRaised": 4.6,
+  "lowestMovingGeometryDuringFullArc": 0.814,
+  "opposedClosedTipGaps": [
+    0.1,
+    0.3
+  ],
+  "minCentralWidthFullyRaised": 6.82,
+  "sampledWholeDegrees": 91,
+  "unmodified": {
+    "rail-pose.mjs": "061ed4ae7f8682ee7ff4fcf593f24da50f99afa6e665c7bef26a41cda6031d60",
+    "rolling/yomichi-local-car.json": "185bd2d74f7d33c5de07ceb0246d7430151910c9086621f8bbc11a9a6b956a51",
+    "rolling/yomichi-local-car.bin.gz": "add633ac982d45d76132c97618100abd2d8f2f834a2f04872670f68eb45bd0f9"
+  },
+  "scope": "Deterministic simulation, exact instance factory, real moving mesh bytes. No browser/render/ground-transport claim."
+}

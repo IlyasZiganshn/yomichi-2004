@@ -1,0 +1,50 @@
+{
+ "geometryDigest": "ac4d94dcc7fd75168508338d29e6d8a08eb4e50d7bd79fade31d1f17ca881d78",
+ "lightingProfile": {
+  "sourceSHA256": "1a655d354044a934429a0019b04a0c1f78650a5a9c0abde89c76006a2e7d8f7e",
+  "kind": "night",
+  "solarDirection": [
+   -0.49099382042267586,
+   -0.5486151598677634,
+   -0.676717426013261
+  ],
+  "solarEoverPi": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "solarDiskRadiusRad": 0.00464257581,
+  "radianceScale": 256,
+  "skyAngularSHA256": "a42e6982c99f9e82e631df53433707a6a12164cc2e7cce0aad07f12099c76cd8",
+  "skyDisplaySHA256": "b37d6e18949edc9c42a63e7511a19a64254c4b3e92bedfac34179fd39c561e57",
+  "emissiveOverrideCount": 20,
+  "emissiveOverridesSHA256": "205938f6211d35a92313a748a056dc26cb254ad97d262974a4231311d580242d",
+  "nativeWireSHA256": "7acbc3f3b28b379bd243657558c352f2312baa93d1fb7e97d47df0d31cf00722"
+ },
+ "sameHistoricalSolarDirectionAndDisk": false,
+ "allLegacyReceiverVisibilityRecomputed": true,
+ "legacyTriangles": 114422,
+ "spp": 20,
+ "originallyValidAndUnchanged": 0,
+ "physicallyRestored": 3932156,
+ "missingNoPavement": 4,
+ "over10pctDifferentFrom5c": 1620722,
+ "staticImportedCasters": 0,
+ "bytes": 86303,
+ "sha256": "a37d84672173fbe05ee92633090171643cd76c942aa835ac78bec66b8750434b",
+ "seconds": null,
+ "recoveredReport": {
+  "reason": "Python numpy.bool_ report serialization failed after actual solver and gzip output completed successfully",
+  "sourceLogSHA256": "2d00f5badfeaefb00242affea43056395f6f2ded09534b10644812feb9c6896a",
+  "sourceLogCounters": {
+   "restored": 3932156,
+   "failed": 0,
+   "solarSpp": 20
+  },
+  "artifactSpanSecondsLowerBound": 32.13,
+  "rawSHA256": "9cee9ad2396bce90b4c3a7c8b55f2632999211ed566e3a243f6348e5b4883684",
+  "nativePrefixAndOpticalBytesVerified": true,
+  "noHistoricalVisibilityCopied": true,
+  "rebuildExecutableSHA256": "53d870bc859253052fc2f9dc44a9dd2be4503afd0f03cdadd6bf3ad3e52882ce"
+ }
+}

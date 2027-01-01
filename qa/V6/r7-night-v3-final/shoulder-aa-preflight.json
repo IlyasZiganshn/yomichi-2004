@@ -1,0 +1,78 @@
+{
+  "browserStarted": false,
+  "preflightPassed": [
+    "shoulder",
+    "aa"
+  ],
+  "manifests": {
+    "shoulder": "a0945f9ea6c96310da331911dd45bf06f91b3f8ff39cde7b4c86998e2b0f3d74",
+    "aa": "ade00068c0ecd0419b6c15cf32b96913cc85dd35a4d724629ba245d93e9807ba"
+  },
+  "targetRows": [
+    {
+      "label": "01-open-sky-east",
+      "target": [
+        10.6,
+        23.95,
+        1.5707962890625,
+        1.1500000000000001
+      ],
+      "oldFile": "/workspace/scratch/66ea60c05b76/yomichi/qa-v6/night-open-sky-r7-visualfix-v2/01-actual-open-sky-east.png",
+      "oldSha256": "78d7320fd29a80097f70237e3c7373cb6449250f6c04f9bbacf72d5c03b7d74f",
+      "viewport": [
+        720,
+        600
+      ],
+      "settleSeconds": 10.0
+    },
+    {
+      "label": "02-gate",
+      "target": [
+        13.46234844900563,
+        23.09129529635211,
+        1.7556716796875003,
+        0.32314931640625005
+      ],
+      "oldFile": "/workspace/scratch/66ea60c05b76/yomichi/qa-v6/night-live-r7-visualfix-v2/01-gate.png",
+      "oldSha256": "2af6da16334e38ed5d2ca37dbdfe73b97d613bb8a3afa28df7392bcf52819a75",
+      "viewport": [
+        390,
+        844
+      ],
+      "settleSeconds": 6.0
+    },
+    {
+      "label": "03-trading-alley",
+      "target": [
+        33.75407182241401,
+        23.940848339971918,
+        1.5707963378906253,
+        0.05999999999999988
+      ],
+      "oldFile": "/workspace/scratch/66ea60c05b76/yomichi/qa-v6/night-live-r7-visualfix-v2/05-trading-alley.png",
+      "oldSha256": "3cdaf99040e72b3b8f169acdebd8c26c962b94c820ebd1ea3f6c897f90431bcb",
+      "viewport": [
+        390,
+        844
+      ],
+      "settleSeconds": 6.0
+    },
+    {
+      "label": "04-alley-reverse",
+      "target": [
+        33.75407182241401,
+        23.940848339971918,
+        4.642796337890628,
+        0.06999999999999988
+      ],
+      "oldFile": "/workspace/scratch/66ea60c05b76/yomichi/qa-v6/night-live-r7-visualfix-v2/06-alley-reverse.png",
+      "oldSha256": "09a76ae2c0e802f5004b8ff87c3920a41e7f9f23935d647602cd1bcf04d6288c",
+      "viewport": [
+        390,
+        844
+      ],
+      "settleSeconds": 6.0
+    }
+  ]
+}
+

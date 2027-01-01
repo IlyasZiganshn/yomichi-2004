@@ -1,0 +1,28 @@
+{
+  "description": "Root-approved priority: three new Aki buildings, merchant wall/interior contact, actual Kyoto gate frontage/recessed service counters. Roof/glazed small props excluded only where named. Revalidate final exact raw geometry before use.",
+  "models": [
+    "aki-hinata",
+    "aki-hoshino",
+    "aki-kikuya",
+    "arch-chuo",
+    "arch-kyoto-gate"
+  ],
+  "excludeMaterialsByModel": {
+    "aki-hoshino": [
+      "Scanned grey roofing ceramic surface"
+    ],
+    "aki-kikuya": [
+      "Scanned grey roofing ceramic surface"
+    ],
+    "arch-chuo": [
+      "Y2004 tile",
+      "Indigo porcelain teacups",
+      "Smoked porcelain teacups",
+      "Iron kettle",
+      "Peabody two-panel Satsuma stoneware; glazed"
+    ]
+  },
+  "receiverBudget": 600000,
+  "maxRecommendedWorldEdge": 0.55,
+  "heldoutMax": 256
+}

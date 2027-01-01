@@ -1,0 +1,30 @@
+{
+  "status": "STRUCTURAL_FIXTURE_ONLY_PASS",
+  "checks": {
+    "/": [
+      200,
+      "DAY FIXTURE"
+    ],
+    "/evening/": [
+      200,
+      "EVENING FIXTURE"
+    ],
+    "/night/": [
+      200,
+      "NIGHT FIXTURE"
+    ],
+    "/imports/texture-pages/index.json": [
+      200,
+      "{\"test\":\"shared\"}"
+    ],
+    "/unknown/": [
+      404
+    ],
+    "/evening/hidden": [
+      404
+    ],
+    "/%2e%2e/secret": [
+      404
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "c5788d20bf2d4622982c4280304f33a8",
+  "name": "YPM ANT.208993.002",
+  "author": "Yale Peabody Museum",
+  "page": "https://sketchfab.com/3d-models/ypm-ant208993002-c5788d20bf2d4622982c4280304f33a8",
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "source": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-003/c5788d20bf2d4622982c4280304f33a8.glb",
+  "source_sha256": "c4987cbbaef07d574363ec15b2865010a46a82c9248010cb023801913ac8af97",
+  "source_bytes": 49724632,
+  "metadata_url": "https://api.sketchfab.com/v3/models/c5788d20bf2d4622982c4280304f33a8",
+  "desc": "Satsuma Vase from the Yale Peabody Museum Anthropology Collection.\n\nCatalog Number: YPM ANT.208993.002\n\nDescription: Pair of satsuma vases: (b) Major decoration: 2 panels, one containing 2 men on an open porch, the other a flowering plant and small flying bird. Height: 4 3/4\", approx. max. diam: 2 1/2\", diam. of mouth: 1 1/4\" (Bingham inventory No.92). Japan.\n\nMaterials: Ceramic\n\nFunction: Containers\n\nCulture Group: Asian : Asia\n\nLocality: Asia; Japan\n\nUnit of measurement = millimeters\n\n3D Reconstruction performed using Reality Capture version 1.2.\n\n346 images captured by the Computer Operated Photogrammetric Imaging System (COPIS), a project to design and prototype a modular, multi-view imaging system for museum collections. http://copis3d.org/\n\nThis work has been made possible in part by support from the National Endowment for the Humanities: Exploring the Human Endeavor (award no. HAA-266508-19)."
+}

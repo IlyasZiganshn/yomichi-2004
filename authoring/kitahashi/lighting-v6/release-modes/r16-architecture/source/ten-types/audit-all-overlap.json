@@ -1,0 +1,112 @@
+[
+  {
+    "file": "apartments.glb",
+    "triangles": 13300,
+    "geometryDegenerate": 0,
+    "collapsedUV": 0,
+    "normalErrors": 0,
+    "tangentErrors": 0,
+    "crossMaterialSameFacingCoplanarCount": 0,
+    "area": 0,
+    "pairs": []
+  },
+  {
+    "file": "flowers.glb",
+    "triangles": 12050,
+    "geometryDegenerate": 0,
+    "collapsedUV": 0,
+    "normalErrors": 0,
+    "tangentErrors": 0,
+    "crossMaterialSameFacingCoplanarCount": 0,
+    "area": 0,
+    "pairs": []
+  },
+  {
+    "file": "heiwa.glb",
+    "triangles": 8928,
+    "geometryDegenerate": 0,
+    "collapsedUV": 0,
+    "normalErrors": 0,
+    "tangentErrors": 0,
+    "crossMaterialSameFacingCoplanarCount": 0,
+    "area": 0,
+    "pairs": []
+  },
+  {
+    "file": "house1.glb",
+    "triangles": 15024,
+    "geometryDegenerate": 0,
+    "collapsedUV": 0,
+    "normalErrors": 0,
+    "tangentErrors": 0,
+    "crossMaterialSameFacingCoplanarCount": 0,
+    "area": 0,
+    "pairs": []
+  },
+  {
+    "file": "house2.glb",
+    "triangles": 9022,
+    "geometryDegenerate": 0,
+    "collapsedUV": 0,
+    "normalErrors": 0,
+    "tangentErrors": 0,
+    "crossMaterialSameFacingCoplanarCount": 0,
+    "area": 0,
+    "pairs": []
+  },
+  {
+    "file": "house3.glb",
+    "triangles": 9616,
+    "geometryDegenerate": 0,
+    "collapsedUV": 0,
+    "normalErrors": 0,
+    "tangentErrors": 0,
+    "crossMaterialSameFacingCoplanarCount": 0,
+    "area": 0,
+    "pairs": []
+  },
+  {
+    "file": "inn.glb",
+    "triangles": 13484,
+    "geometryDegenerate": 0,
+    "collapsedUV": 0,
+    "normalErrors": 0,
+    "tangentErrors": 0,
+    "crossMaterialSameFacingCoplanarCount": 0,
+    "area": 0,
+    "pairs": []
+  },
+  {
+    "file": "kyodojo.glb",
+    "triangles": 23602,
+    "geometryDegenerate": 0,
+    "collapsedUV": 0,
+    "normalErrors": 0,
+    "tangentErrors": 0,
+    "crossMaterialSameFacingCoplanarCount": 0,
+    "area": 0,
+    "pairs": []
+  },
+  {
+    "file": "kyomanga.glb",
+    "triangles": 11350,
+    "geometryDegenerate": 0,
+    "collapsedUV": 0,
+    "normalErrors": 0,
+    "tangentErrors": 0,
+    "crossMaterialSameFacingCoplanarCount": 0,
+    "area": 0,
+    "pairs": []
+  },
+  {
+    "file": "kyorest.glb",
+    "triangles": 24696,
+    "geometryDegenerate": 0,
+    "collapsedUV": 0,
+    "normalErrors": 0,
+    "tangentErrors": 0,
+    "crossMaterialSameFacingCoplanarCount": 0,
+    "area": 0,
+    "pairs": []
+  }
+]

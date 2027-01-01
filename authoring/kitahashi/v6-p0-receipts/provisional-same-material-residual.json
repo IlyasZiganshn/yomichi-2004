@@ -1,0 +1,2319 @@
+{
+  "scope": "Same material exact opaque groups >.01m² max overlap. Pairs <.0005m² skipped as microcontacts; actual source texture/vertex tint/normal/roughness/metal/AO sampling at overlap interior points. Meaningful deltas prefilter actual public-eye source appearance triage, not final raster defect proof. Identical appearance does not prove identical baked irradiance.",
+  "appearanceStats": {
+    "minorSourceDifferenceNotTargeted": 774,
+    "microPairSkipped": 9807,
+    "meaningfulSourceDifference": 453,
+    "sourceAppearanceEquivalent": 1830
+  },
+  "clearAnyAngular": 48,
+  "substantialDirectPairCount": 21,
+  "solidAngleThresholdSr": 0.00015,
+  "substantialGroups": 7,
+  "allSubstantial": [
+    {
+      "worldA": 1781780,
+      "worldB": 1782029,
+      "exactAreaM2": 0.024807380512356758,
+      "material": {
+        "kind": "imported",
+        "model": "aki-hoshino",
+        "index": 5,
+        "label": "Scanned timber",
+        "alpha": "OPAQUE",
+        "doubleSided": true,
+        "textureRoles": [
+          "base",
+          "metalRough",
+          "normal",
+          "ao"
+        ],
+        "dynamic": false
+      },
+      "ownerA": {
+        "kind": "imported",
+        "label": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom",
+        "instance": 555,
+        "model": "aki-hoshino",
+        "placement": {
+          "model": "aki-hoshino",
+          "position": [
+            3.67,
+            0,
+            7.3
+          ],
+          "yaw": -1.5707963267948966,
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "label": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom"
+        }
+      },
+      "ownerB": {
+        "kind": "imported",
+        "label": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom",
+        "instance": 555,
+        "model": "aki-hoshino",
+        "placement": {
+          "model": "aki-hoshino",
+          "position": [
+            3.67,
+            0,
+            7.3
+          ],
+          "yaw": -1.5707963267948966,
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "label": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom"
+        }
+      },
+      "pointXYZ": [
+        3.729520082473755,
+        1.2304820287373577,
+        4.583896154115598
+      ],
+      "baseColorDeltaMedian": 0.07512236866761401,
+      "baseColorDeltaMax": 0.19310720113980095,
+      "normalAngleMedianDeg": 4.972955890201062,
+      "normalAngleMaxDeg": 9.769629504474379,
+      "roughnessDeltaMedian": 0.02044424657884969,
+      "metalDeltaMedian": 0.0,
+      "aoDeltaMedian": 0.006165446617428905,
+      "repeatUvModDelta": 0.09016722974597446,
+      "sourceFaceA": 18014,
+      "sourceFaceB": 18263,
+      "actualEyeXYZ": [
+        4.5,
+        1.04,
+        4.5
+      ],
+      "angularAreaSr": 0.0375987,
+      "raysBlocked": 1
+    },
+    {
+      "worldA": 1781781,
+      "worldB": 1782029,
+      "exactAreaM2": 0.02744809165596962,
+      "material": {
+        "kind": "imported",
+        "model": "aki-hoshino",
+        "index": 5,
+        "label": "Scanned timber",
+        "alpha": "OPAQUE",
+        "doubleSided": true,
+        "textureRoles": [
+          "base",
+          "metalRough",
+          "normal",
+          "ao"
+        ],
+        "dynamic": false
+      },
+      "ownerA": {
+        "kind": "imported",
+        "label": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom",
+        "instance": 555,
+        "model": "aki-hoshino",
+        "placement": {
+          "model": "aki-hoshino",
+          "position": [
+            3.67,
+            0,
+            7.3
+          ],
+          "yaw": -1.5707963267948966,
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "label": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom"
+        }
+      },
+      "ownerB": {
+        "kind": "imported",
+        "label": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom",
+        "instance": 555,
+        "model": "aki-hoshino",
+        "placement": {
+          "model": "aki-hoshino",
+          "position": [
+            3.67,
+            0,
+            7.3
+          ],
+          "yaw": -1.5707963267948966,
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "label": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom"
+        }
+      },
+      "pointXYZ": [
+        3.729520082473755,
+        1.8872349385407428,
+        4.609483339554454
+      ],
+      "baseColorDeltaMedian": 0.12355112933599499,
+      "baseColorDeltaMax": 0.14906566596401238,
+      "normalAngleMedianDeg": 4.403450351649319,
+      "normalAngleMaxDeg": 11.730218888985979,
+      "roughnessDeltaMedian": 0.03266898004336838,
+      "metalDeltaMedian": 0.0,
+      "aoDeltaMedian": 0.00826547612357309,
+      "repeatUvModDelta": 0.09910559938674418,
+      "sourceFaceA": 18015,
+      "sourceFaceB": 18263,
+      "actualEyeXYZ": [
+        4.5,
+        1.605,
+        4.5
+      ],
+      "angularAreaSr": 0.0372794,
+      "raysBlocked": 1
+    },
+    {
+      "worldA": 1781796,
+      "worldB": 1782041,
+      "exactAreaM2": 0.019454380497336388,
+      "material": {
+        "kind": "imported",
+        "model": "aki-hoshino",
+        "index": 5,
+        "label": "Scanned timber",
+        "alpha": "OPAQUE",
+        "doubleSided": true,
+        "textureRoles": [
+          "base",
+          "metalRough",
+          "normal",
+          "ao"
+        ],
+        "dynamic": false
+      },
+      "ownerA": {
+        "kind": "imported",
+        "label": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom",
+        "instance": 555,
+        "model": "aki-hoshino",
+        "placement": {
+          "model": "aki-hoshino",
+          "position": [
+            3.67,
+            0,
+            7.3
+          ],
+          "yaw": -1.5707963267948966,
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "label": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom"
+        }
+      },
+      "ownerB": {
+        "kind": "imported",
+        "label": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom",
+        "instance": 555,
+        "model": "aki-hoshino",
+        "placement": {
+          "model": "aki-hoshino",
+          "position": [
+            3.67,
+            0,
+            7.3
+          ],
+          "yaw": -1.5707963267948966,
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "label": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom"
+        }
+      },
+      "pointXYZ": [
+        3.6988000869750977,
+        0.4580322674260846,
+        6.517973263289997
+      ],
+      "baseColorDeltaMedian": 0.022554367585175983,
+      "baseColorDeltaMax": 0.17773427769997688,
+      "normalAngleMedianDeg": 13.42933755901665,
+      "normalAngleMaxDeg": 14.091224299924612,
+      "roughnessDeltaMedian": 0.006257709259517741,
+      "metalDeltaMedian": 0.0,
+      "aoDeltaMedian": 0.007201033440137561,
+      "repeatUvModDelta": 0.06753469414257397,
+      "sourceFaceA": 18030,
+      "sourceFaceB": 18275,
+      "actualEyeXYZ": [
+        3.0,
+        1.04,
+        6.5
+      ],
+      "angularAreaSr": 0.0180656,
+      "raysBlocked": 0
+    },
+    {
+      "worldA": 613058,
+      "worldB": 613262,
+      "exactAreaM2": 0.006415859796106815,
+      "material": {
+        "kind": "imported",
+        "model": "ky-vending",
+        "index": 7,
+        "label": "Material.013",
+        "alpha": "OPAQUE",
+        "doubleSided": true,
+        "textureRoles": [
+          "base"
+        ],
+        "dynamic": false
+      },
+      "ownerA": {
+        "kind": "imported",
+        "label": "Coin vending machine | cold bottles",
+        "instance": 363,
+        "model": "ky-vending",
+        "placement": {
+          "model": "ky-vending",
+          "position": [
+            43.12,
+            0.034,
+            21.83
+          ],
+          "yaw": 0,
+          "scale": 1,
+          "label": "Coin vending machine | cold bottles"
+        }
+      },
+      "ownerB": {
+        "kind": "imported",
+        "label": "Coin vending machine | cold bottles",
+        "instance": 363,
+        "model": "ky-vending",
+        "placement": {
+          "model": "ky-vending",
+          "position": [
+            43.12,
+            0.034,
+            21.83
+          ],
+          "yaw": 0,
+          "scale": 1,
+          "label": "Coin vending machine | cold bottles"
+        }
+      },
+      "pointXYZ": [
+        43.626616002255744,
+        1.6800650983017733,
+        22.187537464795128
+      ],
+      "baseColorDeltaMedian": 0.08230459828175476,
+      "baseColorDeltaMax": 0.11476974545022728,
+      "normalAngleMedianDeg": 0.3360519573221877,
+      "normalAngleMaxDeg": 1.1447444210668984,
+      "roughnessDeltaMedian": 0.0,
+      "metalDeltaMedian": 0.0,
+      "aoDeltaMedian": 0.0,
+      "repeatUvModDelta": 0.4207764734606402,
+      "sourceFaceA": 2897,
+      "sourceFaceB": 3101,
+      "actualEyeXYZ": [
+        44.5,
+        1.605,
+        23.5
+      ],
+      "angularAreaSr": 0.0021191,
+      "raysBlocked": 43
+    },
+    {
+      "worldA": 1221207,
+      "worldB": 1221991,
+      "exactAreaM2": 0.006149152293801308,
+      "material": {
+        "kind": "imported",
+        "model": "arch-chuo",
+        "index": 0,
+        "label": "Y2004 timber",
+        "alpha": "OPAQUE",
+        "doubleSided": true,
+        "textureRoles": [
+          "base",
+          "metalRough",
+          "normal",
+          "ao"
+        ],
+        "dynamic": false
+      },
+      "ownerA": {
+        "kind": "imported",
+        "label": "Restored merchant house",
+        "instance": 531,
+        "model": "arch-chuo",
+        "placement": {
+          "model": "arch-chuo",
+          "position": [
+            57.16,
+            0.075,
+            20.95
+          ],
+          "yaw": 0.0,
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "label": "Restored merchant house"
+        }
+      },
+      "ownerB": {
+        "kind": "imported",
+        "label": "Restored merchant house",
+        "instance": 531,
+        "model": "arch-chuo",
+        "placement": {
+          "model": "arch-chuo",
+          "position": [
+            57.16,
+            0.075,
+            20.95
+          ],
+          "yaw": 0.0,
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "label": "Restored merchant house"
+        }
+      },
+      "pointXYZ": [
+        55.218833923339844,
+        1.4912374551252676,
+        20.032429361619837
+      ],
+      "baseColorDeltaMedian": 0.08376401550323248,
+      "baseColorDeltaMax": 0.08626541746102623,
+      "normalAngleMedianDeg": 0.4462772138459063,
+      "normalAngleMaxDeg": 3.170487098296762,
+      "roughnessDeltaMedian": 0.033644847493727426,
+      "metalDeltaMedian": 0.0,
+      "aoDeltaMedian": 0.001564016868793927,
+      "repeatUvModDelta": 0.48137231548031667,
+      "sourceFaceA": 37387,
+      "sourceFaceB": 38171,
+      "actualEyeXYZ": [
+        57.0,
+        1.04,
+        20.5
+      ],
+      "angularAreaSr": 0.00160698,
+      "raysBlocked": 44
+    },
+    {
+      "worldA": 1136402,
+      "worldB": 1136414,
+      "exactAreaM2": 0.000702940218616277,
+      "material": {
+        "kind": "imported",
+        "model": "green-booth",
+        "index": 0,
+        "label": "MAT_PhoneBooth_phone-booth-green",
+        "alpha": "OPAQUE",
+        "doubleSided": true,
+        "textureRoles": [
+          "base",
+          "metalRough",
+          "ao"
+        ],
+        "dynamic": false
+      },
+      "ownerA": {
+        "kind": "imported",
+        "label": "Green public phone booth, door propped open",
+        "instance": 516,
+        "model": "green-booth",
+        "placement": {
+          "model": "green-booth",
+          "position": [
+            25.45,
+            0.035,
+            21.9
+          ],
+          "yaw": 0,
+          "scale": 1,
+          "label": "Green public phone booth, door propped open"
+        }
+      },
+      "ownerB": {
+        "kind": "imported",
+        "label": "Green public phone booth, door propped open",
+        "instance": 516,
+        "model": "green-booth",
+        "placement": {
+          "model": "green-booth",
+          "position": [
+            25.45,
+            0.035,
+            21.9
+          ],
+          "yaw": 0,
+          "scale": 1,
+          "label": "Green public phone booth, door propped open"
+        }
+      },
+      "pointXYZ": [
+        25.40072652256024,
+        1.024541725018043,
+        21.549999237060547
+      ],
+      "baseColorDeltaMedian": 0.004725057885833661,
+      "baseColorDeltaMax": 0.006499422887861206,
+      "normalAngleMedianDeg": 0.0,
+      "normalAngleMaxDeg": 0.0,
+      "roughnessDeltaMedian": 0.008998685470012036,
+      "metalDeltaMedian": 0.001497844066691202,
+      "aoDeltaMedian": 0.8961969948566255,
+      "repeatUvModDelta": 0.4756835251160786,
+      "sourceFaceA": 5598,
+      "sourceFaceB": 5610,
+      "actualEyeXYZ": [
+        25.0,
+        1.04,
+        21.0
+      ],
+      "angularAreaSr": 0.00122591,
+      "raysBlocked": 2
+    },
+    {
+      "worldA": 1782028,
+      "worldB": 1782098,
+      "exactAreaM2": 0.002165828365832567,
+      "material": {
+        "kind": "imported",
+        "model": "aki-hoshino",
+        "index": 5,
+        "label": "Scanned timber",
+        "alpha": "OPAQUE",
+        "doubleSided": true,
+        "textureRoles": [
+          "base",
+          "metalRough",
+          "normal",
+          "ao"
+        ],
+        "dynamic": false
+      },
+      "ownerA": {
+        "kind": "imported",
+        "label": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom",
+        "instance": 555,
+        "model": "aki-hoshino",
+        "placement": {
+          "model": "aki-hoshino",
+          "position": [
+            3.67,
+            0,
+            7.3
+          ],
+          "yaw": -1.5707963267948966,
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "label": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom"
+        }
+      },
+      "ownerB": {
+        "kind": "imported",
+        "label": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom",
+        "instance": 555,
+        "model": "aki-hoshino",
+        "placement": {
+          "model": "aki-hoshino",
+          "position": [
+            3.67,
+            0,
+            7.3
+          ],
+          "yaw": -1.5707963267948966,
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "label": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom"
+        }
+      },
+      "pointXYZ": [
+        3.729520082473755,
+        0.20058837345037106,
+        4.58338302524745
+      ],
+      "baseColorDeltaMedian": 0.06130532903630548,
+      "baseColorDeltaMax": 0.17126259805435218,
+      "normalAngleMedianDeg": 6.223181670597654,
+      "normalAngleMaxDeg": 10.428488013445806,
+      "roughnessDeltaMedian": 0.009874519310933971,
+      "metalDeltaMedian": 0.0,
+      "aoDeltaMedian": 0.006113700496111374,
+      "repeatUvModDelta": 0.07512314805890995,
+      "sourceFaceA": 18262,
+      "sourceFaceB": 18332,
+      "actualEyeXYZ": [
+        4.5,
+        1.04,
+        4.5
+      ],
+      "angularAreaSr": 0.0011191,
+      "raysBlocked": 1
+    },
+    {
+      "worldA": 1131791,
+      "worldB": 1136403,
+      "exactAreaM2": 0.0008549676858820021,
+      "material": {
+        "kind": "imported",
+        "model": "green-booth",
+        "index": 0,
+        "label": "MAT_PhoneBooth_phone-booth-green",
+        "alpha": "OPAQUE",
+        "doubleSided": true,
+        "textureRoles": [
+          "base",
+          "metalRough",
+          "ao"
+        ],
+        "dynamic": false
+      },
+      "ownerA": {
+        "kind": "imported",
+        "label": "Green public phone booth, door propped open",
+        "instance": 516,
+        "model": "green-booth",
+        "placement": {
+          "model": "green-booth",
+          "position": [
+            25.45,
+            0.035,
+            21.9
+          ],
+          "yaw": 0,
+          "scale": 1,
+          "label": "Green public phone booth, door propped open"
+        }
+      },
+      "ownerB": {
+        "kind": "imported",
+        "label": "Green public phone booth, door propped open",
+        "instance": 516,
+        "model": "green-booth",
+        "placement": {
+          "model": "green-booth",
+          "position": [
+            25.45,
+            0.035,
+            21.9
+          ],
+          "yaw": 0,
+          "scale": 1,
+          "label": "Green public phone booth, door propped open"
+        }
+      },
+      "pointXYZ": [
+        25.44730414794926,
+        0.7628889374654064,
+        21.549999237060547
+      ],
+      "baseColorDeltaMedian": 0.3211337534750177,
+      "baseColorDeltaMax": 0.3274401225629999,
+      "normalAngleMedianDeg": 0.0,
+      "normalAngleMaxDeg": 0.0,
+      "roughnessDeltaMedian": 0.21566688117632693,
+      "metalDeltaMedian": 0.9956572232862653,
+      "aoDeltaMedian": 0.8107785410322247,
+      "repeatUvModDelta": 0.48771200082766,
+      "sourceFaceA": 987,
+      "sourceFaceB": 5599,
+      "actualEyeXYZ": [
+        25.0,
+        1.04,
+        21.0
+      ],
+      "angularAreaSr": 0.00106629,
+      "raysBlocked": 2
+    },
+    {
+      "worldA": 1136403,
+      "worldB": 1136415,
+      "exactAreaM2": 0.0006835017120465636,
+      "material": {
+        "kind": "imported",
+        "model": "green-booth",
+        "index": 0,
+        "label": "MAT_PhoneBooth_phone-booth-green",
+        "alpha": "OPAQUE",
+        "doubleSided": true,
+        "textureRoles": [
+          "base",
+          "metalRough",
+          "ao"
+        ],
+        "dynamic": false
+      },
+      "ownerA": {
+        "kind": "imported",
+        "label": "Green public phone booth, door propped open",
+        "instance": 516,
+        "model": "green-booth",
+        "placement": {
+          "model": "green-booth",
+          "position": [
+            25.45,
+            0.035,
+            21.9
+          ],
+          "yaw": 0,
+          "scale": 1,
+          "label": "Green public phone booth, door propped open"
+        }
+      },
+      "ownerB": {
+        "kind": "imported",
+        "label": "Green public phone booth, door propped open",
+        "instance": 516,
+        "model": "green-booth",
+        "placement": {
+          "model": "green-booth",
+          "position": [
+            25.45,
+            0.035,
+            21.9
+          ],
+          "yaw": 0,
+          "scale": 1,
+          "label": "Green public phone booth, door propped open"
+        }
+      },
+      "pointXYZ": [
+        25.46124735660209,
+        1.0235484359671267,
+        21.549999237060547
+      ],
+      "baseColorDeltaMedian": 0.006290332707284629,
+      "baseColorDeltaMax": 0.009876774403954847,
+      "normalAngleMedianDeg": 0.0,
+      "normalAngleMaxDeg": 0.0,
+      "roughnessDeltaMedian": 0.0029599778022457723,
+      "metalDeltaMedian": 0.001508295786562467,
+      "aoDeltaMedian": 0.9185894494400486,
+      "repeatUvModDelta": 0.47764933439545165,
+      "sourceFaceA": 5599,
+      "sourceFaceB": 5611,
+      "actualEyeXYZ": [
+        25.0,
+        1.04,
+        21.0
+      ],
+      "angularAreaSr": 0.00101563,
+      "raysBlocked": 2
+    },
+    {
+      "worldA": 1131790,
+      "worldB": 1136403,
+      "exactAreaM2": 0.0006625360110774636,
+      "material": {
+        "kind": "imported",
+        "model": "green-booth",
+        "index": 0,
+        "label": "MAT_PhoneBooth_phone-booth-green",
+        "alpha": "OPAQUE",
+        "doubleSided": true,
+        "textureRoles": [
+          "base",
+          "metalRough",
+          "ao"
+        ],
+        "dynamic": false
+      },
+      "ownerA": {
+        "kind": "imported",
+        "label": "Green public phone booth, door propped open",
+        "instance": 516,
+        "model": "green-booth",
+        "placement": {
+          "model": "green-booth",
+          "position": [
+            25.45,
+            0.035,
+            21.9
+          ],
+          "yaw": 0,
+          "scale": 1,
+          "label": "Green public phone booth, door propped open"
+        }
+      },
+      "ownerB": {
+        "kind": "imported",
+        "label": "Green public phone booth, door propped open",
+        "instance": 516,
+        "model": "green-booth",
+        "placement": {
+          "model": "green-booth",
+          "position": [
+            25.45,
+            0.035,
+            21.9
+          ],
+          "yaw": 0,
+          "scale": 1,
+          "label": "Green public phone booth, door propped open"
+        }
+      },
+      "pointXYZ": [
+        25.447417539564803,
+        0.7663889341275463,
+        21.549999237060547
+      ],
+      "baseColorDeltaMedian": 0.3242414604494399,
+      "baseColorDeltaMax": 0.3273430674248683,
+      "normalAngleMedianDeg": 0.0,
+      "normalAngleMaxDeg": 0.0,
+      "roughnessDeltaMedian": 0.20730952833803185,
+      "metalDeltaMedian": 0.9890195153865743,
+      "aoDeltaMedian": 0.7151551040730121,
+      "repeatUvModDelta": 0.487763824236195,
+      "sourceFaceA": 986,
+      "sourceFaceB": 5599,
+      "actualEyeXYZ": [
+        25.0,
+        1.04,
+        21.0
+      ],
+      "angularAreaSr": 0.000830219,
+      "raysBlocked": 2
+    },
+    {
+      "worldA": 1136402,
+      "worldB": 1136415,
+      "exactAreaM2": 0.0005165055627003312,
+      "material": {
+        "kind": "imported",
+        "model": "green-booth",
+        "index": 0,
+        "label": "MAT_PhoneBooth_phone-booth-green",
+        "alpha": "OPAQUE",
+        "doubleSided": true,
+        "textureRoles": [
+          "base",
+          "metalRough",
+          "ao"
+        ],
+        "dynamic": false
+      },
+      "ownerA": {
+        "kind": "imported",
+        "label": "Green public phone booth, door propped open",
+        "instance": 516,
+        "model": "green-booth",
+        "placement": {
+          "model": "green-booth",
+          "position": [
+            25.45,
+            0.035,
+            21.9
+          ],
+          "yaw": 0,
+          "scale": 1,
+          "label": "Green public phone booth, door propped open"
+        }
+      },
+      "ownerB": {
+        "kind": "imported",
+        "label": "Green public phone booth, door propped open",
+        "instance": 516,
+        "model": "green-booth",
+        "placement": {
+          "model": "green-booth",
+          "position": [
+            25.45,
+            0.035,
+            21.9
+          ],
+          "yaw": 0,
+          "scale": 1,
+          "label": "Green public phone booth, door propped open"
+        }
+      },
+      "pointXYZ": [
+        25.440247209736246,
+        1.0230234322954805,
+        21.549999237060547
+      ],
+      "baseColorDeltaMedian": 0.007068656152965813,
+      "baseColorDeltaMax": 0.00889021554124192,
+      "normalAngleMedianDeg": 0.0,
+      "normalAngleMaxDeg": 0.0,
+      "roughnessDeltaMedian": 0.002759846974546787,
+      "metalDeltaMedian": 0.004308809178419057,
+      "aoDeltaMedian": 0.8672504951612854,
+      "repeatUvModDelta": 0.472978675691918,
+      "sourceFaceA": 5598,
+      "sourceFaceB": 5611,
+      "actualEyeXYZ": [
+        25.0,
+        1.04,
+        21.0
+      ],
+      "angularAreaSr": 0.000811748,
+      "raysBlocked": 2
+    },
+    {
+      "worldA": 2212283,
+      "worldB": 2212286,
+      "exactAreaM2": 0.03266844525933266,
+      "material": {
+        "kind": "imported",
+        "model": "aki-tada",
+        "index": 3,
+        "label": "MAT_HTB_T_exterior_clad",
+        "alpha": "OPAQUE",
+        "doubleSided": true,
+        "textureRoles": [
+          "base"
+        ],
+        "dynamic": false
+      },
+      "ownerA": {
+        "kind": "imported",
+        "label": "Tada: 1979 surveyed two-floor home, working kitchen, private entry and occupied upper veranda",
+        "instance": 562,
+        "model": "aki-tada",
+        "placement": {
+          "model": "aki-tada",
+          "position": [
+            5.49,
+            0,
+            -58.1
+          ],
+          "yaw": -1.5707963267948966,
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "label": "Tada: 1979 surveyed two-floor home, working kitchen, private entry and occupied upper veranda"
+        }
+      },
+      "ownerB": {
+        "kind": "imported",
+        "label": "Tada: 1979 surveyed two-floor home, working kitchen, private entry and occupied upper veranda",
+        "instance": 562,
+        "model": "aki-tada",
+        "placement": {
+          "model": "aki-tada",
+          "position": [
+            5.49,
+            0,
+            -58.1
+          ],
+          "yaw": -1.5707963267948966,
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "label": "Tada: 1979 surveyed two-floor home, working kitchen, private entry and occupied upper veranda"
+        }
+      },
+      "pointXYZ": [
+        8.965674705656845,
+        1.9363422344734422,
+        -61.12485122680664
+      ],
+      "baseColorDeltaMedian": 0.0,
+      "baseColorDeltaMax": 0.0,
+      "normalAngleMedianDeg": 180.0,
+      "normalAngleMaxDeg": 180.0,
+      "roughnessDeltaMedian": 0.0,
+      "metalDeltaMedian": 0.0,
+      "aoDeltaMedian": 0.0,
+      "repeatUvModDelta": 0.07118979951377824,
+      "sourceFaceA": 22281,
+      "sourceFaceB": 22284,
+      "actualEyeXYZ": [
+        5.0,
+        1.605,
+        -58.0
+      ],
+      "angularAreaSr": 0.000788081,
+      "raysBlocked": 6
+    },
+    {
+      "worldA": 1131790,
+      "worldB": 1136402,
+      "exactAreaM2": 0.0005374712054617703,
+      "material": {
+        "kind": "imported",
+        "model": "green-booth",
+        "index": 0,
+        "label": "MAT_PhoneBooth_phone-booth-green",
+        "alpha": "OPAQUE",
+        "doubleSided": true,
+        "textureRoles": [
+          "base",
+          "metalRough",
+          "ao"
+        ],
+        "dynamic": false
+      },
+      "ownerA": {
+        "kind": "imported",
+        "label": "Green public phone booth, door propped open",
+        "instance": 516,
+        "model": "green-booth",
+        "placement": {
+          "model": "green-booth",
+          "position": [
+            25.45,
+            0.035,
+            21.9
+          ],
+          "yaw": 0,
+          "scale": 1,
+          "label": "Green public phone booth, door propped open"
+        }
+      },
+      "ownerB": {
+        "kind": "imported",
+        "label": "Green public phone booth, door propped open",
+        "instance": 516,
+        "model": "green-booth",
+        "placement": {
+          "model": "green-booth",
+          "position": [
+            25.45,
+            0.035,
+            21.9
+          ],
+          "yaw": 0,
+          "scale": 1,
+          "label": "Green public phone booth, door propped open"
+        }
+      },
+      "pointXYZ": [
+        25.39777304382477,
+        0.7642142382383912,
+        21.549999237060547
+      ],
+      "baseColorDeltaMedian": 0.32242369776414426,
+      "baseColorDeltaMax": 0.3272831021321423,
+      "normalAngleMedianDeg": 0.0,
+      "normalAngleMaxDeg": 0.0,
+      "roughnessDeltaMedian": 0.1934744405102361,
+      "metalDeltaMedian": 0.9897919853204441,
+      "aoDeltaMedian": 0.8196947389100325,
+      "repeatUvModDelta": 0.455818365135933,
+      "sourceFaceA": 986,
+      "sourceFaceB": 5598,
+      "actualEyeXYZ": [
+        25.0,
+        1.04,
+        21.0
+      ],
+      "angularAreaSr": 0.00075166,
+      "raysBlocked": 2
+    },
+    {
+      "worldA": 1782029,
+      "worldB": 1782098,
+      "exactAreaM2": 0.0007780083687976003,
+      "material": {
+        "kind": "imported",
+        "model": "aki-hoshino",
+        "index": 5,
+        "label": "Scanned timber",
+        "alpha": "OPAQUE",
+        "doubleSided": true,
+        "textureRoles": [
+          "base",
+          "metalRough",
+          "normal",
+          "ao"
+        ],
+        "dynamic": false
+      },
+      "ownerA": {
+        "kind": "imported",
+        "label": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom",
+        "instance": 555,
+        "model": "aki-hoshino",
+        "placement": {
+          "model": "aki-hoshino",
+          "position": [
+            3.67,
+            0,
+            7.3
+          ],
+          "yaw": -1.5707963267948966,
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "label": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom"
+        }
+      },
+      "ownerB": {
+        "kind": "imported",
+        "label": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom",
+        "instance": 555,
+        "model": "aki-hoshino",
+        "placement": {
+          "model": "aki-hoshino",
+          "position": [
+            3.67,
+            0,
+            7.3
+          ],
+          "yaw": -1.5707963267948966,
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "label": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom"
+        }
+      },
+      "pointXYZ": [
+        3.729520082473755,
+        0.3460643696844649,
+        4.583445937363997
+      ],
+      "baseColorDeltaMedian": 0.09019801939969002,
+      "baseColorDeltaMax": 0.13298793436605383,
+      "normalAngleMedianDeg": 4.507620070528218,
+      "normalAngleMaxDeg": 14.208827237772217,
+      "roughnessDeltaMedian": 0.050789485818355795,
+      "metalDeltaMedian": 0.0,
+      "aoDeltaMedian": 0.014468718752361776,
+      "repeatUvModDelta": 0.09973163448664317,
+      "sourceFaceA": 18263,
+      "sourceFaceB": 18332,
+      "actualEyeXYZ": [
+        4.5,
+        1.04,
+        4.5
+      ],
+      "angularAreaSr": 0.000532494,
+      "raysBlocked": 1
+    },
+    {
+      "worldA": 2302165,
+      "worldB": 2302300,
+      "exactAreaM2": 0.0008032952318899333,
+      "material": {
+        "kind": "imported",
+        "model": "aki-weaver",
+        "index": 11,
+        "label": "MAT_RoomFusuma_yukimi-shoji-closed",
+        "alpha": "OPAQUE",
+        "doubleSided": true,
+        "textureRoles": [
+          "base",
+          "metalRough",
+          "ao"
+        ],
+        "dynamic": false
+      },
+      "ownerA": {
+        "kind": "imported",
+        "label": "Weaver home: 1907 measured compound, open summer screens and an actual timber loom in scanned domestic rooms",
+        "instance": 563,
+        "model": "aki-weaver",
+        "placement": {
+          "model": "aki-weaver",
+          "position": [
+            -16.56,
+            0,
+            -51.9
+          ],
+          "yaw": 1.5707963267948966,
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "label": "Weaver home: 1907 measured compound, open summer screens and an actual timber loom in scanned domestic rooms"
+        }
+      },
+      "ownerB": {
+        "kind": "imported",
+        "label": "Weaver home: 1907 measured compound, open summer screens and an actual timber loom in scanned domestic rooms",
+        "instance": 563,
+        "model": "aki-weaver",
+        "placement": {
+          "model": "aki-weaver",
+          "position": [
+            -16.56,
+            0,
+            -51.9
+          ],
+          "yaw": 1.5707963267948966,
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "label": "Weaver home: 1907 measured compound, open summer screens and an actual timber loom in scanned domestic rooms"
+        }
+      },
+      "pointXYZ": [
+        -16.54137043026015,
+        1.1364237666130066,
+        -55.05218952253429
+      ],
+      "baseColorDeltaMedian": 0.3372549019607841,
+      "baseColorDeltaMax": 0.3372549019607841,
+      "normalAngleMedianDeg": 0.0,
+      "normalAngleMaxDeg": 0.0,
+      "roughnessDeltaMedian": 0.4509803921568628,
+      "metalDeltaMedian": 0.00392156862745098,
+      "aoDeltaMedian": 0.04546488053886111,
+      "repeatUvModDelta": 0.4534208085374142,
+      "sourceFaceA": 39601,
+      "sourceFaceB": 39736,
+      "actualEyeXYZ": [
+        -16.0,
+        1.04,
+        -55.0
+      ],
+      "angularAreaSr": 0.00045961,
+      "raysBlocked": 2
+    },
+    {
+      "worldA": 2300933,
+      "worldB": 2301068,
+      "exactAreaM2": 0.0006615188904106617,
+      "material": {
+        "kind": "imported",
+        "model": "aki-weaver",
+        "index": 11,
+        "label": "MAT_RoomFusuma_yukimi-shoji-closed",
+        "alpha": "OPAQUE",
+        "doubleSided": true,
+        "textureRoles": [
+          "base",
+          "metalRough",
+          "ao"
+        ],
+        "dynamic": false
+      },
+      "ownerA": {
+        "kind": "imported",
+        "label": "Weaver home: 1907 measured compound, open summer screens and an actual timber loom in scanned domestic rooms",
+        "instance": 563,
+        "model": "aki-weaver",
+        "placement": {
+          "model": "aki-weaver",
+          "position": [
+            -16.56,
+            0,
+            -51.9
+          ],
+          "yaw": 1.5707963267948966,
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "label": "Weaver home: 1907 measured compound, open summer screens and an actual timber loom in scanned domestic rooms"
+        }
+      },
+      "ownerB": {
+        "kind": "imported",
+        "label": "Weaver home: 1907 measured compound, open summer screens and an actual timber loom in scanned domestic rooms",
+        "instance": 563,
+        "model": "aki-weaver",
+        "placement": {
+          "model": "aki-weaver",
+          "position": [
+            -16.56,
+            0,
+            -51.9
+          ],
+          "yaw": 1.5707963267948966,
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "label": "Weaver home: 1907 measured compound, open summer screens and an actual timber loom in scanned domestic rooms"
+        }
+      },
+      "pointXYZ": [
+        -16.54137043026015,
+        1.1364237666130066,
+        -50.01114845384589
+      ],
+      "baseColorDeltaMedian": 0.3372549019607841,
+      "baseColorDeltaMax": 0.3372549019607841,
+      "normalAngleMedianDeg": 0.0,
+      "normalAngleMaxDeg": 0.0,
+      "roughnessDeltaMedian": 0.4509803921568628,
+      "metalDeltaMedian": 0.00392156862745098,
+      "aoDeltaMedian": 0.04546488053885944,
+      "repeatUvModDelta": 0.45342080853741606,
+      "sourceFaceA": 38369,
+      "sourceFaceB": 38504,
+      "actualEyeXYZ": [
+        -16.0,
+        1.04,
+        -50.0
+      ],
+      "angularAreaSr": 0.000383381,
+      "raysBlocked": 3
+    },
+    {
+      "worldA": 2226382,
+      "worldB": 2226385,
+      "exactAreaM2": 0.007119615562260151,
+      "material": {
+        "kind": "imported",
+        "model": "aki-tada",
+        "index": 13,
+        "label": "MAT_HTB_T_storey-1_wall",
+        "alpha": "OPAQUE",
+        "doubleSided": true,
+        "textureRoles": [
+          "base",
+          "metalRough",
+          "normal"
+        ],
+        "dynamic": false
+      },
+      "ownerA": {
+        "kind": "imported",
+        "label": "Tada: 1979 surveyed two-floor home, working kitchen, private entry and occupied upper veranda",
+        "instance": 562,
+        "model": "aki-tada",
+        "placement": {
+          "model": "aki-tada",
+          "position": [
+            5.49,
+            0,
+            -58.1
+          ],
+          "yaw": -1.5707963267948966,
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "label": "Tada: 1979 surveyed two-floor home, working kitchen, private entry and occupied upper veranda"
+        }
+      },
+      "ownerB": {
+        "kind": "imported",
+        "label": "Tada: 1979 surveyed two-floor home, working kitchen, private entry and occupied upper veranda",
+        "instance": 562,
+        "model": "aki-tada",
+        "placement": {
+          "model": "aki-tada",
+          "position": [
+            5.49,
+            0,
+            -58.1
+          ],
+          "yaw": -1.5707963267948966,
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "label": "Tada: 1979 surveyed two-floor home, working kitchen, private entry and occupied upper veranda"
+        }
+      },
+      "pointXYZ": [
+        7.677335308048396,
+        1.2074934033275984,
+        -55.31608200073242
+      ],
+      "baseColorDeltaMedian": 0.0,
+      "baseColorDeltaMax": 0.007710860122465468,
+      "normalAngleMedianDeg": 177.19428591574174,
+      "normalAngleMaxDeg": 178.3176294028748,
+      "roughnessDeltaMedian": 0.01176470588235301,
+      "metalDeltaMedian": 0.0013141695749914553,
+      "aoDeltaMedian": 0.0,
+      "repeatUvModDelta": 0.061642846428934917,
+      "sourceFaceA": 36380,
+      "sourceFaceB": 36383,
+      "actualEyeXYZ": [
+        5.0,
+        1.04,
+        -57.0
+      ],
+      "angularAreaSr": 0.000377322,
+      "raysBlocked": 31
+    },
+    {
+      "worldA": 2226374,
+      "worldB": 2226382,
+      "exactAreaM2": 0.0158405564725399,
+      "material": {
+        "kind": "imported",
+        "model": "aki-tada",
+        "index": 13,
+        "label": "MAT_HTB_T_storey-1_wall",
+        "alpha": "OPAQUE",
+        "doubleSided": true,
+        "textureRoles": [
+          "base",
+          "metalRough",
+          "normal"
+        ],
+        "dynamic": false
+      },
+      "ownerA": {
+        "kind": "imported",
+        "label": "Tada: 1979 surveyed two-floor home, working kitchen, private entry and occupied upper veranda",
+        "instance": 562,
+        "model": "aki-tada",
+        "placement": {
+          "model": "aki-tada",
+          "position": [
+            5.49,
+            0,
+            -58.1
+          ],
+          "yaw": -1.5707963267948966,
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "label": "Tada: 1979 surveyed two-floor home, working kitchen, private entry and occupied upper veranda"
+        }
+      },
+      "ownerB": {
+        "kind": "imported",
+        "label": "Tada: 1979 surveyed two-floor home, working kitchen, private entry and occupied upper veranda",
+        "instance": 562,
+        "model": "aki-tada",
+        "placement": {
+          "model": "aki-tada",
+          "position": [
+            5.49,
+            0,
+            -58.1
+          ],
+          "yaw": -1.5707963267948966,
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "label": "Tada: 1979 surveyed two-floor home, working kitchen, private entry and occupied upper veranda"
+        }
+      },
+      "pointXYZ": [
+        8.829375734329226,
+        1.9082924270629902,
+        -55.31608200073242
+      ],
+      "baseColorDeltaMedian": 0.0,
+      "baseColorDeltaMax": 0.002196624334541708,
+      "normalAngleMedianDeg": 178.1891361458438,
+      "normalAngleMaxDeg": 178.99080353740675,
+      "roughnessDeltaMedian": 0.007843137254901933,
+      "metalDeltaMedian": 0.00038506732705761407,
+      "aoDeltaMedian": 0.0,
+      "repeatUvModDelta": 0.08133986589354425,
+      "sourceFaceA": 36372,
+      "sourceFaceB": 36380,
+      "actualEyeXYZ": [
+        5.0,
+        1.605,
+        -57.0
+      ],
+      "angularAreaSr": 0.000361518,
+      "raysBlocked": 40
+    },
+    {
+      "worldA": 2301549,
+      "worldB": 2301684,
+      "exactAreaM2": 0.0007071404834277928,
+      "material": {
+        "kind": "imported",
+        "model": "aki-weaver",
+        "index": 11,
+        "label": "MAT_RoomFusuma_yukimi-shoji-closed",
+        "alpha": "OPAQUE",
+        "doubleSided": true,
+        "textureRoles": [
+          "base",
+          "metalRough",
+          "ao"
+        ],
+        "dynamic": false
+      },
+      "ownerA": {
+        "kind": "imported",
+        "label": "Weaver home: 1907 measured compound, open summer screens and an actual timber loom in scanned domestic rooms",
+        "instance": 563,
+        "model": "aki-weaver",
+        "placement": {
+          "model": "aki-weaver",
+          "position": [
+            -16.56,
+            0,
+            -51.9
+          ],
+          "yaw": 1.5707963267948966,
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "label": "Weaver home: 1907 measured compound, open summer screens and an actual timber loom in scanned domestic rooms"
+        }
+      },
+      "ownerB": {
+        "kind": "imported",
+        "label": "Weaver home: 1907 measured compound, open summer screens and an actual timber loom in scanned domestic rooms",
+        "instance": 563,
+        "model": "aki-weaver",
+        "placement": {
+          "model": "aki-weaver",
+          "position": [
+            -16.56,
+            0,
+            -51.9
+          ],
+          "yaw": 1.5707963267948966,
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "label": "Weaver home: 1907 measured compound, open summer screens and an actual timber loom in scanned domestic rooms"
+        }
+      },
+      "pointXYZ": [
+        -16.54137043026015,
+        1.1364237666130066,
+        -52.76153838545707
+      ],
+      "baseColorDeltaMedian": 0.3372549019607841,
+      "baseColorDeltaMax": 0.3372549019607841,
+      "normalAngleMedianDeg": 0.0,
+      "normalAngleMaxDeg": 0.0,
+      "roughnessDeltaMedian": 0.4509803921568628,
+      "metalDeltaMedian": 0.00392156862745098,
+      "aoDeltaMedian": 0.04546488053885933,
+      "repeatUvModDelta": 0.4534208085374154,
+      "sourceFaceA": 38985,
+      "sourceFaceB": 39120,
+      "actualEyeXYZ": [
+        -16.0,
+        1.04,
+        -53.0
+      ],
+      "angularAreaSr": 0.000316671,
+      "raysBlocked": 2
+    },
+    {
+      "worldA": 1197402,
+      "worldB": 1221192,
+      "exactAreaM2": 0.0006484258337877691,
+      "material": {
+        "kind": "imported",
+        "model": "arch-chuo",
+        "index": 0,
+        "label": "Y2004 timber",
+        "alpha": "OPAQUE",
+        "doubleSided": true,
+        "textureRoles": [
+          "base",
+          "metalRough",
+          "normal",
+          "ao"
+        ],
+        "dynamic": false
+      },
+      "ownerA": {
+        "kind": "imported",
+        "label": "Restored merchant house",
+        "instance": 531,
+        "model": "arch-chuo",
+        "placement": {
+          "model": "arch-chuo",
+          "position": [
+            57.16,
+            0.075,
+            20.95
+          ],
+          "yaw": 0.0,
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "label": "Restored merchant house"
+        }
+      },
+      "ownerB": {
+        "kind": "imported",
+        "label": "Restored merchant house",
+        "instance": 531,
+        "model": "arch-chuo",
+        "placement": {
+          "model": "arch-chuo",
+          "position": [
+            57.16,
+            0.075,
+            20.95
+          ],
+          "yaw": 0.0,
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "label": "Restored merchant house"
+        }
+      },
+      "pointXYZ": [
+        56.4790481147543,
+        1.605773748633557,
+        20.03064592946948
+      ],
+      "baseColorDeltaMedian": 0.06252949712803049,
+      "baseColorDeltaMax": 0.1479013660424311,
+      "normalAngleMedianDeg": 178.93832815105608,
+      "normalAngleMaxDeg": 179.4658610782263,
+      "roughnessDeltaMedian": 0.024878152331442638,
+      "metalDeltaMedian": 0.0,
+      "aoDeltaMedian": 0.008252526954327766,
+      "repeatUvModDelta": 0.2686683379876156,
+      "sourceFaceA": 13582,
+      "sourceFaceB": 37372,
+      "actualEyeXYZ": [
+        57.5,
+        1.04,
+        20.5
+      ],
+      "angularAreaSr": 0.000184243,
+      "raysBlocked": 28
+    },
+    {
+      "worldA": 2226352,
+      "worldB": 2226382,
+      "exactAreaM2": 0.0055605340749025345,
+      "material": {
+        "kind": "imported",
+        "model": "aki-tada",
+        "index": 13,
+        "label": "MAT_HTB_T_storey-1_wall",
+        "alpha": "OPAQUE",
+        "doubleSided": true,
+        "textureRoles": [
+          "base",
+          "metalRough",
+          "normal"
+        ],
+        "dynamic": false
+      },
+      "ownerA": {
+        "kind": "imported",
+        "label": "Tada: 1979 surveyed two-floor home, working kitchen, private entry and occupied upper veranda",
+        "instance": 562,
+        "model": "aki-tada",
+        "placement": {
+          "model": "aki-tada",
+          "position": [
+            5.49,
+            0,
+            -58.1
+          ],
+          "yaw": -1.5707963267948966,
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "label": "Tada: 1979 surveyed two-floor home, working kitchen, private entry and occupied upper veranda"
+        }
+      },
+      "ownerB": {
+        "kind": "imported",
+        "label": "Tada: 1979 surveyed two-floor home, working kitchen, private entry and occupied upper veranda",
+        "instance": 562,
+        "model": "aki-tada",
+        "placement": {
+          "model": "aki-tada",
+          "position": [
+            5.49,
+            0,
+            -58.1
+          ],
+          "yaw": -1.5707963267948966,
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "label": "Tada: 1979 surveyed two-floor home, working kitchen, private entry and occupied upper veranda"
+        }
+      },
+      "pointXYZ": [
+        8.538104534149177,
+        1.7267776048536212,
+        -55.31608200073242
+      ],
+      "baseColorDeltaMedian": 0.0,
+      "baseColorDeltaMax": 0.0036507453483846097,
+      "normalAngleMedianDeg": 177.43452685011968,
+      "normalAngleMaxDeg": 179.20023189572262,
+      "roughnessDeltaMedian": 0.022278618331292188,
+      "metalDeltaMedian": 0.0017677371936217383,
+      "aoDeltaMedian": 0.0,
+      "repeatUvModDelta": 0.08787661253204782,
+      "sourceFaceA": 36350,
+      "sourceFaceB": 36380,
+      "actualEyeXYZ": [
+        5.0,
+        1.605,
+        -57.0
+      ],
+      "angularAreaSr": 0.000155413,
+      "raysBlocked": 34
+    }
+  ],
+  "groupSummary": [
+    {
+      "a": "aki-hoshino",
+      "b": "aki-hoshino",
+      "mat": "Scanned timber",
+      "pairCount": 5,
+      "maxAngularArea": 0.0375987,
+      "target": {
+        "worldA": 1781780,
+        "worldB": 1782029,
+        "exactAreaM2": 0.024807380512356758,
+        "material": {
+          "kind": "imported",
+          "model": "aki-hoshino",
+          "index": 5,
+          "label": "Scanned timber",
+          "alpha": "OPAQUE",
+          "doubleSided": true,
+          "textureRoles": [
+            "base",
+            "metalRough",
+            "normal",
+            "ao"
+          ],
+          "dynamic": false
+        },
+        "ownerA": {
+          "kind": "imported",
+          "label": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom",
+          "instance": 555,
+          "model": "aki-hoshino",
+          "placement": {
+            "model": "aki-hoshino",
+            "position": [
+              3.67,
+              0,
+              7.3
+            ],
+            "yaw": -1.5707963267948966,
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "label": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom"
+          }
+        },
+        "ownerB": {
+          "kind": "imported",
+          "label": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom",
+          "instance": 555,
+          "model": "aki-hoshino",
+          "placement": {
+            "model": "aki-hoshino",
+            "position": [
+              3.67,
+              0,
+              7.3
+            ],
+            "yaw": -1.5707963267948966,
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "label": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom"
+          }
+        },
+        "pointXYZ": [
+          3.729520082473755,
+          1.2304820287373577,
+          4.583896154115598
+        ],
+        "baseColorDeltaMedian": 0.07512236866761401,
+        "baseColorDeltaMax": 0.19310720113980095,
+        "normalAngleMedianDeg": 4.972955890201062,
+        "normalAngleMaxDeg": 9.769629504474379,
+        "roughnessDeltaMedian": 0.02044424657884969,
+        "metalDeltaMedian": 0.0,
+        "aoDeltaMedian": 0.006165446617428905,
+        "repeatUvModDelta": 0.09016722974597446,
+        "sourceFaceA": 18014,
+        "sourceFaceB": 18263,
+        "actualEyeXYZ": [
+          4.5,
+          1.04,
+          4.5
+        ],
+        "angularAreaSr": 0.0375987,
+        "raysBlocked": 1
+      }
+    },
+    {
+      "a": "ky-vending",
+      "b": "ky-vending",
+      "mat": "Material.013",
+      "pairCount": 1,
+      "maxAngularArea": 0.0021191,
+      "target": {
+        "worldA": 613058,
+        "worldB": 613262,
+        "exactAreaM2": 0.006415859796106815,
+        "material": {
+          "kind": "imported",
+          "model": "ky-vending",
+          "index": 7,
+          "label": "Material.013",
+          "alpha": "OPAQUE",
+          "doubleSided": true,
+          "textureRoles": [
+            "base"
+          ],
+          "dynamic": false
+        },
+        "ownerA": {
+          "kind": "imported",
+          "label": "Coin vending machine | cold bottles",
+          "instance": 363,
+          "model": "ky-vending",
+          "placement": {
+            "model": "ky-vending",
+            "position": [
+              43.12,
+              0.034,
+              21.83
+            ],
+            "yaw": 0,
+            "scale": 1,
+            "label": "Coin vending machine | cold bottles"
+          }
+        },
+        "ownerB": {
+          "kind": "imported",
+          "label": "Coin vending machine | cold bottles",
+          "instance": 363,
+          "model": "ky-vending",
+          "placement": {
+            "model": "ky-vending",
+            "position": [
+              43.12,
+              0.034,
+              21.83
+            ],
+            "yaw": 0,
+            "scale": 1,
+            "label": "Coin vending machine | cold bottles"
+          }
+        },
+        "pointXYZ": [
+          43.626616002255744,
+          1.6800650983017733,
+          22.187537464795128
+        ],
+        "baseColorDeltaMedian": 0.08230459828175476,
+        "baseColorDeltaMax": 0.11476974545022728,
+        "normalAngleMedianDeg": 0.3360519573221877,
+        "normalAngleMaxDeg": 1.1447444210668984,
+        "roughnessDeltaMedian": 0.0,
+        "metalDeltaMedian": 0.0,
+        "aoDeltaMedian": 0.0,
+        "repeatUvModDelta": 0.4207764734606402,
+        "sourceFaceA": 2897,
+        "sourceFaceB": 3101,
+        "actualEyeXYZ": [
+          44.5,
+          1.605,
+          23.5
+        ],
+        "angularAreaSr": 0.0021191,
+        "raysBlocked": 43
+      }
+    },
+    {
+      "a": "arch-chuo",
+      "b": "arch-chuo",
+      "mat": "Y2004 timber",
+      "pairCount": 2,
+      "maxAngularArea": 0.00160698,
+      "target": {
+        "worldA": 1221207,
+        "worldB": 1221991,
+        "exactAreaM2": 0.006149152293801308,
+        "material": {
+          "kind": "imported",
+          "model": "arch-chuo",
+          "index": 0,
+          "label": "Y2004 timber",
+          "alpha": "OPAQUE",
+          "doubleSided": true,
+          "textureRoles": [
+            "base",
+            "metalRough",
+            "normal",
+            "ao"
+          ],
+          "dynamic": false
+        },
+        "ownerA": {
+          "kind": "imported",
+          "label": "Restored merchant house",
+          "instance": 531,
+          "model": "arch-chuo",
+          "placement": {
+            "model": "arch-chuo",
+            "position": [
+              57.16,
+              0.075,
+              20.95
+            ],
+            "yaw": 0.0,
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "label": "Restored merchant house"
+          }
+        },
+        "ownerB": {
+          "kind": "imported",
+          "label": "Restored merchant house",
+          "instance": 531,
+          "model": "arch-chuo",
+          "placement": {
+            "model": "arch-chuo",
+            "position": [
+              57.16,
+              0.075,
+              20.95
+            ],
+            "yaw": 0.0,
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "label": "Restored merchant house"
+          }
+        },
+        "pointXYZ": [
+          55.218833923339844,
+          1.4912374551252676,
+          20.032429361619837
+        ],
+        "baseColorDeltaMedian": 0.08376401550323248,
+        "baseColorDeltaMax": 0.08626541746102623,
+        "normalAngleMedianDeg": 0.4462772138459063,
+        "normalAngleMaxDeg": 3.170487098296762,
+        "roughnessDeltaMedian": 0.033644847493727426,
+        "metalDeltaMedian": 0.0,
+        "aoDeltaMedian": 0.001564016868793927,
+        "repeatUvModDelta": 0.48137231548031667,
+        "sourceFaceA": 37387,
+        "sourceFaceB": 38171,
+        "actualEyeXYZ": [
+          57.0,
+          1.04,
+          20.5
+        ],
+        "angularAreaSr": 0.00160698,
+        "raysBlocked": 44
+      }
+    },
+    {
+      "a": "green-booth",
+      "b": "green-booth",
+      "mat": "MAT_PhoneBooth_phone-booth-green",
+      "pairCount": 6,
+      "maxAngularArea": 0.00122591,
+      "target": {
+        "worldA": 1136402,
+        "worldB": 1136414,
+        "exactAreaM2": 0.000702940218616277,
+        "material": {
+          "kind": "imported",
+          "model": "green-booth",
+          "index": 0,
+          "label": "MAT_PhoneBooth_phone-booth-green",
+          "alpha": "OPAQUE",
+          "doubleSided": true,
+          "textureRoles": [
+            "base",
+            "metalRough",
+            "ao"
+          ],
+          "dynamic": false
+        },
+        "ownerA": {
+          "kind": "imported",
+          "label": "Green public phone booth, door propped open",
+          "instance": 516,
+          "model": "green-booth",
+          "placement": {
+            "model": "green-booth",
+            "position": [
+              25.45,
+              0.035,
+              21.9
+            ],
+            "yaw": 0,
+            "scale": 1,
+            "label": "Green public phone booth, door propped open"
+          }
+        },
+        "ownerB": {
+          "kind": "imported",
+          "label": "Green public phone booth, door propped open",
+          "instance": 516,
+          "model": "green-booth",
+          "placement": {
+            "model": "green-booth",
+            "position": [
+              25.45,
+              0.035,
+              21.9
+            ],
+            "yaw": 0,
+            "scale": 1,
+            "label": "Green public phone booth, door propped open"
+          }
+        },
+        "pointXYZ": [
+          25.40072652256024,
+          1.024541725018043,
+          21.549999237060547
+        ],
+        "baseColorDeltaMedian": 0.004725057885833661,
+        "baseColorDeltaMax": 0.006499422887861206,
+        "normalAngleMedianDeg": 0.0,
+        "normalAngleMaxDeg": 0.0,
+        "roughnessDeltaMedian": 0.008998685470012036,
+        "metalDeltaMedian": 0.001497844066691202,
+        "aoDeltaMedian": 0.8961969948566255,
+        "repeatUvModDelta": 0.4756835251160786,
+        "sourceFaceA": 5598,
+        "sourceFaceB": 5610,
+        "actualEyeXYZ": [
+          25.0,
+          1.04,
+          21.0
+        ],
+        "angularAreaSr": 0.00122591,
+        "raysBlocked": 2
+      }
+    },
+    {
+      "a": "aki-tada",
+      "b": "aki-tada",
+      "mat": "MAT_HTB_T_exterior_clad",
+      "pairCount": 1,
+      "maxAngularArea": 0.000788081,
+      "target": {
+        "worldA": 2212283,
+        "worldB": 2212286,
+        "exactAreaM2": 0.03266844525933266,
+        "material": {
+          "kind": "imported",
+          "model": "aki-tada",
+          "index": 3,
+          "label": "MAT_HTB_T_exterior_clad",
+          "alpha": "OPAQUE",
+          "doubleSided": true,
+          "textureRoles": [
+            "base"
+          ],
+          "dynamic": false
+        },
+        "ownerA": {
+          "kind": "imported",
+          "label": "Tada: 1979 surveyed two-floor home, working kitchen, private entry and occupied upper veranda",
+          "instance": 562,
+          "model": "aki-tada",
+          "placement": {
+            "model": "aki-tada",
+            "position": [
+              5.49,
+              0,
+              -58.1
+            ],
+            "yaw": -1.5707963267948966,
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "label": "Tada: 1979 surveyed two-floor home, working kitchen, private entry and occupied upper veranda"
+          }
+        },
+        "ownerB": {
+          "kind": "imported",
+          "label": "Tada: 1979 surveyed two-floor home, working kitchen, private entry and occupied upper veranda",
+          "instance": 562,
+          "model": "aki-tada",
+          "placement": {
+            "model": "aki-tada",
+            "position": [
+              5.49,
+              0,
+              -58.1
+            ],
+            "yaw": -1.5707963267948966,
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "label": "Tada: 1979 surveyed two-floor home, working kitchen, private entry and occupied upper veranda"
+          }
+        },
+        "pointXYZ": [
+          8.965674705656845,
+          1.9363422344734422,
+          -61.12485122680664
+        ],
+        "baseColorDeltaMedian": 0.0,
+        "baseColorDeltaMax": 0.0,
+        "normalAngleMedianDeg": 180.0,
+        "normalAngleMaxDeg": 180.0,
+        "roughnessDeltaMedian": 0.0,
+        "metalDeltaMedian": 0.0,
+        "aoDeltaMedian": 0.0,
+        "repeatUvModDelta": 0.07118979951377824,
+        "sourceFaceA": 22281,
+        "sourceFaceB": 22284,
+        "actualEyeXYZ": [
+          5.0,
+          1.605,
+          -58.0
+        ],
+        "angularAreaSr": 0.000788081,
+        "raysBlocked": 6
+      }
+    },
+    {
+      "a": "aki-weaver",
+      "b": "aki-weaver",
+      "mat": "MAT_RoomFusuma_yukimi-shoji-closed",
+      "pairCount": 3,
+      "maxAngularArea": 0.00045961,
+      "target": {
+        "worldA": 2302165,
+        "worldB": 2302300,
+        "exactAreaM2": 0.0008032952318899333,
+        "material": {
+          "kind": "imported",
+          "model": "aki-weaver",
+          "index": 11,
+          "label": "MAT_RoomFusuma_yukimi-shoji-closed",
+          "alpha": "OPAQUE",
+          "doubleSided": true,
+          "textureRoles": [
+            "base",
+            "metalRough",
+            "ao"
+          ],
+          "dynamic": false
+        },
+        "ownerA": {
+          "kind": "imported",
+          "label": "Weaver home: 1907 measured compound, open summer screens and an actual timber loom in scanned domestic rooms",
+          "instance": 563,
+          "model": "aki-weaver",
+          "placement": {
+            "model": "aki-weaver",
+            "position": [
+              -16.56,
+              0,
+              -51.9
+            ],
+            "yaw": 1.5707963267948966,
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "label": "Weaver home: 1907 measured compound, open summer screens and an actual timber loom in scanned domestic rooms"
+          }
+        },
+        "ownerB": {
+          "kind": "imported",
+          "label": "Weaver home: 1907 measured compound, open summer screens and an actual timber loom in scanned domestic rooms",
+          "instance": 563,
+          "model": "aki-weaver",
+          "placement": {
+            "model": "aki-weaver",
+            "position": [
+              -16.56,
+              0,
+              -51.9
+            ],
+            "yaw": 1.5707963267948966,
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "label": "Weaver home: 1907 measured compound, open summer screens and an actual timber loom in scanned domestic rooms"
+          }
+        },
+        "pointXYZ": [
+          -16.54137043026015,
+          1.1364237666130066,
+          -55.05218952253429
+        ],
+        "baseColorDeltaMedian": 0.3372549019607841,
+        "baseColorDeltaMax": 0.3372549019607841,
+        "normalAngleMedianDeg": 0.0,
+        "normalAngleMaxDeg": 0.0,
+        "roughnessDeltaMedian": 0.4509803921568628,
+        "metalDeltaMedian": 0.00392156862745098,
+        "aoDeltaMedian": 0.04546488053886111,
+        "repeatUvModDelta": 0.4534208085374142,
+        "sourceFaceA": 39601,
+        "sourceFaceB": 39736,
+        "actualEyeXYZ": [
+          -16.0,
+          1.04,
+          -55.0
+        ],
+        "angularAreaSr": 0.00045961,
+        "raysBlocked": 2
+      }
+    },
+    {
+      "a": "aki-tada",
+      "b": "aki-tada",
+      "mat": "MAT_HTB_T_storey-1_wall",
+      "pairCount": 3,
+      "maxAngularArea": 0.000377322,
+      "target": {
+        "worldA": 2226382,
+        "worldB": 2226385,
+        "exactAreaM2": 0.007119615562260151,
+        "material": {
+          "kind": "imported",
+          "model": "aki-tada",
+          "index": 13,
+          "label": "MAT_HTB_T_storey-1_wall",
+          "alpha": "OPAQUE",
+          "doubleSided": true,
+          "textureRoles": [
+            "base",
+            "metalRough",
+            "normal"
+          ],
+          "dynamic": false
+        },
+        "ownerA": {
+          "kind": "imported",
+          "label": "Tada: 1979 surveyed two-floor home, working kitchen, private entry and occupied upper veranda",
+          "instance": 562,
+          "model": "aki-tada",
+          "placement": {
+            "model": "aki-tada",
+            "position": [
+              5.49,
+              0,
+              -58.1
+            ],
+            "yaw": -1.5707963267948966,
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "label": "Tada: 1979 surveyed two-floor home, working kitchen, private entry and occupied upper veranda"
+          }
+        },
+        "ownerB": {
+          "kind": "imported",
+          "label": "Tada: 1979 surveyed two-floor home, working kitchen, private entry and occupied upper veranda",
+          "instance": 562,
+          "model": "aki-tada",
+          "placement": {
+            "model": "aki-tada",
+            "position": [
+              5.49,
+              0,
+              -58.1
+            ],
+            "yaw": -1.5707963267948966,
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "label": "Tada: 1979 surveyed two-floor home, working kitchen, private entry and occupied upper veranda"
+          }
+        },
+        "pointXYZ": [
+          7.677335308048396,
+          1.2074934033275984,
+          -55.31608200073242
+        ],
+        "baseColorDeltaMedian": 0.0,
+        "baseColorDeltaMax": 0.007710860122465468,
+        "normalAngleMedianDeg": 177.19428591574174,
+        "normalAngleMaxDeg": 178.3176294028748,
+        "roughnessDeltaMedian": 0.01176470588235301,
+        "metalDeltaMedian": 0.0013141695749914553,
+        "aoDeltaMedian": 0.0,
+        "repeatUvModDelta": 0.061642846428934917,
+        "sourceFaceA": 36380,
+        "sourceFaceB": 36383,
+        "actualEyeXYZ": [
+          5.0,
+          1.04,
+          -57.0
+        ],
+        "angularAreaSr": 0.000377322,
+        "raysBlocked": 31
+      }
+    }
+  ]
+}

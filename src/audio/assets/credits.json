@@ -1,0 +1,345 @@
+{
+  "changes": "Edited excerpts; downmix to mono, level matching, fades; ambient loops crossfaded. Runtime places recordings in the 3D scene. No music.",
+  "sources": [
+    {
+      "id": "cicada",
+      "author": "Σ64",
+      "title": "Platypleura kaempferi v01.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Platypleura_kaempferi_v01.ogg",
+      "license": "https://creativecommons.org/licenses/by/3.0/",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Platypleura_kaempferi_v01.ogg",
+      "original_sha256": "dbbbbaa0b123c498293b4e021c3d8ac9a8a9cf917c9f3bb54c2bbe2392c66b97",
+      "outputs": {
+        "cicada.mp3": {
+          "start": 2,
+          "seconds": 30.6,
+          "loopcrossfade": 1.4,
+          "sha256": "6ccfc8905a86a088e5ab39159128748f9a3a5b11946b9e585a6956ce2a930b8f"
+        }
+      }
+    },
+    {
+      "id": "leaf",
+      "author": "lunchmoney",
+      "title": "Leaves Rustling in Wind - Zoom H6.wav",
+      "source": "https://freesound.org/people/lunchmoney/sounds/378725/",
+      "original": "https://cdn.freesound.org/previews/378/378725_6692504-hq.mp3",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "original_sha256": "c5bbdbbe3d2ed12271af1a4fd3e58a27a02ac10ece96c1ac4d1f9e4de24f4ee5",
+      "outputs": {
+        "leaf.mp3": {
+          "start": 0.75,
+          "seconds": 24.25,
+          "loopcrossfade": 1.75,
+          "sha256": "77ae233275ce008c34e7f0dc1182263a8f703d9f9f541f4e3fe5086e63189424"
+        }
+      }
+    },
+    {
+      "id": "rail",
+      "author": "MrAuralization",
+      "title": "Railroad Crossing Japan",
+      "source": "https://freesound.org/people/MrAuralization/sounds/162068/",
+      "original": "https://cdn.freesound.org/previews/162/162068_2843367-hq.mp3",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "original_sha256": "56f91ccb7d84c3c249b950ab1460a8bd12eb8543add1aeddc65cc989594f1e79",
+      "outputs": {
+        "rail.mp3": {
+          "start": 40,
+          "seconds": 36.0,
+          "sha256": "81d481498f23f47d220e3de4aaf93e5907fe6542e3bbe8305c4557f78a1ed4d7"
+        }
+      }
+    },
+    {
+      "id": "ac",
+      "author": "TimBahrij",
+      "title": "ambient low hum (aircon)",
+      "source": "https://freesound.org/people/TimBahrij/sounds/234918/",
+      "original": "https://cdn.freesound.org/previews/234/234918_3463736-hq.mp3",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "original_sha256": "28b80eabc582fd78dc7f0dcb56f6baa37cacc9d8ffb4e9660b0724c32f040384",
+      "outputs": {
+        "ac.mp3": {
+          "start": 5,
+          "seconds": 14.7,
+          "loopcrossfade": 1.3,
+          "sha256": "30f00941c7ae2ff6e93e2229542f4cce933c8bd45aaa757726c0630edbdd3933"
+        }
+      }
+    },
+    {
+      "id": "washer",
+      "author": "ANARKYA",
+      "title": "Washing Machine [spinning cycle]",
+      "source": "https://freesound.org/people/ANARKYA/sounds/423267/",
+      "original": "https://cdn.freesound.org/previews/423/423267_4448255-hq.mp3",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "original_sha256": "0becc612c8808765589f73f2502f862944ccb0210c37454de1e7048ebb17c9c6",
+      "outputs": {
+        "washer.mp3": {
+          "start": 0.45,
+          "seconds": 13.3,
+          "loopcrossfade": 0.7,
+          "sha256": "7a88b0723486a388297342241c68c2edf028c816805a4596cc1c9d561c417e63"
+        }
+      }
+    },
+    {
+      "id": "tile",
+      "author": "IENBA",
+      "title": "Footsteps On Tile",
+      "source": "https://freesound.org/people/IENBA/sounds/834027/",
+      "original": "https://cdn.freesound.org/previews/834/834027_9616576-hq.mp3",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "original_sha256": "3912d47e76e0544cb7bd386a79a9dd528feec63ff5aa5ae638cc8a7d5b969ec6",
+      "outputs": {
+        "tile0.mp3": {
+          "start": 0,
+          "seconds": 0.44,
+          "sha256": "8570f3120776932057165a93aab363fec26710e8964c3e67c7bebe5c623a88f6"
+        },
+        "tile1.mp3": {
+          "start": 0.7250000000000001,
+          "seconds": 0.44,
+          "sha256": "6abbf1116e58b3f06e74e92d1e9d9149f6e0e96b3521f56771a25ec50868628f"
+        },
+        "tile2.mp3": {
+          "start": 1.645,
+          "seconds": 0.44,
+          "sha256": "77011223fc52af9b325f7dd9aec9722cf13dffbc2d4006a093b5489182226ed9"
+        },
+        "tile3.mp3": {
+          "start": 2.565,
+          "seconds": 0.44,
+          "sha256": "530fe71a3faf354c7a98d96dcabf7b3eea2541e6a55517b9f2e3b37dabb3efe6"
+        },
+        "tile4.mp3": {
+          "start": 3.48,
+          "seconds": 0.44,
+          "sha256": "63e392c1377db363bd80be652fc53a9c06154c5f259b050a0f1dd59066d68e4b"
+        },
+        "tile5.mp3": {
+          "start": 4.4,
+          "seconds": 0.44,
+          "sha256": "60baa1b1f870665c7fc8063cbb12310ce85c31fd5cc9434bca880212b2ef3b92"
+        }
+      }
+    },
+    {
+      "id": "fridge",
+      "author": "p0lter",
+      "title": "Refrigerator Hum",
+      "source": "https://freesound.org/people/p0lter/sounds/413566/",
+      "original": "https://cdn.freesound.org/previews/413/413566_7589084-hq.mp3",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "original_sha256": "665f9575a9ef0873bfec2ca3a8c4f8902320c02976a42b891bc2739ec89468c9",
+      "outputs": {
+        "fridge.mp3": {
+          "start": 0.65,
+          "seconds": 14.16846875,
+          "loopcrossfade": 1.1,
+          "sha256": "486a22d4bc5c16ad473298ac5241ffe1670b7b576f4dc827db5f3735a7bfb019"
+        }
+      }
+    },
+    {
+      "id": "drink",
+      "author": "Emma7073",
+      "title": "Vending machine",
+      "source": "https://freesound.org/people/Emma7073/sounds/250194/",
+      "original": "https://cdn.freesound.org/previews/250/250194_4593301-hq.mp3",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "original_sha256": "1d9e2ae18ee886bd1bd93199b2034ea555622faa04f20331ac56b2a44b53c676",
+      "outputs": {
+        "drink.mp3": {
+          "start": 0,
+          "seconds": 6.724375,
+          "sha256": "3d280864fb75e71e3eedd1da5242ec54b5c41522660fb0205b2821bd77b7c0c3"
+        }
+      }
+    },
+    {
+      "id": "gravel",
+      "author": "Nox_Sound",
+      "title": "Footsteps_Mountain_Boots_Gravel_Mono.wav",
+      "source": "https://freesound.org/people/Nox_Sound/sounds/556002/",
+      "original": "https://cdn.freesound.org/previews/556/556002_9250976-hq.mp3",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "original_sha256": "0510a7626e5e4c7c87283c4cfb879530ac960af3767b0c3df947fe86eb715c64",
+      "outputs": {
+        "gravel0.mp3": {
+          "start": 0.3,
+          "seconds": 0.49,
+          "sha256": "749d0c2d7decdfdc576d893eb5c385619868b54205e0d0c96a4a79d6a8b01ba8"
+        },
+        "gravel1.mp3": {
+          "start": 1.425,
+          "seconds": 0.49,
+          "sha256": "0e3849d4f796435e475952852b84728c9a6c3dd7e61fb126fe947b7bd1349573"
+        },
+        "gravel2.mp3": {
+          "start": 2.475,
+          "seconds": 0.49,
+          "sha256": "a25cbdd54916e84488fcbf706c5a965b4e664521fe718a93682ea253a0d4e9fa"
+        },
+        "gravel3.mp3": {
+          "start": 3.5949999999999998,
+          "seconds": 0.49003125,
+          "sha256": "cf348e94fde1b1cacb9b63395893ccdb0be932567a3f2f70b7b2c689bfbb6be2"
+        },
+        "gravel4.mp3": {
+          "start": 4.61,
+          "seconds": 0.49,
+          "sha256": "d0802206f5aa05533c341e8b7cff4283b6766f1f93d82ead47b7f6a617c36ff2"
+        },
+        "gravel5.mp3": {
+          "start": 5.8,
+          "seconds": 0.49,
+          "sha256": "73a4a6aa054e1cd7a8bd4e4fd9e1cf6f77990ed518144228f911a2366c478dc7"
+        }
+      }
+    },
+    {
+      "id": "wood",
+      "author": "Nox_Sound",
+      "title": "Footsteps_Boots_Wood_Mono.wav",
+      "source": "https://freesound.org/people/Nox_Sound/sounds/533044/",
+      "original": "https://cdn.freesound.org/previews/533/533044_9250976-hq.mp3",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "original_sha256": "e31b76e803dd82baa080539d7545dfe75b5d8558e1354aa04a4330f2e19578c5",
+      "outputs": {
+        "wood0.mp3": {
+          "start": 0,
+          "seconds": 0.4,
+          "sha256": "565d01f707262a34dfa2ca668642c7c938e71766ad8a626949caca57bf2c723a"
+        },
+        "wood1.mp3": {
+          "start": 0.8200000000000001,
+          "seconds": 0.4,
+          "sha256": "58e131d57d98432dcc370181ea49117f4998f591f2646ec88e1404f1d60c9ef0"
+        },
+        "wood2.mp3": {
+          "start": 1.36,
+          "seconds": 0.4,
+          "sha256": "4d3cd8e0475ef3112b32ba9b7623339ffceec0f04fd115eaa213600bc13b4ca8"
+        },
+        "wood3.mp3": {
+          "start": 1.9949999999999999,
+          "seconds": 0.40003125,
+          "sha256": "72f43c20fba893a3b8a745f0c4696625db99e9e77ad3125c6dd2794acea7f19d"
+        },
+        "wood4.mp3": {
+          "start": 3.0549999999999997,
+          "seconds": 0.4,
+          "sha256": "3d334619ce18e412f2df47d895f801c6161d541fbadb4d1fc26469ac5e54ffca"
+        }
+      }
+    },
+    {
+      "id": "asphalt",
+      "author": "Rimmer",
+      "title": "Walking asphalt.wav",
+      "source": "https://freesound.org/people/Rimmer/sounds/648336/",
+      "original": "https://cdn.freesound.org/previews/648/648336_11944544-hq.mp3",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "original_sha256": "c7d999b1febbf64bc0c845a4c94a795a962190ee039ec85b5733c8ed1490f505",
+      "outputs": {
+        "asphalt0.mp3": {
+          "start": 0.515,
+          "seconds": 0.385,
+          "sha256": "7805c54624b2ba16533ad58584ea7fa0377546c8f252fded898fbb3030cf1591"
+        },
+        "asphalt1.mp3": {
+          "start": 1.07,
+          "seconds": 0.385,
+          "sha256": "b5f36014daea6892bd6cb062e16d43a54143b679fcf34d9665c2ade64e23ff4b"
+        },
+        "asphalt2.mp3": {
+          "start": 1.735,
+          "seconds": 0.385,
+          "sha256": "8b45c2db25cd77acecd0af660b054beab848a4a9eca2df2f87e69d123e396f4d"
+        },
+        "asphalt3.mp3": {
+          "start": 2.23,
+          "seconds": 0.385,
+          "sha256": "28f62d5be3a95420bf7aba078b2b6299db066a37b50c51ba4414557e1a44e9aa"
+        },
+        "asphalt4.mp3": {
+          "start": 2.735,
+          "seconds": 0.385,
+          "sha256": "1c07f51ae919bed72504e303db3c8dc0d4fc6f9295e8317c2ca26d50f6eb200d"
+        },
+        "asphalt5.mp3": {
+          "start": 3.275,
+          "seconds": 0.385,
+          "sha256": "aae23a3f0638a69929579dc4f5fb5d0723979a015c126e9070527df8465c4b86"
+        }
+      }
+    },
+    {
+      "id": "door",
+      "author": "Diramus",
+      "title": "wooden sliding door",
+      "source": "https://freesound.org/people/Diramus/sounds/346776/",
+      "original": "https://cdn.freesound.org/previews/346/346776_5690194-hq.mp3",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "original_sha256": "ec9858b0fd523e88c0c490fe9d211e03f3bf455e3b57368a5d76b3f859582462",
+      "outputs": {
+        "door0.mp3": {
+          "start": 0.52,
+          "seconds": 0.78,
+          "sha256": "8e19386f28876b410041c16d3fe24cbcb64982d59cfc256c7007024321f2e7f8"
+        },
+        "door1.mp3": {
+          "start": 1.0550000000000002,
+          "seconds": 0.78,
+          "sha256": "1d74d0c8005598a3bf14e0760a2e7bd299dc4a33bdc750c34195d5875c2caae0"
+        }
+      }
+    },
+    {
+      "id": "rain",
+      "author": "cartoonrob",
+      "title": "Rain_Light_001.wav",
+      "source": "https://freesound.org/people/cartoonrob/sounds/590976/",
+      "original": "https://cdn.freesound.org/previews/590/590976_1778576-hq.mp3",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "original_sha256": "32244688c39af9a66aa87a6d443906dcf80163b343eaf0f655d2a556ee379d73",
+      "outputs": {
+        "rain.mp3": {
+          "start": 1,
+          "seconds": 15.716875,
+          "loopcrossfade": 1.5,
+          "sha256": "63856f9139a76443264d78402521b93d8b859a7302fe956ee3dc28fed807bb7d"
+        }
+      }
+    },
+    {
+      "id": "paper",
+      "author": "OwlStorm",
+      "title": "Paper Sketchbook Page Flips 1",
+      "source": "https://freesound.org/people/OwlStorm/sounds/320148/",
+      "original": "https://cdn.freesound.org/previews/320/320148_140737-hq.mp3",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "original_sha256": "03c5586cd740a8165329e310f89660bdd73a7c9a1170ad6a0b380b0742b8cddb",
+      "outputs": {
+        "paper0.mp3": {
+          "start": 0.99,
+          "seconds": 0.44,
+          "sha256": "5aadf8c61b87844e667f3983f0985fc4a46952a2a7567bddcd74b7fe3a5e65ff"
+        },
+        "paper1.mp3": {
+          "start": 1.84,
+          "seconds": 0.44,
+          "sha256": "c96008290f752339b77405286166bcc8228665f4d02be2e968f644de64e871c4"
+        },
+        "paper2.mp3": {
+          "start": 2.695,
+          "seconds": 0.44,
+          "sha256": "ef536e3cd226da07b4767687a5c206ef739e0bd68ce314480c56dc2ecbb6af69"
+        }
+      }
+    }
+  ]
+}

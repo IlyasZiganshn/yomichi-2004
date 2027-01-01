@@ -1,0 +1,16 @@
+Yomichi 2004 — Hoshino Camera, Kikuya ramen and Hinata coin laundry architectural refit.
+Three source model kits produced by Free Game 3D Assets. The author distributes original GLB and its embedded material library under CC0 1.0 Universal, including use/modification/redistribution in commercial games:
+https://3d.freegameui.net/en/license ; https://creativecommons.org/publicdomain/zero/1.0/ .
+Model pages, official byte addresses and upstream binary hashes are recorded in the three provenance records.
+
+Tokyo Kanban Kenchiku Shophouse Kit — https://3d.freegameui.net/en/models/tokyo-kanban-kenchiku-shophouse-kit .
+Retained individual formed copper panels, raised joints, cornice/copings, original functional sash and shop windows, upstairs room and full roof; fitted to Hoshino’s original photo-display bay. The separate low timber/tile hood follows the adjacent accessible original photo-workroom bay. This describes a fictional studio, not a survey of any particular Tokyo retail address.
+Town Shitamachi Diner Shopfront — https://3d.freegameui.net/en/models/town-shitamachi-diner-shopfront .
+Original patterned posts, split noren, canopy and real joints, upper sash and rails, wall end returns and complete tiles/roof timber; assembled and adjusted to original Kikuya ramen counter and passage. The service sash were refitted from the donor’s opening aluminium window set rather than painting new windows onto the wall.
+Tokyo Coin Laundry Shopfront — https://3d.freegameui.net/en/models/tokyo-coin-laundry-shopfront .
+Tiled portal, actual aluminium rail profiles, glass, rubbers, door hangers, guides/rollers, edge film, transom, mechanical rail, sensor and soffit lamps; two real door leaves are parked into the adjacent display bays, keeping Hinata's entrance physically open. No modern generic donor notices, washers or competing sign identities are imported.
+No music, video, external web resource or captured reference screenshot is embedded in any shipping model. Existing fictional shops, signs and story logic remain Yomichi's own.
+
+Additional measured neutral daylight finishes: Poly Haven, released under CC0, https://polyhaven.com/license . Rob Tuytel, Grey Roof 01 (https://polyhaven.com/a/grey_roof_01): the inner surface of one real dark-gray roof tile, sampled from a 4K colour/physical/normal set onto the source model's real molded roofs; no original tile boundaries are faked onto the mesh. Plastered Wall (https://polyhaven.com/a/plastered_wall), true mineral/plaster colour, roughness and normals; Rough Wood (https://polyhaven.com/a/rough_wood), cropped to one continuous wood-grain strip for individual timber pieces. All source hashes and exact upstream channels recorded in pbr-source-lock.json.
+
+Additional real woven textile: Rough Linen, photography by colormass, processing by Rico Cilliers. CC0, https://polyhaven.com/a/rough_linen . Three 1K channels are mapped at the measured 271-mm scale over the existing physically split shop curtain, replacing a plain indigo image; the cloth is not flattened into a billboard. Upper-room blind lengths and curtains were adjusted as real meshes; the patina of individual copper plates is harmonized in sRGB while preserving their real seams and per-plate surface variation.

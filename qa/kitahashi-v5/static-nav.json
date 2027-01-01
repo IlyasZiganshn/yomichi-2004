@@ -1,0 +1,290 @@
+{
+  "method": "0.10m Cartesian, native circle bounds and expanded AABBs, 4-connected static flood fill open railway. Excludes line of sight, gate trains and live scripts. Not a browser test.",
+  "walkableAreaM2": 2458.85,
+  "isolatedM2": 89.74,
+  "actions": [
+    {
+      "label": "Осмотреть переулок",
+      "point": [
+        2,
+        -20.9
+      ],
+      "reachableCenterCells10cm": 1371,
+      "nearest": [
+        2.0,
+        -20.9
+      ]
+    },
+    {
+      "label": "Осмотреть жилую улицу",
+      "point": [
+        -2.1,
+        6.21
+      ],
+      "reachableCenterCells10cm": 1610,
+      "nearest": [
+        -2.1,
+        6.2
+      ]
+    },
+    {
+      "label": "Забрать отпечатки",
+      "point": [
+        4.82,
+        5.04
+      ],
+      "reachableCenterCells10cm": 327,
+      "nearest": [
+        4.6,
+        5.0
+      ]
+    },
+    {
+      "label": "Прочесть обеденное меню",
+      "point": [
+        -4.42,
+        -2.0349999999999997
+      ],
+      "reachableCenterCells10cm": 419,
+      "nearest": [
+        -4.2,
+        -2.0
+      ]
+    },
+    {
+      "label": "Осмотреть мастерскую",
+      "point": [
+        -3.79,
+        10.915
+      ],
+      "reachableCenterCells10cm": 509,
+      "nearest": [
+        -3.7,
+        10.9
+      ]
+    },
+    {
+      "label": "Прочесть объявление",
+      "point": [
+        4.16,
+        -8.525
+      ],
+      "reachableCenterCells10cm": 596,
+      "nearest": [
+        4.2,
+        -8.5
+      ]
+    },
+    {
+      "label": "Выбрать напиток",
+      "point": [
+        3.67,
+        -3.4624999999999995
+      ],
+      "reachableCenterCells10cm": 245,
+      "nearest": [
+        3.4,
+        -3.5
+      ]
+    },
+    {
+      "label": "Заглянуть в мастерскую",
+      "point": [
+        7.09,
+        -33.2
+      ],
+      "reachableCenterCells10cm": 481,
+      "nearest": [
+        7.1,
+        -33.2
+      ]
+    },
+    {
+      "label": "Рассмотреть августовский прилавок",
+      "point": [
+        -1.15,
+        -62.72
+      ],
+      "reachableCenterCells10cm": 462,
+      "nearest": [
+        -1.2,
+        -62.7
+      ]
+    },
+    {
+      "label": "Подкачать велосипед",
+      "point": [
+        -16.034,
+        -60.945
+      ],
+      "reachableCenterCells10cm": 479,
+      "nearest": [
+        -16.0,
+        -60.9
+      ]
+    },
+    {
+      "label": "Рассмотреть карту квартала",
+      "point": [
+        13.6,
+        21.88
+      ],
+      "reachableCenterCells10cm": 779,
+      "nearest": [
+        13.6,
+        22.0
+      ]
+    },
+    {
+      "label": "Заглянуть к хозяйке лавки",
+      "point": [
+        31.48,
+        21.49
+      ],
+      "reachableCenterCells10cm": 321,
+      "nearest": [
+        31.5,
+        21.6
+      ]
+    },
+    {
+      "label": "Снять трубку уличного телефона",
+      "point": [
+        25.45,
+        22.04
+      ],
+      "reachableCenterCells10cm": 327,
+      "nearest": [
+        25.4,
+        22.0
+      ]
+    },
+    {
+      "label": "Рассмотреть токонома",
+      "point": [
+        56.05,
+        17.56
+      ],
+      "reachableCenterCells10cm": 411,
+      "nearest": [
+        56.0,
+        17.6
+      ]
+    },
+    {
+      "label": "Прочесть указатель в цветочный двор",
+      "point": [
+        11.97,
+        21.06
+      ],
+      "reachableCenterCells10cm": 339,
+      "nearest": [
+        12.0,
+        21.1
+      ]
+    },
+    {
+      "label": "Посмотреть расписание полива",
+      "point": [
+        20.7,
+        10.54
+      ],
+      "reachableCenterCells10cm": 448,
+      "nearest": [
+        20.6,
+        10.5
+      ]
+    }
+  ],
+  "unreachable": 0,
+  "waypoints": [
+    [
+      "studio interior",
+      [
+        4.8,
+        6.25
+      ],
+      false
+    ],
+    [
+      "studio door",
+      [
+        4.78,
+        8.48
+      ],
+      true
+    ],
+    [
+      "alley tip",
+      [
+        63,
+        23.95
+      ],
+      true
+    ],
+    [
+      "north-market",
+      [
+        -1.15,
+        -61.9
+      ],
+      true
+    ],
+    [
+      "repair pump",
+      [
+        -15.5,
+        -60.94
+      ],
+      true
+    ],
+    [
+      "map",
+      [
+        13.6,
+        23.05
+      ],
+      true
+    ],
+    [
+      "phone",
+      [
+        25.45,
+        23.1
+      ],
+      true
+    ],
+    [
+      "store",
+      [
+        31.48,
+        22.55
+      ],
+      true
+    ],
+    [
+      "grade approach",
+      [
+        0,
+        23.95
+      ],
+      true
+    ],
+    [
+      "track crossing",
+      [
+        0,
+        -30.15
+      ],
+      true
+    ],
+    [
+      "south fork",
+      [
+        0,
+        -38.9
+      ],
+      true
+    ]
+  ]
+}

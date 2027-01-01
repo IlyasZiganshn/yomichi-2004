@@ -1,0 +1,170 @@
+{
+  "models": [
+    {
+      "model": "ky-shop",
+      "primitives": 20
+    },
+    {
+      "model": "arch-apartments",
+      "primitives": 15
+    },
+    {
+      "model": "arch-chuo",
+      "primitives": 28
+    },
+    {
+      "model": "arch-flowers",
+      "primitives": 30
+    },
+    {
+      "model": "arch-heiwa",
+      "primitives": 25
+    },
+    {
+      "model": "arch-house1",
+      "primitives": 23
+    },
+    {
+      "model": "arch-house2",
+      "primitives": 25
+    },
+    {
+      "model": "arch-house3",
+      "primitives": 20
+    },
+    {
+      "model": "arch-inn",
+      "primitives": 16
+    },
+    {
+      "model": "arch-kyodojo",
+      "primitives": 20
+    },
+    {
+      "model": "arch-kyomanga",
+      "primitives": 24
+    },
+    {
+      "model": "arch-kyorest",
+      "primitives": 27
+    },
+    {
+      "model": "arch-machiya",
+      "primitives": 14
+    },
+    {
+      "model": "arch-store",
+      "primitives": 34
+    },
+    {
+      "model": "arch-takeout",
+      "primitives": 49
+    },
+    {
+      "model": "arch-timber",
+      "primitives": 26
+    },
+    {
+      "model": "arch-village",
+      "primitives": 9
+    },
+    {
+      "model": "arch-kyoto-gate",
+      "primitives": 21
+    },
+    {
+      "model": "arch-kyoto-south",
+      "primitives": 16
+    },
+    {
+      "model": "arch-kyoto-north",
+      "primitives": 17
+    },
+    {
+      "model": "arch-kyoto-northwest",
+      "primitives": 15
+    },
+    {
+      "model": "arch-kyoto-northeast",
+      "primitives": 16
+    },
+    {
+      "model": "arch-kyoto-west",
+      "primitives": 17
+    },
+    {
+      "model": "arch-kyoto-east",
+      "primitives": 13
+    },
+    {
+      "model": "arch-kyoto-exchange",
+      "primitives": 17
+    },
+    {
+      "model": "arch-kyoto-exchange-south",
+      "primitives": 17
+    },
+    {
+      "model": "horizon-west",
+      "primitives": 21
+    },
+    {
+      "model": "horizon-north",
+      "primitives": 22
+    },
+    {
+      "model": "horizon-southwest",
+      "primitives": 23
+    },
+    {
+      "model": "horizon-southeast",
+      "primitives": 21
+    },
+    {
+      "model": "aki-hinata",
+      "primitives": 16
+    },
+    {
+      "model": "aki-hoshino",
+      "primitives": 56
+    },
+    {
+      "model": "aki-kikuya",
+      "primitives": 29
+    },
+    {
+      "model": "aki-imai",
+      "primitives": 38
+    },
+    {
+      "model": "aki-nakatani",
+      "primitives": 29
+    },
+    {
+      "model": "aki-arakawa",
+      "primitives": 40
+    },
+    {
+      "model": "aki-komatsu",
+      "primitives": 23
+    },
+    {
+      "model": "aki-moriyama",
+      "primitives": 22
+    },
+    {
+      "model": "aki-tada",
+      "primitives": 41
+    },
+    {
+      "model": "aki-weaver",
+      "primitives": 20
+    },
+    {
+      "model": "legacy-kosen-r16",
+      "primitives": 27
+    }
+  ],
+  "bytes": 1771548,
+  "sha256": "d9bad6a47998bd8a185c94407711ed5a92e432c69cac2b29df5e44c7bf9e3c20"
+}

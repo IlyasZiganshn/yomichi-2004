@@ -1,0 +1,3063 @@
+{
+  "author": "City of Kyoto and Project PLATEAU, Ministry of Land Infrastructure Transport and Tourism (Japan)",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_confirmation": "https://www.mlit.go.jp/plateau/faq/",
+  "roads_metadata": {
+    "source": {
+      "id": "26100_tran_lod1",
+      "name": "交通（道路）モデル（京都市）",
+      "pref": "京都府",
+      "pref_code": "26",
+      "city": "京都市",
+      "city_code": "26100",
+      "ward": null,
+      "ward_code": null,
+      "type": "交通（道路）モデル",
+      "type_en": "tran",
+      "url": "https://assets.cms.plateau.reearth.io/assets/89/762da6-8d40-490a-b9a9-20decdab2486/26100_kyoto-shi_city_2025_citygml_1_op_tran_mvt_lod1/{z}/{x}/{y}.mvt",
+      "file_size": 39709640,
+      "composite_url": "https://api.plateauview.mlit.go.jp/datacatalog/mvt/26100-tran-lod1-2025/tilejson.json",
+      "layers": [
+        "Road"
+      ],
+      "year": 2025,
+      "registration_year": 2025,
+      "spec": "5.0",
+      "format": "MVT",
+      "lod": "1",
+      "texture": null,
+      "crs": "JGD2011"
+    },
+    "tiles": [
+      {
+        "file": "16/57486/25959.mvt",
+        "url": "https://assets.cms.plateau.reearth.io/assets/89/762da6-8d40-490a-b9a9-20decdab2486/26100_kyoto-shi_city_2025_citygml_1_op_tran_mvt_lod1/16/57486/25959.mvt",
+        "sha256": "ffe52573607871c62b90d67d351c78dd8ad58bc57637ff8bafc8b75d041e83e1"
+      },
+      {
+        "file": "16/57485/25959.mvt",
+        "url": "https://assets.cms.plateau.reearth.io/assets/89/762da6-8d40-490a-b9a9-20decdab2486/26100_kyoto-shi_city_2025_citygml_1_op_tran_mvt_lod1/16/57485/25959.mvt",
+        "sha256": "0875db5f78262dca91c9fdd54647f8ec47a97b40ca7ceca27755c18047591edf"
+      },
+      {
+        "file": "16/57484/25956.mvt",
+        "url": "https://assets.cms.plateau.reearth.io/assets/89/762da6-8d40-490a-b9a9-20decdab2486/26100_kyoto-shi_city_2025_citygml_1_op_tran_mvt_lod1/16/57484/25956.mvt",
+        "sha256": "53862af2acb7246d673d1fb1ef8e00b56959d2b02121044e958f7f84af58c373"
+      },
+      {
+        "file": "16/57486/25958.mvt",
+        "url": "https://assets.cms.plateau.reearth.io/assets/89/762da6-8d40-490a-b9a9-20decdab2486/26100_kyoto-shi_city_2025_citygml_1_op_tran_mvt_lod1/16/57486/25958.mvt",
+        "sha256": "525603084f8822b5fbe4018f192c45ac24aa2361b813d40ac35acaa839ff52ca"
+      },
+      {
+        "file": "16/57485/25956.mvt",
+        "url": "https://assets.cms.plateau.reearth.io/assets/89/762da6-8d40-490a-b9a9-20decdab2486/26100_kyoto-shi_city_2025_citygml_1_op_tran_mvt_lod1/16/57485/25956.mvt",
+        "sha256": "b2a07bea4249b0965e52c16d2ef8a0ed50170a742a20484e42ec34abbc726adf"
+      },
+      {
+        "file": "16/57485/25958.mvt",
+        "url": "https://assets.cms.plateau.reearth.io/assets/89/762da6-8d40-490a-b9a9-20decdab2486/26100_kyoto-shi_city_2025_citygml_1_op_tran_mvt_lod1/16/57485/25958.mvt",
+        "sha256": "8491e58c613912358d7d2bc144adcdebada6fe7a16ef1642f0890c1055fc0b95"
+      },
+      {
+        "file": "16/57484/25957.mvt",
+        "url": "https://assets.cms.plateau.reearth.io/assets/89/762da6-8d40-490a-b9a9-20decdab2486/26100_kyoto-shi_city_2025_citygml_1_op_tran_mvt_lod1/16/57484/25957.mvt",
+        "sha256": "3ea598770b638fd078ccab2d2596b3665e07b96e9ddc35dda19ae4ce0f2a5680"
+      },
+      {
+        "file": "16/57485/25957.mvt",
+        "url": "https://assets.cms.plateau.reearth.io/assets/89/762da6-8d40-490a-b9a9-20decdab2486/26100_kyoto-shi_city_2025_citygml_1_op_tran_mvt_lod1/16/57485/25957.mvt",
+        "sha256": "03e239c13c8f6ef5566a39e1d277b3b3eace5b31464301b83e1562ed08815298"
+      }
+    ]
+  },
+  "models": [
+    {
+      "file": "higashi-west.glb",
+      "sha256": "e1f30774e42cb3c1fa2dc6e29bb8d375e60e7733fc2f46abfa8f913fa19a96a1",
+      "bytes": 488956,
+      "triangles": 823,
+      "draws": 5,
+      "year_note": "City of Kyoto survey collected FY2025. Construction date fields establish only the building age, not a claim of unchanged appearance. Model placed in fictional Yomichi.",
+      "buildings": [
+        {
+          "source_gml_id": "bldg_0aaac212-26df-4d69-950b-69615cc166e2",
+          "construction_year": 1892,
+          "source_mesh_key": "kyoh_data_data75__5",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data75.b3dm",
+          "tile_sha256": "e7758fe846352ce5db9babd8e7e56f468fdf941167cf8d8d7904e0d2a0251717",
+          "lot_center_m": [
+            -89.888,
+            0.791,
+            -0.251
+          ],
+          "footprint": [
+            [
+              -83.77,
+              -2.06
+            ],
+            [
+              -84.86,
+              6.46
+            ],
+            [
+              -89.13,
+              5.92
+            ],
+            [
+              -89.13,
+              5.92
+            ],
+            [
+              -96.02,
+              1.84
+            ],
+            [
+              -95.33,
+              -3.53
+            ],
+            [
+              -89.82,
+              -6.7
+            ],
+            [
+              -89.82,
+              -6.7
+            ],
+            [
+              -83.98,
+              -5.68
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_116c0cb6-9b61-4bcd-ba4a-17757ee2c0d6",
+          "construction_year": 1988,
+          "source_mesh_key": "kyoh_data_data75__13",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data75.b3dm",
+          "tile_sha256": "e7758fe846352ce5db9babd8e7e56f468fdf941167cf8d8d7904e0d2a0251717",
+          "lot_center_m": [
+            -30.264,
+            -0.246,
+            10.316
+          ],
+          "footprint": [
+            [
+              -27.02,
+              3.07
+            ],
+            [
+              -28.19,
+              17.9
+            ],
+            [
+              -33.48,
+              17.62
+            ],
+            [
+              -33.48,
+              17.62
+            ],
+            [
+              -33.36,
+              14.8
+            ],
+            [
+              -32.41,
+              2.73
+            ],
+            [
+              -27.02,
+              3.07
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_1550c25e-92a0-42fd-92aa-65e37f4f155b",
+          "construction_year": 1977,
+          "source_mesh_key": "kyoh_data_data75__19",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data75.b3dm",
+          "tile_sha256": "e7758fe846352ce5db9babd8e7e56f468fdf941167cf8d8d7904e0d2a0251717",
+          "lot_center_m": [
+            -84.671,
+            1.038,
+            23.481
+          ],
+          "footprint": [
+            [
+              -81.17,
+              18.1
+            ],
+            [
+              -83.05,
+              30.83
+            ],
+            [
+              -83.05,
+              30.83
+            ],
+            [
+              -88.23,
+              30.07
+            ],
+            [
+              -87.94,
+              28.06
+            ],
+            [
+              -86.36,
+              17.34
+            ],
+            [
+              -86.18,
+              16.13
+            ],
+            [
+              -86.18,
+              16.13
+            ],
+            [
+              -82.9,
+              16.62
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_19d56544-10e9-4387-a78e-8c5d0bef49fb",
+          "construction_year": 1912,
+          "source_mesh_key": "kyoh_data_data75__23",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data75.b3dm",
+          "tile_sha256": "e7758fe846352ce5db9babd8e7e56f468fdf941167cf8d8d7904e0d2a0251717",
+          "lot_center_m": [
+            -94.222,
+            0.713,
+            41.402
+          ],
+          "footprint": [
+            [
+              -95.15,
+              49.26
+            ],
+            [
+              -97.96,
+              46.72
+            ],
+            [
+              -97.18,
+              40.06
+            ],
+            [
+              -96.36,
+              33.22
+            ],
+            [
+              -90.37,
+              33.93
+            ],
+            [
+              -90.37,
+              33.93
+            ],
+            [
+              -91.97,
+              47.43
+            ],
+            [
+              -92.68,
+              49.55
+            ],
+            [
+              -95.15,
+              49.26
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_1fcaa248-6166-4017-b737-994d211b3823",
+          "construction_year": 1902,
+          "source_mesh_key": "kyoh_data_data75__29",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data75.b3dm",
+          "tile_sha256": "e7758fe846352ce5db9babd8e7e56f468fdf941167cf8d8d7904e0d2a0251717",
+          "lot_center_m": [
+            -101.15,
+            0.865,
+            46.934
+          ],
+          "footprint": [
+            [
+              -98.37,
+              42.78
+            ],
+            [
+              -99.36,
+              51.6
+            ],
+            [
+              -103.93,
+              51.09
+            ],
+            [
+              -103.93,
+              51.09
+            ],
+            [
+              -103.35,
+              45.91
+            ],
+            [
+              -102.94,
+              42.27
+            ],
+            [
+              -98.37,
+              42.78
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_22040b23-7d45-42b5-abab-b7babeb7f380",
+          "construction_year": 1982,
+          "source_mesh_key": "kyoh_data_data75__33",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data75.b3dm",
+          "tile_sha256": "e7758fe846352ce5db9babd8e7e56f468fdf941167cf8d8d7904e0d2a0251717",
+          "lot_center_m": [
+            -53.809,
+            0.198,
+            8.687
+          ],
+          "footprint": [
+            [
+              -50.51,
+              1.89
+            ],
+            [
+              -51.26,
+              13.71
+            ],
+            [
+              -52.79,
+              15.48
+            ],
+            [
+              -53.38,
+              15.79
+            ],
+            [
+              -53.89,
+              15.76
+            ],
+            [
+              -53.89,
+              15.76
+            ],
+            [
+              -54.44,
+              15.41
+            ],
+            [
+              -56.98,
+              13.19
+            ],
+            [
+              -56.98,
+              13.07
+            ],
+            [
+              -56.76,
+              9.76
+            ],
+            [
+              -56.22,
+              1.49
+            ],
+            [
+              -50.52,
+              1.89
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_3ded354f-0240-47a2-b333-68afc96f0859",
+          "construction_year": 1912,
+          "source_mesh_key": "kyoh_data_data75__64",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data75.b3dm",
+          "tile_sha256": "e7758fe846352ce5db9babd8e7e56f468fdf941167cf8d8d7904e0d2a0251717",
+          "lot_center_m": [
+            -42.481,
+            -0.067,
+            9.62
+          ],
+          "footprint": [
+            [
+              -38.84,
+              2.41
+            ],
+            [
+              -40.18,
+              17.37
+            ],
+            [
+              -46.12,
+              16.84
+            ],
+            [
+              -46.13,
+              16.84
+            ],
+            [
+              -45.68,
+              11.89
+            ],
+            [
+              -44.78,
+              1.87
+            ],
+            [
+              -38.84,
+              2.4
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_470c4e8e-056c-406d-956e-d3f3ddcb793f",
+          "construction_year": 1917,
+          "source_mesh_key": "kyoh_data_data75__71",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data75.b3dm",
+          "tile_sha256": "e7758fe846352ce5db9babd8e7e56f468fdf941167cf8d8d7904e0d2a0251717",
+          "lot_center_m": [
+            -32.965,
+            -0.246,
+            34.172
+          ],
+          "footprint": [
+            [
+              -39.09,
+              36.38
+            ],
+            [
+              -38.6,
+              30.91
+            ],
+            [
+              -32.38,
+              31.47
+            ],
+            [
+              -26.84,
+              31.96
+            ],
+            [
+              -26.84,
+              31.96
+            ],
+            [
+              -27.33,
+              37.43
+            ],
+            [
+              -39.09,
+              36.38
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_5357030d-e361-4403-aab3-84ace9147d13",
+          "construction_year": 1975,
+          "source_mesh_key": "kyoh_data_data75__87",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data75.b3dm",
+          "tile_sha256": "e7758fe846352ce5db9babd8e7e56f468fdf941167cf8d8d7904e0d2a0251717",
+          "lot_center_m": [
+            -60.032,
+            0.36,
+            20.996
+          ],
+          "footprint": [
+            [
+              -54.52,
+              19.88
+            ],
+            [
+              -55.29,
+              24.4
+            ],
+            [
+              -55.29,
+              24.4
+            ],
+            [
+              -60.38,
+              23.54
+            ],
+            [
+              -65.57,
+              22.67
+            ],
+            [
+              -64.8,
+              18.14
+            ],
+            [
+              -60.89,
+              17.79
+            ],
+            [
+              -60.89,
+              17.79
+            ],
+            [
+              -55.31,
+              18.73
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_61b2128b-38a6-4211-8992-6a9a93d93118",
+          "construction_year": 2003,
+          "source_mesh_key": "kyoh_data_data75__99",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data75.b3dm",
+          "tile_sha256": "e7758fe846352ce5db9babd8e7e56f468fdf941167cf8d8d7904e0d2a0251717",
+          "lot_center_m": [
+            -71.755,
+            0.69,
+            25.224
+          ],
+          "footprint": [
+            [
+              -68.85,
+              34.32
+            ],
+            [
+              -78.08,
+              32.76
+            ],
+            [
+              -77.15,
+              27.29
+            ],
+            [
+              -76.1,
+              21.08
+            ],
+            [
+              -70.85,
+              16.33
+            ],
+            [
+              -70.85,
+              16.33
+            ],
+            [
+              -65.41,
+              17.25
+            ],
+            [
+              -66.09,
+              21.28
+            ],
+            [
+              -68.85,
+              34.32
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_65afe85d-dda7-4cf8-8052-635eb2c35818",
+          "construction_year": 1993,
+          "source_mesh_key": "kyoh_data_data75__105",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data75.b3dm",
+          "tile_sha256": "e7758fe846352ce5db9babd8e7e56f468fdf941167cf8d8d7904e0d2a0251717",
+          "lot_center_m": [
+            -73.297,
+            0.405,
+            41.442
+          ],
+          "footprint": [
+            [
+              -69.9,
+              36.64
+            ],
+            [
+              -71.22,
+              46.94
+            ],
+            [
+              -76.69,
+              46.24
+            ],
+            [
+              -76.69,
+              46.24
+            ],
+            [
+              -75.64,
+              38.02
+            ],
+            [
+              -75.38,
+              35.94
+            ],
+            [
+              -69.9,
+              36.64
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_7c902a34-4f4e-4964-bba8-a877c578e0ba",
+          "construction_year": 1982,
+          "source_mesh_key": "kyoh_data_data75__126",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data75.b3dm",
+          "tile_sha256": "e7758fe846352ce5db9babd8e7e56f468fdf941167cf8d8d7904e0d2a0251717",
+          "lot_center_m": [
+            -33.622,
+            -0.246,
+            28.703
+          ],
+          "footprint": [
+            [
+              -40.08,
+              30.72
+            ],
+            [
+              -39.62,
+              25.57
+            ],
+            [
+              -33.76,
+              26.1
+            ],
+            [
+              -27.88,
+              26.62
+            ],
+            [
+              -27.17,
+              26.69
+            ],
+            [
+              -27.17,
+              26.69
+            ],
+            [
+              -27.63,
+              31.83
+            ],
+            [
+              -40.07,
+              30.72
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_84380975-43f8-4bd2-8e6a-ff3921eec3b8",
+          "construction_year": 1917,
+          "source_mesh_key": "kyoh_data_data75__133",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data75.b3dm",
+          "tile_sha256": "e7758fe846352ce5db9babd8e7e56f468fdf941167cf8d8d7904e0d2a0251717",
+          "lot_center_m": [
+            -36.417,
+            -0.212,
+            10.216
+          ],
+          "footprint": [
+            [
+              -32.93,
+              2.63
+            ],
+            [
+              -34.21,
+              18.26
+            ],
+            [
+              -39.9,
+              17.8
+            ],
+            [
+              -39.9,
+              17.8
+            ],
+            [
+              -39.06,
+              7.44
+            ],
+            [
+              -38.63,
+              2.17
+            ],
+            [
+              -32.93,
+              2.63
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_919b7c75-a28b-4215-b0e6-cfce1841c55e",
+          "construction_year": 1917,
+          "source_mesh_key": "kyoh_data_data75__144",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data75.b3dm",
+          "tile_sha256": "e7758fe846352ce5db9babd8e7e56f468fdf941167cf8d8d7904e0d2a0251717",
+          "lot_center_m": [
+            -48.255,
+            0.07,
+            9.515
+          ],
+          "footprint": [
+            [
+              -51.46,
+              17.01
+            ],
+            [
+              -51.47,
+              17.01
+            ],
+            [
+              -50.98,
+              11.62
+            ],
+            [
+              -50.07,
+              1.56
+            ],
+            [
+              -45.05,
+              2.02
+            ],
+            [
+              -45.05,
+              2.02
+            ],
+            [
+              -45.39,
+              6.94
+            ],
+            [
+              -46.34,
+              17.47
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_ac70cbed-2e43-4a65-b8d0-8c0631873580",
+          "construction_year": 1874,
+          "source_mesh_key": "kyoh_data_data75__164",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data75.b3dm",
+          "tile_sha256": "e7758fe846352ce5db9babd8e7e56f468fdf941167cf8d8d7904e0d2a0251717",
+          "lot_center_m": [
+            -79.25,
+            0.901,
+            23.287
+          ],
+          "footprint": [
+            [
+              -75.49,
+              15.72
+            ],
+            [
+              -77.91,
+              31.63
+            ],
+            [
+              -77.91,
+              31.63
+            ],
+            [
+              -83.01,
+              30.86
+            ],
+            [
+              -82.25,
+              25.89
+            ],
+            [
+              -81.2,
+              18.94
+            ],
+            [
+              -80.59,
+              14.94
+            ],
+            [
+              -80.59,
+              14.94
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_d536dc13-6cc7-4139-8aa1-f33194caa113",
+          "construction_year": 1992,
+          "source_mesh_key": "kyoh_data_data75__201",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data75.b3dm",
+          "tile_sha256": "e7758fe846352ce5db9babd8e7e56f468fdf941167cf8d8d7904e0d2a0251717",
+          "lot_center_m": [
+            -33.737,
+            -0.246,
+            39.808
+          ],
+          "footprint": [
+            [
+              -38.86,
+              42.28
+            ],
+            [
+              -38.39,
+              36.64
+            ],
+            [
+              -29.27,
+              37.4
+            ],
+            [
+              -29.27,
+              37.4
+            ],
+            [
+              -28.78,
+              40.56
+            ],
+            [
+              -28.99,
+              42.98
+            ],
+            [
+              -31.18,
+              42.85
+            ],
+            [
+              -38.86,
+              42.28
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_f8760467-7ecc-4af1-aa1f-843d473fef19",
+          "construction_year": 1980,
+          "source_mesh_key": "kyoh_data_data75__231",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data75.b3dm",
+          "tile_sha256": "e7758fe846352ce5db9babd8e7e56f468fdf941167cf8d8d7904e0d2a0251717",
+          "lot_center_m": [
+            -63.11,
+            0.135,
+            48.371
+          ],
+          "footprint": [
+            [
+              -59.0,
+              44.79
+            ],
+            [
+              -59.74,
+              52.66
+            ],
+            [
+              -67.22,
+              51.96
+            ],
+            [
+              -67.22,
+              51.95
+            ],
+            [
+              -66.7,
+              46.43
+            ],
+            [
+              -66.48,
+              44.09
+            ],
+            [
+              -62.3,
+              44.48
+            ],
+            [
+              -59.0,
+              44.79
+            ]
+          ]
+        }
+      ],
+      "transport_surfaces": [
+        [
+          "tran_25b4ac8b-1787-4c96-9574-8c6714a1854d",
+          "16/57485/25957.mvt"
+        ],
+        [
+          "tran_4fc8164d-88b8-445f-bdc3-53febd76204d",
+          "16/57485/25957.mvt"
+        ],
+        [
+          "tran_67aaf1c2-954e-4a6c-8144-5a9773615f4b",
+          "16/57485/25957.mvt"
+        ],
+        [
+          "tran_7c38f65f-c3ac-477a-93cb-1649f3ecafa8",
+          "16/57485/25957.mvt"
+        ],
+        [
+          "tran_9c841335-a47c-4399-beb8-6fa61621469e",
+          "16/57485/25957.mvt"
+        ],
+        [
+          "tran_9d98f1af-8273-4795-8f2e-5d7f6346f818",
+          "16/57485/25957.mvt"
+        ],
+        [
+          "tran_a7ed77de-342e-4e23-9e7d-ef40209ee495",
+          "16/57485/25957.mvt"
+        ],
+        [
+          "tran_b2283e18-21c0-4f6d-85eb-824f462050df",
+          "16/57485/25957.mvt"
+        ],
+        [
+          "tran_b8dd1c5f-a917-4c26-8a7b-df035c6e96f7",
+          "16/57485/25957.mvt"
+        ],
+        [
+          "tran_d93181b5-ccc3-4dac-9c0e-054f7fa5ed0c",
+          "16/57485/25957.mvt"
+        ],
+        [
+          "tran_e0c0138a-514b-443f-85ea-4620a94f2955",
+          "16/57485/25957.mvt"
+        ]
+      ],
+      "area_bounds": [
+        -105,
+        -26,
+        -7,
+        54
+      ]
+    },
+    {
+      "file": "higashi-north.glb",
+      "sha256": "9e5e2c57e054e6e856835bc27be281dc5b5f4cacbf9a4455a19127527b465236",
+      "bytes": 480328,
+      "triangles": 672,
+      "draws": 4,
+      "year_note": "City of Kyoto survey collected FY2025. Construction date fields establish only the building age, not a claim of unchanged appearance. Model placed in fictional Yomichi.",
+      "buildings": [
+        {
+          "source_gml_id": "bldg_1fa59488-3f5e-482e-85bb-3ceea4221ef7",
+          "construction_year": 1892,
+          "source_mesh_key": "kyoh_data_data71__21",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data71.b3dm",
+          "tile_sha256": "03381c7cdebd6ac0fe4f5e9640ca0aa73ce57754542f1bfd0e842f3bcb33139b",
+          "lot_center_m": [
+            12.437,
+            3.496,
+            -123.036
+          ],
+          "footprint": [
+            [
+              14.99,
+              -117.28
+            ],
+            [
+              4.64,
+              -121.21
+            ],
+            [
+              5.21,
+              -124.36
+            ],
+            [
+              5.79,
+              -127.51
+            ],
+            [
+              6.01,
+              -128.73
+            ],
+            [
+              16.92,
+              -128.48
+            ],
+            [
+              16.92,
+              -128.48
+            ],
+            [
+              20.5,
+              -127.86
+            ],
+            [
+              18.57,
+              -116.67
+            ],
+            [
+              18.56,
+              -116.67
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_3759c761-bcff-482e-b327-56b843a0fa0a",
+          "construction_year": 1892,
+          "source_mesh_key": "kyoh_data_data71__34",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data71.b3dm",
+          "tile_sha256": "03381c7cdebd6ac0fe4f5e9640ca0aa73ce57754542f1bfd0e842f3bcb33139b",
+          "lot_center_m": [
+            22.072,
+            3.222,
+            -116.434
+          ],
+          "footprint": [
+            [
+              24.25,
+              -111.1
+            ],
+            [
+              18.2,
+              -112.16
+            ],
+            [
+              19.07,
+              -117.1
+            ],
+            [
+              19.89,
+              -121.77
+            ],
+            [
+              19.89,
+              -121.77
+            ],
+            [
+              25.95,
+              -120.7
+            ],
+            [
+              24.26,
+              -111.1
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_44eb0a62-4608-4768-af3c-1670249c53c4",
+          "construction_year": 1872,
+          "source_mesh_key": "kyoh_data_data71__46",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data71.b3dm",
+          "tile_sha256": "03381c7cdebd6ac0fe4f5e9640ca0aa73ce57754542f1bfd0e842f3bcb33139b",
+          "lot_center_m": [
+            2.311,
+            1.2,
+            -99.093
+          ],
+          "footprint": [
+            [
+              -2.45,
+              -95.61
+            ],
+            [
+              -0.99,
+              -104.02
+            ],
+            [
+              -0.98,
+              -104.01
+            ],
+            [
+              7.08,
+              -102.57
+            ],
+            [
+              5.61,
+              -94.17
+            ],
+            [
+              5.61,
+              -94.17
+            ],
+            [
+              1.56,
+              -94.9
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_9ac0d922-91da-4a4c-8182-7c3c5765adca",
+          "construction_year": 1967,
+          "source_mesh_key": "kyoh_data_data71__110",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data71.b3dm",
+          "tile_sha256": "03381c7cdebd6ac0fe4f5e9640ca0aa73ce57754542f1bfd0e842f3bcb33139b",
+          "lot_center_m": [
+            29.94,
+            4.109,
+            -121.886
+          ],
+          "footprint": [
+            [
+              27.35,
+              -107.54
+            ],
+            [
+              24.91,
+              -107.96
+            ],
+            [
+              26.1,
+              -114.9
+            ],
+            [
+              27.0,
+              -120.17
+            ],
+            [
+              29.83,
+              -136.69
+            ],
+            [
+              29.84,
+              -136.69
+            ],
+            [
+              34.97,
+              -135.81
+            ],
+            [
+              30.04,
+              -107.08
+            ],
+            [
+              30.04,
+              -107.08
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_9c4b8eaf-b782-48d7-9eae-c4a44a2967b7",
+          "construction_year": 1988,
+          "source_mesh_key": "kyoh_data_data71__112",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data71.b3dm",
+          "tile_sha256": "03381c7cdebd6ac0fe4f5e9640ca0aa73ce57754542f1bfd0e842f3bcb33139b",
+          "lot_center_m": [
+            36.251,
+            4.101,
+            -119.782
+          ],
+          "footprint": [
+            [
+              33.36,
+              -125.24
+            ],
+            [
+              40.88,
+              -123.87
+            ],
+            [
+              39.15,
+              -114.33
+            ],
+            [
+              39.15,
+              -114.33
+            ],
+            [
+              35.09,
+              -115.06
+            ],
+            [
+              31.62,
+              -115.7
+            ],
+            [
+              33.35,
+              -125.24
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_b7c7ecf0-c20a-40b7-8e1d-80014c75c97b",
+          "construction_year": 1872,
+          "source_mesh_key": "kyoh_data_data71__127",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data71.b3dm",
+          "tile_sha256": "03381c7cdebd6ac0fe4f5e9640ca0aa73ce57754542f1bfd0e842f3bcb33139b",
+          "lot_center_m": [
+            10.292,
+            1.694,
+            -104.278
+          ],
+          "footprint": [
+            [
+              7.36,
+              -99.03
+            ],
+            [
+              2.68,
+              -104.47
+            ],
+            [
+              3.41,
+              -108.44
+            ],
+            [
+              3.91,
+              -111.2
+            ],
+            [
+              3.91,
+              -111.2
+            ],
+            [
+              18.3,
+              -108.56
+            ],
+            [
+              16.25,
+              -97.4
+            ],
+            [
+              16.25,
+              -97.4
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_f5527da1-84ab-45cd-9e0c-9e59092ed409",
+          "construction_year": 1988,
+          "source_mesh_key": "kyoh_data_data71__177",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data71.b3dm",
+          "tile_sha256": "03381c7cdebd6ac0fe4f5e9640ca0aa73ce57754542f1bfd0e842f3bcb33139b",
+          "lot_center_m": [
+            39.4,
+            3.219,
+            -110.563
+          ],
+          "footprint": [
+            [
+              45.77,
+              -103.64
+            ],
+            [
+              30.97,
+              -106.29
+            ],
+            [
+              31.13,
+              -107.23
+            ],
+            [
+              31.95,
+              -111.76
+            ],
+            [
+              32.6,
+              -115.43
+            ],
+            [
+              39.99,
+              -116.88
+            ],
+            [
+              39.99,
+              -116.88
+            ],
+            [
+              47.89,
+              -115.47
+            ],
+            [
+              45.77,
+              -103.64
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_f64876be-aba3-495c-995d-18e2c0ebb1a1",
+          "construction_year": 1892,
+          "source_mesh_key": "kyoh_data_data71__179",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data71.b3dm",
+          "tile_sha256": "03381c7cdebd6ac0fe4f5e9640ca0aa73ce57754542f1bfd0e842f3bcb33139b",
+          "lot_center_m": [
+            2.628,
+            2.464,
+            -115.898
+          ],
+          "footprint": [
+            [
+              12.99,
+              -109.82
+            ],
+            [
+              -12.54,
+              -116.05
+            ],
+            [
+              -11.96,
+              -119.34
+            ],
+            [
+              -11.37,
+              -122.59
+            ],
+            [
+              -11.37,
+              -122.59
+            ],
+            [
+              15.04,
+              -117.87
+            ],
+            [
+              17.81,
+              -115.9
+            ],
+            [
+              16.68,
+              -109.2
+            ],
+            [
+              16.68,
+              -109.2
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_27dd9ce9-5e0d-4d1c-8eec-f0bfd384c16b",
+          "construction_year": 1892,
+          "source_mesh_key": "kyoh_data_data72__16",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data72.b3dm",
+          "tile_sha256": "560ceed84f479f866fe036c51dbb4dca962f1bbd2fa10f1e6e0bd3a111b40b9d",
+          "lot_center_m": [
+            -24.046,
+            1.512,
+            -108.54
+          ],
+          "footprint": [
+            [
+              -30.04,
+              -116.5
+            ],
+            [
+              -15.58,
+              -113.91
+            ],
+            [
+              -17.75,
+              -101.84
+            ],
+            [
+              -27.39,
+              -101.39
+            ],
+            [
+              -27.4,
+              -101.39
+            ],
+            [
+              -32.58,
+              -102.32
+            ],
+            [
+              -31.06,
+              -110.85
+            ],
+            [
+              -30.04,
+              -116.5
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_3f011e0b-dec7-4d41-a32e-a536914cf144",
+          "construction_year": 1987,
+          "source_mesh_key": "kyoh_data_data72__29",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data72.b3dm",
+          "tile_sha256": "560ceed84f479f866fe036c51dbb4dca962f1bbd2fa10f1e6e0bd3a111b40b9d",
+          "lot_center_m": [
+            -19.593,
+            2.799,
+            -127.666
+          ],
+          "footprint": [
+            [
+              -21.21,
+              -117.5
+            ],
+            [
+              -23.28,
+              -130.37
+            ],
+            [
+              -22.61,
+              -134.29
+            ],
+            [
+              -21.9,
+              -138.48
+            ],
+            [
+              -21.9,
+              -138.48
+            ],
+            [
+              -17.12,
+              -137.67
+            ],
+            [
+              -16.02,
+              -129.56
+            ],
+            [
+              -15.76,
+              -126.68
+            ],
+            [
+              -17.43,
+              -116.86
+            ],
+            [
+              -17.43,
+              -116.86
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_4d354bed-7884-40d7-be86-edfd8b045af3",
+          "construction_year": 1892,
+          "source_mesh_key": "kyoh_data_data72__42",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data72.b3dm",
+          "tile_sha256": "560ceed84f479f866fe036c51dbb4dca962f1bbd2fa10f1e6e0bd3a111b40b9d",
+          "lot_center_m": [
+            -3.02,
+            3.089,
+            -125.801
+          ],
+          "footprint": [
+            [
+              3.96,
+              -121.15
+            ],
+            [
+              -11.19,
+              -123.85
+            ],
+            [
+              -10.55,
+              -127.44
+            ],
+            [
+              -10.0,
+              -130.46
+            ],
+            [
+              -10.0,
+              -130.46
+            ],
+            [
+              5.15,
+              -127.76
+            ],
+            [
+              3.97,
+              -121.15
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_4efcc251-7129-4fd6-94f9-f1e1989c78ff",
+          "construction_year": 1913,
+          "source_mesh_key": "kyoh_data_data72__46",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data72.b3dm",
+          "tile_sha256": "560ceed84f479f866fe036c51dbb4dca962f1bbd2fa10f1e6e0bd3a111b40b9d",
+          "lot_center_m": [
+            -41.477,
+            2.724,
+            -124.836
+          ],
+          "footprint": [
+            [
+              -38.99,
+              -122.32
+            ],
+            [
+              -44.56,
+              -123.1
+            ],
+            [
+              -44.22,
+              -125.53
+            ],
+            [
+              -43.96,
+              -127.35
+            ],
+            [
+              -43.96,
+              -127.35
+            ],
+            [
+              -38.4,
+              -126.57
+            ],
+            [
+              -38.99,
+              -122.32
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_51c647fe-c4e0-46b3-9029-30102a272b2b",
+          "construction_year": 1987,
+          "source_mesh_key": "kyoh_data_data72__48",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data72.b3dm",
+          "tile_sha256": "560ceed84f479f866fe036c51dbb4dca962f1bbd2fa10f1e6e0bd3a111b40b9d",
+          "lot_center_m": [
+            -22.723,
+            2.455,
+            -123.092
+          ],
+          "footprint": [
+            [
+              -23.86,
+              -127.8
+            ],
+            [
+              -20.07,
+              -127.26
+            ],
+            [
+              -21.58,
+              -118.39
+            ],
+            [
+              -21.58,
+              -118.39
+            ],
+            [
+              -25.37,
+              -118.92
+            ],
+            [
+              -24.56,
+              -123.74
+            ],
+            [
+              -23.86,
+              -127.8
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_92293796-50a2-40cc-9578-fc41fb0874b2",
+          "construction_year": 1970,
+          "source_mesh_key": "kyoh_data_data72__73",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data72.b3dm",
+          "tile_sha256": "560ceed84f479f866fe036c51dbb4dca962f1bbd2fa10f1e6e0bd3a111b40b9d",
+          "lot_center_m": [
+            -24.548,
+            1.119,
+            -102.219
+          ],
+          "footprint": [
+            [
+              -23.19,
+              -96.69
+            ],
+            [
+              -27.56,
+              -97.38
+            ],
+            [
+              -26.52,
+              -103.88
+            ],
+            [
+              -25.91,
+              -107.75
+            ],
+            [
+              -25.91,
+              -107.75
+            ],
+            [
+              -21.54,
+              -107.06
+            ],
+            [
+              -23.19,
+              -96.69
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_94bb9a40-e96c-4e2b-95a4-9b1a75973621",
+          "construction_year": 1913,
+          "source_mesh_key": "kyoh_data_data72__74",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data72.b3dm",
+          "tile_sha256": "560ceed84f479f866fe036c51dbb4dca962f1bbd2fa10f1e6e0bd3a111b40b9d",
+          "lot_center_m": [
+            -28.272,
+            2.366,
+            -122.461
+          ],
+          "footprint": [
+            [
+              -25.46,
+              -119.81
+            ],
+            [
+              -31.75,
+              -120.77
+            ],
+            [
+              -31.41,
+              -122.99
+            ],
+            [
+              -31.08,
+              -125.12
+            ],
+            [
+              -31.08,
+              -125.12
+            ],
+            [
+              -24.8,
+              -124.16
+            ],
+            [
+              -25.46,
+              -119.81
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_97bc848a-49fb-4796-ad64-97053e4c0a19",
+          "construction_year": 1913,
+          "source_mesh_key": "kyoh_data_data72__78",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data72.b3dm",
+          "tile_sha256": "560ceed84f479f866fe036c51dbb4dca962f1bbd2fa10f1e6e0bd3a111b40b9d",
+          "lot_center_m": [
+            -35.311,
+            2.829,
+            -129.17
+          ],
+          "footprint": [
+            [
+              -37.46,
+              -132.26
+            ],
+            [
+              -32.46,
+              -131.63
+            ],
+            [
+              -33.16,
+              -126.09
+            ],
+            [
+              -33.16,
+              -126.09
+            ],
+            [
+              -38.16,
+              -126.71
+            ],
+            [
+              -37.82,
+              -129.41
+            ],
+            [
+              -37.47,
+              -132.26
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_ca8e06c9-4f0d-4f32-b70b-0d8196631865",
+          "construction_year": 1872,
+          "source_mesh_key": "kyoh_data_data72__103",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data72.b3dm",
+          "tile_sha256": "560ceed84f479f866fe036c51dbb4dca962f1bbd2fa10f1e6e0bd3a111b40b9d",
+          "lot_center_m": [
+            -7.087,
+            1.519,
+            -106.154
+          ],
+          "footprint": [
+            [
+              -3.4,
+              -98.83
+            ],
+            [
+              -17.55,
+              -101.42
+            ],
+            [
+              -16.47,
+              -107.35
+            ],
+            [
+              -15.78,
+              -111.12
+            ],
+            [
+              -1.22,
+              -112.64
+            ],
+            [
+              -1.21,
+              -112.64
+            ],
+            [
+              2.38,
+              -111.98
+            ],
+            [
+              3.2,
+              -108.86
+            ],
+            [
+              2.47,
+              -104.89
+            ],
+            [
+              -3.4,
+              -98.83
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_e84ac291-d9c9-41bd-9a2a-2fcfb2f51216",
+          "construction_year": 1988,
+          "source_mesh_key": "kyoh_data_data72__113",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data72.b3dm",
+          "tile_sha256": "560ceed84f479f866fe036c51dbb4dca962f1bbd2fa10f1e6e0bd3a111b40b9d",
+          "lot_center_m": [
+            -42.509,
+            0.623,
+            -92.436
+          ],
+          "footprint": [
+            [
+              -39.63,
+              -87.48
+            ],
+            [
+              -46.77,
+              -88.6
+            ],
+            [
+              -46.08,
+              -92.99
+            ],
+            [
+              -45.39,
+              -97.39
+            ],
+            [
+              -45.39,
+              -97.39
+            ],
+            [
+              -38.25,
+              -96.27
+            ],
+            [
+              -39.63,
+              -87.48
+            ]
+          ]
+        }
+      ],
+      "transport_surfaces": [
+        [
+          "tran_45e1cba2-0ea1-4a33-bbed-f8710a2ca5b9",
+          "16/57484/25957.mvt"
+        ],
+        [
+          "tran_9e6e0e41-d44d-49eb-af6b-d1fb3e1d9000",
+          "16/57484/25957.mvt"
+        ]
+      ],
+      "area_bounds": [
+        -55,
+        55,
+        -143,
+        -81.9
+      ]
+    },
+    {
+      "file": "higashi-southwest.glb",
+      "sha256": "d7dc37ef7716f4a5979390e4e0d392ae5b2aa1cbf4c68d631165ec89d0ef3a8b",
+      "bytes": 412548,
+      "triangles": 776,
+      "draws": 4,
+      "year_note": "City of Kyoto survey collected FY2025. Construction date fields establish only the building age, not a claim of unchanged appearance. Model placed in fictional Yomichi.",
+      "buildings": [
+        {
+          "source_gml_id": "bldg_5d079732-0f52-4de8-ad2f-a229af85c083",
+          "construction_year": 2004,
+          "source_mesh_key": "kyoh_data_data79__107",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data79.b3dm",
+          "tile_sha256": "f5f0edb1f57e9b51af07df634c0ce4be1eb1b21a136ba9d0a25c8522b9d24822",
+          "lot_center_m": [
+            4.007,
+            -0.246,
+            58.325
+          ],
+          "footprint": [
+            [
+              7.6,
+              63.7
+            ],
+            [
+              3.19,
+              64.74
+            ],
+            [
+              3.19,
+              64.74
+            ],
+            [
+              0.92,
+              55.08
+            ],
+            [
+              0.42,
+              52.95
+            ],
+            [
+              4.82,
+              51.91
+            ],
+            [
+              4.82,
+              51.91
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_67ee10f2-2b61-40bc-9b13-e92fd0a257bf",
+          "construction_year": 1973,
+          "source_mesh_key": "kyoh_data_data79__116",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data79.b3dm",
+          "tile_sha256": "f5f0edb1f57e9b51af07df634c0ce4be1eb1b21a136ba9d0a25c8522b9d24822",
+          "lot_center_m": [
+            12.98,
+            -0.246,
+            82.152
+          ],
+          "footprint": [
+            [
+              9.05,
+              85.08
+            ],
+            [
+              8.21,
+              79.48
+            ],
+            [
+              12.37,
+              78.85
+            ],
+            [
+              16.74,
+              78.2
+            ],
+            [
+              16.74,
+              78.2
+            ],
+            [
+              17.77,
+              85.02
+            ],
+            [
+              12.43,
+              85.82
+            ],
+            [
+              12.43,
+              85.82
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_8551da7d-7269-4da6-ba8d-ec12abec8326",
+          "construction_year": 1927,
+          "source_mesh_key": "kyoh_data_data79__142",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data79.b3dm",
+          "tile_sha256": "f5f0edb1f57e9b51af07df634c0ce4be1eb1b21a136ba9d0a25c8522b9d24822",
+          "lot_center_m": [
+            29.179,
+            -0.246,
+            88.815
+          ],
+          "footprint": [
+            [
+              24.7,
+              92.22
+            ],
+            [
+              23.78,
+              87.21
+            ],
+            [
+              28.49,
+              86.35
+            ],
+            [
+              33.66,
+              85.41
+            ],
+            [
+              33.66,
+              85.41
+            ],
+            [
+              34.58,
+              90.42
+            ],
+            [
+              24.7,
+              92.22
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_8befcaa5-dcfe-4669-bb44-82688f5c888c",
+          "construction_year": 1979,
+          "source_mesh_key": "kyoh_data_data79__146",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data79.b3dm",
+          "tile_sha256": "f5f0edb1f57e9b51af07df634c0ce4be1eb1b21a136ba9d0a25c8522b9d24822",
+          "lot_center_m": [
+            9.624,
+            -0.249,
+            57.791
+          ],
+          "footprint": [
+            [
+              4.86,
+              50.84
+            ],
+            [
+              9.27,
+              49.96
+            ],
+            [
+              9.27,
+              49.96
+            ],
+            [
+              11.03,
+              51.2
+            ],
+            [
+              12.93,
+              57.04
+            ],
+            [
+              13.98,
+              61.68
+            ],
+            [
+              14.4,
+              64.91
+            ],
+            [
+              12.41,
+              65.4
+            ],
+            [
+              12.41,
+              65.4
+            ],
+            [
+              7.9,
+              64.17
+            ],
+            [
+              5.16,
+              52.15
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_90d475f4-e908-4805-9fc4-dfb17dbdaf5e",
+          "construction_year": 1909,
+          "source_mesh_key": "kyoh_data_data79__151",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data79.b3dm",
+          "tile_sha256": "f5f0edb1f57e9b51af07df634c0ce4be1eb1b21a136ba9d0a25c8522b9d24822",
+          "lot_center_m": [
+            40.684,
+            -0.199,
+            61.083
+          ],
+          "footprint": [
+            [
+              46.01,
+              62.38
+            ],
+            [
+              36.51,
+              64.62
+            ],
+            [
+              36.5,
+              64.62
+            ],
+            [
+              35.64,
+              60.95
+            ],
+            [
+              35.36,
+              59.78
+            ],
+            [
+              39.81,
+              58.73
+            ],
+            [
+              44.86,
+              57.54
+            ],
+            [
+              44.86,
+              57.54
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_bfeec3f5-c1ef-427b-972e-e859e484d2bd",
+          "construction_year": 1980,
+          "source_mesh_key": "kyoh_data_data79__204",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data79.b3dm",
+          "tile_sha256": "f5f0edb1f57e9b51af07df634c0ce4be1eb1b21a136ba9d0a25c8522b9d24822",
+          "lot_center_m": [
+            29.097,
+            -0.247,
+            79.214
+          ],
+          "footprint": [
+            [
+              22.52,
+              82.35
+            ],
+            [
+              21.89,
+              78.1
+            ],
+            [
+              25.88,
+              77.51
+            ],
+            [
+              35.65,
+              76.08
+            ],
+            [
+              35.65,
+              76.08
+            ],
+            [
+              36.34,
+              80.79
+            ],
+            [
+              34.08,
+              81.12
+            ],
+            [
+              22.52,
+              82.35
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_c3f4687a-4023-4c03-9ca7-839574c1a4ed",
+          "construction_year": 1915,
+          "source_mesh_key": "kyoh_data_data79__206",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data79.b3dm",
+          "tile_sha256": "f5f0edb1f57e9b51af07df634c0ce4be1eb1b21a136ba9d0a25c8522b9d24822",
+          "lot_center_m": [
+            0.004,
+            -0.246,
+            87.2
+          ],
+          "footprint": [
+            [
+              -3.83,
+              87.24
+            ],
+            [
+              -4.45,
+              79.84
+            ],
+            [
+              -2.27,
+              79.46
+            ],
+            [
+              0.5,
+              78.98
+            ],
+            [
+              0.5,
+              78.98
+            ],
+            [
+              3.14,
+              84.82
+            ],
+            [
+              4.12,
+              90.42
+            ],
+            [
+              4.13,
+              94.84
+            ],
+            [
+              2.13,
+              95.19
+            ],
+            [
+              2.13,
+              95.19
+            ],
+            [
+              0.99,
+              94.54
+            ],
+            [
+              -3.05,
+              91.66
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_f69ac0ee-39d6-4214-bf4a-30607ddb569d",
+          "construction_year": 1980,
+          "source_mesh_key": "kyoh_data_data79__252",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data79.b3dm",
+          "tile_sha256": "f5f0edb1f57e9b51af07df634c0ce4be1eb1b21a136ba9d0a25c8522b9d24822",
+          "lot_center_m": [
+            27.015,
+            -0.248,
+            74.436
+          ],
+          "footprint": [
+            [
+              32.83,
+              76.01
+            ],
+            [
+              22.13,
+              77.91
+            ],
+            [
+              22.13,
+              77.91
+            ],
+            [
+              21.2,
+              72.86
+            ],
+            [
+              27.2,
+              71.8
+            ],
+            [
+              31.9,
+              70.96
+            ],
+            [
+              31.9,
+              70.96
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_40a00fa1-fa95-4bd8-8817-ebb55accca17",
+          "construction_year": 1932,
+          "source_mesh_key": "kyoh_data_data80__43",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data80.b3dm",
+          "tile_sha256": "f55a8778879f837ac6a5c3c842dc99b83071f7f45844a6ab9b3cf1467e37bce3",
+          "lot_center_m": [
+            -18.797,
+            -0.246,
+            62.782
+          ],
+          "footprint": [
+            [
+              -14.99,
+              67.47
+            ],
+            [
+              -19.95,
+              68.7
+            ],
+            [
+              -19.95,
+              68.7
+            ],
+            [
+              -20.72,
+              65.6
+            ],
+            [
+              -21.21,
+              63.61
+            ],
+            [
+              -22.29,
+              59.27
+            ],
+            [
+              -22.62,
+              57.94
+            ],
+            [
+              -18.59,
+              56.95
+            ],
+            [
+              -18.59,
+              56.95
+            ],
+            [
+              -16.93,
+              59.65
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_5aa24759-204d-48bb-8513-80a06303d420",
+          "construction_year": 1869,
+          "source_mesh_key": "kyoh_data_data80__57",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data80.b3dm",
+          "tile_sha256": "f55a8778879f837ac6a5c3c842dc99b83071f7f45844a6ab9b3cf1467e37bce3",
+          "lot_center_m": [
+            -7.322,
+            -0.246,
+            88.561
+          ],
+          "footprint": [
+            [
+              -2.72,
+              94.9
+            ],
+            [
+              -9.47,
+              96.02
+            ],
+            [
+              -9.47,
+              96.02
+            ],
+            [
+              -10.66,
+              89.38
+            ],
+            [
+              -11.93,
+              82.22
+            ],
+            [
+              -5.18,
+              81.1
+            ],
+            [
+              -5.17,
+              81.1
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_77f5c1d9-42e1-4349-8768-73bba9030e72",
+          "construction_year": 1902,
+          "source_mesh_key": "kyoh_data_data80__68",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data80.b3dm",
+          "tile_sha256": "f55a8778879f837ac6a5c3c842dc99b83071f7f45844a6ab9b3cf1467e37bce3",
+          "lot_center_m": [
+            -23.593,
+            -0.246,
+            64.403
+          ],
+          "footprint": [
+            [
+              -20.04,
+              69.83
+            ],
+            [
+              -24.11,
+              70.92
+            ],
+            [
+              -24.12,
+              70.92
+            ],
+            [
+              -25.74,
+              64.53
+            ],
+            [
+              -27.15,
+              58.98
+            ],
+            [
+              -23.07,
+              57.89
+            ],
+            [
+              -23.07,
+              57.89
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_7e205d53-7fa8-4b12-b0d0-c4c86ffa06a1",
+          "construction_year": 1977,
+          "source_mesh_key": "kyoh_data_data80__71",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data80.b3dm",
+          "tile_sha256": "f55a8778879f837ac6a5c3c842dc99b83071f7f45844a6ab9b3cf1467e37bce3",
+          "lot_center_m": [
+            -27.675,
+            -0.246,
+            66.66
+          ],
+          "footprint": [
+            [
+              -24.2,
+              72.04
+            ],
+            [
+              -28.2,
+              73.04
+            ],
+            [
+              -28.2,
+              73.04
+            ],
+            [
+              -28.79,
+              70.69
+            ],
+            [
+              -30.5,
+              63.85
+            ],
+            [
+              -31.15,
+              61.28
+            ],
+            [
+              -27.15,
+              60.28
+            ],
+            [
+              -27.15,
+              60.28
+            ]
+          ]
+        }
+      ],
+      "transport_surfaces": [
+        [
+          "tran_4b55dfd9-e7c5-427c-8a9d-f631cf057349",
+          "16/57484/25957.mvt"
+        ],
+        [
+          "tran_9bf3ecde-1a29-479c-990f-4966dc86ad33",
+          "16/57484/25957.mvt"
+        ],
+        [
+          "tran_aa9b2d62-e73f-442b-8e7c-c1fcd0043551",
+          "16/57484/25957.mvt"
+        ],
+        [
+          "tran_e6597ff9-b9cf-4edc-ba67-56582cfa73d5",
+          "16/57484/25957.mvt"
+        ],
+        [
+          "tran_ed8609c4-e745-4f41-8109-0d32cacbb900",
+          "16/57484/25957.mvt"
+        ]
+      ],
+      "area_bounds": [
+        -43,
+        47,
+        46.2,
+        102
+      ]
+    },
+    {
+      "file": "higashi-southeast.glb",
+      "sha256": "10bf76eba6eea58f55514036765e943b9a8a34c0d134effb7686dc452d7b7bd7",
+      "bytes": 437504,
+      "triangles": 801,
+      "draws": 4,
+      "year_note": "City of Kyoto survey collected FY2025. Construction date fields establish only the building age, not a claim of unchanged appearance. Model placed in fictional Yomichi.",
+      "buildings": [
+        {
+          "source_gml_id": "bldg_067f43f3-dee2-4385-b475-433c0b4e4517",
+          "construction_year": 1889,
+          "source_mesh_key": "kyoh_data_data79__9",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data79.b3dm",
+          "tile_sha256": "f5f0edb1f57e9b51af07df634c0ce4be1eb1b21a136ba9d0a25c8522b9d24822",
+          "lot_center_m": [
+            83.716,
+            0.63,
+            69.179
+          ],
+          "footprint": [
+            [
+              81.76,
+              65.45
+            ],
+            [
+              86.16,
+              65.75
+            ],
+            [
+              86.16,
+              65.75
+            ],
+            [
+              85.68,
+              72.91
+            ],
+            [
+              81.27,
+              72.61
+            ],
+            [
+              81.27,
+              72.61
+            ],
+            [
+              81.51,
+              69.02
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_130736aa-96df-45af-88a1-e334a8a6ee5f",
+          "construction_year": 1931,
+          "source_mesh_key": "kyoh_data_data79__26",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data79.b3dm",
+          "tile_sha256": "f5f0edb1f57e9b51af07df634c0ce4be1eb1b21a136ba9d0a25c8522b9d24822",
+          "lot_center_m": [
+            90.187,
+            0.454,
+            57.887
+          ],
+          "footprint": [
+            [
+              86.87,
+              64.97
+            ],
+            [
+              82.44,
+              61.64
+            ],
+            [
+              82.94,
+              56.6
+            ],
+            [
+              83.5,
+              50.97
+            ],
+            [
+              91.19,
+              50.62
+            ],
+            [
+              98.13,
+              51.21
+            ],
+            [
+              98.14,
+              51.21
+            ],
+            [
+              97.11,
+              63.19
+            ],
+            [
+              90.38,
+              65.24
+            ],
+            [
+              86.87,
+              64.97
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_224e0aee-67a9-4c5f-a910-99f5a68e3ff4",
+          "construction_year": 1992,
+          "source_mesh_key": "kyoh_data_data79__41",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data79.b3dm",
+          "tile_sha256": "f5f0edb1f57e9b51af07df634c0ce4be1eb1b21a136ba9d0a25c8522b9d24822",
+          "lot_center_m": [
+            68.963,
+            0.139,
+            67.696
+          ],
+          "footprint": [
+            [
+              61.55,
+              70.29
+            ],
+            [
+              62.05,
+              64.01
+            ],
+            [
+              68.1,
+              64.47
+            ],
+            [
+              76.38,
+              65.1
+            ],
+            [
+              76.38,
+              65.1
+            ],
+            [
+              75.88,
+              71.38
+            ],
+            [
+              61.55,
+              70.29
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_228bc1b9-e70a-4c8a-9793-56ba6fdea35a",
+          "construction_year": 1972,
+          "source_mesh_key": "kyoh_data_data79__42",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data79.b3dm",
+          "tile_sha256": "f5f0edb1f57e9b51af07df634c0ce4be1eb1b21a136ba9d0a25c8522b9d24822",
+          "lot_center_m": [
+            49.298,
+            0.072,
+            78.594
+          ],
+          "footprint": [
+            [
+              56.27,
+              73.79
+            ],
+            [
+              55.47,
+              84.37
+            ],
+            [
+              42.33,
+              83.38
+            ],
+            [
+              42.33,
+              83.38
+            ],
+            [
+              42.48,
+              81.35
+            ],
+            [
+              42.67,
+              78.84
+            ],
+            [
+              44.9,
+              72.94
+            ],
+            [
+              50.85,
+              73.39
+            ],
+            [
+              56.27,
+              73.79
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_30aec313-edc4-481d-8d43-ef3ed7ac08e0",
+          "construction_year": 1982,
+          "source_mesh_key": "kyoh_data_data79__64",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data79.b3dm",
+          "tile_sha256": "f5f0edb1f57e9b51af07df634c0ce4be1eb1b21a136ba9d0a25c8522b9d24822",
+          "lot_center_m": [
+            50.064,
+            -0.088,
+            65.775
+          ],
+          "footprint": [
+            [
+              56.81,
+              63.88
+            ],
+            [
+              56.58,
+              67.33
+            ],
+            [
+              54.01,
+              68.38
+            ],
+            [
+              43.33,
+              67.67
+            ],
+            [
+              43.32,
+              67.66
+            ],
+            [
+              43.64,
+              63.0
+            ],
+            [
+              53.73,
+              63.68
+            ],
+            [
+              56.8,
+              63.88
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_323319b4-a252-42ba-98ad-c3253e387f26",
+          "construction_year": 1979,
+          "source_mesh_key": "kyoh_data_data79__66",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data79.b3dm",
+          "tile_sha256": "f5f0edb1f57e9b51af07df634c0ce4be1eb1b21a136ba9d0a25c8522b9d24822",
+          "lot_center_m": [
+            67.674,
+            0.311,
+            73.702
+          ],
+          "footprint": [
+            [
+              60.33,
+              75.88
+            ],
+            [
+              60.72,
+              70.49
+            ],
+            [
+              63.64,
+              70.7
+            ],
+            [
+              75.01,
+              71.52
+            ],
+            [
+              75.01,
+              71.52
+            ],
+            [
+              74.62,
+              76.91
+            ],
+            [
+              60.34,
+              75.88
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_3f59f96d-86f5-43e2-8504-84b012ada121",
+          "construction_year": 1999,
+          "source_mesh_key": "kyoh_data_data79__77",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data79.b3dm",
+          "tile_sha256": "f5f0edb1f57e9b51af07df634c0ce4be1eb1b21a136ba9d0a25c8522b9d24822",
+          "lot_center_m": [
+            77.605,
+            0.825,
+            92.234
+          ],
+          "footprint": [
+            [
+              75.05,
+              85.24
+            ],
+            [
+              79.89,
+              84.23
+            ],
+            [
+              81.14,
+              84.31
+            ],
+            [
+              81.14,
+              84.31
+            ],
+            [
+              80.07,
+              100.55
+            ],
+            [
+              74.07,
+              100.16
+            ],
+            [
+              74.07,
+              100.16
+            ],
+            [
+              74.48,
+              93.88
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_3ff55661-9b31-4af9-8816-cdb0f5a94f24",
+          "construction_year": 2004,
+          "source_mesh_key": "kyoh_data_data79__78",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data79.b3dm",
+          "tile_sha256": "f5f0edb1f57e9b51af07df634c0ce4be1eb1b21a136ba9d0a25c8522b9d24822",
+          "lot_center_m": [
+            68.352,
+            -0.255,
+            53.388
+          ],
+          "footprint": [
+            [
+              72.27,
+              50.94
+            ],
+            [
+              71.8,
+              56.52
+            ],
+            [
+              64.43,
+              55.97
+            ],
+            [
+              64.43,
+              55.97
+            ],
+            [
+              64.82,
+              50.69
+            ],
+            [
+              65.4,
+              50.29
+            ],
+            [
+              72.26,
+              50.94
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_4a179086-9b22-4d69-8bd0-f5b032887ba4",
+          "construction_year": 1889,
+          "source_mesh_key": "kyoh_data_data79__86",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data79.b3dm",
+          "tile_sha256": "f5f0edb1f57e9b51af07df634c0ce4be1eb1b21a136ba9d0a25c8522b9d24822",
+          "lot_center_m": [
+            83.683,
+            1.026,
+            88.065
+          ],
+          "footprint": [
+            [
+              87.3,
+              75.2
+            ],
+            [
+              85.41,
+              101.31
+            ],
+            [
+              80.07,
+              100.93
+            ],
+            [
+              80.07,
+              100.93
+            ],
+            [
+              80.42,
+              96.03
+            ],
+            [
+              81.95,
+              74.82
+            ],
+            [
+              87.29,
+              75.2
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_5709e534-3bae-4f1a-90ef-9baa77c9161b",
+          "construction_year": 1973,
+          "source_mesh_key": "kyoh_data_data79__101",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data79.b3dm",
+          "tile_sha256": "f5f0edb1f57e9b51af07df634c0ce4be1eb1b21a136ba9d0a25c8522b9d24822",
+          "lot_center_m": [
+            66.963,
+            -0.086,
+            59.921
+          ],
+          "footprint": [
+            [
+              72.09,
+              56.61
+            ],
+            [
+              71.55,
+              63.95
+            ],
+            [
+              61.84,
+              63.23
+            ],
+            [
+              61.83,
+              63.23
+            ],
+            [
+              62.37,
+              55.89
+            ],
+            [
+              72.09,
+              56.61
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_5dc91c84-5e53-4311-b789-18afab54828a",
+          "construction_year": 1988,
+          "source_mesh_key": "kyoh_data_data79__108",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data79.b3dm",
+          "tile_sha256": "f5f0edb1f57e9b51af07df634c0ce4be1eb1b21a136ba9d0a25c8522b9d24822",
+          "lot_center_m": [
+            52.956,
+            -0.245,
+            53.341
+          ],
+          "footprint": [
+            [
+              56.83,
+              59.45
+            ],
+            [
+              48.35,
+              58.93
+            ],
+            [
+              48.35,
+              58.93
+            ],
+            [
+              48.72,
+              53.06
+            ],
+            [
+              49.09,
+              47.23
+            ],
+            [
+              57.56,
+              47.75
+            ],
+            [
+              57.56,
+              47.75
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_7a0ece74-cc7f-4ce6-a12d-f3da399b3a63",
+          "construction_year": 1997,
+          "source_mesh_key": "kyoh_data_data79__131",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data79.b3dm",
+          "tile_sha256": "f5f0edb1f57e9b51af07df634c0ce4be1eb1b21a136ba9d0a25c8522b9d24822",
+          "lot_center_m": [
+            68.098,
+            0.47,
+            79.528
+          ],
+          "footprint": [
+            [
+              74.74,
+              82.37
+            ],
+            [
+              61.13,
+              81.43
+            ],
+            [
+              61.13,
+              81.42
+            ],
+            [
+              61.46,
+              76.68
+            ],
+            [
+              62.11,
+              76.73
+            ],
+            [
+              68.68,
+              77.18
+            ],
+            [
+              75.07,
+              77.63
+            ],
+            [
+              75.07,
+              77.63
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_bb95333f-33d9-4fca-bd6a-0580913c577c",
+          "construction_year": 2003,
+          "source_mesh_key": "kyoh_data_data79__197",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data79.b3dm",
+          "tile_sha256": "f5f0edb1f57e9b51af07df634c0ce4be1eb1b21a136ba9d0a25c8522b9d24822",
+          "lot_center_m": [
+            66.467,
+            0.524,
+            92.465
+          ],
+          "footprint": [
+            [
+              72.25,
+              95.39
+            ],
+            [
+              60.35,
+              94.58
+            ],
+            [
+              60.34,
+              94.58
+            ],
+            [
+              60.69,
+              89.54
+            ],
+            [
+              62.48,
+              89.66
+            ],
+            [
+              66.65,
+              89.94
+            ],
+            [
+              70.03,
+              90.17
+            ],
+            [
+              72.59,
+              90.35
+            ],
+            [
+              72.59,
+              90.35
+            ]
+          ]
+        },
+        {
+          "source_gml_id": "bldg_e133bd54-521a-4541-8f5c-5f3de307d1f6",
+          "construction_year": 1988,
+          "source_mesh_key": "kyoh_data_data79__232",
+          "source_tile": "https://assets.cms.plateau.reearth.io/assets/dd/3e0851-94fb-4fed-8e44-289d0e3fb41f/26100_kyoto-shi_city_2025_citygml_1_op_bldg_3dtiles_26105_higashiyama-ku_lod3/data/data79.b3dm",
+          "tile_sha256": "f5f0edb1f57e9b51af07df634c0ce4be1eb1b21a136ba9d0a25c8522b9d24822",
+          "lot_center_m": [
+            53.758,
+            -0.115,
+            61.176
+          ],
+          "footprint": [
+            [
+              57.11,
+              59.68
+            ],
+            [
+              56.87,
+              63.13
+            ],
+            [
+              50.4,
+              62.68
+            ],
+            [
+              50.4,
+              62.68
+            ],
+            [
+              50.64,
+              59.22
+            ],
+            [
+              54.95,
+              59.52
+            ],
+            [
+              57.11,
+              59.68
+            ]
+          ]
+        }
+      ],
+      "transport_surfaces": [
+        [
+          "tran_196bf53a-37cf-4ebc-b5df-ca1678b3a0cc",
+          "16/57484/25957.mvt"
+        ],
+        [
+          "tran_196bf53a-37cf-4ebc-b5df-ca1678b3a0cc",
+          "16/57485/25957.mvt"
+        ],
+        [
+          "tran_3e7094c8-83ed-4f5c-b03e-54e97fb07b4c",
+          "16/57484/25957.mvt"
+        ],
+        [
+          "tran_68a1934d-517b-47b4-b76e-3368700f2913",
+          "16/57484/25957.mvt"
+        ],
+        [
+          "tran_88f225da-62dc-4d14-8b3e-0551b78eabb6",
+          "16/57484/25957.mvt"
+        ],
+        [
+          "tran_9a3c1b0a-8ff2-49b6-bf4f-d3c2b5688a51",
+          "16/57484/25957.mvt"
+        ],
+        [
+          "tran_ce0794a2-5676-4a20-a0ff-c92b3f593bf8",
+          "16/57484/25957.mvt"
+        ],
+        [
+          "tran_ce0794a2-5676-4a20-a0ff-c92b3f593bf8",
+          "16/57485/25957.mvt"
+        ]
+      ],
+      "area_bounds": [
+        39,
+        99,
+        47,
+        104
+      ]
+    }
+  ]
+}

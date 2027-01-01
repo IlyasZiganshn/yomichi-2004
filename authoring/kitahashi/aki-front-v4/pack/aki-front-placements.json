@@ -1,0 +1,63 @@
+{
+  "models": [
+    {
+      "id": "aki-hinata",
+      "url": "architecture/aki-hinata.glb"
+    },
+    {
+      "id": "aki-hoshino",
+      "url": "architecture/aki-hoshino.glb"
+    },
+    {
+      "id": "aki-kikuya",
+      "url": "architecture/aki-kikuya.glb"
+    }
+  ],
+  "instances": [
+    {
+      "model": "aki-hinata",
+      "position": [
+        3.59,
+        0,
+        -7.055
+      ],
+      "yaw": -1.5707963267948966,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "label": "Hinata: tiled coin laundry, brushed-aluminium double entrance"
+    },
+    {
+      "model": "aki-hoshino",
+      "position": [
+        3.67,
+        0,
+        7.3
+      ],
+      "yaw": -1.5707963267948966,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "label": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom"
+    },
+    {
+      "model": "aki-kikuya",
+      "position": [
+        -3.7,
+        0,
+        -2.42
+      ],
+      "yaw": 1.5707963267948966,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "label": "Kikuya: real Shitamachi diner and working street service window"
+    }
+  ]
+}

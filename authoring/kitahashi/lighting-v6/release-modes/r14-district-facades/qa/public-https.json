@@ -1,0 +1,562 @@
+[
+  {
+    "path": "CREDITS.txt",
+    "status": 200,
+    "match": true,
+    "sha256": "ae7e5e5e13564da29826f544c7b10003f52a92071aa2091305e6f168e0d74d86",
+    "expected": "ae7e5e5e13564da29826f544c7b10003f52a92071aa2091305e6f168e0d74d86",
+    "bytes": 3729
+  },
+  {
+    "path": "district-edge.mjs",
+    "status": 200,
+    "match": true,
+    "sha256": "9054f40f138743e25ca32b3ffb18c9d96baf4f7ac474061964929ae23496711b",
+    "expected": "9054f40f138743e25ca32b3ffb18c9d96baf4f7ac474061964929ae23496711b",
+    "bytes": 8032
+  },
+  {
+    "path": "edge-layout.json",
+    "status": 200,
+    "match": true,
+    "sha256": "f0b42b5f3490a77e79c495253ee163fd938f35fa6128eaf3437e85e0f0eb5893",
+    "expected": "f0b42b5f3490a77e79c495253ee163fd938f35fa6128eaf3437e85e0f0eb5893",
+    "bytes": 25258
+  },
+  {
+    "path": "edge-light-coeff.mjs",
+    "status": 200,
+    "match": true,
+    "sha256": "5b704d39dcd86448055d44d723f92e03a63e43e7abcc508e88281ccfc048a429",
+    "expected": "5b704d39dcd86448055d44d723f92e03a63e43e7abcc508e88281ccfc048a429",
+    "bytes": 1094
+  },
+  {
+    "path": "edge-scene.bin.gz",
+    "status": 200,
+    "match": true,
+    "sha256": "3d8122f0d856cdc9cc28bc4dd09342b1c4b8b82dee639d821aaf53594f9385af",
+    "expected": "3d8122f0d856cdc9cc28bc4dd09342b1c4b8b82dee639d821aaf53594f9385af",
+    "bytes": 1019009
+  },
+  {
+    "path": "evening/CREDITS.txt",
+    "status": 200,
+    "match": true,
+    "sha256": "9dac838c5edcfc6c97c4dc87badfe85491e391d83a22bf57c839b628948181f6",
+    "expected": "9dac838c5edcfc6c97c4dc87badfe85491e391d83a22bf57c839b628948181f6",
+    "bytes": 4123
+  },
+  {
+    "path": "evening/facade-surfaces.mjs",
+    "status": 200,
+    "match": true,
+    "sha256": "614c685923fcb634dc5b391f3866ff6f7bb918c954e5b146dd8c1519ed3db1b3",
+    "expected": "614c685923fcb634dc5b391f3866ff6f7bb918c954e5b146dd8c1519ed3db1b3",
+    "bytes": 7618
+  },
+  {
+    "path": "evening/gpu-surfaces.mjs",
+    "status": 200,
+    "match": true,
+    "sha256": "1cc2717cedbdce0193407e10cc6fff5293fc092c568deba3b0a520fac99f5059",
+    "expected": "1cc2717cedbdce0193407e10cc6fff5293fc092c568deba3b0a520fac99f5059",
+    "bytes": 6731
+  },
+  {
+    "path": "evening/imports-gltf.mjs",
+    "status": 200,
+    "match": true,
+    "sha256": "72917cc813913ff511b0234233cac38dd4a7e6a8d782df5de66b6ff8afc33530",
+    "expected": "72917cc813913ff511b0234233cac38dd4a7e6a8d782df5de66b6ff8afc33530",
+    "bytes": 18188
+  },
+  {
+    "path": "evening/imports-render.mjs",
+    "status": 200,
+    "match": true,
+    "sha256": "6338a1536739611666d02376c36deff525beaf88e94ec669f6a185685a360d85",
+    "expected": "6338a1536739611666d02376c36deff525beaf88e94ec669f6a185685a360d85",
+    "bytes": 31318
+  },
+  {
+    "path": "evening/imports/architecture/store.glb.gz",
+    "status": 200,
+    "match": true,
+    "sha256": "049b468ab2a69db7e8d6c5338bdcaa9cea007b2a68839a8221cb47ec5c6375ba",
+    "expected": "049b468ab2a69db7e8d6c5338bdcaa9cea007b2a68839a8221cb47ec5c6375ba",
+    "bytes": 8399247
+  },
+  {
+    "path": "evening/imports/credits/FACADE-R14-CREDITS.txt",
+    "status": 200,
+    "match": true,
+    "sha256": "680b80d823d53347a3695e2c07f1acceb678495d0fc89bd06b4721fe933cb9ab",
+    "expected": "680b80d823d53347a3695e2c07f1acceb678495d0fc89bd06b4721fe933cb9ab",
+    "bytes": 1868
+  },
+  {
+    "path": "evening/imports/district/shop.glb.gz",
+    "status": 200,
+    "match": true,
+    "sha256": "67bf68a4ff38d92aeee6beb6c6451f16906d3534638cd92d5afb075aa7e6aada",
+    "expected": "67bf68a4ff38d92aeee6beb6c6451f16906d3534638cd92d5afb075aa7e6aada",
+    "bytes": 5025135
+  },
+  {
+    "path": "evening/imports/placements.json",
+    "status": 200,
+    "match": true,
+    "sha256": "0a4d06268590bcb83eace7cbc1cd7407180f60f9b3c3f5a7144f05b6e0be9c6a",
+    "expected": "0a4d06268590bcb83eace7cbc1cd7407180f60f9b3c3f5a7144f05b6e0be9c6a",
+    "bytes": 145802
+  },
+  {
+    "path": "evening/index.html",
+    "status": 200,
+    "match": true,
+    "sha256": "def304b700d93909268c2509c205beda04935392b74f94d4dacf1cfb8495789c",
+    "expected": "def304b700d93909268c2509c205beda04935392b74f94d4dacf1cfb8495789c",
+    "bytes": 13446
+  },
+  {
+    "path": "evening/main.js",
+    "status": 200,
+    "match": true,
+    "sha256": "183fd706703c9f9a6485e8a53247273d4acdcacf305fd71ad67f2f03af04558c",
+    "expected": "183fd706703c9f9a6485e8a53247273d4acdcacf305fd71ad67f2f03af04558c",
+    "bytes": 19367
+  },
+  {
+    "path": "evening/manifest.sha256.json",
+    "status": 200,
+    "match": true,
+    "sha256": "4b8bdceb85ef3e82174bfc029b95297bbf68f5d72f3365d55164337eeea8861d",
+    "expected": "4b8bdceb85ef3e82174bfc029b95297bbf68f5d72f3365d55164337eeea8861d",
+    "bytes": 87568
+  },
+  {
+    "path": "evening/render.js",
+    "status": 200,
+    "match": true,
+    "sha256": "e029f89426ac25ca7799b4d3ff13580dfdedbd6280b3f558857ad2c6403b644f",
+    "expected": "e029f89426ac25ca7799b4d3ff13580dfdedbd6280b3f558857ad2c6403b644f",
+    "bytes": 26728
+  },
+  {
+    "path": "facade-surfaces.mjs",
+    "status": 200,
+    "match": true,
+    "sha256": "614c685923fcb634dc5b391f3866ff6f7bb918c954e5b146dd8c1519ed3db1b3",
+    "expected": "614c685923fcb634dc5b391f3866ff6f7bb918c954e5b146dd8c1519ed3db1b3",
+    "bytes": 7618
+  },
+  {
+    "path": "gpu-surfaces.mjs",
+    "status": 200,
+    "match": true,
+    "sha256": "1cc2717cedbdce0193407e10cc6fff5293fc092c568deba3b0a520fac99f5059",
+    "expected": "1cc2717cedbdce0193407e10cc6fff5293fc092c568deba3b0a520fac99f5059",
+    "bytes": 6731
+  },
+  {
+    "path": "imports-gltf.mjs",
+    "status": 200,
+    "match": true,
+    "sha256": "72917cc813913ff511b0234233cac38dd4a7e6a8d782df5de66b6ff8afc33530",
+    "expected": "72917cc813913ff511b0234233cac38dd4a7e6a8d782df5de66b6ff8afc33530",
+    "bytes": 18188
+  },
+  {
+    "path": "imports-render.mjs",
+    "status": 200,
+    "match": true,
+    "sha256": "2a2fb228b5355ba588c3f3f64b5b20e5b25f69f2132ff3152fd2dc9e15f009b4",
+    "expected": "2a2fb228b5355ba588c3f3f64b5b20e5b25f69f2132ff3152fd2dc9e15f009b4",
+    "bytes": 31238
+  },
+  {
+    "path": "imports/architecture/store.glb.gz",
+    "status": 200,
+    "match": true,
+    "sha256": "049b468ab2a69db7e8d6c5338bdcaa9cea007b2a68839a8221cb47ec5c6375ba",
+    "expected": "049b468ab2a69db7e8d6c5338bdcaa9cea007b2a68839a8221cb47ec5c6375ba",
+    "bytes": 8399247
+  },
+  {
+    "path": "imports/credits/FACADE-R14-CREDITS.txt",
+    "status": 200,
+    "match": true,
+    "sha256": "680b80d823d53347a3695e2c07f1acceb678495d0fc89bd06b4721fe933cb9ab",
+    "expected": "680b80d823d53347a3695e2c07f1acceb678495d0fc89bd06b4721fe933cb9ab",
+    "bytes": 1868
+  },
+  {
+    "path": "imports/district/shop.glb.gz",
+    "status": 200,
+    "match": true,
+    "sha256": "67bf68a4ff38d92aeee6beb6c6451f16906d3534638cd92d5afb075aa7e6aada",
+    "expected": "67bf68a4ff38d92aeee6beb6c6451f16906d3534638cd92d5afb075aa7e6aada",
+    "bytes": 5025135
+  },
+  {
+    "path": "imports/facade-surfaces/agedWood-base.webp",
+    "status": 200,
+    "match": true,
+    "sha256": "d3a4d60701b16631027d08197f6d914b05955a3c050a929284d713f05f39c1d2",
+    "expected": "d3a4d60701b16631027d08197f6d914b05955a3c050a929284d713f05f39c1d2",
+    "bytes": 163798
+  },
+  {
+    "path": "imports/facade-surfaces/agedWood-normal.webp",
+    "status": 200,
+    "match": true,
+    "sha256": "801df6f45227fa96f78a0e4b408e99ee7174a27f7dd2385319571b4d1b2979f6",
+    "expected": "801df6f45227fa96f78a0e4b408e99ee7174a27f7dd2385319571b4d1b2979f6",
+    "bytes": 356176
+  },
+  {
+    "path": "imports/facade-surfaces/agedWood-orm.webp",
+    "status": 200,
+    "match": true,
+    "sha256": "2f4f9e2c6d5514b13890db18031ef9b4edd11589f6974964e705b37d347e9272",
+    "expected": "2f4f9e2c6d5514b13890db18031ef9b4edd11589f6974964e705b37d347e9272",
+    "bytes": 343998
+  },
+  {
+    "path": "imports/facade-surfaces/cedar-base.webp",
+    "status": 200,
+    "match": true,
+    "sha256": "58c11e983ec91c0af12412a1ee9fb21353aef940fe5a1083c1e2001b0b704403",
+    "expected": "58c11e983ec91c0af12412a1ee9fb21353aef940fe5a1083c1e2001b0b704403",
+    "bytes": 157770
+  },
+  {
+    "path": "imports/facade-surfaces/cedar-normal.webp",
+    "status": 200,
+    "match": true,
+    "sha256": "bc0301d590fa8778fb035e80187336fc4420986d987d1920abad5ebd57b275f8",
+    "expected": "bc0301d590fa8778fb035e80187336fc4420986d987d1920abad5ebd57b275f8",
+    "bytes": 250654
+  },
+  {
+    "path": "imports/facade-surfaces/cedar-orm.webp",
+    "status": 200,
+    "match": true,
+    "sha256": "22d5484fbbdc774d8b1dc6122018cb8177e557e8a274ed780f32fee8ec301cec",
+    "expected": "22d5484fbbdc774d8b1dc6122018cb8177e557e8a274ed780f32fee8ec301cec",
+    "bytes": 353202
+  },
+  {
+    "path": "imports/facade-surfaces/flatMetal-base.webp",
+    "status": 200,
+    "match": true,
+    "sha256": "a5bc571579b8d0b083f38b5ce98407f26bd4c3db7d7221eb20585dd3ffe4bc6d",
+    "expected": "a5bc571579b8d0b083f38b5ce98407f26bd4c3db7d7221eb20585dd3ffe4bc6d",
+    "bytes": 160302
+  },
+  {
+    "path": "imports/facade-surfaces/flatMetal-normal.webp",
+    "status": 200,
+    "match": true,
+    "sha256": "f6ab5dd5f5c1e920a276ea5e779261a75e3695032712378e74dcfbe65b9c3fe6",
+    "expected": "f6ab5dd5f5c1e920a276ea5e779261a75e3695032712378e74dcfbe65b9c3fe6",
+    "bytes": 97080
+  },
+  {
+    "path": "imports/facade-surfaces/flatMetal-orm.webp",
+    "status": 200,
+    "match": true,
+    "sha256": "0d5979844bbbb56fb0a3fa8a203ff54b3e8d0fd66772f9297ca2b181eb3e76a6",
+    "expected": "0d5979844bbbb56fb0a3fa8a203ff54b3e8d0fd66772f9297ca2b181eb3e76a6",
+    "bytes": 406004
+  },
+  {
+    "path": "imports/facade-surfaces/materials.json",
+    "status": 200,
+    "match": true,
+    "sha256": "908de1bb9bb0562040f98b9b187af638be1722abd2126c0b3c3ea78f39eefc74",
+    "expected": "908de1bb9bb0562040f98b9b187af638be1722abd2126c0b3c3ea78f39eefc74",
+    "bytes": 58019
+  },
+  {
+    "path": "imports/facade-surfaces/paintedMetal-base.webp",
+    "status": 200,
+    "match": true,
+    "sha256": "8790f8f71c1b1c29cb7457f1f33215caec4e57aa763be534372e967eb0c7ed95",
+    "expected": "8790f8f71c1b1c29cb7457f1f33215caec4e57aa763be534372e967eb0c7ed95",
+    "bytes": 112058
+  },
+  {
+    "path": "imports/facade-surfaces/paintedMetal-normal.webp",
+    "status": 200,
+    "match": true,
+    "sha256": "b487adec21c8154b7579ffee92fd673d1ae809a0e797f982c2db68d509e87c14",
+    "expected": "b487adec21c8154b7579ffee92fd673d1ae809a0e797f982c2db68d509e87c14",
+    "bytes": 234006
+  },
+  {
+    "path": "imports/facade-surfaces/paintedMetal-orm.webp",
+    "status": 200,
+    "match": true,
+    "sha256": "001ee23b1e2fda09f1822f2e4677e454789e1adb0a9d799fa645666e566859cc",
+    "expected": "001ee23b1e2fda09f1822f2e4677e454789e1adb0a9d799fa645666e566859cc",
+    "bytes": 417324
+  },
+  {
+    "path": "imports/facade-surfaces/plaster-base.webp",
+    "status": 200,
+    "match": true,
+    "sha256": "90e3bb0ef9ec3e6aeff6ba639c1db5553919d5ba0ebe1c1b9570d51c26c66296",
+    "expected": "90e3bb0ef9ec3e6aeff6ba639c1db5553919d5ba0ebe1c1b9570d51c26c66296",
+    "bytes": 238502
+  },
+  {
+    "path": "imports/facade-surfaces/plaster-normal.webp",
+    "status": 200,
+    "match": true,
+    "sha256": "f5275e5436ea6591acf1dbd3e57012dbe98d8722b8002e46ead30a51eaf9ae27",
+    "expected": "f5275e5436ea6591acf1dbd3e57012dbe98d8722b8002e46ead30a51eaf9ae27",
+    "bytes": 300992
+  },
+  {
+    "path": "imports/facade-surfaces/plaster-orm.webp",
+    "status": 200,
+    "match": true,
+    "sha256": "05fd7b5cecee2d542f1381ab42844e05a580183296f3af9a95547cae76b619e3",
+    "expected": "05fd7b5cecee2d542f1381ab42844e05a580183296f3af9a95547cae76b619e3",
+    "bytes": 231688
+  },
+  {
+    "path": "imports/facade-surfaces/roof-base.webp",
+    "status": 200,
+    "match": true,
+    "sha256": "a9e04c8b40acaf61efb7bbea8ce1a5e0a4a5ca36a235f813803d8f07e01fce10",
+    "expected": "a9e04c8b40acaf61efb7bbea8ce1a5e0a4a5ca36a235f813803d8f07e01fce10",
+    "bytes": 346712
+  },
+  {
+    "path": "imports/facade-surfaces/roof-normal.webp",
+    "status": 200,
+    "match": true,
+    "sha256": "a203b28700e9433b83c301e7cc570ec2fb6efc0fdc82383c2ed70d8607d86ffb",
+    "expected": "a203b28700e9433b83c301e7cc570ec2fb6efc0fdc82383c2ed70d8607d86ffb",
+    "bytes": 378726
+  },
+  {
+    "path": "imports/facade-surfaces/roof-orm.webp",
+    "status": 200,
+    "match": true,
+    "sha256": "c4a913d4867331b5e1abaeb6f7daf1596c610780a3f85cc58fc9d57329051c7e",
+    "expected": "c4a913d4867331b5e1abaeb6f7daf1596c610780a3f85cc58fc9d57329051c7e",
+    "bytes": 312000
+  },
+  {
+    "path": "imports/facade-surfaces/white-base.webp",
+    "status": 200,
+    "match": true,
+    "sha256": "94af54014ef8bd179e4587b758a0d65198890cfd1d212792de95fa632d4f61da",
+    "expected": "94af54014ef8bd179e4587b758a0d65198890cfd1d212792de95fa632d4f61da",
+    "bytes": 381860
+  },
+  {
+    "path": "imports/facade-surfaces/white-normal.webp",
+    "status": 200,
+    "match": true,
+    "sha256": "dcd5240c487018ea30249601f38621fea94dc2f433a275be327e3fca078c7164",
+    "expected": "dcd5240c487018ea30249601f38621fea94dc2f433a275be327e3fca078c7164",
+    "bytes": 307334
+  },
+  {
+    "path": "imports/facade-surfaces/white-orm.webp",
+    "status": 200,
+    "match": true,
+    "sha256": "13f439ca837ae927e066461c0ffdf54a06aa870e835039e70721f1ae2e8a31b2",
+    "expected": "13f439ca837ae927e066461c0ffdf54a06aa870e835039e70721f1ae2e8a31b2",
+    "bytes": 393996
+  },
+  {
+    "path": "imports/facade-surfaces/yakisugi-base.webp",
+    "status": 200,
+    "match": true,
+    "sha256": "5b34388bbf332b3e9b5a808d03ac405a245c75d079ce3ac9771e3bdb748802e0",
+    "expected": "5b34388bbf332b3e9b5a808d03ac405a245c75d079ce3ac9771e3bdb748802e0",
+    "bytes": 52886
+  },
+  {
+    "path": "imports/facade-surfaces/yakisugi-normal.webp",
+    "status": 200,
+    "match": true,
+    "sha256": "667b13e0310e0720a6d9ce678fa507855b3023b0ec4a32e5948371c556f0b885",
+    "expected": "667b13e0310e0720a6d9ce678fa507855b3023b0ec4a32e5948371c556f0b885",
+    "bytes": 279076
+  },
+  {
+    "path": "imports/facade-surfaces/yakisugi-orm.webp",
+    "status": 200,
+    "match": true,
+    "sha256": "7ffb4cee98d31ecfca735e0644278e907516a4ba9d1ec0f3eb57031e4bbfb0ec",
+    "expected": "7ffb4cee98d31ecfca735e0644278e907516a4ba9d1ec0f3eb57031e4bbfb0ec",
+    "bytes": 205516
+  },
+  {
+    "path": "imports/placements.json",
+    "status": 200,
+    "match": true,
+    "sha256": "cb8a3947b61761dcf2c677f4c5e5f3100a1d1ef5dfc5ca1f71b6dfe48b1adbcd",
+    "expected": "cb8a3947b61761dcf2c677f4c5e5f3100a1d1ef5dfc5ca1f71b6dfe48b1adbcd",
+    "bytes": 145788
+  },
+  {
+    "path": "imports/texture-pages/facade-priority-r14.bin.gz",
+    "status": 200,
+    "match": true,
+    "sha256": "7178c95e4f4b005dbdfe9e3999dd936fcea2f9854cce4b35b19c1787a2d89ada",
+    "expected": "7178c95e4f4b005dbdfe9e3999dd936fcea2f9854cce4b35b19c1787a2d89ada",
+    "bytes": 4492874
+  },
+  {
+    "path": "imports/texture-pages/index.json",
+    "status": 200,
+    "match": true,
+    "sha256": "9dbaa56cdba1a3f7df245a258941ced665edb6d55a0b51790bb4b50e7fae050c",
+    "expected": "9dbaa56cdba1a3f7df245a258941ced665edb6d55a0b51790bb4b50e7fae050c",
+    "bytes": 268833
+  },
+  {
+    "path": "index.html",
+    "status": 200,
+    "match": true,
+    "sha256": "cc3e784ad3d1f2dca5aa93a25b7bffb3f98c5d46c2ed14bf85bc5e4900ab0820",
+    "expected": "cc3e784ad3d1f2dca5aa93a25b7bffb3f98c5d46c2ed14bf85bc5e4900ab0820",
+    "bytes": 13445
+  },
+  {
+    "path": "main.js",
+    "status": 200,
+    "match": true,
+    "sha256": "183fd706703c9f9a6485e8a53247273d4acdcacf305fd71ad67f2f03af04558c",
+    "expected": "183fd706703c9f9a6485e8a53247273d4acdcacf305fd71ad67f2f03af04558c",
+    "bytes": 19367
+  },
+  {
+    "path": "manifest.sha256.json",
+    "status": 200,
+    "match": true,
+    "sha256": "ced74e7750f82767ee8d77ba1663c1cebb30cec12161fcfef0573a1336ace375",
+    "expected": "ced74e7750f82767ee8d77ba1663c1cebb30cec12161fcfef0573a1336ace375",
+    "bytes": 219654
+  },
+  {
+    "path": "night/CREDITS.txt",
+    "status": 200,
+    "match": true,
+    "sha256": "9723ee0f48a7ed9a15eaf8a333d121923f7e174993ef7c1152066d1f4ca687c7",
+    "expected": "9723ee0f48a7ed9a15eaf8a333d121923f7e174993ef7c1152066d1f4ca687c7",
+    "bytes": 4128
+  },
+  {
+    "path": "night/facade-surfaces.mjs",
+    "status": 200,
+    "match": true,
+    "sha256": "614c685923fcb634dc5b391f3866ff6f7bb918c954e5b146dd8c1519ed3db1b3",
+    "expected": "614c685923fcb634dc5b391f3866ff6f7bb918c954e5b146dd8c1519ed3db1b3",
+    "bytes": 7618
+  },
+  {
+    "path": "night/gpu-surfaces.mjs",
+    "status": 200,
+    "match": true,
+    "sha256": "1cc2717cedbdce0193407e10cc6fff5293fc092c568deba3b0a520fac99f5059",
+    "expected": "1cc2717cedbdce0193407e10cc6fff5293fc092c568deba3b0a520fac99f5059",
+    "bytes": 6731
+  },
+  {
+    "path": "night/imports-gltf.mjs",
+    "status": 200,
+    "match": true,
+    "sha256": "af672e26f9bd61e5b2a513fe5006fee4046c3c61176d07c37d4f1f156603866c",
+    "expected": "af672e26f9bd61e5b2a513fe5006fee4046c3c61176d07c37d4f1f156603866c",
+    "bytes": 18190
+  },
+  {
+    "path": "night/imports-render.mjs",
+    "status": 200,
+    "match": true,
+    "sha256": "b9df7d1be35cf2529828f6d42dbf40f25748079ab6c6802da015454c11f60612",
+    "expected": "b9df7d1be35cf2529828f6d42dbf40f25748079ab6c6802da015454c11f60612",
+    "bytes": 31240
+  },
+  {
+    "path": "night/imports/architecture/store.glb.gz",
+    "status": 200,
+    "match": true,
+    "sha256": "049b468ab2a69db7e8d6c5338bdcaa9cea007b2a68839a8221cb47ec5c6375ba",
+    "expected": "049b468ab2a69db7e8d6c5338bdcaa9cea007b2a68839a8221cb47ec5c6375ba",
+    "bytes": 8399247
+  },
+  {
+    "path": "night/imports/credits/FACADE-R14-CREDITS.txt",
+    "status": 200,
+    "match": true,
+    "sha256": "680b80d823d53347a3695e2c07f1acceb678495d0fc89bd06b4721fe933cb9ab",
+    "expected": "680b80d823d53347a3695e2c07f1acceb678495d0fc89bd06b4721fe933cb9ab",
+    "bytes": 1868
+  },
+  {
+    "path": "night/imports/district/shop.glb.gz",
+    "status": 200,
+    "match": true,
+    "sha256": "67bf68a4ff38d92aeee6beb6c6451f16906d3534638cd92d5afb075aa7e6aada",
+    "expected": "67bf68a4ff38d92aeee6beb6c6451f16906d3534638cd92d5afb075aa7e6aada",
+    "bytes": 5025135
+  },
+  {
+    "path": "night/imports/placements.json",
+    "status": 200,
+    "match": true,
+    "sha256": "541ea5aca06f5e18830d139103103bc645077a75897639d2410e9da1d426a1ff",
+    "expected": "541ea5aca06f5e18830d139103103bc645077a75897639d2410e9da1d426a1ff",
+    "bytes": 145802
+  },
+  {
+    "path": "night/index.html",
+    "status": 200,
+    "match": true,
+    "sha256": "3fd65fb5a0d927b61b966d4aeba4ddc9f11325ddeb58da92bfb65a1d584ac1b6",
+    "expected": "3fd65fb5a0d927b61b966d4aeba4ddc9f11325ddeb58da92bfb65a1d584ac1b6",
+    "bytes": 13446
+  },
+  {
+    "path": "night/main.js",
+    "status": 200,
+    "match": true,
+    "sha256": "183fd706703c9f9a6485e8a53247273d4acdcacf305fd71ad67f2f03af04558c",
+    "expected": "183fd706703c9f9a6485e8a53247273d4acdcacf305fd71ad67f2f03af04558c",
+    "bytes": 19367
+  },
+  {
+    "path": "night/manifest.sha256.json",
+    "status": 200,
+    "match": true,
+    "sha256": "1e193a31f1da3498856f5874e0fd13fd5f501d160c9d201487f29f6f7712a330",
+    "expected": "1e193a31f1da3498856f5874e0fd13fd5f501d160c9d201487f29f6f7712a330",
+    "bytes": 87847
+  },
+  {
+    "path": "night/render.js",
+    "status": 200,
+    "match": true,
+    "sha256": "af689500f0c8da11c249b8e204491c641d0c5275f6756fd9a199cc54e2c13d71",
+    "expected": "af689500f0c8da11c249b8e204491c641d0c5275f6756fd9a199cc54e2c13d71",
+    "bytes": 28871
+  },
+  {
+    "path": "render.js",
+    "status": 200,
+    "match": true,
+    "sha256": "7b3cf5b346ae488096509a7081419c509feed93b1153e8b274dc1eea97e86624",
+    "expected": "7b3cf5b346ae488096509a7081419c509feed93b1153e8b274dc1eea97e86624",
+    "bytes": 28926
+  }
+]

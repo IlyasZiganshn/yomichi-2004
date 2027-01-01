@@ -1,0 +1,179 @@
+{
+  "adapted_file": "chuo-open.glb",
+  "sha256": "35905fceb9b350e84eab864b35f992fab7fc18592eab2c04049c47622ed21873",
+  "bytes": 16806092,
+  "triangles": 171424,
+  "materials": 19,
+  "bounds": [
+    [
+      -4.024594783782959,
+      0.0,
+      -4.754080295562744
+    ],
+    [
+      4.023323059082031,
+      7.617528438568115,
+      -1.9201456424866592e-08
+    ]
+  ],
+  "shell_input": {
+    "sha256": "533b8dd6162fee6136a9656e02efa1994f2363b705eb949896e00ead1fd0be97",
+    "derived_from": "CC BY Chuo Store / baseline architecture package, unchanged exterior geometry beyond the interior extraction envelope"
+  },
+  "sources": [
+    {
+      "id": "69175f3d695d4950b0cae35ecd3294df",
+      "name": "Japanese Traditional Room",
+      "author": "jrevel",
+      "page": "https://sketchfab.com/3d-models/japanese-traditional-room-69175f3d695d4950b0cae35ecd3294df",
+      "license": {
+        "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+        "label": "CC Attribution",
+        "fullName": "Creative Commons Attribution",
+        "requirements": "Author must be credited. Commercial use is allowed.",
+        "url": "http://creativecommons.org/licenses/by/4.0/",
+        "slug": "by"
+      },
+      "source": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-113/69175f3d695d4950b0cae35ecd3294df.glb",
+      "source_sha256": "e4cc307016d3242e83898930e034b899be918b9170b0e41e0c5837851ea29d30",
+      "source_bytes": 5471604,
+      "metadata_url": "https://api.sketchfab.com/v3/models/69175f3d695d4950b0cae35ecd3294df",
+      "desc": "Modular Asset"
+    },
+    {
+      "id": "2561ec6948a44edd87650f3a454e3722",
+      "name": "Japanese Room",
+      "author": "YANGGA",
+      "page": "https://sketchfab.com/3d-models/japanese-room-2561ec6948a44edd87650f3a454e3722",
+      "license": {
+        "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+        "label": "CC Attribution",
+        "fullName": "Creative Commons Attribution",
+        "requirements": "Author must be credited. Commercial use is allowed.",
+        "url": "http://creativecommons.org/licenses/by/4.0/",
+        "slug": "by"
+      },
+      "source": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-036/2561ec6948a44edd87650f3a454e3722.glb",
+      "source_sha256": "013d3c93a0bb41bc77639cbf741765c4f97628bd80fcf89e83fb986856c6064e",
+      "source_bytes": 931364,
+      "metadata_url": "https://api.sketchfab.com/v3/models/2561ec6948a44edd87650f3a454e3722",
+      "desc": "Low poly and simple japanese room"
+    },
+    {
+      "id": "c5788d20bf2d4622982c4280304f33a8",
+      "name": "YPM ANT.208993.002",
+      "author": "Yale Peabody Museum",
+      "page": "https://sketchfab.com/3d-models/ypm-ant208993002-c5788d20bf2d4622982c4280304f33a8",
+      "license": {
+        "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+        "label": "CC Attribution",
+        "fullName": "Creative Commons Attribution",
+        "requirements": "Author must be credited. Commercial use is allowed.",
+        "url": "http://creativecommons.org/licenses/by/4.0/",
+        "slug": "by"
+      },
+      "source": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-003/c5788d20bf2d4622982c4280304f33a8.glb",
+      "source_sha256": "c4987cbbaef07d574363ec15b2865010a46a82c9248010cb023801913ac8af97",
+      "source_bytes": 49724632,
+      "metadata_url": "https://api.sketchfab.com/v3/models/c5788d20bf2d4622982c4280304f33a8",
+      "desc": "Satsuma Vase from the Yale Peabody Museum Anthropology Collection.\n\nCatalog Number: YPM ANT.208993.002\n\nDescription: Pair of satsuma vases: (b) Major decoration: 2 panels, one containing 2 men on an open porch, the other a flowering plant and small flying bird. Height: 4 3/4\", approx. max. diam: 2 1/2\", diam. of mouth: 1 1/4\" (Bingham inventory No.92). Japan.\n\nMaterials: Ceramic\n\nFunction: Containers\n\nCulture Group: Asian : Asia\n\nLocality: Asia; Japan\n\nUnit of measurement = millimeters\n\n3D Reconstruction performed using Reality Capture version 1.2.\n\n346 images captured by the Computer Operated Photogrammetric Imaging System (COPIS), a project to design and prototype a modular, multi-view imaging system for museum collections. http://copis3d.org/\n\nThis work has been made possible in part by support from the National Endowment for the Humanities: Exploring the Human Endeavor (award no. HAA-266508-19)."
+    },
+    {
+      "objectID": 49023,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/49023",
+      "title": "Mountain Stream on a Summer Day",
+      "artistDisplayName": "Nakabayashi Chikutō",
+      "artistDisplayBio": "Japanese, 1776–1853",
+      "objectDate": "first half of the19th century",
+      "medium": "Hanging scroll; ink on paper",
+      "creditLine": "The Harry G. C. Packard Collection of Asian Art, Gift of Harry G. C. Packard, and Purchase, Fletcher, Rogers, Harris Brisbane Dick, and Louis V. Bell Funds, Joseph Pulitzer Bequest, and The Annenberg Fund Inc. Gift, 1975",
+      "isPublicDomain": true,
+      "dimensions": "Image: 69 1/2 x 34 in. (176.5 x 86.4 cm)\r\nOverall: 92 1/4 x 46 1/4 in. (234.3 x 117.5 cm)",
+      "accessionNumber": "1975.268.106",
+      "image": "https://images.metmuseum.org/CRDImages/as/web-large/DP277621.jpg",
+      "sha256": "af15b0fb846432ad0085b7f1c5db819351356f8c2eff420f65cb72f710a52cab",
+      "bytes": 83747,
+      "met_api": "https://collectionapi.metmuseum.org/public/collection/v1/objects/49023",
+      "license": "CC0",
+      "policy": "https://www.metmuseum.org/hubs/open-access",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "name": "Tatami Mat",
+      "id": "tatami_mat",
+      "authors": {
+        "Charlotte Baglioni": "All"
+      },
+      "dimensions": [
+        1800.0000715255737,
+        1800.0000715255737
+      ],
+      "source_api": "https://api.polyhaven.com/files/tatami_mat",
+      "page": "https://polyhaven.com/a/tatami_mat",
+      "license": "CC0",
+      "license_page": "https://polyhaven.com/license",
+      "channels": [
+        {
+          "key": "diff",
+          "resolution": "2k",
+          "pixels": [
+            2048,
+            2048
+          ],
+          "file": "tatami_diff.jpg",
+          "bytes": 2450161,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/tatami_mat/tatami_mat_diff_2k.jpg",
+          "sha256": "1a33beaf0fb93eeee8a67d8841b358a7bdbc08236e890a63c46cefd5c7e2fa48"
+        },
+        {
+          "key": "nor_gl",
+          "resolution": "2k",
+          "pixels": [
+            2048,
+            2048
+          ],
+          "file": "tatami_nor_gl.jpg",
+          "bytes": 2161560,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/tatami_mat/tatami_mat_nor_gl_2k.jpg",
+          "sha256": "d8b0bdb1ff7b88ee2ed44cc6e9d2de568c8ef641e1f743621a7a3e0b45bf6bf5"
+        },
+        {
+          "key": "arm",
+          "resolution": "1k",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "file": "tatami_arm.jpg",
+          "bytes": 500950,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/tatami_mat/tatami_mat_arm_1k.jpg",
+          "sha256": "0fad694515a36b253426d5dcb19fb274fb192c692930738a7db5f69cb5b3a8ae"
+        }
+      ]
+    }
+  ],
+  "vase_height_m": 0.12065,
+  "geometry_sources_by_triangles": {
+    "Original merchant shell preserved": 151422,
+    "CC BY 3D Washitsu mat": 60,
+    "CC BY 3D Washitsu ceiling": 90,
+    "CC BY 3D Washitsu wall": 192,
+    "CC BY 3D Washitsu transom": 208,
+    "CC BY 3D Washitsu shoji": 550,
+    "Installation reveal/platform joinery": 144,
+    "Historic scroll mounting, rods / Met art": 268,
+    "CC BY teatable and tea service": 7736,
+    "Actual COPIS sample Satsuma vase": 10754
+  },
+  "fixture": {
+    "name": "Reconstructed merchant receiving room, Yomichi 2004",
+    "existing_origin": [
+      57.16,
+      0.075,
+      20.95
+    ],
+    "clear_doorway_m": 1.26,
+    "back_raised_floor_m": 0.187,
+    "navigation_change": "Single low tea table against east wall; entrance and route to tokonoma unchanged."
+  }
+}

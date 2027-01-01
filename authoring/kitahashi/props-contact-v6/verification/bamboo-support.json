@@ -1,0 +1,71 @@
+{
+  "status": "PASS",
+  "source": "R2 exact opaque vertical support",
+  "instances": [
+    {
+      "instance": 570,
+      "samples": 360,
+      "maxGapBeforeM": 0.06300000178813935,
+      "maxGapAfterM": -0.012649999007582666,
+      "minimumEmbeddingM": 0.012649999007582666,
+      "maxEmbeddingM": 0.020155407162850112
+    },
+    {
+      "instance": 571,
+      "samples": 360,
+      "maxGapBeforeM": 0.06300000178813935,
+      "maxGapAfterM": -0.012649999007582666,
+      "minimumEmbeddingM": 0.012649999007582666,
+      "maxEmbeddingM": 0.02354074096300451
+    },
+    {
+      "instance": 572,
+      "samples": 360,
+      "maxGapBeforeM": 0.06300000178813935,
+      "maxGapAfterM": -0.012649999007582666,
+      "minimumEmbeddingM": 0.012649999007582666,
+      "maxEmbeddingM": 0.025396587336989965
+    },
+    {
+      "instance": 573,
+      "samples": 360,
+      "maxGapBeforeM": 0.06300000178813935,
+      "maxGapAfterM": -0.012649999007582666,
+      "minimumEmbeddingM": 0.012649999007582666,
+      "maxEmbeddingM": 0.024958561145162154
+    },
+    {
+      "instance": 577,
+      "samples": 360,
+      "maxGapBeforeM": 0.06300000178813935,
+      "maxGapAfterM": -0.003268491074442865,
+      "minimumEmbeddingM": 0.003268491074442865,
+      "maxEmbeddingM": 0.09021255338477105
+    },
+    {
+      "instance": 578,
+      "samples": 360,
+      "maxGapBeforeM": 0.04300000037252903,
+      "maxGapAfterM": -0.014951728814673888,
+      "minimumEmbeddingM": 0.014951728814673888,
+      "maxEmbeddingM": 0.0901021994559266
+    },
+    {
+      "instance": 579,
+      "samples": 360,
+      "maxGapBeforeM": 0.04300000037252903,
+      "maxGapAfterM": -0.012352761777078364,
+      "minimumEmbeddingM": 0.012352761777078364,
+      "maxEmbeddingM": 0.08636783125180314
+    },
+    {
+      "instance": 580,
+      "samples": 360,
+      "maxGapBeforeM": 0.04300000037252903,
+      "maxGapAfterM": -0.010869784903183487,
+      "minimumEmbeddingM": 0.010869784903183487,
+      "maxEmbeddingM": 0.08442870996390979
+    }
+  ],
+  "allXZIdentical": true
+}

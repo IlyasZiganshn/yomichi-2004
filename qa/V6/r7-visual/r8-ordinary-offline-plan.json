@@ -1,0 +1,170 @@
+{
+  "scope": "Exact sealed R8 offline ordinary full map QA preflight; no Chromium or actual R8 gameplay run yet. User wants technical and real visual quality gate, not universal texture absence/Afterlight parity.",
+  "manifestSHA256": "f1129842bf83fff769866530cae9043afc5b83fee4de1fa0af3c44c86f29e3b2",
+  "runtimeWorldSHA256": "054ae87b9c0dddfa3c1fff274452be944458589b189b03dc794560dd49acb421",
+  "nativeSceneSHA256": "1cc8bbc5ed7273000a2f0a93fb7bbe544ba18b2686f030961ce20e54041ad1df",
+  "correctedRouteSHA256": "741189a8ea706445db8bf80c69eb25fb50a7af0f0a487037da812a57c4610ba2",
+  "identicalPhysicalWorldToR7": true,
+  "actualCrossingSHA256": "3f82dc0b0d64bfe91be2890349d0c7243174392d8978b13d16f253aa69745259",
+  "pocketPlayerSHA256": "d20f7fa6a8f8645ae8c6fc0ba0d1e2e476cc75d181ac2e644ac5118df4d93352",
+  "runtimeNewOpticalCriticalHttpFiles": {
+    "native-static-solar.json": "2a45fbbb979ea788a4a69612af5366b4d8809b63c712befea3f7f59fc7ca3b56",
+    "surface-field.bin.gz": "29432514ebe4b7baa1e025dc9b7a4ba3d1b009c6b0fed443291bda8482bc7388",
+    "imports/contact-atlas.bin.gz": "74cec378cbdfcc3005e918171d326be7fd25903d2841e9eb7452db54be62c3df",
+    "imports/contact-atlas.json": "4872e713ab20072662261a345d89de6a0a54b29f548ee483827b1ec0b76908df",
+    "town-field.mjs": "6e0ec48b671621e683c73b1647b07864d783d32e9f0ee231de382c0e06b8907d",
+    "render.js": "a94b5d1bf8dd8e5b58b7ce6738b857bf2855dc6632a89245f149c32e6bbbf82f",
+    "imports-render.mjs": "aef1b97ca7c551f9ffddf6430051d7c2e8e2cfeda66f54445527609d25b59384"
+  },
+  "priorActualRawReportSHA256": "7a83cd6c1a5860a852ce93e010ecb6d2f35de8901ff347386dcafcdd23b4aee5",
+  "priorTechnicalReceiptSHA256": "52769af366f96a4ab24314ded2d9efb484679f36894b8a52c706ee37cf9bc265",
+  "matchedActualCameraTargets": [
+    {
+      "label": "Komatsu open shop",
+      "priorActualPhotoSHA256": "c75419fefbfb069a4d54e57dad53909017cefe0b91d6de0d8f3f89d530109573",
+      "priorActualPhoto": "desktop-15-Komatsu-open-shop.png",
+      "priorPlayerXZ": [
+        -2.0372134434710114,
+        -65.74546825940111
+      ],
+      "priorActualEyeXYZ": [
+        -2.037296055598685,
+        1.594210911553411,
+        -65.74547688504443
+      ],
+      "priorFW": [
+        0.1036940934454962,
+        0.05421523617830191,
+        -0.9931305267439158
+      ],
+      "yawRad": 0.10403438564155948,
+      "pitchRad": 0.05424183043589645,
+      "actualPhysicalStaticApproachPath": [
+        [
+          -2.0372134434710114,
+          -65.74546825940111
+        ]
+      ],
+      "sourceNativeP": false,
+      "approxOrdinaryMatchingTolerance": {
+        "eyeM": 0.15,
+        "cameraAngleRad": 0.06
+      },
+      "capturePlan": [
+        "native or live ordinary 480×320 matching prior",
+        "genuine viewport resize to720×480, four+ real frame/meter settling",
+        "actual unmodified live screenshot",
+        "actual native P",
+        "restore480×320"
+      ]
+    },
+    {
+      "label": "Moriyama service room",
+      "priorActualPhotoSHA256": "3edb82e6128fdb392f233f0d26febe771d7a02d8ae4e165709c742db574234f1",
+      "priorActualPhoto": "desktop-20-Moriyama-service-room.png",
+      "priorPlayerXZ": [
+        -15.986111779314175,
+        -60.90611312351918
+      ],
+      "priorActualEyeXYZ": [
+        -15.986128435736566,
+        1.5912539037276794,
+        -60.90592695163805
+      ],
+      "priorFW": [
+        -0.9945565626979957,
+        0.05421836336351824,
+        -0.08898096801299177
+      ],
+      "yawRad": -1.4815659215375951,
+      "pitchRad": 0.054244962227390336,
+      "actualPhysicalStaticApproachPath": [
+        [
+          -15.986111779314175,
+          -60.90611312351918
+        ]
+      ],
+      "sourceNativeP": true,
+      "approxOrdinaryMatchingTolerance": {
+        "eyeM": 0.15,
+        "cameraAngleRad": 0.06
+      },
+      "capturePlan": [
+        "native or live ordinary 480×320 matching prior",
+        "genuine viewport resize to720×480, four+ real frame/meter settling",
+        "actual unmodified live screenshot",
+        "actual native P",
+        "restore480×320"
+      ]
+    },
+    {
+      "label": "Hoshino actual public counter",
+      "priorActualPhotoSHA256": "8fd0770337d984af41c85de8dae25b0ba16d1d596b937005614eb542318af5b1",
+      "priorActualPhoto": "desktop-33-Hoshino-actual-public-counter.png",
+      "priorPlayerXZ": [
+        4.500371376359456,
+        6.477091260192232
+      ],
+      "priorActualEyeXYZ": [
+        4.500378412150027,
+        1.6029109792560774,
+        6.477091925776385
+      ],
+      "priorFW": [
+        0.09404094253976769,
+        0.05418411202068232,
+        -0.994092743727044
+      ],
+      "yawRad": 0.0943190784621734,
+      "pitchRad": 0.054210660462073,
+      "actualPhysicalStaticApproachPath": [
+        [
+          4.500371376359456,
+          6.477091260192232
+        ]
+      ],
+      "sourceNativeP": true,
+      "approxOrdinaryMatchingTolerance": {
+        "eyeM": 0.15,
+        "cameraAngleRad": 0.06
+      },
+      "capturePlan": [
+        "native or live ordinary 480×320 matching prior",
+        "genuine viewport resize to720×480, four+ real frame/meter settling",
+        "actual unmodified live screenshot",
+        "actual native P",
+        "restore480×320"
+      ]
+    }
+  ],
+  "optionalKosenPublicContext": {
+    "ordinaryGoalXZ": [
+      3.2,
+      -33.7
+    ],
+    "targetXYZ": [
+      7.9,
+      2.0,
+      -32.4
+    ],
+    "actualRouteFromKnownPublicGoal": [
+      [
+        3.2,
+        -33.7
+      ]
+    ],
+    "scope": "Safe public farther-away west-side context, not a claim of walking inside workshop or full opening; no hidden pose."
+  },
+  "functionalRequired": {
+    "strictForegroundSeconds": 600,
+    "publicGoals": 74,
+    "distinctStaticActions": 16,
+    "gardenGoals": 25,
+    "actualFullTrainNativeP": true,
+    "pump3": true,
+    "closeMaterialFrames": 5,
+    "portrait390x844ActualTouch": true,
+    "expectedLocalFileDelegatedClickOnly": true,
+    "actualOpticalRuntimeHttpHashes": true
+  }
+}

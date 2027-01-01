@@ -1,0 +1,484 @@
+{
+  "scope": "Exact immutable ordinary runtime collision verification using actual crossing.js blocksMove at initial idle; 2.5cm sampled swept paths. Dynamic gate/train safety and actual input separate live QA. No game/runtime mutation.",
+  "worldSHA256": "054ae87b9c0dddfa3c1fff274452be944458589b189b03dc794560dd49acb421",
+  "crossingSHA256": "3f82dc0b0d64bfe91be2890349d0c7243174392d8978b13d16f253aa69745259",
+  "paths": 91,
+  "checks": 35856,
+  "meters": 894.4986539153681,
+  "failures": [],
+  "initialPhase": "idle",
+  "failureProof": {
+    "actualStopped": [
+      6.952262496143598,
+      -31.39864526107292
+    ],
+    "priorWrongTarget": [
+      6.92000000000024,
+      -31.99999999999841
+    ],
+    "blocked": true,
+    "legitimateKosenReadGoal": [
+      6.2,
+      -33.2
+    ],
+    "unmodifiedActualModule": true
+  },
+  "summaries": [
+    {
+      "label": "goal Aki old entrance",
+      "checks": 1,
+      "meters": 0
+    },
+    {
+      "label": "goal Old Hoshino studio approach",
+      "checks": 228,
+      "meters": 5.676909370423311
+    },
+    {
+      "label": "goal Aki west residential frontage",
+      "checks": 123,
+      "meters": 3.0712212554617424
+    },
+    {
+      "label": "goal Old street laundry / ramen",
+      "checks": 437,
+      "meters": 10.90366910723175
+    },
+    {
+      "label": "goal Northern alley",
+      "checks": 612,
+      "meters": 15.3
+    },
+    {
+      "label": "goal Crossing southern gate",
+      "checks": 240,
+      "meters": 6
+    },
+    {
+      "label": "goal Crossing northern gate",
+      "checks": 288,
+      "meters": 7.199999999999999
+    },
+    {
+      "label": "goal Kosen workshop approach",
+      "checks": 233,
+      "meters": 5.807753438292642
+    },
+    {
+      "label": "goal North east approach",
+      "checks": 330,
+      "meters": 8.206915480991473
+    },
+    {
+      "label": "goal East residential bend",
+      "checks": 150,
+      "meters": 3.731621631409057
+    },
+    {
+      "label": "goal East lane middle",
+      "checks": 219,
+      "meters": 5.464659184249282
+    },
+    {
+      "label": "goal East neck",
+      "checks": 199,
+      "meters": 4.97292670366254
+    },
+    {
+      "label": "goal Tada porch",
+      "checks": 313,
+      "meters": 7.824333837458627
+    },
+    {
+      "label": "goal Tada porch return",
+      "checks": 1,
+      "meters": 0
+    },
+    {
+      "label": "goal North fruit front",
+      "checks": 275,
+      "meters": 6.874896362855225
+    },
+    {
+      "label": "goal Komatsu open shop",
+      "checks": 238,
+      "meters": 5.908831790138835
+    },
+    {
+      "label": "goal Komatsu return",
+      "checks": 244,
+      "meters": 6.066495000336321
+    },
+    {
+      "label": "goal North market turn",
+      "checks": 280,
+      "meters": 6.985162847063767
+    },
+    {
+      "label": "goal Northern west lane",
+      "checks": 219,
+      "meters": 5.456418239101544
+    },
+    {
+      "label": "goal Moriyama pump apron",
+      "checks": 104,
+      "meters": 2.5775181861628056
+    },
+    {
+      "label": "goal Moriyama service room",
+      "checks": 31,
+      "meters": 0.750066663703969
+    },
+    {
+      "label": "goal Moriyama bench bay",
+      "checks": 143,
+      "meters": 3.5594853907261754
+    },
+    {
+      "label": "goal Moriyama door return",
+      "checks": 172,
+      "meters": 4.279349233227413
+    },
+    {
+      "label": "goal West north lane",
+      "checks": 132,
+      "meters": 3.2842198464780026
+    },
+    {
+      "label": "goal Weaver engawa",
+      "checks": 325,
+      "meters": 8.116088959591316
+    },
+    {
+      "label": "goal Weaver porch return",
+      "checks": 1,
+      "meters": 0
+    },
+    {
+      "label": "goal North west bend",
+      "checks": 332,
+      "meters": 8.288479957145336
+    },
+    {
+      "label": "goal West rail approach",
+      "checks": 178,
+      "meters": 4.448516606690369
+    },
+    {
+      "label": "goal North rail forecourt",
+      "checks": 201,
+      "meters": 5.014828013003039
+    },
+    {
+      "label": "goal Crossing north return",
+      "checks": 351,
+      "meters": 8.76495293769453
+    },
+    {
+      "label": "goal Crossing south return",
+      "checks": 301,
+      "meters": 7.5000000000000036
+    },
+    {
+      "label": "goal Aki mixed street",
+      "checks": 1028,
+      "meters": 25.7
+    },
+    {
+      "label": "goal Hoshino studio door",
+      "checks": 410,
+      "meters": 10.213195649464012
+    },
+    {
+      "label": "goal Hoshino actual public counter",
+      "checks": 87,
+      "meters": 2.1500000000000004
+    },
+    {
+      "label": "goal Hoshino exit",
+      "checks": 87,
+      "meters": 2.1500000000000004
+    },
+    {
+      "label": "goal Main Aki south junction",
+      "checks": 670,
+      "meters": 16.719823535676955
+    },
+    {
+      "label": "goal Trade market spawn",
+      "checks": 424,
+      "meters": 10.6
+    },
+    {
+      "label": "goal Kitahashi gate map",
+      "checks": 126,
+      "meters": 3.1320919526731643
+    },
+    {
+      "label": "goal Flower garden authored route 01",
+      "checks": 58,
+      "meters": 1.4286357128393512
+    },
+    {
+      "label": "goal Flower garden authored route 02",
+      "checks": 57,
+      "meters": 1.4204224723651784
+    },
+    {
+      "label": "goal Flower garden authored route 03",
+      "checks": 36,
+      "meters": 0.8827797007181339
+    },
+    {
+      "label": "goal Flower garden authored route 04",
+      "checks": 33,
+      "meters": 0.8127115109311549
+    },
+    {
+      "label": "goal Flower garden authored route 05",
+      "checks": 41,
+      "meters": 1.020784012413987
+    },
+    {
+      "label": "goal Flower garden authored route 06",
+      "checks": 61,
+      "meters": 1.5100331122197266
+    },
+    {
+      "label": "goal Flower garden authored route 07",
+      "checks": 126,
+      "meters": 3.130000000000001
+    },
+    {
+      "label": "goal Flower garden authored route 08",
+      "checks": 41,
+      "meters": 1.009752444909147
+    },
+    {
+      "label": "goal Flower garden authored route 09",
+      "checks": 59,
+      "meters": 1.4725827650763805
+    },
+    {
+      "label": "goal Flower garden authored route 10",
+      "checks": 58,
+      "meters": 1.4403124660989377
+    },
+    {
+      "label": "goal Flower garden authored route 11",
+      "checks": 46,
+      "meters": 1.130044246921331
+    },
+    {
+      "label": "goal Flower garden authored route 12",
+      "checks": 38,
+      "meters": 0.9415412895885144
+    },
+    {
+      "label": "goal Flower garden authored route 13",
+      "checks": 48,
+      "meters": 1.1970797801316326
+    },
+    {
+      "label": "goal Flower garden authored route 14",
+      "checks": 85,
+      "meters": 2.120000000000001
+    },
+    {
+      "label": "goal Flower garden authored route 15",
+      "checks": 76,
+      "meters": 1.8999999999999986
+    },
+    {
+      "label": "goal Flower garden authored route 16",
+      "checks": 46,
+      "meters": 1.1375851616472512
+    },
+    {
+      "label": "goal Flower garden authored route 17",
+      "checks": 54,
+      "meters": 1.34536240470737
+    },
+    {
+      "label": "goal Flower garden authored route 18",
+      "checks": 61,
+      "meters": 1.5192103211866368
+    },
+    {
+      "label": "goal Flower garden authored route 19",
+      "checks": 124,
+      "meters": 3.0900161811874054
+    },
+    {
+      "label": "goal Flower garden authored route 20",
+      "checks": 59,
+      "meters": 1.4653668482670128
+    },
+    {
+      "label": "goal Flower garden authored route 21",
+      "checks": 65,
+      "meters": 1.6200308639035255
+    },
+    {
+      "label": "goal Flower garden authored route 22",
+      "checks": 70,
+      "meters": 1.7262676501632064
+    },
+    {
+      "label": "goal Flower garden authored route 23",
+      "checks": 44,
+      "meters": 1.0824047302187854
+    },
+    {
+      "label": "goal Flower garden authored route 24",
+      "checks": 48,
+      "meters": 1.1859595271340395
+    },
+    {
+      "label": "goal Flower garden authored route 25",
+      "checks": 96,
+      "meters": 2.392530041608674
+    },
+    {
+      "label": "goal East market front",
+      "checks": 141,
+      "meters": 3.524599268001966
+    },
+    {
+      "label": "goal Green public phone booth",
+      "checks": 336,
+      "meters": 8.35235419914539
+    },
+    {
+      "label": "goal Trading alley centre",
+      "checks": 262,
+      "meters": 6.540574529493227
+    },
+    {
+      "label": "goal Second street shop",
+      "checks": 317,
+      "meters": 7.9214203271888035
+    },
+    {
+      "label": "goal Trading alley snack machines",
+      "checks": 149,
+      "meters": 3.7030392922571074
+    },
+    {
+      "label": "goal Merchant alley door",
+      "checks": 649,
+      "meters": 16.177311622657633
+    },
+    {
+      "label": "goal Merchant actual tatami interior",
+      "checks": 41,
+      "meters": 1.0042410069301078
+    },
+    {
+      "label": "goal Merchant exit",
+      "checks": 41,
+      "meters": 1.0042410069301078
+    },
+    {
+      "label": "goal East trail endpoint",
+      "checks": 296,
+      "meters": 7.363844296833064
+    },
+    {
+      "label": "goal Trade alley reverse",
+      "checks": 296,
+      "meters": 7.399999999999999
+    },
+    {
+      "label": "goal Return central lane",
+      "checks": 1680,
+      "meters": 42
+    },
+    {
+      "label": "E Осмотреть переулок",
+      "checks": 1414,
+      "meters": 35.317411075185845
+    },
+    {
+      "label": "E Осмотреть жилую улицу",
+      "checks": 328,
+      "meters": 8.190244196600664
+    },
+    {
+      "label": "E Забрать отпечатки",
+      "checks": 431,
+      "meters": 10.74051288635373
+    },
+    {
+      "label": "E Прочесть обеденное меню",
+      "checks": 674,
+      "meters": 16.816826204356566
+    },
+    {
+      "label": "E Осмотреть мастерскую",
+      "checks": 186,
+      "meters": 4.6331091072818955
+    },
+    {
+      "label": "E Прочесть объявление",
+      "checks": 949,
+      "meters": 23.66301116439428
+    },
+    {
+      "label": "E Выбрать напиток",
+      "checks": 786,
+      "meters": 19.63903548118433
+    },
+    {
+      "label": "E Заглянуть в мастерскую",
+      "checks": 2015,
+      "meters": 50.322949843935135
+    },
+    {
+      "label": "E Рассмотреть августовский прилавок",
+      "checks": 3113,
+      "meters": 77.75063215412129
+    },
+    {
+      "label": "E Подкачать велосипед",
+      "checks": 3131,
+      "meters": 78.20037661914448
+    },
+    {
+      "label": "E Рассмотреть карту квартала",
+      "checks": 663,
+      "meters": 16.534849264151852
+    },
+    {
+      "label": "E Рассмотреть прилавок лавки",
+      "checks": 1381,
+      "meters": 34.4493653375088
+    },
+    {
+      "label": "E Снять трубку уличного телефона",
+      "checks": 1182,
+      "meters": 29.50099305032996
+    },
+    {
+      "label": "E Рассмотреть токонома",
+      "checks": 2538,
+      "meters": 63.27933407291117
+    },
+    {
+      "label": "E Прочесть указатель в цветочный двор",
+      "checks": 589,
+      "meters": 14.723157438904826
+    },
+    {
+      "label": "E Посмотреть расписание полива",
+      "checks": 983,
+      "meters": 24.517771551788027
+    },
+    {
+      "label": "actual Kosen approached from exact prior ordinary eye",
+      "checks": 22,
+      "meters": 0.5456044926272308
+    }
+  ],
+  "passed": true
+}

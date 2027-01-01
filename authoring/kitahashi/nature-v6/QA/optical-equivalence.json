@@ -1,0 +1,164 @@
+{
+  "allSourceOpticsAndGeometryPreservedExceptAdditionalUV1IndirectLUT": true,
+  "models": [
+    {
+      "asset": "fern-compact.glb",
+      "authoredSHA256": "81cef2f4d4845eadc27d2ff8a7de44fe5e2733f379af93281fb1bfbeb4ed533b",
+      "runtimeSHA256": "40727f4a73a7a56e7cefe1c492714aaf5866479e389b62ccdbcbc3bd4486033b",
+      "triangles": 816,
+      "preservedSourceImageSHA256": [
+        "45bce132c6e96a0864bc89ab5da51361ab3f4afa83a6669ae499ab5ca811f621",
+        "a12776eccc72e02a5e54b8eca4523c3c6a6ad862f6ff693f29c373a9cc31c744",
+        "ebfb5d76ce9cbdaec20bcd22dce9b755f0b1b8650ef29ca13555e3e6961025d7"
+      ],
+      "localVisibilityLUTSHA256": "7b2c2542cce6e543098491505872a94295c1fc6f03c74a2fe87ae909c94ac50a",
+      "sameOriginalGeometryIndicesUV0NormalTangentBytes": true,
+      "sameOriginalPhysicalPBRExceptLocalIndirectAO": true,
+      "aoUsesNormalizedU16UV1": true,
+      "visibilitySamples": 80,
+      "uniqueSamples": 545
+    },
+    {
+      "asset": "fern-little.glb",
+      "authoredSHA256": "74d183a70220cb1da0f95afee63f9d526c21c0f4f23900251596e1adc7dae77d",
+      "runtimeSHA256": "09fecf2ed86a0062049a64a3915b4f761911e30c84a607f2020cbe0a6ca55f4a",
+      "triangles": 784,
+      "preservedSourceImageSHA256": [
+        "45bce132c6e96a0864bc89ab5da51361ab3f4afa83a6669ae499ab5ca811f621",
+        "a12776eccc72e02a5e54b8eca4523c3c6a6ad862f6ff693f29c373a9cc31c744",
+        "ebfb5d76ce9cbdaec20bcd22dce9b755f0b1b8650ef29ca13555e3e6961025d7"
+      ],
+      "localVisibilityLUTSHA256": "7b2c2542cce6e543098491505872a94295c1fc6f03c74a2fe87ae909c94ac50a",
+      "sameOriginalGeometryIndicesUV0NormalTangentBytes": true,
+      "sameOriginalPhysicalPBRExceptLocalIndirectAO": true,
+      "aoUsesNormalizedU16UV1": true,
+      "visibilitySamples": 80,
+      "uniqueSamples": 525
+    },
+    {
+      "asset": "fern-raised.glb",
+      "authoredSHA256": "6d0d92bdd60e326b5fb486c36ef46323d05327ef808061b9beebc1a005504fd6",
+      "runtimeSHA256": "eb057cef63202d3d014a17ed290a14548e8ba6b771c95d622cffd21882a99bcc",
+      "triangles": 2248,
+      "preservedSourceImageSHA256": [
+        "45bce132c6e96a0864bc89ab5da51361ab3f4afa83a6669ae499ab5ca811f621",
+        "a12776eccc72e02a5e54b8eca4523c3c6a6ad862f6ff693f29c373a9cc31c744",
+        "ebfb5d76ce9cbdaec20bcd22dce9b755f0b1b8650ef29ca13555e3e6961025d7"
+      ],
+      "localVisibilityLUTSHA256": "7b2c2542cce6e543098491505872a94295c1fc6f03c74a2fe87ae909c94ac50a",
+      "sameOriginalGeometryIndicesUV0NormalTangentBytes": true,
+      "sameOriginalPhysicalPBRExceptLocalIndirectAO": true,
+      "aoUsesNormalizedU16UV1": true,
+      "visibilitySamples": 80,
+      "uniqueSamples": 1500
+    },
+    {
+      "asset": "fern-spreading.glb",
+      "authoredSHA256": "2d7e718fede3d53792d935badf8361bd87af4ffc05c1fb978fd285d83fb178d1",
+      "runtimeSHA256": "d4254a739968a661ca47cb25e1531eed386f8494ecc9abbd5e2c40c7c0aaf175",
+      "triangles": 2384,
+      "preservedSourceImageSHA256": [
+        "45bce132c6e96a0864bc89ab5da51361ab3f4afa83a6669ae499ab5ca811f621",
+        "a12776eccc72e02a5e54b8eca4523c3c6a6ad862f6ff693f29c373a9cc31c744",
+        "ebfb5d76ce9cbdaec20bcd22dce9b755f0b1b8650ef29ca13555e3e6961025d7"
+      ],
+      "localVisibilityLUTSHA256": "7b2c2542cce6e543098491505872a94295c1fc6f03c74a2fe87ae909c94ac50a",
+      "sameOriginalGeometryIndicesUV0NormalTangentBytes": true,
+      "sameOriginalPhysicalPBRExceptLocalIndirectAO": true,
+      "aoUsesNormalizedU16UV1": true,
+      "visibilitySamples": 80,
+      "uniqueSamples": 1590
+    },
+    {
+      "asset": "kuro-matsu-authentic.glb",
+      "authoredSHA256": "066fad2e5c39dc3ff25c817b7f6464cb53ee2a8c2b1c0975ed413a226748c767",
+      "runtimeSHA256": "1cc7b62623d378f71372dd5b3a2df294d8caa534e3a80e5727f14a7c2057ad21",
+      "triangles": 152491,
+      "preservedSourceImageSHA256": [
+        "01f8c8da63442bef7dc4803cb8e792b95149dc4ab92551f0c412e5467382e99b",
+        "61c45bc1003593c2da96e14751e055c14af46c075e850550ef7089444fbe5495",
+        "65476805d26f980ec7b57513e161f4f2befd694640c8e72241096438afdc74bc"
+      ],
+      "localVisibilityLUTSHA256": "7b2c2542cce6e543098491505872a94295c1fc6f03c74a2fe87ae909c94ac50a",
+      "sameOriginalGeometryIndicesUV0NormalTangentBytes": true,
+      "sameOriginalPhysicalPBRExceptLocalIndirectAO": true,
+      "aoUsesNormalizedU16UV1": true,
+      "visibilitySamples": 80,
+      "uniqueSamples": 133428
+    },
+    {
+      "asset": "open-green-beech.glb",
+      "authoredSHA256": "a61860b154eb8efee54d923dc823e62a9b5dc296df70c6b506ba8d8228c1b368",
+      "runtimeSHA256": "5a1ce87cd6e0f9bb4d0e9ed4b16c54bc4fa8c3a48592d1e9e547175fa391c825",
+      "triangles": 6017,
+      "preservedSourceImageSHA256": [
+        "f974d268b93f054a07dcf15769513bd706805c70f3ab6f9a20ad417aa642f558",
+        "3a229dbc97e054fba1b00723cf3818b1290ddadb2a41a862b7078b6d44343ffc",
+        "c4abd5f0093712b3ba86eab6dfbeeb0f780d608b1baa21b6de11974971e6d4cb",
+        "b9b4bdb91a68864519598dfb930d339b5817130d0ff92f854b4f29d45535ec09",
+        "9e10588a54c5d82e0761435e4f637b7fd9192ee574937413db48f5abd011fe01",
+        "7be1b251865312ff53e56eb1b703912f3307877252fea304ed08596dd063c45d"
+      ],
+      "localVisibilityLUTSHA256": "7b2c2542cce6e543098491505872a94295c1fc6f03c74a2fe87ae909c94ac50a",
+      "sameOriginalGeometryIndicesUV0NormalTangentBytes": true,
+      "sameOriginalPhysicalPBRExceptLocalIndirectAO": true,
+      "aoUsesNormalizedU16UV1": true,
+      "visibilitySamples": 80,
+      "uniqueSamples": 8691
+    },
+    {
+      "asset": "terracotta-pothos.glb",
+      "authoredSHA256": "fa0aee1ee3dd522ab1ce82754bf06141d708aac29bad6e0ec438a86a28c255ab",
+      "runtimeSHA256": "883fe0b039122fb771ae30fecd743f8425fc814e3a4c8a47e4c3651629e13098",
+      "triangles": 69806,
+      "preservedSourceImageSHA256": [
+        "981a68721c8b7b9ac26b96d0210334599d5e8f529362f505082c071a0a58e86c",
+        "684949bf24821d7e951d46915366b5a388d2e4ccaaa9d5284e718c83604705e9",
+        "4e92ad8ee0f098050785d9a025e2c5a7d55bc7a7f7e1916cc7627fc7824a938f",
+        "e0fe090ff7a511729c9bbe59df7288b400430fdab178529443dec75e0f06007d",
+        "8b0aefde8302cff7e062c5e7f25acf2e4d3bbbd077657e7d3f9633c0ca2692bf",
+        "ac8959f70c0e91e77f3cd6fd3f73578b8aed64ac6c33fc34ac027a4e88276960"
+      ],
+      "localVisibilityLUTSHA256": "7b2c2542cce6e543098491505872a94295c1fc6f03c74a2fe87ae909c94ac50a",
+      "sameOriginalGeometryIndicesUV0NormalTangentBytes": true,
+      "sameOriginalPhysicalPBRExceptLocalIndirectAO": true,
+      "aoUsesNormalizedU16UV1": true,
+      "visibilitySamples": 80,
+      "uniqueSamples": 36717
+    },
+    {
+      "asset": "understory-lanceolate.glb",
+      "authoredSHA256": "4b2ce2b978e6329c9fd3c895439a51c1fc3c3684e595b4a662a09542c878aae0",
+      "runtimeSHA256": "c4a3603f3625c9a7f5c13bb192baf140b22e5bc34dd614b7e6d835954a53445b",
+      "triangles": 5242,
+      "preservedSourceImageSHA256": [
+        "54c24e433365d5410223b7ebd2b33042b80831f80976e10768114db5ef6911d7",
+        "cfe0ebdec8f5f5a7c5aa61fd46ab4a71ed08a46a381a4e6edd743c1a3def3507",
+        "7186bf604d5c02f873aef6de2346cc06b6fa48f47d054edbef36d2c3772c0890"
+      ],
+      "localVisibilityLUTSHA256": "7b2c2542cce6e543098491505872a94295c1fc6f03c74a2fe87ae909c94ac50a",
+      "sameOriginalGeometryIndicesUV0NormalTangentBytes": true,
+      "sameOriginalPhysicalPBRExceptLocalIndirectAO": true,
+      "aoUsesNormalizedU16UV1": true,
+      "visibilitySamples": 80,
+      "uniqueSamples": 3546
+    },
+    {
+      "asset": "understory-upright.glb",
+      "authoredSHA256": "c85067c42b38050ff5a98c2fca33015c08827126c13f978a0808873f231cb487",
+      "runtimeSHA256": "bb7c37d35f68bdffbea30508e02a975d55e3f1f3e8d3f197f6df85b9f2635cea",
+      "triangles": 5188,
+      "preservedSourceImageSHA256": [
+        "54c24e433365d5410223b7ebd2b33042b80831f80976e10768114db5ef6911d7",
+        "cfe0ebdec8f5f5a7c5aa61fd46ab4a71ed08a46a381a4e6edd743c1a3def3507",
+        "7186bf604d5c02f873aef6de2346cc06b6fa48f47d054edbef36d2c3772c0890"
+      ],
+      "localVisibilityLUTSHA256": "7b2c2542cce6e543098491505872a94295c1fc6f03c74a2fe87ae909c94ac50a",
+      "sameOriginalGeometryIndicesUV0NormalTangentBytes": true,
+      "sameOriginalPhysicalPBRExceptLocalIndirectAO": true,
+      "aoUsesNormalizedU16UV1": true,
+      "visibilitySamples": 80,
+      "uniqueSamples": 3474
+    }
+  ]
+}

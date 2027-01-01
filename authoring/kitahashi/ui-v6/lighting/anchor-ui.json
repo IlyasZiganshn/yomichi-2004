@@ -1,0 +1,34 @@
+{
+  "target": "/workspace/scratch/66ea60c05b76/yomichi/ui-v6/lighting/anchor-rehearsal",
+  "checkOnly": false,
+  "files": {
+    "main.js": {
+      "bytes": 15815,
+      "sha256": "0ece9dd6572323a1ddf9fdb2616524f55db524acde3b73fcb4ddb7a6d8ad5fb4"
+    },
+    "audio/game-audio.js": {
+      "bytes": 17858,
+      "sha256": "e9b4a32da4c6edb2b2d78f3db02fa5ea8a01089638b2aba2ddfd87cca2bb5784"
+    },
+    "touch-hud.mjs": {
+      "bytes": 2322,
+      "sha256": "d6389a867751fcb3d317114ae74d9aed447ec2edb0e7d1ed3af249a55f51685e"
+    },
+    "index.html": {
+      "bytes": 10996,
+      "sha256": "d4c8bcccc35d16625351e4b44409c075573cd24355a344ec5e58aee7f7335189"
+    },
+    "style.css": {
+      "bytes": 14320,
+      "sha256": "8dff2762f150e416c79663cbc07cdbe4ce5fae3807a855aa589bd2c5bcc0c5b1"
+    },
+    "kitahashi.css": {
+      "bytes": 2714,
+      "sha256": "f64b011c67f26327f2e88c003054e8c2209872b330e1cea244046ab29af3095e"
+    },
+    "pocket-player.mjs": {
+      "bytes": 17960,
+      "sha256": "d20f7fa6a8f8645ae8c6fc0ba0d1e2e476cc75d181ac2e644ac5118df4d93352"
+    }
+  }
+}

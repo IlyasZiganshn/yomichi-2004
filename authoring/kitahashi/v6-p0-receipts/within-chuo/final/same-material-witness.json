@@ -1,0 +1,98 @@
+[
+  {
+    "sourceFaces": [
+      31850,
+      32627
+    ],
+    "eye": [
+      57.0,
+      1.04,
+      20.5
+    ],
+    "point": [
+      55.218833923339844,
+      1.4912374551252676,
+      20.032429361619837
+    ],
+    "oldPlaneHits": [
+      {
+        "material": 0,
+        "face": 31850,
+        "side": "double",
+        "offsetM": 0.0
+      },
+      {
+        "material": 0,
+        "face": 32627,
+        "side": "double",
+        "offsetM": 2.220446049250313e-16
+      }
+    ],
+    "newPlaneHits": [
+      {
+        "material": 19,
+        "face": 40319,
+        "side": "front",
+        "offsetM": 2.220446049250313e-16
+      }
+    ],
+    "actualSourcePlaneOffsetsM": [
+      0.0,
+      2.220446049250313e-16
+    ],
+    "remaining": false,
+    "originalAreaM2": 0.006149152293801308,
+    "uvDifference": 0.48137231548031667
+  },
+  {
+    "sourceFaces": [
+      8094,
+      31835
+    ],
+    "eye": [
+      57.5,
+      1.04,
+      20.5
+    ],
+    "point": [
+      56.4790481147543,
+      1.605773748633557,
+      20.03064592946948
+    ],
+    "oldPlaneHits": [
+      {
+        "material": 0,
+        "face": 31835,
+        "side": "double",
+        "offsetM": -1.288331752391514e-07
+      },
+      {
+        "material": 0,
+        "face": 8094,
+        "side": "double",
+        "offsetM": 1.2883324962409404e-07
+      },
+      {
+        "material": 0,
+        "face": 31840,
+        "side": "double",
+        "offsetM": 1.2883324962409404e-07
+      }
+    ],
+    "newPlaneHits": [
+      {
+        "material": 0,
+        "face": 37375,
+        "side": "double",
+        "offsetM": 1.2883324962409404e-07
+      }
+    ],
+    "actualSourcePlaneOffsetsM": [
+      1.2883324962409404e-07,
+      -1.288331756832406e-07
+    ],
+    "remaining": false,
+    "originalAreaM2": 0.0006484258337877691,
+    "uvDifference": 0.2686683379876156
+  }
+]

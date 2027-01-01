@@ -1,0 +1,32 @@
+{
+  "bounds": [
+    [
+      -2.1549999713897705,
+      0.0,
+      -6.985000133514404
+    ],
+    [
+      2.007999897003174,
+      6.940000057220459,
+      -0.0430000014603138
+    ]
+  ],
+  "triangles": 5528,
+  "vertices": 12386,
+  "primitiveCount": 28,
+  "materials": 28,
+  "images": 24,
+  "decodedBytes": 8859028,
+  "transferBytes": 8399247,
+  "sourceSha256": "62d1e9de3124ab5ea326885613a2b901b67e3b76494c33e2902ff4f89596d60c",
+  "gzipSha256": "049b468ab2a69db7e8d6c5338bdcaa9cea007b2a68839a8221cb47ec5c6375ba",
+  "scans": [
+    "painted_plaster_wall",
+    "white_plaster_02",
+    "old_planks_02",
+    "japanese_cedar_planks",
+    "grey_roof_tiles",
+    "metal_plate_02",
+    "rough_linen"
+  ]
+}

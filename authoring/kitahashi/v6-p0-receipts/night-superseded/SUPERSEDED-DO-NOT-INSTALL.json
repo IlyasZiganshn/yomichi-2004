@@ -1,0 +1,30 @@
+{
+  "state": "SUPERSEDED_DIAGNOSTIC_ONLY",
+  "reason": "Root explicitly superseded geometry after physically necessary corrected copper relief; this is prior exact night lock, not current geometry. No field may be installed or published on successor.",
+  "canonicalGeometry": "9daa5c4c7b9b96b0d7b9edc5dd9a06cceccf76d782cdfd391bdd75692dc1205d",
+  "inputDigest": "d97cafa2fdbb58684e40104033afd5ba4a69ae492687b28e6579ff838ad25f82",
+  "completedPhases": [
+    "main",
+    "legacy",
+    "receiver-seam",
+    "compat"
+  ],
+  "stop": "SIGINT exit130 immediately after completed compat; next phase just started prefix packaging; legacy-sun report absent, mixed/contact/fine absent",
+  "completedArtifactsSHA256": {
+    "main/capture-report.json": "b8fd28cadf6771eb4c044d97e38983e630aab8bc267d530989849ccf103ac0fa",
+    "main/optical-lock.json": "e3ee8f51e753c66a9b0570d207bdd132dbd1aa4575f5d1d189ec738ee4c66795",
+    "main/capture-input.json": "1b7af3174a6ab60fdad9c10de359176ee761b44211f3f47aba515d3704a6359d",
+    "main/irradiance.json": "2d0cfa2799d70d5464fdb5e08d98c7d79444703c836a7d6547995f56b8fdd4c0",
+    "main/reflections.json": "da04ffaf533a7a7b78cb515e41085c4f51d18efd9ac5f8b0f2be7bbabd3a96e2",
+    "main/reflections.bin.gz": "0eacc39e9d8cdc4ded38672c822ed7a97c4bf5b58cf55db1eb40da675296f6e2",
+    "legacy/legacy-field-report.json": "81b38092063c39b3c6bd55ef4e90763bdf05d7deb0c64dac7ac96be00c8994fe",
+    "legacy/receiver-seam-audit.json": "0a5f17509e26209b9139d42e55c08c7ae1662eca92805da4b4cba4bafde20a33",
+    "legacy/light.bin.gz": "105ebbd83da3c3334278945c0610e030c82060a70ee41e6c04c887d0c432c679",
+    "legacy/leaf-back.bin.gz": "9fbb114a21f72d40b178a20a590852f23788502ad6a44fa675405d6ba0a39b52",
+    "legacy/surface-field.bin.gz": "f4182f21a1aef64c13859df21850ebf08bbfe7a943e4721d42ed25643325e4b0",
+    "compat/compat-report.json": "fc79dc45602019040ed16e9618e4c50a034aeb4de6e080a7c121fe0f322c6fa7",
+    "compat/probe.json": "b61e46a35312cddd26fb7ecf5fa6cb44e3f5f60376ae785b1759ff79481079f3",
+    "compat/probe.bin.gz": "a69b759d0b7fb282e913e276207be6ed3a63af3484624f443f2f500357792be7",
+    "compat/rough-ibl.bin.gz": "6a8aec1c7036e0e80d7554af960bca60a57b8b720d0a1527f3c87eea9913b59b"
+  }
+}

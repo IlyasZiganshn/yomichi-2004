@@ -1,0 +1,146 @@
+[
+  {
+    "path": "manifest.sha256.json",
+    "status": 200,
+    "match": true,
+    "sha256": "c3bc9426066b70fe08ed31c2d90b21a37e3c1745891b79fcccb8c388f066e4bd",
+    "expected": "c3bc9426066b70fe08ed31c2d90b21a37e3c1745891b79fcccb8c388f066e4bd",
+    "bytes": 213888
+  },
+  {
+    "path": "index.html",
+    "status": 200,
+    "match": true,
+    "sha256": "7fb7b4ecffe31bce4a2788d8921206ff4707dfcb9d367dc07e501c021d79b1ae",
+    "expected": "7fb7b4ecffe31bce4a2788d8921206ff4707dfcb9d367dc07e501c021d79b1ae",
+    "bytes": 13445
+  },
+  {
+    "path": "main.js",
+    "status": 200,
+    "match": true,
+    "sha256": "96cb01150d7596953e9d041921c1ef75ea095ae0aa5c872aa843264c3de907c8",
+    "expected": "96cb01150d7596953e9d041921c1ef75ea095ae0aa5c872aa843264c3de907c8",
+    "bytes": 19367
+  },
+  {
+    "path": "render.js",
+    "status": 200,
+    "match": true,
+    "sha256": "f358f4e3f507e1c1d49c0e532411bbb98f58e680c078f36a2dc984eeb8268235",
+    "expected": "f358f4e3f507e1c1d49c0e532411bbb98f58e680c078f36a2dc984eeb8268235",
+    "bytes": 28666
+  },
+  {
+    "path": "imports-render.mjs",
+    "status": 200,
+    "match": true,
+    "sha256": "9bac67613d027c56d2716263f76762303eda81624821a460bc5e063475e3758a",
+    "expected": "9bac67613d027c56d2716263f76762303eda81624821a460bc5e063475e3758a",
+    "bytes": 31061
+  },
+  {
+    "path": "town-field.mjs",
+    "status": 200,
+    "match": true,
+    "sha256": "e7fa132f826902edf866da56afee237e41782eb34464ecbcea09a7f4818ca2f1",
+    "expected": "e7fa132f826902edf866da56afee237e41782eb34464ecbcea09a7f4818ca2f1",
+    "bytes": 9358
+  },
+  {
+    "path": "evening/manifest.sha256.json",
+    "status": 200,
+    "match": true,
+    "sha256": "928f8e31f0d698e42d13da558c55255ebdcf7d7a402ea1ef3828e8a64cf9529e",
+    "expected": "928f8e31f0d698e42d13da558c55255ebdcf7d7a402ea1ef3828e8a64cf9529e",
+    "bytes": 82184
+  },
+  {
+    "path": "evening/index.html",
+    "status": 200,
+    "match": true,
+    "sha256": "4ae4a9f7fc41be1876b9d5ef52abb1ace5d2c522cda279ad9a14a694bab25f5f",
+    "expected": "4ae4a9f7fc41be1876b9d5ef52abb1ace5d2c522cda279ad9a14a694bab25f5f",
+    "bytes": 13446
+  },
+  {
+    "path": "evening/main.js",
+    "status": 200,
+    "match": true,
+    "sha256": "96cb01150d7596953e9d041921c1ef75ea095ae0aa5c872aa843264c3de907c8",
+    "expected": "96cb01150d7596953e9d041921c1ef75ea095ae0aa5c872aa843264c3de907c8",
+    "bytes": 19367
+  },
+  {
+    "path": "evening/render.js",
+    "status": 200,
+    "match": true,
+    "sha256": "349f4192bf14370bdd9a155e5d14131e8ecad87a3560f699778b8f910233e25c",
+    "expected": "349f4192bf14370bdd9a155e5d14131e8ecad87a3560f699778b8f910233e25c",
+    "bytes": 26467
+  },
+  {
+    "path": "evening/imports-render.mjs",
+    "status": 200,
+    "match": true,
+    "sha256": "bad00c6367c9b7113c9787d16b540b2404976346f5f351084d18a7c52a18187d",
+    "expected": "bad00c6367c9b7113c9787d16b540b2404976346f5f351084d18a7c52a18187d",
+    "bytes": 31141
+  },
+  {
+    "path": "evening/town-field.mjs",
+    "status": 200,
+    "match": true,
+    "sha256": "e7fa132f826902edf866da56afee237e41782eb34464ecbcea09a7f4818ca2f1",
+    "expected": "e7fa132f826902edf866da56afee237e41782eb34464ecbcea09a7f4818ca2f1",
+    "bytes": 9358
+  },
+  {
+    "path": "night/manifest.sha256.json",
+    "status": 200,
+    "match": true,
+    "sha256": "502bbc3233e131a0329b6e0bb66dea0cf98b8b1eda6556d9c2c27f3cde238b06",
+    "expected": "502bbc3233e131a0329b6e0bb66dea0cf98b8b1eda6556d9c2c27f3cde238b06",
+    "bytes": 82463
+  },
+  {
+    "path": "night/index.html",
+    "status": 200,
+    "match": true,
+    "sha256": "1f5cf5249c5a0710af2d61155424fb6b8867aa260a6f703bfc53064ceb79e3f6",
+    "expected": "1f5cf5249c5a0710af2d61155424fb6b8867aa260a6f703bfc53064ceb79e3f6",
+    "bytes": 13446
+  },
+  {
+    "path": "night/main.js",
+    "status": 200,
+    "match": true,
+    "sha256": "96cb01150d7596953e9d041921c1ef75ea095ae0aa5c872aa843264c3de907c8",
+    "expected": "96cb01150d7596953e9d041921c1ef75ea095ae0aa5c872aa843264c3de907c8",
+    "bytes": 19367
+  },
+  {
+    "path": "night/render.js",
+    "status": 200,
+    "match": true,
+    "sha256": "97152872b821e2838995f369b1a530148487be5c22c126f01b7773ca5fc1bf0a",
+    "expected": "97152872b821e2838995f369b1a530148487be5c22c126f01b7773ca5fc1bf0a",
+    "bytes": 28610
+  },
+  {
+    "path": "night/imports-render.mjs",
+    "status": 200,
+    "match": true,
+    "sha256": "fb11b9239aa320c0e18a53f581b5f2c69e168ce8ce30b32674cdb0c933ea088b",
+    "expected": "fb11b9239aa320c0e18a53f581b5f2c69e168ce8ce30b32674cdb0c933ea088b",
+    "bytes": 31063
+  },
+  {
+    "path": "night/town-field.mjs",
+    "status": 200,
+    "match": true,
+    "sha256": "e7fa132f826902edf866da56afee237e41782eb34464ecbcea09a7f4818ca2f1",
+    "expected": "e7fa132f826902edf866da56afee237e41782eb34464ecbcea09a7f4818ca2f1",
+    "bytes": 9358
+  }
+]

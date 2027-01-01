@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "canonicalGeometry": "eea2f1cf69923ddca351dada85638ab0106e9220d1a8cd72d0a007ece0fb339a",
+  "contactMetadataSHA256": "5eca0c259d9d4c2de6a967ad56fcdb2bb5d299aef2d80c24b1eafb4b8bbdc829",
+  "guardSHA256": "3854306fbf2c4abb64bcd6a96154017689e1c68d172a4c47f87c72fdf5d43b5e",
+  "validTexels": 2586,
+  "acceptedChartSides": 20,
+  "heldouts": 480,
+  "median": 0.0559189334918802,
+  "p90": 0.23123826894336144,
+  "nativeInputDigest": "db097c70134fff0a751a18ade62910c42efe9d12f5dc83c5180c89c34ade94fa"
+}

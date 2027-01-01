@@ -1,0 +1,12 @@
+{
+  "triangles": 3500000,
+  "seconds": 3.8930316500000117,
+  "peakRSSKiB": 689368,
+  "peakRSSMiB": 673.2109375,
+  "exit": 0,
+  "userSeconds": 2.015028,
+  "systemSeconds": 1.8740489999999999,
+  "rawBytes": 434055572,
+  "stdout": "PASS n=3500000 Tri=100 Node=40 nodes=1757119 hits=32768 misses=32768 build+test_s=3.2912\n",
+  "stderr": ""
+}

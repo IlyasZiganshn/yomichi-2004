@@ -1,0 +1,50 @@
+{
+  "r12-qa/r11-evening-shaders/01.glsl": {
+    "loops": 4,
+    "gradientLoopPaths": []
+  },
+  "r12-qa/r11-evening-shaders/03.glsl": {
+    "loops": 16,
+    "gradientLoopPaths": []
+  },
+  "r12-qa/r11-evening-shaders/07.glsl": {
+    "loops": 0,
+    "gradientLoopPaths": []
+  },
+  "r12-qa/r11-evening-shaders/09.glsl": {
+    "loops": 0,
+    "gradientLoopPaths": []
+  },
+  "r12-qa/r11-evening-shaders/10.glsl": {
+    "loops": 0,
+    "gradientLoopPaths": []
+  },
+  "r12-qa/r11-evening-shaders/11.glsl": {
+    "loops": 15,
+    "gradientLoopPaths": []
+  },
+  "r12-qa/r11-evening-shaders/12.glsl": {
+    "loops": 0,
+    "gradientLoopPaths": []
+  },
+  "r12-qa/r11-evening-shaders/14.glsl": {
+    "loops": 0,
+    "gradientLoopPaths": []
+  },
+  "r12-qa/r11-evening-shaders/15.glsl": {
+    "loops": 20,
+    "gradientLoopPaths": []
+  },
+  "r12-qa/r11-evening-shaders/16.glsl": {
+    "loops": 0,
+    "gradientLoopPaths": []
+  },
+  "r12-qa/r11-evening-shaders/18.glsl": {
+    "loops": 0,
+    "gradientLoopPaths": []
+  },
+  "r12-qa/r11-evening-shaders/19.glsl": {
+    "loops": 20,
+    "gradientLoopPaths": []
+  }
+}

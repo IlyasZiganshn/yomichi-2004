@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "inputDigest": "ac4d94dcc7fd75168508338d29e6d8a08eb4e50d7bd79fade31d1f17ca881d78",
+  "canonicalGeometry": "7972754ba1d30546fbded3338e6b967b16707bd129ef2b7c7c2e703d1722cc50",
+  "profileSHA256": "1a655d354044a934429a0019b04a0c1f78650a5a9c0abde89c76006a2e7d8f7e",
+  "nativeWireSHA256": "7acbc3f3b28b379bd243657558c352f2312baa93d1fb7e97d47df0d31cf00722",
+  "sunElevationDegrees": -33.27205877626822,
+  "solarEoverPi": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "radianceScale": 256,
+  "unchangedNativeGeometrySHA256": {
+    "mixed.f32": "2b01e7b9334560ad8d91a02b5ef69e186a0fe7950f06d8d3034afd8d8ebdb645",
+    "face-info.bin": "24224a0e22290475a41c114e59f8c1aa84b88d5a82e38c02ac8db4a45d8d8988",
+    "road-optical.bin": "55fb3bf6d5d27997493723ef55ea635e8863a6967f43cd488aaac1d93f321d0a"
+  },
+  "exactThinSheetMaterialRows": [
+    {
+      "material": "arch-kyoto-gate:Recess glass",
+      "materialIndex": 527,
+      "rowSHA256": "3b350a809b1f33684db07509b9eb14c515420ae7b13b6e02360a56f175b4b4b2",
+      "ior": 1.5,
+      "opticalDepth": 0.20709604024887085,
+      "roughness": 0.1599999964237213
+    },
+    {
+      "material": "aki-hoshino:Hoshino fixed display / single actual dielectric surface",
+      "materialIndex": 632,
+      "rowSHA256": "ff894e899df9d78bea0164bf28eb3911c628cedfc17c189ff939223a192cb441",
+      "ior": 1.5,
+      "opticalDepth": 1.1102230246251565e-16,
+      "roughness": 0.05999999865889549
+    }
+  ],
+  "changedEmitterMaterialRows": [
+    "mamachari-child:MAT_Bike_Lamp",
+    "mamachari-carrier:MAT_Bike_Lamp",
+    "hoshino-twin-fluorescent:Light",
+    "kitahashi-gate:MAT_ARC_Lamp",
+    "arcade-entry:MAT_ARC_Lamp",
+    "arcade-span:MAT_ARC_Lamp",
+    "suzuran-light:MAT_SG_Light_suzuran-three",
+    "banner-light:MAT_SG_Light_banner-lantern",
+    "green-booth:MAT_PhoneBooth_phone-booth-green_CeilingLight",
+    "arch-machiya:WindowLight_Mat",
+    "arch-timber:Windows",
+    "aki-hoshino:MAT_KK_Lamp",
+    "aki-kikuya:MAT_DN_Lamp",
+    "aki-nakatani:MAT_HTB_Lamp",
+    "aki-arakawa:MAT_HSA_Lamp"
+  ],
+  "actualEmitterAuditCount": 20,
+  "zeroSolarContribution": "for every finite geometric visibility and receiver cosine, RGB solarEoverPi*visibility*cosine is exactly [0,0,0]; no night solar lit/shade claim; local area emitters and sky are separate physical transport",
+  "exactNightGround": "not yet measured; rerun after exact native mixed-sun report exists"
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "town-shitamachi-diner-shopfront",
+  "title": "Town Shitamachi Diner Shopfront",
+  "description": "A modular ground-floor shopfront 3D model for a Japanese shitamachi diner or coffee shop, with the feel of a shop-with-residence building. Noren curtains and m…",
+  "page": "https://3d.freegameui.net/en/models/town-shitamachi-diner-shopfront",
+  "source": "https://3d-api.freegameui.net/files/models/town-shitamachi-diner-shopfront/f5182ad3278c/glb.glb?dl=1",
+  "source_sha256": "f5182ad3278cb67d5c9fbfc870a52dfb3bb305abdbf3f9cce5677917fb92bd43",
+  "bytes": 93771400,
+  "license": "CC0 1.0 Universal",
+  "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "license_page": "https://3d.freegameui.net/en/license",
+  "provider": "Free Game 3D Assets",
+  "catalog_entry_license": "CC0 on original model page",
+  "source_preview": "https://3d-api.freegameui.net/files/models/town-shitamachi-diner-shopfront/eb651b2bd040/poster.webp",
+  "asset_metadata": {
+    "generator": "Khronos glTF Blender I/O v5.2.40",
+    "version": "2.0",
+    "extras": {
+      "glb_slim": {
+        "version": 1,
+        "views_merged": true,
+        "oxipng_level": 2
+      }
+    }
+  }
+}

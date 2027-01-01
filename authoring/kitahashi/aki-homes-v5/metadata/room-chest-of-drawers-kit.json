@@ -1,0 +1,25 @@
+{
+  "slug": "room-chest-of-drawers-kit",
+  "title": "Room Chest Of Drawers Kit",
+  "description": "A realistic 3D model kit of chests of drawers and Japanese tansu storage chests with a wooden look. They fit bedrooms, tatami rooms and living rooms, and work …",
+  "page": "https://3d.freegameui.net/en/models/room-chest-of-drawers-kit",
+  "source": "https://3d-api.freegameui.net/files/models/room-chest-of-drawers-kit/c0966747394c/glb.glb?dl=1",
+  "source_sha256": "c0966747394c26ee4235e2a116b133c1206b3b54899e964917d947b6bc9a4e74",
+  "bytes": 24790776,
+  "license": "CC0 1.0 Universal",
+  "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "license_page": "https://3d.freegameui.net/en/license",
+  "provider": "Free Game 3D Assets",
+  "source_preview": "https://3d-api.freegameui.net/files/models/room-chest-of-drawers-kit/90a7af3deaa3/poster.webp",
+  "asset_metadata": {
+    "generator": "Khronos glTF Blender I/O v5.2.40",
+    "version": "2.0",
+    "extras": {
+      "glb_slim": {
+        "version": 1,
+        "views_merged": true,
+        "oxipng_level": 2
+      }
+    }
+  }
+}

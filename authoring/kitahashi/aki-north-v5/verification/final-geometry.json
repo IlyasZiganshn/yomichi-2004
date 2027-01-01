@@ -1,0 +1,232 @@
+{
+  "komatsu": {
+    "unobstructed_open_shop_bay_above_fruit_to_interior": {
+      "pass": 32,
+      "samples": 32,
+      "unexpected": []
+    },
+    "complete_analog_shop_scales_from_street": {
+      "visible_target_rays": 189,
+      "rays_sampled": 380,
+      "camera": [
+        0.98,
+        1.62,
+        2.69
+      ],
+      "first_hits": {
+        "town-produce-flower-shopfront/PF_CoolBody": 125,
+        "town-produce-flower-shopfront/PF_CoolDoorFar": 65,
+        "town-produce-flower-shopfront/PF_Scale_Bezel": 56,
+        "town-produce-flower-shopfront/PF_Scale_Ticks": 48,
+        "town-produce-flower-shopfront/PF_Scale_Pan": 47
+      },
+      "target_samples_include_individually_modeled_parts": true
+    },
+    "real_mounted_pears_peaches_and_wooden_trays": {
+      "visible_target_rays": 377,
+      "rays_sampled": 380,
+      "camera": [
+        1.03,
+        1.57,
+        2.58
+      ],
+      "first_hits": {
+        "v4/market-kosui": 182,
+        "v4/market-momo": 133,
+        "v4/komatsu-worn-crates": 62,
+        "native/Komatsu family fruit shop | cool counter": 3
+      },
+      "target_samples_include_individually_modeled_parts": true
+    },
+    "real_goya_on_low_cool_stock_counter": {
+      "visible_target_rays": 146,
+      "rays_sampled": 380,
+      "camera": [
+        -0.86,
+        1.62,
+        2.44
+      ],
+      "first_hits": {
+        "town-produce-flower-shopfront/PF_FrontWall": 180,
+        "v4/market-goya": 146,
+        "town-produce-flower-shopfront/PF_GuideL": 44,
+        "town-produce-flower-shopfront/PF_JambCoverL": 10
+      },
+      "target_samples_include_individually_modeled_parts": true
+    },
+    "open_daylight_side_clerestory_-1": {
+      "pass": 15,
+      "samples": 15,
+      "unexpected": []
+    },
+    "open_daylight_side_clerestory_1": {
+      "pass": 15,
+      "samples": 15,
+      "unexpected": []
+    }
+  },
+  "moriyama": {
+    "actual_open_public_entrance_beside_original_folding_glass": {
+      "pass": 40,
+      "samples": 40,
+      "unexpected": []
+    },
+    "unchanged_functional_pump_shaft_and_body": {
+      "visible_target_rays": 128,
+      "rays_sampled": 128,
+      "camera": [
+        0.41,
+        1.58,
+        0.86
+      ],
+      "first_hits": {
+        "native/North trade lane | Moriyama cycle repairs | floor pump cylinder": 54,
+        "native/North trade lane | Moriyama cycle repairs | pump moving handle": 42,
+        "native/North trade lane | Moriyama cycle repairs | pump moving polished shaft": 32
+      },
+      "target_samples_include_individually_modeled_parts": true
+    },
+    "untouched_repair_stand_and_vise": {
+      "visible_target_rays": 379,
+      "rays_sampled": 380,
+      "camera": [
+        -0.19,
+        1.53,
+        0.84
+      ],
+      "first_hits": {
+        "native/North trade lane | Moriyama cycle repairs | upright detached wheel in truing jig extruded rim": 112,
+        "native/North trade lane | Moriyama cycle repairs | upright detached wheel in truing jig dry vulcanized rubber tyre": 110,
+        "native/North trade lane | Moriyama cycle repairs | upright detached wheel in truing jig radial steel spoke": 74,
+        "native/North trade lane | Moriyama cycle repairs | upright detached wheel in truing jig chromed hub": 45,
+        "native/North trade lane | Moriyama cycle repairs | jig side leg": 16
+      },
+      "target_samples_include_individually_modeled_parts": true
+    },
+    "vertical_daylight_through_skylight_clear_cells": {
+      "pass": 66,
+      "samples": 66,
+      "unexpected": []
+    }
+  },
+  "tada": {
+    "open_porch_to_original_private_entry": {
+      "pass": 32,
+      "samples": 32,
+      "unexpected": []
+    },
+    "fitted_private_door_present": {
+      "pass": 32,
+      "samples": 32,
+      "unexpected": []
+    },
+    "original_household_stainless_worktop_through_glazed_kitchen": {
+      "visible_target_rays": 10,
+      "rays_sampled": 12,
+      "camera": [
+        -1.48,
+        1.54,
+        2.21
+      ],
+      "first_hits": {
+        "native/Tada household court | stainless kitchen counter": 10,
+        "house-tokyo-box-b-kit/HouseWindowsFrontSurrounds": 1,
+        "house-tokyo-box-b-kit/HouseWindowsFrontFrames": 1
+      },
+      "target_samples_include_individually_modeled_parts": true
+    },
+    "actual_aired_shikibuton_suspended_over_balcony_rail": {
+      "visible_target_rays": 377,
+      "rays_sampled": 380,
+      "camera": [
+        0.43,
+        1.61,
+        4.14
+      ],
+      "first_hits": {
+        "room-futon-kit/FTL_Shikibuton": 377,
+        "house-shitamachi-rowhouse-kit/OB_Guard": 3
+      },
+      "target_samples_include_individually_modeled_parts": true
+    },
+    "actual_domestic_analog_clock_on_original_shelf": {
+      "visible_target_rays": 380,
+      "rays_sampled": 380,
+      "camera": [
+        0.1,
+        1.61,
+        2.3
+      ],
+      "first_hits": {
+        "room-table-clock-kit/MC_Dial": 152,
+        "room-table-clock-kit/MC_Bezel": 77,
+        "room-table-clock-kit/MC_TambourBase": 61,
+        "room-table-clock-kit/MC_Plinth": 38,
+        "room-table-clock-kit/MC_PlinthUpper": 24
+      },
+      "target_samples_include_individually_modeled_parts": true
+    },
+    "domestic_kettle_in_kitchen_and_glazed_bowls_on_wall": {
+      "visible_target_rays": 366,
+      "rays_sampled": 380,
+      "camera": [
+        -1.29,
+        1.55,
+        2.27
+      ],
+      "first_hits": {
+        "room-dishes-kit/DWN_Body": 79,
+        "room-pot-pan-kit/PY_Body": 63,
+        "room-pot-pan-kit/PY_Lid": 41,
+        "room-dishes-kit/DHC_Body": 39,
+        "room-dishes-kit/DCW_Body": 39
+      },
+      "target_samples_include_individually_modeled_parts": true
+    }
+  },
+  "weaver": {
+    "open_engawa_to_closed_private_family_door": {
+      "pass": 32,
+      "samples": 32,
+      "unexpected": []
+    },
+    "physically_closed_fitted_family_door": {
+      "pass": 32,
+      "samples": 32,
+      "unexpected": []
+    },
+    "genuine_timber_loom_with_woven_cloth_through_open_summer_screens": {
+      "visible_target_rays": 198,
+      "rays_sampled": 380,
+      "camera": [
+        -0.32,
+        1.54,
+        1.99
+      ],
+      "first_hits": {
+        "traditional-timber-loom/WEAVING MACHINE_kayu model_0": 183,
+        "room-fusuma-shoji-kit/SJY_LeafR_Frame": 166,
+        "room-fusuma-shoji-kit/SJY_LeafL_Frame": 16,
+        "traditional-timber-loom/WEAVING MACHINE_kain_0": 15
+      },
+      "target_samples_include_individually_modeled_parts": true
+    },
+    "actual_scanned_older_domestic_recess_from_engawa": {
+      "visible_target_rays": 150,
+      "rays_sampled": 380,
+      "camera": [
+        -1.08,
+        1.58,
+        1.19
+      ],
+      "first_hits": {
+        "room-fusuma-shoji-kit/SJY_LeafR_Frame": 124,
+        "yashiki/Object_15": 110,
+        "traditional-timber-loom/WEAVING MACHINE_kayu model_0": 39,
+        "yashiki/Object_16": 33,
+        "room-fusuma-shoji-kit/SJY_LeafL_Frame": 32
+      },
+      "target_samples_include_individually_modeled_parts": true
+    }
+  }
+}

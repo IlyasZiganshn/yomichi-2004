@@ -1,0 +1,278 @@
+[
+  {
+    "id": "rough_wood",
+    "catalog": "https://polyhaven.com/a/rough_wood",
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "channel": "Diffuse",
+    "file": "rough_wood_diff.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_wood/rough_wood_diff_1k.jpg",
+    "sha256": "abc46d8e3163d911220f4ec3a4043b68d2b0c6d750513f80871211acfefb2a98",
+    "dimensions_metres": [
+      0.5,
+      0.5
+    ],
+    "authors": {
+      "Rob Tuytel": "All"
+    }
+  },
+  {
+    "id": "rough_wood",
+    "catalog": "https://polyhaven.com/a/rough_wood",
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "channel": "nor_gl",
+    "file": "rough_wood_nor_gl.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_wood/rough_wood_nor_gl_1k.jpg",
+    "sha256": "3d1c6f098b66d93e52071b41834dd14a424d8cd2f7c4130c62dc062acfa65011",
+    "dimensions_metres": [
+      0.5,
+      0.5
+    ],
+    "authors": {
+      "Rob Tuytel": "All"
+    }
+  },
+  {
+    "id": "rough_wood",
+    "catalog": "https://polyhaven.com/a/rough_wood",
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "channel": "arm",
+    "file": "rough_wood_arm.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_wood/rough_wood_arm_1k.jpg",
+    "sha256": "3d64915bf2898e6068fa4a55f9ffdd3361170265b47e145852eb3ef5e6196560",
+    "dimensions_metres": [
+      0.5,
+      0.5
+    ],
+    "authors": {
+      "Rob Tuytel": "All"
+    }
+  },
+  {
+    "id": "rough_wood",
+    "catalog": "https://polyhaven.com/a/rough_wood",
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "channel": "Displacement",
+    "file": "rough_wood_disp.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_wood/rough_wood_disp_1k.jpg",
+    "sha256": "054517a8996fc361cbc390250af27d3b45941213738b18462db16ae23c7649f7",
+    "dimensions_metres": [
+      0.5,
+      0.5
+    ],
+    "authors": {
+      "Rob Tuytel": "All"
+    }
+  },
+  {
+    "id": "japanese_wooden_wall",
+    "catalog": "https://polyhaven.com/a/japanese_wooden_wall",
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "channel": "Diffuse",
+    "file": "../scans/japanese_wooden_wall_diff.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/japanese_wooden_wall/japanese_wooden_wall_diff_1k.jpg",
+    "sha256": "2662d785f92256bf2e7220f2b0f3c6f6336677b0b2837f9746286d60500f0f6e",
+    "dimensions_metres": [
+      1.82,
+      1.82
+    ],
+    "authors": {
+      "Charlotte Baglioni": "All"
+    }
+  },
+  {
+    "id": "japanese_wooden_wall",
+    "catalog": "https://polyhaven.com/a/japanese_wooden_wall",
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "channel": "nor_gl",
+    "file": "../scans/japanese_wooden_wall_nor_gl.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/japanese_wooden_wall/japanese_wooden_wall_nor_gl_1k.jpg",
+    "sha256": "5e9aefc8fbe6c83e8cf1f65a0b8904e4acd469cd020047dc3fcc1393a6564e2b",
+    "dimensions_metres": [
+      1.82,
+      1.82
+    ],
+    "authors": {
+      "Charlotte Baglioni": "All"
+    }
+  },
+  {
+    "id": "japanese_wooden_wall",
+    "catalog": "https://polyhaven.com/a/japanese_wooden_wall",
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "channel": "arm",
+    "file": "../scans/japanese_wooden_wall_arm.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/japanese_wooden_wall/japanese_wooden_wall_arm_1k.jpg",
+    "sha256": "c20bfb73ddba89a196f59e1f431eb66b7d0ca5770219462b63b57dbef9ace04b",
+    "dimensions_metres": [
+      1.82,
+      1.82
+    ],
+    "authors": {
+      "Charlotte Baglioni": "All"
+    }
+  },
+  {
+    "id": "japanese_wooden_wall",
+    "catalog": "https://polyhaven.com/a/japanese_wooden_wall",
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "channel": "Displacement",
+    "file": "japanese_wooden_wall_disp.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/japanese_wooden_wall/japanese_wooden_wall_disp_1k.jpg",
+    "sha256": "0d900d711d3f65ceea5dee47ec552bea4e1ca10ba299b6b5c9b76401adf9e0bf",
+    "dimensions_metres": [
+      1.82,
+      1.82
+    ],
+    "authors": {
+      "Charlotte Baglioni": "All"
+    }
+  },
+  {
+    "id": "japanese_cedar_planks",
+    "catalog": "https://polyhaven.com/a/japanese_cedar_planks",
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "channel": "Diffuse",
+    "file": "../scans/japanese_cedar_planks_diff.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/japanese_cedar_planks/japanese_cedar_planks_diff_1k.jpg",
+    "sha256": "cce8e8c5e5e6ba7956a6edf9fa6121c57fa2bfab0ebd672951bede9e053cbec4",
+    "dimensions_metres": [
+      1.13,
+      1.13
+    ],
+    "authors": {
+      "Charlotte Baglioni": "Scanning",
+      "Rico Cilliers": "Processing "
+    }
+  },
+  {
+    "id": "japanese_cedar_planks",
+    "catalog": "https://polyhaven.com/a/japanese_cedar_planks",
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "channel": "nor_gl",
+    "file": "../scans/japanese_cedar_planks_nor_gl.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/japanese_cedar_planks/japanese_cedar_planks_nor_gl_1k.jpg",
+    "sha256": "2537ec9d8589caf8a89ef4e733d015318030d9ee9e2c2fdfa1471154770ebbea",
+    "dimensions_metres": [
+      1.13,
+      1.13
+    ],
+    "authors": {
+      "Charlotte Baglioni": "Scanning",
+      "Rico Cilliers": "Processing "
+    }
+  },
+  {
+    "id": "japanese_cedar_planks",
+    "catalog": "https://polyhaven.com/a/japanese_cedar_planks",
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "channel": "arm",
+    "file": "../scans/japanese_cedar_planks_arm.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/japanese_cedar_planks/japanese_cedar_planks_arm_1k.jpg",
+    "sha256": "b58d152975965c71dfc9b219c6a80b4d2718b7d6c144682d794dd6a11061cfb4",
+    "dimensions_metres": [
+      1.13,
+      1.13
+    ],
+    "authors": {
+      "Charlotte Baglioni": "Scanning",
+      "Rico Cilliers": "Processing "
+    }
+  },
+  {
+    "id": "japanese_cedar_planks",
+    "catalog": "https://polyhaven.com/a/japanese_cedar_planks",
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "channel": "Displacement",
+    "file": "japanese_cedar_planks_disp.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/japanese_cedar_planks/japanese_cedar_planks_disp_1k.jpg",
+    "sha256": "e738884ad2156c1655ad193f42ff91b0e563a26aac9297e7069318c75cefc3a1",
+    "dimensions_metres": [
+      1.13,
+      1.13
+    ],
+    "authors": {
+      "Charlotte Baglioni": "Scanning",
+      "Rico Cilliers": "Processing "
+    }
+  },
+  {
+    "id": "plastered_wall",
+    "catalog": "https://polyhaven.com/a/plastered_wall",
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "channel": "Diffuse",
+    "file": "plastered_wall_diff.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plastered_wall/plastered_wall_diff_1k.jpg",
+    "sha256": "73312ebb6eabc8e0a55addd8a82a8924bcd1e717b9488a887cc77f14b6ea554e",
+    "dimensions_metres": [
+      2.0,
+      2.0
+    ],
+    "authors": {
+      "Amal Kumar": "All"
+    }
+  },
+  {
+    "id": "plastered_wall",
+    "catalog": "https://polyhaven.com/a/plastered_wall",
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "channel": "nor_gl",
+    "file": "plastered_wall_nor_gl.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plastered_wall/plastered_wall_nor_gl_1k.jpg",
+    "sha256": "504e1f7baf4b68714c64b6670e7954bebe99efe31c49f7ce5a2089e4b76023b5",
+    "dimensions_metres": [
+      2.0,
+      2.0
+    ],
+    "authors": {
+      "Amal Kumar": "All"
+    }
+  },
+  {
+    "id": "plastered_wall",
+    "catalog": "https://polyhaven.com/a/plastered_wall",
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "channel": "arm",
+    "file": "plastered_wall_arm.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plastered_wall/plastered_wall_arm_1k.jpg",
+    "sha256": "cd927f46fa85b7e5c1a9747b90258c505529d7347d5f4dd356ae0ed2bda34d4f",
+    "dimensions_metres": [
+      2.0,
+      2.0
+    ],
+    "authors": {
+      "Amal Kumar": "All"
+    }
+  },
+  {
+    "id": "plastered_wall",
+    "catalog": "https://polyhaven.com/a/plastered_wall",
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "channel": "Displacement",
+    "file": "plastered_wall_disp.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plastered_wall/plastered_wall_disp_1k.jpg",
+    "sha256": "dfb329097c650915edbc67c7078573b02126e17157f41eda1a7e108f864a8b02",
+    "dimensions_metres": [
+      2.0,
+      2.0
+    ],
+    "authors": {
+      "Amal Kumar": "All"
+    }
+  }
+]

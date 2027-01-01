@@ -1,0 +1,1637 @@
+{
+  "scope": "Actual ordinary photo nearest opaque source ray attribution, 4 subpixel rays/pixel, alpha texture not sampled, no claim of shader cause.",
+  "file": "desktop-33-Hoshino-actual-public-counter.png",
+  "photoSHA256": "8fd0770337d984af41c85de8dae25b0ba16d1d596b937005614eb542318af5b1",
+  "actualEyeXYZ": [
+    4.500378412150027,
+    1.6029109792560774,
+    6.477091925776385
+  ],
+  "actualFW": [
+    0.09404094253976769,
+    0.05418411202068232,
+    -0.994092743727044
+  ],
+  "samples": [
+    {
+      "pixel": [
+        158,
+        70
+      ],
+      "actualRGB": [
+        60,
+        61,
+        53
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom",
+          "model": "aki-hoshino",
+          "material": "MAT_KK_Final_facade-copper-crown_cu_dark",
+          "sourceFace": 14249,
+          "geometryNormal": [
+            1.0,
+            -0.0,
+            -0.0
+          ],
+          "hitXYZ": [
+            3.78519985941841,
+            2.8579683515926018,
+            3.456938304523729
+          ],
+          "distanceM": 3.3478317260742188
+        },
+        {
+          "owner": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom",
+          "model": "aki-hoshino",
+          "material": "MAT_KK_Final_facade-copper-crown_cu_dark",
+          "sourceFace": 14558,
+          "geometryNormal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "hitXYZ": [
+            3.785199881536715,
+            2.8519371724271023,
+            3.456478292712705
+          ],
+          "distanceM": 3.3459906578063965
+        },
+        {
+          "owner": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom",
+          "model": "aki-hoshino",
+          "material": "MAT_KK_Final_facade-copper-crown_cu_dark",
+          "sourceFace": 13806,
+          "geometryNormal": [
+            1.0,
+            -0.0,
+            -0.0
+          ],
+          "hitXYZ": [
+            3.785199873723996,
+            2.8687068877090383,
+            3.431676109906832
+          ],
+          "distanceM": 3.374652147293091
+        },
+        {
+          "owner": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom",
+          "model": "aki-hoshino",
+          "material": "MAT_KK_Final_facade-copper-crown_cu_dark",
+          "sourceFace": 13806,
+          "geometryNormal": [
+            1.0,
+            -0.0,
+            -0.0
+          ],
+          "hitXYZ": [
+            3.785199861189132,
+            2.8626246342625112,
+            3.4312109063725886
+          ],
+          "distanceM": 3.372795581817627
+        }
+      ]
+    },
+    {
+      "pixel": [
+        162,
+        70
+      ],
+      "actualRGB": [
+        128,
+        118,
+        94
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.809082845016638,
+            2.9043864474972167,
+            3.3499999675891647
+          ],
+          "distanceM": 3.456939697265625
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.809190429366498,
+            2.897934775113943,
+            3.349999885632447
+          ],
+          "distanceM": 3.4544944763183594
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.8152441460170503,
+            2.904634235117694,
+            3.3499999097061015
+          ],
+          "distanceM": 3.455806255340576
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.815351082302046,
+            2.898181301771066,
+            3.349999841635566
+          ],
+          "distanceM": 3.453359603881836
+        }
+      ]
+    },
+    {
+      "pixel": [
+        167,
+        70
+      ],
+      "actualRGB": [
+        86,
+        79,
+        58
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.8708016988339837,
+            2.906868394139213,
+            3.3499998259347965
+          ],
+          "distanceM": 3.4460668563842773
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.870902764249964,
+            2.9004041178844258,
+            3.34999981785849
+          ],
+          "distanceM": 3.4436075687408447
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.8769865409507616,
+            2.907117094212706,
+            3.349999848508016
+          ],
+          "distanceM": 3.4450364112854004
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.877086959619278,
+            2.900651538095395,
+            3.3499998884230844
+          ],
+          "distanceM": 3.442575693130493
+        }
+      ]
+    },
+    {
+      "pixel": [
+        174,
+        70
+      ],
+      "actualRGB": [
+        88,
+        79,
+        58
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.957604667920796,
+            2.9103589568514243,
+            3.3499998861975753
+          ],
+          "distanceM": 3.4325978755950928
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.957696484522776,
+            2.903877029671464,
+            3.3499997972618214
+          ],
+          "distanceM": 3.430119752883911
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.963822656701349,
+            2.910609021303621,
+            3.349999834763296
+          ],
+          "distanceM": 3.431715488433838
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.9639138271566177,
+            2.9041257855116394,
+            3.349999845844478
+          ],
+          "distanceM": 3.4292359352111816
+        }
+      ]
+    },
+    {
+      "pixel": [
+        158,
+        91
+      ],
+      "actualRGB": [
+        61,
+        61,
+        53
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom",
+          "model": "aki-hoshino",
+          "material": "MAT_KK_Final_facade-copper-crown_cu_dark",
+          "sourceFace": 13740,
+          "geometryNormal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "hitXYZ": [
+            3.7851998750044187,
+            2.604207976846532,
+            3.437579434474671
+          ],
+          "distanceM": 3.279132843017578
+        },
+        {
+          "owner": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom",
+          "model": "aki-hoshino",
+          "material": "MAT_KK_Final_facade-copper-crown_cu_dark",
+          "sourceFace": 13740,
+          "geometryNormal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "hitXYZ": [
+            3.7851998737597516,
+            2.598154746750201,
+            3.4371176386483397
+          ],
+          "distanceM": 3.2777178287506104
+        },
+        {
+          "owner": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom",
+          "model": "aki-hoshino",
+          "material": "MAT_KK_Final_facade-copper-crown_cu_dark",
+          "sourceFace": 13739,
+          "geometryNormal": [
+            1.0,
+            0.0,
+            -0.0
+          ],
+          "hitXYZ": [
+            3.785199868912498,
+            2.6127911246664084,
+            3.4121045887728405
+          ],
+          "distanceM": 3.3053722381591797
+        },
+        {
+          "owner": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom",
+          "model": "aki-hoshino",
+          "material": "MAT_KK_Final_facade-copper-crown_cu_dark",
+          "sourceFace": 13739,
+          "geometryNormal": [
+            1.0,
+            0.0,
+            -0.0
+          ],
+          "hitXYZ": [
+            3.785199879518124,
+            2.6066863643352134,
+            3.411637765664922
+          ],
+          "distanceM": 3.303945302963257
+        }
+      ]
+    },
+    {
+      "pixel": [
+        162,
+        91
+      ],
+      "actualRGB": [
+        133,
+        123,
+        96
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.813582011189371,
+            2.6346204843560237,
+            3.3499998345867934
+          ],
+          "distanceM": 3.363750696182251
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.8136886552424345,
+            2.6282274230346694,
+            3.3499999264850104
+          ],
+          "distanceM": 3.3617734909057617
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.8197160920314035,
+            2.634815993282258,
+            3.3499998452946183
+          ],
+          "distanceM": 3.3625636100769043
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.8198221047573075,
+            2.628421677712619,
+            3.350000003288719
+          ],
+          "distanceM": 3.3605852127075195
+        }
+      ]
+    },
+    {
+      "pixel": [
+        166,
+        91
+      ],
+      "actualRGB": [
+        93,
+        84,
+        61
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.862719842207645,
+            2.636186628463396,
+            3.349999934886063
+          ],
+          "distanceM": 3.3545448780059814
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.862821293214996,
+            2.6297837148631644,
+            3.3499999610264517
+          ],
+          "distanceM": 3.3525588512420654
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.8688725513247983,
+            2.6363827491990657,
+            3.349999891969531
+          ],
+          "distanceM": 3.3534412384033203
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.868973370302371,
+            2.629978570579569,
+            3.3500000049789214
+          ],
+          "distanceM": 3.351454019546509
+        }
+      ]
+    },
+    {
+      "pixel": [
+        174,
+        91
+      ],
+      "actualRGB": [
+        99,
+        89,
+        66
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.961444388275822,
+            2.639333280093097,
+            3.349999969089672
+          ],
+          "distanceM": 3.3381619453430176
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.9615353760412653,
+            2.63291054543759,
+            3.3499999383870813
+          ],
+          "distanceM": 3.3361587524414062
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.9676346302775127,
+            2.6395306033012993,
+            3.3499999078280753
+          ],
+          "distanceM": 3.3372294902801514
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.9677249831441452,
+            2.633106580704937,
+            3.3500000099140874
+          ],
+          "distanceM": 3.3352251052856445
+        }
+      ]
+    },
+    {
+      "pixel": [
+        158,
+        111
+      ],
+      "actualRGB": [
+        61,
+        62,
+        54
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom",
+          "model": "aki-hoshino",
+          "material": "MAT_KK_Final_facade-copper-crown_cu_dark",
+          "sourceFace": 14477,
+          "geometryNormal": [
+            1.0,
+            -0.0,
+            0.0
+          ],
+          "hitXYZ": [
+            3.7851998976725345,
+            2.361666574811623,
+            3.419076471210618
+          ],
+          "distanceM": 3.2308897972106934
+        },
+        {
+          "owner": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom",
+          "model": "aki-hoshino",
+          "material": "MAT_KK_Final_facade-copper-crown_cu_dark",
+          "sourceFace": 14477,
+          "geometryNormal": [
+            1.0,
+            -0.0,
+            0.0
+          ],
+          "hitXYZ": [
+            3.7851998874855592,
+            2.3555922014070667,
+            3.418613023438079
+          ],
+          "distanceM": 3.229907512664795
+        },
+        {
+          "owner": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom",
+          "model": "aki-hoshino",
+          "material": "MAT_KK_Final_facade-copper-crown_cu_dark",
+          "sourceFace": 13675,
+          "geometryNormal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "hitXYZ": [
+            3.7851998874241444,
+            2.368182106213669,
+            3.3933978685150414
+          ],
+          "distanceM": 3.2567298412323
+        },
+        {
+          "owner": "Hoshino Camera: copper kanban-kenchiku family studio and low public workroom",
+          "model": "aki-hoshino",
+          "material": "MAT_KK_Final_facade-copper-crown_cu_dark",
+          "sourceFace": 13675,
+          "geometryNormal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "hitXYZ": [
+            3.785199856854659,
+            2.36205587752572,
+            3.3929292226782564
+          ],
+          "distanceM": 3.255739688873291
+        }
+      ]
+    },
+    {
+      "pixel": [
+        162,
+        111
+      ],
+      "actualRGB": [
+        142,
+        131,
+        103
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.8178290166213538,
+            2.379976833380404,
+            3.349999941197247
+          ],
+          "distanceM": 3.2936923503875732
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.8179347029033766,
+            2.3736389630029393,
+            3.3499998589510334
+          ],
+          "distanceM": 3.2921810150146484
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.8239373604797473,
+            2.3801234748403997,
+            3.3499998550265504
+          ],
+          "distanceM": 3.292466640472412
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.824042438072979,
+            2.373784357061705,
+            3.349999917420369
+          ],
+          "distanceM": 3.290954351425171
+        }
+      ]
+    },
+    {
+      "pixel": [
+        167,
+        111
+      ],
+      "actualRGB": [
+        105,
+        95,
+        71
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.8790165455978696,
+            2.3814455305008546,
+            3.3499999306913097
+          ],
+          "distanceM": 3.2819066047668457
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.87911584207307,
+            2.3750954836529616,
+            3.350000009885478
+          ],
+          "distanceM": 3.2803871631622314
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.885148005814326,
+            2.3815927263062737,
+            3.3499998465714693
+          ],
+          "distanceM": 3.2807862758636475
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.885246644193122,
+            2.3752414792386976,
+            3.3499998602801124
+          ],
+          "distanceM": 3.279266119003296
+        }
+      ]
+    },
+    {
+      "pixel": [
+        174,
+        111
+      ],
+      "actualRGB": [
+        103,
+        93,
+        71
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.96506869525033,
+            2.3835110559899753,
+            3.3499999251710224
+          ],
+          "distanceM": 3.267200231552124
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.9651589015709074,
+            2.3771439567483994,
+            3.3499999347888343
+          ],
+          "distanceM": 3.26567006111145
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.971232755653232,
+            2.3836590090209464,
+            3.3499999406916205
+          ],
+          "distanceM": 3.2662312984466553
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.9713223032017866,
+            2.377290696883927,
+            3.349999910577156
+          ],
+          "distanceM": 3.264700412750244
+        }
+      ]
+    },
+    {
+      "pixel": [
+        160,
+        145
+      ],
+      "actualRGB": [
+        142,
+        131,
+        102
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.8007273695923196,
+            1.9518362175625996,
+            3.349999802425669
+          ],
+          "distanceM": 3.2233469486236572
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.800834071132798,
+            1.9455951373522657,
+            3.3499998647284355
+          ],
+          "distanceM": 3.222654104232788
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.8067834264862586,
+            1.9519015262935742,
+            3.3499997908985955
+          ],
+          "distanceM": 3.2220449447631836
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.806889507944198,
+            1.9456592664924546,
+            3.3499998948548892
+          ],
+          "distanceM": 3.2213518619537354
+        }
+      ]
+    },
+    {
+      "pixel": [
+        165,
+        145
+      ],
+      "actualRGB": [
+        113,
+        103,
+        75
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.861390169881913,
+            1.9524903836305296,
+            3.3499998949385845
+          ],
+          "distanceM": 3.21079683303833
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.8614905449143304,
+            1.9462375399333056,
+            3.349999899917275
+          ],
+          "distanceM": 3.210102081298828
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.867468963550149,
+            1.9525559346698536,
+            3.3499999086838
+          ],
+          "distanceM": 3.209599733352661
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.8675687125489127,
+            1.9463019072319578,
+            3.3499999531009275
+          ],
+          "distanceM": 3.20890474319458
+        }
+      ]
+    },
+    {
+      "pixel": [
+        172,
+        145
+      ],
+      "actualRGB": [
+        115,
+        105,
+        77
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.946701205565214,
+            1.9534103641413607,
+            3.3499998790965755
+          ],
+          "distanceM": 3.1950137615203857
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.9467926724929576,
+            1.947140960134164,
+            3.3499999528199247
+          ],
+          "distanceM": 3.1943161487579346
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.952812055561524,
+            1.953476249949574,
+            3.3499999886425735
+          ],
+          "distanceM": 3.193967580795288
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.952902847115916,
+            1.9472056821199648,
+            3.349999865729083
+          ],
+          "distanceM": 3.193269968032837
+        }
+      ]
+    },
+    {
+      "pixel": [
+        180,
+        145
+      ],
+      "actualRGB": [
+        122,
+        112,
+        85
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            4.0447510297883085,
+            1.9544677053912969,
+            3.3499999688866997
+          ],
+          "distanceM": 3.179605722427368
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            4.044832163501672,
+            1.9481792911145535,
+            3.3499999104701246
+          ],
+          "distanceM": 3.1789050102233887
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            4.050898794981004,
+            1.9545339967179458,
+            3.3500000132392826
+          ],
+          "distanceM": 3.1787378787994385
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            4.050979285083886,
+            1.948244385836448,
+            3.3499999892085257
+          ],
+          "distanceM": 3.17803692817688
+        }
+      ]
+    },
+    {
+      "pixel": [
+        164,
+        220
+      ],
+      "actualRGB": [
+        144,
+        133,
+        100
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.8642455240400846,
+            1.0295447892498841,
+            3.349999902551936
+          ],
+          "distanceM": 3.2422397136688232
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.864343987563383,
+            1.0234908383662722,
+            3.3499999938366347
+          ],
+          "distanceM": 3.2432963848114014
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.8702262542220995,
+            1.0294390173731705,
+            3.349999908481184
+          ],
+          "distanceM": 3.2410902976989746
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.870324080253809,
+            1.0233839392725175,
+            3.349999882641529
+          ],
+          "distanceM": 3.2421481609344482
+        }
+      ]
+    },
+    {
+      "pixel": [
+        170,
+        220
+      ],
+      "actualRGB": [
+        143,
+        132,
+        100
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.9361601905794767,
+            1.0282729184277222,
+            3.3499998245146996
+          ],
+          "distanceM": 3.229126214981079
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.936251241413939,
+            1.0222056584173629,
+            3.3499998296065563
+          ],
+          "distanceM": 3.2301955223083496
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.9421675073153613,
+            1.0281666987866247,
+            3.349999950451062
+          ],
+          "distanceM": 3.2281007766723633
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            3.9422579495158914,
+            1.0220983397068633,
+            3.3500000151538036
+          ],
+          "distanceM": 3.22917103767395
+        }
+      ]
+    },
+    {
+      "pixel": [
+        180,
+        220
+      ],
+      "actualRGB": [
+        156,
+        146,
+        116
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            4.05672961199288,
+            1.026140565463236,
+            3.3499997886445705
+          ],
+          "distanceM": 3.2106375694274902
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            4.05680819665009,
+            1.0200510305356172,
+            3.3499998492584453
+          ],
+          "distanceM": 3.211726188659668
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            4.062781595827675,
+            1.026033558141889,
+            3.3499999268063334
+          ],
+          "distanceM": 3.2098259925842285
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            4.062859546463314,
+            1.019942897891402,
+            3.349999949676416
+          ],
+          "distanceM": 3.2109155654907227
+        }
+      ]
+    },
+    {
+      "pixel": [
+        210,
+        220
+      ],
+      "actualRGB": [
+        205,
+        192,
+        154
+      ],
+      "nearestOpaqueSource": [
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            4.423867195343764,
+            1.0196475253139625,
+            3.3499998932640014
+          ],
+          "distanceM": 3.1819419860839844
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            4.423907205461366,
+            1.0134901358952657,
+            3.3499999213169223
+          ],
+          "distanceM": 3.183075428009033
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            4.430056202052159,
+            1.0195380780958416,
+            3.349999942842479
+          ],
+          "distanceM": 3.181819200515747
+        },
+        {
+          "owner": "E1 Hoshino Shashinkan | west end party wall",
+          "model": null,
+          "material": "beige_wall_001",
+          "sourceFace": 13691,
+          "geometryNormal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hitXYZ": [
+            4.4300955510131255,
+            1.013379516317856,
+            3.3499998179375443
+          ],
+          "distanceM": 3.182953357696533
+        }
+      ]
+    }
+  ]
+}

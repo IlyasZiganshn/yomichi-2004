@@ -1,0 +1,47 @@
+{
+ "measuredColliderMaxErrorMM": 0.0002208779382728565,
+ "modelHashes": {
+  "nature-buna": "41c94ceb87a6aa2027e36ec99e4c7195ba1ee5d154a865889c3ea6044d67d999",
+  "nature-ginkgo": "c8c9d1f30b9f3373a4861d42f4f378ae00de9176d35566297b0c5bd3c7f2e843",
+  "aki-kikuya": "0f4e2b60563f011931a5c60e55538b96edbacf89b1f334108ade3a5cfe2ea407"
+ },
+ "actualShippedStaticTrianglesInRegion": 164985,
+ "trianglesByObject": {
+  "legacy": 20962,
+  "nature-dogwood": 7915,
+  "nature-foam-box": 794,
+  "nature-ginkgo": 7817,
+  "nature-hosta": 599,
+  "nature-plant-shelf": 4691,
+  "nature-planter": 79,
+  "nature-potted-broadleaf": 683,
+  "nature-shrub": 117,
+  "nature-yamazakura": 14156,
+  "ky-delivery": 13931,
+  "market-bento": 5998,
+  "market-lanterns": 3899,
+  "market-onigiri": 3898,
+  "mamachari-carrier": 18026,
+  "arch-house2": 333,
+  "arch-machiya": 5761,
+  "aki-hinata": 3442,
+  "aki-hoshino": 11136,
+  "aki-kikuya": 40748
+ },
+ "against": "all surviving native and all non-self imported surfaces in 18 by 18 m, 0.5 to 9m elevation; no branch or texture edits; leaf cards treated conservatively as fully opaque",
+ "old": {
+  "woodPairs": 1215,
+  "leafPairs": 13873,
+  "woodFaces": 6124,
+  "leafFaces": 5098
+ },
+ "new": {
+  "woodPairs": 0,
+  "leafPairs": 0,
+  "woodFaces": 3233,
+  "leafFaces": 4808
+ },
+ "testedRoot": "[-2.83, 0.027, -4.2]",
+ "sourceSceneSha256": "240a8cbf347acc4910c0474e09ac7cbcbfccf61397804f5b1fe159dfc8c64d23",
+ "sourcePlacementsSha256": "439ceefcfbec4e16158949d6e9f05be1f6d2c0b20a47b9d28438618bdad4323a"
+}

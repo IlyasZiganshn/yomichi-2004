@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/66ea60c05b76/yomichi/qa-v6/v6_field_walk_incremental.py", line 31, in <module>
+    assert all(tr['files'].get(n) and tr['files'][n]==R['files'].get(n) for n in keys),('prior train evidence does not bind to unchanged source',[(n,tr['files'].get(n),R['files'].get(n))for n in keys if tr['files'].get(n)!=R['files'].get(n)])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('prior train evidence does not bind to unchanged source', [])

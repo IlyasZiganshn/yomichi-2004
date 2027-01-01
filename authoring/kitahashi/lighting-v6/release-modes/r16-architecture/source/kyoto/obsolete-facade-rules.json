@@ -1,0 +1,640 @@
+[
+  {
+    "model": "arch-kyoto-east",
+    "material": "Measured board",
+    "scan": "agedWood",
+    "style": "matched",
+    "tint": [
+      0.48,
+      0.48,
+      0.48
+    ],
+    "oldMean": [
+      0.0051,
+      0.00485,
+      0.00447
+    ],
+    "expectedMean": [
+      0.05906,
+      0.04403,
+      0.03076
+    ],
+    "sourceArea": 163.551
+  },
+  {
+    "model": "arch-kyoto-east",
+    "material": "Measured plaster",
+    "scan": "plaster",
+    "style": "matched",
+    "tint": [
+      0.82252,
+      0.79283,
+      0.65407
+    ],
+    "oldMean": [
+      0.33508,
+      0.29025,
+      0.22938
+    ],
+    "expectedMean": [
+      0.33508,
+      0.29025,
+      0.22938
+    ],
+    "sourceArea": 83.594
+  },
+  {
+    "model": "arch-kyoto-east",
+    "material": "Measured tile",
+    "scan": "roof",
+    "style": "matched",
+    "tint": [
+      0.55383,
+      0.58378,
+      0.6191
+    ],
+    "oldMean": [
+      0.07011,
+      0.06635,
+      0.04926
+    ],
+    "expectedMean": [
+      0.07011,
+      0.06635,
+      0.04926
+    ],
+    "sourceArea": 203.618
+  },
+  {
+    "model": "arch-kyoto-exchange",
+    "material": "Measured plaster",
+    "scan": "plaster",
+    "style": "matched",
+    "tint": [
+      0.82252,
+      0.79283,
+      0.65407
+    ],
+    "oldMean": [
+      0.33508,
+      0.29025,
+      0.22938
+    ],
+    "expectedMean": [
+      0.33508,
+      0.29025,
+      0.22938
+    ],
+    "sourceArea": 347.113
+  },
+  {
+    "model": "arch-kyoto-exchange",
+    "material": "Measured tile",
+    "scan": "roof",
+    "style": "matched",
+    "tint": [
+      0.55383,
+      0.58378,
+      0.6191
+    ],
+    "oldMean": [
+      0.07011,
+      0.06635,
+      0.04926
+    ],
+    "expectedMean": [
+      0.07011,
+      0.06635,
+      0.04926
+    ],
+    "sourceArea": 215.591
+  },
+  {
+    "model": "arch-kyoto-exchange-south",
+    "material": "Measured plaster",
+    "scan": "plaster",
+    "style": "matched",
+    "tint": [
+      0.82252,
+      0.79283,
+      0.65407
+    ],
+    "oldMean": [
+      0.33508,
+      0.29025,
+      0.22938
+    ],
+    "expectedMean": [
+      0.33508,
+      0.29025,
+      0.22938
+    ],
+    "sourceArea": 395.185
+  },
+  {
+    "model": "arch-kyoto-exchange-south",
+    "material": "Measured tile",
+    "scan": "roof",
+    "style": "matched",
+    "tint": [
+      0.55383,
+      0.58378,
+      0.6191
+    ],
+    "oldMean": [
+      0.07011,
+      0.06635,
+      0.04926
+    ],
+    "expectedMean": [
+      0.07011,
+      0.06635,
+      0.04926
+    ],
+    "sourceArea": 219.331
+  },
+  {
+    "model": "arch-kyoto-north",
+    "material": "Measured plaster",
+    "scan": "plaster",
+    "style": "matched",
+    "tint": [
+      0.82252,
+      0.79283,
+      0.65407
+    ],
+    "oldMean": [
+      0.33508,
+      0.29025,
+      0.22938
+    ],
+    "expectedMean": [
+      0.33508,
+      0.29025,
+      0.22938
+    ],
+    "sourceArea": 326.237
+  },
+  {
+    "model": "arch-kyoto-north",
+    "material": "Measured tile",
+    "scan": "roof",
+    "style": "matched",
+    "tint": [
+      0.55383,
+      0.58378,
+      0.6191
+    ],
+    "oldMean": [
+      0.07011,
+      0.06635,
+      0.04926
+    ],
+    "expectedMean": [
+      0.07011,
+      0.06635,
+      0.04926
+    ],
+    "sourceArea": 163.981
+  },
+  {
+    "model": "arch-kyoto-northeast",
+    "material": "Measured board",
+    "scan": "agedWood",
+    "style": "matched",
+    "tint": [
+      0.48,
+      0.48,
+      0.48
+    ],
+    "oldMean": [
+      0.0051,
+      0.00485,
+      0.00447
+    ],
+    "expectedMean": [
+      0.05906,
+      0.04403,
+      0.03076
+    ],
+    "sourceArea": 235.352
+  },
+  {
+    "model": "arch-kyoto-northeast",
+    "material": "Measured plaster",
+    "scan": "plaster",
+    "style": "matched",
+    "tint": [
+      0.82252,
+      0.79283,
+      0.65407
+    ],
+    "oldMean": [
+      0.33508,
+      0.29025,
+      0.22938
+    ],
+    "expectedMean": [
+      0.33508,
+      0.29025,
+      0.22938
+    ],
+    "sourceArea": 350.085
+  },
+  {
+    "model": "arch-kyoto-northeast",
+    "material": "Measured tile",
+    "scan": "roof",
+    "style": "matched",
+    "tint": [
+      0.55383,
+      0.58378,
+      0.6191
+    ],
+    "oldMean": [
+      0.07011,
+      0.06635,
+      0.04926
+    ],
+    "expectedMean": [
+      0.07011,
+      0.06635,
+      0.04926
+    ],
+    "sourceArea": 229.866
+  },
+  {
+    "model": "arch-kyoto-northwest",
+    "material": "Measured plaster",
+    "scan": "plaster",
+    "style": "matched",
+    "tint": [
+      0.82252,
+      0.79283,
+      0.65407
+    ],
+    "oldMean": [
+      0.33508,
+      0.29025,
+      0.22938
+    ],
+    "expectedMean": [
+      0.33508,
+      0.29025,
+      0.22938
+    ],
+    "sourceArea": 281.651
+  },
+  {
+    "model": "arch-kyoto-northwest",
+    "material": "Measured plaster | proven paired physical side",
+    "scan": "plaster",
+    "style": "matched",
+    "tint": [
+      0.82252,
+      0.79283,
+      0.65407
+    ],
+    "oldMean": [
+      0.33508,
+      0.29025,
+      0.22938
+    ],
+    "expectedMean": [
+      0.33508,
+      0.29025,
+      0.22938
+    ],
+    "sourceArea": 5.186
+  },
+  {
+    "model": "arch-kyoto-northwest",
+    "material": "Measured tile",
+    "scan": "roof",
+    "style": "matched",
+    "tint": [
+      0.55383,
+      0.58378,
+      0.6191
+    ],
+    "oldMean": [
+      0.07011,
+      0.06635,
+      0.04926
+    ],
+    "expectedMean": [
+      0.07011,
+      0.06635,
+      0.04926
+    ],
+    "sourceArea": 178.177
+  },
+  {
+    "model": "arch-kyoto-south",
+    "material": "Measured plaster",
+    "scan": "plaster",
+    "style": "matched",
+    "tint": [
+      0.82252,
+      0.79283,
+      0.65407
+    ],
+    "oldMean": [
+      0.33508,
+      0.29025,
+      0.22938
+    ],
+    "expectedMean": [
+      0.33508,
+      0.29025,
+      0.22938
+    ],
+    "sourceArea": 119.863
+  },
+  {
+    "model": "arch-kyoto-south",
+    "material": "Measured plaster | proven paired physical side",
+    "scan": "plaster",
+    "style": "matched",
+    "tint": [
+      0.82252,
+      0.79283,
+      0.65407
+    ],
+    "oldMean": [
+      0.33508,
+      0.29025,
+      0.22938
+    ],
+    "expectedMean": [
+      0.33508,
+      0.29025,
+      0.22938
+    ],
+    "sourceArea": 3.533
+  },
+  {
+    "model": "arch-kyoto-south",
+    "material": "Measured tile",
+    "scan": "roof",
+    "style": "matched",
+    "tint": [
+      0.55383,
+      0.58378,
+      0.6191
+    ],
+    "oldMean": [
+      0.07011,
+      0.06635,
+      0.04926
+    ],
+    "expectedMean": [
+      0.07011,
+      0.06635,
+      0.04926
+    ],
+    "sourceArea": 81.716
+  },
+  {
+    "model": "arch-kyoto-west",
+    "material": "Measured plaster",
+    "scan": "plaster",
+    "style": "matched",
+    "tint": [
+      0.82252,
+      0.79283,
+      0.65407
+    ],
+    "oldMean": [
+      0.33508,
+      0.29025,
+      0.22938
+    ],
+    "expectedMean": [
+      0.33508,
+      0.29025,
+      0.22938
+    ],
+    "sourceArea": 653.342
+  },
+  {
+    "model": "arch-kyoto-west",
+    "material": "Measured plaster | actual paired physical side",
+    "scan": "plaster",
+    "style": "matched",
+    "tint": [
+      0.82252,
+      0.79283,
+      0.65407
+    ],
+    "oldMean": [
+      0.33508,
+      0.29025,
+      0.22938
+    ],
+    "expectedMean": [
+      0.33508,
+      0.29025,
+      0.22938
+    ],
+    "sourceArea": 3.977
+  },
+  {
+    "model": "arch-kyoto-west",
+    "material": "Measured tile",
+    "scan": "roof",
+    "style": "matched",
+    "tint": [
+      0.55383,
+      0.58378,
+      0.6191
+    ],
+    "oldMean": [
+      0.07011,
+      0.06635,
+      0.04926
+    ],
+    "expectedMean": [
+      0.07011,
+      0.06635,
+      0.04926
+    ],
+    "sourceArea": 242.672
+  },
+  {
+    "model": "horizon-north",
+    "material": "Measured party",
+    "scan": "plaster",
+    "style": "matched",
+    "tint": [
+      0.89729,
+      0.83569,
+      0.66368
+    ],
+    "oldMean": [
+      0.36554,
+      0.30594,
+      0.23275
+    ],
+    "expectedMean": [
+      0.36554,
+      0.30594,
+      0.23275
+    ],
+    "sourceArea": 2046.707
+  },
+  {
+    "model": "horizon-north",
+    "material": "Measured roof",
+    "scan": "roof",
+    "style": "matched",
+    "tint": [
+      0.50591,
+      0.53567,
+      0.56243
+    ],
+    "oldMean": [
+      0.06404,
+      0.06088,
+      0.04475
+    ],
+    "expectedMean": [
+      0.06404,
+      0.06088,
+      0.04475
+    ],
+    "sourceArea": 1860.366
+  },
+  {
+    "model": "horizon-southeast",
+    "material": "Measured party",
+    "scan": "plaster",
+    "style": "matched",
+    "tint": [
+      0.89729,
+      0.83569,
+      0.66368
+    ],
+    "oldMean": [
+      0.36554,
+      0.30594,
+      0.23275
+    ],
+    "expectedMean": [
+      0.36554,
+      0.30594,
+      0.23275
+    ],
+    "sourceArea": 2030.588
+  },
+  {
+    "model": "horizon-southeast",
+    "material": "Measured roof",
+    "scan": "roof",
+    "style": "matched",
+    "tint": [
+      0.50591,
+      0.53567,
+      0.56243
+    ],
+    "oldMean": [
+      0.06404,
+      0.06088,
+      0.04475
+    ],
+    "expectedMean": [
+      0.06404,
+      0.06088,
+      0.04475
+    ],
+    "sourceArea": 1221.371
+  },
+  {
+    "model": "horizon-southwest",
+    "material": "Measured party",
+    "scan": "plaster",
+    "style": "matched",
+    "tint": [
+      0.89729,
+      0.83569,
+      0.66368
+    ],
+    "oldMean": [
+      0.36554,
+      0.30594,
+      0.23275
+    ],
+    "expectedMean": [
+      0.36554,
+      0.30594,
+      0.23275
+    ],
+    "sourceArea": 1547.135
+  },
+  {
+    "model": "horizon-southwest",
+    "material": "Measured roof",
+    "scan": "roof",
+    "style": "matched",
+    "tint": [
+      0.50591,
+      0.53567,
+      0.56243
+    ],
+    "oldMean": [
+      0.06404,
+      0.06088,
+      0.04475
+    ],
+    "expectedMean": [
+      0.06404,
+      0.06088,
+      0.04475
+    ],
+    "sourceArea": 788.545
+  },
+  {
+    "model": "horizon-west",
+    "material": "Measured party",
+    "scan": "plaster",
+    "style": "matched",
+    "tint": [
+      0.89729,
+      0.83569,
+      0.66368
+    ],
+    "oldMean": [
+      0.36554,
+      0.30594,
+      0.23275
+    ],
+    "expectedMean": [
+      0.36554,
+      0.30594,
+      0.23275
+    ],
+    "sourceArea": 2376.687
+  },
+  {
+    "model": "horizon-west",
+    "material": "Measured roof",
+    "scan": "roof",
+    "style": "matched",
+    "tint": [
+      0.50591,
+      0.53567,
+      0.56243
+    ],
+    "oldMean": [
+      0.06404,
+      0.06088,
+      0.04475
+    ],
+    "expectedMean": [
+      0.06404,
+      0.06088,
+      0.04475
+    ],
+    "sourceArea": 1345.816
+  }
+]

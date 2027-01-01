@@ -1,0 +1,458 @@
+{
+  "source": "v4-raw-preflight; isolated only",
+  "models": [
+    {
+      "model": "arch-chuo",
+      "url": "architecture/chuo-open.glb",
+      "sourceSha256": "35905fceb9b350e84eab864b35f992fab7fc18592eab2c04049c47622ed21873",
+      "refinedSha256": "7684d67c6e75d049dfe7e271f56483318898dd7d40a5883fc6fd91f3e2435f70",
+      "sourceFaces": 171424,
+      "refinedFaces": 177573,
+      "addedVertices": 4099,
+      "checkedOriginalVertexAttributes": 57,
+      "untouchedPrimitives": 9,
+      "unchangedMaterialTextureImageNodeGraph": true,
+      "oldBufferByteIdentical": true,
+      "globalBoundsUnchanged": true,
+      "worldPlanarAreaTolerancePassed": true,
+      "sourceTextureChartAreaTolerancePassed": true,
+      "targetEdge": 0.6,
+      "peakProcessMiB": 130.8,
+      "splitIterations": [
+        {
+          "iteration": 1,
+          "physicalLongEdges": 571,
+          "splitRefs": 1079,
+          "duplicateChartPropagation": 349,
+          "midpoints": 895,
+          "allFaces": 172503,
+          "cumulativeNewVertices": 895
+        },
+        {
+          "iteration": 2,
+          "physicalLongEdges": 1182,
+          "splitRefs": 2296,
+          "duplicateChartPropagation": 418,
+          "midpoints": 1585,
+          "allFaces": 174799,
+          "cumulativeNewVertices": 2480
+        },
+        {
+          "iteration": 3,
+          "physicalLongEdges": 1057,
+          "splitRefs": 2066,
+          "duplicateChartPropagation": 200,
+          "midpoints": 1241,
+          "allFaces": 176865,
+          "cumulativeNewVertices": 3721
+        },
+        {
+          "iteration": 4,
+          "physicalLongEdges": 354,
+          "splitRefs": 708,
+          "duplicateChartPropagation": 32,
+          "midpoints": 378,
+          "allFaces": 177573,
+          "cumulativeNewVertices": 4099
+        }
+      ]
+    },
+    {
+      "model": "arch-kyoto-gate",
+      "url": "architecture/kyoto-gate.glb",
+      "sourceSha256": "2b54af7b560cc68be43c02883a2b9bad9a79a2bbd24f9638247bd84b3cb3881d",
+      "refinedSha256": "f2f77d5da6a3edef9c88223eb4da235d739831d19711778a74de547b50ac4106",
+      "sourceFaces": 52617,
+      "refinedFaces": 71625,
+      "addedVertices": 11905,
+      "checkedOriginalVertexAttributes": 46,
+      "untouchedPrimitives": 9,
+      "unchangedMaterialTextureImageNodeGraph": true,
+      "oldBufferByteIdentical": true,
+      "globalBoundsUnchanged": true,
+      "worldPlanarAreaTolerancePassed": true,
+      "sourceTextureChartAreaTolerancePassed": true,
+      "targetEdge": 0.65,
+      "peakProcessMiB": 102.2,
+      "splitIterations": [
+        {
+          "iteration": 1,
+          "physicalLongEdges": 1215,
+          "splitRefs": 2294,
+          "duplicateChartPropagation": 719,
+          "midpoints": 1935,
+          "allFaces": 54911,
+          "cumulativeNewVertices": 1935
+        },
+        {
+          "iteration": 2,
+          "physicalLongEdges": 2739,
+          "splitRefs": 5300,
+          "duplicateChartPropagation": 874,
+          "midpoints": 3631,
+          "allFaces": 60211,
+          "cumulativeNewVertices": 5566
+        },
+        {
+          "iteration": 3,
+          "physicalLongEdges": 3024,
+          "splitRefs": 5884,
+          "duplicateChartPropagation": 384,
+          "midpoints": 3410,
+          "allFaces": 66095,
+          "cumulativeNewVertices": 8976
+        },
+        {
+          "iteration": 4,
+          "physicalLongEdges": 2375,
+          "splitRefs": 4648,
+          "duplicateChartPropagation": 104,
+          "midpoints": 2488,
+          "allFaces": 70743,
+          "cumulativeNewVertices": 11464
+        },
+        {
+          "iteration": 5,
+          "physicalLongEdges": 441,
+          "splitRefs": 882,
+          "duplicateChartPropagation": 0,
+          "midpoints": 441,
+          "allFaces": 71625,
+          "cumulativeNewVertices": 11905
+        }
+      ]
+    },
+    {
+      "model": "aki-hinata",
+      "url": "architecture/aki-hinata.glb",
+      "sourceSha256": "ac3a5ea651dbd27f4b93c9c146898ca500bb82c956531ba45ecf697ff5043914",
+      "refinedSha256": "8218fa810f9186b0ea3eff5e13f5a890ecd6ffefff3fd1e7e179d1747d45c3fa",
+      "sourceFaces": 3758,
+      "refinedFaces": 6324,
+      "addedVertices": 1631,
+      "checkedOriginalVertexAttributes": 39,
+      "untouchedPrimitives": 9,
+      "unchangedMaterialTextureImageNodeGraph": true,
+      "oldBufferByteIdentical": true,
+      "globalBoundsUnchanged": true,
+      "worldPlanarAreaTolerancePassed": true,
+      "sourceTextureChartAreaTolerancePassed": true,
+      "targetEdge": 0.5,
+      "peakProcessMiB": 63.6,
+      "splitIterations": [
+        {
+          "iteration": 1,
+          "physicalLongEdges": 65,
+          "splitRefs": 130,
+          "duplicateChartPropagation": 42,
+          "midpoints": 109,
+          "allFaces": 3888,
+          "cumulativeNewVertices": 109
+        },
+        {
+          "iteration": 2,
+          "physicalLongEdges": 147,
+          "splitRefs": 294,
+          "duplicateChartPropagation": 60,
+          "midpoints": 211,
+          "allFaces": 4182,
+          "cumulativeNewVertices": 320
+        },
+        {
+          "iteration": 3,
+          "physicalLongEdges": 370,
+          "splitRefs": 740,
+          "duplicateChartPropagation": 104,
+          "midpoints": 482,
+          "allFaces": 4922,
+          "cumulativeNewVertices": 802
+        },
+        {
+          "iteration": 4,
+          "physicalLongEdges": 673,
+          "splitRefs": 1346,
+          "duplicateChartPropagation": 112,
+          "midpoints": 801,
+          "allFaces": 6268,
+          "cumulativeNewVertices": 1603
+        },
+        {
+          "iteration": 5,
+          "physicalLongEdges": 28,
+          "splitRefs": 56,
+          "duplicateChartPropagation": 0,
+          "midpoints": 28,
+          "allFaces": 6324,
+          "cumulativeNewVertices": 1631
+        }
+      ]
+    },
+    {
+      "model": "aki-hoshino",
+      "url": "architecture/aki-hoshino.glb",
+      "sourceSha256": "9a40fbf8e1de4e43ad57d34917a123ffec93272c106166c1fc569f3e54036dff",
+      "refinedSha256": "c75a632eb3efd72cbddec62aff24449c516368156969d125283d2f102ac0c485",
+      "sourceFaces": 55504,
+      "refinedFaces": 74114,
+      "addedVertices": 11289,
+      "checkedOriginalVertexAttributes": 129,
+      "untouchedPrimitives": 25,
+      "unchangedMaterialTextureImageNodeGraph": true,
+      "oldBufferByteIdentical": true,
+      "globalBoundsUnchanged": true,
+      "worldPlanarAreaTolerancePassed": true,
+      "sourceTextureChartAreaTolerancePassed": true,
+      "targetEdge": 0.55,
+      "peakProcessMiB": 97.0,
+      "splitIterations": [
+        {
+          "iteration": 1,
+          "physicalLongEdges": 469,
+          "splitRefs": 944,
+          "duplicateChartPropagation": 360,
+          "midpoints": 750,
+          "allFaces": 56448,
+          "cumulativeNewVertices": 750
+        },
+        {
+          "iteration": 2,
+          "physicalLongEdges": 1188,
+          "splitRefs": 2388,
+          "duplicateChartPropagation": 588,
+          "midpoints": 1660,
+          "allFaces": 58836,
+          "cumulativeNewVertices": 2410
+        },
+        {
+          "iteration": 3,
+          "physicalLongEdges": 2420,
+          "splitRefs": 4864,
+          "duplicateChartPropagation": 720,
+          "midpoints": 2984,
+          "allFaces": 63700,
+          "cumulativeNewVertices": 5394
+        },
+        {
+          "iteration": 4,
+          "physicalLongEdges": 4383,
+          "splitRefs": 8814,
+          "duplicateChartPropagation": 704,
+          "midpoints": 5095,
+          "allFaces": 72514,
+          "cumulativeNewVertices": 10489
+        },
+        {
+          "iteration": 5,
+          "physicalLongEdges": 800,
+          "splitRefs": 1600,
+          "duplicateChartPropagation": 0,
+          "midpoints": 800,
+          "allFaces": 74114,
+          "cumulativeNewVertices": 11289
+        }
+      ]
+    },
+    {
+      "model": "aki-kikuya",
+      "url": "architecture/aki-kikuya.glb",
+      "sourceSha256": "0f4e2b60563f011931a5c60e55538b96edbacf89b1f334108ade3a5cfe2ea407",
+      "refinedSha256": "5cbd54c01c7ef44d9d75647181b9ecade83e33716c972c4158c4affab61887ba",
+      "sourceFaces": 41668,
+      "refinedFaces": 48413,
+      "addedVertices": 4171,
+      "checkedOriginalVertexAttributes": 69,
+      "untouchedPrimitives": 15,
+      "unchangedMaterialTextureImageNodeGraph": true,
+      "oldBufferByteIdentical": true,
+      "globalBoundsUnchanged": true,
+      "worldPlanarAreaTolerancePassed": true,
+      "sourceTextureChartAreaTolerancePassed": true,
+      "targetEdge": 0.55,
+      "peakProcessMiB": 83.6,
+      "splitIterations": [
+        {
+          "iteration": 1,
+          "physicalLongEdges": 209,
+          "splitRefs": 415,
+          "duplicateChartPropagation": 135,
+          "midpoints": 339,
+          "allFaces": 42083,
+          "cumulativeNewVertices": 339
+        },
+        {
+          "iteration": 2,
+          "physicalLongEdges": 560,
+          "splitRefs": 1118,
+          "duplicateChartPropagation": 238,
+          "midpoints": 786,
+          "allFaces": 43201,
+          "cumulativeNewVertices": 1125
+        },
+        {
+          "iteration": 3,
+          "physicalLongEdges": 1177,
+          "splitRefs": 2346,
+          "duplicateChartPropagation": 312,
+          "midpoints": 1461,
+          "allFaces": 45547,
+          "cumulativeNewVertices": 2586
+        },
+        {
+          "iteration": 4,
+          "physicalLongEdges": 1401,
+          "splitRefs": 2802,
+          "duplicateChartPropagation": 128,
+          "midpoints": 1553,
+          "allFaces": 48349,
+          "cumulativeNewVertices": 4139
+        },
+        {
+          "iteration": 5,
+          "physicalLongEdges": 32,
+          "splitRefs": 64,
+          "duplicateChartPropagation": 0,
+          "midpoints": 32,
+          "allFaces": 48413,
+          "cumulativeNewVertices": 4171
+        }
+      ]
+    }
+  ],
+  "newTrianglesAdded": 53078,
+  "newVerticesAdded": 33095,
+  "maxPeakProcessMiB": 130.8,
+  "historicalModelRefinements": [
+    {
+      "model": "aki-hoshino",
+      "url": "architecture/aki-hoshino.glb",
+      "sourceSha256": "e6f2619b6cf1252bd879085d7f0e47f06a7e80b52e0149159eb681e4d1258a86",
+      "refinedSha256": "bccadc7f156bc4fd45cfbbce1e425f1701ced52aa20e76aa137454637a1b937b",
+      "sourceFaces": 53346,
+      "refinedFaces": 68692,
+      "addedVertices": 9432,
+      "checkedOriginalVertexAttributes": 111,
+      "untouchedPrimitives": 22,
+      "unchangedMaterialTextureImageNodeGraph": true,
+      "oldBufferByteIdentical": true,
+      "globalBoundsUnchanged": true,
+      "worldPlanarAreaTolerancePassed": true,
+      "sourceTextureChartAreaTolerancePassed": true,
+      "targetEdge": 0.55,
+      "peakProcessMiB": 93.0,
+      "splitIterations": [
+        {
+          "iteration": 1,
+          "physicalLongEdges": 420,
+          "splitRefs": 846,
+          "duplicateChartPropagation": 319,
+          "midpoints": 674,
+          "allFaces": 54192,
+          "cumulativeNewVertices": 674
+        },
+        {
+          "iteration": 2,
+          "physicalLongEdges": 1033,
+          "splitRefs": 2078,
+          "duplicateChartPropagation": 506,
+          "midpoints": 1451,
+          "allFaces": 56270,
+          "cumulativeNewVertices": 2125
+        },
+        {
+          "iteration": 3,
+          "physicalLongEdges": 2064,
+          "splitRefs": 4152,
+          "duplicateChartPropagation": 616,
+          "midpoints": 2580,
+          "allFaces": 60422,
+          "cumulativeNewVertices": 4705
+        },
+        {
+          "iteration": 4,
+          "physicalLongEdges": 3855,
+          "splitRefs": 7758,
+          "duplicateChartPropagation": 608,
+          "midpoints": 4471,
+          "allFaces": 68180,
+          "cumulativeNewVertices": 9176
+        },
+        {
+          "iteration": 5,
+          "physicalLongEdges": 256,
+          "splitRefs": 512,
+          "duplicateChartPropagation": 0,
+          "midpoints": 256,
+          "allFaces": 68692,
+          "cumulativeNewVertices": 9432
+        }
+      ],
+      "supersededBy": "Hoshino source fix V4b/V5"
+    },
+    {
+      "model": "aki-hoshino",
+      "url": "architecture/aki-hoshino.glb",
+      "sourceSha256": "e3f68e9a53688060314bf4ae885fbd5c086d8a2a694758787f8a5f802c916ac3",
+      "refinedSha256": "fb6495cc60a1a607bfd6e44ba66f817ec5159e57cb9bc2a0e876b5ad0b28b5ac",
+      "sourceFaces": 55343,
+      "refinedFaces": 73953,
+      "addedVertices": 11289,
+      "checkedOriginalVertexAttributes": 123,
+      "untouchedPrimitives": 25,
+      "unchangedMaterialTextureImageNodeGraph": true,
+      "oldBufferByteIdentical": true,
+      "globalBoundsUnchanged": true,
+      "worldPlanarAreaTolerancePassed": true,
+      "sourceTextureChartAreaTolerancePassed": true,
+      "targetEdge": 0.55,
+      "peakProcessMiB": 95.5,
+      "splitIterations": [
+        {
+          "iteration": 1,
+          "physicalLongEdges": 469,
+          "splitRefs": 944,
+          "duplicateChartPropagation": 360,
+          "midpoints": 750,
+          "allFaces": 56287,
+          "cumulativeNewVertices": 750
+        },
+        {
+          "iteration": 2,
+          "physicalLongEdges": 1188,
+          "splitRefs": 2388,
+          "duplicateChartPropagation": 588,
+          "midpoints": 1660,
+          "allFaces": 58675,
+          "cumulativeNewVertices": 2410
+        },
+        {
+          "iteration": 3,
+          "physicalLongEdges": 2420,
+          "splitRefs": 4864,
+          "duplicateChartPropagation": 720,
+          "midpoints": 2984,
+          "allFaces": 63539,
+          "cumulativeNewVertices": 5394
+        },
+        {
+          "iteration": 4,
+          "physicalLongEdges": 4383,
+          "splitRefs": 8814,
+          "duplicateChartPropagation": 704,
+          "midpoints": 5095,
+          "allFaces": 72353,
+          "cumulativeNewVertices": 10489
+        },
+        {
+          "iteration": 5,
+          "physicalLongEdges": 800,
+          "splitRefs": 1600,
+          "duplicateChartPropagation": 0,
+          "midpoints": 800,
+          "allFaces": 73953,
+          "cumulativeNewVertices": 11289
+        }
+      ],
+      "supersededBy": "Hoshino source copper repair V5"
+    }
+  ]
+}

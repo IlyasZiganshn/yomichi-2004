@@ -1,0 +1,13 @@
+{
+  "id": "ky-capsule",
+  "mesh": "Gashapon Japanese Toy Vending Machine",
+  "creator": "mrongs",
+  "source": "https://sketchfab.com/3d-models/gashapon-japanese-toy-vending-machine-4cb0fd802fda43578cfc96776e4e3795",
+  "license": "CC BY 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+  "upstreamAdaptedSHA256": "5a7fa28c34c0af69373187b310a5dcf0eeb67bb38949ae11647736ecf6bd9f0c",
+  "riggedSHA256": "59f0d6f4c422fc534f055e8331569fddf89780d24e04a3b8aa317faf0623cce0",
+  "change": "Original front mechanical crank is a separate 3-click rotation joint of 402 exact original triangles. Rest-pose triangles, UVs and materials are preserved from the corrected 5a7fa capsule source, including the previously repaired opaque base contact substrate and all authored label meshes. No additional mesh source.",
+  "previousUpstreamAdaptedSHA256": "7f7f12bed52bf8ed5e79e227f80a9f6686cc014fa1f7171d17d44fc1c61a2053",
+  "previousRiggedSHA256": "a433e054e432505c5c6fa22ae1f2421b3cc1eb2179049aebc29205bbd889ebf0"
+}

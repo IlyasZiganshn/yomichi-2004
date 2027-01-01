@@ -1,0 +1,38 @@
+{
+  "status": "SOURCE_OVERLAY_READY",
+  "profileSHA256": "1a655d354044a934429a0019b04a0c1f78650a5a9c0abde89c76006a2e7d8f7e",
+  "nativeInputDigest": "ac4d94dcc7fd75168508338d29e6d8a08eb4e50d7bd79fade31d1f17ca881d78",
+  "oldRuntimeSHA256": {
+    "optical-module.js": "401512a6fd0f57ecddc38f57e29a05e9c496b0c9c31e4b22afd885d5231240ad",
+    "render.js": "d07dc32eaa07c8c4b85ac11ed0fd265be70f283440c0e00cd4fd9ad2ca202f9f"
+  },
+  "overlaySHA256": {
+    "optical-module.js": "4317978794e39f61a0b1285b2c117a31384dca57d7d80c558f151bb465040b25",
+    "render.js": "a2ab3dc222702a4b5325fb0919fcea47a4d93baf6df252f41c21264747a78387"
+  },
+  "policy": {
+    "geometryMidGray": 0.18,
+    "skyReferenceKey": 0.018,
+    "skyKeyExplanation": "one decade below 18% midgray for actual moonless scotopic background; derived global exposure, not tinted sky",
+    "geometryHighlight90": 0.8,
+    "geometryHighlight98": 4.0,
+    "geometryMaxEV": "actual sky dark-adapted target",
+    "globalSkyAdaptationBlend": [
+      0.55,
+      0.9
+    ],
+    "lightAdaptationTauS": 0.22,
+    "darkAdaptationTauS": 2.0,
+    "sourceReferenceSkyEV": 11.18423192050541,
+    "sourceReferenceSkyGain": 2326.961975093567,
+    "cameraExposureOnly": true,
+    "sameNativePhysicalInputs": true,
+    "noLocalColorMultiplier": true
+  },
+  "sources": [
+    "https://google.github.io/filament/main/filament.html",
+    "https://files.cie.co.at/842_CIE_TN_005-2016.pdf",
+    "https://cie.co.at/eilvterm/17-21-035"
+  ],
+  "notes": "Sky alpha is metering-only coverage, final output alpha remains 1. Global camera exposure adapts to lit foreground or true open sky; no HDR energy change. Actual ordinary visual and performance gate required."
+}

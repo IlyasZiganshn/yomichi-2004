@@ -1,0 +1,63 @@
+{
+  "checks": [
+    {
+      "mode": "day",
+      "launch": {
+        "url": "http://127.0.0.1:8775/",
+        "clock": "16 августа 2004 14:30",
+        "lost": false,
+        "error": 0
+      },
+      "walk": {
+        "lost": false,
+        "error": 0,
+        "hud": true
+      }
+    },
+    {
+      "mode": "evening",
+      "launch": {
+        "url": "http://127.0.0.1:8775/evening/",
+        "clock": "16 августа 2004 18:20",
+        "lost": false,
+        "error": 0
+      },
+      "walk": {
+        "lost": false,
+        "error": 0,
+        "hud": true
+      }
+    },
+    {
+      "mode": "night",
+      "launch": {
+        "url": "http://127.0.0.1:8775/night/",
+        "clock": "16 августа 2004 22:00",
+        "lost": false,
+        "error": 0
+      },
+      "walk": {
+        "lost": false,
+        "error": 0,
+        "hud": true
+      }
+    },
+    {
+      "mode": "day-return",
+      "launch": {
+        "url": "http://127.0.0.1:8775/",
+        "clock": "16 августа 2004 14:30",
+        "lost": false,
+        "error": 0
+      },
+      "walk": {
+        "lost": false,
+        "error": 0,
+        "hud": true
+      }
+    }
+  ],
+  "errors": [],
+  "httpErrors": [],
+  "console": []
+}

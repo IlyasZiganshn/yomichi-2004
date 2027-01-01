@@ -1,0 +1,12 @@
+// Offline MIT meshoptimizer. Geometry/UVs/normals remain source vertices (no mesh interpolation or hidden regeneration).
+import fs from'node:fs';import path from'node:path';import {fileURLToPath}from'node:url';import {MeshoptSimplifier as opt}from'./vendor/meshopt_simplifier.mjs';await opt.ready;
+const [input,key]=process.argv.slice(2),R=path.dirname(fileURLToPath(import.meta.url)),stage=path.join(R,'selection'),b=fs.readFileSync(path.join(input,key+'.glb')),l=b.readUInt32LE(12),g=JSON.parse(b.subarray(20,20+l)),off=28+l;const tar=({'canon-ae1p':3500,'baby-pearl':3500,'asahi-h2':5200,'yashica-mat':4200,'olympus-film':6400})[key];let rows=[];
+function attr(id){let a=g.accessors[id],v=g.bufferViews[a.bufferView],offs=b.byteOffset+off+(v.byteOffset||0)+(a.byteOffset||0),dim=({SCALAR:1,VEC2:2,VEC3:3,VEC4:4})[a.type],C=({5126:Float32Array,5125:Uint32Array,5123:Uint16Array,5121:Uint8Array,5122:Int16Array,5120:Int8Array})[a.componentType],stride=v.byteStride||dim*C.BYTES_PER_ELEMENT;if(stride===dim*C.BYTES_PER_ELEMENT)return new C(b.buffer,offs,a.count*dim);let q=new C(a.count*dim);for(let i=0;i<a.count;i++)q.set(new C(b.buffer,offs+i*stride,dim),i*dim);return q;}
+for(let [i,n]of g.nodes.entries())if(n.mesh!=null&&!(key==='asahi-h2'&&/^(Haakjes_|Rings_|Ribbon_|Pins_|IronPieces_)/.test(n.name))){for(let [pi,p]of g.meshes[n.mesh].primitives.entries())rows.push({i,pi,p,count:g.accessors[p.indices].count/3})}
+const sum=rows.reduce((s,r)=>s+r.count,0),records=[];
+for(let {i,pi,p,count}of rows){let P=attr(p.attributes.POSITION),N=p.attributes.NORMAL!=null?attr(p.attributes.NORMAL):null,U=p.attributes.TEXCOORD_0!=null?attr(p.attributes.TEXCOORD_0):null,J=attr(p.indices),K=J,err=0;
+ let target=Math.min(count,Math.max(count<=180?count:120, Math.round(count/sum*tar)));
+ if(target<count){const dim=(N?3:0)+(U?2:0),weights=[...(N?[.07,.07,.07]:[]),...(U?[.12,.12]:[])],A=new Float32Array(dim*P.length/3);for(let v=0,j=0;v<P.length/3;v++){if(N){for(let p=0;p<3;p++)A[j++]=N[v*3+p]}if(U){for(let p=0;p<2;p++)A[j++]=U[v*2+p]}}
+ [K,err]=opt.simplifyWithAttributes(J,P,3,A,dim,weights,null,target*3,.032,[]);}
+ const id=key+'-'+i+'-'+pi+'.u32';const out=new Uint32Array(K);fs.writeFileSync(path.join(stage,id),new Uint8Array(out.buffer));records.push({id,node:i,primitive:pi,before:count,after:K.length/3,error:err});}
+fs.writeFileSync(path.join(stage,key+'.json'),JSON.stringify(records));console.log(JSON.stringify({key,input:sum,output:records.reduce((s,r)=>s+r.after,0),peakRssMiB:process.resourceUsage().maxRSS/1024,bytesInput:b.length}));

@@ -1,0 +1,10 @@
+{
+  "status": "SOURCE_INCREMENT_READY",
+  "profileSHA256": "1a655d354044a934429a0019b04a0c1f78650a5a9c0abde89c76006a2e7d8f7e",
+  "nativeInputDigest": "ac4d94dcc7fd75168508338d29e6d8a08eb4e50d7bd79fade31d1f17ca881d78",
+  "oldOpticalModuleSHA256": "4317978794e39f61a0b1285b2c117a31384dca57d7d80c558f151bb465040b25",
+  "newOpticalModuleSHA256": "1f76a3f253dee9d4ad7c9b63de0fabd7c9f21132880746a62ac845db74441210",
+  "renderJSUnchangedSHA256": "a2ab3dc222702a4b5325fb0919fcea47a4d93baf6df252f41c21264747a78387",
+  "oldV1OverlayReceiptSHA256": "e1651220168acb2652a783b62a3e16a5589f283743dd566ae22681e11ea2956a",
+  "change": "sole bright-area percentile q98 -> q95. Lower 18% geometry and true-sky policies unchanged. Small bulbs may approach white; broad materials protected by independent q90 cap. No artificial dimming."
+}

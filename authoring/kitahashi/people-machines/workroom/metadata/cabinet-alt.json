@@ -1,0 +1,123 @@
+{
+  "uid": "4a669b8a8a1d4ea0b9ec41b97ad34353",
+  "name": "Metal Shelving Unit",
+  "description": "Metal Shelving Unit",
+  "viewerUrl": "https://sketchfab.com/3d-models/metal-shelving-unit-4a669b8a8a1d4ea0b9ec41b97ad34353",
+  "isDownloadable": true,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "user": {
+    "uid": "b5d1067b1d2e4676a78b28b4e75a1fd8",
+    "username": "jimbogies",
+    "displayName": "jimbogies",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/jimbogies",
+    "avatar": {
+      "uid": "3a9e0c579f5f4e69997b1ee7fe217065",
+      "uri": "https://api.sketchfab.com/v3/avatars/3a9e0c579f5f4e69997b1ee7fe217065",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 6320,
+          "url": "https://media.sketchfab.com/avatars/3a9e0c579f5f4e69997b1ee7fe217065/49330bcac05a4df594d55423dbce53d3.png"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 5518,
+          "url": "https://media.sketchfab.com/avatars/3a9e0c579f5f4e69997b1ee7fe217065/dfbaa4518c554459880e8df1ae609df5.png"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 2573,
+          "url": "https://media.sketchfab.com/avatars/3a9e0c579f5f4e69997b1ee7fe217065/eaed81795fa24c6da24292a6073bb81d.png"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 1586,
+          "url": "https://media.sketchfab.com/avatars/3a9e0c579f5f4e69997b1ee7fe217065/9c1a3d46da744b5bac6d9a70b88c85e3.png"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/b5d1067b1d2e4676a78b28b4e75a1fd8"
+  },
+  "faceCount": 9048,
+  "vertexCount": 3270,
+  "publishedAt": "2021-03-14T02:35:20.740600",
+  "tags": [
+    {
+      "name": "storage",
+      "slug": "storage",
+      "uri": "https://api.sketchfab.com/v3/tags/storage"
+    },
+    {
+      "name": "garage",
+      "slug": "garage",
+      "uri": "https://api.sketchfab.com/v3/tags/garage"
+    },
+    {
+      "name": "warehouse",
+      "slug": "warehouse",
+      "uri": "https://api.sketchfab.com/v3/tags/warehouse"
+    },
+    {
+      "name": "worn",
+      "slug": "worn",
+      "uri": "https://api.sketchfab.com/v3/tags/worn"
+    },
+    {
+      "name": "rustic",
+      "slug": "rustic",
+      "uri": "https://api.sketchfab.com/v3/tags/rustic"
+    },
+    {
+      "name": "shelving",
+      "slug": "shelving",
+      "uri": "https://api.sketchfab.com/v3/tags/shelving"
+    },
+    {
+      "name": "bookcase",
+      "slug": "bookcase",
+      "uri": "https://api.sketchfab.com/v3/tags/bookcase"
+    },
+    {
+      "name": "metal",
+      "slug": "metal",
+      "uri": "https://api.sketchfab.com/v3/tags/metal"
+    },
+    {
+      "name": "Cabinet",
+      "slug": "cabinet",
+      "uri": "https://api.sketchfab.com/v3/tags/cabinet"
+    },
+    {
+      "name": "old",
+      "slug": "old",
+      "uri": "https://api.sketchfab.com/v3/tags/old"
+    },
+    {
+      "name": "vintage-furniture",
+      "slug": "vintage-furniture",
+      "uri": "https://api.sketchfab.com/v3/tags/vintage-furniture"
+    },
+    {
+      "name": "shelf-unit",
+      "slug": "shelf-unit",
+      "uri": "https://api.sketchfab.com/v3/tags/shelf-unit"
+    },
+    {
+      "name": "shelf-cabinet",
+      "slug": "shelf-cabinet",
+      "uri": "https://api.sketchfab.com/v3/tags/shelf-cabinet"
+    }
+  ]
+}

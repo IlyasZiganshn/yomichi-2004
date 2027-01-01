@@ -1,0 +1,44 @@
+{
+  "simulationSteps": 7200,
+  "sec": 120,
+  "wholeMeshFrames": 180,
+  "actualVerticesTested": 2350800,
+  "zeroWeightErrors": true,
+  "sourceAndOutputTriangleCount": 18950,
+  "groundY": 0.145,
+  "maxSoleMotionCm": 0,
+  "maxBodyResponseCm": 16.32,
+  "headCentreDepthChangeCm": 10.15,
+  "headYawRangeDeg": [
+    -41.3,
+    41.3
+  ],
+  "modes": [
+    "work",
+    "pickup",
+    "contact-sheet",
+    "conversation",
+    "receipt",
+    "archive"
+  ],
+  "contactStates": {
+    "x": 6.17,
+    "y": 0.145,
+    "z": 4.96,
+    "yaw": -1.5707963267948966,
+    "time": 119.99999999999447,
+    "gaze": -0.08795065843181048,
+    "lookDown": 0.13047676115222087,
+    "notice": 1.73762716913725e-59,
+    "job": "work",
+    "since": 61.33333333333113,
+    "visits": 2,
+    "ask": 1,
+    "accepted": 1
+  },
+  "minLowerBodyClearanceBehindCounter": 0.427,
+  "staticSolidOverlaps": 0,
+  "textureMipBudgetMiB": 7,
+  "transferBytes": 563962,
+  "scope": "Scripted CPU / underlying GLB vertex weights. Not a graphical acceptance."
+}

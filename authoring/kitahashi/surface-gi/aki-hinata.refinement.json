@@ -1,0 +1,136 @@
+{
+ "id": "aki-hinata",
+ "sourceSha256": "ac3a5ea651dbd27f4b93c9c146898ca500bb82c956531ba45ecf697ff5043914",
+ "refinedSha256": "8218fa810f9186b0ea3eff5e13f5a890ecd6ffefff3fd1e7e179d1747d45c3fa",
+ "sourceAndNewMaterialGraphSha256": "aa628e45e35da747c5804d13245cb1691dbec8e2f6136dd636cb232cccd4ca9a",
+ "selection": {
+  "targetEdge": 0.5,
+  "minArea": 0.1,
+  "minAltitude": 0.16,
+  "excludedMaterials": []
+ },
+ "modelTriangleCountBefore": 3758,
+ "modelTriangleCountAfter": 6324,
+ "targetPositionCountBefore": 7136,
+ "newVertexCount": 1631,
+ "coarsePlanarTriangleCount": 40,
+ "iterations": [
+  {
+   "iteration": 1,
+   "physicalLongEdges": 65,
+   "splitRefs": 130,
+   "duplicateChartPropagation": 42,
+   "midpoints": 109,
+   "allFaces": 3888,
+   "cumulativeNewVertices": 109
+  },
+  {
+   "iteration": 2,
+   "physicalLongEdges": 147,
+   "splitRefs": 294,
+   "duplicateChartPropagation": 60,
+   "midpoints": 211,
+   "allFaces": 4182,
+   "cumulativeNewVertices": 320
+  },
+  {
+   "iteration": 3,
+   "physicalLongEdges": 370,
+   "splitRefs": 740,
+   "duplicateChartPropagation": 104,
+   "midpoints": 482,
+   "allFaces": 4922,
+   "cumulativeNewVertices": 802
+  },
+  {
+   "iteration": 4,
+   "physicalLongEdges": 673,
+   "splitRefs": 1346,
+   "duplicateChartPropagation": 112,
+   "midpoints": 801,
+   "allFaces": 6268,
+   "cumulativeNewVertices": 1603
+  },
+  {
+   "iteration": 5,
+   "physicalLongEdges": 28,
+   "splitRefs": 56,
+   "duplicateChartPropagation": 0,
+   "midpoints": 28,
+   "allFaces": 6324,
+   "cumulativeNewVertices": 1631
+  }
+ ],
+ "primitiveValidation": [
+  {
+   "mesh": 0,
+   "primitive": 0,
+   "material": "MAT_CLS_Final_apartment_alu",
+   "verticesBefore": 2712,
+   "verticesAfter": 2837,
+   "trianglesBefore": 1360,
+   "trianglesAfter": 1550,
+   "initialBroadFaces": 2,
+   "finalBroadFaces": 162,
+   "maxRefinedBroadEdgeMeters": 0.39472031593322754,
+   "sourceAreaMeters2": 15.036855339246838,
+   "newAreaMeters2": 15.036855339246836,
+   "uvAreaError": 2.842170943040401e-14,
+   "bboxError": 0.0,
+   "existingAttributesByteIdenticalDecoded": true
+  },
+  {
+   "mesh": 0,
+   "primitive": 1,
+   "material": "MAT_CLS_Final_apartment_charcoal",
+   "verticesBefore": 216,
+   "verticesAfter": 526,
+   "trianglesBefore": 108,
+   "trianglesAfter": 600,
+   "initialBroadFaces": 4,
+   "finalBroadFaces": 432,
+   "maxRefinedBroadEdgeMeters": 0.45868346095085144,
+   "sourceAreaMeters2": 7.111298734381519,
+   "newAreaMeters2": 7.11129872104464,
+   "uvAreaError": 2.350518897742404e-06,
+   "bboxError": 0.0,
+   "existingAttributesByteIdenticalDecoded": true
+  },
+  {
+   "mesh": 0,
+   "primitive": 4,
+   "material": "MAT_CLS_Final_apartment_oak",
+   "verticesBefore": 24,
+   "verticesAfter": 282,
+   "trianglesBefore": 12,
+   "trianglesAfter": 408,
+   "initialBroadFaces": 4,
+   "finalBroadFaces": 340,
+   "maxRefinedBroadEdgeMeters": 0.4834800064563751,
+   "sourceAreaMeters2": 5.976915476709507,
+   "newAreaMeters2": 5.976915476709507,
+   "uvAreaError": 0.0,
+   "bboxError": 0.0,
+   "existingAttributesByteIdenticalDecoded": true
+  },
+  {
+   "mesh": 0,
+   "primitive": 8,
+   "material": "MAT_CLS_Final_apartment_tile",
+   "verticesBefore": 150,
+   "verticesAfter": 1088,
+   "trianglesBefore": 74,
+   "trianglesAfter": 1562,
+   "initialBroadFaces": 30,
+   "finalBroadFaces": 1354,
+   "maxRefinedBroadEdgeMeters": 0.4982880651950836,
+   "sourceAreaMeters2": 25.239523544222727,
+   "newAreaMeters2": 25.239523544222727,
+   "uvAreaError": 0.0,
+   "bboxError": 0.0,
+   "existingAttributesByteIdenticalDecoded": true
+  }
+ ],
+ "peakProcessMiB": 63.6,
+ "seconds": 0.1
+}

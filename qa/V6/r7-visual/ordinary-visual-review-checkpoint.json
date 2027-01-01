@@ -1,0 +1,155 @@
+{
+  "scope": "Completed R7 functional desktop+portrait technical gate; observed visual risks remain unresolved and final visual acceptance not granted. High-resolution prior target PASS does not establish the whole map visually defect-free.",
+  "manifestSHA256": "391b2130740a0ca50b04847c6ee7bade486161ca96c50e562afb2983a1312bf2",
+  "actualPhotoSHA256": {
+    "desktop-00-Aki-entry.png": "21a53c542926f0266a38403020f372b3f257dd2a4344fa4cb7e94f431026d9a2",
+    "desktop-00-Aki-old-entrance.png": "1a05e8265a7aec5f1a838732ff90224347b2129123f1b1026be0ab815f361f81",
+    "desktop-01-Old-Hoshino-studio-approach.png": "dab4d9ec9cb641abbdd77f67f523dcc8d3eb3114636340bd16c6966a7c05fffd",
+    "desktop-01-Hoshino-ordinary-east-sky.png": "1a4340d2b939cc74528db5e7faadb4699e076d0c8134c00ae9e4f93e850c51ca",
+    "desktop-02-Aki-west-residential-frontage.png": "2b079aab9d3f4849641a302a829fcaef5f4f5607839c6ec631f607329972f274",
+    "desktop-03-Old-street-laundry---ramen.png": "4fdfe4e3b7e989b123432deb706b984497de341d578f92ee1b7f33d5fb33cf1c",
+    "desktop-03-Old-street-laundry---ramen-opposite.png": "22db98556c232a71da40d708e25663517877c32767e15a11eaf6a9a4efb8875c",
+    "desktop-04-Northern-alley.png": "e8529d7272e9660f91d6d706c8e75a02305b99875ad36d152cb437839cd9dea6",
+    "desktop-visible-train-at-road.png": "cc108da08b4f46d56dd22740b80357e4fe359262eaf9f0c340068880471d3dc5",
+    "desktop-06-Crossing-northern-gate.png": "b4ae06cda6e59d2b6fe304e4b38e7f09242b8f682806eca41653e41a5ff5aa15",
+    "desktop-07-Kosen-workshop-approach.png": "08505b01d914bf6715bd84f9126795040122d303ceed87172191b8d242e36d2e",
+    "desktop-08-North-east-approach.png": "e1c42aae1d1e33c14157769c7e013049ff1bc6a0dd4c5ab90b9bacce1b2b724c",
+    "desktop-09-East-residential-bend.png": "ea5fa0b2a1dcd3aae762ffcd3d7a39838467595db9d63b32f7a17d436a10a537",
+    "desktop-09-East-residential-bend-opposite.png": "c7fe0ebb2053a74a5b820da75404833dda756e58e5f21fe90082de769142288d",
+    "desktop-10-East-lane-middle.png": "b11606cd16a55dbd01965cc0cd088f91d4c65d32c2c90306da0845ab4dde3f1d",
+    "desktop-11-East-neck.png": "34f72125924fc88b61d1e28aad8e4d6b10ae2cb7c323b6504977d3fe8269ca70",
+    "desktop-12-Tada-porch.png": "cfc54472d886367de0489b0de4d87cf05e84a2ea7687444e993605f6af3c0d44",
+    "desktop-14-North-fruit-front.png": "7e7cc20d006aa20c7e40b013f8aa8108561295229b48fd4c1704dc630a8605f4",
+    "desktop-15-Komatsu-open-shop.png": "c75419fefbfb069a4d54e57dad53909017cefe0b91d6de0d8f3f89d530109573",
+    "desktop-17-North-market-turn.png": "1e363d8b59a1dbb6d1449795d8db224503c73c8403867c8083c5d5531e2b3580",
+    "desktop-pump-three-real-strokes.png": "1a5650a3a2d0e78b6cae560da9cb0c15a8c2171d243b6d88d5dab28431cbe6f4",
+    "desktop-19-Moriyama-pump-apron.png": "e3650b844efc00822341bcc9415736412fd5c714fddf807bb32d37476b385bc3",
+    "desktop-20-Moriyama-service-room.png": "3edb82e6128fdb392f233f0d26febe771d7a02d8ae4e165709c742db574234f1",
+    "desktop-21-Moriyama-bench-bay.png": "bc3d3b414d430c934e55414f2d3dab3d6a4d08533c1b8d6807c56961ce91b85b",
+    "desktop-23-West-north-lane.png": "08b1e071a41387ffef70ff06564f5209a731a75cf5841b6847049cc5d21911b3",
+    "desktop-24-Weaver-engawa.png": "7e4e2fa108e77df163ff31c6a2f437ccdb6a9c049a214b1c7a3786376a66f50d",
+    "desktop-26-North-west-bend.png": "5bc13b9901469269a4a62f4395147d7488efdced60f4929c4e51ca84116b5c15",
+    "desktop-26-North-west-bend-opposite.png": "0995cd979d539bfbf4f437451ac807d350e80fff13cbe66481083786b1d10cfd",
+    "desktop-27-West-rail-approach.png": "0ff1f29e6a7c5fe07936ccfccda826814c052c48965be2c1cde0aaccff4d7842",
+    "desktop-28-North-rail-forecourt.png": "8809cb585546904126e422bc35d23e2ffe37d9a1ae7366675dc55016b8ef745c",
+    "desktop-31-Aki-mixed-street.png": "ba440c394f0d2417d676be517a160b0fc73483de312bd35e793846a322210336",
+    "desktop-33-Hoshino-actual-public-counter.png": "8fd0770337d984af41c85de8dae25b0ba16d1d596b937005614eb542318af5b1",
+    "desktop-33-Hoshino-actual-public-counter-opposite.png": "98d25a9657f5c5d30c9221aba431d8941534ff72b9080a35a5ca29f961ccb9f7",
+    "desktop-35-Main-Aki-south-junction.png": "50e8f4ba6f99e654c176d9fb33238deabf991bdfcf787f9af9d91c26ef493626",
+    "desktop-36-Trade-market-spawn.png": "198640b4ea706c5924588af5a103b34f5a064e85b0c5505970817bd400c40afd",
+    "desktop-36-Trade-market-spawn-opposite.png": "2ac5fdf80f022007b595c8e0e2cbc739761d21999b7b4171d85e5ac14b9c3b15",
+    "desktop-37-Kitahashi-gate-map.png": "9853a8edd433b19f2a91bf32e9d3a2524f801772d288dcda0216e7d525b591e6",
+    "desktop-garden-4.png": "2828adbe5ba109a26d558df02565e9b96b68f28fa28a715bf8cce11d6e688757",
+    "desktop-garden-8.png": "c2e37f3749ae0a9c104e6ec269ef21597e42d59dff101794035631dbbfaeba58",
+    "desktop-garden-10.png": "b73948e78ef1a34d4ff7d72f61b65c46a507d6aa5b5d8de9cdb2c089d38c4f8d",
+    "desktop-garden-14.png": "f01a0194af74c28845977b79ef25c2d182138930b86dc667e748f3c92e899007",
+    "desktop-garden-17.png": "b65a2a81b4e1879ce2c0b4faa3bccd6baa2479d2bfe781fd80c6e352ceeab0e8",
+    "desktop-garden-20.png": "cfb5a216332f8e0369c6637f00f86cd8a6032a51a754005bf969162c352140ab",
+    "desktop-garden-24.png": "9a96e572a3a2720a64ba5146c16dcf23ff20daab0bbff7ebf0b5095096aef17c",
+    "desktop-63-East-market-front.png": "0e9f0fbc6d861c6dcaed8dea01cf466d18620d225e5a0de768f2c096afcce04c",
+    "desktop-64-Green-public-phone-booth.png": "7d75a56fcb1049d58afdc4b1e5d5025eeeb78eb88097390ebbfa45fd27ef8830",
+    "desktop-65-Trading-alley-centre.png": "91ded426d034346b4d5bdc8c4ecad4733116af4a50e59626dc8af670ca0080ed",
+    "desktop-65-Trading-alley-centre-opposite.png": "bd93a38779976634ae3af0d49f982eeedf4f7d3295b9b22008707703b66a9138",
+    "desktop-66-Second-street-shop.png": "25f65e19e3f1bd07eb380bcb10172d6336898ab877db8facc47a84db1be74e8a",
+    "desktop-67-Trading-alley-snack-machines.png": "254a8219f2027e48d9b0310457b04726ab1f9239bd2949adc2d8a71b37b75c9a",
+    "desktop-68-Merchant-alley-door.png": "e76366b737ff1730f1cb31b4004157cc159d279dd422f02065e2ece2383d3f81",
+    "desktop-69-Merchant-actual-tatami-interior.png": "2826acfe5dae909bcb08af2a800f6a3e24aa66cb9847a5eaf2ed6d5fcf07503a",
+    "desktop-69-Merchant-actual-tatami-interior-opposite.png": "c52aa33199588fc746c9f8cd33f50eb2cdf2297dff0890b0dc5df46fc22f80cb",
+    "desktop-71-East-trail-endpoint.png": "564978ad29a090806a24f01bebcc791d0aa2fcf0b9e827cc86a8056d23bc24de",
+    "desktop-71-East-trail-endpoint-opposite.png": "549fffc2d80bdac4ffe53953e120f8c9be617671098957cbc342e2aa2cddd875",
+    "desktop-72-Trade-alley-reverse.png": "a39e1c9c18112335604153b6adab6aecf964228bdaf0e2171f5ba1137e956bce",
+    "desktop-73-Return-central-lane.png": "d1c1c4596b459fa070a932c2a9e626f2cbb752844700521e1f1d7a767c6867de",
+    "desktop-uv-close-kyomanga-stucco-and-wood.png": "8ef6899a171eceab55af7df8e2db459e8130a5b980ba1a2d176cf8c54462aa40",
+    "desktop-uv-close-kyorest-physical-trim.png": "12c26e029124c9ca2cfa58fe26b0054c6c741d18c829bc7ef5c36d6d9723f4bb",
+    "desktop-uv-close-florist-real-metal-and-photo-atlas.png": "25d82702e11a9e692c30f30fa6b12986b15cfac460dc563050a4ae6b3d9f7079",
+    "desktop-uv-close-parked-sedan-exterior.png": "1a8c0aa8e11d22cf7f60d5a0676b7c2477cec0e203dd52ae3267b13d30bab0d7",
+    "desktop-uv-close-delivery-van-exterior.png": "103675000b0ce7710b4cdddf7b284a961519f9d1b0779bd37ef93dc4b121eae5",
+    "desktop-99-finish.png": "560a8f22572438a3375b31d00ec85756a63fc91e5d7562c4f69ad167c72a2e90"
+  },
+  "knownOpenVisualReview": [
+    {
+      "region": "Kosen workshop approach",
+      "file": "desktop-07-Kosen-workshop-approach.png",
+      "finding": "Actual public side-read P faces sheet-metal side wall at x6.6 ~0.57m from eye; giant close material view is poor visual coverage, not proven texture bug. Ordinary trusted E passed. Fine local conservative .26m collision path through rear/east detour ~20.52m connects hall, not yet actually walked.",
+      "proposedActualPath": [
+        [
+          5.8,
+          -33.2
+        ],
+        [
+          4.3,
+          -34.02
+        ],
+        [
+          4.3,
+          -37.77
+        ],
+        [
+          10.1,
+          -37.77
+        ],
+        [
+          10.09,
+          -31.95
+        ],
+        [
+          8.18,
+          -31.97
+        ],
+        [
+          8.18,
+          -33.5
+        ]
+      ]
+    },
+    {
+      "region": "Tada porch",
+      "file": "desktop-12-Tada-porch.png",
+      "finding": "Milky glass is visible reference optics limitation; exact new thin-glass source proof applied Hoshino and gate only. No asserted new geometry defect."
+    },
+    {
+      "region": "Komatsu open shop",
+      "file": "desktop-15-Komatsu-open-shop.png",
+      "finding": "Dark horizontal band exact first-opaque source ray proof 16/16 physically distinct store real shelf japanese_wooden_wall; adjacent wall/blue door resolved scanned plaster/painted. Irregular ceiling shading still targeted high-res review pending.",
+      "sourceRayProofSHA256": "fd82cf6c885f0cbf5b69fbc48ee8801bcc78d92cb1f9d32c3899885272c90826"
+    },
+    {
+      "region": "East lane middle",
+      "finding": "Ordinary camera frames only close wall; not usable whole facade visual proof."
+    },
+    {
+      "region": "Moriyama service room",
+      "file": "desktop-20-Moriyama-service-room.png",
+      "finding": "Strong mottled diagonal wall shading/ring geometry alias at ultra-low adaptive software resolution; no clear coplanar artifact; high-res diagnosis pending."
+    },
+    {
+      "region": "Hoshino actual public counter different interior camera",
+      "file": "desktop-33-Hoshino-actual-public-counter.png",
+      "photoSHA256": "8fd0770337d984af41c85de8dae25b0ba16d1d596b937005614eb542318af5b1",
+      "actualEyeXYZ": [
+        4.500378412150027,
+        1.6029109792560774,
+        6.477091925776385
+      ],
+      "actualFW": [
+        0.09404094253976769,
+        0.05418411202068232,
+        -0.994092743727044
+      ],
+      "finding": "Visible regular left window-adjacent wall-edge serration and diagonal mottling in adaptive ordinary 480 photo. Exact first opaque ray receiver is legacy/native owner245 E1 Hoshino Shashinkan west end party wall beige_wall_001 face13691, accepted native fine supplement group0, NOT imported and not previously rejected group2. x158 hits separate imported copper trim. Actual source base albedo almost constant and all 85/85 physical solar disk rays blocked on 17 sampled pixels. Bright near-edge pixels have lower current native fine E than adjacent darker pixels. Runtime direct-shadow leakage/edge sampling or other shader term is now a meaningful suspected cause, not yet proved by actual high-res shader ablation; visual review remains open.",
+      "sourceRayProofSHA256": "3b2fe76e35356c428bac56617463696c327368d25a1a5fbf14c3cab2071b573e",
+      "currentFieldSourceDiagnosisSHA256": "6624b1b3d1c0b7e5fa41ea0a549add971a41e64c835ea95dfe7afb80ad5a5c78"
+    }
+  ],
+  "ordinaryRailVisual": {
+    "file": "desktop-visible-train-at-road.png",
+    "nativeP": true,
+    "manual": "Actual wagon across center frame with visible door/windows; train passed source X near player; blocked and post-open walk proven."
+  },
+  "noHardVisibleDefectClaim": true,
+  "desktopTechnicalReceiptSHA256": "52769af366f96a4ab24314ded2d9efb484679f36894b8a52c706ee37cf9bc265",
+  "portraitRawReportSHA256": "23e7c666bf93d3cd2cf6dcd6bdf4395537fcebcf001602d9aaafcb6f4a72c5cb",
+  "functionalDesktopTechnicalPassed": true,
+  "functionalPortraitTechnicalPassed": true,
+  "currentFinalVisualAccepted": false
+}

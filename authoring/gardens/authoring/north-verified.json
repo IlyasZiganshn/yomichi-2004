@@ -1,0 +1,21 @@
+{
+  "architectureCuts": 154,
+  "geometryFaces": 50380,
+  "numberOfTrees": 17,
+  "sha256": "def47953a4c50676e0155bb5d34c9e2983660cf35dd4d69b6ae990ea25d8f8f6",
+  "verticesInArchitecture": 0,
+  "railEnvelopeIntersectingFaceAABB": 0,
+  "railEnvelope_m": {
+    "z": [
+      -31.48,
+      -28.42
+    ],
+    "y": [
+      0.14,
+      5.53
+    ]
+  },
+  "alphaExact": true,
+  "minimumColliderDistanceToLaneCenter_m": 3.2282788267414535,
+  "laneIntrusionVerticesUnder2p5m": 0
+}

@@ -1,0 +1,109 @@
+{
+  "ceiling": {
+    "first": {
+      "native-324/E1 Hoshino Shashinkan | ceiling twin tube fixture": 18,
+      "native-325/E1 Hoshino Shashinkan | unlit white fluorescent tube": 18,
+      "new/MAT_KK_Final_structure-upper_timber_in": 141,
+      "new/Scanned plaster": 1938
+    },
+    "first_pair_closer_than_8mm": {},
+    "glassLayerHistogram": {
+      "0": 2051,
+      "1": 4,
+      "2": 60
+    },
+    "glassPairsSeparatedByUnder8mm": 60,
+    "pairs_sub1p6mm": {
+      "new/MAT_KB_T_roof-tin_galv || new/MAT_KB_T_roof-tin_galv": 4,
+      "new/MAT_KB_T_roof-tin_roof_tin || new/MAT_KB_T_roof-tin_roof_tin": 536,
+      "new/MAT_KB_T_roof-tin_roof_tin || new/MAT_KK_Glass": 4,
+      "new/MAT_KK_Final_structure-upper_batten || new/MAT_KK_Final_structure-upper_clapboard": 1,
+      "new/MAT_KK_Final_structure-upper_clapboard || new/MAT_KK_Final_structure-upper_batten": 1,
+      "new/MAT_KK_Glass || new/MAT_KB_T_roof-tin_galv": 4,
+      "new/MAT_KK_Glass || new/MAT_KK_Glass": 60
+    },
+    "samples": 2115
+  },
+  "main_display": {
+    "first": {
+      "new/Hoshino fixed display / single actual dielectric surface": 336,
+      "new/MAT_KK_Final_facade-copper-crown_cu_brown": 6,
+      "new/MAT_KK_Final_facade-copper-crown_cu_dark": 16,
+      "new/MAT_KK_Final_facade-copper-crown_cu_green": 10,
+      "new/Scanned timber": 48
+    },
+    "first_pair_closer_than_8mm": {},
+    "glassLayerHistogram": {
+      "0": 48,
+      "1": 368
+    },
+    "glassPairsSeparatedByUnder8mm": 0,
+    "pairs_sub1p6mm": {
+      "new/MAT_KK_Final_facade-copper-crown_cu_green || new/MAT_KK_Final_facade-copper-crown_cu_brown": 6,
+      "new/MAT_KK_Final_facade-copper-crown_cu_green || new/MAT_KK_Final_facade-copper-crown_cu_dark": 16,
+      "new/MAT_KK_Final_facade-copper-crown_cu_green || new/MAT_KK_Final_facade-copper-crown_cu_green": 10
+    },
+    "samples": 416
+  },
+  "ordinary_entrance": {
+    "first": {
+      "clear": 28
+    },
+    "first_pair_closer_than_8mm": {},
+    "glassLayerHistogram": {
+      "0": 28
+    },
+    "glassPairsSeparatedByUnder8mm": 0,
+    "pairs_sub1p6mm": {},
+    "samples": 28
+  },
+  "visible_ground_copper": {
+    "first": {
+      "clear": 289,
+      "native-288/E1 Hoshino Shashinkan | family name and photo services edged substrate": 2700,
+      "native-330/E1 Hoshino Shashinkan | opening hours edged substrate": 23,
+      "native-331/E1 Hoshino Shashinkan | opening hours": 52,
+      "new/Hoshino fixed display / single actual dielectric surface": 5828,
+      "new/Hoshino transom / single actual frosted panel": 464,
+      "new/MAT_KK_Final_facade-copper-crown_cu_brown": 336,
+      "new/MAT_KK_Final_facade-copper-crown_cu_dark": 1617,
+      "new/MAT_KK_Final_facade-copper-crown_cu_green": 1892,
+      "new/MAT_KK_Final_facade-copper-ground_slat": 556,
+      "new/MAT_KK_Final_facade-tile-ground_cu_black": 55,
+      "new/Scanned timber": 1728
+    },
+    "first_pair_closer_than_8mm": {
+      "new/MAT_KK_Final_facade-copper-crown_cu_brown || new/MAT_KK_Final_facade-copper-crown_cu_brown": 70,
+      "new/MAT_KK_Final_facade-copper-crown_cu_brown || new/MAT_KK_Final_facade-copper-crown_cu_green": 11,
+      "new/MAT_KK_Final_facade-copper-crown_cu_dark || new/MAT_KK_Final_facade-copper-crown_cu_dark": 113,
+      "new/MAT_KK_Final_facade-copper-crown_cu_dark || new/MAT_KK_Final_facade-copper-crown_cu_green": 354,
+      "new/MAT_KK_Final_facade-copper-crown_cu_green || new/MAT_KK_Final_facade-copper-crown_cu_brown": 1,
+      "new/MAT_KK_Final_facade-copper-crown_cu_green || new/MAT_KK_Final_facade-copper-crown_cu_dark": 2,
+      "new/MAT_KK_Final_facade-copper-crown_cu_green || new/MAT_KK_Final_facade-copper-crown_cu_green": 314,
+      "new/MAT_KK_Final_facade-copper-crown_cu_green || new/MAT_KK_Final_facade-tile-ground_cu_black": 1,
+      "new/MAT_KK_Final_facade-tile-ground_cu_black || new/MAT_KK_Final_facade-copper-crown_cu_green": 9,
+      "new/MAT_KK_Final_facade-tile-ground_cu_black || new/MAT_KK_Final_facade-tile-ground_cu_black": 30
+    },
+    "glassLayerHistogram": {
+      "0": 9588,
+      "1": 5952
+    },
+    "glassPairsSeparatedByUnder8mm": 0,
+    "pairs_sub1p6mm": {
+      "new/MAT_KB_T_roof-tin_roof_tin || new/MAT_KB_T_roof-tin_roof_tin": 2,
+      "new/MAT_KK_Final_facade-copper-crown_cu_brown || new/MAT_KK_Final_facade-copper-crown_cu_brown": 1,
+      "new/MAT_KK_Final_facade-copper-crown_cu_brown || new/MAT_KK_Final_facade-copper-crown_cu_green": 1,
+      "new/MAT_KK_Final_facade-copper-crown_cu_dark || new/MAT_KK_Final_facade-copper-crown_cu_dark": 30,
+      "new/MAT_KK_Final_facade-copper-crown_cu_dark || new/MAT_KK_Final_facade-tile-ground_cu_black": 3,
+      "new/MAT_KK_Final_facade-copper-crown_cu_green || new/MAT_KK_Final_facade-copper-crown_cu_brown": 296,
+      "new/MAT_KK_Final_facade-copper-crown_cu_green || new/MAT_KK_Final_facade-copper-crown_cu_dark": 969,
+      "new/MAT_KK_Final_facade-copper-crown_cu_green || new/MAT_KK_Final_facade-copper-crown_cu_green": 801,
+      "new/MAT_KK_Final_facade-copper-crown_cu_green || new/MAT_KK_Final_facade-copper-ground_iron": 2,
+      "new/MAT_KK_Final_facade-copper-crown_cu_green || new/MAT_KK_Final_facade-tile-ground_cu_black": 12,
+      "new/MAT_KK_Final_facade-tile-ground_cu_black || new/MAT_KK_Final_facade-tile-ground_cu_black": 60,
+      "new/Scanned plaster || native-244/E1 Hoshino Shashinkan | west end party wall": 5,
+      "new/Scanned timber || new/Scanned timber": 2
+    },
+    "samples": 15540
+  }
+}

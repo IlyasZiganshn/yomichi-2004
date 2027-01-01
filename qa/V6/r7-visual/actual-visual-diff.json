@@ -1,0 +1,932 @@
+{
+  "scope": "Actual old matched frozen diagnostic PNGs against one actual new R7 runtime. Rendered visual manual inspection still mandatory. No universal Afterlight or zero-defect claim.",
+  "oldCrownShaderFixedSHA": "bf5e9988cbe58fdc1e9e170a1c34d49ea62103422ef127fe951152d386cb5503",
+  "r7CrownSHA": "8c4726d2457c10aa20ad09f597b22b5cacc0cadebf438fbacb1ca000bfc03a87",
+  "oldWallSHA": "c12c96b534f2f471a44109bd976f489f9e5430a49d300a6a7c8c592ff0f04e8a",
+  "r7WallSHA": "e9e7c2662b16bfb3875adda8beaed1f21bf270fd5e0e8ad46ae3ad9f600b673c",
+  "sourceRayProof": {
+    "scope": "same-camera actual source geometry independent ray first opaque hit; 4 subpixel rays per actual image pixel, target plate source faces exact, scene occluders included. No alpha mask texture lookup; actual final WebGL screenshot required. Does not claim absence of all visual defects.",
+    "baselineBeforePngSHA": "1be5fec9098c025c157e79fc180767684cfda0903e374a7c183716573e2594e7",
+    "baselineSkyCorrectedPngSHA": "bf5e9988cbe58fdc1e9e170a1c34d49ea62103422ef127fe951152d386cb5503",
+    "pose": [
+      -0.01534120128819809,
+      8.465674511749848,
+      1.4717849999999975,
+      0.6030000000000002
+    ],
+    "eyeXYZ": [
+      -0.01534120128819809,
+      1.605,
+      8.465674511749848
+    ],
+    "fovVerticalDegrees": 66,
+    "viewport": [
+      720,
+      480
+    ],
+    "fixedExposure": 1.028,
+    "targetFaces": 1217,
+    "roi": [
+      61,
+      96,
+      340,
+      171
+    ],
+    "raysPerPixel": 4,
+    "actualRayCount": 83700,
+    "rayMaxMeters": 8.294994466356654,
+    "worldBoundsOfAllRays": [
+      [
+        -0.01834120128819809,
+        1.602,
+        2.8750609276992503
+      ],
+      [
+        5.755290100049664,
+        8.460009639513343,
+        8.468674511749848
+      ]
+    ],
+    "old": {
+      "sourceHoshinoSHA": "1cc136286f76cc78722bf61962083f784795200c1aa02ddb024eda487b8c33c9",
+      "crownMatIds": [
+        617,
+        618,
+        619,
+        658,
+        659
+      ],
+      "ownerId": 2838,
+      "lastLegacyOwner": 2282,
+      "culledFacingLipProjectedTriangleAreaPx": 2550.6584313001204,
+      "frontFacingCapProjectedTriangleAreaPx": 10803.693444305363,
+      "targetBoundsPixel": [
+        [
+          64.68816225060428,
+          99.43553792727074
+        ],
+        [
+          336.207821852065,
+          167.03797596741296
+        ]
+      ],
+      "localOpaqueTriangles": 88565,
+      "firstHitSampleCount": 71588,
+      "subpixelClassAreasPx": {
+        "noHit": 3028.0,
+        "visibleDownLip": 465.0,
+        "visibleFrontCap": 8163.0,
+        "otherTargetPlate": 150.5,
+        "crownBackingOther": 9118.5,
+        "otherOpaque": 0.0
+      },
+      "firstVisibleDownLipAreaPx": 465.0,
+      "firstVisibleTargetPlateAreaPx": 8778.5,
+      "firstVisibleCrownAnyAreaPx": 17897.0
+    },
+    "r7": {
+      "sourceHoshinoSHA": "5a587e430e28d8d4e90c2733fb1036ee325432c96c6f8cdab0d05eb3b8315cb9",
+      "crownMatIds": [
+        617,
+        618,
+        619,
+        658,
+        659
+      ],
+      "ownerId": 2838,
+      "lastLegacyOwner": 2282,
+      "culledFacingLipProjectedTriangleAreaPx": 734.4500695287817,
+      "frontFacingCapProjectedTriangleAreaPx": 10785.158829149064,
+      "targetBoundsPixel": [
+        [
+          65.11662068823941,
+          100.09834260579322
+        ],
+        [
+          336.207821852065,
+          167.03797596741296
+        ]
+      ],
+      "localOpaqueTriangles": 88565,
+      "firstHitSampleCount": 71588,
+      "subpixelClassAreasPx": {
+        "noHit": 3028.0,
+        "visibleDownLip": 294.75,
+        "visibleFrontCap": 7924.5,
+        "otherTargetPlate": 58.75,
+        "crownBackingOther": 9619.0,
+        "otherOpaque": 0.0
+      },
+      "firstVisibleDownLipAreaPx": 294.75,
+      "firstVisibleTargetPlateAreaPx": 8278.0,
+      "firstVisibleCrownAnyAreaPx": 17897.0
+    },
+    "visibleDownLipFirstHitReduction": 0.3661290322580645,
+    "maskSHA256": "d87a367af94f2b4acf3cad3650cf37fac901777a139384ac6d2b4703889caf84"
+  },
+  "crownPhoto": {
+    "method": "7\u00d77 local median minus actual luma, image dark deficit threshold15/25; weighted by exact first visible copper material/plate source rays. Lost lip mask = old ray visible down-facing lip not same R7 ray; excludes sky, silhouette, unrelated buildings. Nonzero physical folded seams remain allowed.",
+    "allCommonCrown": {
+      "weightedVisibleAreaPx": 17897.0,
+      "beforeLumaQuantiles": [
+        39.2872,
+        81.0024,
+        94.46349000000005
+      ],
+      "r7LumaQuantiles": [
+        39.6442,
+        80.0024,
+        94.22019999999999
+      ],
+      "beforeDarkLocalDeficitQuantiles": [
+        0.0,
+        0.0,
+        32.29
+      ],
+      "r7DarkLocalDeficitQuantiles": [
+        0.0,
+        0.0,
+        18.647
+      ],
+      "beforeDarkDeficitGt15WeightedPixels": 1434.25,
+      "r7DarkDeficitGt15WeightedPixels": 1052.75,
+      "beforeDarkDeficitGt25WeightedPixels": 1314.75,
+      "r7DarkDeficitGt25WeightedPixels": 372.75,
+      "meanRGBAbs": 3.6661498202678287
+    },
+    "oldLipLostByThinning": {
+      "weightedVisibleAreaPx": 395.0,
+      "beforeLumaQuantiles": [
+        35.820699999999995,
+        83.3646,
+        93.14339999999999
+      ],
+      "r7LumaQuantiles": [
+        81.4276,
+        84.0706,
+        92.2924
+      ],
+      "beforeDarkLocalDeficitQuantiles": [
+        0.0,
+        1.3529999999999944,
+        55.213800000000006
+      ],
+      "r7DarkLocalDeficitQuantiles": [
+        0.0,
+        0.4344000000000108,
+        17.318899999999992
+      ],
+      "beforeDarkDeficitGt15WeightedPixels": 138.0,
+      "r7DarkDeficitGt15WeightedPixels": 19.5,
+      "beforeDarkDeficitGt25WeightedPixels": 137.25,
+      "r7DarkDeficitGt25WeightedPixels": 7.25,
+      "meanRGBAbs": 19.370675105485237
+    },
+    "remainingPhysicalLips": {
+      "weightedVisibleAreaPx": 294.75,
+      "beforeLumaQuantiles": [
+        83.26615,
+        86.2872,
+        94.4288
+      ],
+      "r7LumaQuantiles": [
+        82.7898,
+        85.5024,
+        95.1442
+      ],
+      "beforeDarkLocalDeficitQuantiles": [
+        0.0,
+        0.0,
+        7.080549999999981
+      ],
+      "r7DarkLocalDeficitQuantiles": [
+        0.0,
+        0.07219999999999516,
+        5.221410000000007
+      ],
+      "beforeDarkDeficitGt15WeightedPixels": 12.5,
+      "r7DarkDeficitGt15WeightedPixels": 0.75,
+      "beforeDarkDeficitGt25WeightedPixels": 9.25,
+      "r7DarkDeficitGt25WeightedPixels": 0.5,
+      "meanRGBAbs": 4.266892847045519
+    },
+    "commonNonLipControl": {
+      "weightedVisibleAreaPx": 17207.25,
+      "beforeLumaQuantiles": [
+        39.2872,
+        81.0024,
+        94.49759000000005
+      ],
+      "r7LumaQuantiles": [
+        39.6442,
+        80.0024,
+        94.22019999999999
+      ],
+      "beforeDarkLocalDeficitQuantiles": [
+        0.0,
+        0.0,
+        32.13725000000004
+      ],
+      "r7DarkLocalDeficitQuantiles": [
+        0.0,
+        0.0,
+        18.647
+      ],
+      "beforeDarkDeficitGt15WeightedPixels": 1283.75,
+      "r7DarkDeficitGt15WeightedPixels": 1032.5,
+      "beforeDarkDeficitGt25WeightedPixels": 1168.25,
+      "r7DarkDeficitGt25WeightedPixels": 365.0,
+      "meanRGBAbs": 3.295355155530373
+    },
+    "darkDeficitGt15ReductionOnLostLip": 0.8586956521739131,
+    "darkDeficitGt25ReductionOnLostLip": 0.9471766848816029,
+    "darkDeficitGt15ReductionWholeCommonCrown": 0.2659926791005752
+  },
+  "skyPhoto": {
+    "actualPredictedEastSeamSamples": 175,
+    "oldBroken": {
+      "P50P95Max": [
+        5.666666666666671,
+        86.5,
+        86.5
+      ]
+    },
+    "oldSkyShaderOnlyFixed": {
+      "P50P95Max": [
+        0.8333333333333428,
+        7.599999999999989,
+        17.833333333333314
+      ]
+    },
+    "r7": {
+      "P50P95Max": [
+        0.8333333333333428,
+        7.599999999999989,
+        17.833333333333314
+      ]
+    },
+    "noRecurringSeamSpikeGate": true
+  },
+  "wallPhoto": {
+    "method": "69 actual source-ray proven Aki legacy white plaster wall pixels (through same window), fixed FOV66, exact original normal witness camera. Adjacent vertical 4px sample jumps and second finite difference suppress general brightness changes; excludes adjacent wood, glass frames and sky.",
+    "sampleCount": 69,
+    "adjacentPairs": 65,
+    "sameWallTriples": 62,
+    "beforeLumaP25P50P95": [
+      34.919799999999995,
+      65.4866,
+      102.54919999999997
+    ],
+    "r7LumaP25P50P95": [
+      20.9238,
+      22.0642,
+      26.0666
+    ],
+    "beforeAdjVerticalAbsQuantiles": [
+      3.9277999999999977,
+      8.927799999999998,
+      35.47727999999999
+    ],
+    "r7AdjVerticalAbsQuantiles": [
+      0.21259999999999835,
+      0.9277999999999977,
+      3.25592
+    ],
+    "beforeHighPassQuantiles": [
+      3.0081750000000023,
+      8.819199999999995,
+      28.90031
+    ],
+    "r7HighPassQuantiles": [
+      0.2513000000000014,
+      0.6243500000000015,
+      2.873819999999999
+    ],
+    "adjacentMeanAbsReduction": 0.9185069336611256,
+    "highPassMeanAbsReduction": 0.9190684463055444,
+    "samples": [
+      {
+        "pixel": [
+          570,
+          75
+        ],
+        "exactSourceFace": 13701,
+        "beforeLuma": 22.8596,
+        "r7Luma": 25.999999999999996
+      },
+      {
+        "pixel": [
+          570,
+          79
+        ],
+        "exactSourceFace": 13701,
+        "beforeLuma": 21.0722,
+        "r7Luma": 26.0682
+      },
+      {
+        "pixel": [
+          570,
+          83
+        ],
+        "exactSourceFace": 13701,
+        "beforeLuma": 17.927799999999998,
+        "r7Luma": 23.711199999999998
+      },
+      {
+        "pixel": [
+          570,
+          87
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 33.779399999999995,
+        "r7Luma": 23.711199999999998
+      },
+      {
+        "pixel": [
+          570,
+          91
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 43.132400000000004,
+        "r7Luma": 21.996
+      },
+      {
+        "pixel": [
+          570,
+          95
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 23.064200000000003,
+        "r7Luma": 23.9238
+      },
+      {
+        "pixel": [
+          570,
+          99
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 48.77539999999999,
+        "r7Luma": 22.996
+      },
+      {
+        "pixel": [
+          570,
+          103
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 25.9238,
+        "r7Luma": 21.996
+      },
+      {
+        "pixel": [
+          570,
+          107
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 37.992,
+        "r7Luma": 20.996000000000002
+      },
+      {
+        "pixel": [
+          570,
+          111
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 46.7754,
+        "r7Luma": 20.996000000000002
+      },
+      {
+        "pixel": [
+          570,
+          115
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 17.9238,
+        "r7Luma": 21.9238
+      },
+      {
+        "pixel": [
+          570,
+          119
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 53.9158,
+        "r7Luma": 20.9238
+      },
+      {
+        "pixel": [
+          570,
+          123
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 34.919799999999995,
+        "r7Luma": 20.9238
+      },
+      {
+        "pixel": [
+          570,
+          127
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 49.9158,
+        "r7Luma": 20.9238
+      },
+      {
+        "pixel": [
+          570,
+          131
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 53.843599999999995,
+        "r7Luma": 21.851599999999998
+      },
+      {
+        "pixel": [
+          570,
+          135
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 32.919799999999995,
+        "r7Luma": 23.136400000000002
+      },
+      {
+        "pixel": [
+          570,
+          139
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 61.7714,
+        "r7Luma": 23.136400000000002
+      },
+      {
+        "pixel": [
+          570,
+          143
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 32.779399999999995,
+        "r7Luma": 23.136400000000002
+      },
+      {
+        "pixel": [
+          570,
+          147
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 60.77139999999999,
+        "r7Luma": 23.136400000000002
+      },
+      {
+        "pixel": [
+          570,
+          151
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 56.843599999999995,
+        "r7Luma": 22.9238
+      },
+      {
+        "pixel": [
+          570,
+          155
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 53.9158,
+        "r7Luma": 26.0642
+      },
+      {
+        "pixel": [
+          570,
+          159
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 66.69919999999999,
+        "r7Luma": 24.1364
+      },
+      {
+        "pixel": [
+          570,
+          163
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 32.992,
+        "r7Luma": 29.064200000000003
+      },
+      {
+        "pixel": [
+          570,
+          167
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 68.9118,
+        "r7Luma": 25.136400000000002
+      },
+      {
+        "pixel": [
+          580,
+          75
+        ],
+        "exactSourceFace": 13701,
+        "beforeLuma": 18.7192,
+        "r7Luma": 25.927799999999998
+      },
+      {
+        "pixel": [
+          580,
+          79
+        ],
+        "exactSourceFace": 13701,
+        "beforeLuma": 15.931799999999999,
+        "r7Luma": 24.0682
+      },
+      {
+        "pixel": [
+          580,
+          83
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 33.779399999999995,
+        "r7Luma": 20.7834
+      },
+      {
+        "pixel": [
+          580,
+          87
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 65.4866,
+        "r7Luma": 20.996000000000002
+      },
+      {
+        "pixel": [
+          580,
+          91
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 53.843599999999995,
+        "r7Luma": 21.7834
+      },
+      {
+        "pixel": [
+          580,
+          95
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 61.8436,
+        "r7Luma": 21.996
+      },
+      {
+        "pixel": [
+          580,
+          99
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 68.05619999999999,
+        "r7Luma": 22.7112
+      },
+      {
+        "pixel": [
+          580,
+          103
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 45.8476,
+        "r7Luma": 21.7112
+      },
+      {
+        "pixel": [
+          580,
+          107
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 69.69919999999999,
+        "r7Luma": 20.9238
+      },
+      {
+        "pixel": [
+          580,
+          111
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 58.8436,
+        "r7Luma": 20.9238
+      },
+      {
+        "pixel": [
+          580,
+          115
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 67.7714,
+        "r7Luma": 22.136400000000002
+      },
+      {
+        "pixel": [
+          580,
+          119
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 73.9118,
+        "r7Luma": 21.1364
+      },
+      {
+        "pixel": [
+          580,
+          123
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 62.69919999999999,
+        "r7Luma": 21.851599999999998
+      },
+      {
+        "pixel": [
+          580,
+          127
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 77.7674,
+        "r7Luma": 22.0642
+      },
+      {
+        "pixel": [
+          580,
+          131
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 65.9118,
+        "r7Luma": 22.8516
+      },
+      {
+        "pixel": [
+          580,
+          135
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 78.83959999999999,
+        "r7Luma": 24.0642
+      },
+      {
+        "pixel": [
+          580,
+          139
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 79.83959999999999,
+        "r7Luma": 24.0642
+      },
+      {
+        "pixel": [
+          580,
+          143
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 73.9118,
+        "r7Luma": 26.0642
+      },
+      {
+        "pixel": [
+          580,
+          147
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 85.9078,
+        "r7Luma": 24.1364
+      },
+      {
+        "pixel": [
+          580,
+          151
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 78.7674,
+        "r7Luma": 27.991999999999997
+      },
+      {
+        "pixel": [
+          580,
+          155
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 87.6952,
+        "r7Luma": 25.136400000000002
+      },
+      {
+        "pixel": [
+          580,
+          159
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 82.4826,
+        "r7Luma": 26.0642
+      },
+      {
+        "pixel": [
+          580,
+          163
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 84.6952,
+        "r7Luma": 25.136400000000002
+      },
+      {
+        "pixel": [
+          580,
+          167
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 90.62299999999999,
+        "r7Luma": 26.1364
+      },
+      {
+        "pixel": [
+          590,
+          75
+        ],
+        "exactSourceFace": 13701,
+        "beforeLuma": 19.8596,
+        "r7Luma": 21.9278
+      },
+      {
+        "pixel": [
+          590,
+          79
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 31.7834,
+        "r7Luma": 22.855600000000003
+      },
+      {
+        "pixel": [
+          590,
+          83
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 78.91179999999999,
+        "r7Luma": 20.0682
+      },
+      {
+        "pixel": [
+          590,
+          87
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 84.6952,
+        "r7Luma": 19.783399999999997
+      },
+      {
+        "pixel": [
+          590,
+          91
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 82.7674,
+        "r7Luma": 19.783399999999997
+      },
+      {
+        "pixel": [
+          590,
+          95
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 89.76740000000001,
+        "r7Luma": 20.996000000000002
+      },
+      {
+        "pixel": [
+          590,
+          99
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 85.7674,
+        "r7Luma": 20.711199999999998
+      },
+      {
+        "pixel": [
+          590,
+          103
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 84.7674,
+        "r7Luma": 20.9238
+      },
+      {
+        "pixel": [
+          590,
+          107
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 89.623,
+        "r7Luma": 20.9238
+      },
+      {
+        "pixel": [
+          590,
+          111
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 88.97999999999999,
+        "r7Luma": 21.851599999999998
+      },
+      {
+        "pixel": [
+          590,
+          115
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 95.6952,
+        "r7Luma": 19.9238
+      },
+      {
+        "pixel": [
+          590,
+          119
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 93.9078,
+        "r7Luma": 20.8516
+      },
+      {
+        "pixel": [
+          590,
+          123
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 94.8356,
+        "r7Luma": 21.1364
+      },
+      {
+        "pixel": [
+          590,
+          127
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 96.76339999999999,
+        "r7Luma": 20.8516
+      },
+      {
+        "pixel": [
+          590,
+          131
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 99.7634,
+        "r7Luma": 20.8516
+      },
+      {
+        "pixel": [
+          590,
+          135
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 104.69119999999998,
+        "r7Luma": 23.136400000000002
+      },
+      {
+        "pixel": [
+          590,
+          139
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 104.40639999999999,
+        "r7Luma": 23.136400000000002
+      },
+      {
+        "pixel": [
+          590,
+          143
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 105.619,
+        "r7Luma": 23.2086
+      },
+      {
+        "pixel": [
+          590,
+          147
+        ],
+        "exactSourceFace": 13700,
+        "beforeLuma": 106.619,
+        "r7Luma": 23.2086
+      },
+      {
+        "pixel": [
+          590,
+          151
+        ],
+        "exactSourceFace": 13755,
+        "beforeLuma": 20.2808,
+        "r7Luma": 20.2808
+      },
+      {
+        "pixel": [
+          600,
+          79
+        ],
+        "exactSourceFace": 13755,
+        "beforeLuma": 10.647,
+        "r7Luma": 19.068199999999997
+      }
+    ]
+  },
+  "visualGateNeedsManualActualImageReview": true
+}

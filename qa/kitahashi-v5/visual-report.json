@@ -1,0 +1,4286 @@
+{
+  "originalReportSHA256": "956725d97ae9f3c5996a2fa3577ff806d342c303c255f2db0eda4963a00c5954",
+  "localFilesystemPathPrefixesRemoved": true,
+  "report": {
+    "viewport": [
+      672,
+      378
+    ],
+    "renderer": "Chromium WebGL2 SwiftShader (software texture tier; not user hardware)",
+    "surfaceMode": "district-sh-only",
+    "ordinary": {
+      "start": {
+        "player": {
+          "x": 10.6,
+          "y": 1.605,
+          "z": 23.95,
+          "yaw": 1.5685
+        },
+        "lost": 0,
+        "input": [],
+        "playing": true
+      },
+      "after": {
+        "player": {
+          "x": 10.965999035020053,
+          "y": 1.6107263179523625,
+          "z": 23.949159545131717,
+          "yaw": 1.5685
+        },
+        "lost": 0,
+        "input": [
+          [
+            "KeyW",
+            true
+          ]
+        ],
+        "playing": true
+      },
+      "moveMetres": 0.36599999999999405,
+      "readySeconds": 4.909,
+      "heldSeconds": 0.22497024399945076,
+      "image": {
+        "dimensions": [
+          672,
+          378
+        ],
+        "bytes": 533324,
+        "sha256": "bab1a18378e24838ccdc1e439d364a7aeb42667ddc08e6fd1039a0a70791886c"
+      }
+    },
+    "candidate": [
+      {
+        "view": "gate",
+        "camera": [
+          12.25,
+          23.95,
+          1.57,
+          -0.04
+        ],
+        "matchedOldScene": true,
+        "lockedExposure": 1.028,
+        "deviceTier": {
+          "gpuFormat": "ETC2/EAC",
+          "gpuTextures": 700,
+          "blockBytes": 52751696,
+          "transferPageBytes": 30633288,
+          "maxTextureEdge": 384,
+          "softwareTier": true,
+          "sharedFallbackTextures": 0
+        },
+        "image": {
+          "dimensions": [
+            672,
+            378
+          ],
+          "bytes": 481828,
+          "sha256": "af546ff2c137edbd589ffc78bbe14b7e5093c152a775f6d6289ca4cd4651497b"
+        },
+        "drawSeconds": 8.541,
+        "renderer": {
+          "frames": 2,
+          "waitedFrames": 0,
+          "hdr": true,
+          "tris": 406979,
+          "bytes": 34186236,
+          "visibleTris": 18526,
+          "spatialCells": 2587,
+          "mirrors": {
+            "pixels": 0,
+            "fullPixels": 0,
+            "renderedPlanes": 0,
+            "reusedPlanes": 0,
+            "selected": 0
+          },
+          "staticCulling": {
+            "submitted": 18526,
+            "overdrawAvoided": 0,
+            "importOcclusionAvoided": 191,
+            "visiblePackets": 659,
+            "jsDrawCalls": 1,
+            "solidCones": 0,
+            "multi": true
+          },
+          "fb": [
+            672,
+            378
+          ],
+          "display": [
+            672,
+            378
+          ],
+          "hdrSamples": 1,
+          "displayAllocations": 1,
+          "resident": {
+            "draws": 2,
+            "shadowFrames": 1,
+            "triangles": 19422,
+            "joints": 66,
+            "vertexCount": 10753,
+            "probes": [
+              14,
+              15,
+              16,
+              10
+            ],
+            "x": 16.05,
+            "z": 24.72,
+            "y": 0.03345763612942874,
+            "yaw": 1.52,
+            "velocity": 0,
+            "clip": "idle",
+            "clock": 0.4,
+            "prev": "idle",
+            "prevClock": 0.4,
+            "blend": 1,
+            "routeIndex": 0,
+            "totalDistance": 0,
+            "talking": false,
+            "spoken": 0,
+            "wait": 1.6,
+            "halted": 0,
+            "blocked": 0
+          },
+          "photographer": {
+            "draws": 0,
+            "shadows": 1,
+            "joints": 9,
+            "triangles": 18950,
+            "probeIds": [
+              147
+            ],
+            "x": 6.17,
+            "y": 0.145,
+            "z": 4.96,
+            "yaw": -1.5707963267948966,
+            "time": 0,
+            "gaze": -0.14,
+            "lookDown": 0.14,
+            "notice": 0,
+            "job": "work",
+            "since": 99,
+            "visits": 0,
+            "ask": 0,
+            "accepted": 0
+          },
+          "crossing": {
+            "opaque": 0,
+            "glass": 0,
+            "shadow": 41024,
+            "last": [],
+            "frames": 1,
+            "sourceEquipment": {
+              "fixedMasts": 2,
+              "fixedDriveBoxes": 4,
+              "workingArms": 4,
+              "warningLenses": 4,
+              "directionArrows": 4
+            }
+          },
+          "imports": {
+            "models": 128,
+            "instances": 633,
+            "peakLoads": 4,
+            "loadMs": 1269,
+            "modelDecodedBytes": 95440236,
+            "textureStorage": {
+              "gpuFormat": "ETC2/EAC",
+              "gpuTextures": 700,
+              "blockBytes": 52751696,
+              "transferPageBytes": 30633288,
+              "maxTextureEdge": 384,
+              "softwareTier": true,
+              "sharedFallbackTextures": 0
+            },
+            "surfaceIrradiance": {
+              "active": false,
+              "rows": 0,
+              "matchedRows": 0,
+              "vertices": 0,
+              "bytes": 8,
+              "width": 1,
+              "height": 1,
+              "slot": 16,
+              "texelsPerVertex": 2
+            },
+            "primitives": 719,
+            "totalTriangles": 2347000,
+            "visibleTriangles": 941409,
+            "drawCalls": 327,
+            "visibility": {
+              "polygons": 9042,
+              "eligible": 333,
+              "covered": 684,
+              "contributed": 96,
+              "frustum": 944946,
+              "rejected": 740,
+              "packetRejected": 6088,
+              "packCalls": 53,
+              "enabled": true,
+              "opaqueFast": true,
+              "shaderSpecialized": true
+            },
+            "shadowDraws": 1525,
+            "shadowSize": 2048,
+            "shadowFarSize": 1024,
+            "shadowAtlas": [
+              2048,
+              3072
+            ],
+            "shadowNearTriangles": 2348176,
+            "shadowFarTriangles": 2339566,
+            "shadowNearDraws": 850,
+            "shadowFarDraws": 675,
+            "irradianceProbes": 160,
+            "rangeAwareGGX": true,
+            "transmittingPrimitives": 44,
+            "reflectionCaptures": 160,
+            "textures": 1094,
+            "bounds": [
+              [
+                -146.85050245892904,
+                -0.2549999952316284,
+                -143
+              ],
+              [
+                164.26160146802738,
+                18.23341178894043,
+                104
+              ]
+            ]
+          },
+          "frameTiming": {
+            "samples": 0,
+            "ema": 0,
+            "latest": 0,
+            "cpuMs": {
+              "shadow": 0.20000000018626451,
+              "mirrors": 0.09999999962747097,
+              "main": 14.800000000745058,
+              "post": 0.19999999925494194
+            },
+            "gpuMs": {},
+            "querySupport": true
+          },
+          "contextLost": false,
+          "glError": 0
+        }
+      },
+      {
+        "view": "aki",
+        "camera": [
+          -0.28,
+          14.15,
+          0.035,
+          0.051
+        ],
+        "matchedOldScene": true,
+        "lockedExposure": 1.028,
+        "deviceTier": {
+          "gpuFormat": "ETC2/EAC",
+          "gpuTextures": 700,
+          "blockBytes": 52751696,
+          "transferPageBytes": 30633288,
+          "maxTextureEdge": 384,
+          "softwareTier": true,
+          "sharedFallbackTextures": 0
+        },
+        "image": {
+          "dimensions": [
+            672,
+            378
+          ],
+          "bytes": 508483,
+          "sha256": "e5bf0196c6e6495b8959e3ffe5846c3827979d61eb5114f1ceefd17024bac86b"
+        },
+        "drawSeconds": 4.401,
+        "renderer": {
+          "frames": 3,
+          "waitedFrames": 0,
+          "hdr": true,
+          "tris": 406979,
+          "bytes": 34186236,
+          "visibleTris": 65272,
+          "spatialCells": 2587,
+          "mirrors": {
+            "pixels": 11800,
+            "fullPixels": 153920,
+            "renderedPlanes": 2,
+            "reusedPlanes": 0,
+            "selected": 2
+          },
+          "staticCulling": {
+            "submitted": 65221,
+            "overdrawAvoided": 6946,
+            "importOcclusionAvoided": 5313,
+            "visiblePackets": 212,
+            "jsDrawCalls": 1,
+            "solidCones": 18,
+            "multi": true
+          },
+          "fb": [
+            672,
+            378
+          ],
+          "display": [
+            672,
+            378
+          ],
+          "hdrSamples": 1,
+          "displayAllocations": 1,
+          "resident": {
+            "draws": 2,
+            "shadowFrames": 1,
+            "triangles": 19422,
+            "joints": 66,
+            "vertexCount": 10753,
+            "probes": [
+              14,
+              15,
+              16,
+              10
+            ],
+            "x": 16.05,
+            "z": 24.72,
+            "y": 0.03345763612942874,
+            "yaw": 1.52,
+            "velocity": 0,
+            "clip": "idle",
+            "clock": 0.4,
+            "prev": "idle",
+            "prevClock": 0.4,
+            "blend": 1,
+            "routeIndex": 0,
+            "totalDistance": 0,
+            "talking": false,
+            "spoken": 0,
+            "wait": 1.6,
+            "halted": 0,
+            "blocked": 0
+          },
+          "photographer": {
+            "draws": 1,
+            "shadows": 1,
+            "joints": 9,
+            "triangles": 18950,
+            "probeIds": [
+              147
+            ],
+            "x": 6.17,
+            "y": 0.145,
+            "z": 4.96,
+            "yaw": -1.5707963267948966,
+            "time": 0,
+            "gaze": -0.14,
+            "lookDown": 0.14,
+            "notice": 0,
+            "job": "work",
+            "since": 99,
+            "visits": 0,
+            "ask": 0,
+            "accepted": 0
+          },
+          "crossing": {
+            "opaque": 44336,
+            "glass": 0,
+            "shadow": 41024,
+            "last": [],
+            "frames": 1,
+            "sourceEquipment": {
+              "fixedMasts": 2,
+              "fixedDriveBoxes": 4,
+              "workingArms": 4,
+              "warningLenses": 4,
+              "directionArrows": 4
+            }
+          },
+          "imports": {
+            "models": 128,
+            "instances": 633,
+            "peakLoads": 4,
+            "loadMs": 1269,
+            "modelDecodedBytes": 95440236,
+            "textureStorage": {
+              "gpuFormat": "ETC2/EAC",
+              "gpuTextures": 700,
+              "blockBytes": 52751696,
+              "transferPageBytes": 30633288,
+              "maxTextureEdge": 384,
+              "softwareTier": true,
+              "sharedFallbackTextures": 0
+            },
+            "surfaceIrradiance": {
+              "active": false,
+              "rows": 0,
+              "matchedRows": 0,
+              "vertices": 0,
+              "bytes": 8,
+              "width": 1,
+              "height": 1,
+              "slot": 16,
+              "texelsPerVertex": 2
+            },
+            "primitives": 719,
+            "totalTriangles": 2347000,
+            "visibleTriangles": 936285,
+            "drawCalls": 315,
+            "visibility": {
+              "polygons": 9042,
+              "eligible": 293,
+              "covered": 475,
+              "contributed": 47,
+              "frustum": 1125576,
+              "rejected": 188560,
+              "packetRejected": 3218,
+              "packCalls": 43,
+              "enabled": true,
+              "opaqueFast": true,
+              "shaderSpecialized": true
+            },
+            "shadowDraws": 1525,
+            "shadowSize": 2048,
+            "shadowFarSize": 1024,
+            "shadowAtlas": [
+              2048,
+              3072
+            ],
+            "shadowNearTriangles": 2348176,
+            "shadowFarTriangles": 2339566,
+            "shadowNearDraws": 850,
+            "shadowFarDraws": 675,
+            "irradianceProbes": 160,
+            "rangeAwareGGX": true,
+            "transmittingPrimitives": 44,
+            "reflectionCaptures": 160,
+            "textures": 1094,
+            "bounds": [
+              [
+                -146.85050245892904,
+                -0.2549999952316284,
+                -143
+              ],
+              [
+                164.26160146802738,
+                18.23341178894043,
+                104
+              ]
+            ]
+          },
+          "frameTiming": {
+            "samples": 1,
+            "ema": 8524.5,
+            "latest": 8524.5,
+            "cpuMs": {
+              "shadow": 0.20000000018626451,
+              "mirrors": 20.59999999962747,
+              "main": 18.300000000745058,
+              "post": 0.19999999925494194
+            },
+            "gpuMs": {
+              "shadow": 0.000861,
+              "mirrors": 0.00029,
+              "main": 2686.262954,
+              "post": 3.910286
+            },
+            "querySupport": true
+          },
+          "contextLost": false,
+          "glError": 0
+        }
+      },
+      {
+        "view": "merchant",
+        "camera": [
+          56.1921917359,
+          18.8116410321,
+          0.22558,
+          -0.044
+        ],
+        "matchedOldScene": true,
+        "lockedExposure": 1.028,
+        "deviceTier": {
+          "gpuFormat": "ETC2/EAC",
+          "gpuTextures": 700,
+          "blockBytes": 52751696,
+          "transferPageBytes": 30633288,
+          "maxTextureEdge": 384,
+          "softwareTier": true,
+          "sharedFallbackTextures": 0
+        },
+        "image": {
+          "dimensions": [
+            672,
+            378
+          ],
+          "bytes": 206025,
+          "sha256": "53d97e246de5885387077b8d8eb44a2148e0c96a4f34bdebc9ebae6de4d7c63a"
+        },
+        "drawSeconds": 1.674,
+        "renderer": {
+          "frames": 4,
+          "waitedFrames": 0,
+          "hdr": true,
+          "tris": 406979,
+          "bytes": 34186236,
+          "visibleTris": 23413,
+          "spatialCells": 2587,
+          "mirrors": {
+            "pixels": 11800,
+            "fullPixels": 153920,
+            "renderedPlanes": 2,
+            "reusedPlanes": 0,
+            "selected": 0
+          },
+          "staticCulling": {
+            "submitted": 23413,
+            "overdrawAvoided": 0,
+            "importOcclusionAvoided": 50,
+            "visiblePackets": 648,
+            "jsDrawCalls": 1,
+            "solidCones": 0,
+            "multi": true
+          },
+          "fb": [
+            672,
+            378
+          ],
+          "display": [
+            672,
+            378
+          ],
+          "hdrSamples": 1,
+          "displayAllocations": 1,
+          "resident": {
+            "draws": 2,
+            "shadowFrames": 1,
+            "triangles": 19422,
+            "joints": 66,
+            "vertexCount": 10753,
+            "probes": [
+              14,
+              15,
+              16,
+              10
+            ],
+            "x": 16.05,
+            "z": 24.72,
+            "y": 0.03345763612942874,
+            "yaw": 1.52,
+            "velocity": 0,
+            "clip": "idle",
+            "clock": 0.4,
+            "prev": "idle",
+            "prevClock": 0.4,
+            "blend": 1,
+            "routeIndex": 0,
+            "totalDistance": 0,
+            "talking": false,
+            "spoken": 0,
+            "wait": 1.6,
+            "halted": 0,
+            "blocked": 0
+          },
+          "photographer": {
+            "draws": 1,
+            "shadows": 1,
+            "joints": 9,
+            "triangles": 18950,
+            "probeIds": [
+              147
+            ],
+            "x": 6.17,
+            "y": 0.145,
+            "z": 4.96,
+            "yaw": -1.5707963267948966,
+            "time": 0,
+            "gaze": -0.14,
+            "lookDown": 0.14,
+            "notice": 0,
+            "job": "work",
+            "since": 99,
+            "visits": 0,
+            "ask": 0,
+            "accepted": 0
+          },
+          "crossing": {
+            "opaque": 0,
+            "glass": 0,
+            "shadow": 41024,
+            "last": [],
+            "frames": 1,
+            "sourceEquipment": {
+              "fixedMasts": 2,
+              "fixedDriveBoxes": 4,
+              "workingArms": 4,
+              "warningLenses": 4,
+              "directionArrows": 4
+            }
+          },
+          "imports": {
+            "models": 128,
+            "instances": 633,
+            "peakLoads": 4,
+            "loadMs": 1269,
+            "modelDecodedBytes": 95440236,
+            "textureStorage": {
+              "gpuFormat": "ETC2/EAC",
+              "gpuTextures": 700,
+              "blockBytes": 52751696,
+              "transferPageBytes": 30633288,
+              "maxTextureEdge": 384,
+              "softwareTier": true,
+              "sharedFallbackTextures": 0
+            },
+            "surfaceIrradiance": {
+              "active": false,
+              "rows": 0,
+              "matchedRows": 0,
+              "vertices": 0,
+              "bytes": 8,
+              "width": 1,
+              "height": 1,
+              "slot": 16,
+              "texelsPerVertex": 2
+            },
+            "primitives": 719,
+            "totalTriangles": 2347000,
+            "visibleTriangles": 259876,
+            "drawCalls": 113,
+            "visibility": {
+              "polygons": 9042,
+              "eligible": 93,
+              "covered": 1132,
+              "contributed": 48,
+              "frustum": 398316,
+              "rejected": 28542,
+              "packetRejected": 111440,
+              "packCalls": 13,
+              "enabled": true,
+              "opaqueFast": true,
+              "shaderSpecialized": true
+            },
+            "shadowDraws": 1525,
+            "shadowSize": 2048,
+            "shadowFarSize": 1024,
+            "shadowAtlas": [
+              2048,
+              3072
+            ],
+            "shadowNearTriangles": 2348176,
+            "shadowFarTriangles": 2339566,
+            "shadowNearDraws": 850,
+            "shadowFarDraws": 675,
+            "irradianceProbes": 160,
+            "rangeAwareGGX": true,
+            "transmittingPrimitives": 44,
+            "reflectionCaptures": 160,
+            "textures": 1094,
+            "bounds": [
+              [
+                -146.85050245892904,
+                -0.2549999952316284,
+                -143
+              ],
+              [
+                164.26160146802738,
+                18.23341178894043,
+                104
+              ]
+            ]
+          },
+          "frameTiming": {
+            "samples": 2,
+            "ema": 7411.182000000152,
+            "latest": 4401.100000000559,
+            "cpuMs": {
+              "shadow": 0,
+              "mirrors": 0.09999999962747097,
+              "main": 9.5,
+              "post": 0.10000000055879354
+            },
+            "gpuMs": {
+              "shadow": 0.000631,
+              "mirrors": 684.315231,
+              "main": 3634.819759,
+              "post": 8.517183
+            },
+            "querySupport": true
+          },
+          "contextLost": false,
+          "glError": 0
+        }
+      },
+      {
+        "view": "north",
+        "camera": [
+          1.75,
+          -57.5,
+          0.0,
+          -0.04
+        ],
+        "matchedOldScene": true,
+        "lockedExposure": 1.028,
+        "deviceTier": {
+          "gpuFormat": "ETC2/EAC",
+          "gpuTextures": 700,
+          "blockBytes": 52751696,
+          "transferPageBytes": 30633288,
+          "maxTextureEdge": 384,
+          "softwareTier": true,
+          "sharedFallbackTextures": 0
+        },
+        "image": {
+          "dimensions": [
+            672,
+            378
+          ],
+          "bytes": 474045,
+          "sha256": "dc5aab500ea25d8df4f4294de524e3ea9daf7fe371ebfe2cef6e7796c9e7e18e"
+        },
+        "drawSeconds": 1.04,
+        "renderer": {
+          "frames": 5,
+          "waitedFrames": 0,
+          "hdr": true,
+          "tris": 406979,
+          "bytes": 34186236,
+          "visibleTris": 2882,
+          "spatialCells": 2587,
+          "mirrors": {
+            "pixels": 11800,
+            "fullPixels": 153920,
+            "renderedPlanes": 2,
+            "reusedPlanes": 0,
+            "selected": 0
+          },
+          "staticCulling": {
+            "submitted": 2882,
+            "overdrawAvoided": 0,
+            "importOcclusionAvoided": 22,
+            "visiblePackets": 293,
+            "jsDrawCalls": 1,
+            "solidCones": 2,
+            "multi": true
+          },
+          "fb": [
+            672,
+            378
+          ],
+          "display": [
+            672,
+            378
+          ],
+          "hdrSamples": 1,
+          "displayAllocations": 1,
+          "resident": {
+            "draws": 2,
+            "shadowFrames": 1,
+            "triangles": 19422,
+            "joints": 66,
+            "vertexCount": 10753,
+            "probes": [
+              14,
+              15,
+              16,
+              10
+            ],
+            "x": 16.05,
+            "z": 24.72,
+            "y": 0.03345763612942874,
+            "yaw": 1.52,
+            "velocity": 0,
+            "clip": "idle",
+            "clock": 0.4,
+            "prev": "idle",
+            "prevClock": 0.4,
+            "blend": 1,
+            "routeIndex": 0,
+            "totalDistance": 0,
+            "talking": false,
+            "spoken": 0,
+            "wait": 1.6,
+            "halted": 0,
+            "blocked": 0
+          },
+          "photographer": {
+            "draws": 1,
+            "shadows": 1,
+            "joints": 9,
+            "triangles": 18950,
+            "probeIds": [
+              147
+            ],
+            "x": 6.17,
+            "y": 0.145,
+            "z": 4.96,
+            "yaw": -1.5707963267948966,
+            "time": 0,
+            "gaze": -0.14,
+            "lookDown": 0.14,
+            "notice": 0,
+            "job": "work",
+            "since": 99,
+            "visits": 0,
+            "ask": 0,
+            "accepted": 0
+          },
+          "crossing": {
+            "opaque": 0,
+            "glass": 0,
+            "shadow": 41024,
+            "last": [],
+            "frames": 1,
+            "sourceEquipment": {
+              "fixedMasts": 2,
+              "fixedDriveBoxes": 4,
+              "workingArms": 4,
+              "warningLenses": 4,
+              "directionArrows": 4
+            }
+          },
+          "imports": {
+            "models": 128,
+            "instances": 633,
+            "peakLoads": 4,
+            "loadMs": 1269,
+            "modelDecodedBytes": 95440236,
+            "textureStorage": {
+              "gpuFormat": "ETC2/EAC",
+              "gpuTextures": 700,
+              "blockBytes": 52751696,
+              "transferPageBytes": 30633288,
+              "maxTextureEdge": 384,
+              "softwareTier": true,
+              "sharedFallbackTextures": 0
+            },
+            "surfaceIrradiance": {
+              "active": false,
+              "rows": 0,
+              "matchedRows": 0,
+              "vertices": 0,
+              "bytes": 8,
+              "width": 1,
+              "height": 1,
+              "slot": 16,
+              "texelsPerVertex": 2
+            },
+            "primitives": 719,
+            "totalTriangles": 2347000,
+            "visibleTriangles": 122396,
+            "drawCalls": 65,
+            "visibility": {
+              "polygons": 9042,
+              "eligible": 247,
+              "covered": 383,
+              "contributed": 76,
+              "frustum": 126004,
+              "rejected": 0,
+              "packetRejected": 4118,
+              "packCalls": 4,
+              "enabled": true,
+              "opaqueFast": true,
+              "shaderSpecialized": true
+            },
+            "shadowDraws": 1525,
+            "shadowSize": 2048,
+            "shadowFarSize": 1024,
+            "shadowAtlas": [
+              2048,
+              3072
+            ],
+            "shadowNearTriangles": 2348176,
+            "shadowFarTriangles": 2339566,
+            "shadowNearDraws": 850,
+            "shadowFarDraws": 675,
+            "irradianceProbes": 160,
+            "rangeAwareGGX": true,
+            "transmittingPrimitives": 44,
+            "reflectionCaptures": 160,
+            "textures": 1094,
+            "bounds": [
+              [
+                -146.85050245892904,
+                -0.2549999952316284,
+                -143
+              ],
+              [
+                164.26160146802738,
+                18.23341178894043,
+                104
+              ]
+            ]
+          },
+          "frameTiming": {
+            "samples": 3,
+            "ema": 5862.41286000011,
+            "latest": 1675,
+            "cpuMs": {
+              "shadow": 0.20000000018626451,
+              "mirrors": 0,
+              "main": 4.3999999994412065,
+              "post": 0
+            },
+            "gpuMs": {
+              "shadow": 0.000541,
+              "mirrors": 0.00028,
+              "main": 1577.902172,
+              "post": 3.437197
+            },
+            "querySupport": true
+          },
+          "contextLost": false,
+          "glError": 0
+        }
+      },
+      {
+        "view": "district-far",
+        "camera": [
+          63.0,
+          23.95,
+          -1.57,
+          -0.025
+        ],
+        "matchedOldScene": true,
+        "lockedExposure": 1.028,
+        "deviceTier": {
+          "gpuFormat": "ETC2/EAC",
+          "gpuTextures": 700,
+          "blockBytes": 52751696,
+          "transferPageBytes": 30633288,
+          "maxTextureEdge": 384,
+          "softwareTier": true,
+          "sharedFallbackTextures": 0
+        },
+        "image": {
+          "dimensions": [
+            672,
+            378
+          ],
+          "bytes": 481666,
+          "sha256": "6db799ad36b7539637b307fc9825bbe7ed262f70cf8da67af996cfeaa6de36cc"
+        },
+        "drawSeconds": 2.719,
+        "renderer": {
+          "frames": 6,
+          "waitedFrames": 0,
+          "hdr": true,
+          "tris": 406979,
+          "bytes": 34186236,
+          "visibleTris": 77976,
+          "spatialCells": 2587,
+          "mirrors": {
+            "pixels": 11800,
+            "fullPixels": 153920,
+            "renderedPlanes": 2,
+            "reusedPlanes": 0,
+            "selected": 0
+          },
+          "staticCulling": {
+            "submitted": 77861,
+            "overdrawAvoided": 0,
+            "importOcclusionAvoided": 4991,
+            "visiblePackets": 579,
+            "jsDrawCalls": 1,
+            "solidCones": 0,
+            "multi": true
+          },
+          "fb": [
+            672,
+            378
+          ],
+          "display": [
+            672,
+            378
+          ],
+          "hdrSamples": 1,
+          "displayAllocations": 1,
+          "resident": {
+            "draws": 3,
+            "shadowFrames": 1,
+            "triangles": 19422,
+            "joints": 66,
+            "vertexCount": 10753,
+            "probes": [
+              14,
+              15,
+              16,
+              10
+            ],
+            "x": 16.05,
+            "z": 24.72,
+            "y": 0.03345763612942874,
+            "yaw": 1.52,
+            "velocity": 0,
+            "clip": "idle",
+            "clock": 0.4,
+            "prev": "idle",
+            "prevClock": 0.4,
+            "blend": 1,
+            "routeIndex": 0,
+            "totalDistance": 0,
+            "talking": false,
+            "spoken": 0,
+            "wait": 1.6,
+            "halted": 0,
+            "blocked": 0
+          },
+          "photographer": {
+            "draws": 1,
+            "shadows": 1,
+            "joints": 9,
+            "triangles": 18950,
+            "probeIds": [
+              147
+            ],
+            "x": 6.17,
+            "y": 0.145,
+            "z": 4.96,
+            "yaw": -1.5707963267948966,
+            "time": 0,
+            "gaze": -0.14,
+            "lookDown": 0.14,
+            "notice": 0,
+            "job": "work",
+            "since": 99,
+            "visits": 0,
+            "ask": 0,
+            "accepted": 0
+          },
+          "crossing": {
+            "opaque": 44336,
+            "glass": 0,
+            "shadow": 41024,
+            "last": [],
+            "frames": 1,
+            "sourceEquipment": {
+              "fixedMasts": 2,
+              "fixedDriveBoxes": 4,
+              "workingArms": 4,
+              "warningLenses": 4,
+              "directionArrows": 4
+            }
+          },
+          "imports": {
+            "models": 128,
+            "instances": 633,
+            "peakLoads": 4,
+            "loadMs": 1269,
+            "modelDecodedBytes": 95440236,
+            "textureStorage": {
+              "gpuFormat": "ETC2/EAC",
+              "gpuTextures": 700,
+              "blockBytes": 52751696,
+              "transferPageBytes": 30633288,
+              "maxTextureEdge": 384,
+              "softwareTier": true,
+              "sharedFallbackTextures": 0
+            },
+            "surfaceIrradiance": {
+              "active": false,
+              "rows": 0,
+              "matchedRows": 0,
+              "vertices": 0,
+              "bytes": 8,
+              "width": 1,
+              "height": 1,
+              "slot": 16,
+              "texelsPerVertex": 2
+            },
+            "primitives": 719,
+            "totalTriangles": 2347000,
+            "visibleTriangles": 1515827,
+            "drawCalls": 539,
+            "visibility": {
+              "polygons": 9042,
+              "eligible": 279,
+              "covered": 712,
+              "contributed": 100,
+              "frustum": 2098665,
+              "rejected": 469507,
+              "packetRejected": 119987,
+              "packCalls": 85,
+              "enabled": true,
+              "opaqueFast": true,
+              "shaderSpecialized": true
+            },
+            "shadowDraws": 1525,
+            "shadowSize": 2048,
+            "shadowFarSize": 1024,
+            "shadowAtlas": [
+              2048,
+              3072
+            ],
+            "shadowNearTriangles": 2348176,
+            "shadowFarTriangles": 2339566,
+            "shadowNearDraws": 850,
+            "shadowFarDraws": 675,
+            "irradianceProbes": 160,
+            "rangeAwareGGX": true,
+            "transmittingPrimitives": 44,
+            "reflectionCaptures": 160,
+            "textures": 1094,
+            "bounds": [
+              [
+                -146.85050245892904,
+                -0.2549999952316284,
+                -143
+              ],
+              [
+                164.26160146802738,
+                18.23341178894043,
+                104
+              ]
+            ]
+          },
+          "frameTiming": {
+            "samples": 4,
+            "ema": 4560.415387800131,
+            "latest": 1040.2000000001863,
+            "cpuMs": {
+              "shadow": 0,
+              "mirrors": 0.09999999962747097,
+              "main": 14.200000000186265,
+              "post": 0.10000000055879354
+            },
+            "gpuMs": {
+              "shadow": 0.000781,
+              "mirrors": 0.000491,
+              "main": 966.900552,
+              "post": 3.106707
+            },
+            "querySupport": true
+          },
+          "contextLost": false,
+          "glError": 0
+        }
+      },
+      {
+        "view": "wisteria",
+        "camera": [
+          15.05,
+          8.75,
+          1.45,
+          -0.035
+        ],
+        "matchedOldScene": true,
+        "lockedExposure": 1.028,
+        "deviceTier": {
+          "gpuFormat": "ETC2/EAC",
+          "gpuTextures": 700,
+          "blockBytes": 52751696,
+          "transferPageBytes": 30633288,
+          "maxTextureEdge": 384,
+          "softwareTier": true,
+          "sharedFallbackTextures": 0
+        },
+        "image": {
+          "dimensions": [
+            672,
+            378
+          ],
+          "bytes": 445799,
+          "sha256": "30a5ce0b9140cf74f9eee80285f63cdfd08c0f4a1a94aabba9374e1913530cba"
+        },
+        "drawSeconds": 3.023,
+        "renderer": {
+          "frames": 7,
+          "waitedFrames": 0,
+          "hdr": true,
+          "tris": 406979,
+          "bytes": 34186236,
+          "visibleTris": 15493,
+          "spatialCells": 2587,
+          "mirrors": {
+            "pixels": 11800,
+            "fullPixels": 153920,
+            "renderedPlanes": 2,
+            "reusedPlanes": 0,
+            "selected": 0
+          },
+          "staticCulling": {
+            "submitted": 15493,
+            "overdrawAvoided": 0,
+            "importOcclusionAvoided": 7045,
+            "visiblePackets": 673,
+            "jsDrawCalls": 1,
+            "solidCones": 0,
+            "multi": true
+          },
+          "fb": [
+            672,
+            378
+          ],
+          "display": [
+            672,
+            378
+          ],
+          "hdrSamples": 1,
+          "displayAllocations": 1,
+          "resident": {
+            "draws": 3,
+            "shadowFrames": 1,
+            "triangles": 19422,
+            "joints": 66,
+            "vertexCount": 10753,
+            "probes": [
+              14,
+              15,
+              16,
+              10
+            ],
+            "x": 16.05,
+            "z": 24.72,
+            "y": 0.03345763612942874,
+            "yaw": 1.52,
+            "velocity": 0,
+            "clip": "idle",
+            "clock": 0.4,
+            "prev": "idle",
+            "prevClock": 0.4,
+            "blend": 1,
+            "routeIndex": 0,
+            "totalDistance": 0,
+            "talking": false,
+            "spoken": 0,
+            "wait": 1.6,
+            "halted": 0,
+            "blocked": 0
+          },
+          "photographer": {
+            "draws": 1,
+            "shadows": 1,
+            "joints": 9,
+            "triangles": 18950,
+            "probeIds": [
+              147
+            ],
+            "x": 6.17,
+            "y": 0.145,
+            "z": 4.96,
+            "yaw": -1.5707963267948966,
+            "time": 0,
+            "gaze": -0.14,
+            "lookDown": 0.14,
+            "notice": 0,
+            "job": "work",
+            "since": 99,
+            "visits": 0,
+            "ask": 0,
+            "accepted": 0
+          },
+          "crossing": {
+            "opaque": 0,
+            "glass": 0,
+            "shadow": 41024,
+            "last": [],
+            "frames": 1,
+            "sourceEquipment": {
+              "fixedMasts": 2,
+              "fixedDriveBoxes": 4,
+              "workingArms": 4,
+              "warningLenses": 4,
+              "directionArrows": 4
+            }
+          },
+          "imports": {
+            "models": 128,
+            "instances": 633,
+            "peakLoads": 4,
+            "loadMs": 1269,
+            "modelDecodedBytes": 95440236,
+            "textureStorage": {
+              "gpuFormat": "ETC2/EAC",
+              "gpuTextures": 700,
+              "blockBytes": 52751696,
+              "transferPageBytes": 30633288,
+              "maxTextureEdge": 384,
+              "softwareTier": true,
+              "sharedFallbackTextures": 0
+            },
+            "surfaceIrradiance": {
+              "active": false,
+              "rows": 0,
+              "matchedRows": 0,
+              "vertices": 0,
+              "bytes": 8,
+              "width": 1,
+              "height": 1,
+              "slot": 16,
+              "texelsPerVertex": 2
+            },
+            "primitives": 719,
+            "totalTriangles": 2347000,
+            "visibleTriangles": 804027,
+            "drawCalls": 255,
+            "visibility": {
+              "polygons": 9042,
+              "eligible": 157,
+              "covered": 1094,
+              "contributed": 54,
+              "frustum": 855566,
+              "rejected": 12306,
+              "packetRejected": 41536,
+              "packCalls": 43,
+              "enabled": true,
+              "opaqueFast": true,
+              "shaderSpecialized": true
+            },
+            "shadowDraws": 1525,
+            "shadowSize": 2048,
+            "shadowFarSize": 1024,
+            "shadowAtlas": [
+              2048,
+              3072
+            ],
+            "shadowNearTriangles": 2348176,
+            "shadowFarTriangles": 2339566,
+            "shadowNearDraws": 850,
+            "shadowFarDraws": 675,
+            "irradianceProbes": 160,
+            "rangeAwareGGX": true,
+            "transmittingPrimitives": 44,
+            "reflectionCaptures": 160,
+            "textures": 1094,
+            "bounds": [
+              [
+                -146.85050245892904,
+                -0.2549999952316284,
+                -143
+              ],
+              [
+                164.26160146802738,
+                18.23341178894043,
+                104
+              ]
+            ]
+          },
+          "frameTiming": {
+            "samples": 5,
+            "ema": 4064.9072330941453,
+            "latest": 2725.2000000001863,
+            "cpuMs": {
+              "shadow": 0,
+              "mirrors": 0.20000000018626451,
+              "main": 10,
+              "post": 0.09999999962747097
+            },
+            "gpuMs": {
+              "shadow": 0.000701,
+              "mirrors": 0.000611,
+              "main": 2503.55585,
+              "post": 26.565585
+            },
+            "querySupport": true
+          },
+          "contextLost": false,
+          "glError": 0
+        }
+      },
+      {
+        "view": "garden-return",
+        "camera": [
+          20.44,
+          11.5,
+          -1.85,
+          -0.035
+        ],
+        "matchedOldScene": true,
+        "lockedExposure": 1.028,
+        "deviceTier": {
+          "gpuFormat": "ETC2/EAC",
+          "gpuTextures": 700,
+          "blockBytes": 52751696,
+          "transferPageBytes": 30633288,
+          "maxTextureEdge": 384,
+          "softwareTier": true,
+          "sharedFallbackTextures": 0
+        },
+        "image": {
+          "dimensions": [
+            672,
+            378
+          ],
+          "bytes": 350579,
+          "sha256": "e8d7b9061461dc2cfedb4ce6f5f460871158060898ee4a0eb9f45252ae4e0ded"
+        },
+        "drawSeconds": 2.901,
+        "renderer": {
+          "frames": 8,
+          "waitedFrames": 0,
+          "hdr": true,
+          "tris": 406979,
+          "bytes": 34186236,
+          "visibleTris": 22582,
+          "spatialCells": 2587,
+          "mirrors": {
+            "pixels": 13564,
+            "fullPixels": 307840,
+            "renderedPlanes": 4,
+            "reusedPlanes": 0,
+            "selected": 2
+          },
+          "staticCulling": {
+            "submitted": 22574,
+            "overdrawAvoided": 21040,
+            "importOcclusionAvoided": 1732,
+            "visiblePackets": 262,
+            "jsDrawCalls": 1,
+            "solidCones": 4,
+            "multi": true
+          },
+          "fb": [
+            672,
+            378
+          ],
+          "display": [
+            672,
+            378
+          ],
+          "hdrSamples": 1,
+          "displayAllocations": 1,
+          "resident": {
+            "draws": 6,
+            "shadowFrames": 1,
+            "triangles": 19422,
+            "joints": 66,
+            "vertexCount": 10753,
+            "probes": [
+              14,
+              15,
+              16,
+              10
+            ],
+            "x": 16.05,
+            "z": 24.72,
+            "y": 0.03345763612942874,
+            "yaw": 1.52,
+            "velocity": 0,
+            "clip": "idle",
+            "clock": 0.4,
+            "prev": "idle",
+            "prevClock": 0.4,
+            "blend": 1,
+            "routeIndex": 0,
+            "totalDistance": 0,
+            "talking": false,
+            "spoken": 0,
+            "wait": 1.6,
+            "halted": 0,
+            "blocked": 0
+          },
+          "photographer": {
+            "draws": 1,
+            "shadows": 1,
+            "joints": 9,
+            "triangles": 18950,
+            "probeIds": [
+              147
+            ],
+            "x": 6.17,
+            "y": 0.145,
+            "z": 4.96,
+            "yaw": -1.5707963267948966,
+            "time": 0,
+            "gaze": -0.14,
+            "lookDown": 0.14,
+            "notice": 0,
+            "job": "work",
+            "since": 99,
+            "visits": 0,
+            "ask": 0,
+            "accepted": 0
+          },
+          "crossing": {
+            "opaque": 0,
+            "glass": 0,
+            "shadow": 41024,
+            "last": [],
+            "frames": 1,
+            "sourceEquipment": {
+              "fixedMasts": 2,
+              "fixedDriveBoxes": 4,
+              "workingArms": 4,
+              "warningLenses": 4,
+              "directionArrows": 4
+            }
+          },
+          "imports": {
+            "models": 128,
+            "instances": 633,
+            "peakLoads": 4,
+            "loadMs": 1269,
+            "modelDecodedBytes": 95440236,
+            "textureStorage": {
+              "gpuFormat": "ETC2/EAC",
+              "gpuTextures": 700,
+              "blockBytes": 52751696,
+              "transferPageBytes": 30633288,
+              "maxTextureEdge": 384,
+              "softwareTier": true,
+              "sharedFallbackTextures": 0
+            },
+            "surfaceIrradiance": {
+              "active": false,
+              "rows": 0,
+              "matchedRows": 0,
+              "vertices": 0,
+              "bytes": 8,
+              "width": 1,
+              "height": 1,
+              "slot": 16,
+              "texelsPerVertex": 2
+            },
+            "primitives": 719,
+            "totalTriangles": 2347000,
+            "visibleTriangles": 499465,
+            "drawCalls": 211,
+            "visibility": {
+              "polygons": 9042,
+              "eligible": 217,
+              "covered": 1051,
+              "contributed": 38,
+              "frustum": 803318,
+              "rejected": 236934,
+              "packetRejected": 70290,
+              "packCalls": 42,
+              "enabled": true,
+              "opaqueFast": true,
+              "shaderSpecialized": true
+            },
+            "shadowDraws": 1525,
+            "shadowSize": 2048,
+            "shadowFarSize": 1024,
+            "shadowAtlas": [
+              2048,
+              3072
+            ],
+            "shadowNearTriangles": 2348176,
+            "shadowFarTriangles": 2339566,
+            "shadowNearDraws": 850,
+            "shadowFarDraws": 675,
+            "irradianceProbes": 160,
+            "rangeAwareGGX": true,
+            "transmittingPrimitives": 44,
+            "reflectionCaptures": 160,
+            "textures": 1094,
+            "bounds": [
+              [
+                -146.85050245892904,
+                -0.2549999952316284,
+                -143
+              ],
+              [
+                164.26160146802738,
+                18.23341178894043,
+                104
+              ]
+            ]
+          },
+          "frameTiming": {
+            "samples": 6,
+            "ema": 3782.809280158626,
+            "latest": 3020.0999999996275,
+            "cpuMs": {
+              "shadow": 0,
+              "mirrors": 9.099999999627471,
+              "main": 7.2000000001862645,
+              "post": 0.09999999962747097
+            },
+            "gpuMs": {
+              "shadow": 0.000841,
+              "mirrors": 0.000491,
+              "main": 2943.989596,
+              "post": 3.097327
+            },
+            "querySupport": true
+          },
+          "contextLost": false,
+          "glError": 0
+        }
+      },
+      {
+        "view": "hoshino-front",
+        "camera": [
+          0.2,
+          7.3,
+          1.570796,
+          -0.065
+        ],
+        "matchedOldScene": true,
+        "lockedExposure": 1.028,
+        "deviceTier": {
+          "gpuFormat": "ETC2/EAC",
+          "gpuTextures": 700,
+          "blockBytes": 52751696,
+          "transferPageBytes": 30633288,
+          "maxTextureEdge": 384,
+          "softwareTier": true,
+          "sharedFallbackTextures": 0
+        },
+        "image": {
+          "dimensions": [
+            672,
+            378
+          ],
+          "bytes": 467931,
+          "sha256": "9695c42baeb1c0c959d7b24b5d1497df78c72658beebdbdae10049c4f7c2b163"
+        },
+        "drawSeconds": 2.89,
+        "renderer": {
+          "frames": 9,
+          "waitedFrames": 0,
+          "hdr": true,
+          "tris": 406979,
+          "bytes": 34186236,
+          "visibleTris": 10055,
+          "spatialCells": 2587,
+          "mirrors": {
+            "pixels": 28889,
+            "fullPixels": 461760,
+            "renderedPlanes": 6,
+            "reusedPlanes": 0,
+            "selected": 2
+          },
+          "staticCulling": {
+            "submitted": 10047,
+            "overdrawAvoided": 16378,
+            "importOcclusionAvoided": 6728,
+            "visiblePackets": 49,
+            "jsDrawCalls": 1,
+            "solidCones": 16,
+            "multi": true
+          },
+          "fb": [
+            672,
+            378
+          ],
+          "display": [
+            672,
+            378
+          ],
+          "hdrSamples": 1,
+          "displayAllocations": 1,
+          "resident": {
+            "draws": 8,
+            "shadowFrames": 1,
+            "triangles": 19422,
+            "joints": 66,
+            "vertexCount": 10753,
+            "probes": [
+              14,
+              15,
+              16,
+              10
+            ],
+            "x": 16.05,
+            "z": 24.72,
+            "y": 0.03345763612942874,
+            "yaw": 1.52,
+            "velocity": 0,
+            "clip": "idle",
+            "clock": 0.4,
+            "prev": "idle",
+            "prevClock": 0.4,
+            "blend": 1,
+            "routeIndex": 0,
+            "totalDistance": 0,
+            "talking": false,
+            "spoken": 0,
+            "wait": 1.6,
+            "halted": 0,
+            "blocked": 0
+          },
+          "photographer": {
+            "draws": 2,
+            "shadows": 1,
+            "joints": 9,
+            "triangles": 18950,
+            "probeIds": [
+              147
+            ],
+            "x": 6.17,
+            "y": 0.145,
+            "z": 4.96,
+            "yaw": -1.5707963267948966,
+            "time": 0,
+            "gaze": -0.14,
+            "lookDown": 0.14,
+            "notice": 0,
+            "job": "work",
+            "since": 99,
+            "visits": 0,
+            "ask": 0,
+            "accepted": 0
+          },
+          "crossing": {
+            "opaque": 0,
+            "glass": 0,
+            "shadow": 41024,
+            "last": [],
+            "frames": 1,
+            "sourceEquipment": {
+              "fixedMasts": 2,
+              "fixedDriveBoxes": 4,
+              "workingArms": 4,
+              "warningLenses": 4,
+              "directionArrows": 4
+            }
+          },
+          "imports": {
+            "models": 128,
+            "instances": 633,
+            "peakLoads": 4,
+            "loadMs": 1269,
+            "modelDecodedBytes": 95440236,
+            "textureStorage": {
+              "gpuFormat": "ETC2/EAC",
+              "gpuTextures": 700,
+              "blockBytes": 52751696,
+              "transferPageBytes": 30633288,
+              "maxTextureEdge": 384,
+              "softwareTier": true,
+              "sharedFallbackTextures": 0
+            },
+            "surfaceIrradiance": {
+              "active": false,
+              "rows": 0,
+              "matchedRows": 0,
+              "vertices": 0,
+              "bytes": 8,
+              "width": 1,
+              "height": 1,
+              "slot": 16,
+              "texelsPerVertex": 2
+            },
+            "primitives": 719,
+            "totalTriangles": 2347000,
+            "visibleTriangles": 555219,
+            "drawCalls": 245,
+            "visibility": {
+              "polygons": 9042,
+              "eligible": 297,
+              "covered": 791,
+              "contributed": 70,
+              "frustum": 1359504,
+              "rejected": 725628,
+              "packetRejected": 83014,
+              "packCalls": 46,
+              "enabled": true,
+              "opaqueFast": true,
+              "shaderSpecialized": true
+            },
+            "shadowDraws": 1525,
+            "shadowSize": 2048,
+            "shadowFarSize": 1024,
+            "shadowAtlas": [
+              2048,
+              3072
+            ],
+            "shadowNearTriangles": 2348176,
+            "shadowFarTriangles": 2339566,
+            "shadowNearDraws": 850,
+            "shadowFarDraws": 675,
+            "irradianceProbes": 160,
+            "rangeAwareGGX": true,
+            "transmittingPrimitives": 44,
+            "reflectionCaptures": 160,
+            "textures": 1094,
+            "bounds": [
+              [
+                -146.85050245892904,
+                -0.2549999952316284,
+                -143
+              ],
+              [
+                164.26160146802738,
+                18.23341178894043,
+                104
+              ]
+            ]
+          },
+          "frameTiming": {
+            "samples": 7,
+            "ema": 3545.1527745159474,
+            "latest": 2902.600000000559,
+            "cpuMs": {
+              "shadow": 0.10000000055879354,
+              "mirrors": 8.599999999627471,
+              "main": 9.400000000372529,
+              "post": 0.09999999962747097
+            },
+            "gpuMs": {
+              "shadow": 0.000681,
+              "mirrors": 189.568477,
+              "main": 2648.684524,
+              "post": 3.957824
+            },
+            "querySupport": true
+          },
+          "contextLost": false,
+          "glError": 0
+        }
+      },
+      {
+        "view": "hoshino-workroom",
+        "camera": [
+          4.5,
+          6.45,
+          0.84,
+          -0.085
+        ],
+        "matchedOldScene": true,
+        "lockedExposure": 1.028,
+        "deviceTier": {
+          "gpuFormat": "ETC2/EAC",
+          "gpuTextures": 700,
+          "blockBytes": 52751696,
+          "transferPageBytes": 30633288,
+          "maxTextureEdge": 384,
+          "softwareTier": true,
+          "sharedFallbackTextures": 0
+        },
+        "image": {
+          "dimensions": [
+            672,
+            378
+          ],
+          "bytes": 310700,
+          "sha256": "2bb342291c2e574e35b1d0d4e6c3e3b6156d85c943d9813ee73f4cb67e60f100"
+        },
+        "drawSeconds": 2.078,
+        "renderer": {
+          "frames": 10,
+          "waitedFrames": 0,
+          "hdr": true,
+          "tris": 406979,
+          "bytes": 34186236,
+          "visibleTris": 12338,
+          "spatialCells": 2587,
+          "mirrors": {
+            "pixels": 29549,
+            "fullPixels": 615680,
+            "renderedPlanes": 8,
+            "reusedPlanes": 0,
+            "selected": 2
+          },
+          "staticCulling": {
+            "submitted": 12338,
+            "overdrawAvoided": 29269,
+            "importOcclusionAvoided": 913,
+            "visiblePackets": 96,
+            "jsDrawCalls": 1,
+            "solidCones": 18,
+            "multi": true
+          },
+          "fb": [
+            672,
+            378
+          ],
+          "display": [
+            672,
+            378
+          ],
+          "hdrSamples": 1,
+          "displayAllocations": 1,
+          "resident": {
+            "draws": 10,
+            "shadowFrames": 1,
+            "triangles": 19422,
+            "joints": 66,
+            "vertexCount": 10753,
+            "probes": [
+              14,
+              15,
+              16,
+              10
+            ],
+            "x": 16.05,
+            "z": 24.72,
+            "y": 0.03345763612942874,
+            "yaw": 1.52,
+            "velocity": 0,
+            "clip": "idle",
+            "clock": 0.4,
+            "prev": "idle",
+            "prevClock": 0.4,
+            "blend": 1,
+            "routeIndex": 0,
+            "totalDistance": 0,
+            "talking": false,
+            "spoken": 0,
+            "wait": 1.6,
+            "halted": 0,
+            "blocked": 0
+          },
+          "photographer": {
+            "draws": 3,
+            "shadows": 1,
+            "joints": 9,
+            "triangles": 18950,
+            "probeIds": [
+              147
+            ],
+            "x": 6.17,
+            "y": 0.145,
+            "z": 4.96,
+            "yaw": -1.5707963267948966,
+            "time": 0,
+            "gaze": -0.14,
+            "lookDown": 0.14,
+            "notice": 0,
+            "job": "work",
+            "since": 99,
+            "visits": 0,
+            "ask": 0,
+            "accepted": 0
+          },
+          "crossing": {
+            "opaque": 3024,
+            "glass": 0,
+            "shadow": 41024,
+            "last": [],
+            "frames": 1,
+            "sourceEquipment": {
+              "fixedMasts": 2,
+              "fixedDriveBoxes": 4,
+              "workingArms": 4,
+              "warningLenses": 4,
+              "directionArrows": 4
+            }
+          },
+          "imports": {
+            "models": 128,
+            "instances": 633,
+            "peakLoads": 4,
+            "loadMs": 1269,
+            "modelDecodedBytes": 95440236,
+            "textureStorage": {
+              "gpuFormat": "ETC2/EAC",
+              "gpuTextures": 700,
+              "blockBytes": 52751696,
+              "transferPageBytes": 30633288,
+              "maxTextureEdge": 384,
+              "softwareTier": true,
+              "sharedFallbackTextures": 0
+            },
+            "surfaceIrradiance": {
+              "active": false,
+              "rows": 0,
+              "matchedRows": 0,
+              "vertices": 0,
+              "bytes": 8,
+              "width": 1,
+              "height": 1,
+              "slot": 16,
+              "texelsPerVertex": 2
+            },
+            "primitives": 719,
+            "totalTriangles": 2347000,
+            "visibleTriangles": 166895,
+            "drawCalls": 61,
+            "visibility": {
+              "polygons": 9042,
+              "eligible": 278,
+              "covered": 1530,
+              "contributed": 10,
+              "frustum": 547870,
+              "rejected": 375443,
+              "packetRejected": 6326,
+              "packCalls": 8,
+              "enabled": true,
+              "opaqueFast": true,
+              "shaderSpecialized": true
+            },
+            "shadowDraws": 1525,
+            "shadowSize": 2048,
+            "shadowFarSize": 1024,
+            "shadowAtlas": [
+              2048,
+              3072
+            ],
+            "shadowNearTriangles": 2348176,
+            "shadowFarTriangles": 2339566,
+            "shadowNearDraws": 850,
+            "shadowFarDraws": 675,
+            "irradianceProbes": 160,
+            "rangeAwareGGX": true,
+            "transmittingPrimitives": 44,
+            "reflectionCaptures": 160,
+            "textures": 1094,
+            "bounds": [
+              [
+                -146.85050245892904,
+                -0.2549999952316284,
+                -143
+              ],
+              [
+                164.26160146802738,
+                18.23341178894043,
+                104
+              ]
+            ]
+          },
+          "frameTiming": {
+            "samples": 8,
+            "ema": 3368.504525396491,
+            "latest": 2890.899999999441,
+            "cpuMs": {
+              "shadow": 0.10000000055879354,
+              "mirrors": 8.099999999627471,
+              "main": 2.900000000372529,
+              "post": 0.09999999962747097
+            },
+            "gpuMs": {
+              "shadow": 0.000491,
+              "mirrors": 209.832216,
+              "main": 2624.751492,
+              "post": 3.569081
+            },
+            "querySupport": true
+          },
+          "contextLost": false,
+          "glError": 0
+        }
+      },
+      {
+        "view": "hinata-front",
+        "camera": [
+          0.2,
+          -7.055,
+          1.570796,
+          -0.065
+        ],
+        "matchedOldScene": true,
+        "lockedExposure": 1.028,
+        "deviceTier": {
+          "gpuFormat": "ETC2/EAC",
+          "gpuTextures": 700,
+          "blockBytes": 52751696,
+          "transferPageBytes": 30633288,
+          "maxTextureEdge": 384,
+          "softwareTier": true,
+          "sharedFallbackTextures": 0
+        },
+        "image": {
+          "dimensions": [
+            672,
+            378
+          ],
+          "bytes": 429656,
+          "sha256": "c2db0e4b7af2c4cce33e4f1054b662d4493908f7691eef43b0fb0ab99f69e807"
+        },
+        "drawSeconds": 1.89,
+        "renderer": {
+          "frames": 11,
+          "waitedFrames": 0,
+          "hdr": true,
+          "tris": 406979,
+          "bytes": 34186236,
+          "visibleTris": 15803,
+          "spatialCells": 2587,
+          "mirrors": {
+            "pixels": 31772,
+            "fullPixels": 692640,
+            "renderedPlanes": 9,
+            "reusedPlanes": 0,
+            "selected": 1
+          },
+          "staticCulling": {
+            "submitted": 15801,
+            "overdrawAvoided": 17402,
+            "importOcclusionAvoided": 1573,
+            "visiblePackets": 189,
+            "jsDrawCalls": 1,
+            "solidCones": 16,
+            "multi": true
+          },
+          "fb": [
+            672,
+            378
+          ],
+          "display": [
+            672,
+            378
+          ],
+          "hdrSamples": 1,
+          "displayAllocations": 1,
+          "resident": {
+            "draws": 10,
+            "shadowFrames": 1,
+            "triangles": 19422,
+            "joints": 66,
+            "vertexCount": 10753,
+            "probes": [
+              14,
+              15,
+              16,
+              10
+            ],
+            "x": 16.05,
+            "z": 24.72,
+            "y": 0.03345763612942874,
+            "yaw": 1.52,
+            "velocity": 0,
+            "clip": "idle",
+            "clock": 0.4,
+            "prev": "idle",
+            "prevClock": 0.4,
+            "blend": 1,
+            "routeIndex": 0,
+            "totalDistance": 0,
+            "talking": false,
+            "spoken": 0,
+            "wait": 1.6,
+            "halted": 0,
+            "blocked": 0
+          },
+          "photographer": {
+            "draws": 3,
+            "shadows": 1,
+            "joints": 9,
+            "triangles": 18950,
+            "probeIds": [
+              147
+            ],
+            "x": 6.17,
+            "y": 0.145,
+            "z": 4.96,
+            "yaw": -1.5707963267948966,
+            "time": 0,
+            "gaze": -0.14,
+            "lookDown": 0.14,
+            "notice": 0,
+            "job": "work",
+            "since": 99,
+            "visits": 0,
+            "ask": 0,
+            "accepted": 0
+          },
+          "crossing": {
+            "opaque": 0,
+            "glass": 0,
+            "shadow": 41024,
+            "last": [],
+            "frames": 1,
+            "sourceEquipment": {
+              "fixedMasts": 2,
+              "fixedDriveBoxes": 4,
+              "workingArms": 4,
+              "warningLenses": 4,
+              "directionArrows": 4
+            }
+          },
+          "imports": {
+            "models": 128,
+            "instances": 633,
+            "peakLoads": 4,
+            "loadMs": 1269,
+            "modelDecodedBytes": 95440236,
+            "textureStorage": {
+              "gpuFormat": "ETC2/EAC",
+              "gpuTextures": 700,
+              "blockBytes": 52751696,
+              "transferPageBytes": 30633288,
+              "maxTextureEdge": 384,
+              "softwareTier": true,
+              "sharedFallbackTextures": 0
+            },
+            "surfaceIrradiance": {
+              "active": false,
+              "rows": 0,
+              "matchedRows": 0,
+              "vertices": 0,
+              "bytes": 8,
+              "width": 1,
+              "height": 1,
+              "slot": 16,
+              "texelsPerVertex": 2
+            },
+            "primitives": 719,
+            "totalTriangles": 2347000,
+            "visibleTriangles": 278745,
+            "drawCalls": 132,
+            "visibility": {
+              "polygons": 9042,
+              "eligible": 244,
+              "covered": 1069,
+              "contributed": 70,
+              "frustum": 1045529,
+              "rejected": 663950,
+              "packetRejected": 106161,
+              "packCalls": 16,
+              "enabled": true,
+              "opaqueFast": true,
+              "shaderSpecialized": true
+            },
+            "shadowDraws": 1525,
+            "shadowSize": 2048,
+            "shadowFarSize": 1024,
+            "shadowAtlas": [
+              2048,
+              3072
+            ],
+            "shadowNearTriangles": 2348176,
+            "shadowFarTriangles": 2339566,
+            "shadowNearDraws": 850,
+            "shadowFarDraws": 675,
+            "irradianceProbes": 160,
+            "rangeAwareGGX": true,
+            "transmittingPrimitives": 44,
+            "reflectionCaptures": 160,
+            "textures": 1094,
+            "bounds": [
+              [
+                -146.85050245892904,
+                -0.2549999952316284,
+                -143
+              ],
+              [
+                164.26160146802738,
+                18.23341178894043,
+                104
+              ]
+            ]
+          },
+          "frameTiming": {
+            "samples": 9,
+            "ema": 3021.580303539338,
+            "latest": 2083.5999999996275,
+            "cpuMs": {
+              "shadow": 0.09999999962747097,
+              "mirrors": 5.5,
+              "main": 4.1000000005587935,
+              "post": 0
+            },
+            "gpuMs": {
+              "shadow": 0.000571,
+              "mirrors": 104.147863,
+              "main": 1888.224512,
+              "post": 3.895414
+            },
+            "querySupport": true
+          },
+          "contextLost": false,
+          "glError": 0
+        }
+      },
+      {
+        "view": "kikuya-front",
+        "camera": [
+          -0.2,
+          -2.42,
+          -1.570796,
+          -0.065
+        ],
+        "matchedOldScene": true,
+        "lockedExposure": 1.028,
+        "deviceTier": {
+          "gpuFormat": "ETC2/EAC",
+          "gpuTextures": 700,
+          "blockBytes": 52751696,
+          "transferPageBytes": 30633288,
+          "maxTextureEdge": 384,
+          "softwareTier": true,
+          "sharedFallbackTextures": 0
+        },
+        "image": {
+          "dimensions": [
+            672,
+            378
+          ],
+          "bytes": 372756,
+          "sha256": "9df7e19c072e1614d22689f8917b87d1d18a6f627f0e9bf509d536a07835d553"
+        },
+        "drawSeconds": 2.037,
+        "renderer": {
+          "frames": 12,
+          "waitedFrames": 0,
+          "hdr": true,
+          "tris": 406979,
+          "bytes": 34186236,
+          "visibleTris": 16991,
+          "spatialCells": 2587,
+          "mirrors": {
+            "pixels": 31772,
+            "fullPixels": 692640,
+            "renderedPlanes": 9,
+            "reusedPlanes": 0,
+            "selected": 0
+          },
+          "staticCulling": {
+            "submitted": 16991,
+            "overdrawAvoided": 19630,
+            "importOcclusionAvoided": 364,
+            "visiblePackets": 113,
+            "jsDrawCalls": 1,
+            "solidCones": 18,
+            "multi": true
+          },
+          "fb": [
+            672,
+            378
+          ],
+          "display": [
+            672,
+            378
+          ],
+          "hdrSamples": 1,
+          "displayAllocations": 1,
+          "resident": {
+            "draws": 10,
+            "shadowFrames": 1,
+            "triangles": 19422,
+            "joints": 66,
+            "vertexCount": 10753,
+            "probes": [
+              14,
+              15,
+              16,
+              10
+            ],
+            "x": 16.05,
+            "z": 24.72,
+            "y": 0.03345763612942874,
+            "yaw": 1.52,
+            "velocity": 0,
+            "clip": "idle",
+            "clock": 0.4,
+            "prev": "idle",
+            "prevClock": 0.4,
+            "blend": 1,
+            "routeIndex": 0,
+            "totalDistance": 0,
+            "talking": false,
+            "spoken": 0,
+            "wait": 1.6,
+            "halted": 0,
+            "blocked": 0
+          },
+          "photographer": {
+            "draws": 3,
+            "shadows": 1,
+            "joints": 9,
+            "triangles": 18950,
+            "probeIds": [
+              147
+            ],
+            "x": 6.17,
+            "y": 0.145,
+            "z": 4.96,
+            "yaw": -1.5707963267948966,
+            "time": 0,
+            "gaze": -0.14,
+            "lookDown": 0.14,
+            "notice": 0,
+            "job": "work",
+            "since": 99,
+            "visits": 0,
+            "ask": 0,
+            "accepted": 0
+          },
+          "crossing": {
+            "opaque": 0,
+            "glass": 0,
+            "shadow": 41024,
+            "last": [],
+            "frames": 1,
+            "sourceEquipment": {
+              "fixedMasts": 2,
+              "fixedDriveBoxes": 4,
+              "workingArms": 4,
+              "warningLenses": 4,
+              "directionArrows": 4
+            }
+          },
+          "imports": {
+            "models": 128,
+            "instances": 633,
+            "peakLoads": 4,
+            "loadMs": 1269,
+            "modelDecodedBytes": 95440236,
+            "textureStorage": {
+              "gpuFormat": "ETC2/EAC",
+              "gpuTextures": 700,
+              "blockBytes": 52751696,
+              "transferPageBytes": 30633288,
+              "maxTextureEdge": 384,
+              "softwareTier": true,
+              "sharedFallbackTextures": 0
+            },
+            "surfaceIrradiance": {
+              "active": false,
+              "rows": 0,
+              "matchedRows": 0,
+              "vertices": 0,
+              "bytes": 8,
+              "width": 1,
+              "height": 1,
+              "slot": 16,
+              "texelsPerVertex": 2
+            },
+            "primitives": 719,
+            "totalTriangles": 2347000,
+            "visibleTriangles": 196281,
+            "drawCalls": 88,
+            "visibility": {
+              "polygons": 9042,
+              "eligible": 362,
+              "covered": 1061,
+              "contributed": 72,
+              "frustum": 239984,
+              "rejected": 22167,
+              "packetRejected": 22476,
+              "packCalls": 16,
+              "enabled": true,
+              "opaqueFast": true,
+              "shaderSpecialized": true
+            },
+            "shadowDraws": 1525,
+            "shadowSize": 2048,
+            "shadowFarSize": 1024,
+            "shadowAtlas": [
+              2048,
+              3072
+            ],
+            "shadowNearTriangles": 2348176,
+            "shadowFarTriangles": 2339566,
+            "shadowNearDraws": 850,
+            "shadowFarDraws": 675,
+            "irradianceProbes": 160,
+            "rangeAwareGGX": true,
+            "transmittingPrimitives": 44,
+            "reflectionCaptures": 160,
+            "textures": 1094,
+            "bounds": [
+              [
+                -146.85050245892904,
+                -0.2549999952316284,
+                -143
+              ],
+              [
+                164.26160146802738,
+                18.23341178894043,
+                104
+              ]
+            ]
+          },
+          "frameTiming": {
+            "samples": 10,
+            "ema": 2716.431621583817,
+            "latest": 1891.4000000003725,
+            "cpuMs": {
+              "shadow": 0.09999999962747097,
+              "mirrors": 0,
+              "main": 8.5,
+              "post": 0.09999999962747097
+            },
+            "gpuMs": {
+              "shadow": 0.000631,
+              "mirrors": 52.841933,
+              "main": 1736.377902,
+              "post": 4.88578
+            },
+            "querySupport": true
+          },
+          "contextLost": false,
+          "glError": 0
+        }
+      },
+      {
+        "view": "imai-front",
+        "camera": [
+          -0.2,
+          7.135,
+          -1.570796,
+          -0.035
+        ],
+        "matchedOldScene": true,
+        "lockedExposure": 1.028,
+        "deviceTier": {
+          "gpuFormat": "ETC2/EAC",
+          "gpuTextures": 700,
+          "blockBytes": 52751696,
+          "transferPageBytes": 30633288,
+          "maxTextureEdge": 384,
+          "softwareTier": true,
+          "sharedFallbackTextures": 0
+        },
+        "image": {
+          "dimensions": [
+            672,
+            378
+          ],
+          "bytes": 393860,
+          "sha256": "0faf7f58caba9daee09f857b40c93e62fe4d80435005a5e6889b89cb5b2ecee7"
+        },
+        "drawSeconds": 1.562,
+        "renderer": {
+          "frames": 13,
+          "waitedFrames": 0,
+          "hdr": true,
+          "tris": 406979,
+          "bytes": 34186236,
+          "visibleTris": 20494,
+          "spatialCells": 2587,
+          "mirrors": {
+            "pixels": 31772,
+            "fullPixels": 692640,
+            "renderedPlanes": 9,
+            "reusedPlanes": 0,
+            "selected": 0
+          },
+          "staticCulling": {
+            "submitted": 20494,
+            "overdrawAvoided": 9713,
+            "importOcclusionAvoided": 2369,
+            "visiblePackets": 266,
+            "jsDrawCalls": 1,
+            "solidCones": 18,
+            "multi": true
+          },
+          "fb": [
+            672,
+            378
+          ],
+          "display": [
+            672,
+            378
+          ],
+          "hdrSamples": 1,
+          "displayAllocations": 1,
+          "resident": {
+            "draws": 10,
+            "shadowFrames": 1,
+            "triangles": 19422,
+            "joints": 66,
+            "vertexCount": 10753,
+            "probes": [
+              14,
+              15,
+              16,
+              10
+            ],
+            "x": 16.05,
+            "z": 24.72,
+            "y": 0.03345763612942874,
+            "yaw": 1.52,
+            "velocity": 0,
+            "clip": "idle",
+            "clock": 0.4,
+            "prev": "idle",
+            "prevClock": 0.4,
+            "blend": 1,
+            "routeIndex": 0,
+            "totalDistance": 0,
+            "talking": false,
+            "spoken": 0,
+            "wait": 1.6,
+            "halted": 0,
+            "blocked": 0
+          },
+          "photographer": {
+            "draws": 3,
+            "shadows": 1,
+            "joints": 9,
+            "triangles": 18950,
+            "probeIds": [
+              147
+            ],
+            "x": 6.17,
+            "y": 0.145,
+            "z": 4.96,
+            "yaw": -1.5707963267948966,
+            "time": 0,
+            "gaze": -0.14,
+            "lookDown": 0.14,
+            "notice": 0,
+            "job": "work",
+            "since": 99,
+            "visits": 0,
+            "ask": 0,
+            "accepted": 0
+          },
+          "crossing": {
+            "opaque": 0,
+            "glass": 0,
+            "shadow": 41024,
+            "last": [],
+            "frames": 1,
+            "sourceEquipment": {
+              "fixedMasts": 2,
+              "fixedDriveBoxes": 4,
+              "workingArms": 4,
+              "warningLenses": 4,
+              "directionArrows": 4
+            }
+          },
+          "imports": {
+            "models": 128,
+            "instances": 633,
+            "peakLoads": 4,
+            "loadMs": 1269,
+            "modelDecodedBytes": 95440236,
+            "textureStorage": {
+              "gpuFormat": "ETC2/EAC",
+              "gpuTextures": 700,
+              "blockBytes": 52751696,
+              "transferPageBytes": 30633288,
+              "maxTextureEdge": 384,
+              "softwareTier": true,
+              "sharedFallbackTextures": 0
+            },
+            "surfaceIrradiance": {
+              "active": false,
+              "rows": 0,
+              "matchedRows": 0,
+              "vertices": 0,
+              "bytes": 8,
+              "width": 1,
+              "height": 1,
+              "slot": 16,
+              "texelsPerVertex": 2
+            },
+            "primitives": 719,
+            "totalTriangles": 2347000,
+            "visibleTriangles": 138284,
+            "drawCalls": 71,
+            "visibility": {
+              "polygons": 9042,
+              "eligible": 221,
+              "covered": 892,
+              "contributed": 53,
+              "frustum": 172705,
+              "rejected": 24085,
+              "packetRejected": 11200,
+              "packCalls": 11,
+              "enabled": true,
+              "opaqueFast": true,
+              "shaderSpecialized": true
+            },
+            "shadowDraws": 1525,
+            "shadowSize": 2048,
+            "shadowFarSize": 1024,
+            "shadowAtlas": [
+              2048,
+              3072
+            ],
+            "shadowNearTriangles": 2348176,
+            "shadowFarTriangles": 2339566,
+            "shadowNearDraws": 850,
+            "shadowFarDraws": 675,
+            "irradianceProbes": 160,
+            "rangeAwareGGX": true,
+            "transmittingPrimitives": 44,
+            "reflectionCaptures": 160,
+            "textures": 1094,
+            "bounds": [
+              [
+                -146.85050245892904,
+                -0.2549999952316284,
+                -143
+              ],
+              [
+                164.26160146802738,
+                18.23341178894043,
+                104
+              ]
+            ]
+          },
+          "frameTiming": {
+            "samples": 11,
+            "ema": 2533.741083756136,
+            "latest": 2039.7999999998137,
+            "cpuMs": {
+              "shadow": 0,
+              "mirrors": 0.20000000018626451,
+              "main": 9.899999999441206,
+              "post": 0
+            },
+            "gpuMs": {
+              "shadow": 0.000501,
+              "mirrors": 0.00028,
+              "main": 1910.245416,
+              "post": 29.300327
+            },
+            "querySupport": true
+          },
+          "contextLost": false,
+          "glError": 0
+        }
+      },
+      {
+        "view": "arakawa-front",
+        "camera": [
+          -0.2,
+          -8.245,
+          -1.570796,
+          -0.035
+        ],
+        "matchedOldScene": true,
+        "lockedExposure": 1.028,
+        "deviceTier": {
+          "gpuFormat": "ETC2/EAC",
+          "gpuTextures": 700,
+          "blockBytes": 52751696,
+          "transferPageBytes": 30633288,
+          "maxTextureEdge": 384,
+          "softwareTier": true,
+          "sharedFallbackTextures": 0
+        },
+        "image": {
+          "dimensions": [
+            672,
+            378
+          ],
+          "bytes": 409073,
+          "sha256": "f53f6c321eb6a17c440c062c099c19bffb54c2d9284da2d3d9e24609ee9f1604"
+        },
+        "drawSeconds": 2.028,
+        "renderer": {
+          "frames": 14,
+          "waitedFrames": 0,
+          "hdr": true,
+          "tris": 406979,
+          "bytes": 34186236,
+          "visibleTris": 21081,
+          "spatialCells": 2587,
+          "mirrors": {
+            "pixels": 31772,
+            "fullPixels": 692640,
+            "renderedPlanes": 9,
+            "reusedPlanes": 0,
+            "selected": 0
+          },
+          "staticCulling": {
+            "submitted": 21081,
+            "overdrawAvoided": 14754,
+            "importOcclusionAvoided": 2282,
+            "visiblePackets": 351,
+            "jsDrawCalls": 1,
+            "solidCones": 18,
+            "multi": true
+          },
+          "fb": [
+            672,
+            378
+          ],
+          "display": [
+            672,
+            378
+          ],
+          "hdrSamples": 1,
+          "displayAllocations": 1,
+          "resident": {
+            "draws": 10,
+            "shadowFrames": 1,
+            "triangles": 19422,
+            "joints": 66,
+            "vertexCount": 10753,
+            "probes": [
+              14,
+              15,
+              16,
+              10
+            ],
+            "x": 16.05,
+            "z": 24.72,
+            "y": 0.03345763612942874,
+            "yaw": 1.52,
+            "velocity": 0,
+            "clip": "idle",
+            "clock": 0.4,
+            "prev": "idle",
+            "prevClock": 0.4,
+            "blend": 1,
+            "routeIndex": 0,
+            "totalDistance": 0,
+            "talking": false,
+            "spoken": 0,
+            "wait": 1.6,
+            "halted": 0,
+            "blocked": 0
+          },
+          "photographer": {
+            "draws": 3,
+            "shadows": 1,
+            "joints": 9,
+            "triangles": 18950,
+            "probeIds": [
+              147
+            ],
+            "x": 6.17,
+            "y": 0.145,
+            "z": 4.96,
+            "yaw": -1.5707963267948966,
+            "time": 0,
+            "gaze": -0.14,
+            "lookDown": 0.14,
+            "notice": 0,
+            "job": "work",
+            "since": 99,
+            "visits": 0,
+            "ask": 0,
+            "accepted": 0
+          },
+          "crossing": {
+            "opaque": 0,
+            "glass": 0,
+            "shadow": 41024,
+            "last": [],
+            "frames": 1,
+            "sourceEquipment": {
+              "fixedMasts": 2,
+              "fixedDriveBoxes": 4,
+              "workingArms": 4,
+              "warningLenses": 4,
+              "directionArrows": 4
+            }
+          },
+          "imports": {
+            "models": 128,
+            "instances": 633,
+            "peakLoads": 4,
+            "loadMs": 1269,
+            "modelDecodedBytes": 95440236,
+            "textureStorage": {
+              "gpuFormat": "ETC2/EAC",
+              "gpuTextures": 700,
+              "blockBytes": 52751696,
+              "transferPageBytes": 30633288,
+              "maxTextureEdge": 384,
+              "softwareTier": true,
+              "sharedFallbackTextures": 0
+            },
+            "surfaceIrradiance": {
+              "active": false,
+              "rows": 0,
+              "matchedRows": 0,
+              "vertices": 0,
+              "bytes": 8,
+              "width": 1,
+              "height": 1,
+              "slot": 16,
+              "texelsPerVertex": 2
+            },
+            "primitives": 719,
+            "totalTriangles": 2347000,
+            "visibleTriangles": 136100,
+            "drawCalls": 79,
+            "visibility": {
+              "polygons": 9042,
+              "eligible": 331,
+              "covered": 978,
+              "contributed": 68,
+              "frustum": 161553,
+              "rejected": 16915,
+              "packetRejected": 9066,
+              "packCalls": 13,
+              "enabled": true,
+              "opaqueFast": true,
+              "shaderSpecialized": true
+            },
+            "shadowDraws": 1525,
+            "shadowSize": 2048,
+            "shadowFarSize": 1024,
+            "shadowAtlas": [
+              2048,
+              3072
+            ],
+            "shadowNearTriangles": 2348176,
+            "shadowFarTriangles": 2339566,
+            "shadowNearDraws": 850,
+            "shadowFarDraws": 675,
+            "irradianceProbes": 160,
+            "rangeAwareGGX": true,
+            "transmittingPrimitives": 44,
+            "reflectionCaptures": 160,
+            "textures": 1094,
+            "bounds": [
+              [
+                -146.85050245892904,
+                -0.2549999952316284,
+                -143
+              ],
+              [
+                164.26160146802738,
+                18.23341178894043,
+                104
+              ]
+            ]
+          },
+          "frameTiming": {
+            "samples": 12,
+            "ema": 2271.66799114213,
+            "latest": 1563.1000000005588,
+            "cpuMs": {
+              "shadow": 0.10000000055879354,
+              "mirrors": 0.09999999962747097,
+              "main": 5.099999999627471,
+              "post": 0
+            },
+            "gpuMs": {
+              "shadow": 0.000901,
+              "mirrors": 0.000461,
+              "main": 1507.79369,
+              "post": 3.332914
+            },
+            "querySupport": true
+          },
+          "contextLost": false,
+          "glError": 0
+        }
+      },
+      {
+        "view": "rail",
+        "camera": [
+          -0.65,
+          -25.25,
+          0.05,
+          -0.035
+        ],
+        "matchedOldScene": true,
+        "lockedExposure": 1.028,
+        "deviceTier": {
+          "gpuFormat": "ETC2/EAC",
+          "gpuTextures": 700,
+          "blockBytes": 52751696,
+          "transferPageBytes": 30633288,
+          "maxTextureEdge": 384,
+          "softwareTier": true,
+          "sharedFallbackTextures": 0
+        },
+        "image": {
+          "dimensions": [
+            672,
+            378
+          ],
+          "bytes": 518669,
+          "sha256": "733ee7e7c81e2b5fe547d8630da45f31008fad88b6573d66829ea7fc6c411a48"
+        },
+        "drawSeconds": 1.848,
+        "renderer": {
+          "frames": 15,
+          "waitedFrames": 0,
+          "hdr": true,
+          "tris": 406979,
+          "bytes": 34186236,
+          "visibleTris": 33281,
+          "spatialCells": 2587,
+          "mirrors": {
+            "pixels": 33766,
+            "fullPixels": 846560,
+            "renderedPlanes": 11,
+            "reusedPlanes": 0,
+            "selected": 2
+          },
+          "staticCulling": {
+            "submitted": 33242,
+            "overdrawAvoided": 1400,
+            "importOcclusionAvoided": 484,
+            "visiblePackets": 168,
+            "jsDrawCalls": 1,
+            "solidCones": 18,
+            "multi": true
+          },
+          "fb": [
+            672,
+            378
+          ],
+          "display": [
+            672,
+            378
+          ],
+          "hdrSamples": 1,
+          "displayAllocations": 1,
+          "resident": {
+            "draws": 12,
+            "shadowFrames": 1,
+            "triangles": 19422,
+            "joints": 66,
+            "vertexCount": 10753,
+            "probes": [
+              14,
+              15,
+              16,
+              10
+            ],
+            "x": 16.05,
+            "z": 24.72,
+            "y": 0.03345763612942874,
+            "yaw": 1.52,
+            "velocity": 0,
+            "clip": "idle",
+            "clock": 0.4,
+            "prev": "idle",
+            "prevClock": 0.4,
+            "blend": 1,
+            "routeIndex": 0,
+            "totalDistance": 0,
+            "talking": false,
+            "spoken": 0,
+            "wait": 1.6,
+            "halted": 0,
+            "blocked": 0
+          },
+          "photographer": {
+            "draws": 3,
+            "shadows": 1,
+            "joints": 9,
+            "triangles": 18950,
+            "probeIds": [
+              147
+            ],
+            "x": 6.17,
+            "y": 0.145,
+            "z": 4.96,
+            "yaw": -1.5707963267948966,
+            "time": 0,
+            "gaze": -0.14,
+            "lookDown": 0.14,
+            "notice": 0,
+            "job": "work",
+            "since": 99,
+            "visits": 0,
+            "ask": 0,
+            "accepted": 0
+          },
+          "crossing": {
+            "opaque": 30744,
+            "glass": 0,
+            "shadow": 41024,
+            "last": [],
+            "frames": 1,
+            "sourceEquipment": {
+              "fixedMasts": 2,
+              "fixedDriveBoxes": 4,
+              "workingArms": 4,
+              "warningLenses": 4,
+              "directionArrows": 4
+            }
+          },
+          "imports": {
+            "models": 128,
+            "instances": 633,
+            "peakLoads": 4,
+            "loadMs": 1269,
+            "modelDecodedBytes": 95440236,
+            "textureStorage": {
+              "gpuFormat": "ETC2/EAC",
+              "gpuTextures": 700,
+              "blockBytes": 52751696,
+              "transferPageBytes": 30633288,
+              "maxTextureEdge": 384,
+              "softwareTier": true,
+              "sharedFallbackTextures": 0
+            },
+            "surfaceIrradiance": {
+              "active": false,
+              "rows": 0,
+              "matchedRows": 0,
+              "vertices": 0,
+              "bytes": 8,
+              "width": 1,
+              "height": 1,
+              "slot": 16,
+              "texelsPerVertex": 2
+            },
+            "primitives": 719,
+            "totalTriangles": 2347000,
+            "visibleTriangles": 266939,
+            "drawCalls": 89,
+            "visibility": {
+              "polygons": 9042,
+              "eligible": 184,
+              "covered": 510,
+              "contributed": 47,
+              "frustum": 452422,
+              "rejected": 168088,
+              "packetRejected": 18051,
+              "packCalls": 7,
+              "enabled": true,
+              "opaqueFast": true,
+              "shaderSpecialized": true
+            },
+            "shadowDraws": 1525,
+            "shadowSize": 2048,
+            "shadowFarSize": 1024,
+            "shadowAtlas": [
+              2048,
+              3072
+            ],
+            "shadowNearTriangles": 2348176,
+            "shadowFarTriangles": 2339566,
+            "shadowNearDraws": 850,
+            "shadowFarDraws": 675,
+            "irradianceProbes": 160,
+            "rangeAwareGGX": true,
+            "transmittingPrimitives": 44,
+            "reflectionCaptures": 160,
+            "textures": 1094,
+            "bounds": [
+              [
+                -146.85050245892904,
+                -0.2549999952316284,
+                -143
+              ],
+              [
+                164.26160146802738,
+                18.23341178894043,
+                104
+              ]
+            ]
+          },
+          "frameTiming": {
+            "samples": 13,
+            "ema": 2206.795633533856,
+            "latest": 2031.4000000003725,
+            "cpuMs": {
+              "shadow": 0.09999999962747097,
+              "mirrors": 5.5,
+              "main": 2.7999999998137355,
+              "post": 0
+            },
+            "gpuMs": {
+              "shadow": 0.000851,
+              "mirrors": 0.000661,
+              "main": 1952.626877,
+              "post": 4.341747
+            },
+            "querySupport": true
+          },
+          "contextLost": false,
+          "glError": 0
+        }
+      },
+      {
+        "view": "hoshino-angled",
+        "camera": [
+          0.4,
+          8.8,
+          1.166,
+          -0.035
+        ],
+        "matchedOldScene": true,
+        "lockedExposure": 1.028,
+        "deviceTier": {
+          "gpuFormat": "ETC2/EAC",
+          "gpuTextures": 700,
+          "blockBytes": 52751696,
+          "transferPageBytes": 30633288,
+          "maxTextureEdge": 384,
+          "softwareTier": true,
+          "sharedFallbackTextures": 0
+        },
+        "image": {
+          "dimensions": [
+            672,
+            378
+          ],
+          "bytes": 472026,
+          "sha256": "76340d526425fc11b8d269e2052e2772cbbe66fc1efb45a667194ecb9b53b062"
+        },
+        "drawSeconds": 3.094,
+        "renderer": {
+          "frames": 16,
+          "waitedFrames": 0,
+          "hdr": true,
+          "tris": 406979,
+          "bytes": 34186236,
+          "visibleTris": 19196,
+          "spatialCells": 2587,
+          "mirrors": {
+            "pixels": 53577,
+            "fullPixels": 1000480,
+            "renderedPlanes": 13,
+            "reusedPlanes": 0,
+            "selected": 2
+          },
+          "staticCulling": {
+            "submitted": 19190,
+            "overdrawAvoided": 18649,
+            "importOcclusionAvoided": 5154,
+            "visiblePackets": 117,
+            "jsDrawCalls": 1,
+            "solidCones": 18,
+            "multi": true
+          },
+          "fb": [
+            672,
+            378
+          ],
+          "display": [
+            672,
+            378
+          ],
+          "hdrSamples": 1,
+          "displayAllocations": 1,
+          "resident": {
+            "draws": 12,
+            "shadowFrames": 1,
+            "triangles": 19422,
+            "joints": 66,
+            "vertexCount": 10753,
+            "probes": [
+              14,
+              15,
+              16,
+              10
+            ],
+            "x": 16.05,
+            "z": 24.72,
+            "y": 0.03345763612942874,
+            "yaw": 1.52,
+            "velocity": 0,
+            "clip": "idle",
+            "clock": 0.4,
+            "prev": "idle",
+            "prevClock": 0.4,
+            "blend": 1,
+            "routeIndex": 0,
+            "totalDistance": 0,
+            "talking": false,
+            "spoken": 0,
+            "wait": 1.6,
+            "halted": 0,
+            "blocked": 0
+          },
+          "photographer": {
+            "draws": 4,
+            "shadows": 1,
+            "joints": 9,
+            "triangles": 18950,
+            "probeIds": [
+              147
+            ],
+            "x": 6.17,
+            "y": 0.145,
+            "z": 4.96,
+            "yaw": -1.5707963267948966,
+            "time": 0,
+            "gaze": -0.14,
+            "lookDown": 0.14,
+            "notice": 0,
+            "job": "work",
+            "since": 99,
+            "visits": 0,
+            "ask": 0,
+            "accepted": 0
+          },
+          "crossing": {
+            "opaque": 2160,
+            "glass": 0,
+            "shadow": 41024,
+            "last": [],
+            "frames": 1,
+            "sourceEquipment": {
+              "fixedMasts": 2,
+              "fixedDriveBoxes": 4,
+              "workingArms": 4,
+              "warningLenses": 4,
+              "directionArrows": 4
+            }
+          },
+          "imports": {
+            "models": 128,
+            "instances": 633,
+            "peakLoads": 4,
+            "loadMs": 1269,
+            "modelDecodedBytes": 95440236,
+            "textureStorage": {
+              "gpuFormat": "ETC2/EAC",
+              "gpuTextures": 700,
+              "blockBytes": 52751696,
+              "transferPageBytes": 30633288,
+              "maxTextureEdge": 384,
+              "softwareTier": true,
+              "sharedFallbackTextures": 0
+            },
+            "surfaceIrradiance": {
+              "active": false,
+              "rows": 0,
+              "matchedRows": 0,
+              "vertices": 0,
+              "bytes": 8,
+              "width": 1,
+              "height": 1,
+              "slot": 16,
+              "texelsPerVertex": 2
+            },
+            "primitives": 719,
+            "totalTriangles": 2347000,
+            "visibleTriangles": 442955,
+            "drawCalls": 215,
+            "visibility": {
+              "polygons": 9042,
+              "eligible": 274,
+              "covered": 677,
+              "contributed": 43,
+              "frustum": 1288073,
+              "rejected": 782972,
+              "packetRejected": 65460,
+              "packCalls": 32,
+              "enabled": true,
+              "opaqueFast": true,
+              "shaderSpecialized": true
+            },
+            "shadowDraws": 1525,
+            "shadowSize": 2048,
+            "shadowFarSize": 1024,
+            "shadowAtlas": [
+              2048,
+              3072
+            ],
+            "shadowNearTriangles": 2348176,
+            "shadowFarTriangles": 2339566,
+            "shadowNearDraws": 850,
+            "shadowFarDraws": 675,
+            "irradianceProbes": 160,
+            "rangeAwareGGX": true,
+            "transmittingPrimitives": 44,
+            "reflectionCaptures": 160,
+            "textures": 1094,
+            "bounds": [
+              [
+                -146.85050245892904,
+                -0.2549999952316284,
+                -143
+              ],
+              [
+                164.26160146802738,
+                18.23341178894043,
+                104
+              ]
+            ]
+          },
+          "frameTiming": {
+            "samples": 14,
+            "ema": 2111.0278124798656,
+            "latest": 1852.1000000005588,
+            "cpuMs": {
+              "shadow": 0.09999999962747097,
+              "mirrors": 5.7000000001862645,
+              "main": 6,
+              "post": 0
+            },
+            "gpuMs": {
+              "shadow": 0.000601,
+              "mirrors": 42.101331,
+              "main": 1727.333558,
+              "post": 3.036492
+            },
+            "querySupport": true
+          },
+          "contextLost": false,
+          "glError": 0
+        }
+      },
+      {
+        "view": "komatsu-stall",
+        "camera": [
+          -1.2,
+          -62.75,
+          0.0,
+          -0.045
+        ],
+        "matchedOldScene": true,
+        "lockedExposure": 1.028,
+        "deviceTier": {
+          "gpuFormat": "ETC2/EAC",
+          "gpuTextures": 700,
+          "blockBytes": 52751696,
+          "transferPageBytes": 30633288,
+          "maxTextureEdge": 384,
+          "softwareTier": true,
+          "sharedFallbackTextures": 0
+        },
+        "image": {
+          "dimensions": [
+            672,
+            378
+          ],
+          "bytes": 377025,
+          "sha256": "d219879c583efb4b49103bb8e136ea659d8125c027e6097e7ef3ffa2a72c1b7d"
+        },
+        "drawSeconds": 1.948,
+        "renderer": {
+          "frames": 17,
+          "waitedFrames": 0,
+          "hdr": true,
+          "tris": 406979,
+          "bytes": 34186236,
+          "visibleTris": 2480,
+          "spatialCells": 2587,
+          "mirrors": {
+            "pixels": 53577,
+            "fullPixels": 1000480,
+            "renderedPlanes": 13,
+            "reusedPlanes": 0,
+            "selected": 0
+          },
+          "staticCulling": {
+            "submitted": 2480,
+            "overdrawAvoided": 0,
+            "importOcclusionAvoided": 98,
+            "visiblePackets": 196,
+            "jsDrawCalls": 1,
+            "solidCones": 0,
+            "multi": true
+          },
+          "fb": [
+            672,
+            378
+          ],
+          "display": [
+            672,
+            378
+          ],
+          "hdrSamples": 1,
+          "displayAllocations": 1,
+          "resident": {
+            "draws": 12,
+            "shadowFrames": 1,
+            "triangles": 19422,
+            "joints": 66,
+            "vertexCount": 10753,
+            "probes": [
+              14,
+              15,
+              16,
+              10
+            ],
+            "x": 16.05,
+            "z": 24.72,
+            "y": 0.03345763612942874,
+            "yaw": 1.52,
+            "velocity": 0,
+            "clip": "idle",
+            "clock": 0.4,
+            "prev": "idle",
+            "prevClock": 0.4,
+            "blend": 1,
+            "routeIndex": 0,
+            "totalDistance": 0,
+            "talking": false,
+            "spoken": 0,
+            "wait": 1.6,
+            "halted": 0,
+            "blocked": 0
+          },
+          "photographer": {
+            "draws": 4,
+            "shadows": 1,
+            "joints": 9,
+            "triangles": 18950,
+            "probeIds": [
+              147
+            ],
+            "x": 6.17,
+            "y": 0.145,
+            "z": 4.96,
+            "yaw": -1.5707963267948966,
+            "time": 0,
+            "gaze": -0.14,
+            "lookDown": 0.14,
+            "notice": 0,
+            "job": "work",
+            "since": 99,
+            "visits": 0,
+            "ask": 0,
+            "accepted": 0
+          },
+          "crossing": {
+            "opaque": 0,
+            "glass": 0,
+            "shadow": 41024,
+            "last": [],
+            "frames": 1,
+            "sourceEquipment": {
+              "fixedMasts": 2,
+              "fixedDriveBoxes": 4,
+              "workingArms": 4,
+              "warningLenses": 4,
+              "directionArrows": 4
+            }
+          },
+          "imports": {
+            "models": 128,
+            "instances": 633,
+            "peakLoads": 4,
+            "loadMs": 1269,
+            "modelDecodedBytes": 95440236,
+            "textureStorage": {
+              "gpuFormat": "ETC2/EAC",
+              "gpuTextures": 700,
+              "blockBytes": 52751696,
+              "transferPageBytes": 30633288,
+              "maxTextureEdge": 384,
+              "softwareTier": true,
+              "sharedFallbackTextures": 0
+            },
+            "surfaceIrradiance": {
+              "active": false,
+              "rows": 0,
+              "matchedRows": 0,
+              "vertices": 0,
+              "bytes": 8,
+              "width": 1,
+              "height": 1,
+              "slot": 16,
+              "texelsPerVertex": 2
+            },
+            "primitives": 719,
+            "totalTriangles": 2347000,
+            "visibleTriangles": 56585,
+            "drawCalls": 35,
+            "visibility": {
+              "polygons": 9042,
+              "eligible": 267,
+              "covered": 1407,
+              "contributed": 91,
+              "frustum": 56441,
+              "rejected": 0,
+              "packetRejected": 0,
+              "packCalls": 3,
+              "enabled": true,
+              "opaqueFast": true,
+              "shaderSpecialized": true
+            },
+            "shadowDraws": 1525,
+            "shadowSize": 2048,
+            "shadowFarSize": 1024,
+            "shadowAtlas": [
+              2048,
+              3072
+            ],
+            "shadowNearTriangles": 2348176,
+            "shadowFarTriangles": 2339566,
+            "shadowNearDraws": 850,
+            "shadowFarDraws": 675,
+            "irradianceProbes": 160,
+            "rangeAwareGGX": true,
+            "transmittingPrimitives": 44,
+            "reflectionCaptures": 160,
+            "textures": 1094,
+            "bounds": [
+              [
+                -146.85050245892904,
+                -0.2549999952316284,
+                -143
+              ],
+              [
+                164.26160146802738,
+                18.23341178894043,
+                104
+              ]
+            ]
+          },
+          "frameTiming": {
+            "samples": 15,
+            "ema": 2377.105303110302,
+            "latest": 3096.5,
+            "cpuMs": {
+              "shadow": 0.09999999962747097,
+              "mirrors": 0,
+              "main": 7.400000000372529,
+              "post": 0
+            },
+            "gpuMs": {
+              "shadow": 0.000661,
+              "mirrors": 334.077263,
+              "main": 2677.084544,
+              "post": 3.298609
+            },
+            "querySupport": true
+          },
+          "contextLost": false,
+          "glError": 0
+        }
+      },
+      {
+        "view": "moriyama-works",
+        "camera": [
+          -15.18,
+          -59.955,
+          -1.570796,
+          -0.055
+        ],
+        "matchedOldScene": true,
+        "lockedExposure": 1.028,
+        "deviceTier": {
+          "gpuFormat": "ETC2/EAC",
+          "gpuTextures": 700,
+          "blockBytes": 52751696,
+          "transferPageBytes": 30633288,
+          "maxTextureEdge": 384,
+          "softwareTier": true,
+          "sharedFallbackTextures": 0
+        },
+        "image": {
+          "dimensions": [
+            672,
+            378
+          ],
+          "bytes": 335768,
+          "sha256": "a03954a10c2e42e9540fa01d27764595b437c01dcd1d5f3b65c67dbd97507809"
+        },
+        "drawSeconds": 1.522,
+        "renderer": {
+          "frames": 18,
+          "waitedFrames": 0,
+          "hdr": true,
+          "tris": 406979,
+          "bytes": 34186236,
+          "visibleTris": 15275,
+          "spatialCells": 2587,
+          "mirrors": {
+            "pixels": 65657,
+            "fullPixels": 1154400,
+            "renderedPlanes": 15,
+            "reusedPlanes": 0,
+            "selected": 2
+          },
+          "staticCulling": {
+            "submitted": 15209,
+            "overdrawAvoided": 20742,
+            "importOcclusionAvoided": 1946,
+            "visiblePackets": 145,
+            "jsDrawCalls": 1,
+            "solidCones": 12,
+            "multi": true
+          },
+          "fb": [
+            672,
+            378
+          ],
+          "display": [
+            672,
+            378
+          ],
+          "hdrSamples": 1,
+          "displayAllocations": 1,
+          "resident": {
+            "draws": 12,
+            "shadowFrames": 1,
+            "triangles": 19422,
+            "joints": 66,
+            "vertexCount": 10753,
+            "probes": [
+              14,
+              15,
+              16,
+              10
+            ],
+            "x": 16.05,
+            "z": 24.72,
+            "y": 0.03345763612942874,
+            "yaw": 1.52,
+            "velocity": 0,
+            "clip": "idle",
+            "clock": 0.4,
+            "prev": "idle",
+            "prevClock": 0.4,
+            "blend": 1,
+            "routeIndex": 0,
+            "totalDistance": 0,
+            "talking": false,
+            "spoken": 0,
+            "wait": 1.6,
+            "halted": 0,
+            "blocked": 0
+          },
+          "photographer": {
+            "draws": 4,
+            "shadows": 1,
+            "joints": 9,
+            "triangles": 18950,
+            "probeIds": [
+              147
+            ],
+            "x": 6.17,
+            "y": 0.145,
+            "z": 4.96,
+            "yaw": -1.5707963267948966,
+            "time": 0,
+            "gaze": -0.14,
+            "lookDown": 0.14,
+            "notice": 0,
+            "job": "work",
+            "since": 99,
+            "visits": 0,
+            "ask": 0,
+            "accepted": 0
+          },
+          "crossing": {
+            "opaque": 0,
+            "glass": 0,
+            "shadow": 41024,
+            "last": [],
+            "frames": 1,
+            "sourceEquipment": {
+              "fixedMasts": 2,
+              "fixedDriveBoxes": 4,
+              "workingArms": 4,
+              "warningLenses": 4,
+              "directionArrows": 4
+            }
+          },
+          "imports": {
+            "models": 128,
+            "instances": 633,
+            "peakLoads": 4,
+            "loadMs": 1269,
+            "modelDecodedBytes": 95440236,
+            "textureStorage": {
+              "gpuFormat": "ETC2/EAC",
+              "gpuTextures": 700,
+              "blockBytes": 52751696,
+              "transferPageBytes": 30633288,
+              "maxTextureEdge": 384,
+              "softwareTier": true,
+              "sharedFallbackTextures": 0
+            },
+            "surfaceIrradiance": {
+              "active": false,
+              "rows": 0,
+              "matchedRows": 0,
+              "vertices": 0,
+              "bytes": 8,
+              "width": 1,
+              "height": 1,
+              "slot": 16,
+              "texelsPerVertex": 2
+            },
+            "primitives": 719,
+            "totalTriangles": 2347000,
+            "visibleTriangles": 76337,
+            "drawCalls": 29,
+            "visibility": {
+              "polygons": 9042,
+              "eligible": 103,
+              "covered": 1045,
+              "contributed": 14,
+              "frustum": 128514,
+              "rejected": 26526,
+              "packetRejected": 25773,
+              "packCalls": 3,
+              "enabled": true,
+              "opaqueFast": true,
+              "shaderSpecialized": true
+            },
+            "shadowDraws": 1525,
+            "shadowSize": 2048,
+            "shadowFarSize": 1024,
+            "shadowAtlas": [
+              2048,
+              3072
+            ],
+            "shadowNearTriangles": 2348176,
+            "shadowFarTriangles": 2339566,
+            "shadowNearDraws": 850,
+            "shadowFarDraws": 675,
+            "irradianceProbes": 160,
+            "rangeAwareGGX": true,
+            "transmittingPrimitives": 44,
+            "reflectionCaptures": 160,
+            "textures": 1094,
+            "bounds": [
+              [
+                -146.85050245892904,
+                -0.2549999952316284,
+                -143
+              ],
+              [
+                164.26160146802738,
+                18.23341178894043,
+                104
+              ]
+            ]
+          },
+          "frameTiming": {
+            "samples": 16,
+            "ema": 2262.62387127042,
+            "latest": 1953.0999999996275,
+            "cpuMs": {
+              "shadow": 0.10000000055879354,
+              "mirrors": 5.2000000001862645,
+              "main": 1.699999999254942,
+              "post": 0.10000000055879354
+            },
+            "gpuMs": {
+              "shadow": 0.000671,
+              "mirrors": 0.00037,
+              "main": 1841.760498,
+              "post": 5.87991
+            },
+            "querySupport": true
+          },
+          "contextLost": false,
+          "glError": 0
+        }
+      },
+      {
+        "view": "weaver-loom",
+        "camera": [
+          -15.92,
+          -51.55,
+          -1.570796,
+          -0.045
+        ],
+        "matchedOldScene": true,
+        "lockedExposure": 1.028,
+        "deviceTier": {
+          "gpuFormat": "ETC2/EAC",
+          "gpuTextures": 700,
+          "blockBytes": 52751696,
+          "transferPageBytes": 30633288,
+          "maxTextureEdge": 384,
+          "softwareTier": true,
+          "sharedFallbackTextures": 0
+        },
+        "image": {
+          "dimensions": [
+            672,
+            378
+          ],
+          "bytes": 165031,
+          "sha256": "634955c568aa3cde75ef48b1cb0a3bb59a180a3cec972520497d60164ca16b3a"
+        },
+        "drawSeconds": 1.68,
+        "renderer": {
+          "frames": 19,
+          "waitedFrames": 0,
+          "hdr": true,
+          "tris": 406979,
+          "bytes": 34186236,
+          "visibleTris": 5770,
+          "spatialCells": 2587,
+          "mirrors": {
+            "pixels": 65657,
+            "fullPixels": 1154400,
+            "renderedPlanes": 15,
+            "reusedPlanes": 0,
+            "selected": 0
+          },
+          "staticCulling": {
+            "submitted": 5770,
+            "overdrawAvoided": 21219,
+            "importOcclusionAvoided": 2020,
+            "visiblePackets": 14,
+            "jsDrawCalls": 1,
+            "solidCones": 8,
+            "multi": true
+          },
+          "fb": [
+            672,
+            378
+          ],
+          "display": [
+            672,
+            378
+          ],
+          "hdrSamples": 1,
+          "displayAllocations": 1,
+          "resident": {
+            "draws": 12,
+            "shadowFrames": 1,
+            "triangles": 19422,
+            "joints": 66,
+            "vertexCount": 10753,
+            "probes": [
+              14,
+              15,
+              16,
+              10
+            ],
+            "x": 16.05,
+            "z": 24.72,
+            "y": 0.03345763612942874,
+            "yaw": 1.52,
+            "velocity": 0,
+            "clip": "idle",
+            "clock": 0.4,
+            "prev": "idle",
+            "prevClock": 0.4,
+            "blend": 1,
+            "routeIndex": 0,
+            "totalDistance": 0,
+            "talking": false,
+            "spoken": 0,
+            "wait": 1.6,
+            "halted": 0,
+            "blocked": 0
+          },
+          "photographer": {
+            "draws": 4,
+            "shadows": 1,
+            "joints": 9,
+            "triangles": 18950,
+            "probeIds": [
+              147
+            ],
+            "x": 6.17,
+            "y": 0.145,
+            "z": 4.96,
+            "yaw": -1.5707963267948966,
+            "time": 0,
+            "gaze": -0.14,
+            "lookDown": 0.14,
+            "notice": 0,
+            "job": "work",
+            "since": 99,
+            "visits": 0,
+            "ask": 0,
+            "accepted": 0
+          },
+          "crossing": {
+            "opaque": 0,
+            "glass": 0,
+            "shadow": 41024,
+            "last": [],
+            "frames": 1,
+            "sourceEquipment": {
+              "fixedMasts": 2,
+              "fixedDriveBoxes": 4,
+              "workingArms": 4,
+              "warningLenses": 4,
+              "directionArrows": 4
+            }
+          },
+          "imports": {
+            "models": 128,
+            "instances": 633,
+            "peakLoads": 4,
+            "loadMs": 1269,
+            "modelDecodedBytes": 95440236,
+            "textureStorage": {
+              "gpuFormat": "ETC2/EAC",
+              "gpuTextures": 700,
+              "blockBytes": 52751696,
+              "transferPageBytes": 30633288,
+              "maxTextureEdge": 384,
+              "softwareTier": true,
+              "sharedFallbackTextures": 0
+            },
+            "surfaceIrradiance": {
+              "active": false,
+              "rows": 0,
+              "matchedRows": 0,
+              "vertices": 0,
+              "bytes": 8,
+              "width": 1,
+              "height": 1,
+              "slot": 16,
+              "texelsPerVertex": 2
+            },
+            "primitives": 719,
+            "totalTriangles": 2347000,
+            "visibleTriangles": 99885,
+            "drawCalls": 20,
+            "visibility": {
+              "polygons": 9042,
+              "eligible": 109,
+              "covered": 1614,
+              "contributed": 32,
+              "frustum": 144130,
+              "rejected": 29034,
+              "packetRejected": 15211,
+              "packCalls": 3,
+              "enabled": true,
+              "opaqueFast": true,
+              "shaderSpecialized": true
+            },
+            "shadowDraws": 1525,
+            "shadowSize": 2048,
+            "shadowFarSize": 1024,
+            "shadowAtlas": [
+              2048,
+              3072
+            ],
+            "shadowNearTriangles": 2348176,
+            "shadowFarTriangles": 2339566,
+            "shadowNearDraws": 850,
+            "shadowFarDraws": 675,
+            "irradianceProbes": 160,
+            "rangeAwareGGX": true,
+            "transmittingPrimitives": 44,
+            "reflectionCaptures": 160,
+            "textures": 1094,
+            "bounds": [
+              [
+                -146.85050245892904,
+                -0.2549999952316284,
+                -143
+              ],
+              [
+                164.26160146802738,
+                18.23341178894043,
+                104
+              ]
+            ]
+          },
+          "frameTiming": {
+            "samples": 17,
+            "ema": 2063.1414260273564,
+            "latest": 1523.7999999998137,
+            "cpuMs": {
+              "shadow": 0.09999999962747097,
+              "mirrors": 0,
+              "main": 3.900000000372529,
+              "post": 0.09999999962747097
+            },
+            "gpuMs": {
+              "shadow": 0.000561,
+              "mirrors": 76.367423,
+              "main": 1398.727486,
+              "post": 3.255385
+            },
+            "querySupport": true
+          },
+          "contextLost": false,
+          "glError": 0
+        }
+      },
+      {
+        "view": "tada-veranda",
+        "camera": [
+          4.94,
+          -58.61,
+          1.570796,
+          -0.025
+        ],
+        "matchedOldScene": true,
+        "lockedExposure": 1.028,
+        "deviceTier": {
+          "gpuFormat": "ETC2/EAC",
+          "gpuTextures": 700,
+          "blockBytes": 52751696,
+          "transferPageBytes": 30633288,
+          "maxTextureEdge": 384,
+          "softwareTier": true,
+          "sharedFallbackTextures": 0
+        },
+        "image": {
+          "dimensions": [
+            672,
+            378
+          ],
+          "bytes": 156187,
+          "sha256": "c5551d750348dd4d9d47b3296037aac4f18a81a008c91bae37b0829dd2606c5a"
+        },
+        "drawSeconds": 1.802,
+        "renderer": {
+          "frames": 20,
+          "waitedFrames": 0,
+          "hdr": true,
+          "tris": 406979,
+          "bytes": 34186236,
+          "visibleTris": 19165,
+          "spatialCells": 2587,
+          "mirrors": {
+            "pixels": 65657,
+            "fullPixels": 1154400,
+            "renderedPlanes": 15,
+            "reusedPlanes": 0,
+            "selected": 0
+          },
+          "staticCulling": {
+            "submitted": 19165,
+            "overdrawAvoided": 0,
+            "importOcclusionAvoided": 4905,
+            "visiblePackets": 420,
+            "jsDrawCalls": 1,
+            "solidCones": 2,
+            "multi": true
+          },
+          "fb": [
+            672,
+            378
+          ],
+          "display": [
+            672,
+            378
+          ],
+          "hdrSamples": 1,
+          "displayAllocations": 1,
+          "resident": {
+            "draws": 12,
+            "shadowFrames": 1,
+            "triangles": 19422,
+            "joints": 66,
+            "vertexCount": 10753,
+            "probes": [
+              14,
+              15,
+              16,
+              10
+            ],
+            "x": 16.05,
+            "z": 24.72,
+            "y": 0.03345763612942874,
+            "yaw": 1.52,
+            "velocity": 0,
+            "clip": "idle",
+            "clock": 0.4,
+            "prev": "idle",
+            "prevClock": 0.4,
+            "blend": 1,
+            "routeIndex": 0,
+            "totalDistance": 0,
+            "talking": false,
+            "spoken": 0,
+            "wait": 1.6,
+            "halted": 0,
+            "blocked": 0
+          },
+          "photographer": {
+            "draws": 4,
+            "shadows": 1,
+            "joints": 9,
+            "triangles": 18950,
+            "probeIds": [
+              147
+            ],
+            "x": 6.17,
+            "y": 0.145,
+            "z": 4.96,
+            "yaw": -1.5707963267948966,
+            "time": 0,
+            "gaze": -0.14,
+            "lookDown": 0.14,
+            "notice": 0,
+            "job": "work",
+            "since": 99,
+            "visits": 0,
+            "ask": 0,
+            "accepted": 0
+          },
+          "crossing": {
+            "opaque": 0,
+            "glass": 0,
+            "shadow": 41024,
+            "last": [],
+            "frames": 1,
+            "sourceEquipment": {
+              "fixedMasts": 2,
+              "fixedDriveBoxes": 4,
+              "workingArms": 4,
+              "warningLenses": 4,
+              "directionArrows": 4
+            }
+          },
+          "imports": {
+            "models": 128,
+            "instances": 633,
+            "peakLoads": 4,
+            "loadMs": 1269,
+            "modelDecodedBytes": 95440236,
+            "textureStorage": {
+              "gpuFormat": "ETC2/EAC",
+              "gpuTextures": 700,
+              "blockBytes": 52751696,
+              "transferPageBytes": 30633288,
+              "maxTextureEdge": 384,
+              "softwareTier": true,
+              "sharedFallbackTextures": 0
+            },
+            "surfaceIrradiance": {
+              "active": false,
+              "rows": 0,
+              "matchedRows": 0,
+              "vertices": 0,
+              "bytes": 8,
+              "width": 1,
+              "height": 1,
+              "slot": 16,
+              "texelsPerVertex": 2
+            },
+            "primitives": 719,
+            "totalTriangles": 2347000,
+            "visibleTriangles": 79805,
+            "drawCalls": 51,
+            "visibility": {
+              "polygons": 9042,
+              "eligible": 241,
+              "covered": 1439,
+              "contributed": 72,
+              "frustum": 114188,
+              "rejected": 17366,
+              "packetRejected": 17383,
+              "packCalls": 5,
+              "enabled": true,
+              "opaqueFast": true,
+              "shaderSpecialized": true
+            },
+            "shadowDraws": 1525,
+            "shadowSize": 2048,
+            "shadowFarSize": 1024,
+            "shadowAtlas": [
+              2048,
+              3072
+            ],
+            "shadowNearTriangles": 2348176,
+            "shadowFarTriangles": 2339566,
+            "shadowNearDraws": 850,
+            "shadowFarDraws": 675,
+            "irradianceProbes": 160,
+            "rangeAwareGGX": true,
+            "transmittingPrimitives": 44,
+            "reflectionCaptures": 160,
+            "textures": 1094,
+            "bounds": [
+              [
+                -146.85050245892904,
+                -0.2549999952316284,
+                -143
+              ],
+              [
+                164.26160146802738,
+                18.23341178894043,
+                104
+              ]
+            ]
+          },
+          "frameTiming": {
+            "samples": 18,
+            "ema": 1960.827240999769,
+            "latest": 1684.199999999255,
+            "cpuMs": {
+              "shadow": 0.09999999962747097,
+              "mirrors": 0.20000000018626451,
+              "main": 4.7000000001862645,
+              "post": 0
+            },
+            "gpuMs": {
+              "shadow": 0.001062,
+              "mirrors": 0.00028,
+              "main": 1629.233306,
+              "post": 10.274792
+            },
+            "querySupport": true
+          },
+          "contextLost": false,
+          "glError": 0
+        }
+      }
+    ],
+    "reference": [],
+    "errors": [],
+    "failed": [],
+    "bad": [],
+    "warnings": [],
+    "http": 632,
+    "passed": true,
+    "sourceHashes": {
+      "index.html": "a3f660316ff37265ec9c36b06939aff9f2800b20ec17e3e81ed99fe7b04bbdb6",
+      "main.js": "0b070a71698a56db0cd36f141d218ffb90ef1451778415ba391b069a1f532701",
+      "render.js": "d66ad5c29bcec00578e973b1c290dff53bb8bc10fbce2633ce9521abd65def82",
+      "imports-render.mjs": "19178f241dad3ce95b23d8f57641743bbe7a48eabe722e9d5aaa47533aad8cd3",
+      "rough-ibl.mjs": "114dd4247dd3719aa2027564b21b693b25ab9cd8bfc5202b8817936db22aed44",
+      "day-road.mjs": "3f7975e935efc7e0ae4f11a111ccbd3bf430e0ec47f8f7dc132e075b19fd31c1",
+      "world.json": "231313584a9e31b467f4aeaf5db4d57579d9d3793e4d775fa07dfdd8cf08fcdd",
+      "imports/placements.json": "a622a7ec10fd496537d3c89a0d1007b932612168ea18dab9d7ba749fa715eb50",
+      "imports/irradiance.json": "8b7e4e2b06f17c00bc33234c6857ef78ca536047546cd7ed52394741101db584",
+      "imports/ground-receivers.bin.gz": "c21774a759e286da76b7b26b26f15a382cc9c12b706233daa5abe151bccba594"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "ordinaryGameplay": true,
+  "kind": "night",
+  "profileSHA256": "1a655d354044a934429a0019b04a0c1f78650a5a9c0abde89c76006a2e7d8f7e",
+  "opticalManifestSHA256": "ade00068c0ecd0419b6c15cf32b96913cc85dd35a4d724629ba245d93e9807ba",
+  "nativeReceiptSHA256": "9d4f27e172375b3406421e6bac026e0f1e9d7c8bf4fc253fe89684fe8c8ef089",
+  "rawBrowserReportSHA256": "395b5d6e95108b91e2bbd8df397938fa417aae5a5932be49f485eb81a48097bc",
+  "rawBrowserReportFile": "report.json",
+  "visualReviewRequired": false,
+  "visualReviewScope": "Matched actual live and native portrait images, true open sky, gate/alley and two final ordinary P; identified polar display singularity and broad artificial radiance boundaries corrected. Authored utility repair retained; no significant new visual defect observed in sampled views. Both separately identified photo pavement patches bind to actual raised authored utility-repair geometry and measured source PBR asphalt, without coplanar competition.",
+  "visualEvidenceSHA256": {
+    "matchedComparison": "0156d0b8e47435dd9276ab06199608354fe98b2282fc88d7aec1ace8d7f6f149",
+    "priorPolarProof": "b32030b8a0531c4b25b2e7e3d8d05602087683ef6199edc8191314ee6e137021",
+    "intentionalRepairSourceProof": "eaa554df1c474579074188d4d092ede0b9e89d1e9dce389b8d25149385409586",
+    "secondIntentionalRepairSourceProof": "22b7efffece0800b377910dbb39710adaf7f7981591ef15e99d3b7bd4c5cd8c2"
+  },
+  "limitations": [
+    "Low adaptive software high-frequency thin edge alias may remain; no physical iPhone/Safari test or hardware FPS claim.",
+    "Afterlight parity or universal defect absence not asserted."
+  ]
+}

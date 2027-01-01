@@ -1,0 +1,33 @@
+[
+  {
+    "id": 164661037643,
+    "lines": [
+      "2027-01-01T17:31:34.1307659Z STATUS day Загружаем игру\r",
+      "2027-01-01T17:31:41.8773167Z STATUS day Подготавливаем поверхности…\r",
+      "2027-01-01T17:32:22.7840530Z STATUS day Проверяем первый кадр…\r",
+      "2027-01-01T17:32:22.7962252Z mode day renderer {'renderer': 'ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)', 'version': 'WebGL 2.0 (OpenGL ES 3.0 Chromium)', 'lost': False, 'error': 0}\r",
+      "2027-01-01T17:32:29.8173627Z PASS day [] boot+walk seconds 55.6\r"
+    ]
+  },
+  {
+    "id": 164661037483,
+    "lines": [
+      "2027-01-01T17:31:34.3076271Z STATUS evening/ Загружаем игру\r",
+      "2027-01-01T17:31:44.4158219Z STATUS evening/ Подготавливаем поверхности…\r",
+      "2027-01-01T17:32:41.5798673Z STATUS evening/ Улица загружена. Можно идти.\r",
+      "2027-01-01T17:32:41.5960338Z mode evening/ renderer {'renderer': 'ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)', 'version': 'WebGL 2.0 (OpenGL ES 3.0 Chromium)', 'lost': False, 'error': 0}\r",
+      "2027-01-01T17:32:51.7284871Z PASS evening/ [] boot+walk seconds 77.43\r"
+    ]
+  },
+  {
+    "id": 164661037836,
+    "lines": [
+      "2027-01-01T17:31:31.6947444Z STATUS night/ Загружаем игру\r",
+      "2027-01-01T17:31:43.5695303Z STATUS night/ Подготавливаем поверхности…\r",
+      "2027-01-01T17:32:35.7854342Z STATUS night/ Проверяем первый кадр…\r",
+      "2027-01-01T17:32:36.7908774Z STATUS night/ Улица загружена. Можно идти.\r",
+      "2027-01-01T17:32:36.7974236Z mode night/ renderer {'renderer': 'ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)', 'version': 'WebGL 2.0 (OpenGL ES 3.0 Chromium)', 'lost': False, 'error': 0}\r",
+      "2027-01-01T17:32:43.6980574Z PASS night/ [] boot+walk seconds 72.08\r"
+    ]
+  }
+]

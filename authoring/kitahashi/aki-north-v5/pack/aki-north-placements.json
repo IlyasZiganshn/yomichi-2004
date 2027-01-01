@@ -1,0 +1,82 @@
+{
+  "models": [
+    {
+      "id": "aki-komatsu",
+      "url": "architecture/aki-komatsu.glb"
+    },
+    {
+      "id": "aki-moriyama",
+      "url": "architecture/aki-moriyama.glb"
+    },
+    {
+      "id": "aki-tada",
+      "url": "architecture/aki-tada.glb"
+    },
+    {
+      "id": "aki-weaver",
+      "url": "architecture/aki-weaver.glb"
+    }
+  ],
+  "instances": [
+    {
+      "model": "aki-komatsu",
+      "position": [
+        -2.25,
+        0,
+        -64.67
+      ],
+      "yaw": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "label": "Komatsu: actual neighborhood greengrocer, split shopfront, open stockroom and mechanical scale"
+    },
+    {
+      "model": "aki-moriyama",
+      "position": [
+        -15.56,
+        0,
+        -59.675
+      ],
+      "yaw": 1.5707963267948966,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "label": "Moriyama: folded-steel cycle works, full open machinery door, daylight lantern and live pump"
+    },
+    {
+      "model": "aki-tada",
+      "position": [
+        5.49,
+        0,
+        -58.1
+      ],
+      "yaw": -1.5707963267948966,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "label": "Tada: 1979 surveyed two-floor home, working kitchen, private entry and occupied upper veranda"
+    },
+    {
+      "model": "aki-weaver",
+      "position": [
+        -16.56,
+        0,
+        -51.9
+      ],
+      "yaw": 1.5707963267948966,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "label": "Weaver home: 1907 measured compound, open summer screens and an actual timber loom in scanned domestic rooms"
+    }
+  ]
+}

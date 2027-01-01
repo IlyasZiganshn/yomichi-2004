@@ -1,0 +1,331 @@
+[
+  {
+    "id": "aki-arakawa",
+    "sourceFile": "aki-arakawa.glb.gz",
+    "originalRawSha256": "d8010cb10c48497441d8278c7e8c80a2e0f8a2620a716ea155a94e396ab881fd",
+    "sourceSha256": "baa3bb93e845af5e05ca06339cbceaf7a5e37c3fe260a2de21d08a55fb81b135",
+    "decodedBytes": 6232128,
+    "transferBytes": 1499155,
+    "gzipSha256": "5e5cb08ed8b08aa83223a296aae6746b3673a87df5d110db4853def08786e013",
+    "adaptedSourceSha256Preserve": "ca631eaa67341a6d4e63ffb160353ba33b506364b7946bbe90889d717745016b",
+    "originalBounds": [
+      [
+        -2.200000047683716,
+        0.07000000029802322,
+        -4.819692134857178
+      ],
+      [
+        2.2799999713897705,
+        6.1887922286987305,
+        1.5499999523162842
+      ]
+    ],
+    "candidateBounds": [
+      [
+        -2.200000047683716,
+        0.07000000029802322,
+        -4.819692134857178
+      ],
+      [
+        2.2799999713897705,
+        6.1887922286987305,
+        1.5499999523162842
+      ]
+    ],
+    "difference": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "addedTriangles": 420
+  },
+  {
+    "id": "aki-hinata",
+    "sourceFile": "aki-hinata.glb.gz",
+    "originalRawSha256": "0795e010a6cfc45e0d1a20c50cfd983b92d869be64bf6c74fa3f24c0e202a726",
+    "sourceSha256": "f36fda3e0507621eef7c968f8f832da8bc9092e04d2242d77b6775cff3f9690e",
+    "decodedBytes": 614428,
+    "transferBytes": 206123,
+    "gzipSha256": "ac003713da17f03b8f20610494ca3b308640e143793bb45441f5944162bad8a5",
+    "adaptedSourceSha256Preserve": "058ae18fe14cf32882e7123ab4f3e4058598a5ba8b4740bebc7e2b95bd7e706d",
+    "originalBounds": [
+      [
+        -3.075000047683716,
+        0.14399999380111694,
+        -0.354449987411499
+      ],
+      [
+        3.075000047683716,
+        3.1500000953674316,
+        0.5730000138282776
+      ]
+    ],
+    "candidateBounds": [
+      [
+        -3.075000047683716,
+        0.14399999380111694,
+        -0.354449987411499
+      ],
+      [
+        3.075000047683716,
+        3.1500000953674316,
+        0.6119999885559082
+      ]
+    ],
+    "difference": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.038999974727630615
+      ]
+    ],
+    "addedTriangles": 264
+  },
+  {
+    "id": "aki-imai",
+    "sourceFile": "aki-imai.glb.gz",
+    "originalRawSha256": "ec388b3a03bf6fb72f731ddb1883d6472600f67b0a6addb107e00c87abacec99",
+    "sourceSha256": "65e58067c0e47092949e17e701e28a6239605ce8d56ce6d0e333514298fc7d55",
+    "decodedBytes": 5842808,
+    "transferBytes": 1650097,
+    "gzipSha256": "e8a92190497e735bb16b276fbc31d4d2da23b24d3068d4cad869461666bc79e1",
+    "adaptedSourceSha256Preserve": "55d37dafa5e8811bd7697d06b985a5d71dd347f5b876d71f1ca0d2764454f408",
+    "originalBounds": [
+      [
+        -4.590000152587891,
+        0.09003616869449615,
+        -3.6195735931396484
+      ],
+      [
+        4.509999752044678,
+        5.993483066558838,
+        1.619999885559082
+      ]
+    ],
+    "candidateBounds": [
+      [
+        -4.590000152587891,
+        0.09003616869449615,
+        -3.6195735931396484
+      ],
+      [
+        4.509999752044678,
+        5.993483066558838,
+        1.619999885559082
+      ]
+    ],
+    "difference": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "addedTriangles": 450
+  },
+  {
+    "id": "aki-moriyama",
+    "sourceFile": "aki-moriyama.glb.gz",
+    "originalRawSha256": "706cef40f2d11d1f395ed9403bb9da92a69f627b4fbe0a6ceba353fade78e31e",
+    "sourceSha256": "03673befee643c527f4137121704c3d54b8af3f6e52ec61ae6945671c023c52c",
+    "decodedBytes": 4084168,
+    "transferBytes": 859452,
+    "gzipSha256": "e37ae58062434aba626ca88093894e99e12271e0d1ab273901989cd98c8ba957",
+    "adaptedSourceSha256Preserve": "88e9481e45b5e70015e777f0b14b5e491ab99719ec87422c7da0268b21aae8f0",
+    "originalBounds": [
+      [
+        -2.948701858520508,
+        0.15399999916553497,
+        -4.794334888458252
+      ],
+      [
+        2.948702096939087,
+        3.782454490661621,
+        0.7999999523162842
+      ]
+    ],
+    "candidateBounds": [
+      [
+        -2.948701858520508,
+        0.15399999916553497,
+        -4.802000045776367
+      ],
+      [
+        2.948702096939087,
+        3.782454490661621,
+        0.7999999523162842
+      ]
+    ],
+    "difference": [
+      [
+        0.0,
+        0.0,
+        -0.007665157318115234
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "addedTriangles": 708
+  },
+  {
+    "id": "aki-nakatani",
+    "sourceFile": "aki-nakatani.glb.gz",
+    "originalRawSha256": "10c1cc4981a15810d17cd4fe83c9d81bcc9db3481d946fac37db86f897bade57",
+    "sourceSha256": "3807d5818ae433c4c2e5a36b3893ddde97799739257656a336d5863abe2e4122",
+    "decodedBytes": 2033916,
+    "transferBytes": 674615,
+    "gzipSha256": "7a266e05c2a30792298b50541d0d85a0f7b7c3583ac0fd35f8a38bb46a2f7b3a",
+    "adaptedSourceSha256Preserve": "697a5b19e3e57653a5b725c1e9a0043ab49ffc938d747d93a2460884156121cc",
+    "originalBounds": [
+      [
+        -2.5399200916290283,
+        0.07000000029802322,
+        -3.509897232055664
+      ],
+      [
+        2.539853811264038,
+        3.8990378379821777,
+        1.3249999284744263
+      ]
+    ],
+    "candidateBounds": [
+      [
+        -2.5399200916290283,
+        0.07000000029802322,
+        -3.509897232055664
+      ],
+      [
+        2.539853811264038,
+        3.8990378379821777,
+        1.3249999284744263
+      ]
+    ],
+    "difference": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "addedTriangles": 312
+  },
+  {
+    "id": "aki-tada",
+    "sourceFile": "aki-tada.glb.gz",
+    "originalRawSha256": "8e2a748f34f705eb90eba9cb10a47c97d1a64b920e614a06c3ce80b424a19b57",
+    "sourceSha256": "a1989050eb8530403b57c066b48d47c53e8daa8e0cf938a132096561c1ac7ebb",
+    "decodedBytes": 5346632,
+    "transferBytes": 1624395,
+    "gzipSha256": "f7d537f021acaae7b9c6e670e3c6e1f845e4f032ee14980bbfc6d6cb53f903e5",
+    "adaptedSourceSha256Preserve": "3c38d28da0c38d543c3152bdaadfeb0e3d1c7a3fbf12eccd327c685284ae2dbf",
+    "originalBounds": [
+      [
+        -3.1702582836151123,
+        0.029999999329447746,
+        -4.7798075675964355
+      ],
+      [
+        3.179048776626587,
+        6.133115768432617,
+        1.446999430656433
+      ]
+    ],
+    "candidateBounds": [
+      [
+        -3.2109999656677246,
+        0.029999999329447746,
+        -4.7798075675964355
+      ],
+      [
+        3.179048776626587,
+        6.133115768432617,
+        1.446999430656433
+      ]
+    ],
+    "difference": [
+      [
+        -0.040741682052612305,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "addedTriangles": 330
+  },
+  {
+    "id": "arch-machiya",
+    "sourceFile": "machiya.glb.gz",
+    "originalRawSha256": "ecbdfb4da7fb2d5e658101924fee5ae76837ffd52926f95da6d2f3b220af7149",
+    "sourceSha256": "be1c2760f6410375deb6da1d72c9c0471c55a03581179d072848f7ac03f970b5",
+    "decodedBytes": 9623636,
+    "transferBytes": 2884843,
+    "gzipSha256": "999da2ae45a4fcdfb31c64ed87916f03d7ac5888aa32a556790c0189d6a74bc0",
+    "adaptedSourceSha256Preserve": "fbd3117535b3c2ec61c24df7b56e381a50dd452f6cc0d7ca42b426200de9a66a",
+    "originalBounds": [
+      [
+        -3.0,
+        0.0,
+        -6.012004375457764
+      ],
+      [
+        3.0,
+        6.351912021636963,
+        0.0
+      ]
+    ],
+    "candidateBounds": [
+      [
+        -3.0,
+        0.0,
+        -6.012004375457764
+      ],
+      [
+        3.0,
+        6.351912021636963,
+        0.0
+      ]
+    ],
+    "difference": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "addedTriangles": 4982
+  }
+]

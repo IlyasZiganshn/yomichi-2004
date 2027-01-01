@@ -1,0 +1,164 @@
+{
+  "scope": "R9 exact standalone ordinary technical PASS and specifically corrected actual Komatsu known ceiling seam. Prior R8 actual visible native wagon and obstruction test and five native material-close photos retained by exact four-file contact-only delta; current R9 actual both crossing directions, all public locations, garden/rooms, interactions and portrait. No universal visual absence or Afterlight parity claimed. Physical iPhone/Safari and actual user GPU untested.",
+  "manifestSHA256": "40ad4df5db35454e6110b3e393acf6efeb2f66533b7f2b6c4b8b465724cc12b1",
+  "ordinaryReportUncompressedSHA256": "eb6b57416062981598751ac02acd928ac3d67c2eeb076279a5b6748030a6fcbe",
+  "strictForegroundSeconds": 605.0772999999994,
+  "rawForegroundSeconds": 616.8586999999994,
+  "actualFrames": 789,
+  "actualTravelM": 479.30930618317177,
+  "actualMaxMovingGapSeconds": 1.8332999999999884,
+  "actualPublicGoalCount": 74,
+  "distinctActualInteractionCount": 16,
+  "actualGardenGoalCount": 25,
+  "actualCurrentCrossingPhysicalWalkPass": true,
+  "freshNativeTrainWitness": false,
+  "priorExactTrainReceipt": {
+    "priorManifest": "f1129842bf83fff769866530cae9043afc5b83fee4de1fa0af3c44c86f29e3b2",
+    "priorRawReportSHA256": "6bea17062474a928f6ff3f0ff0b9afea57821cf938bebf94ef1fb41fa723c5bb",
+    "priorActualVisibleNativeTrainPhotoSHA256": "fc9080e4184c72ecbaa24485593d08cd713ccf49163db339b9daf44c988be250",
+    "priorActualRailGatePass": true,
+    "priorActualCrossingAfterOpening": true,
+    "byteIdenticalAssetSHA256": {
+      "world.json": "054ae87b9c0dddfa3c1fff274452be944458589b189b03dc794560dd49acb421",
+      "scene.bin.gz": "1cc8bbc5ed7273000a2f0a93fb7bbe544ba18b2686f030961ce20e54041ad1df",
+      "crossing.js": "3f82dc0b0d64bfe91be2890349d0c7243174392d8978b13d16f253aa69745259",
+      "crossing-render.js": "0d4d3ad18afce9677fd8427ae212d418a21fc7e6ca7aba731c4a5e4bc165fe44",
+      "main.js": "bacc7b1a9a6e33d396bd5c641886b02b1ea956f3a3dde80d83472cc779d50d98",
+      "walk-motion.mjs": "7f1bfabc912769cdacad57c7dd446a92d9c109a092f219d1478a039ef7057a1a",
+      "audio/game-audio.js": "e9b4a32da4c6edb2b2d78f3db02fa5ea8a01089638b2aba2ddfd87cca2bb5784"
+    },
+    "placementBinding": {
+      "oldSHA256": "fdee003f308550735d19162913fb8b6751edbdf25304f3735fd378d275f43888",
+      "newSHA256": "9ed626d41c2013d3f6a23f69c7caff12791339ec1f54eea6767862a1ca530de8",
+      "byteIdentical": false,
+      "parsedDeepEqualAfterRemovingOnlyContactAtlasSHA256": true,
+      "previousContactAtlasSHA256": "4872e713ab20072662261a345d89de6a0a54b29f548ee483827b1ec0b76908df",
+      "currentContactAtlasSHA256": "26a03773843226c40c4500c718c6a3bd461677794aaf629cd705bd4648df6369"
+    },
+    "scope": "Prior complete actual train blocking and native wagon photograph evidence, not a fresh train claim. Current ordinary candidate must traverse legal live crossing."
+  },
+  "freshUVClosePhotographsRequired": false,
+  "priorExactMaterialCloseReceipt": {
+    "priorManifest": "f1129842bf83fff769866530cae9043afc5b83fee4de1fa0af3c44c86f29e3b2",
+    "currentManifest": "40ad4df5db35454e6110b3e393acf6efeb2f66533b7f2b6c4b8b465724cc12b1",
+    "priorRawReportSHA256": "6bea17062474a928f6ff3f0ff0b9afea57821cf938bebf94ef1fb41fa723c5bb",
+    "manifestFilesChanged": [
+      "imports/contact-atlas.bin.gz",
+      "imports/contact-atlas.json",
+      "imports/placements.json",
+      "lighting-profile.mjs"
+    ],
+    "allOtherManifestFilesExactlyEqual": true,
+    "actualPriorClosePhotographs": [
+      {
+        "label": "kyomanga-stucco-and-wood",
+        "actualPriorNativePhotoSHA256": "f42fd1473a3ad992c8c6d814776f09cb62136a7e7c54ce4dbc96b7fb6bc7c685",
+        "actualPriorTargetAngleRad": 0.10614166497240518,
+        "actualPriorFile": "desktop-uv-close-kyomanga-stucco-and-wood.png"
+      },
+      {
+        "label": "kyorest-physical-trim",
+        "actualPriorNativePhotoSHA256": "650b0925fd98df22106e6ad1a107d1500d6da8064b8a699eee961b65ab50afee",
+        "actualPriorTargetAngleRad": 0.08920677318606667,
+        "actualPriorFile": "desktop-uv-close-kyorest-physical-trim.png"
+      },
+      {
+        "label": "florist-real-metal-and-photo-atlas",
+        "actualPriorNativePhotoSHA256": "b23b87019f74e3650eb1dba932ff203fac0d99c3457a3c2a6d41c7a9bd4b6edf",
+        "actualPriorTargetAngleRad": 0.09035848996578145,
+        "actualPriorFile": "desktop-uv-close-florist-real-metal-and-photo-atlas.png"
+      },
+      {
+        "label": "parked-sedan-exterior",
+        "actualPriorNativePhotoSHA256": "686015607a3e160d48fcb9d79d67edef392cebec743ee5290013df0ea2cf28ff",
+        "actualPriorTargetAngleRad": 0.08834626364134016,
+        "actualPriorFile": "desktop-uv-close-parked-sedan-exterior.png"
+      },
+      {
+        "label": "delivery-van-exterior",
+        "actualPriorNativePhotoSHA256": "144f2f5d4c3ea7599e64963d7adaba80974b9effb4a11daa01d2cab9317deec3",
+        "actualPriorTargetAngleRad": 0.08049224804806725,
+        "actualPriorFile": "desktop-uv-close-delivery-van-exterior.png"
+      }
+    ],
+    "scope": "Prior actual five close material photos, not re-captured in new contact-only revision. All public current ordinary route views and targeted Komatsu still actually captured."
+  },
+  "actualPumpPass": true,
+  "actualNativePhotoCount": 22,
+  "actualRecoveredReplans": [
+    {
+      "attempt": 1,
+      "goal": [
+        0.0,
+        0.0
+      ],
+      "failedWaypoint": [
+        0.0,
+        0.0
+      ],
+      "actual": [
+        -1.2390681684227616,
+        -12.862417230803672
+      ],
+      "crossing": {
+        "phase": "idle",
+        "pulse": -1,
+        "train": false,
+        "queuedSignals": 0,
+        "trainOffset": null,
+        "sourceX": null
+      },
+      "margin": 0.24,
+      "rendered": 336.6373999999997,
+      "stillOrdinary": true
+    }
+  ],
+  "actualPortraitPassed": true,
+  "knownKomatsuVisualFix": "Actual prior sharp bright wedge on coplanar same material face13380 vs13379 gone; same 38/38 source receiver point paths and actual luma ratios 1.343/1.188/1.163 to 1.005/.944/.992, visual actual target accepted. Residual soft diffuse mottling/reference limitations remain.",
+  "files": {
+    "actual-komatsu-r8-r9-ordinary-comparison.jpg": {
+      "sha256": "85437835f99796cceec26e8f0fc9d53b02cbd1808250896f6ebcdf1efd2b1c98",
+      "bytes": 202270
+    },
+    "actual-komatsu-r8-r9-source-review.json": {
+      "sha256": "d426362a77ad6d54ece97fc6459b1ccf61cc6abdd5729c4d573b8042589b65dc",
+      "bytes": 29276
+    },
+    "actual-public-map-contact-sheet.jpg": {
+      "sha256": "4123436e3986cbf882265be77317e1ee1dbcd512879c4b427fefa2c84614895c",
+      "bytes": 1096139
+    },
+    "desktop-match-Komatsu-open-shop-P-720.png": {
+      "sha256": "0a0303d5fb79731b0c873e2827b87346c910116f6db6b2531abbc19dbc280b94",
+      "bytes": 445655
+    },
+    "desktop-match-Komatsu-open-shop-live-720.png": {
+      "sha256": "9cc932710e9e5f0969ea275ac4af5231153461a58d6501247a9a34efea80bf85",
+      "bytes": 239716
+    },
+    "komatsu-current-actual-exact-source-receiver-proof.json": {
+      "sha256": "1bd4bc28f7337287d9120eadb3543ff759c82843f4ba86a7f45a400c30200a3f",
+      "bytes": 86046
+    },
+    "launch-receipt.txt": {
+      "sha256": "610911e6c669064b762d3840c5880a8dbfee97758c254395d33af4c2442d8af7",
+      "bytes": 984
+    },
+    "mobile-portrait-after-real-look-swipe.png": {
+      "sha256": "05e7993e81605f6bd558ef09ba77c7fd1c6c9f17f4ef5927700cdf6003648108",
+      "bytes": 617238
+    },
+    "ordinary-raw-report.json.gz": {
+      "sha256": "98f2275f866e82647aa78376fab14f564ca6a3f1c5390643d24b143a91dd77fa",
+      "bytes": 105423
+    },
+    "preflight-optional-nonexistent-walking-js.log": {
+      "sha256": "7a78994b0b69d3e11f5f52a838557d6e16d55d725d7afede4100d4af98475547",
+      "bytes": 550
+    },
+    "r9_komatsu_actual_review.py": {
+      "sha256": "97010756cadb77bdece98abf2fd09136cf2228298a7c605e4c7aa38e31bf24dd",
+      "bytes": 5937
+    }
+  }
+}

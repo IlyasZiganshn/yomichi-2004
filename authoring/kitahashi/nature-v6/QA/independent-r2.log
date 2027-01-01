@@ -1,0 +1,38 @@
+PASS Aki south house trained black pine [0, 0] route 3.4177 root [-0.02995, -0.018] visible 88
+PASS Kosen workshop | low pruned green momiji [0, 0] route 3.5889 root [-0.018, -0.018] visible 44
+PASS Potted hosta beside western garden [0, 0] route 3.1321 root [-0.00992, -0.005] visible 61
+PASS Garden understory 0 [0, 0] route 1.11 root [-0.01369, -0.009] visible None
+PASS Garden understory 1 [0, 0] route 0.6708 root [-0.009, -0.009] visible None
+PASS Garden understory 6 [0, 0] route 2.1596 root [-0.009, -0.009] visible None
+PASS Garden understory 7 [0, 0] route 2.1033 root [-0.01736, -0.009] visible None
+PASS Garden understory 13 [0, 0] route 1.7936 root [-0.009, -0.009] visible None
+PASS Kosen yatsude shade plant 0 [0, 0] route 5.0355 root [-0.009, -0.009] visible None
+PASS Kosen yatsude shade plant 3 [0, 0] route 5.4865 root [-0.009, -0.009] visible None
+PASS Kosen yatsude shade plant 4 [0, 0] route 4.02 root [-0.01747, -0.009] visible None
+PASS Kosen yatsude shade plant 5 [0, 0] route 3.8902 root [-0.01377, -0.009] visible None
+PASS Kosen yatsude shade plant 7 [0, 0] route 4.6246 root [-0.009, -0.009] visible None
+PASS Kosen yatsude shade plant 8 [0, 0] route 9.3807 root [-0.009, -0.009] visible None
+PASS Kosen yatsude shade plant 70 [0, 0] route 3.8732 root [-0.009, -0.009] visible None
+PASS Kosen yatsude shade plant 72 [0, 0] route 3.1661 root [-0.01747, -0.009] visible None
+PASS Kosen yatsude shade plant 73 [0, 0] route 4.4919 root [-0.01377, -0.009] visible None
+PASS Kosen yatsude shade plant 74 [0, 0] route 3.7868 root [-0.009, -0.009] visible None
+PASS Orchard planted border 1 [0, 0] route 1.0411 root [-0.009, -0.009] visible None
+PASS Orchard planted border 5 [0, 0] route 0.6012 root [-0.01736, -0.009] visible None
+PASS Dojo planted border 1 [0, 0] route 4.2977 root [-0.01753, -0.009] visible None
+PASS Dojo planted border 5 [0, 0] route 4.6371 root [-0.009, -0.009] visible None
+PASS Shop side planted border 1 [0, 0] route 4.4251 root [-0.009, -0.009] visible None
+PASS Garden understory 3 [0, 0] route 3.0051 root [-0.01634, -0.009] visible None
+PASS Garden understory 9 [0, 0] route 1.9968 root [-0.01472, -0.009] visible None
+PASS Garden understory 15 [0, 0] route 0.4431 root [-0.01632, -0.009] visible None
+PASS Kosen low aoki boundary group 0 [0, 0] route 5.0777 root [-0.01632, -0.009] visible None
+PASS Kosen low aoki boundary group 1 [0, 0] route 4.6607 root [-0.01471, -0.009] visible None
+PASS Kosen low aoki boundary group 2 [0, 0] route 3.649 root [-0.01632, -0.009] visible None
+PASS Kosen low aoki boundary group 3 [0, 0] route 5.5156 root [-0.01471, -0.009] visible None
+PASS Kosen low aoki boundary group 4 [0, 0] route 5.1556 root [-0.01632, -0.009] visible None
+PASS Kosen low aoki boundary group 5 [0, 0] route 4.3767 root [-0.01471, -0.009] visible None
+PASS Kosen low aoki boundary group 6 [0, 0] route 4.3686 root [-0.01632, -0.009] visible None
+PASS Kosen low aoki boundary group 7 [0, 0] route 4.0153 root [-0.01471, -0.009] visible None
+PASS Kosen low aoki boundary group 8 [0, 0] route 3.4863 root [-0.01632, -0.009] visible None
+PASS Aug04 W1 aoki 1 [0, 0] route 3.568 root [-0.01649, -0.009] visible None
+PASS Aug04 W1 aoki 2 [0, 0] route 3.4908 root [-0.01491, -0.009] visible None
+{'replacedOriginalFaces': 37402, 'newFaces': 332370, 'netAddedFaces': 294968, 'newHighDetailPineInstances': 1, 'newHighDetailTerracottaInstances': 1} []

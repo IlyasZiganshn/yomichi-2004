@@ -1,0 +1,192 @@
+{
+ "source": "v4 raw preflight, NOT frozen, no trace",
+ "targets": [
+  {
+   "model": "arch-house2",
+   "instanceIndex": 479,
+   "at": [
+    -3.82,
+    0.073,
+    -15.47
+   ],
+   "drawPrimitives": 1,
+   "POSITION_count": 2684,
+   "opticalReceiversUnique": 5096,
+   "sidesBeforeWeld": 5368,
+   "vertexFieldBytes": 42944,
+   "maxWorldEdgeMeters": 7.767034230354024,
+   "triangleEdgesAbove650mm": 2178,
+   "triangleEdges": 5988
+  },
+  {
+   "model": "arch-house1",
+   "instanceIndex": 480,
+   "at": [
+    -4.1,
+    0.07,
+    -21.26
+   ],
+   "drawPrimitives": 1,
+   "POSITION_count": 3122,
+   "opticalReceiversUnique": 5294,
+   "sidesBeforeWeld": 6244,
+   "vertexFieldBytes": 49952,
+   "maxWorldEdgeMeters": 4.221270688819831,
+   "triangleEdgesAbove650mm": 2279,
+   "triangleEdges": 4989
+  },
+  {
+   "model": "arch-machiya",
+   "instanceIndex": 481,
+   "at": [
+    4.3,
+    0.08,
+    -13.88
+   ],
+   "drawPrimitives": 10,
+   "POSITION_count": 62835,
+   "opticalReceiversUnique": 108624,
+   "sidesBeforeWeld": 125670,
+   "vertexFieldBytes": 1005360,
+   "maxWorldEdgeMeters": 5.935442587651531,
+   "triangleEdgesAbove650mm": 1924,
+   "triangleEdges": 128139
+  },
+  {
+   "model": "arch-house3",
+   "instanceIndex": 482,
+   "at": [
+    5.17,
+    0.07,
+    -20.955
+   ],
+   "drawPrimitives": 1,
+   "POSITION_count": 4337,
+   "opticalReceiversUnique": 7516,
+   "sidesBeforeWeld": 8674,
+   "vertexFieldBytes": 69392,
+   "maxWorldEdgeMeters": 7.258024024048939,
+   "triangleEdgesAbove650mm": 2587,
+   "triangleEdges": 7050
+  },
+  {
+   "model": "arch-flowers",
+   "instanceIndex": 483,
+   "at": [
+    9.85,
+    0.09,
+    20.82
+   ],
+   "drawPrimitives": 9,
+   "POSITION_count": 15704,
+   "opticalReceiversUnique": 31360,
+   "sidesBeforeWeld": 31408,
+   "vertexFieldBytes": 251264,
+   "maxWorldEdgeMeters": 7.340496132817199,
+   "triangleEdgesAbove650mm": 1658,
+   "triangleEdges": 32436
+  },
+  {
+   "model": "arch-kyorest",
+   "instanceIndex": 486,
+   "at": [
+    40.47,
+    0.075,
+    21.05
+   ],
+   "drawPrimitives": 11,
+   "POSITION_count": 2405,
+   "opticalReceiversUnique": 4758,
+   "sidesBeforeWeld": 4810,
+   "vertexFieldBytes": 38480,
+   "maxWorldEdgeMeters": 8.091190895092856,
+   "triangleEdgesAbove650mm": 2050,
+   "triangleEdges": 4752
+  },
+  {
+   "model": "arch-kyomanga",
+   "instanceIndex": 487,
+   "at": [
+    49.42,
+    0.075,
+    20.97
+   ],
+   "drawPrimitives": 13,
+   "POSITION_count": 2663,
+   "opticalReceiversUnique": 5218,
+   "sidesBeforeWeld": 5326,
+   "vertexFieldBytes": 42608,
+   "maxWorldEdgeMeters": 8.260297511227588,
+   "triangleEdgesAbove650mm": 1944,
+   "triangleEdges": 4890
+  },
+  {
+   "model": "arch-chuo",
+   "instanceIndex": 488,
+   "at": [
+    57.16,
+    0.075,
+    20.95
+   ],
+   "drawPrimitives": 17,
+   "POSITION_count": 176873,
+   "opticalReceiversUnique": 310366,
+   "sidesBeforeWeld": 353744,
+   "vertexFieldBytes": 2829968,
+   "maxWorldEdgeMeters": 6.347203956905986,
+   "triangleEdgesAbove650mm": 10073,
+   "triangleEdges": 511176
+  },
+  {
+   "model": "aki-hinata",
+   "instanceIndex": 511,
+   "at": [
+    3.59,
+    0,
+    -7.055
+   ],
+   "drawPrimitives": 12,
+   "POSITION_count": 7136,
+   "opticalReceiversUnique": 10512,
+   "sidesBeforeWeld": 14272,
+   "vertexFieldBytes": 114176,
+   "maxWorldEdgeMeters": 6.161914490273146,
+   "triangleEdgesAbove650mm": 1456,
+   "triangleEdges": 11130
+  },
+  {
+   "model": "aki-hoshino",
+   "instanceIndex": 512,
+   "at": [
+    3.67,
+    0,
+    7.3
+   ],
+   "drawPrimitives": 36,
+   "POSITION_count": 89415,
+   "opticalReceiversUnique": 139244,
+   "sidesBeforeWeld": 178830,
+   "vertexFieldBytes": 1430640,
+   "maxWorldEdgeMeters": 6.890692225362472,
+   "triangleEdgesAbove650mm": 14304,
+   "triangleEdges": 159354
+  },
+  {
+   "model": "aki-kikuya",
+   "instanceIndex": 513,
+   "at": [
+    -3.7,
+    0,
+    -2.42
+   ],
+   "drawPrimitives": 22,
+   "POSITION_count": 71945,
+   "opticalReceiversUnique": 101912,
+   "sidesBeforeWeld": 143890,
+   "vertexFieldBytes": 1151120,
+   "maxWorldEdgeMeters": 6.459083913515729,
+   "triangleEdgesAbove650mm": 8380,
+   "triangleEdges": 124320
+  }
+ ]
+}

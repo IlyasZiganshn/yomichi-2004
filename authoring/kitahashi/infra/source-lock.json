@@ -1,0 +1,101 @@
+[
+  {
+    "asset": "tokyo-shotengai-arcade-kit",
+    "file": "glb.glb",
+    "url": "https://3d-api.freegameui.net/files/models/tokyo-shotengai-arcade-kit/67597ce50660/glb.glb?dl=1",
+    "sha256": "67597ce5066006d4c60934b180b0d90adce6c43883a110dc9541ccfc959b15ae",
+    "source": "https://3d.freegameui.net/en/models/tokyo-shotengai-arcade-kit",
+    "license": "CC0-1.0",
+    "licensor": "Free Game 3D Assets"
+  },
+  {
+    "asset": "town-shotengai-decorative-streetlight",
+    "file": "glb.glb",
+    "url": "https://3d-api.freegameui.net/files/models/town-shotengai-decorative-streetlight/e062e67f93e7/glb.glb?dl=1",
+    "sha256": "e062e67f93e7f16224b4baa8dbbff2b2fb786b89433370031135bd5866a7b865",
+    "source": "https://3d.freegameui.net/en/models/town-shotengai-decorative-streetlight",
+    "license": "CC0-1.0",
+    "licensor": "Free Game 3D Assets"
+  },
+  {
+    "asset": "town-area-wayfinding-map-board",
+    "file": "glb.glb",
+    "url": "https://3d-api.freegameui.net/files/models/town-area-wayfinding-map-board/2baa3dd9e9e2/glb.glb?dl=1",
+    "sha256": "2baa3dd9e9e256f09d22aab0db6d4c2b6b65f2cb1532f3d27eef87c57c041342",
+    "source": "https://3d.freegameui.net/en/models/town-area-wayfinding-map-board",
+    "license": "CC0-1.0",
+    "licensor": "Free Game 3D Assets"
+  },
+  {
+    "asset": "town-concrete-block-wall-kit",
+    "file": "glb.glb",
+    "url": "https://3d-api.freegameui.net/files/models/town-concrete-block-wall-kit/3f0945fc0e7e/glb.glb?dl=1",
+    "sha256": "3f0945fc0e7e49f5c4a58dc30f85f1dbeabe53f171a1ea27bab933129ae0d1c7",
+    "source": "https://3d.freegameui.net/en/models/town-concrete-block-wall-kit",
+    "license": "CC0-1.0",
+    "licensor": "Free Game 3D Assets"
+  },
+  {
+    "asset": "asphalt-weathered-neutral",
+    "file": "map_basecolor.png",
+    "url": "https://3d-api.freegameui.net/files/materials/asphalt-weathered-neutral/ee844ecab7b9/map_basecolor.png?dl=1",
+    "sha256": "ee844ecab7b9e04cf70d74f274a12893045a3f08ed1c256a5110312c5b4a9655",
+    "source": "https://3d.freegameui.net/en/materials/asphalt-weathered-neutral",
+    "license": "CC0-1.0",
+    "licensor": "Free Game 3D Assets"
+  },
+  {
+    "asset": "asphalt-weathered-neutral",
+    "file": "map_roughness.png",
+    "url": "https://3d-api.freegameui.net/files/materials/asphalt-weathered-neutral/e482f538d392/map_roughness.png?dl=1",
+    "sha256": "e482f538d39250c00d4eeb46cbec76a3513813484e5077ecd8cb876f02b2320e",
+    "source": "https://3d.freegameui.net/en/materials/asphalt-weathered-neutral",
+    "license": "CC0-1.0",
+    "licensor": "Free Game 3D Assets"
+  },
+  {
+    "asset": "asphalt-weathered-neutral",
+    "file": "map_normal.png",
+    "url": "https://3d-api.freegameui.net/files/materials/asphalt-weathered-neutral/55f376a0e2da/map_normal.png?dl=1",
+    "sha256": "55f376a0e2daa862a4bfb679d1048e632c225644f25967948e81dc4401a9809a",
+    "source": "https://3d.freegameui.net/en/materials/asphalt-weathered-neutral",
+    "license": "CC0-1.0",
+    "licensor": "Free Game 3D Assets"
+  },
+  {
+    "asset": "concrete-drainage",
+    "file": "map_basecolor.png",
+    "url": "https://3d-api.freegameui.net/files/materials/concrete-drainage/56bbdfd08a08/map_basecolor.png?dl=1",
+    "sha256": "56bbdfd08a089252a4c88d479ed3784ba9c0ed165390f1057ccc01dff587c45b",
+    "source": "https://3d.freegameui.net/en/materials/concrete-drainage",
+    "license": "CC0-1.0",
+    "licensor": "Free Game 3D Assets"
+  },
+  {
+    "asset": "concrete-drainage",
+    "file": "map_roughness.png",
+    "url": "https://3d-api.freegameui.net/files/materials/concrete-drainage/f85af26600e6/map_roughness.png?dl=1",
+    "sha256": "f85af26600e662e992dbb3ef4ffdf8060776bac1e4860d9a35a6491f2bd91872",
+    "source": "https://3d.freegameui.net/en/materials/concrete-drainage",
+    "license": "CC0-1.0",
+    "licensor": "Free Game 3D Assets"
+  },
+  {
+    "asset": "town-public-phone-booth-kit",
+    "file": "glb.glb",
+    "url": "https://3d-api.freegameui.net/files/models/town-public-phone-booth-kit/074a62612bc0/glb.glb?dl=1",
+    "sha256": "074a62612bc0937c98d2b8d5a9d3ea4b2ccea1123c7cbc52c34d7c3118da2bc6",
+    "source": "https://3d.freegameui.net/en/models/town-public-phone-booth-kit",
+    "license": "CC0-1.0",
+    "licensor": "Free Game 3D Assets"
+  },
+  {
+    "asset": "japan-town-utility-pole-kit-astra-v001",
+    "file": "glb.glb",
+    "url": "https://3d-api.freegameui.net/files/models/japan-town-utility-pole-kit-astra-v001/f3180f48042a/glb.glb?dl=1",
+    "sha256": "f3180f48042a0f8e26e8b0c4e90ad4bebf55fbd572d6a51fe19399bcae53702d",
+    "source": "https://3d.freegameui.net/en/models/japan-town-utility-pole-kit-astra-v001",
+    "license": "CC0-1.0",
+    "licensor": "Free Game 3D Assets"
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "id": "bf21c91be2d149aab7f2d96b3a1cf5b9",
+  "name": "Alcove in an old house",
+  "author": "seirogan",
+  "author_url": "https://sketchfab.com/seirogan",
+  "page": "https://sketchfab.com/3d-models/alcove-in-an-old-house-bf21c91be2d149aab7f2d96b3a1cf5b9",
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "source": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-073/bf21c91be2d149aab7f2d96b3a1cf5b9.glb",
+  "desc": "Alcove in an old house scans with iPhone12 Pro\n\nIchinoe Nanushi Yashiki is the residence of the Tajima family, who established new rice fields in this area in the early Edo period. The Tajima family had been the masters of the Ichinoe rice fields for generations.\n\nThe current main building was reconstructed during the An'ei era (1772-1780), but the house with its forest and moat still retains its original appearance.\nThe grounds and the main building are open to the public, and various events are held according to the season.\n\nIchinoe Nanushi Yashiki\n2-21-20 Harue-cho, Edogawa-ku\n\n![](https://pbs.twimg.com/media/E5BTyCXVcAAVnM_?format=jpg&name=large)",
+  "createdAt": "2021-06-17T07:24:09.467362",
+  "tags": [
+    "iphone",
+    "japan",
+    "lidar",
+    "apple",
+    "tokyo",
+    "alcove",
+    "japanese-culture",
+    "japanese-heritages",
+    "iphone12pro"
+  ],
+  "isDownloadable": true,
+  "source_sha256": "77e20bca90819756fe293849b1b7e6b3d41ad69c56676ac8812208a97d984946",
+  "source_bytes": 19835440,
+  "source_metadata_url": "https://api.sketchfab.com/v3/models/bf21c91be2d149aab7f2d96b3a1cf5b9"
+}

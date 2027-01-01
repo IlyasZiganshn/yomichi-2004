@@ -1,0 +1,245 @@
+{
+  "cafe": {
+    "modelId": "arch-store",
+    "contactRowsExact": [],
+    "newTrianglesAudited": 5366,
+    "newDegenerateGeometry": 0,
+    "newDegenerateUV": 0,
+    "maxNormalUnitResidual": 5.960464477539063e-08,
+    "nearCoplanarCandidates": 3663,
+    "positiveAreaPairs": 0,
+    "positiveOverlapArea": 0.0,
+    "examples": []
+  },
+  "timber": {
+    "modelId": "arch-timber",
+    "contactRowsExact": [],
+    "newTrianglesAudited": 500,
+    "newDegenerateGeometry": 0,
+    "newDegenerateUV": 0,
+    "maxNormalUnitResidual": 5.960464477539063e-08,
+    "nearCoplanarCandidates": 338,
+    "positiveAreaPairs": 0,
+    "positiveOverlapArea": 0.0,
+    "examples": []
+  },
+  "takeout": {
+    "modelId": "arch-takeout",
+    "contactRowsExact": [],
+    "newTrianglesAudited": 328,
+    "newDegenerateGeometry": 0,
+    "newDegenerateUV": 0,
+    "maxNormalUnitResidual": 5.960464477539063e-08,
+    "nearCoplanarCandidates": 236,
+    "positiveAreaPairs": 0,
+    "positiveOverlapArea": 0.0,
+    "examples": []
+  },
+  "village": {
+    "modelId": "arch-village",
+    "contactRowsExact": [],
+    "newTrianglesAudited": 512,
+    "newDegenerateGeometry": 0,
+    "newDegenerateUV": 0,
+    "maxNormalUnitResidual": 5.960464477539063e-08,
+    "nearCoplanarCandidates": 404,
+    "positiveAreaPairs": 0,
+    "positiveOverlapArea": 0.0,
+    "examples": []
+  },
+  "komatsu": {
+    "modelId": "aki-komatsu",
+    "contactRowsExact": [
+      {
+        "primitive": 1,
+        "uvAccessor": 104,
+        "attributeSha256": {
+          "POSITION": "f1515fb73e9f77d5ad6a000dbd636d6a8089b9ba2e148371214494805d54c1fc",
+          "NORMAL": "d8ac9e811f662006adcfa1ff7c661af0dcdc84f6348f0a21c80102936c236240",
+          "TEXCOORD_0": "9abefa47855b06855cb3887cd214c5507f58f90f3aad5406285ff98b3eaf3ee2",
+          "_YOMI_LIGHT_UV": "2e42427fddcacd9a8f35bf7bf2642843f50b88a39d8e6ce65a0848c4b180dcae"
+        }
+      },
+      {
+        "primitive": 2,
+        "uvAccessor": 109,
+        "attributeSha256": {
+          "POSITION": "c8789852cb97c20acde730309cb73c0246b5c9a33441b7164386813f1592ed85",
+          "NORMAL": "05ebc00c65357b5598d4528ef421b5f850c82b0f478ac1090d150e81ab6719e9",
+          "TEXCOORD_0": "b44555c9594151df7887c9a4574278042b3c249520e229398c35b8f194386146",
+          "_YOMI_LIGHT_UV": "9403265417ea72efff3c4893590537f1cbf07a84d24486b7e9f3d7f873669576"
+        }
+      },
+      {
+        "primitive": 4,
+        "uvAccessor": 114,
+        "attributeSha256": {
+          "POSITION": "d0c4a26216c6d2b10613ab1b0e852fcd9821eaecc98e18dcf6594070b2f0131e",
+          "NORMAL": "e974fb106e8ac5fedd71d6b3a3b641740d9f046cce42bb8cc3d0a28711869153",
+          "TEXCOORD_0": "05991428878c17264bcbd9af795650e319c7569aabbe5aa17eabfad0941fc737",
+          "_YOMI_LIGHT_UV": "4943e6d4db23e8cc00b237c42fef266f5cb8e29a0f9ee598530c2fa568a6f686"
+        }
+      },
+      {
+        "primitive": 8,
+        "uvAccessor": 119,
+        "attributeSha256": {
+          "POSITION": "6d1c6746d1c6f6ba8f0d6ea4f121173e62fbcf2aea8c424b856bb4c45de3abdb",
+          "NORMAL": "44249acb36000268fe192b5d119cb27aa66123de06b9458917947727ce0e9078",
+          "TEXCOORD_0": "cb3fadda775358323892e6805fe954edec7e899e30d6b66cdf28f7926b334182",
+          "_YOMI_LIGHT_UV": "a654685b5bde76c582ef2ee230c673467737450d3e60e9fcd8881e63db7f8613"
+        }
+      },
+      {
+        "primitive": 10,
+        "uvAccessor": 124,
+        "attributeSha256": {
+          "POSITION": "d464803f81a04043ff8a319835df5caca81fae0ea442b1735de5f3e316655252",
+          "NORMAL": "e5fc488cfb75776f09fb9e863b5b88d07c97994b02379ee4f8502e5dd501b1a8",
+          "TEXCOORD_0": "8c6adead026421496b12892f16f44a39d034310d2dd0db8a410c5834895f97e1",
+          "_YOMI_LIGHT_UV": "bd73362cecb8f49a8789132cf34f9957ae2e2be3a3ac29246b6cf1d68730ef86"
+        }
+      },
+      {
+        "primitive": 14,
+        "uvAccessor": 129,
+        "attributeSha256": {
+          "POSITION": "f1a90362270a172f6af7ae1b359bb0293735ca8688dc1469adcae7afffe0126d",
+          "NORMAL": "248fc53c351ccf996ddeb501eb4af6319fb552f18508c7ba2cc7479a846baa1f",
+          "TEXCOORD_0": "7adfb41acaf22609318f2323017b5fb45cdbc2c38143dce471968d1ee2a737cd",
+          "_YOMI_LIGHT_UV": "9a554ccda6e42e7edb7b59d635c537c8111a10144d73c3e7ce986297ab1748d6"
+        }
+      }
+    ],
+    "newTrianglesAudited": 208,
+    "newDegenerateGeometry": 0,
+    "newDegenerateUV": 0,
+    "maxNormalUnitResidual": 0.0,
+    "nearCoplanarCandidates": 104,
+    "positiveAreaPairs": 0,
+    "positiveOverlapArea": 0.0,
+    "examples": []
+  },
+  "weaver": {
+    "modelId": "aki-weaver",
+    "contactRowsExact": [
+      {
+        "primitive": 1,
+        "uvAccessor": 95,
+        "attributeSha256": {
+          "POSITION": "58a1a2ce21ee10b91aff4f1c08ff7f8a4e25e84012e2858ab2dc52cc462f1ce3",
+          "NORMAL": "1aa41103ac00efb40a1e5cbf4c9d22918853a6b066381dfd1a453697ee47be03",
+          "TEXCOORD_0": "34ea9a985178b0d21e0370a024c7fbb3981f22c709981c8a49848cce426279c4",
+          "_YOMI_LIGHT_UV": "b107c72f839980262ec10d44ba61467fce14d10eb7253e5bf6a779fb94e3d5ae"
+        }
+      },
+      {
+        "primitive": 3,
+        "uvAccessor": 100,
+        "attributeSha256": {
+          "POSITION": "69fa5e81bd741bf9abd42c35f661f0cb9592682fe196243a0d9144386161037e",
+          "NORMAL": "b9a755f4a11cd883a1f4c63bdb3aff5d15d45da900d2e261a313152bcb20b703",
+          "TEXCOORD_0": "149d9a7b64aac66917526a43135b6005c1b6e469f795e1fb4d54ac0187a36a8e",
+          "_YOMI_LIGHT_UV": "9c62b06b7a1b8fbe8e6dc0999914b905e075677dcd4cef52bb559df367da42f7"
+        }
+      },
+      {
+        "primitive": 13,
+        "uvAccessor": 105,
+        "attributeSha256": {
+          "POSITION": "7ac5243111e560b6dc32b45cc3174fff80df95b21b749e389f5361adbc267b9f",
+          "NORMAL": "8425be87f15770b4bb8991a1fdbe6277bfaefd09ec313d89701b4b0fb98771e0",
+          "TEXCOORD_0": "b25b43856a196861ee8009637c0157b365543073663d5748a3eb0e9b95bb2ca6",
+          "_YOMI_LIGHT_UV": "82ff033a73892eaa4ebb3dc5b36b81361cde86abf2a26d7a50ad4e3056c42ba9"
+        }
+      }
+    ],
+    "newTrianglesAudited": 168,
+    "newDegenerateGeometry": 0,
+    "newDegenerateUV": 0,
+    "maxNormalUnitResidual": 5.960464477539063e-08,
+    "nearCoplanarCandidates": 84,
+    "positiveAreaPairs": 0,
+    "positiveOverlapArea": 0.0,
+    "examples": []
+  },
+  "kikuya": {
+    "modelId": "aki-kikuya",
+    "contactRowsExact": [],
+    "newTrianglesAudited": 84,
+    "newDegenerateGeometry": 0,
+    "newDegenerateUV": 0,
+    "maxNormalUnitResidual": 0.0,
+    "nearCoplanarCandidates": 42,
+    "positiveAreaPairs": 0,
+    "positiveOverlapArea": 0.0,
+    "examples": []
+  },
+  "hoshino": {
+    "modelId": "aki-hoshino",
+    "contactRowsExact": [
+      {
+        "primitive": 9,
+        "uvAccessor": 368,
+        "attributeSha256": {
+          "POSITION": "b0c515d43a5e43315e399793a56ba8b39bb07e9e1c4bcdac784a3b6455c0e3f1",
+          "NORMAL": "3d39fce10a0e6e176f1a1648db4784cbc3bd95dcd72b67594bad641bac01c0da",
+          "TEXCOORD_0": "1bb595edf0fa8516d9ec9a783ca2f8867510d5ebd099d128ace1c4827a4eaff1",
+          "_YOMI_LIGHT_UV": "aecca50cb662fdd595dd3856effd28d9f0ce13cfbad2880e591eab5855947d1d"
+        }
+      },
+      {
+        "primitive": 14,
+        "uvAccessor": 373,
+        "attributeSha256": {
+          "POSITION": "ba0e6336975a4d0e49492033048dc305f516e4557078d62d52dc49da40029836",
+          "NORMAL": "17513cebc9d102d94ffa0820d636e94b7eadd46a552acbbc1f9e3686e178c864",
+          "TEXCOORD_0": "67d9eb1223c216c0a74eceb88fd672993a0e6d56cd5f9a28872e01787478e421",
+          "_YOMI_LIGHT_UV": "3009e7afb3374c2a41f25146c27564540a22ca3ea4b813a03d7df2857f811519"
+        }
+      },
+      {
+        "primitive": 17,
+        "uvAccessor": 378,
+        "attributeSha256": {
+          "POSITION": "07a474e2cc5244f6bc22b530989ea9cbf55b4a29362d0c963654891d854760ae",
+          "NORMAL": "d88281f272198ee5d43ac6a3426e9c0796fbb729f0bac22c159f788d4e0dd0e0",
+          "TEXCOORD_0": "afdd93d2fe2f026483b4fba0ba78c1d4e7f929578a3b3891061ef8400c5d4211",
+          "_YOMI_LIGHT_UV": "0f4a69132059839e43672f1d83e11e88b23726af96dac95b2edf05f2cfe2e0b9"
+        }
+      }
+    ],
+    "newTrianglesAudited": 0,
+    "newDegenerateGeometry": 0,
+    "newDegenerateUV": 0,
+    "maxNormalUnitResidual": 0.0,
+    "nearCoplanarCandidates": 0,
+    "positiveAreaPairs": 0,
+    "positiveOverlapArea": 0.0,
+    "examples": []
+  },
+  "chuo": {
+    "modelId": "arch-chuo",
+    "contactRowsExact": [],
+    "newTrianglesAudited": 72,
+    "newDegenerateGeometry": 0,
+    "newDegenerateUV": 0,
+    "maxNormalUnitResidual": 0.0,
+    "nearCoplanarCandidates": 36,
+    "positiveAreaPairs": 0,
+    "positiveOverlapArea": 0.0,
+    "examples": []
+  },
+  "gate": {
+    "modelId": "arch-kyoto-gate",
+    "contactRowsExact": [],
+    "newTrianglesAudited": 192,
+    "newDegenerateGeometry": 0,
+    "newDegenerateUV": 0,
+    "maxNormalUnitResidual": 5.960464477539063e-08,
+    "nearCoplanarCandidates": 368,
+    "positiveAreaPairs": 0,
+    "positiveOverlapArea": 0.0,
+    "examples": []
+  }
+}

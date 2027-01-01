@@ -1,0 +1,25 @@
+{
+  "slug": "room-cupboard-kit",
+  "title": "Room Cupboard Kit",
+  "description": "A realistic 3D model kit of a wooden cupboard for dishes, with a kitchen-storage look. It suits Japanese kitchens in modern and retro Showa-era scenes. Combine…",
+  "page": "https://3d.freegameui.net/en/models/room-cupboard-kit",
+  "source": "https://3d-api.freegameui.net/files/models/room-cupboard-kit/1e666f5bc621/glb.glb?dl=1",
+  "source_sha256": "1e666f5bc621504b60920e31c48dea7cdbb92e9c2e95f772bf54001225abf2c4",
+  "bytes": 2666720,
+  "license": "CC0 1.0 Universal",
+  "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "license_page": "https://3d.freegameui.net/en/license",
+  "provider": "Free Game 3D Assets",
+  "source_preview": "https://3d-api.freegameui.net/files/models/room-cupboard-kit/cae0882de314/poster.webp",
+  "asset_metadata": {
+    "generator": "Khronos glTF Blender I/O v5.2.40",
+    "version": "2.0",
+    "extras": {
+      "glb_slim": {
+        "version": 1,
+        "views_merged": true,
+        "oxipng_level": 2
+      }
+    }
+  }
+}

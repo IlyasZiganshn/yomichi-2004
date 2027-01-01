@@ -1,0 +1,137 @@
+{
+  "scope": "Actual normal local exact merged same-origin day→evening→night→day selector and whole real current GPU page ordinary loading. Full district endurance verified on exact standalone R9 with unchanged physical world/controls. This combined smoke is not a new full-day endurance, physical iPhone/Safari or hardware confirmation.",
+  "combinedRawReportUncompressedSHA256": "6958119834278dafb93485dea9b9ce749630cd2693ded180a10d3e3877493943",
+  "manifests": {
+    "day": "2a36200296a6192532125685c1f7a58f7bf3a8739aec2dc53390f0676b8f2774",
+    "evening": "0bd8dc4848b45b9e27231acfaad83bef167589a70c27c1564618435cdc59b909",
+    "night": "68a62d0dfdc51e63d5e0ba9cf8ddd9068d4fab769e328fac5dda213a63b5bccf"
+  },
+  "actualElapsedWallSeconds": 95.04037211700052,
+  "actualSharedTextureManifest": {
+    "rootPath": "imports/texture-pages/",
+    "count": 112,
+    "bytes": 197558959,
+    "indexSHA256": "926e4843dafbcb9bc337a6980511eb5e5e56d6a650099acaef1489936bc51f2f",
+    "allNestedMappingExactDeepEqual": true
+  },
+  "ordinaryActualTextureResponseBodySHA256Count": 60,
+  "actualModeStages": [
+    {
+      "label": "01-day",
+      "mode": "day",
+      "readySeconds": 4.795594387000165,
+      "actualMovedM": 0.36599999999997895,
+      "actualPhoto": {
+        "filename": "Yomichi-2004-08-16-1430.png",
+        "sha256": "5becf0894c4474ef6376f3e2f4741ddb67ab62caad89c8c83d9b9e7e95deeac4",
+        "size": [
+          480,
+          320
+        ]
+      },
+      "renderer": {
+        "glError": 0,
+        "lost": false,
+        "lossEvents": 0,
+        "frames": 5
+      }
+    },
+    {
+      "label": "02-evening",
+      "mode": "evening",
+      "readySeconds": 3.403973471000427,
+      "actualMovedM": 0.36599999999998817,
+      "actualPhoto": {
+        "filename": "Yomichi-2004-08-16-1820.png",
+        "sha256": "1f2703b29b58f35a99a39903d3f6553501d3c2907949bb01f175f34d2bf3654d",
+        "size": [
+          480,
+          320
+        ]
+      },
+      "renderer": {
+        "glError": 0,
+        "lost": false,
+        "lossEvents": 0,
+        "frames": 5
+      }
+    },
+    {
+      "label": "03-night",
+      "mode": "night",
+      "readySeconds": 3.2953572450005595,
+      "actualMovedM": 0.396560999999974,
+      "actualPhoto": {
+        "filename": "Yomichi-2004-08-16-2200.png",
+        "sha256": "6cf22e46bdf3b6e8d0c7db87c9e687d0bec665984bb08b1c8acb7dd7a17e7576",
+        "size": [
+          480,
+          320
+        ]
+      },
+      "renderer": {
+        "glError": 0,
+        "lost": false,
+        "lossEvents": 0,
+        "frames": 5
+      }
+    },
+    {
+      "label": "04-day",
+      "mode": "day",
+      "readySeconds": 3.7719027639996057,
+      "actualMovedM": 0.39637799999999873,
+      "actualPhoto": {
+        "filename": "Yomichi-2004-08-16-1430.png",
+        "sha256": "edec00e677fbd8e8fb14183d7ce0e50dd198f40c499c2ab2c8c724d1a25e9ec4",
+        "size": [
+          480,
+          320
+        ]
+      },
+      "renderer": {
+        "glError": 0,
+        "lost": false,
+        "lossEvents": 0,
+        "frames": 5
+      }
+    }
+  ],
+  "httpStatusCounts": {
+    "200": 1283,
+    "206": 6,
+    "304": 39
+  },
+  "outsideOrUnexpectedErrors": false,
+  "actualLocalFileClearedAcrossAll3ModeReloads": true,
+  "files": {
+    "01-day-actual-native-P.png": {
+      "sha256": "5becf0894c4474ef6376f3e2f4741ddb67ab62caad89c8c83d9b9e7e95deeac4",
+      "bytes": 305306
+    },
+    "02-evening-actual-native-P.png": {
+      "sha256": "1f2703b29b58f35a99a39903d3f6553501d3c2907949bb01f175f34d2bf3654d",
+      "bytes": 255038
+    },
+    "03-night-actual-native-P.png": {
+      "sha256": "6cf22e46bdf3b6e8d0c7db87c9e687d0bec665984bb08b1c8acb7dd7a17e7576",
+      "bytes": 237349
+    },
+    "04-day-actual-native-P.png": {
+      "sha256": "edec00e677fbd8e8fb14183d7ce0e50dd198f40c499c2ab2c8c724d1a25e9ec4",
+      "bytes": 329368
+    },
+    "actual-combined-raw-report.json.gz": {
+      "sha256": "3d9674094c23930ee5c44490a6c1eda36a21e234d301e3e1f87981bd79a454c1",
+      "bytes": 34946
+    },
+    "actual-four-mode-switch-native-P-sheet.jpg": {
+      "sha256": "bd4f569a73e61c21aace944a5ecf8f7b2094cf8ad0275734b51537e499e2d914",
+      "bytes": 298561
+    },
+    "launch-receipt.txt": {
+      "sha256": "c824480f6a42ce5dc43e3afff7fe57f1d89a6551a88e2a049f06a5cf4295ee72",
+      "bytes": 540
+    }
+  }
+}

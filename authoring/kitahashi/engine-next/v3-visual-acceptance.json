@@ -1,0 +1,238 @@
+{
+  "scope": "Private V3 actual ordinary and fixed visual smoke; independent endurance/completion separate",
+  "renderer": "Chromium WebGL2 SwiftShader (software texture tier; not user hardware)",
+  "viewport": [
+    672,
+    378
+  ],
+  "passed": true,
+  "reportSHA256": "c5aadf389a5d2946792648c36ab54bbf642c9b0d923e9508c9a0e4966d8c057e",
+  "ordinary": {
+    "movementMetres": 3.531899999999982,
+    "actualP": {
+      "dimensions": [
+        672,
+        378
+      ],
+      "bytes": 545422,
+      "sha256": "88dd51c439356dce7f2c9d5c82d5d8f21fb00dc76bc9d94a9d7861cae34eeb0c"
+    },
+    "trustedW": true
+  },
+  "httpResponses": 785,
+  "errors": [],
+  "failures": [],
+  "badHttp": [],
+  "warnings": [],
+  "matchedReferenceViews": 5,
+  "candidateViews": [
+    {
+      "name": "gate",
+      "pose": [
+        12.25,
+        23.95,
+        1.57,
+        -0.04
+      ],
+      "image": {
+        "dimensions": [
+          672,
+          378
+        ],
+        "bytes": 482004,
+        "sha256": "6dfc264be4431c79a484476fc04706812baa17799b17d475192d2b51a8511c94"
+      },
+      "textureCap": 384,
+      "contextLost": false,
+      "glError": 0,
+      "shadowAtlas": [
+        2048,
+        3072
+      ]
+    },
+    {
+      "name": "aki",
+      "pose": [
+        -0.28,
+        14.15,
+        0.035,
+        0.051
+      ],
+      "image": {
+        "dimensions": [
+          672,
+          378
+        ],
+        "bytes": 484648,
+        "sha256": "0f199dc44f2a629a88444eeceefc6a88a3873ef4109daec8f51de17bd2088fa1"
+      },
+      "textureCap": 384,
+      "contextLost": false,
+      "glError": 0,
+      "shadowAtlas": [
+        2048,
+        3072
+      ]
+    },
+    {
+      "name": "merchant",
+      "pose": [
+        56.1921917359,
+        18.8116410321,
+        0.22558,
+        -0.044
+      ],
+      "image": {
+        "dimensions": [
+          672,
+          378
+        ],
+        "bytes": 206345,
+        "sha256": "ba106a7563a8991c1128819606309afdf75db1e31d3e76dce221f6fdb7cbffc6"
+      },
+      "textureCap": 384,
+      "contextLost": false,
+      "glError": 0,
+      "shadowAtlas": [
+        2048,
+        3072
+      ]
+    },
+    {
+      "name": "north",
+      "pose": [
+        1.75,
+        -57.5,
+        0.0,
+        -0.04
+      ],
+      "image": {
+        "dimensions": [
+          672,
+          378
+        ],
+        "bytes": 491185,
+        "sha256": "f279a6e28ee96da85bab1c34527f85677348df11e16652205b299da8b47a6f66"
+      },
+      "textureCap": 384,
+      "contextLost": false,
+      "glError": 0,
+      "shadowAtlas": [
+        2048,
+        3072
+      ]
+    },
+    {
+      "name": "district-far",
+      "pose": [
+        63.0,
+        23.95,
+        -1.57,
+        -0.025
+      ],
+      "image": {
+        "dimensions": [
+          672,
+          378
+        ],
+        "bytes": 481603,
+        "sha256": "55d387f7b5af115430f82594938fdd1f9482e4c7c869bd276703fe7249846013"
+      },
+      "textureCap": 384,
+      "contextLost": false,
+      "glError": 0,
+      "shadowAtlas": [
+        2048,
+        3072
+      ]
+    },
+    {
+      "name": "court-entry",
+      "pose": [
+        13.18,
+        17.85,
+        0.0,
+        -0.03
+      ],
+      "image": {
+        "dimensions": [
+          672,
+          378
+        ],
+        "bytes": 194067,
+        "sha256": "5bcdbb2b3645a70596c3607823fb13d87aeb5fa4377dd2dded8c0b34d86399bb"
+      },
+      "textureCap": 384,
+      "contextLost": false,
+      "glError": 0,
+      "shadowAtlas": [
+        2048,
+        3072
+      ]
+    },
+    {
+      "name": "wisteria",
+      "pose": [
+        15.05,
+        8.75,
+        1.45,
+        -0.035
+      ],
+      "image": {
+        "dimensions": [
+          672,
+          378
+        ],
+        "bytes": 445322,
+        "sha256": "870d87c8a68b9d4c214c866d88e488b2037461b80098461e0d7d3931ac4e1777"
+      },
+      "textureCap": 384,
+      "contextLost": false,
+      "glError": 0,
+      "shadowAtlas": [
+        2048,
+        3072
+      ]
+    },
+    {
+      "name": "garden-return",
+      "pose": [
+        20.44,
+        11.5,
+        -1.85,
+        -0.035
+      ],
+      "image": {
+        "dimensions": [
+          672,
+          378
+        ],
+        "bytes": 350638,
+        "sha256": "fb749151c3b46b58aabc77fa3d25ad8f50a325b09ed68223d33ebb38b8bc76e3"
+      },
+      "textureCap": 384,
+      "contextLost": false,
+      "glError": 0,
+      "shadowAtlas": [
+        2048,
+        3072
+      ]
+    }
+  ],
+  "sealedHashes": {
+    "render.js": "64b8b7d41583a53a67fe0ba8b38f79e7bc1a5c52cc916b757639bcdc1bc1af0b",
+    "imports-render.mjs": "49cc6a412dbb79d8411539df131d51f2f02956b12609a156ea66c796bb100409",
+    "main.js": "15b1f1590e66b492ee8b5f280b38261dc0a3968ad6d4eb4c0ca52d07b4b7a1c7",
+    "world.json": "08dd6ea91859e8c4d6bed1c29e2edce84af508a401eff86cd469413d3911300b",
+    "imports/placements.json": "a8394c0bd37c4b421ccdc5bbed9ee6c2e0f741e1cf66c0ff15c63fa18f2977ef",
+    "imports/irradiance.json": "86da2029fc61230c305a6be46ce6ea2d3e03a3c7a854181ab090d256646a774c",
+    "imports/ground-receivers.bin.gz": "9877c53796cfc1ce48d50d3e40c3a3421db29c6072c1dbfebf99d81eb4276f71",
+    "sky-display.bin.gz": "b57bcfc9a4d536daa19a889cbd886b87304159721cfd0bad9dafb3edf2e99c67",
+    "imports/visibility-index.json.gz": "ba596fd515d2562c2181fb41192fc5668227e78a73797b733036421cb0f47c0f"
+  },
+  "limits": [
+    "Software texture tier 384, no physical phone/hardware FPS",
+    "No claim Afterlight visual equivalence",
+    "600-second rendered endurance and actual new courtyard route are independent QA"
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "method": "Static 12cm grid with exact R=.21 AABB solids and walkLoop/extraWalk parity; four-connected flood fill from default gate. Train considered open. This is not a live walk test.",
+  "reachable_m2": 2465.21,
+  "grid": [
+    892,
+    1175
+  ],
+  "actions": [
+    {
+      "object": "Осмотреть переулок",
+      "placeId": null,
+      "reachable": true,
+      "nearest_allowed_m": 0.045,
+      "allowed_cells_in_radius": 965,
+      "nearest_xz": [
+        1.96,
+        -20.92
+      ]
+    },
+    {
+      "object": "Осмотреть жилую улицу",
+      "placeId": null,
+      "reachable": true,
+      "nearest_allowed_m": 0.022,
+      "allowed_cells_in_radius": 1085,
+      "nearest_xz": [
+        -2.12,
+        6.2
+      ]
+    },
+    {
+      "object": "Забрать отпечатки",
+      "placeId": null,
+      "reachable": true,
+      "nearest_allowed_m": 0.224,
+      "allowed_cells_in_radius": 228,
+      "nearest_xz": [
+        4.6,
+        5.0
+      ]
+    },
+    {
+      "object": "Прочесть обеденное меню",
+      "placeId": null,
+      "reachable": true,
+      "nearest_allowed_m": 0.147,
+      "allowed_cells_in_radius": 359,
+      "nearest_xz": [
+        -4.28,
+        -2.08
+      ]
+    },
+    {
+      "object": "Осмотреть мастерскую",
+      "placeId": null,
+      "reachable": true,
+      "nearest_allowed_m": 0.115,
+      "allowed_cells_in_radius": 362,
+      "nearest_xz": [
+        -3.68,
+        10.88
+      ]
+    },
+    {
+      "object": "Прочесть объявление",
+      "placeId": null,
+      "reachable": true,
+      "nearest_allowed_m": 0.053,
+      "allowed_cells_in_radius": 410,
+      "nearest_xz": [
+        4.12,
+        -8.56
+      ]
+    },
+    {
+      "object": "Выбрать напиток",
+      "placeId": "vending",
+      "reachable": true,
+      "nearest_allowed_m": 0.276,
+      "allowed_cells_in_radius": 211,
+      "nearest_xz": [
+        3.4,
+        -3.52
+      ]
+    },
+    {
+      "object": "Заглянуть в мастерскую",
+      "placeId": null,
+      "reachable": true,
+      "nearest_allowed_m": 0.05,
+      "allowed_cells_in_radius": 334,
+      "nearest_xz": [
+        7.12,
+        -33.16
+      ]
+    },
+    {
+      "object": "Рассмотреть августовский прилавок",
+      "placeId": null,
+      "reachable": true,
+      "nearest_allowed_m": 0.041,
+      "allowed_cells_in_radius": 338,
+      "nearest_xz": [
+        -1.16,
+        -62.68
+      ]
+    },
+    {
+      "object": "Подкачать велосипед",
+      "placeId": "cycle-repair",
+      "reachable": true,
+      "nearest_allowed_m": 0.055,
+      "allowed_cells_in_radius": 331,
+      "nearest_xz": [
+        -16.04,
+        -61.0
+      ]
+    },
+    {
+      "object": "Рассмотреть карту квартала",
+      "placeId": "kitahashi-map",
+      "reachable": true,
+      "nearest_allowed_m": 0.16,
+      "allowed_cells_in_radius": 540,
+      "nearest_xz": [
+        13.6,
+        22.04
+      ]
+    },
+    {
+      "object": "Заглянуть к хозяйке лавки",
+      "placeId": "kitahashi-shop",
+      "reachable": true,
+      "nearest_allowed_m": 0.07,
+      "allowed_cells_in_radius": 232,
+      "nearest_xz": [
+        31.48,
+        21.56
+      ]
+    },
+    {
+      "object": "Снять трубку уличного телефона",
+      "placeId": "kitahashi-call",
+      "reachable": true,
+      "nearest_allowed_m": 0.03,
+      "allowed_cells_in_radius": 225,
+      "nearest_xz": [
+        25.48,
+        22.04
+      ]
+    },
+    {
+      "object": "Рассмотреть токонома",
+      "placeId": null,
+      "reachable": true,
+      "nearest_allowed_m": 0.05,
+      "allowed_cells_in_radius": 295,
+      "nearest_xz": [
+        56.08,
+        17.6
+      ]
+    }
+  ],
+  "points": [
+    [
+      12.25,
+      23.95,
+      true
+    ],
+    [
+      -0.28,
+      14.15,
+      true
+    ],
+    [
+      57.16,
+      23.95,
+      true
+    ],
+    [
+      57.16,
+      20.0,
+      true
+    ],
+    [
+      57.16,
+      18.5,
+      true
+    ],
+    [
+      57.16,
+      17.48,
+      true
+    ],
+    [
+      -13.0,
+      -59.7,
+      true
+    ],
+    [
+      0.0,
+      -61.8,
+      true
+    ],
+    [
+      31.45,
+      23.95,
+      true
+    ],
+    [
+      60.4,
+      23.95,
+      true
+    ],
+    [
+      3.5,
+      -28.8,
+      true
+    ]
+  ]
+}

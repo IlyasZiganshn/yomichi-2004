@@ -1,0 +1,57 @@
+YOMICHI 2004 | 夜道 | August street — Interactive walking study
+Original district geometry from the owner's Yomichi R21, selected and reconstructed. The archived release and prior Site are not the version served here. The new street models, signage, physical optics code, courtyard arrangements and geometric fixtures are independent of Afterlight. No Afterlight art, game code, recordings or pool design were used.
+The original Aki infrastructure and some preserved fixtures were authored for the project. Kitahashi and renovated Aki facades, vegetation, transport props, public utilities and inhabitants incorporate licensed third-party models, adapted and attributed below. Botanical colour plates are original generated artwork, not extracted from the reference. Architecture is a fictional place, not a geographically exact replica.
+Physically based surface photographs/maps from Poly Haven under CC0 1.0: https://polyhaven.com/license
+https://polyhaven.com/a/clean_asphalt
+https://polyhaven.com/a/brown_mud_03
+https://polyhaven.com/a/concrete_floor_02
+https://polyhaven.com/a/beige_wall_001
+https://polyhaven.com/a/japanese_cedar_planks
+https://polyhaven.com/a/japanese_wooden_wall
+https://polyhaven.com/a/grey_roof_tiles
+https://polyhaven.com/a/sakura_bark — Charlotte Baglioni
+Source maps were resampled, packed and have artist-defined physical scale in metres. CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+Field recordings and foley have independent CC0 / CC BY licences. Full author names, source links, modifications and license versions are in audio/assets/CREDITS.txt and audio/assets/credits.json. No existing music is embedded.
+Additional CC0 scans for occupied dwellings: https://polyhaven.com/a/rough_wood and https://polyhaven.com/a/plastered_wall . These are captured physical surfaces, not reference photos projected on façades.
+
+Rolling stock and crossing mechanism: original project models. Real warning and train recordings: audio/assets/TRAIN-CREDITS.txt and JSON.
+
+
+KITAHASHI: freely licensed external models, attributions and adaptations
+imports/credits/AKI-FRONT-CREDITS.txt
+imports/credits/AKI-HOMES-CREDITS.txt
+imports/credits/AKI-MARKET-CREDITS.txt
+imports/credits/AKI-NORTH-CREDITS.txt
+imports/credits/AKI-SEDAN-CREDITS.txt
+imports/credits/ARCHITECTURE-CREDITS.txt
+imports/credits/ARCHITECTURE-V6-apartments-contact-proof.txt
+imports/credits/ARCHITECTURE-V6-hidden-contact-proof.txt
+imports/credits/ARCHITECTURE-V6-house-same-material-overlap-proof.txt
+imports/credits/ARCHITECTURE-V6-index-clean.txt
+imports/credits/COURTYARD-CREDITS.txt
+imports/credits/CREDITS-HOSHINO-WORKROOM.txt
+imports/credits/CREDITS-KOMATSU-CRATES.txt
+imports/credits/CREDITS-nature.txt
+imports/credits/CROSSING-EQUIPMENT-CREDITS.txt
+imports/credits/EXTERIOR-CREDITS.txt
+imports/credits/HOSHINO-CAMERAS-CREDITS.txt
+imports/credits/HOSHINO-REPAIR-CREDITS.txt
+imports/credits/INFRA-CREDITS.txt
+imports/credits/MAMACHARI-CREDITS.txt
+imports/credits/MERCHANT-CREDITS.txt
+imports/credits/NORTH-SIGN-OFL.txt
+imports/credits/PROP-CREDITS.txt
+imports/credits/SURFACE-REFINEMENT-CREDITS.txt
+
+
+imports/credits/CREDITS-SKY.txt
+imports/credits/AVENUE-CLEARANCE.json
+imports/credits/CREDITS-NATURE-V6.txt
+
+Daylight road scans: Asphalt 04 (Jenelle van Heerden, Sergej Majboroda) and Asphalt 02 (Rob Tuytel), Poly Haven, public domain CC0 1.0. https://polyhaven.com/a/asphalt_04 · https://polyhaven.com/a/asphalt_02 . Full sources and transformations: materials/road/MATERIAL-SOURCES.json
+imports/credits/RESIDENT-CREDITS.txt
+imports/credits/HOSHINO-CREDITS.txt
+
+Physical sky provenance, catalogue and attribution: SKY-SOURCES.md
+
+R14 renewed facades and shop reconstruction: imports/credits/FACADE-R14-CREDITS.txt

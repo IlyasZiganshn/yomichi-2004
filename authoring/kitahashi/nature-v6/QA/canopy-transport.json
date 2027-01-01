@@ -1,0 +1,212 @@
+[
+  {
+    "file": "fern-compact-raw.glb",
+    "uniquePositionsNormals": 545,
+    "samples": 80,
+    "triangles": 816,
+    "inputSHA": "81cef2f4d4845eadc27d2ff8a7de44fe5e2733f379af93281fb1bfbeb4ed533b",
+    "outputSHA": "40727f4a73a7a56e7cefe1c492714aaf5866479e389b62ccdbcbc3bd4486033b",
+    "summary": [
+      {
+        "material": "fern-compact_Leaf_fern_02",
+        "p10_median_p90": [
+          0.713537621498108,
+          0.9194499254226685,
+          0.9673749208450317
+        ]
+      }
+    ]
+  },
+  {
+    "file": "fern-little-raw.glb",
+    "uniquePositionsNormals": 525,
+    "samples": 80,
+    "triangles": 784,
+    "inputSHA": "74d183a70220cb1da0f95afee63f9d526c21c0f4f23900251596e1adc7dae77d",
+    "outputSHA": "09fecf2ed86a0062049a64a3915b4f761911e30c84a607f2020cbe0a6ca55f4a",
+    "summary": [
+      {
+        "material": "fern-little_Leaf_fern_02",
+        "p10_median_p90": [
+          0.6651572942733764,
+          0.8789612650871277,
+          0.9673749208450317
+        ]
+      }
+    ]
+  },
+  {
+    "file": "fern-raised-raw.glb",
+    "uniquePositionsNormals": 1500,
+    "samples": 80,
+    "triangles": 2248,
+    "inputSHA": "6d0d92bdd60e326b5fb486c36ef46323d05327ef808061b9beebc1a005504fd6",
+    "outputSHA": "eb057cef63202d3d014a17ed290a14548e8ba6b771c95d622cffd21882a99bcc",
+    "summary": [
+      {
+        "material": "fern-raised_Leaf_fern_02",
+        "p10_median_p90": [
+          0.36194412410259247,
+          0.7383529841899872,
+          0.9234507977962495
+        ]
+      }
+    ]
+  },
+  {
+    "file": "fern-spreading-raw.glb",
+    "uniquePositionsNormals": 1590,
+    "samples": 80,
+    "triangles": 2384,
+    "inputSHA": "2d7e718fede3d53792d935badf8361bd87af4ffc05c1fb978fd285d83fb178d1",
+    "outputSHA": "d4254a739968a661ca47cb25e1531eed386f8494ecc9abbd5e2c40c7c0aaf175",
+    "summary": [
+      {
+        "material": "fern-spreading_Leaf_fern_02",
+        "p10_median_p90": [
+          0.30088384449481964,
+          0.7240055799484253,
+          0.9305087506771088
+        ]
+      }
+    ]
+  },
+  {
+    "file": "kuro-matsu-authentic-raw.glb",
+    "uniquePositionsNormals": 133428,
+    "samples": 80,
+    "triangles": 152491,
+    "inputSHA": "066fad2e5c39dc3ff25c817b7f6464cb53ee2a8c2b1c0975ed413a226748c767",
+    "outputSHA": "1cc7b62623d378f71372dd5b3a2df294d8caa534e3a80e5727f14a7c2057ad21",
+    "summary": [
+      {
+        "material": "kuro-matsu-authentic_Bark_Default_1",
+        "p10_median_p90": [
+          0.29608561992645266,
+          0.520858645439148,
+          0.7646624565124512
+        ]
+      },
+      {
+        "material": "kuro-matsu-authentic_Bark_Standardmaterial",
+        "p10_median_p90": [
+          0.0938177227973938,
+          0.3638770878314972,
+          0.7575379371643067
+        ]
+      },
+      {
+        "material": "kuro-matsu-authentic_Bark_Standardmaterial",
+        "p10_median_p90": [
+          0.07961985468864441,
+          0.2907492518424988,
+          0.6201247572898865
+        ]
+      },
+      {
+        "material": "kuro-matsu-authentic_Leaf_wire_143224087",
+        "p10_median_p90": [
+          0.15914974361658096,
+          0.3902968764305115,
+          0.6709734797477722
+        ]
+      }
+    ]
+  },
+  {
+    "file": "open-green-beech-raw.glb",
+    "uniquePositionsNormals": 8691,
+    "samples": 80,
+    "triangles": 6017,
+    "inputSHA": "a61860b154eb8efee54d923dc823e62a9b5dc296df70c6b506ba8d8228c1b368",
+    "outputSHA": "5a1ce87cd6e0f9bb4d0e9ed4b16c54bc4fa8c3a48592d1e9e547175fa391c825",
+    "summary": [
+      {
+        "material": "open-green-beech_Bark_Tree_0Mat",
+        "p10_median_p90": [
+          0.31737497448921204,
+          0.707845002412796,
+          0.8865861892700195
+        ]
+      },
+      {
+        "material": "open-green-beech_Leaf_Tree_1Mat",
+        "p10_median_p90": [
+          0.6183011174201966,
+          0.743627518415451,
+          0.8336046874523163
+        ]
+      }
+    ]
+  },
+  {
+    "file": "terracotta-pothos-raw.glb",
+    "uniquePositionsNormals": 36717,
+    "samples": 80,
+    "triangles": 69806,
+    "inputSHA": "fa0aee1ee3dd522ab1ce82754bf06141d708aac29bad6e0ec438a86a28c255ab",
+    "outputSHA": "883fe0b039122fb771ae30fecd743f8425fc814e3a4c8a47e4c3651629e13098",
+    "summary": [
+      {
+        "material": "terracotta-pothos_Ceramic_potted_plant_02_pot",
+        "p10_median_p90": [
+          0.0,
+          0.8032499849796295,
+          1.0
+        ]
+      },
+      {
+        "material": "terracotta-pothos_Leaf_potted_plant_02_leaves",
+        "p10_median_p90": [
+          0.23246352076530458,
+          0.5072935819625854,
+          0.7745856523513794
+        ]
+      },
+      {
+        "material": "terracotta-pothos_Ceramic_potted_plant_02_pot",
+        "p10_median_p90": [
+          0.0,
+          2.746249629126396e-05,
+          0.3672322928905487
+        ]
+      }
+    ]
+  },
+  {
+    "file": "understory-lanceolate-raw.glb",
+    "uniquePositionsNormals": 3546,
+    "samples": 80,
+    "triangles": 5242,
+    "inputSHA": "4b2ce2b978e6329c9fd3c895439a51c1fc3c3684e595b4a662a09542c878aae0",
+    "outputSHA": "c4a3603f3625c9a7f5c13bb192baf140b22e5bc34dd614b7e6d835954a53445b",
+    "summary": [
+      {
+        "material": "understory-lanceolate_Leaf_shrub_02",
+        "p10_median_p90": [
+          0.5999255478382111,
+          0.7709143459796906,
+          0.9319225549697876
+        ]
+      }
+    ]
+  },
+  {
+    "file": "understory-upright-raw.glb",
+    "uniquePositionsNormals": 3474,
+    "samples": 80,
+    "triangles": 5188,
+    "inputSHA": "c85067c42b38050ff5a98c2fca33015c08827126c13f978a0808873f231cb487",
+    "outputSHA": "bb7c37d35f68bdffbea30508e02a975d55e3f1f3e8d3f197f6df85b9f2635cea",
+    "summary": [
+      {
+        "material": "understory-upright_Leaf_shrub_02",
+        "p10_median_p90": [
+          0.6770785331726075,
+          0.8280248641967773,
+          0.934749960899353
+        ]
+      }
+    ]
+  }
+]

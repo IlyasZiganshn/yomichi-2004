@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "partialStage": "v6-day-pre-cook",
+  "canonicalGeometry": "eea2f1cf69923ddca351dada85638ab0106e9220d1a8cd72d0a007ece0fb339a",
+  "nativeInputDigest": "db097c70134fff0a751a18ade62910c42efe9d12f5dc83c5180c89c34ade94fa",
+  "nativeCaptureReportSHA256": "cb0490f38f0d66413453c7f3ce64912dc49bac56714f8402092bf7dec1f083a0",
+  "nativeMainLockSHA256": "bb90851f6a39bcaf773d6d50f4f40ffd8ac16931661ca5aad28351463d8e9f07",
+  "profileSHA256": "4658d2ea090c6d2261b825e6b79baa2d95c9cedf8bbd3a176a1d487d90655a2e",
+  "cookedSourceProofSHA256": "c8d335ff36f825886303441aff4b9979a2f12b0eb36d012562bb9c5f8961d6ca",
+  "irradianceSHA256": "da5a14771aa39fe3db78f2f4f2427e94fc8d53325dbe4a0df6702564bf754ee5",
+  "districtSpecularSHA256": "50627ca18e4f7334523c431e9a242750d6fcc9c32c01ee668509fe7e3250cf94",
+  "models": 139,
+  "instances": 633,
+  "blocks": 721,
+  "bytes": 332791651,
+  "ground": "not installed; final fresh native ground required before release",
+  "note": "exact partial only, fresh final optical fields and ordinary visual QA not implied",
+  "originalReceiptSHA256": "ea0b9e8d97baa4ad73b24d431e6f75da015b30718d1881f261a2b654811962cd"
+}

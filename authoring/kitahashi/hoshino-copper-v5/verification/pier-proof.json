@@ -1,0 +1,18 @@
+{
+  "before": {
+    "samples": 19630,
+    "pierVisible": 19479,
+    "firstWithin8mmOfAnother": 899,
+    "firstWithin1p8mmOfAnother": 240,
+    "nearGrazingShadingNormalNzBelowPoint4": 974,
+    "nearGrazingGeometryNzBelowPoint4": 974
+  },
+  "after": {
+    "samples": 19630,
+    "pierVisible": 19479,
+    "firstWithin8mmOfAnother": 572,
+    "firstWithin1p8mmOfAnother": 153,
+    "nearGrazingShadingNormalNzBelowPoint4": 522,
+    "nearGrazingGeometryNzBelowPoint4": 651
+  }
+}

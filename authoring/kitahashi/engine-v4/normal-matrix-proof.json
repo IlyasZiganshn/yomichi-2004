@@ -1,0 +1,156 @@
+{
+  "passed": true,
+  "models": 115,
+  "instances": 587,
+  "checkedNodeInstances": 588,
+  "maxInverseTransposeError": 2.220446049250313e-16,
+  "minNormalizedDet": 0.9999999999999977,
+  "tinyMetricNodes": [
+    {
+      "model": "camera-canon-ae1p",
+      "instance": 453,
+      "node": 0,
+      "scale": [
+        0.000007629394597684224,
+        0.00000762939453125,
+        0.000007629394597684224
+      ],
+      "determinant": 4.440892175840243e-16,
+      "normalizedDeterminant": 1.0000000000000002,
+      "identityError": 0
+    },
+    {
+      "model": "camera-yashica-mat",
+      "instance": 454,
+      "node": 0,
+      "scale": [
+        0.000007629394681081929,
+        0.00000762939453125,
+        0.000007629394681081929
+      ],
+      "determinant": 4.44089227292795e-16,
+      "normalizedDeterminant": 0.9999999999999998,
+      "identityError": 0
+    },
+    {
+      "model": "camera-baby-pearl",
+      "instance": 455,
+      "node": 0,
+      "scale": [
+        0.000007629394722756275,
+        0.00000762939453125,
+        0.000007629394722756275
+      ],
+      "determinant": 4.440892321443277e-16,
+      "normalizedDeterminant": 1.0000000000000002,
+      "identityError": 0
+    },
+    {
+      "model": "camera-asahi-h2",
+      "instance": 456,
+      "node": 0,
+      "scale": [
+        0.000007629394705186696,
+        0.00000762939453125,
+        0.000007629394705186696
+      ],
+      "determinant": 4.440892300989594e-16,
+      "normalizedDeterminant": 1.0000000000000002,
+      "identityError": 2.7755575615628914e-17
+    },
+    {
+      "model": "camera-olympus-film",
+      "instance": 457,
+      "node": 0,
+      "scale": [
+        0.000007629394419878871,
+        0.00000762939453125,
+        0.000007629394419878871
+      ],
+      "determinant": 4.4408919688475696e-16,
+      "normalizedDeterminant": 1.0000000000000002,
+      "identityError": 0
+    }
+  ],
+  "railMetricNodes": [
+    {
+      "model": "rail-mast",
+      "instance": 458,
+      "node": 0,
+      "scale": [
+        0.00024414062342710974,
+        0.000244140625,
+        0.00024414062342710974
+      ],
+      "determinant": 1.4551915040863722e-11,
+      "normalizedDeterminant": 1,
+      "identityError": 0
+    },
+    {
+      "model": "rail-mast",
+      "instance": 459,
+      "node": 0,
+      "scale": [
+        0.00024414062342710974,
+        0.000244140625,
+        0.00024414062342710974
+      ],
+      "determinant": 1.4551915040863722e-11,
+      "normalizedDeterminant": 1,
+      "identityError": 0
+    },
+    {
+      "model": "rail-gearbox",
+      "instance": 460,
+      "node": 0,
+      "scale": [
+        0.000244140625,
+        0.000244140625,
+        0.000244140625
+      ],
+      "determinant": 1.4551915228366852e-11,
+      "normalizedDeterminant": 1,
+      "identityError": 0
+    },
+    {
+      "model": "rail-gearbox",
+      "instance": 461,
+      "node": 0,
+      "scale": [
+        0.000244140625,
+        0.000244140625,
+        0.000244140625
+      ],
+      "determinant": 1.4551915228366852e-11,
+      "normalizedDeterminant": 1,
+      "identityError": 0
+    },
+    {
+      "model": "rail-gearbox",
+      "instance": 462,
+      "node": 0,
+      "scale": [
+        0.000244140625,
+        0.000244140625,
+        0.000244140625
+      ],
+      "determinant": 1.4551915228366852e-11,
+      "normalizedDeterminant": 1,
+      "identityError": 0
+    },
+    {
+      "model": "rail-gearbox",
+      "instance": 463,
+      "node": 0,
+      "scale": [
+        0.000244140625,
+        0.000244140625,
+        0.000244140625
+      ],
+      "determinant": 1.4551915228366852e-11,
+      "normalizedDeterminant": 1,
+      "identityError": 0
+    }
+  ],
+  "runtimeLoaderSha256": "2d81fb52988d8807f11cb16bf21b202c6c563bdf917065487d39e3d55ff14eb4"
+}

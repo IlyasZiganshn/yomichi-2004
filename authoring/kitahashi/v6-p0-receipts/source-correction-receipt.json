@@ -1,0 +1,1049 @@
+[
+  {
+    "path": "architecture/aki-imai.glb",
+    "inputSha256": "c8acdf85889300aa3b11fd6fc8dab278635ea5ef3e64544f2ab954813368ea15",
+    "inputBytes": 9542924,
+    "compactedOrphans": 0,
+    "normalizedNonzero": 9317,
+    "recomputedReferencedZero": 0,
+    "removedEmptyArrays": [],
+    "primitives": [
+      {
+        "primitive": 0,
+        "oldVertexCount": 78676,
+        "newVertexCount": 78676,
+        "faces": 29211,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 1,
+        "oldVertexCount": 2967,
+        "newVertexCount": 2967,
+        "faces": 1067,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 2,
+        "oldVertexCount": 6924,
+        "newVertexCount": 6924,
+        "faces": 3272,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 3,
+        "oldVertexCount": 2720,
+        "newVertexCount": 2720,
+        "faces": 1296,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 4,
+        "oldVertexCount": 384,
+        "newVertexCount": 384,
+        "faces": 192,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 5,
+        "oldVertexCount": 1284,
+        "newVertexCount": 1284,
+        "faces": 808,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 6,
+        "oldVertexCount": 2592,
+        "newVertexCount": 2592,
+        "faces": 1504,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 7,
+        "oldVertexCount": 288,
+        "newVertexCount": 288,
+        "faces": 152,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 8,
+        "oldVertexCount": 324,
+        "newVertexCount": 324,
+        "faces": 168,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 9,
+        "oldVertexCount": 868,
+        "newVertexCount": 868,
+        "faces": 512,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 10,
+        "oldVertexCount": 2436,
+        "newVertexCount": 2436,
+        "faces": 1504,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 11,
+        "oldVertexCount": 312,
+        "newVertexCount": 312,
+        "faces": 200,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 12,
+        "oldVertexCount": 1244,
+        "newVertexCount": 1244,
+        "faces": 680,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 13,
+        "oldVertexCount": 404,
+        "newVertexCount": 404,
+        "faces": 208,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 14,
+        "oldVertexCount": 96,
+        "newVertexCount": 96,
+        "faces": 44,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 15,
+        "oldVertexCount": 1008,
+        "newVertexCount": 1008,
+        "faces": 504,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 16,
+        "oldVertexCount": 994,
+        "newVertexCount": 994,
+        "faces": 512,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 17,
+        "oldVertexCount": 252,
+        "newVertexCount": 252,
+        "faces": 164,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 18,
+        "oldVertexCount": 2706,
+        "newVertexCount": 2706,
+        "faces": 1600,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 19,
+        "oldVertexCount": 396,
+        "newVertexCount": 396,
+        "faces": 228,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 20,
+        "oldVertexCount": 1032,
+        "newVertexCount": 1032,
+        "faces": 512,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 21,
+        "oldVertexCount": 312,
+        "newVertexCount": 312,
+        "faces": 156,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 22,
+        "oldVertexCount": 48,
+        "newVertexCount": 48,
+        "faces": 24,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 23,
+        "oldVertexCount": 608,
+        "newVertexCount": 608,
+        "faces": 324,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 24,
+        "oldVertexCount": 1962,
+        "newVertexCount": 1962,
+        "faces": 1036,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 25,
+        "oldVertexCount": 526,
+        "newVertexCount": 526,
+        "faces": 276,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 26,
+        "oldVertexCount": 456,
+        "newVertexCount": 456,
+        "faces": 220,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 27,
+        "oldVertexCount": 160,
+        "newVertexCount": 160,
+        "faces": 104,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 28,
+        "oldVertexCount": 2352,
+        "newVertexCount": 2352,
+        "faces": 1552,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 29,
+        "oldVertexCount": 1176,
+        "newVertexCount": 1176,
+        "faces": 540,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 30,
+        "oldVertexCount": 216,
+        "newVertexCount": 216,
+        "faces": 108,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 31,
+        "oldVertexCount": 24319,
+        "newVertexCount": 24319,
+        "faces": 16914,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      }
+    ],
+    "outputSha256": "951a8367180756ed4212fa0f4d4e389b0c612c34aa39654c36f704e253c0aab2",
+    "outputBytes": 9542924,
+    "referencedVertexAttributeTuples": 196776,
+    "faceVertexOrderAndNonNormalAttributesExact": true,
+    "normalDirectionMaxOneMinusDot": 9.161948344438287e-08,
+    "normalUnitMaxResidual": 9.593300177579422e-07
+  },
+  {
+    "path": "architecture/aki-tada.glb",
+    "inputSha256": "12834dbf31471a9d346f10615bf45a2e5e7e9a157551e583dc5699e55e0a20a1",
+    "inputBytes": 10605416,
+    "compactedOrphans": 0,
+    "normalizedNonzero": 4177,
+    "recomputedReferencedZero": 0,
+    "removedEmptyArrays": [],
+    "primitives": [
+      {
+        "primitive": 0,
+        "oldVertexCount": 60531,
+        "newVertexCount": 60531,
+        "faces": 20148,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 1,
+        "oldVertexCount": 42,
+        "newVertexCount": 42,
+        "faces": 18,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 2,
+        "oldVertexCount": 1262,
+        "newVertexCount": 1262,
+        "faces": 704,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 3,
+        "oldVertexCount": 4320,
+        "newVertexCount": 4320,
+        "faces": 2870,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 4,
+        "oldVertexCount": 1819,
+        "newVertexCount": 1819,
+        "faces": 1064,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 5,
+        "oldVertexCount": 216,
+        "newVertexCount": 216,
+        "faces": 132,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 6,
+        "oldVertexCount": 192,
+        "newVertexCount": 192,
+        "faces": 100,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 7,
+        "oldVertexCount": 4832,
+        "newVertexCount": 4832,
+        "faces": 2808,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 8,
+        "oldVertexCount": 1296,
+        "newVertexCount": 1296,
+        "faces": 642,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 9,
+        "oldVertexCount": 11363,
+        "newVertexCount": 11363,
+        "faces": 6422,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 10,
+        "oldVertexCount": 744,
+        "newVertexCount": 744,
+        "faces": 366,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 11,
+        "oldVertexCount": 974,
+        "newVertexCount": 974,
+        "faces": 560,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 12,
+        "oldVertexCount": 708,
+        "newVertexCount": 708,
+        "faces": 412,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 13,
+        "oldVertexCount": 298,
+        "newVertexCount": 298,
+        "faces": 162,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 14,
+        "oldVertexCount": 902,
+        "newVertexCount": 902,
+        "faces": 528,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 15,
+        "oldVertexCount": 219,
+        "newVertexCount": 219,
+        "faces": 136,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 16,
+        "oldVertexCount": 120,
+        "newVertexCount": 120,
+        "faces": 80,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 17,
+        "oldVertexCount": 1228,
+        "newVertexCount": 1228,
+        "faces": 620,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 18,
+        "oldVertexCount": 7624,
+        "newVertexCount": 7624,
+        "faces": 10776,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 19,
+        "oldVertexCount": 3282,
+        "newVertexCount": 3282,
+        "faces": 4640,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 20,
+        "oldVertexCount": 1615,
+        "newVertexCount": 1615,
+        "faces": 2320,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 21,
+        "oldVertexCount": 1612,
+        "newVertexCount": 1612,
+        "faces": 2320,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 22,
+        "oldVertexCount": 1611,
+        "newVertexCount": 1611,
+        "faces": 2320,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 23,
+        "oldVertexCount": 2304,
+        "newVertexCount": 2304,
+        "faces": 1056,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 24,
+        "oldVertexCount": 858,
+        "newVertexCount": 858,
+        "faces": 412,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 25,
+        "oldVertexCount": 404,
+        "newVertexCount": 404,
+        "faces": 240,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 26,
+        "oldVertexCount": 1220,
+        "newVertexCount": 1220,
+        "faces": 696,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 27,
+        "oldVertexCount": 1080,
+        "newVertexCount": 1080,
+        "faces": 672,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 28,
+        "oldVertexCount": 420,
+        "newVertexCount": 420,
+        "faces": 212,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 29,
+        "oldVertexCount": 3872,
+        "newVertexCount": 3872,
+        "faces": 2048,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 30,
+        "oldVertexCount": 4008,
+        "newVertexCount": 4008,
+        "faces": 2028,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 31,
+        "oldVertexCount": 4359,
+        "newVertexCount": 4359,
+        "faces": 4080,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      }
+    ],
+    "outputSha256": "09a5ffe766432375015259dc45651b9b994730993dbe6ae06472b51177cb92cc",
+    "outputBytes": 10605416,
+    "referencedVertexAttributeTuples": 214776,
+    "faceVertexOrderAndNonNormalAttributesExact": true,
+    "normalDirectionMaxOneMinusDot": 9.211633766881278e-08,
+    "normalUnitMaxResidual": 7.537371089494371e-07
+  },
+  {
+    "path": "architecture/chuo-open.glb",
+    "inputSha256": "e36fb9b8e1a76594a84b4b22a0fede12ea9416cbb18e5253139936d557ee438c",
+    "inputBytes": 20974348,
+    "compactedOrphans": 0,
+    "normalizedNonzero": 112,
+    "recomputedReferencedZero": 1,
+    "removedEmptyArrays": [],
+    "primitives": [
+      {
+        "primitive": 0,
+        "oldVertexCount": 48590,
+        "newVertexCount": 48590,
+        "faces": 34710,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 1,
+        "oldVertexCount": 8910,
+        "newVertexCount": 8910,
+        "faces": 7555,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 2,
+        "oldVertexCount": 77018,
+        "newVertexCount": 77018,
+        "faces": 56802,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 3,
+        "oldVertexCount": 1709,
+        "newVertexCount": 1709,
+        "faces": 1022,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 4,
+        "oldVertexCount": 12480,
+        "newVertexCount": 12480,
+        "faces": 13268,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 5,
+        "oldVertexCount": 1610,
+        "newVertexCount": 1610,
+        "faces": 1544,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 6,
+        "oldVertexCount": 4082,
+        "newVertexCount": 4082,
+        "faces": 2668,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 7,
+        "oldVertexCount": 258,
+        "newVertexCount": 258,
+        "faces": 240,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 8,
+        "oldVertexCount": 387,
+        "newVertexCount": 387,
+        "faces": 360,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 9,
+        "oldVertexCount": 624,
+        "newVertexCount": 624,
+        "faces": 552,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 10,
+        "oldVertexCount": 433,
+        "newVertexCount": 433,
+        "faces": 230,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 11,
+        "oldVertexCount": 1080,
+        "newVertexCount": 1080,
+        "faces": 540,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 12,
+        "oldVertexCount": 20,
+        "newVertexCount": 20,
+        "faces": 10,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 13,
+        "oldVertexCount": 67,
+        "newVertexCount": 67,
+        "faces": 56,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 14,
+        "oldVertexCount": 19,
+        "newVertexCount": 19,
+        "faces": 24,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 15,
+        "oldVertexCount": 8960,
+        "newVertexCount": 8960,
+        "faces": 4780,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 16,
+        "oldVertexCount": 3584,
+        "newVertexCount": 3584,
+        "faces": 1912,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 17,
+        "oldVertexCount": 1472,
+        "newVertexCount": 1472,
+        "faces": 984,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 18,
+        "oldVertexCount": 11398,
+        "newVertexCount": 11398,
+        "faces": 10754,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 1
+      }
+    ],
+    "outputSha256": "61d33ba53a4735a586e81a78ce4a0e2d2a3e4ca0a7db3ae1f3b2da3d258cee27",
+    "outputBytes": 20974348,
+    "referencedVertexAttributeTuples": 414033,
+    "faceVertexOrderAndNonNormalAttributesExact": true,
+    "normalDirectionMaxOneMinusDot": 1.0853854126580131e-07,
+    "normalUnitMaxResidual": 3.3496844786817803e-07
+  },
+  {
+    "path": "architecture/aki-kikuya.glb",
+    "inputSha256": "5cbd54c01c7ef44d9d75647181b9ecade83e33716c972c4158c4affab61887ba",
+    "inputBytes": 8572348,
+    "compactedOrphans": 0,
+    "normalizedNonzero": 862,
+    "recomputedReferencedZero": 0,
+    "removedEmptyArrays": [],
+    "primitives": [
+      {
+        "primitive": 0,
+        "oldVertexCount": 10518,
+        "newVertexCount": 10518,
+        "faces": 6368,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 1,
+        "oldVertexCount": 1182,
+        "newVertexCount": 1182,
+        "faces": 1096,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 2,
+        "oldVertexCount": 2842,
+        "newVertexCount": 2842,
+        "faces": 1488,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 3,
+        "oldVertexCount": 9482,
+        "newVertexCount": 9482,
+        "faces": 5504,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 4,
+        "oldVertexCount": 490,
+        "newVertexCount": 490,
+        "faces": 320,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 5,
+        "oldVertexCount": 1460,
+        "newVertexCount": 1460,
+        "faces": 800,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 6,
+        "oldVertexCount": 994,
+        "newVertexCount": 994,
+        "faces": 640,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 7,
+        "oldVertexCount": 2580,
+        "newVertexCount": 2580,
+        "faces": 3897,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 8,
+        "oldVertexCount": 192,
+        "newVertexCount": 192,
+        "faces": 88,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 9,
+        "oldVertexCount": 19772,
+        "newVertexCount": 19772,
+        "faces": 12920,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 10,
+        "oldVertexCount": 5670,
+        "newVertexCount": 5670,
+        "faces": 2800,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 11,
+        "oldVertexCount": 456,
+        "newVertexCount": 456,
+        "faces": 228,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 12,
+        "oldVertexCount": 1620,
+        "newVertexCount": 1620,
+        "faces": 1068,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 13,
+        "oldVertexCount": 898,
+        "newVertexCount": 898,
+        "faces": 1248,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 14,
+        "oldVertexCount": 2112,
+        "newVertexCount": 2112,
+        "faces": 1344,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 15,
+        "oldVertexCount": 654,
+        "newVertexCount": 654,
+        "faces": 360,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 16,
+        "oldVertexCount": 558,
+        "newVertexCount": 558,
+        "faces": 320,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 17,
+        "oldVertexCount": 152,
+        "newVertexCount": 152,
+        "faces": 64,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 18,
+        "oldVertexCount": 2120,
+        "newVertexCount": 2120,
+        "faces": 1048,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 19,
+        "oldVertexCount": 8802,
+        "newVertexCount": 8802,
+        "faces": 4616,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 20,
+        "oldVertexCount": 24,
+        "newVertexCount": 24,
+        "faces": 12,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 21,
+        "oldVertexCount": 3744,
+        "newVertexCount": 3744,
+        "faces": 2032,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 22,
+        "oldVertexCount": 250,
+        "newVertexCount": 250,
+        "faces": 152,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      }
+    ],
+    "outputSha256": "0b1561089b8153bfa7dbd5453d207e1664f2a4c904278dc68a19f86eebbe20dd",
+    "outputBytes": 8572348,
+    "referencedVertexAttributeTuples": 145239,
+    "faceVertexOrderAndNonNormalAttributesExact": true,
+    "normalDirectionMaxOneMinusDot": 8.752018854085719e-08,
+    "normalUnitMaxResidual": 3.0791712180011643e-07
+  },
+  {
+    "path": "courtyard/climbing-ivy.glb",
+    "inputSha256": "e8596ac062a27ed5c82fc3ecc94ecbf713610c47f589978a15f7d2d4fd869252",
+    "inputBytes": 87616,
+    "compactedOrphans": 766,
+    "normalizedNonzero": 0,
+    "recomputedReferencedZero": 0,
+    "removedEmptyArrays": [],
+    "primitives": [
+      {
+        "primitive": 0,
+        "oldVertexCount": 1625,
+        "newVertexCount": 859,
+        "faces": 1264,
+        "zeroUnreferenced": 766,
+        "zeroReferenced": 0
+      }
+    ],
+    "outputSha256": "54e868e43b3cd9448183175ecda6ee5bef9e3f26b83e5300dd4c18ada142d9c9",
+    "outputBytes": 126468,
+    "referencedVertexAttributeTuples": 3792,
+    "faceVertexOrderAndNonNormalAttributesExact": true,
+    "normalDirectionMaxOneMinusDot": 9.436910941573728e-08,
+    "normalUnitMaxResidual": 4.0080072927217714e-08
+  },
+  {
+    "path": "courtyard/summer-wisteria.glb",
+    "inputSha256": "03fa58b5be5627888bc010930b4f916e641c0142544dbdfd3f0330c746de7df6",
+    "inputBytes": 1630088,
+    "compactedOrphans": 7150,
+    "normalizedNonzero": 0,
+    "recomputedReferencedZero": 0,
+    "removedEmptyArrays": [],
+    "primitives": [
+      {
+        "primitive": 0,
+        "oldVertexCount": 29601,
+        "newVertexCount": 22451,
+        "faces": 34606,
+        "zeroUnreferenced": 7150,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 1,
+        "oldVertexCount": 3484,
+        "newVertexCount": 3484,
+        "faces": 5592,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      }
+    ],
+    "outputSha256": "dd43d638abc015d90368a824459c919fe544cb4e93249045a12acd33b4b66b28",
+    "outputBytes": 2646312,
+    "referencedVertexAttributeTuples": 120594,
+    "faceVertexOrderAndNonNormalAttributesExact": true,
+    "normalDirectionMaxOneMinusDot": 1.0125942673244737e-07,
+    "normalUnitMaxResidual": 4.667119024581723e-08
+  },
+  {
+    "path": "district/hoshino-twin-fluorescent.glb",
+    "inputSha256": "dfea39457336e5dd91893f11807284851f5b04a7e9f1ff9c80090005fb7af65f",
+    "inputBytes": 104092,
+    "compactedOrphans": 0,
+    "normalizedNonzero": 0,
+    "recomputedReferencedZero": 0,
+    "removedEmptyArrays": [
+      "images",
+      "textures",
+      "samplers"
+    ],
+    "primitives": [
+      {
+        "primitive": 0,
+        "oldVertexCount": 1692,
+        "newVertexCount": 1692,
+        "faces": 1428,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 1,
+        "oldVertexCount": 837,
+        "newVertexCount": 837,
+        "faces": 784,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      },
+      {
+        "primitive": 2,
+        "oldVertexCount": 170,
+        "newVertexCount": 170,
+        "faces": 192,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      }
+    ],
+    "outputSha256": "aa0ae138245331540fe11ea5a8b0dd73a2e56e53fad86ca4c8149a32ae4a63e9",
+    "outputBytes": 104052,
+    "referencedVertexAttributeTuples": 7212,
+    "faceVertexOrderAndNonNormalAttributesExact": true,
+    "normalDirectionMaxOneMinusDot": 7.353652964336987e-08,
+    "normalUnitMaxResidual": 2.9646900268076593e-08
+  },
+  {
+    "path": "infra/power-lines.glb",
+    "inputSha256": "fdd963c9a594db9d51147a007f59603805821627946af39e489f26b3e1b6cf49",
+    "inputBytes": 238364,
+    "compactedOrphans": 0,
+    "normalizedNonzero": 0,
+    "recomputedReferencedZero": 0,
+    "removedEmptyArrays": [
+      "images",
+      "textures"
+    ],
+    "primitives": [
+      {
+        "primitive": 0,
+        "oldVertexCount": 5432,
+        "newVertexCount": 5432,
+        "faces": 10528,
+        "zeroUnreferenced": 0,
+        "zeroReferenced": 0
+      }
+    ],
+    "outputSha256": "8c2a1045d225eebbd8104abb13afe0ff6d815e12abdd9a8136ca05a8f5831870",
+    "outputBytes": 238336,
+    "referencedVertexAttributeTuples": 31584,
+    "faceVertexOrderAndNonNormalAttributesExact": true,
+    "normalDirectionMaxOneMinusDot": 7.943005952970594e-08,
+    "normalUnitMaxResidual": 3.9715032151832474e-08
+  }
+]

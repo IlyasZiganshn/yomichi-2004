@@ -1,0 +1,1783 @@
+{
+  "models": [
+    {
+      "model": "aki-hoshino",
+      "path": "architecture/aki-hoshino.glb",
+      "inputSha256": "a46ebdbdcd7b75a7eff0354f6ac55e3596f7243cb1ecc99278432afff25a9696",
+      "outputSha256": "1cc136286f76cc78722bf61962083f784795200c1aa02ddb024eda487b8c33c9",
+      "beforeFaces": 174055,
+      "afterFaces": 174208,
+      "affectedSourceFaces": 38,
+      "sameFacingSubstrateFaces": 8,
+      "singleSidedPhysicalFaces": 30,
+      "removedSubstrateLocalAreaM2": 0.15730312679839598,
+      "singleSidedLocalAreaM2": 0.2910946843649833,
+      "unaffectedSourceVerticesAndImagesExact": true,
+      "noOffsets": true,
+      "partitionProof": [
+        {
+          "mesh": 0,
+          "primitive": 9,
+          "sourceFace": 370,
+          "material": "Scanned timber",
+          "removedFraction": 0.6124611570272761,
+          "pairedSingleSideFraction": 0,
+          "unchangedDoubleSideFraction": 0.38753884297272384,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 9,
+          "sourceFace": 371,
+          "material": "Scanned timber",
+          "removedFraction": 0.95227254447134,
+          "pairedSingleSideFraction": 0,
+          "unchangedDoubleSideFraction": 0.04772745552865989,
+          "partitionResidual": 5.551115123125783e-17
+        },
+        {
+          "mesh": 0,
+          "primitive": 9,
+          "sourceFace": 373,
+          "material": "Scanned timber",
+          "removedFraction": 0.031054181755837466,
+          "pairedSingleSideFraction": 0,
+          "unchangedDoubleSideFraction": 0.9689458182441625,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 9,
+          "sourceFace": 384,
+          "material": "Scanned timber",
+          "removedFraction": 0.03105241213346155,
+          "pairedSingleSideFraction": 0,
+          "unchangedDoubleSideFraction": 0.9689475878665385,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 9,
+          "sourceFace": 386,
+          "material": "Scanned timber",
+          "removedFraction": 0.9522759230212581,
+          "pairedSingleSideFraction": 0,
+          "unchangedDoubleSideFraction": 0.0477240769787419,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 9,
+          "sourceFace": 387,
+          "material": "Scanned timber",
+          "removedFraction": 0.6124732220309572,
+          "pairedSingleSideFraction": 0,
+          "unchangedDoubleSideFraction": 0.3875267779690428,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 9,
+          "sourceFace": 680,
+          "material": "Scanned timber",
+          "removedFraction": 0.06572641297972626,
+          "pairedSingleSideFraction": 0,
+          "unchangedDoubleSideFraction": 0.9342735870202737,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 9,
+          "sourceFace": 688,
+          "material": "Scanned timber",
+          "removedFraction": 0.0657257593495595,
+          "pairedSingleSideFraction": 0,
+          "unchangedDoubleSideFraction": 0.9342742406504405,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 32,
+          "sourceFace": 11889,
+          "material": "MAT_KK_Final_structure-upper_tin",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 1.0,
+          "unchangedDoubleSideFraction": 0,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 32,
+          "sourceFace": 11890,
+          "material": "MAT_KK_Final_structure-upper_tin",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 1.0,
+          "unchangedDoubleSideFraction": 0,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 32,
+          "sourceFace": 13103,
+          "material": "MAT_KK_Final_structure-upper_tin",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 1.0,
+          "unchangedDoubleSideFraction": 0,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 32,
+          "sourceFace": 13104,
+          "material": "MAT_KK_Final_structure-upper_tin",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 1.0,
+          "unchangedDoubleSideFraction": 0,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 32,
+          "sourceFace": 13105,
+          "material": "MAT_KK_Final_structure-upper_tin",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 1.0,
+          "unchangedDoubleSideFraction": 0,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 32,
+          "sourceFace": 13106,
+          "material": "MAT_KK_Final_structure-upper_tin",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 1.0,
+          "unchangedDoubleSideFraction": 0,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 32,
+          "sourceFace": 13107,
+          "material": "MAT_KK_Final_structure-upper_tin",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 1.0,
+          "unchangedDoubleSideFraction": 0,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 32,
+          "sourceFace": 13108,
+          "material": "MAT_KK_Final_structure-upper_tin",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 1.0,
+          "unchangedDoubleSideFraction": 0,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 32,
+          "sourceFace": 13109,
+          "material": "MAT_KK_Final_structure-upper_tin",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 1.0,
+          "unchangedDoubleSideFraction": 0,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 32,
+          "sourceFace": 13110,
+          "material": "MAT_KK_Final_structure-upper_tin",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 1.0,
+          "unchangedDoubleSideFraction": 0,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 32,
+          "sourceFace": 13111,
+          "material": "MAT_KK_Final_structure-upper_tin",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 1.0,
+          "unchangedDoubleSideFraction": 0,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 32,
+          "sourceFace": 13112,
+          "material": "MAT_KK_Final_structure-upper_tin",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 1.0,
+          "unchangedDoubleSideFraction": 0,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 32,
+          "sourceFace": 13113,
+          "material": "MAT_KK_Final_structure-upper_tin",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 1.0,
+          "unchangedDoubleSideFraction": 0,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 32,
+          "sourceFace": 13114,
+          "material": "MAT_KK_Final_structure-upper_tin",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 1.0,
+          "unchangedDoubleSideFraction": 0,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 32,
+          "sourceFace": 13115,
+          "material": "MAT_KK_Final_structure-upper_tin",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 1.0,
+          "unchangedDoubleSideFraction": 0,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 32,
+          "sourceFace": 13116,
+          "material": "MAT_KK_Final_structure-upper_tin",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 1.0,
+          "unchangedDoubleSideFraction": 0,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 32,
+          "sourceFace": 13117,
+          "material": "MAT_KK_Final_structure-upper_tin",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 1.0,
+          "unchangedDoubleSideFraction": 0,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 32,
+          "sourceFace": 13118,
+          "material": "MAT_KK_Final_structure-upper_tin",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 1.0,
+          "unchangedDoubleSideFraction": 0,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 32,
+          "sourceFace": 13119,
+          "material": "MAT_KK_Final_structure-upper_tin",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 1.0,
+          "unchangedDoubleSideFraction": 0,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 32,
+          "sourceFace": 13120,
+          "material": "MAT_KK_Final_structure-upper_tin",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 1.0,
+          "unchangedDoubleSideFraction": 0,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 32,
+          "sourceFace": 13121,
+          "material": "MAT_KK_Final_structure-upper_tin",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 1.0,
+          "unchangedDoubleSideFraction": 0,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 32,
+          "sourceFace": 13122,
+          "material": "MAT_KK_Final_structure-upper_tin",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 1.0,
+          "unchangedDoubleSideFraction": 0,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 35,
+          "sourceFace": 12,
+          "material": "MAT_KK_Final_structure-upper_tin_trim",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 0.79998594708652,
+          "unchangedDoubleSideFraction": 0.2000140529134788,
+          "partitionResidual": 5.551115123125783e-16
+        },
+        {
+          "mesh": 0,
+          "primitive": 35,
+          "sourceFace": 13,
+          "material": "MAT_KK_Final_structure-upper_tin_trim",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 0.7999861221946856,
+          "unchangedDoubleSideFraction": 0.20001387780527768,
+          "partitionResidual": 1.837419105754634e-14
+        },
+        {
+          "mesh": 0,
+          "primitive": 35,
+          "sourceFace": 30,
+          "material": "MAT_KK_Final_structure-upper_tin_trim",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 0.7989373036884903,
+          "unchangedDoubleSideFraction": 0.20106269631311757,
+          "partitionResidual": 8.039124921310759e-13
+        },
+        {
+          "mesh": 0,
+          "primitive": 35,
+          "sourceFace": 31,
+          "material": "MAT_KK_Final_structure-upper_tin_trim",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 0.799986122310211,
+          "unchangedDoubleSideFraction": 0.200013877689789,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 35,
+          "sourceFace": 66,
+          "material": "MAT_KK_Final_structure-upper_tin_trim",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 0.7900679330132934,
+          "unchangedDoubleSideFraction": 0.2099321129961041,
+          "partitionResidual": 2.300469870153421e-08
+        },
+        {
+          "mesh": 0,
+          "primitive": 35,
+          "sourceFace": 67,
+          "material": "MAT_KK_Final_structure-upper_tin_trim",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 0.9876472335125844,
+          "unchangedDoubleSideFraction": 0.01235276648740478,
+          "partitionResidual": 5.384581669432009e-15
+        },
+        {
+          "mesh": 0,
+          "primitive": 35,
+          "sourceFace": 74,
+          "material": "MAT_KK_Final_structure-upper_tin_trim",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 0.7979196779375688,
+          "unchangedDoubleSideFraction": 0.20208032206242496,
+          "partitionResidual": 3.1086244689504383e-15
+        },
+        {
+          "mesh": 0,
+          "primitive": 35,
+          "sourceFace": 75,
+          "material": "MAT_KK_Final_structure-upper_tin_trim",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 0.8000226639865271,
+          "unchangedDoubleSideFraction": 0.1999773360134584,
+          "partitionResidual": 7.216449660063518e-15
+        }
+      ],
+      "materialOwnershipRules": {
+        "18017:18263": {
+          "keep": 18263,
+          "reason": "Source-backed continuous broad central frame trim/rails own their exact overlap over adjacent narrow jamb and sill return.",
+          "material": "Scanned timber",
+          "verticesA": [
+            [
+              3.729520082473755,
+              2.2004642486572266,
+              4.5684614181518555
+            ],
+            [
+              3.729520082473755,
+              2.263124942779541,
+              3.674835205078125
+            ],
+            [
+              3.729520082473755,
+              2.263124942779541,
+              4.616483688354492
+            ]
+          ],
+          "verticesB": [
+            [
+              3.729520082473755,
+              2.1968190670013428,
+              4.637362957000732
+            ],
+            [
+              3.729520082473755,
+              0.16480869054794312,
+              4.578901290893555
+            ],
+            [
+              3.729520082473755,
+              2.265000104904175,
+              4.578901290893555
+            ]
+          ]
+        },
+        "18017:18260": {
+          "keep": 18260,
+          "reason": "Source-backed continuous broad central frame trim/rails own their exact overlap over adjacent narrow jamb and sill return.",
+          "material": "Scanned timber",
+          "verticesA": [
+            [
+              3.729520082473755,
+              2.2004642486572266,
+              4.5684614181518555
+            ],
+            [
+              3.729520082473755,
+              2.263124942779541,
+              3.674835205078125
+            ],
+            [
+              3.729520082473755,
+              2.263124942779541,
+              4.616483688354492
+            ]
+          ],
+          "verticesB": [
+            [
+              3.729520082473755,
+              2.1968190670013428,
+              5.49758243560791
+            ],
+            [
+              3.729520082473755,
+              2.1968190670013428,
+              4.637362957000732
+            ],
+            [
+              3.729520082473755,
+              2.265000104904175,
+              4.578901290893555
+            ]
+          ]
+        },
+        "18015:18262": {
+          "keep": 18262,
+          "reason": "Source-backed continuous broad central frame trim/rails own their exact overlap over adjacent narrow jamb and sill return.",
+          "material": "Scanned timber",
+          "verticesA": [
+            [
+              3.729520082473755,
+              0.49093517661094666,
+              4.5684614181518555
+            ],
+            [
+              3.729520082473755,
+              2.263124942779541,
+              4.616483688354492
+            ],
+            [
+              3.729520082473755,
+              0.1624782532453537,
+              4.616483688354492
+            ]
+          ],
+          "verticesB": [
+            [
+              3.729520082473755,
+              2.1968190670013428,
+              4.637362957000732
+            ],
+            [
+              3.729520082473755,
+              0.40600869059562683,
+              4.637362957000732
+            ],
+            [
+              3.729520082473755,
+              0.16480869054794312,
+              4.578901290893555
+            ]
+          ]
+        },
+        "18015:18263": {
+          "keep": 18263,
+          "reason": "Source-backed continuous broad central frame trim/rails own their exact overlap over adjacent narrow jamb and sill return.",
+          "material": "Scanned timber",
+          "verticesA": [
+            [
+              3.729520082473755,
+              0.49093517661094666,
+              4.5684614181518555
+            ],
+            [
+              3.729520082473755,
+              2.263124942779541,
+              4.616483688354492
+            ],
+            [
+              3.729520082473755,
+              0.1624782532453537,
+              4.616483688354492
+            ]
+          ],
+          "verticesB": [
+            [
+              3.729520082473755,
+              2.1968190670013428,
+              4.637362957000732
+            ],
+            [
+              3.729520082473755,
+              0.16480869054794312,
+              4.578901290893555
+            ],
+            [
+              3.729520082473755,
+              2.265000104904175,
+              4.578901290893555
+            ]
+          ]
+        },
+        "18015:18257": {
+          "keep": 18257,
+          "reason": "Source-backed continuous broad central frame trim/rails own their exact overlap over adjacent narrow jamb and sill return.",
+          "material": "Scanned timber",
+          "verticesA": [
+            [
+              3.729520082473755,
+              0.49093517661094666,
+              4.5684614181518555
+            ],
+            [
+              3.729520082473755,
+              2.263124942779541,
+              4.616483688354492
+            ],
+            [
+              3.729520082473755,
+              0.1624782532453537,
+              4.616483688354492
+            ]
+          ],
+          "verticesB": [
+            [
+              3.729520082473755,
+              0.40600869059562683,
+              4.637362957000732
+            ],
+            [
+              3.729520082473755,
+              0.16480869054794312,
+              5.556044101715088
+            ],
+            [
+              3.729520082473755,
+              0.16480869054794312,
+              4.578901290893555
+            ]
+          ]
+        },
+        "18262:18332": {
+          "keep": 18262,
+          "reason": "Source-backed continuous broad central frame trim/rails own their exact overlap over adjacent narrow jamb and sill return.",
+          "material": "Scanned timber",
+          "verticesA": [
+            [
+              3.729520082473755,
+              2.1968190670013428,
+              4.637362957000732
+            ],
+            [
+              3.729520082473755,
+              0.40600869059562683,
+              4.637362957000732
+            ],
+            [
+              3.729520082473755,
+              0.16480869054794312,
+              4.578901290893555
+            ]
+          ],
+          "verticesB": [
+            [
+              3.729520082473755,
+              0.1624782532453537,
+              4.616483688354492
+            ],
+            [
+              3.729520082473755,
+              0.3267067074775696,
+              4.169670581817627
+            ],
+            [
+              3.729520082473755,
+              0.49093517661094666,
+              4.5684614181518555
+            ]
+          ]
+        },
+        "18263:18332": {
+          "keep": 18263,
+          "reason": "Source-backed continuous broad central frame trim/rails own their exact overlap over adjacent narrow jamb and sill return.",
+          "material": "Scanned timber",
+          "verticesA": [
+            [
+              3.729520082473755,
+              2.1968190670013428,
+              4.637362957000732
+            ],
+            [
+              3.729520082473755,
+              0.16480869054794312,
+              4.578901290893555
+            ],
+            [
+              3.729520082473755,
+              2.265000104904175,
+              4.578901290893555
+            ]
+          ],
+          "verticesB": [
+            [
+              3.729520082473755,
+              0.1624782532453537,
+              4.616483688354492
+            ],
+            [
+              3.729520082473755,
+              0.3267067074775696,
+              4.169670581817627
+            ],
+            [
+              3.729520082473755,
+              0.49093517661094666,
+              4.5684614181518555
+            ]
+          ]
+        },
+        "18014:18263": {
+          "keep": 18263,
+          "reason": "Source-backed continuous broad central frame trim/rails own their exact overlap over adjacent narrow jamb and sill return.",
+          "material": "Scanned timber",
+          "verticesA": [
+            [
+              3.729520082473755,
+              0.49093517661094666,
+              4.5684614181518555
+            ],
+            [
+              3.729520082473755,
+              2.2004642486572266,
+              4.5684614181518555
+            ],
+            [
+              3.729520082473755,
+              2.263124942779541,
+              4.616483688354492
+            ]
+          ],
+          "verticesB": [
+            [
+              3.729520082473755,
+              2.1968190670013428,
+              4.637362957000732
+            ],
+            [
+              3.729520082473755,
+              0.16480869054794312,
+              4.578901290893555
+            ],
+            [
+              3.729520082473755,
+              2.265000104904175,
+              4.578901290893555
+            ]
+          ]
+        },
+        "18014:18260": {
+          "keep": 18260,
+          "reason": "Source-backed continuous broad central frame trim/rails own their exact overlap over adjacent narrow jamb and sill return.",
+          "material": "Scanned timber",
+          "verticesA": [
+            [
+              3.729520082473755,
+              0.49093517661094666,
+              4.5684614181518555
+            ],
+            [
+              3.729520082473755,
+              2.2004642486572266,
+              4.5684614181518555
+            ],
+            [
+              3.729520082473755,
+              2.263124942779541,
+              4.616483688354492
+            ]
+          ],
+          "verticesB": [
+            [
+              3.729520082473755,
+              2.1968190670013428,
+              5.49758243560791
+            ],
+            [
+              3.729520082473755,
+              2.1968190670013428,
+              4.637362957000732
+            ],
+            [
+              3.729520082473755,
+              2.265000104904175,
+              4.578901290893555
+            ]
+          ]
+        },
+        "18257:18332": {
+          "keep": 18257,
+          "reason": "Source-backed continuous broad central frame trim/rails own their exact overlap over adjacent narrow jamb and sill return.",
+          "material": "Scanned timber",
+          "verticesA": [
+            [
+              3.729520082473755,
+              0.40600869059562683,
+              4.637362957000732
+            ],
+            [
+              3.729520082473755,
+              0.16480869054794312,
+              5.556044101715088
+            ],
+            [
+              3.729520082473755,
+              0.16480869054794312,
+              4.578901290893555
+            ]
+          ],
+          "verticesB": [
+            [
+              3.729520082473755,
+              0.1624782532453537,
+              4.616483688354492
+            ],
+            [
+              3.729520082473755,
+              0.3267067074775696,
+              4.169670581817627
+            ],
+            [
+              3.729520082473755,
+              0.49093517661094666,
+              4.5684614181518555
+            ]
+          ]
+        },
+        "18272:18324": {
+          "keep": 18272,
+          "reason": "Source-backed continuous broad central frame trim/rails own their exact overlap over adjacent narrow jamb and sill return.",
+          "material": "Scanned timber",
+          "verticesA": [
+            [
+              3.6988000869750977,
+              0.16480869054794312,
+              5.556044101715088
+            ],
+            [
+              3.6988000869750977,
+              0.16480869054794312,
+              6.53109884262085
+            ],
+            [
+              3.6988000869750977,
+              0.40600869059562683,
+              6.472637176513672
+            ]
+          ],
+          "verticesB": [
+            [
+              3.6988000869750977,
+              0.1624782532453537,
+              6.493516445159912
+            ],
+            [
+              3.6988000869750977,
+              0.3267067074775696,
+              6.940329551696777
+            ],
+            [
+              3.6988000869750977,
+              0.49093517661094666,
+              6.541538238525391
+            ]
+          ]
+        },
+        "18030:18272": {
+          "keep": 18272,
+          "reason": "Source-backed continuous broad central frame trim/rails own their exact overlap over adjacent narrow jamb and sill return.",
+          "material": "Scanned timber",
+          "verticesA": [
+            [
+              3.6988000869750977,
+              2.263124942779541,
+              6.493516445159912
+            ],
+            [
+              3.6988000869750977,
+              0.1624782532453537,
+              6.493516445159912
+            ],
+            [
+              3.6988000869750977,
+              0.49093517661094666,
+              6.541538238525391
+            ]
+          ],
+          "verticesB": [
+            [
+              3.6988000869750977,
+              0.16480869054794312,
+              5.556044101715088
+            ],
+            [
+              3.6988000869750977,
+              0.16480869054794312,
+              6.53109884262085
+            ],
+            [
+              3.6988000869750977,
+              0.40600869059562683,
+              6.472637176513672
+            ]
+          ]
+        },
+        "18030:18275": {
+          "keep": 18275,
+          "reason": "Source-backed continuous broad central frame trim/rails own their exact overlap over adjacent narrow jamb and sill return.",
+          "material": "Scanned timber",
+          "verticesA": [
+            [
+              3.6988000869750977,
+              2.263124942779541,
+              6.493516445159912
+            ],
+            [
+              3.6988000869750977,
+              0.1624782532453537,
+              6.493516445159912
+            ],
+            [
+              3.6988000869750977,
+              0.49093517661094666,
+              6.541538238525391
+            ]
+          ],
+          "verticesB": [
+            [
+              3.6988000869750977,
+              0.16480869054794312,
+              6.53109884262085
+            ],
+            [
+              3.6988000869750977,
+              2.1968190670013428,
+              6.472637176513672
+            ],
+            [
+              3.6988000869750977,
+              0.40600869059562683,
+              6.472637176513672
+            ]
+          ]
+        },
+        "18030:18274": {
+          "keep": 18274,
+          "reason": "Source-backed continuous broad central frame trim/rails own their exact overlap over adjacent narrow jamb and sill return.",
+          "material": "Scanned timber",
+          "verticesA": [
+            [
+              3.6988000869750977,
+              2.263124942779541,
+              6.493516445159912
+            ],
+            [
+              3.6988000869750977,
+              0.1624782532453537,
+              6.493516445159912
+            ],
+            [
+              3.6988000869750977,
+              0.49093517661094666,
+              6.541538238525391
+            ]
+          ],
+          "verticesB": [
+            [
+              3.6988000869750977,
+              0.16480869054794312,
+              6.53109884262085
+            ],
+            [
+              3.6988000869750977,
+              2.265000104904175,
+              6.53109884262085
+            ],
+            [
+              3.6988000869750977,
+              2.1968190670013428,
+              6.472637176513672
+            ]
+          ]
+        },
+        "18275:18324": {
+          "keep": 18275,
+          "reason": "Source-backed continuous broad central frame trim/rails own their exact overlap over adjacent narrow jamb and sill return.",
+          "material": "Scanned timber",
+          "verticesA": [
+            [
+              3.6988000869750977,
+              0.16480869054794312,
+              6.53109884262085
+            ],
+            [
+              3.6988000869750977,
+              2.1968190670013428,
+              6.472637176513672
+            ],
+            [
+              3.6988000869750977,
+              0.40600869059562683,
+              6.472637176513672
+            ]
+          ],
+          "verticesB": [
+            [
+              3.6988000869750977,
+              0.1624782532453537,
+              6.493516445159912
+            ],
+            [
+              3.6988000869750977,
+              0.3267067074775696,
+              6.940329551696777
+            ],
+            [
+              3.6988000869750977,
+              0.49093517661094666,
+              6.541538238525391
+            ]
+          ]
+        },
+        "18274:18324": {
+          "keep": 18274,
+          "reason": "Source-backed continuous broad central frame trim/rails own their exact overlap over adjacent narrow jamb and sill return.",
+          "material": "Scanned timber",
+          "verticesA": [
+            [
+              3.6988000869750977,
+              0.16480869054794312,
+              6.53109884262085
+            ],
+            [
+              3.6988000869750977,
+              2.265000104904175,
+              6.53109884262085
+            ],
+            [
+              3.6988000869750977,
+              2.1968190670013428,
+              6.472637176513672
+            ]
+          ],
+          "verticesB": [
+            [
+              3.6988000869750977,
+              0.1624782532453537,
+              6.493516445159912
+            ],
+            [
+              3.6988000869750977,
+              0.3267067074775696,
+              6.940329551696777
+            ],
+            [
+              3.6988000869750977,
+              0.49093517661094666,
+              6.541538238525391
+            ]
+          ]
+        },
+        "18031:18277": {
+          "keep": 18277,
+          "reason": "Source-backed continuous broad central frame trim/rails own their exact overlap over adjacent narrow jamb and sill return.",
+          "material": "Scanned timber",
+          "verticesA": [
+            [
+              3.6988000869750977,
+              2.263124942779541,
+              6.493516445159912
+            ],
+            [
+              3.6988000869750977,
+              0.49093517661094666,
+              6.541538238525391
+            ],
+            [
+              3.6988000869750977,
+              2.2004642486572266,
+              6.541538238525391
+            ]
+          ],
+          "verticesB": [
+            [
+              3.6988000869750977,
+              2.265000104904175,
+              6.53109884262085
+            ],
+            [
+              3.6988000869750977,
+              2.1968190670013428,
+              5.614505290985107
+            ],
+            [
+              3.6988000869750977,
+              2.1968190670013428,
+              6.472637176513672
+            ]
+          ]
+        },
+        "18031:18274": {
+          "keep": 18274,
+          "reason": "Source-backed continuous broad central frame trim/rails own their exact overlap over adjacent narrow jamb and sill return.",
+          "material": "Scanned timber",
+          "verticesA": [
+            [
+              3.6988000869750977,
+              2.263124942779541,
+              6.493516445159912
+            ],
+            [
+              3.6988000869750977,
+              0.49093517661094666,
+              6.541538238525391
+            ],
+            [
+              3.6988000869750977,
+              2.2004642486572266,
+              6.541538238525391
+            ]
+          ],
+          "verticesB": [
+            [
+              3.6988000869750977,
+              0.16480869054794312,
+              6.53109884262085
+            ],
+            [
+              3.6988000869750977,
+              2.265000104904175,
+              6.53109884262085
+            ],
+            [
+              3.6988000869750977,
+              2.1968190670013428,
+              6.472637176513672
+            ]
+          ]
+        },
+        "18028:18277": {
+          "keep": 18277,
+          "reason": "Source-backed continuous broad central frame trim/rails own their exact overlap over adjacent narrow jamb and sill return.",
+          "material": "Scanned timber",
+          "verticesA": [
+            [
+              3.6988000869750977,
+              2.263124942779541,
+              7.435164928436279
+            ],
+            [
+              3.6988000869750977,
+              2.263124942779541,
+              6.493516445159912
+            ],
+            [
+              3.6988000869750977,
+              2.2004642486572266,
+              6.541538238525391
+            ]
+          ],
+          "verticesB": [
+            [
+              3.6988000869750977,
+              2.265000104904175,
+              6.53109884262085
+            ],
+            [
+              3.6988000869750977,
+              2.1968190670013428,
+              5.614505290985107
+            ],
+            [
+              3.6988000869750977,
+              2.1968190670013428,
+              6.472637176513672
+            ]
+          ]
+        },
+        "18028:18274": {
+          "keep": 18274,
+          "reason": "Source-backed continuous broad central frame trim/rails own their exact overlap over adjacent narrow jamb and sill return.",
+          "material": "Scanned timber",
+          "verticesA": [
+            [
+              3.6988000869750977,
+              2.263124942779541,
+              7.435164928436279
+            ],
+            [
+              3.6988000869750977,
+              2.263124942779541,
+              6.493516445159912
+            ],
+            [
+              3.6988000869750977,
+              2.2004642486572266,
+              6.541538238525391
+            ]
+          ],
+          "verticesB": [
+            [
+              3.6988000869750977,
+              0.16480869054794312,
+              6.53109884262085
+            ],
+            [
+              3.6988000869750977,
+              2.265000104904175,
+              6.53109884262085
+            ],
+            [
+              3.6988000869750977,
+              2.1968190670013428,
+              6.472637176513672
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "model": "aki-tada",
+      "path": "architecture/aki-tada.glb",
+      "inputSha256": "b3a8b2e1b115861a1517b05c49e632986f577d02ef37f312db40d2af57cb2216",
+      "outputSha256": "f18b25b140345250bc027539eef462f960ea1a376832d1b142aa8806056632d3",
+      "beforeFaces": 72562,
+      "afterFaces": 72603,
+      "affectedSourceFaces": 16,
+      "sameFacingSubstrateFaces": 7,
+      "singleSidedPhysicalFaces": 13,
+      "removedSubstrateLocalAreaM2": 0.024108404769719913,
+      "singleSidedLocalAreaM2": 0.1344587947809098,
+      "unaffectedSourceVerticesAndImagesExact": true,
+      "noOffsets": true,
+      "partitionProof": [
+        {
+          "mesh": 0,
+          "primitive": 3,
+          "sourceFace": 1410,
+          "material": "MAT_HTB_T_exterior_clad",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 1.0,
+          "unchangedDoubleSideFraction": 0,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 3,
+          "sourceFace": 1411,
+          "material": "MAT_HTB_T_exterior_clad",
+          "removedFraction": 0.007741593083974985,
+          "pairedSingleSideFraction": 0.8841343164084372,
+          "unchangedDoubleSideFraction": 0.10812409050758785,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 3,
+          "sourceFace": 1412,
+          "material": "MAT_HTB_T_exterior_clad",
+          "removedFraction": 0.25763552930404876,
+          "pairedSingleSideFraction": 0,
+          "unchangedDoubleSideFraction": 0.7423644706959512,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 3,
+          "sourceFace": 1413,
+          "material": "MAT_HTB_T_exterior_clad",
+          "removedFraction": 0.23909751822218764,
+          "pairedSingleSideFraction": 0.7609024817778124,
+          "unchangedDoubleSideFraction": 0,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 3,
+          "sourceFace": 1414,
+          "material": "MAT_HTB_T_exterior_clad",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 0.6701412158271419,
+          "unchangedDoubleSideFraction": 0.3298587841728582,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 3,
+          "sourceFace": 1415,
+          "material": "MAT_HTB_T_exterior_clad",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 1.0,
+          "unchangedDoubleSideFraction": 0,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 13,
+          "sourceFace": 104,
+          "material": "MAT_HTB_T_storey-1_wall",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 0.023504382235665464,
+          "unchangedDoubleSideFraction": 0.9764956177634357,
+          "partitionResidual": 4.4941828036826337e-13
+        },
+        {
+          "mesh": 0,
+          "primitive": 13,
+          "sourceFace": 123,
+          "material": "MAT_HTB_T_storey-1_wall",
+          "removedFraction": 0.010319301910336476,
+          "pairedSingleSideFraction": 0,
+          "unchangedDoubleSideFraction": 0.9896806980896635,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 13,
+          "sourceFace": 125,
+          "material": "MAT_HTB_T_storey-1_wall",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 2.2719648618056004e-05,
+          "unchangedDoubleSideFraction": 0.9999772803513819,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 13,
+          "sourceFace": 126,
+          "material": "MAT_HTB_T_storey-1_wall",
+          "removedFraction": 0.013139493075306485,
+          "pairedSingleSideFraction": 0.019158780743854964,
+          "unchangedDoubleSideFraction": 0.9677017261808396,
+          "partitionResidual": 4.440892098500626e-16
+        },
+        {
+          "mesh": 0,
+          "primitive": 13,
+          "sourceFace": 132,
+          "material": "MAT_HTB_T_storey-1_wall",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 1.0,
+          "unchangedDoubleSideFraction": 0,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 13,
+          "sourceFace": 133,
+          "material": "MAT_HTB_T_storey-1_wall",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 1.0,
+          "unchangedDoubleSideFraction": 0,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 13,
+          "sourceFace": 134,
+          "material": "MAT_HTB_T_storey-1_wall",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 1.0,
+          "unchangedDoubleSideFraction": 0,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 13,
+          "sourceFace": 135,
+          "material": "MAT_HTB_T_storey-1_wall",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 1.0,
+          "unchangedDoubleSideFraction": 0,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 13,
+          "sourceFace": 136,
+          "material": "MAT_HTB_T_storey-1_wall",
+          "removedFraction": 0.01508777071211382,
+          "pairedSingleSideFraction": 0,
+          "unchangedDoubleSideFraction": 0.9849122292878861,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 13,
+          "sourceFace": 137,
+          "material": "MAT_HTB_T_storey-1_wall",
+          "removedFraction": 0.3356713415611858,
+          "pairedSingleSideFraction": 0.00021079780428515538,
+          "unchangedDoubleSideFraction": 0.664117860634529,
+          "partitionResidual": 0.0
+        }
+      ],
+      "materialOwnershipRules": {
+        "22281:22283": {
+          "keep": 22281,
+          "reason": "Two same-facing source facets with identical wall/cladding charts; retain earlier continuous donor face where duplicate coverage is exact.",
+          "material": "MAT_HTB_T_exterior_clad",
+          "verticesA": [
+            [
+              8.92697525024414,
+              2.563124895095825,
+              -61.12485122680664
+            ],
+            [
+              8.959354400634766,
+              2.563124895095825,
+              -61.12485122680664
+            ],
+            [
+              9.040608406066895,
+              0.3006249964237213,
+              -61.12485122680664
+            ]
+          ],
+          "verticesB": [
+            [
+              9.040608406066895,
+              0.3006249964237213,
+              -61.12485122680664
+            ],
+            [
+              9.010496139526367,
+              1.1082500219345093,
+              -61.12485122680664
+            ],
+            [
+              9.015129089355469,
+              1.1082500219345093,
+              -61.12485122680664
+            ]
+          ]
+        },
+        "22281:22282": {
+          "keep": 22281,
+          "reason": "Two same-facing source facets with identical wall/cladding charts; retain earlier continuous donor face where duplicate coverage is exact.",
+          "material": "MAT_HTB_T_exterior_clad",
+          "verticesA": [
+            [
+              8.92697525024414,
+              2.563124895095825,
+              -61.12485122680664
+            ],
+            [
+              8.959354400634766,
+              2.563124895095825,
+              -61.12485122680664
+            ],
+            [
+              9.040608406066895,
+              0.3006249964237213,
+              -61.12485122680664
+            ]
+          ],
+          "verticesB": [
+            [
+              9.040608406066895,
+              0.3006249964237213,
+              -61.12485122680664
+            ],
+            [
+              9.010496139526367,
+              0.3006249964237213,
+              -61.12485122680664
+            ],
+            [
+              9.010496139526367,
+              1.1082500219345093,
+              -61.12485122680664
+            ]
+          ]
+        },
+        "22280:22281": {
+          "keep": 22280,
+          "reason": "Two same-facing source facets with identical wall/cladding charts; retain earlier continuous donor face where duplicate coverage is exact.",
+          "material": "MAT_HTB_T_exterior_clad",
+          "verticesA": [
+            [
+              9.015129089355469,
+              2.039249897003174,
+              -61.12485122680664
+            ],
+            [
+              9.010496139526367,
+              2.039249897003174,
+              -61.12485122680664
+            ],
+            [
+              8.92697525024414,
+              2.563124895095825,
+              -61.12485122680664
+            ]
+          ],
+          "verticesB": [
+            [
+              8.92697525024414,
+              2.563124895095825,
+              -61.12485122680664
+            ],
+            [
+              8.959354400634766,
+              2.563124895095825,
+              -61.12485122680664
+            ],
+            [
+              9.040608406066895,
+              0.3006249964237213,
+              -61.12485122680664
+            ]
+          ]
+        },
+        "36372:36383": {
+          "keep": 36372,
+          "reason": "Two same-facing source facets with identical wall/cladding charts; retain earlier continuous donor face where duplicate coverage is exact.",
+          "material": "MAT_HTB_T_storey-1_wall",
+          "verticesA": [
+            [
+              9.97128677368164,
+              2.2039999961853027,
+              -55.31608200073242
+            ],
+            [
+              6.363999843597412,
+              0.41174060106277466,
+              -55.31608200073242
+            ],
+            [
+              9.315033912658691,
+              2.2039999961853027,
+              -55.31608200073242
+            ]
+          ],
+          "verticesB": [
+            [
+              6.363999843597412,
+              0.4359252452850342,
+              -55.31608200073242
+            ],
+            [
+              8.279128074645996,
+              1.5641249418258667,
+              -55.31608200073242
+            ],
+            [
+              6.363999843597412,
+              0.4107045531272888,
+              -55.31608200073242
+            ]
+          ]
+        },
+        "36372:36382": {
+          "keep": 36372,
+          "reason": "Two same-facing source facets with identical wall/cladding charts; retain earlier continuous donor face where duplicate coverage is exact.",
+          "material": "MAT_HTB_T_storey-1_wall",
+          "verticesA": [
+            [
+              9.97128677368164,
+              2.2039999961853027,
+              -55.31608200073242
+            ],
+            [
+              6.363999843597412,
+              0.41174060106277466,
+              -55.31608200073242
+            ],
+            [
+              9.315033912658691,
+              2.2039999961853027,
+              -55.31608200073242
+            ]
+          ],
+          "verticesB": [
+            [
+              6.363999843597412,
+              0.4359252452850342,
+              -55.31608200073242
+            ],
+            [
+              7.918944835662842,
+              1.5641249418258667,
+              -55.31608200073242
+            ],
+            [
+              8.279128074645996,
+              1.5641249418258667,
+              -55.31608200073242
+            ]
+          ]
+        },
+        "36350:36372": {
+          "keep": 36350,
+          "reason": "Two same-facing source facets with identical wall/cladding charts; retain earlier continuous donor face where duplicate coverage is exact.",
+          "material": "MAT_HTB_T_storey-1_wall",
+          "verticesA": [
+            [
+              8.279128074645996,
+              1.5641249418258667,
+              -55.31608200073242
+            ],
+            [
+              8.279128074645996,
+              2.0208749771118164,
+              -55.31608200073242
+            ],
+            [
+              9.969328880310059,
+              2.601374626159668,
+              -55.31608200073242
+            ]
+          ],
+          "verticesB": [
+            [
+              9.97128677368164,
+              2.2039999961853027,
+              -55.31608200073242
+            ],
+            [
+              6.363999843597412,
+              0.41174060106277466,
+              -55.31608200073242
+            ],
+            [
+              9.315033912658691,
+              2.2039999961853027,
+              -55.31608200073242
+            ]
+          ]
+        },
+        "36350:36369": {
+          "keep": 36350,
+          "reason": "Two same-facing source facets with identical wall/cladding charts; retain earlier continuous donor face where duplicate coverage is exact.",
+          "material": "MAT_HTB_T_storey-1_wall",
+          "verticesA": [
+            [
+              8.279128074645996,
+              1.5641249418258667,
+              -55.31608200073242
+            ],
+            [
+              8.279128074645996,
+              2.0208749771118164,
+              -55.31608200073242
+            ],
+            [
+              9.969328880310059,
+              2.601374626159668,
+              -55.31608200073242
+            ]
+          ],
+          "verticesB": [
+            [
+              9.969328880310059,
+              2.601374626159668,
+              -55.31608200073242
+            ],
+            [
+              9.97128677368164,
+              2.2039999961853027,
+              -55.31608200073242
+            ],
+            [
+              9.315033912658691,
+              2.2039999961853027,
+              -55.31608200073242
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "model": "aki-weaver",
+      "path": "architecture/aki-weaver.glb",
+      "inputSha256": "a49ab158e2493f0834254473f44c91e56803ac8dbea069bceb808936a9083de5",
+      "outputSha256": "a79119d0d9dd348efcf2d3c04f29474eb13739913bc0bb8b63007a6a3f72d3b8",
+      "beforeFaces": 105414,
+      "afterFaces": 105456,
+      "affectedSourceFaces": 12,
+      "sameFacingSubstrateFaces": 0,
+      "singleSidedPhysicalFaces": 12,
+      "removedSubstrateLocalAreaM2": 0.0,
+      "singleSidedLocalAreaM2": 0.012088118428064494,
+      "unaffectedSourceVerticesAndImagesExact": true,
+      "noOffsets": true,
+      "partitionProof": [
+        {
+          "mesh": 0,
+          "primitive": 13,
+          "sourceFace": 380,
+          "material": "MAT_RoomFusuma_yukimi-shoji-closed",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 0.12497404889251665,
+          "unchangedDoubleSideFraction": 0.8750259511074834,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 13,
+          "sourceFace": 381,
+          "material": "MAT_RoomFusuma_yukimi-shoji-closed",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 0.12494810990353938,
+          "unchangedDoubleSideFraction": 0.8750518900964607,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 13,
+          "sourceFace": 514,
+          "material": "MAT_RoomFusuma_yukimi-shoji-closed",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 1.0,
+          "unchangedDoubleSideFraction": 0,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 13,
+          "sourceFace": 515,
+          "material": "MAT_RoomFusuma_yukimi-shoji-closed",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 1.0,
+          "unchangedDoubleSideFraction": 0,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 13,
+          "sourceFace": 996,
+          "material": "MAT_RoomFusuma_yukimi-shoji-closed",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 0.12497404889251665,
+          "unchangedDoubleSideFraction": 0.8750259511074834,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 13,
+          "sourceFace": 997,
+          "material": "MAT_RoomFusuma_yukimi-shoji-closed",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 0.12494810990353938,
+          "unchangedDoubleSideFraction": 0.8750518900964607,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 13,
+          "sourceFace": 1130,
+          "material": "MAT_RoomFusuma_yukimi-shoji-closed",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 1.0,
+          "unchangedDoubleSideFraction": 0,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 13,
+          "sourceFace": 1131,
+          "material": "MAT_RoomFusuma_yukimi-shoji-closed",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 1.0,
+          "unchangedDoubleSideFraction": 0,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 13,
+          "sourceFace": 1612,
+          "material": "MAT_RoomFusuma_yukimi-shoji-closed",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 0.12497404889251665,
+          "unchangedDoubleSideFraction": 0.8750259511074833,
+          "partitionResidual": 5.551115123125783e-17
+        },
+        {
+          "mesh": 0,
+          "primitive": 13,
+          "sourceFace": 1613,
+          "material": "MAT_RoomFusuma_yukimi-shoji-closed",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 0.12494810990353938,
+          "unchangedDoubleSideFraction": 0.8750518900964607,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 13,
+          "sourceFace": 1746,
+          "material": "MAT_RoomFusuma_yukimi-shoji-closed",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 1.0,
+          "unchangedDoubleSideFraction": 0,
+          "partitionResidual": 0.0
+        },
+        {
+          "mesh": 0,
+          "primitive": 13,
+          "sourceFace": 1747,
+          "material": "MAT_RoomFusuma_yukimi-shoji-closed",
+          "removedFraction": 0.0,
+          "pairedSingleSideFraction": 1.0,
+          "unchangedDoubleSideFraction": 0,
+          "partitionResidual": 0.0
+        }
+      ],
+      "materialOwnershipRules": {}
+    }
+  ],
+  "unresolvedSameFacingPolicyPairs": [],
+  "oppositePairsBeyond30Microns": [],
+  "rawPairCounts": {
+    "aki-hoshino": 49,
+    "aki-tada": 23,
+    "aki-weaver": 12
+  },
+  "sideBandM": 3e-05,
+  "sameFacingBandM": 0.00015,
+  "scope": "Actual exposed-group pair dump, exact projected physical patch clipping with source barycentric geometry/attrs. Same-facing cuts only explicit actual substrate; opposite only 30\u00b5m provable paired portion into single sided clone. No input changes."
+}

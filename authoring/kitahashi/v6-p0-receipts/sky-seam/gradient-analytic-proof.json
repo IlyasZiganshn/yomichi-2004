@@ -1,0 +1,174 @@
+{
+  "sourceHdrDisplaySha256": "b57bcfc9a4d536daa19a889cbd886b87304159721cfd0bad9dafb3edf2e99c67",
+  "sourceAngularSha256": "fd261ba2928a3cef7e5893105d492d4984244625e5125b78e705f7b4d068e539",
+  "actualOrdinaryPhoto": "desktop-01-Old-Hoshino-studio-approach.png",
+  "actualPhotoSha256": "c992a2b0ad0398cb6734e518e4346c8daaaad9ef780a2ce28b68c80f39030a7f",
+  "actualCamera": {
+    "x": -0.01534120128819809,
+    "z": 8.465674511749848,
+    "yaw": 1.4717849999999975,
+    "pitch": 0.6030000000000002,
+    "fw": [
+      0.8196041115086002,
+      0.5671159356365314,
+      -0.08141631252580674
+    ],
+    "FOVDegree": 66,
+    "size": [
+      720,
+      480
+    ]
+  },
+  "sourceLongitudeEdgeLinearRgbDifferencePercentiles50_95_100": [
+    0.006989517481997609,
+    0.1283654905855655,
+    0.3884706199169159
+  ],
+  "ordinaryAdjacentColumnLinearRgbDifferencePercentiles50_95_99": [
+    0.012881743721663952,
+    0.267628014087677,
+    1.0332338345050798
+  ],
+  "actualHorizontalDerivativeSeamCrossings": 480,
+  "nonSeamFiniteGradientBitExact": true,
+  "rawCrossingAbsGradientMedian": 0.9994821646989304,
+  "wrappedCrossingAbsGradientMedian": 0.0005178353010696357,
+  "wrappedVsAnalyticCrossingMaxAbsoluteError": 2.626712812970472e-09,
+  "predictedSeamStripeRows": [
+    {
+      "screenY": 40,
+      "predictedEastSeamX": 378.4980648462641,
+      "actualImplicitHorizontalDerivative": -0.9991759533628463,
+      "circularCorrectedDerivative": 0.0008240466371537414,
+      "analyticLocalDerivative": 0.0008240484439691632,
+      "implicitLongitudeLOD": 10.583773162621913,
+      "continuousLongitudeLOD": 0.33997611062684163,
+      "actualScreenshotStripeMeanRGB": [
+        187.0,
+        199.33333333333334,
+        234.66666666666666
+      ],
+      "ordinaryAdjacentSkyMeanRGB": [
+        201.25,
+        197.75,
+        208.5
+      ]
+    },
+    {
+      "screenY": 70,
+      "predictedEastSeamX": 380.1881181636821,
+      "actualImplicitHorizontalDerivative": -0.9992434941529866,
+      "circularCorrectedDerivative": 0.0007565058470133668,
+      "analyticLocalDerivative": 0.0007565072478494633,
+      "implicitLongitudeLOD": 10.583870680450966,
+      "continuousLongitudeLOD": 0.21660135420802124,
+      "actualScreenshotStripeMeanRGB": [
+        174.66666666666666,
+        171.33333333333334,
+        186.66666666666666
+      ],
+      "ordinaryAdjacentSkyMeanRGB": [
+        164.0,
+        162.75,
+        180.0
+      ]
+    },
+    {
+      "screenY": 100,
+      "predictedEastSeamX": 381.87817148109997,
+      "actualImplicitHorizontalDerivative": -0.999300190355201,
+      "circularCorrectedDerivative": 0.0006998096447989877,
+      "analyticLocalDerivative": 0.0006998107577085445,
+      "implicitLongitudeLOD": 10.583952535384064,
+      "continuousLongitudeLOD": 0.10421266915584869,
+      "actualScreenshotStripeMeanRGB": [
+        178.0,
+        195.66666666666666,
+        237.66666666666666
+      ],
+      "ordinaryAdjacentSkyMeanRGB": [
+        96.75,
+        106.75,
+        140.0
+      ]
+    },
+    {
+      "screenY": 130,
+      "predictedEastSeamX": 383.5682247985179,
+      "actualImplicitHorizontalDerivative": -0.9993495074276036,
+      "circularCorrectedDerivative": 0.000650492572396355,
+      "analyticLocalDerivative": 0.0006504934682565984,
+      "implicitLongitudeLOD": 10.58402373294898,
+      "continuousLongitudeLOD": -0.0012172951029360236,
+      "actualScreenshotStripeMeanRGB": [
+        87.33333333333333,
+        99.66666666666667,
+        136.33333333333334
+      ],
+      "ordinaryAdjacentSkyMeanRGB": [
+        91.75,
+        103.5,
+        138.25
+      ]
+    },
+    {
+      "screenY": 160,
+      "predictedEastSeamX": 385.2582781159358,
+      "actualImplicitHorizontalDerivative": -0.999392333057315,
+      "circularCorrectedDerivative": 0.0006076669426849923,
+      "analyticLocalDerivative": 0.0006076676747050223,
+      "implicitLongitudeLOD": 10.58408555616433,
+      "continuousLongitudeLOD": -0.09946906797481624,
+      "actualScreenshotStripeMeanRGB": [
+        175.0,
+        192.66666666666666,
+        235.0
+      ],
+      "ordinaryAdjacentSkyMeanRGB": [
+        86.75,
+        99.5,
+        137.0
+      ]
+    },
+    {
+      "screenY": 190,
+      "predictedEastSeamX": 386.9483314333537,
+      "actualImplicitHorizontalDerivative": -0.9994294626522457,
+      "circularCorrectedDerivative": 0.0005705373477542519,
+      "analyticLocalDerivative": 0.0005705379552203219,
+      "implicitLongitudeLOD": 10.584139154421662,
+      "continuousLongitudeLOD": -0.19042854944623405,
+      "actualScreenshotStripeMeanRGB": [
+        84.0,
+        98.0,
+        137.0
+      ],
+      "ordinaryAdjacentSkyMeanRGB": [
+        84.0,
+        98.5,
+        137.0
+      ]
+    },
+    {
+      "screenY": 220,
+      "predictedEastSeamX": 388.63838475077165,
+      "actualImplicitHorizontalDerivative": -0.9994626746837286,
+      "circularCorrectedDerivative": 0.0005373253162713754,
+      "analyticLocalDerivative": 0.0005373258246048771,
+      "implicitLongitudeLOD": 10.584187095811021,
+      "continuousLongitudeLOD": -0.27695406609734996,
+      "actualScreenshotStripeMeanRGB": [
+        173.0,
+        190.66666666666666,
+        233.0
+      ],
+      "ordinaryAdjacentSkyMeanRGB": [
+        81.75,
+        97.5,
+        137.75
+      ]
+    }
+  ],
+  "derivation": "longitudes live on S1. For normalized direction d, d atan2(z,x)/(2\u03c0)=(x dz-z dx)/(2\u03c0(x\u00b2+z\u00b2)); the actual finite pixel angle difference is the longitude difference minus nearest integer. The fix unwraps exact GPU quad derivatives instead of the linear approximation, preserving implicit gradients bit-for-bit away wrap and selecting the correct mip at either branch. This does not alter sampling coordinates or source HDR pixels.",
+  "actualBrowserABRequired": true
+}

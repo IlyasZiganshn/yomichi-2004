@@ -1,0 +1,13 @@
+{
+  "release": "8a9887e98a7cef9c9badb17d25dbf8846ff9232e",
+  "run": 53173824033,
+  "job": 164661742175,
+  "conclusion": "failure before timed walk",
+  "reason": "Playwright waited for __audioRead, a test-only alias never installed by this workflow. main.js imports audio/game-audio.js, which exports statusAudio(); the public runtime does not declare __audioRead. Wait timed out 120000 ms after normal Start. No ENDURANCE_START or ENDURANCE_RESULT; stability not established by this attempt.",
+  "retry": {
+    "commit": "878f874236925b015c5a45a54711dfa93325b328",
+    "run": 53175704615,
+    "job": 164667697056,
+    "fix": "Read the actual existing module export via same-origin dynamic import, require audio running, walkSeconds>0, visible game cover hidden; retain normal Start, real input, D3D11 renderer and 600 wall-second gate. Record simulationWalkSeconds and audio counters. No release change."
+  }
+}
