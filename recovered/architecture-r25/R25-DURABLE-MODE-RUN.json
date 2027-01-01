@@ -1,0 +1,9 @@
+{
+  "source": "e14eee389813f892b7e8749d8178b36b0582de64",
+  "qaBranch": "qa/r25-physical-linux",
+  "qaCommit": "bbf65a1d0971e5700da80e3163e5cc5c83f715b6",
+  "run": 53215016034,
+  "nightJob": 164792351180,
+  "eveningJob": 164792351443,
+  "scope": "Jobs running exact physical evening/night transport, each writes separately to recovery/r25-physical-night or recovery/r25-physical-evening, never gh-pages. R24 live unchanged. R27 draft source only, not accepted."
+}
