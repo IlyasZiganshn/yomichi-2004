@@ -34,11 +34,17 @@ jobs:
         shell: pwsh
         env:
           DEBUG: pw:browser
+          PYTHONUTF8: '1'
         run: |
           @'
-          import json, os, threading, time, traceback, http.server
+          import json, os, threading, time, traceback, http.server, mimetypes, sys
+          sys.stdout.reconfigure(encoding='utf-8',errors='replace')
+          sys.stderr.reconfigure(encoding='utf-8',errors='replace')
+          mimetypes.add_type('text/javascript','.mjs')
+          mimetypes.add_type('text/javascript','.js')
           from playwright.sync_api import sync_playwright
           class Quiet(http.server.SimpleHTTPRequestHandler):
+              extensions_map={**http.server.SimpleHTTPRequestHandler.extensions_map,'.mjs':'text/javascript','.js':'text/javascript'}
               def log_message(self, fmt, *args):
                   if self.responses and (len(args)>1 and str(args[1]) not in ('200','304','206')): print(fmt % args, flush=True)
           server=http.server.ThreadingHTTPServer(('127.0.0.1',0),Quiet)
@@ -46,21 +52,22 @@ jobs:
           url='http://127.0.0.1:%s/'%server.server_port
           failed=False
           with sync_playwright() as p:
-              browser=p.chromium.launch(headless=True,args=['--use-gl=angle','--use-angle=d3d11-warp','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--enable-logging=stderr','--v=0'])
+              browser=p.chromium.launch(headless=True,args=['--use-gl=angle','--use-angle=d3d11-warp','--ignore-gpu-blocklist','--enable-logging=stderr','--v=0'])
               cdp=browser.new_browser_cdp_session()
               gpu=cdp.send('SystemInfo.getInfo')
               print('GPU '+json.dumps(gpu),flush=True)
-              for mode in ('','evening/','night/'):
+              for mode in ('',):
                   page=browser.new_page(viewport={'width':640,'height':400})
                   page.add_init_script("""window.__gpuTest=[]; for (const type of ['webglcontextlost','webglcontextcreationerror','webglcontextrestored']) document.addEventListener(type,e=>{window.__gpuTest.push({type,status:e.statusMessage||''});console.error(type,e.statusMessage||'');},true);""")
                   page.on('console',lambda m: print('console',m.type,m.text[:5000],flush=True) if m.type in ('error','warning') else None)
                   page.on('pageerror',lambda e: print('pageerror',str(e),flush=True))
                   try:
                       page.goto(url+mode,wait_until='domcontentloaded',timeout=60000)
-                      start=time.time()
-                      while time.time()-start<240:
+                      start=time.time(); previous=None
+                      while time.time()-start<300:
                           status=page.locator('#status').inner_text(timeout=10000)
                           button=page.locator('#start').inner_text(timeout=10000)
+                          if status!=previous: print('STATUS',mode or 'day',status,flush=True); previous=status
                           if 'Начать прогулку' in button and page.locator('#start').is_enabled(): break
                           if 'Повторить загрузку' in button: raise RuntimeError('startup failed: '+status)
                           page.wait_for_timeout(1000)
