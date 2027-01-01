@@ -1,0 +1,219 @@
+[
+  {
+    "file": "aki-arakawa.glb.gz",
+    "variant": "original",
+    "verifiedFallbackSlices": 45,
+    "errors": 0,
+    "warnings": 12,
+    "infos": 108,
+    "counts": {
+      "URI_GLB": 45,
+      "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE": 12,
+      "UNUSED_OBJECT": 63
+    },
+    "first": []
+  },
+  {
+    "file": "aki-arakawa.glb.gz",
+    "variant": "new",
+    "verifiedFallbackSlices": 45,
+    "errors": 0,
+    "warnings": 12,
+    "infos": 113,
+    "counts": {
+      "URI_GLB": 48,
+      "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE": 12,
+      "UNUSED_OBJECT": 64,
+      "UNUSED_MESH_TANGENT": 1
+    },
+    "first": []
+  },
+  {
+    "file": "aki-hinata.glb.gz",
+    "variant": "original",
+    "verifiedFallbackSlices": 14,
+    "errors": 0,
+    "warnings": 2,
+    "infos": 47,
+    "counts": {
+      "URI_GLB": 14,
+      "BUFFER_VIEW_TARGET_MISSING": 15,
+      "UNUSED_OBJECT": 33,
+      "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE": 2
+    },
+    "first": []
+  },
+  {
+    "file": "aki-hinata.glb.gz",
+    "variant": "new",
+    "verifiedFallbackSlices": 14,
+    "errors": 0,
+    "warnings": 2,
+    "infos": 53,
+    "counts": {
+      "URI_GLB": 17,
+      "BUFFER_VIEW_TARGET_MISSING": 15,
+      "UNUSED_OBJECT": 33,
+      "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE": 2,
+      "UNUSED_MESH_TANGENT": 2,
+      "IMAGE_NPOT_DIMENSIONS": 1
+    },
+    "first": []
+  },
+  {
+    "file": "aki-imai.glb.gz",
+    "variant": "original",
+    "verifiedFallbackSlices": 37,
+    "errors": 0,
+    "warnings": 6,
+    "infos": 95,
+    "counts": {
+      "URI_GLB": 37,
+      "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE": 6,
+      "UNUSED_OBJECT": 52,
+      "IMAGE_NPOT_DIMENSIONS": 6
+    },
+    "first": []
+  },
+  {
+    "file": "aki-imai.glb.gz",
+    "variant": "new",
+    "verifiedFallbackSlices": 37,
+    "errors": 0,
+    "warnings": 6,
+    "infos": 101,
+    "counts": {
+      "URI_GLB": 43,
+      "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE": 6,
+      "UNUSED_OBJECT": 52,
+      "IMAGE_NPOT_DIMENSIONS": 6
+    },
+    "first": []
+  },
+  {
+    "file": "aki-moriyama.glb.gz",
+    "variant": "original",
+    "verifiedFallbackSlices": 13,
+    "errors": 0,
+    "warnings": 1,
+    "infos": 55,
+    "counts": {
+      "URI_GLB": 13,
+      "BUFFER_VIEW_TARGET_MISSING": 25,
+      "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE": 1,
+      "UNUSED_OBJECT": 42
+    },
+    "first": []
+  },
+  {
+    "file": "aki-moriyama.glb.gz",
+    "variant": "new",
+    "verifiedFallbackSlices": 13,
+    "errors": 0,
+    "warnings": 1,
+    "infos": 62,
+    "counts": {
+      "URI_GLB": 16,
+      "BUFFER_VIEW_TARGET_MISSING": 25,
+      "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE": 1,
+      "UNUSED_OBJECT": 43,
+      "UNUSED_MESH_TANGENT": 2,
+      "IMAGE_NPOT_DIMENSIONS": 1
+    },
+    "first": []
+  },
+  {
+    "file": "aki-nakatani.glb.gz",
+    "variant": "original",
+    "verifiedFallbackSlices": 50,
+    "errors": 0,
+    "warnings": 12,
+    "infos": 110,
+    "counts": {
+      "URI_GLB": 50,
+      "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE": 12,
+      "UNUSED_OBJECT": 54,
+      "IMAGE_NPOT_DIMENSIONS": 6
+    },
+    "first": []
+  },
+  {
+    "file": "aki-nakatani.glb.gz",
+    "variant": "new",
+    "verifiedFallbackSlices": 50,
+    "errors": 0,
+    "warnings": 12,
+    "infos": 115,
+    "counts": {
+      "URI_GLB": 53,
+      "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE": 12,
+      "UNUSED_OBJECT": 55,
+      "UNUSED_MESH_TANGENT": 1,
+      "IMAGE_NPOT_DIMENSIONS": 6
+    },
+    "first": []
+  },
+  {
+    "file": "aki-tada.glb.gz",
+    "variant": "original",
+    "verifiedFallbackSlices": 58,
+    "errors": 0,
+    "warnings": 13,
+    "infos": 153,
+    "counts": {
+      "URI_GLB": 58,
+      "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE": 13,
+      "BUFFER_VIEW_TARGET_MISSING": 15,
+      "UNUSED_OBJECT": 89,
+      "IMAGE_NPOT_DIMENSIONS": 6
+    },
+    "first": []
+  },
+  {
+    "file": "aki-tada.glb.gz",
+    "variant": "new",
+    "verifiedFallbackSlices": 58,
+    "errors": 0,
+    "warnings": 13,
+    "infos": 158,
+    "counts": {
+      "URI_GLB": 61,
+      "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE": 13,
+      "BUFFER_VIEW_TARGET_MISSING": 15,
+      "UNUSED_OBJECT": 90,
+      "UNUSED_MESH_TANGENT": 1,
+      "IMAGE_NPOT_DIMENSIONS": 6
+    },
+    "first": []
+  },
+  {
+    "file": "machiya.glb.gz",
+    "variant": "original",
+    "verifiedFallbackSlices": 29,
+    "errors": 0,
+    "warnings": 9,
+    "infos": 66,
+    "counts": {
+      "URI_GLB": 29,
+      "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE": 9,
+      "UNUSED_OBJECT": 37
+    },
+    "first": []
+  },
+  {
+    "file": "machiya.glb.gz",
+    "variant": "new",
+    "verifiedFallbackSlices": 29,
+    "errors": 0,
+    "warnings": 5,
+    "infos": 129,
+    "counts": {
+      "URI_GLB": 50,
+      "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE": 5,
+      "UNUSED_MESH_TANGENT": 2,
+      "UNUSED_OBJECT": 74,
+      "IMAGE_NPOT_DIMENSIONS": 3
+    },
+    "first": []
+  }
+]

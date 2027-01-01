@@ -1,0 +1,27 @@
+{
+  "triangles": 40523,
+  "sourceFrontFaces": 964,
+  "frontSourceMissingSkipped": 144,
+  "newWallShells": 15,
+  "windows": 19,
+  "roofTiles": 1206,
+  "maskIds": 1024,
+  "occludersReplaced": 28,
+  "degenerateTriangles": 0,
+  "degenerateUVs": 0,
+  "overlap": {
+    "newTri": 40523,
+    "retainedNativeTriInBounds": 9118,
+    "coplanarCandidatesTested": 20079,
+    "pairs": 0,
+    "sameFacingPairs": 0,
+    "above1mm2": 0
+  },
+  "validator": {
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 40
+  },
+  "sha": "df878bf1d11711e6c1b7c62499ef72cffa86e0cb65ca189579c21ef47e975d14",
+  "bytes": 411408
+}

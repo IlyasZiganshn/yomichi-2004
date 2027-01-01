@@ -1,0 +1,28 @@
+# R16 Aki architecture reconstruction
+
+## Reference research, before geometry edits
+
+- Kyoto City official **京町家のいろは**, pp. 8–9/42, https://kyomachiya.city.kyoto.lg.jp/wp-content/uploads/2022/01/iroha.pdf : material logic, exterior gridded joinery, kawara tile roofs, eave sequences, timber lattice differently sized by occupancy and profession, small plants and threshold, dirt/clay plaster.
+- Kyoto City official **京町家再生プラン**, p. 13, https://kyomachiya.city.kyoto.lg.jp/wp-content/uploads/2021/11/saiseiplan.pdf : sliding front doors and small pedestrian door, smaller latticed openings for private homes, real plaster construction.
+- Kyoto City official **新町家** guide, p.5, https://kyomachiya.city.kyoto.lg.jp/wp-content/uploads/2021/11/shinmachiya05.pdf : sliding wooden glazed windows, actual roof overhang, metal gutters, separate foundation, material finishes.
+- Kyoto City official Pontocho facade guide, p.23, https://www.city.kyoto.lg.jp/tokei/cmsfiles/contents/0000281/281612/00ponto_guideline.pdf : plaster upper panels, wood cladding and visibly divided profiles, genuine structural joinery.
+- Kyoto City source-backed heritage, https://kyoto-bunkaisan.city.kyoto.lg.jp/kyotoisan/nintei-theme/kyoumachiya.html : privacy, side gardens, courtyard light, modern and older forms coexist; no invented uniform old-house style.
+- MLIT historical Seki-juku architecture, https://www.mlit.go.jp/tagengo-db/R5-00626.html : lower wooden lattices, upper plaster and distinct historical proportions.
+
+References are used only as architectural construction references. No protected source photo or sign artwork copied into assets.
+
+## Exact changes
+
+All source visual geometry, texture coordinates, contact chart UV, original model materials and placements retained in six already structurally modeled source buildings. New construction details are genuinely modeled, not decal-only repaint. Hinata and Moriyama receive original Japanese sign artwork on actual dimensional enamel/aluminium signs, with existing access unchanged. Arakawa/Imai/Nakatani/Tada have explicit rainwater leaders connecting to original gutters, formed metal window hood/drip returns on actual source opening bounds, one Imai projecting sash lattice, side/rear service details fitted to the original envelope. Moriyama has front/rear roof gutter channels, downpipes, formed flashings and sign; open working shutter and machinery unchanged. Hinata is a frontage infill model, existing laundry room shell remains legacy world geometry; new fascia sign and window plinth weather trim fit active source. 
+
+`arch-machiya` had only 29 flat shell wall triangles and a 24-triangle emissive window plane group. Entire lower and upper wall shell replaced with thick facade surfaces on every side, true openings cut into wall, four reveal faces per opening, timber frame, physical sliding wood/opaque/clear layers, cloth folds at depth, lintels, board seams and stone threshold. 14 actual carved openings incl. 2 doors, 4982 new triangles. The actual extant ceramic roof mesh (41,608 triangles counting ridge) is retained by exact ordered original POSITION/NORMAL triangle corners; UV-only seam reprojection resolves existing collapsed roof charts, using metric UV and a shared scanned ceramic base/normal/roughness. No contact-chart binding on machiya.
+
+8/8 actual contact atlas rows for Moriyama/Tada retain exact node/mesh/primitive/attribute/index accessor arrays. Retain `adaptedSourceSha256` original provenance and update `sourceSha256` to `integration.json`; contact atlas remains exact. Runtime shadows from new opaque geometry, old ambient and physically measured chart data unchanged. This preserves old bake but isn't a fresh indirect-light rebake for added geometry, a fidelity limitation.
+
+## Material reuse
+
+Already licensed R15 `imports/facade-model-maps/<sha>.jpg` are used; no new external map bytes. Original Poly Haven CC0 filenames/identity are retained from `kyoto-south-r15.glb.gz` material registry: painted_plaster_wall, white_plaster_02, old_planks_02, japanese_cedar_planks, grey_roof_tiles, metal_plate_02, rough_linen. License https://polyhaven.com/license. Source exact SHA ids in the existing URL and GLTF image `extras.yomichiRaster`. Base color is sRGB; normals and ORM are linear; model material factors separate. Original sign artwork generated from simple Japanese text using Noto Sans CJK, SIL Open Font License 1.1 (https://github.com/notofonts/noto-cjk/blob/main/Sans/LICENSE). No protected logo/newspaper/photograph pasted. Existing original source material and license credits persist.
+
+## Rebuild/verify
+
+`python aki-r16/rebuild.py` from parent workspace with exact `r16-base`; `python aki-r16/audit.py`, `python aki-r16/contact-receipt.py`, `python aki-r16/integration-receipt.py`, `node aki-r16/validate.cjs` (official npm `gltf-validator`). Validation copy materializes *validated exact* image slices of custom fallback packs, rather than pretending each complete multi-image .bin URI is the one GLTF image. Package raw bytes unchanged. All 7 final candidate GLBs have 0 validator errors; warnings same or reduced as original. New geometry 0 degenerate/world-space collapsed triangles, GLTF UV collapses, non-unit normals, positive-area same-facing coplanar intersections among new and old model geometry (20µm tolerance on plane and 0.1 mm² threshold, exact double-precision clipped intersections). This is not a complete whole-map pre-existence or cross-building overlap proof. Per-source bounding boxes and exact hashes in integration.json. No player path or collision source modified. The visible quality test is distinct; only real matched screenshots confer acceptance.

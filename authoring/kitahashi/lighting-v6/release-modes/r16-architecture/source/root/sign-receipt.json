@@ -1,0 +1,114 @@
+{
+  "166": {
+    "rect": [
+      16,
+      16,
+      992,
+      108
+    ],
+    "sourceSHA256": "ec9d1a094903af775d335ad599da3d5ec849c15484acbb74547642af11ed2038",
+    "sourceSize": [
+      1024,
+      128
+    ],
+    "text": [
+      "星野写真館",
+      "HOSHINO PHOTO SERVICE  ／  現像・プリント"
+    ],
+    "lettering": "original project Japanese text, re-typeset with Noto Sans CJK; no foreign art"
+  },
+  "167": {
+    "rect": [
+      16,
+      172,
+      768,
+      105
+    ],
+    "sourceSHA256": "c968e19eb4fbcd4c2ff1c4767f089c7b5d3a8d28000e790d47ff223ab167b23e",
+    "sourceSize": [
+      768,
+      108
+    ],
+    "text": [
+      "中華そば　菊屋",
+      "自家製麺"
+    ],
+    "lettering": "original project Japanese text, re-typeset with Noto Sans CJK; no foreign art"
+  },
+  "168": {
+    "rect": [
+      16,
+      312,
+      768,
+      82
+    ],
+    "sourceSHA256": "72f61f7ff27654314275d37cb090003e3342aa0a3f9db8b9f03a4c6aac0c99ec",
+    "sourceSize": [
+      768,
+      96
+    ],
+    "text": [
+      "ひなた コインランドリー",
+      "COIN LAUNDRY"
+    ],
+    "lettering": "original project Japanese text, re-typeset with Noto Sans CJK; no foreign art"
+  },
+  "169": {
+    "rect": [
+      816,
+      172,
+      128,
+      256
+    ],
+    "sourceSHA256": "c20d0121e399129f548d385efbfcd2fdfe11985a5bcd6084f0d45dbc5f892849",
+    "sourceSize": [
+      128,
+      256
+    ],
+    "text": [
+      "営",
+      "業",
+      "中",
+      "九時至六時"
+    ],
+    "lettering": "original project Japanese text, re-typeset with Noto Sans CJK; no foreign art"
+  },
+  "170": {
+    "rect": [
+      816,
+      460,
+      160,
+      288
+    ],
+    "sourceSHA256": "0803a39e8f7d0e8b1120c8765978890f09426188432754ce4c831ee3332c2b3e",
+    "sourceSize": [
+      160,
+      384
+    ],
+    "text": [
+      "写",
+      "真",
+      "現 像"
+    ],
+    "lettering": "original project Japanese text, re-typeset with Noto Sans CJK; no foreign art"
+  },
+  "171": {
+    "rect": [
+      16,
+      440,
+      768,
+      256
+    ],
+    "sourceSHA256": "9429c491e5b0c1645d638b6a666ca64718159c0d3666626a2e889e3a4e6f5ec5",
+    "sourceSize": [
+      768,
+      256
+    ],
+    "text": [
+      "35mm フィルム",
+      "カラー現像 ・ 証明写真"
+    ],
+    "lettering": "original project Japanese text, re-typeset with Noto Sans CJK; no foreign art"
+  },
+  "atlasSHA256": "fd42366daf762f302b0d3eb54464a64850d3ddc713cbba8bdc120b3cccac1a35"
+}

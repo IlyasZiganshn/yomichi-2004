@@ -1,0 +1,644 @@
+{
+  "cafe": {
+    "file": "store.glb.gz",
+    "rawSha256": "9eae60623bb825b41d26af5efffbd7d927bca2ada3a3dd667df26dd8cab2f029",
+    "gzipSha256": "910dd10c9c059a9ca3903dcd7f08b82ae78578e908247254b6bcc7e9406b2f1a",
+    "rawBytes": 9713316,
+    "gzipBytes": 8525707,
+    "oldTriangles": 5528,
+    "newTriangles": 10856,
+    "changes": [
+      {
+        "primitive": 1,
+        "removed": 10,
+        "reason": "true cut aperture, all old UV/normal interpolation"
+      },
+      {
+        "primitive": 20,
+        "removed": 28,
+        "reason": "replace flat lace with true pleated curtain"
+      }
+    ],
+    "components": [
+      {
+        "primitive": 27,
+        "material": "Side lime stucco",
+        "triangles": 62,
+        "tags": {
+          "aperture-cut existing surface": 62
+        }
+      },
+      {
+        "primitive": 28,
+        "material": "R16 cafe side varnished joinery",
+        "triangles": 204,
+        "tags": {
+          "left upper recessed sash jamb": 4,
+          "left upper recessed sash sill/lintel": 4,
+          "left upper recessed sash": 60,
+          "right upper recessed sash jamb": 4,
+          "right upper recessed sash sill/lintel": 4,
+          "right upper recessed sash": 60,
+          "rear upper recessed sash jamb": 4,
+          "rear upper recessed sash sill/lintel": 4,
+          "rear upper recessed sash": 60
+        }
+      },
+      {
+        "primitive": 29,
+        "material": "R16 cafe brown drip metal",
+        "triangles": 192,
+        "tags": {
+          "left upper recessed sash": 24,
+          "left upper recessed sash curtain rail": 40,
+          "right upper recessed sash": 24,
+          "right upper recessed sash curtain rail": 40,
+          "rear upper recessed sash": 24,
+          "rear upper recessed sash curtain rail": 40
+        }
+      },
+      {
+        "primitive": 30,
+        "material": "R16 cafe brushed aluminium sash",
+        "triangles": 288,
+        "tags": {
+          "left upper recessed sash": 96,
+          "right upper recessed sash": 96,
+          "rear upper recessed sash": 96
+        }
+      },
+      {
+        "primitive": 31,
+        "material": "R16 cafe real side sash clear glass",
+        "triangles": 12,
+        "tags": {
+          "left upper recessed sash clear glass": 4,
+          "right upper recessed sash clear glass": 4,
+          "rear upper recessed sash clear glass": 4
+        }
+      },
+      {
+        "primitive": 32,
+        "material": "R16 cafe ivory pleated linen",
+        "triangles": 552,
+        "tags": {
+          "left upper recessed sash linen": 120,
+          "right upper recessed sash linen": 120,
+          "rear upper recessed sash linen": 120,
+          "front upper lace folds": 192
+        }
+      },
+      {
+        "primitive": 33,
+        "material": "R16 cafe real weathered kawara tiles",
+        "triangles": 3888,
+        "tags": {
+          "individual ceramic tile courses": 3456,
+          "eave ceramic nose thickness": 432
+        }
+      },
+      {
+        "primitive": 34,
+        "material": "R16 cafe upper woven floor mat",
+        "triangles": 12,
+        "tags": {
+          "woven floor covering": 12
+        }
+      },
+      {
+        "primitive": 35,
+        "material": "R16 cafe upper cedar furnishings",
+        "triangles": 132,
+        "tags": {
+          "low table legs": 48,
+          "upper low household table": 12,
+          "household storage standards": 24,
+          "open shelf boards": 48
+        }
+      },
+      {
+        "primitive": 36,
+        "material": "R16 cafe upper cream cotton",
+        "triangles": 24,
+        "tags": {
+          "zabuton cushions": 24
+        }
+      }
+    ],
+    "details": [
+      "Three real apertures cut through exterior and interior planar wall layers; separate jamb reveal, sill, head, sliding sash rails, individual glazing, lace curtains and internal rods.",
+      "Physical curved ceramic tile courses on former planar roof; original bearing deck retained.",
+      "Upper residential interior furnished low table, storage, woven covering and floor cushions; old caf\u00e9 counter, signage, doorway, chairs and props unchanged."
+    ],
+    "originalBounds": [
+      [
+        -2.1549999713897705,
+        0.0,
+        -6.985000133514404
+      ],
+      [
+        2.007999897003174,
+        6.940000057220459,
+        -0.0430000014603138
+      ]
+    ]
+  },
+  "timber": {
+    "file": "timber.glb.gz",
+    "rawSha256": "9922f22c118abbd2e7c4555d6a983e551681fbb92807155cc3b14af8db9ce50f",
+    "gzipSha256": "7925ea2de8abdefd8156679328b1b32afa71a5c47f4d6923b10939a2c63ee17c",
+    "rawBytes": 3088616,
+    "gzipBytes": 1286169,
+    "oldTriangles": 51622,
+    "newTriangles": 52122,
+    "changes": [
+      {
+        "primitive": 4,
+        "selected": 42,
+        "reason": "replace emissive opaque window panes with clear glazing; retain same physical plane/frames and lightbox"
+      }
+    ],
+    "components": [
+      {
+        "primitive": 25,
+        "material": "R16 timber real warm ivory cotton curtain",
+        "triangles": 120,
+        "tags": {
+          "inside upper sliding sash": 120
+        }
+      },
+      {
+        "primitive": 26,
+        "material": "R16 timber patinated rainwater zinc",
+        "triangles": 368,
+        "tags": {
+          "upper curtain rod": 40,
+          "upper worn sash bottom guide": 12,
+          "merchant canopy rain gutter outer": 24,
+          "merchant canopy rain gutter inner": 24,
+          "merchant canopy rain gutter open end sheet": 48,
+          "merchant canopy rain gutter upper sheet edge": 4,
+          "merchant canopy rain gutter hanger bracket": 48,
+          "merchant canopy rain gutter downpipe": 96,
+          "merchant canopy rain gutter pipe collar": 72
+        }
+      },
+      {
+        "primitive": 27,
+        "material": "R16 timber cedar sash hardware",
+        "triangles": 12,
+        "tags": {
+          "sliding sash pull": 12
+        }
+      }
+    ],
+    "details": [
+      "Retained original 51k architectural triangles, slatted structure, stair/interior; eliminated emissive yellow look only on actual glass panes and installed physical upper curtains/guide/pull.",
+      "True front open folded zinc gutter, brackets, bends and drainpipe matched to existing roof eave."
+    ],
+    "originalBounds": [
+      [
+        -2.20000005,
+        0.0,
+        -4.96983624
+      ],
+      [
+        2.20000005,
+        5.035643577575684,
+        0.0
+      ]
+    ]
+  },
+  "takeout": {
+    "file": "takeout.glb.gz",
+    "rawSha256": "845e8db1076a3b1c55425b30e4604fa0e32f6203b79fa191953e025ce8ea2fd7",
+    "gzipSha256": "6428a7f66dd2842348ea9a7081446883100098e7037d4cb179d88fdd114e75e7",
+    "rawBytes": 1730468,
+    "gzipBytes": 812396,
+    "oldTriangles": 52895,
+    "newTriangles": 53223,
+    "changes": [],
+    "components": [
+      {
+        "primitive": 50,
+        "material": "R16 lunch counter zinc trough",
+        "triangles": 328,
+        "tags": {
+          "food counter narrow lower eave outer": 24,
+          "food counter narrow lower eave inner": 24,
+          "food counter narrow lower eave open end sheet": 48,
+          "food counter narrow lower eave upper sheet edge": 4,
+          "food counter narrow lower eave hanger bracket": 60,
+          "food counter narrow lower eave downpipe": 96,
+          "food counter narrow lower eave pipe collar": 72
+        }
+      }
+    ],
+    "details": [
+      {
+        "glass": "lambert3",
+        "old": {
+          "baseColorFactor": [
+            0.373518556,
+            0.442270339,
+            0.620458603,
+            0.28220275
+          ],
+          "metallicFactor": 0,
+          "roughnessFactor": 0.600000024
+        },
+        "new": {
+          "baseColorFactor": [
+            0.9,
+            0.94,
+            0.95,
+            0.047
+          ],
+          "metallicFactor": 0,
+          "roughnessFactor": 0.115
+        },
+        "reason": "Two geometric interfaces; alpha per interface approximately .047 gives (1-.047)^2=.908, a neutral clear float glass first-order approximation. Keep all closed geometry, no fake thin-sheet metadata."
+      },
+      "Physical continuous open gutter/drainpipe added below actual lower eave. No access/serving window blocked.",
+      "Physical display-case pane interfaces recalibrated (clear rather than blue-gray haze); 52,895 original tri geometry retained.",
+      "Detailed original roof already has 13k individually modeled clay barrel tile triangles, use scan registry additions in rules.json to replace synthetic mirror-blue roof."
+    ],
+    "originalBounds": [
+      [
+        -2.9000001,
+        0.0,
+        -4.29467583
+      ],
+      [
+        2.9000001,
+        3.70028281,
+        0.0
+      ]
+    ]
+  },
+  "village": {
+    "file": "village.glb.gz",
+    "rawSha256": "2d72045abf6eed6b48da1dcafc552c39897ecdc1d9d5f8837e298b27c38e4642",
+    "gzipSha256": "d465534dcfd4534e81fe17a33317c998310c06d882a11f7be3ddacb3a0531464",
+    "rawBytes": 6270048,
+    "gzipBytes": 2951629,
+    "oldTriangles": 112855,
+    "newTriangles": 113367,
+    "changes": [],
+    "components": [
+      {
+        "primitive": 6,
+        "material": "R16 workshop weathered galvanised downspout",
+        "triangles": 488,
+        "tags": {
+          "former timber workshop deep eave outer": 24,
+          "former timber workshop deep eave inner": 24,
+          "former timber workshop deep eave open end sheet": 48,
+          "former timber workshop deep eave upper sheet edge": 4,
+          "former timber workshop deep eave hanger bracket": 144,
+          "former timber workshop deep eave downpipe": 96,
+          "former timber workshop deep eave pipe collar": 72,
+          "enclosure stamped louvre": 36,
+          "utility conduit": 40
+        }
+      },
+      {
+        "primitive": 7,
+        "material": "R16 workshop utility meter weathered plank backing",
+        "triangles": 12,
+        "tags": {
+          "period service plate": 12
+        }
+      },
+      {
+        "primitive": 8,
+        "material": "R16 workshop grey-painted steel enclosure",
+        "triangles": 12,
+        "tags": {
+          "period service switch enclosure": 12
+        }
+      }
+    ],
+    "details": [
+      "Actual keramic tile geometry and structural timber retained. Added physical open trough, hangers, downpipe and period side service enclosure/louvre/conduit."
+    ],
+    "originalBounds": [
+      [
+        -4.55000019,
+        0.0,
+        -6.0553751
+      ],
+      [
+        4.55000019,
+        3.94863534,
+        0.0
+      ]
+    ]
+  },
+  "komatsu": {
+    "file": "aki-komatsu.glb.gz",
+    "rawSha256": "c0449b6f5626291e4bd6af595bba678821f80266379811a3f3c0848dc4a25c7f",
+    "gzipSha256": "d5dd307e76673317ee116e4db2d784ba862fa33b3d335976bdac99ece29e9ef4",
+    "rawBytes": 2018748,
+    "gzipBytes": 505279,
+    "oldTriangles": 21713,
+    "newTriangles": 21921,
+    "changes": [],
+    "components": [
+      {
+        "primitive": 22,
+        "material": "R16 Komatsu worn roof seam galvanised plate",
+        "triangles": 160,
+        "tags": {
+          "folded standing seam atop old waterproof deck": 150,
+          "roof low-profile vent base": 10
+        }
+      },
+      {
+        "primitive": 23,
+        "material": "R16 Komatsu rooftop aged rubber flashing",
+        "triangles": 48,
+        "tags": {
+          "roof service rubber flashing flange": 12,
+          "vent raised slots": 36
+        }
+      }
+    ],
+    "details": [
+      {
+        "glass": "MAT_PF_Glass",
+        "old": {
+          "baseColorFactor": [
+            0.88,
+            0.936,
+            0.942,
+            0.115
+          ],
+          "metallicFactor": 0,
+          "roughnessFactor": 0.115
+        },
+        "new": {
+          "baseColorFactor": [
+            0.9,
+            0.94,
+            0.95,
+            0.047
+          ],
+          "metallicFactor": 0,
+          "roughnessFactor": 0.115
+        },
+        "reason": "Two geometric interfaces; alpha per interface approximately .047 gives (1-.047)^2=.908, a neutral clear float glass first-order approximation. Keep all closed geometry, no fake thin-sheet metadata."
+      },
+      "Retained all 21k original structural/contact primitives and actual store inventory/door/sign. New roof metal standing seams and low vent physically modeled in surveyed roof deck/parapet; no resized texture-only solution.",
+      "Registry existing Komatsu roof scan should be corrected from ceramic to flat metal, since source roof slope is zero."
+    ],
+    "originalBounds": [
+      [
+        -3.250999927520752,
+        0.12172727286815643,
+        -6.754666805267334
+      ],
+      [
+        3.9096667766571045,
+        3.67788028717041,
+        0.9208199977874756
+      ]
+    ]
+  },
+  "weaver": {
+    "file": "aki-weaver.glb.gz",
+    "rawSha256": "1bb9d397af34491174cb5da78825e9a5706de1d0c671345504aec4c2330ab950",
+    "gzipSha256": "239e3174890acc21a8013eb2cc375b1b0e54e6eb2bc12c5c5455ac4b3e951cbc",
+    "rawBytes": 9247444,
+    "gzipBytes": 4420230,
+    "oldTriangles": 105456,
+    "newTriangles": 105624,
+    "changes": [],
+    "components": [
+      {
+        "primitive": 20,
+        "material": "R16 weaver aged rainwater zinc",
+        "triangles": 168,
+        "tags": {
+          "existing weaver roof outlet and drain chain connection": 96,
+          "weaver practical drainpipe collar": 72
+        }
+      }
+    ],
+    "details": [
+      "Existing true 1907 weave-house geometry, ceramic tiles, shoji, loom and measured veranda retained. Added functional eave-to-ground rain pipe at genuine existing gutter end; frosted door glass deliberately retained."
+    ],
+    "originalBounds": [
+      [
+        -3.6497366428375244,
+        0.08166816085577011,
+        -4.419895648956299
+      ],
+      [
+        3.6619999408721924,
+        4.597347259521484,
+        1.2799999713897705
+      ]
+    ]
+  },
+  "kikuya": {
+    "file": "aki-kikuya.glb.gz",
+    "rawSha256": "643dee61baae53d6330caa7af33b139d0828c13ea669b317e2415f8029d43987",
+    "gzipSha256": "20eca0f49b55f42907d60408a3b63b49ecfef118ca47fec283d63e72a8154290",
+    "rawBytes": 8564576,
+    "gzipBytes": 2011410,
+    "oldTriangles": 56601,
+    "newTriangles": 56685,
+    "changes": [],
+    "components": [
+      {
+        "primitive": 29,
+        "material": "R16 diner aged zinc extract pipe and cowl",
+        "triangles": 84,
+        "tags": {
+          "diner upper-floor exterior ventilation collar": 12,
+          "diner extraction cowl": 12,
+          "diner physical pressed hood louvres": 60
+        }
+      }
+    ],
+    "details": [
+      {
+        "glass": "MAT_DN_Glass",
+        "old": {
+          "baseColorFactor": [
+            0.88,
+            0.936,
+            0.942,
+            0.115
+          ],
+          "metallicFactor": 0,
+          "roughnessFactor": 0.115
+        },
+        "new": {
+          "baseColorFactor": [
+            0.9,
+            0.94,
+            0.95,
+            0.047
+          ],
+          "metallicFactor": 0,
+          "roughnessFactor": 0.115
+        },
+        "reason": "Two geometric interfaces; alpha per interface approximately .047 gives (1-.047)^2=.908, a neutral clear float glass first-order approximation. Keep all closed geometry, no fake thin-sheet metadata."
+      },
+      "Original sash/barrel roof/noren/interior modeled geometry kept; clear float pane absorption calibrated across verified two interfaces. Added period Japanese diner upper floor ventilation hood with real louvers at visible side wall."
+    ],
+    "originalBounds": [
+      [
+        -3.430999994277954,
+        0.14399999380111694,
+        -5.552000045776367
+      ],
+      [
+        3.430999994277954,
+        5.977583408355713,
+        0.6012800335884094
+      ]
+    ]
+  },
+  "hoshino": {
+    "file": "aki-hoshino.glb.gz",
+    "rawSha256": "0268b9a8921af4871591a24c76e97c0fc270e59154cf7bbbabcd368b15abeb6d",
+    "gzipSha256": "6cfb738dc1deb7a66b93ecf1b2f3e3c12795236f346fb2123a1b5d0a3389fed4",
+    "rawBytes": 36936920,
+    "gzipBytes": 8399383,
+    "oldTriangles": 174208,
+    "newTriangles": 174208,
+    "changes": [],
+    "components": [],
+    "details": [
+      {
+        "glass": "MAT_KK_Glass",
+        "old": {
+          "baseColorFactor": [
+            0.88,
+            0.936,
+            0.942,
+            0.115
+          ],
+          "metallicFactor": 0,
+          "roughnessFactor": 0.115
+        },
+        "new": {
+          "baseColorFactor": [
+            0.9,
+            0.94,
+            0.95,
+            0.047
+          ],
+          "metallicFactor": 0,
+          "roughnessFactor": 0.115
+        },
+        "reason": "Two geometric interfaces; alpha per interface approximately .047 gives (1-.047)^2=.908, a neutral clear float glass first-order approximation. Keep all closed geometry, no fake thin-sheet metadata."
+      },
+      "Existing measured copper-front photography studio already contains real structural joinery, separate copper geometry, deep rooms, tiled roof and detailed store inventory. No blind duplicate facade additions. Clear untagged upper glass calibrated per physically closed panes; source special thin-sheet panes and contact chart geometry byte-identical."
+    ],
+    "originalBounds": [
+      [
+        -4.124176025390625,
+        0.07000000029802322,
+        -5.958670139312744
+      ],
+      [
+        4.121370315551758,
+        7.455063819885254,
+        0.7099999785423279
+      ]
+    ]
+  },
+  "chuo": {
+    "file": "chuo-open.glb.gz",
+    "rawSha256": "d9fe3a3215eefd1d8bcc911e00407fc00abe8bee97b8eda4ddd200ba65371ca7",
+    "gzipSha256": "6f47810b191470ef489448fff2c82587ff435a11bcdc0691cad56c24845c2fa0",
+    "rawBytes": 22031128,
+    "gzipBytes": 5753925,
+    "oldTriangles": 147609,
+    "newTriangles": 147681,
+    "changes": [
+      {
+        "primitive": 6,
+        "selected": 37,
+        "reason": "separate actual pane faces from modeled frame members (old shared opaque-looking glass)"
+      }
+    ],
+    "components": [
+      {
+        "primitive": 29,
+        "material": "R16 merchant lacquered shallow document tray",
+        "triangles": 60,
+        "tags": {
+          "small merchant receipt tray base": 12,
+          "tray raised side": 24,
+          "tray raised edge": 24
+        }
+      },
+      {
+        "primitive": 30,
+        "material": "R16 merchant unbleached receipt paper",
+        "triangles": 12,
+        "tags": {
+          "folded receipt ledger": 12
+        }
+      }
+    ],
+    "details": [
+      "Real merchant interior and restored 147k source triangles retained. Material separation on actual open window sheets, not on combined frame/trim parts. Added practical merchant paper tray and receipt ledger at existing tea counter level."
+    ],
+    "originalBounds": [
+      [
+        -4.024594783782959,
+        0.0,
+        -4.754080295562744
+      ],
+      [
+        4.023323059082031,
+        7.617528438568115,
+        -1.9201456424866592e-08
+      ]
+    ]
+  },
+  "gate": {
+    "file": "kyoto-gate.glb.gz",
+    "rawSha256": "f6a4384370484fab7bdc78b94fa05263198842046c6ba43dc9eb9fc39963640f",
+    "gzipSha256": "08187626d8b20182a79b8f7b4ea66d61c437b96fc62e64c0b55457e49708a873",
+    "rawBytes": 5454344,
+    "gzipBytes": 2419978,
+    "oldTriangles": 74799,
+    "newTriangles": 74991,
+    "changes": [],
+    "components": [
+      {
+        "primitive": 21,
+        "material": "R16 gate workshop aged rainwater hardware",
+        "triangles": 192,
+        "tags": {
+          "small service junction enclosure": 12,
+          "raised access cover": 12,
+          "cover fastener": 128,
+          "period service conduit": 40
+        }
+      }
+    ],
+    "details": [
+      "Retained all 74k measured source geometry and physically-tagged 48 single open sheets; small closed service junction housing/access cover/fasteners and real conduit on service flank."
+    ],
+    "originalBounds": [
+      [
+        -4.03000020980835,
+        0.07500000298023224,
+        -12.652999877929688
+      ],
+      [
+        4.00500011,
+        6.644999980926514,
+        12.685999870300293
+      ]
+    ]
+  }
+}

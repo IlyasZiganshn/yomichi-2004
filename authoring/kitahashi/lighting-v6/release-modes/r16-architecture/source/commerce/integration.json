@@ -1,0 +1,92 @@
+{
+  "arch-store": {
+    "source": "store.glb.gz",
+    "url": "architecture/store-r16-commerce.glb.gz",
+    "sourceSha256": "9eae60623bb825b41d26af5efffbd7d927bca2ada3a3dd667df26dd8cab2f029",
+    "decodedBytes": 9713316,
+    "transferBytes": 8525707,
+    "originalCookedSha256": "62d1e9de3124ab5ea326885613a2b901b67e3b76494c33e2902ff4f89596d60c",
+    "retainAdaptedSourceSha256": "62d1e9de3124ab5ea326885613a2b901b67e3b76494c33e2902ff4f89596d60c"
+  },
+  "arch-timber": {
+    "source": "timber.glb.gz",
+    "url": "architecture/timber-r16-commerce.glb.gz",
+    "sourceSha256": "9922f22c118abbd2e7c4555d6a983e551681fbb92807155cc3b14af8db9ce50f",
+    "decodedBytes": 3088616,
+    "transferBytes": 1286169,
+    "originalCookedSha256": "74c2b4aa3253545da0cac11e872bf37c6f4d1281f07a21be1adc9f679487ce31",
+    "retainAdaptedSourceSha256": "74c2b4aa3253545da0cac11e872bf37c6f4d1281f07a21be1adc9f679487ce31"
+  },
+  "arch-takeout": {
+    "source": "takeout.glb.gz",
+    "url": "architecture/takeout-r16-commerce.glb.gz",
+    "sourceSha256": "845e8db1076a3b1c55425b30e4604fa0e32f6203b79fa191953e025ce8ea2fd7",
+    "decodedBytes": 1730468,
+    "transferBytes": 812396,
+    "originalCookedSha256": "f894d20968cca0725ada81e7fc48b4bb72687938b53799ea42befc45a633848a",
+    "retainAdaptedSourceSha256": "2f0ee8413d6dae9c41fda1cd653dbbb3f27206a6ef9be2a75b590e63b5dcd004"
+  },
+  "arch-village": {
+    "source": "village.glb.gz",
+    "url": "architecture/village-r16-commerce.glb.gz",
+    "sourceSha256": "2d72045abf6eed6b48da1dcafc552c39897ecdc1d9d5f8837e298b27c38e4642",
+    "decodedBytes": 6270048,
+    "transferBytes": 2951629,
+    "originalCookedSha256": "81300d1c9f165806772b36a15dc880eb75f159c9b6af256c331a5851148d8e88",
+    "retainAdaptedSourceSha256": "1c44292e2f5dbee1a5ff4a59714af1648090f959065bf4f93ef6bca8d0886861"
+  },
+  "aki-komatsu": {
+    "source": "aki-komatsu.glb.gz",
+    "url": "architecture/aki-komatsu-r16-commerce.glb.gz",
+    "sourceSha256": "c0449b6f5626291e4bd6af595bba678821f80266379811a3f3c0848dc4a25c7f",
+    "decodedBytes": 2018748,
+    "transferBytes": 505279,
+    "originalCookedSha256": "a646b2e8ac7f1f44bb6d64eff0d7fe1d79fdfacb3d34f1cc166a2956dce19afa",
+    "retainAdaptedSourceSha256": "0a6cbd5230971578a1355894b5840517d09d1398785753889f78487bf20dc570"
+  },
+  "aki-weaver": {
+    "source": "aki-weaver.glb.gz",
+    "url": "architecture/aki-weaver-r16-commerce.glb.gz",
+    "sourceSha256": "1bb9d397af34491174cb5da78825e9a5706de1d0c671345504aec4c2330ab950",
+    "decodedBytes": 9247444,
+    "transferBytes": 4420230,
+    "originalCookedSha256": "1128290c3342579e2bff60114724f149b1e7c262c3e3fdb6dfb9797ede1df3ac",
+    "retainAdaptedSourceSha256": "5d7bfdfebf0b05893b100b76cd5fbf9f7c853548cf7cbe853bcc2c0164508b57"
+  },
+  "aki-kikuya": {
+    "source": "aki-kikuya.glb.gz",
+    "url": "architecture/aki-kikuya-r16-commerce.glb.gz",
+    "sourceSha256": "643dee61baae53d6330caa7af33b139d0828c13ea669b317e2415f8029d43987",
+    "decodedBytes": 8564576,
+    "transferBytes": 2011410,
+    "originalCookedSha256": "c71d5077eea198c70f17085df971466a0cb6b8c12f428e584bf6062fa34f1147",
+    "retainAdaptedSourceSha256": "e4460ce59e46c90056d17e730d20c81ccc9603c2820ad1b7c66e164fc7168517"
+  },
+  "aki-hoshino": {
+    "source": "aki-hoshino.glb.gz",
+    "url": "architecture/aki-hoshino-r16-commerce.glb.gz",
+    "sourceSha256": "0268b9a8921af4871591a24c76e97c0fc270e59154cf7bbbabcd368b15abeb6d",
+    "decodedBytes": 36936920,
+    "transferBytes": 8399383,
+    "originalCookedSha256": "cb942039ec5938d310c9963081ec2d1a5ed20e11315e866d753aa124c03afc72",
+    "retainAdaptedSourceSha256": "ab497abd90b8eb66f95bea824709a2815b36dbbaa6e4388c1b2ce18209849c63"
+  },
+  "arch-chuo": {
+    "source": "chuo-open.glb.gz",
+    "url": "architecture/chuo-open-r16-commerce.glb.gz",
+    "sourceSha256": "d9fe3a3215eefd1d8bcc911e00407fc00abe8bee97b8eda4ddd200ba65371ca7",
+    "decodedBytes": 22031128,
+    "transferBytes": 5753925,
+    "originalCookedSha256": "51bd1448c29217cd3157ede30d3c226512812fd67e250383f382b62ac6d9a0e5",
+    "retainAdaptedSourceSha256": "de03663eb2b138da38d5f6babee144fe1bac8b5277830c970df6a7b49315bee7"
+  },
+  "arch-kyoto-gate": {
+    "source": "kyoto-gate.glb.gz",
+    "url": "architecture/kyoto-gate-r16-commerce.glb.gz",
+    "sourceSha256": "f6a4384370484fab7bdc78b94fa05263198842046c6ba43dc9eb9fc39963640f",
+    "decodedBytes": 5454344,
+    "transferBytes": 2419978,
+    "originalCookedSha256": "99bcaca593d08986765102b76b9649a6702da8081aae01ef192c9b9fb7b6b25f",
+    "retainAdaptedSourceSha256": "f1749f58ee230c88e800da31b1887aeefb185f87ef0b12fdde923f6eefa55640"
+  }
+}

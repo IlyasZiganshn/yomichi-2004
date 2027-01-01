@@ -1,0 +1,134 @@
+[
+  {
+    "file": "higashi-north-r16.glb.gz",
+    "triangles": 79488,
+    "geometryDegenerate": 0,
+    "collapsedUV": 0,
+    "normalErrors": 0,
+    "tangentErrors": 0,
+    "crossMaterialSameFacingCoplanarCount": 0,
+    "area": 0,
+    "pairs": []
+  },
+  {
+    "file": "higashi-southeast-r16.glb.gz",
+    "triangles": 76733,
+    "geometryDegenerate": 0,
+    "collapsedUV": 0,
+    "normalErrors": 0,
+    "tangentErrors": 0,
+    "crossMaterialSameFacingCoplanarCount": 0,
+    "area": 0,
+    "pairs": []
+  },
+  {
+    "file": "higashi-southwest-r16.glb.gz",
+    "triangles": 56825,
+    "geometryDegenerate": 0,
+    "collapsedUV": 0,
+    "normalErrors": 0,
+    "tangentErrors": 0,
+    "crossMaterialSameFacingCoplanarCount": 0,
+    "area": 0,
+    "pairs": []
+  },
+  {
+    "file": "higashi-west-r16.glb.gz",
+    "triangles": 81121,
+    "geometryDegenerate": 0,
+    "collapsedUV": 0,
+    "normalErrors": 0,
+    "tangentErrors": 0,
+    "crossMaterialSameFacingCoplanarCount": 0,
+    "area": 0,
+    "pairs": []
+  },
+  {
+    "file": "kyoto-east-r16.glb.gz",
+    "triangles": 11940,
+    "geometryDegenerate": 0,
+    "collapsedUV": 0,
+    "normalErrors": 0,
+    "tangentErrors": 0,
+    "crossMaterialSameFacingCoplanarCount": 0,
+    "area": 0,
+    "pairs": []
+  },
+  {
+    "file": "kyoto-exchange-r16.glb.gz",
+    "triangles": 15016,
+    "geometryDegenerate": 0,
+    "collapsedUV": 0,
+    "normalErrors": 0,
+    "tangentErrors": 0,
+    "crossMaterialSameFacingCoplanarCount": 0,
+    "area": 0,
+    "pairs": []
+  },
+  {
+    "file": "kyoto-exchange-south-r16.glb.gz",
+    "triangles": 17734,
+    "geometryDegenerate": 0,
+    "collapsedUV": 0,
+    "normalErrors": 0,
+    "tangentErrors": 0,
+    "crossMaterialSameFacingCoplanarCount": 0,
+    "area": 0,
+    "pairs": []
+  },
+  {
+    "file": "kyoto-north-r16.glb.gz",
+    "triangles": 14414,
+    "geometryDegenerate": 0,
+    "collapsedUV": 0,
+    "normalErrors": 0,
+    "tangentErrors": 0,
+    "crossMaterialSameFacingCoplanarCount": 0,
+    "area": 0,
+    "pairs": []
+  },
+  {
+    "file": "kyoto-northeast-r16.glb.gz",
+    "triangles": 11416,
+    "geometryDegenerate": 0,
+    "collapsedUV": 0,
+    "normalErrors": 0,
+    "tangentErrors": 0,
+    "crossMaterialSameFacingCoplanarCount": 0,
+    "area": 0,
+    "pairs": []
+  },
+  {
+    "file": "kyoto-northwest-r16.glb.gz",
+    "triangles": 10458,
+    "geometryDegenerate": 0,
+    "collapsedUV": 0,
+    "normalErrors": 0,
+    "tangentErrors": 0,
+    "crossMaterialSameFacingCoplanarCount": 0,
+    "area": 0,
+    "pairs": []
+  },
+  {
+    "file": "kyoto-south-r16.glb.gz",
+    "triangles": 9662,
+    "geometryDegenerate": 0,
+    "collapsedUV": 0,
+    "normalErrors": 0,
+    "tangentErrors": 0,
+    "crossMaterialSameFacingCoplanarCount": 0,
+    "area": 0,
+    "pairs": []
+  },
+  {
+    "file": "kyoto-west-r16.glb.gz",
+    "triangles": 17916,
+    "geometryDegenerate": 0,
+    "collapsedUV": 0,
+    "normalErrors": 0,
+    "tangentErrors": 0,
+    "crossMaterialSameFacingCoplanarCount": 0,
+    "area": 0,
+    "pairs": []
+  }
+]
