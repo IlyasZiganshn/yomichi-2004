@@ -70,3 +70,5 @@ R17 physically re-traced all 160 district probe positions for each daylight/even
 R18 road material refinement: aged asphalt_04 and asphalt_02 reuse attributed native CC0 scans; brushed_concrete_2 (Dimitrios Savva / Dario Barresi, https://polyhaven.com/a/brushed_concrete_2) and gravel_concrete_04 (Dimitrios Savva, https://polyhaven.com/a/gravel_concrete_04) are Poly Haven CC0 full physical substrate scans. Exact inputs/output hashes and transformations: canonical imports/credits/R18-ROAD-PROVENANCE.json.
 
 R19: individual actual clay tile geometry and CC0 scans (Poly Haven red_brick_03, Rob Tuytel, https://polyhaven.com/a/red_brick_03; metal_plate_02 reused from licensed R16 source). Fictional Kitahashi sign authored with Noto Sans CJK JP (OFL). Existing sakura model licensed source retained; reconstructed shoot geometry and original photographic atlas per R18 tree6 source proof.
+
+R20 Kosen rainscreen detail: actual native wall-mounted geometry with CC0 Rob Tuytel old_planks_02 (https://polyhaven.com/a/old_planks_02); historical 105 mm rain gutter and 60 mm downpipe dimensions based on Panasonic historical guide, not a branded product.

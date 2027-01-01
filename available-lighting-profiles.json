@@ -2,10 +2,11 @@
   "default": "day",
   "profiles": [
     {
-      "districtContactSHA256": "db41d16313db212271fa24376215bb8011b6735fa1fada9d69d8bad7baca87d3",
-      "districtGIInputDigest": "ac7b9bd2ce5c4be6ebca2558b5d7605e85aa3b755181556e24551adc46b11762",
-      "districtGIReceiptSHA256": "ff91eafb25c323c579414fcb237352f4846649826cf6bbe202c4e7c478b3f7b4",
+      "districtContactSHA256": "b4849377bebe0b69cce9455a416d3f1976b28ee63a24cf86980491a6913dc5c7",
+      "districtGIInputDigest": "b74efc90e51cae64a5cab096879c404e9a637c16596d5f5b5f7fe40d63294fcd",
+      "districtGIReceiptSHA256": "0cdc2ccf3702a964a0b16755628f39967379b1d370c653aae6b9fd8d9891488f",
       "districtR19Scope": "Exact new model/material indexed source, physical district probe/contact transport; original legacy native non-contact surfaces retained. Direct additional receiver maps rebaked in sunlit modes.",
+      "districtR20Scope": "Exact source-pinned near/midrange 985 optical sheets and north house wall detail, physical district probe/contact transport; original legacy native non-contact surfaces retained. Direct additional receiver maps rebaked in sunlit modes.",
       "href": "./",
       "id": "day",
       "localTime": "2004-08-16T14:30:00+09:00",
@@ -16,10 +17,11 @@
       "status": "PASS"
     },
     {
-      "districtContactSHA256": "d387aa027d289c8ce0464fce6ebb323ea6956fb3ec69f387ab5cc01355ef6c08",
-      "districtGIInputDigest": "235f7be4d7e1604432e93b528f7776ef131b29f90dc8107fb01d309b439acb99",
-      "districtGIReceiptSHA256": "bb4d9a23e3eba1693b73f24de7c05e96a7d95647e7a9d6a12b1b87cb7b24eed5",
+      "districtContactSHA256": "63601a0c9f8928c7a38f4dd3924c9abd06e20eb689fbed74e35a8fdf191c4300",
+      "districtGIInputDigest": "a85788932816b024295b59abd2df99340710c469af0ba02954435b92594cba26",
+      "districtGIReceiptSHA256": "dfa79194ba88831c881939c64c9e9eebce11bfe0b256c08f19b76b05b562f926",
       "districtR19Scope": "Exact new model/material indexed source, physical district probe/contact transport; original legacy native non-contact surfaces retained. Direct additional receiver maps rebaked in sunlit modes.",
+      "districtR20Scope": "Exact source-pinned near/midrange 985 optical sheets and north house wall detail, physical district probe/contact transport; original legacy native non-contact surfaces retained. Direct additional receiver maps rebaked in sunlit modes.",
       "href": "evening/",
       "id": "evening",
       "localTime": "2004-08-16T18:20:00+09:00",
@@ -30,10 +32,11 @@
       "status": "PASS"
     },
     {
-      "districtContactSHA256": "cfe5ae6a991af66661c8122674410c029fbff829b5e7b6b8e20553c4d28ad96b",
-      "districtGIInputDigest": "2392f6e447f3db900882e2b681556b9efacf40f47462a7fd045c669666efbffa",
-      "districtGIReceiptSHA256": "6dfe7802dee6a152809d91230160e4a30b826585cbfc290004b67a688122c3da",
+      "districtContactSHA256": "a70e0161265400cc92ab6ec05416e80022f832d699cf89ba75a3065a046d79ba",
+      "districtGIInputDigest": "42e24779bcd112449db925e48e1a621369f1441ed32661afdc02d5f54abbc27a",
+      "districtGIReceiptSHA256": "eec5fd6baf1b3f21fea602b8740ccda26418f4e636257ed655e1f99d5566d566",
       "districtR19Scope": "Exact new model/material indexed source, physical district probe/contact transport; original legacy native non-contact surfaces retained. Direct additional receiver maps rebaked in sunlit modes.",
+      "districtR20Scope": "Exact source-pinned near/midrange 985 optical sheets and north house wall detail, physical district probe/contact transport; original legacy native non-contact surfaces retained. Direct additional receiver maps rebaked in sunlit modes.",
       "href": "night/",
       "id": "night",
       "localTime": "2004-08-16T22:00:00+09:00",
