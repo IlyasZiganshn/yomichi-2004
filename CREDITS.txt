@@ -74,3 +74,5 @@ R19: individual actual clay tile geometry and CC0 scans (Poly Haven red_brick_03
 R20 Kosen rainscreen detail: actual native wall-mounted geometry with CC0 Rob Tuytel old_planks_02 (https://polyhaven.com/a/old_planks_02); historical 105 mm rain gutter and 60 mm downpipe dimensions based on Panasonic historical guide, not a branded product.
 
 R21 Kosen curb repair: native retained CC0 concrete_floor_02 surface, physically reconstructed exposed side faces using source native color/normal/roughness data. Native top and UV unchanged.
+
+R22 physical public street network and parcel boundaries: measured source terrain, retained source houses; CC0 Poly Haven cedar/old_planks_02 and scanned concrete/asphalt existing licensed source maps. Period private frontage guidance: https://www.city.kyoto.lg.jp/sogo/page/0000013986.html; https://kyoto-bunkaisan.city.kyoto.lg.jp/kyotoisan/nintei-theme/kyoumachiya.html. No people or music added.

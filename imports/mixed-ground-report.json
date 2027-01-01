@@ -1,6 +1,6 @@
 {
-  "geometryDigest": "4d82d3e13c1ddbf35b785cb53041bbc3d7d68781dad9d71c3d458675a66c9be1",
-  "canonicalGeometry": "ebdc6de681817a299439dd2ccb2526f982c578ac780fe97fc9555de424a60da6",
+  "geometryDigest": "72876d6c1c14567626748c5f04a96be1dc9de745695c0e49d37bf10fdbbfa1a9",
+  "canonicalGeometry": "a83331cae56f2c729ca92548b4ef79997bc026b0902c1abb66157287c2624df1",
   "lightingProfile": {
     "sourceSHA256": "4658d2ea090c6d2261b825e6b79baa2d95c9cedf8bbd3a176a1d487d90655a2e",
     "kind": "day",
@@ -23,7 +23,7 @@
   "noSkyDependence": "direct-only profile-bound finite solar disk and exact source alpha/cutouts/transmission; no diffuse BRDF or road color sampling; angular sky kept in source lock",
   "width": 640,
   "height": 1536,
-  "layers": 2,
+  "layers": 3,
   "regions": [
     {
       "layer": 0,
@@ -47,6 +47,18 @@
         -74,
         15,
         -35
+      ]
+    },
+    {
+      "layer": 2,
+      "name": "Southern physically enclosed residential district",
+      "u": "(z-14)/46.5",
+      "v": "(x+46)/61.5",
+      "boundsXZ": [
+        -46,
+        14,
+        15.5,
+        60.5
       ]
     }
   ],
@@ -1165,9 +1177,9 @@
     "eligibleDepthCasterTriangles": 315171,
     "excludedOpaqueNonCasterTiles": 11360,
     "excludedGlassSuffixTriangles": 1120,
-    "selectedUnionTriangles": 23372,
-    "excludedByConservativeSeparation": 291799,
-    "selectedIndicesSHA256": "6632d484bafce7044cf43da99520e02f8a47cd82e55093970327935232dfcc58",
+    "selectedUnionTriangles": 116813,
+    "excludedByConservativeSeparation": 198358,
+    "selectedIndicesSHA256": "768bbe2ae4129cb05f373713f5bf5398e997435d67917028189205746830f43b",
     "profileBounds": [
       {
         "profile": "day",
@@ -1182,7 +1194,7 @@
             0.3479174555610143
           ]
         ],
-        "potentialCasters": 105
+        "potentialCasters": 88088
       },
       {
         "profile": "evening",
@@ -1197,46 +1209,46 @@
             -3.016177583070345
           ]
         ],
-        "potentialCasters": 23351
+        "potentialCasters": 79822
       }
     ],
     "projection": "Conservative AABB over every direction in continuous physical solar disk and receiver y[-.30,.8]; only exact original opaque prefix caster geometry, tile1 and tile7 upward discarded per depth shader; static time zero alpha-cutout source layer tiles 8,10,23; no glass suffix. Margin 15mm includes ray bias."
   },
-  "sourceTriangles": 3417705,
-  "models": 153,
-  "instances": 636,
+  "sourceTriangles": 3568900,
+  "models": 156,
+  "instances": 639,
   "alphaMapCount": 42,
-  "sourceGeometryBudgetMiB": 858.059,
-  "rawHash": "29804e2ebb85b5de970b1ec8174ce6b5d6172528e1e0fbbb9f834f5ba855e3f1",
-  "sha256": "a780b9fb9c3a8ee37d83efbd16bb14614314cfe8786a111550232884f9e3b62a",
-  "bytes": 265578,
-  "installedAtlasSHA256": "f03490c4730161897bb055951a9ff7bc1e80146eda0040c25ae4b6f2803af745",
-  "installedAtlasRawSHA256": "5af113e29ea0631b59fdeec79a7a5265f45a9e239c7f6f3cde8a4298177bd670",
-  "installedAtlasBytes": 464705,
-  "installedAtlasABI": "SUN6, 12-byte header then exactly six RG8 layers; first 4 legacy layers preserved byte-exact; layers 4/5 replaced from new YSM1 payload",
+  "sourceGeometryBudgetMiB": 889.928,
+  "rawHash": "0d3d97cfd6a78ec0f36ac76c5b7a7841a55737f5658f3bcbfe57612efc3dc9c6",
+  "sha256": "2303f5919878d4af3ff71ba8f814d51e07ef25587c58c131cc46956fe655347d",
+  "bytes": 380489,
+  "installedAtlasSHA256": "68a43bd34c470a330d0a64e4cdfd8936c673d0e9dbe338b15a76a85a50c4f158",
+  "installedAtlasRawSHA256": "fe5380ff64fa24ec22dbea19f586443d2229af695d9c95c10a07adc92f3f9573",
+  "installedAtlasBytes": 579333,
+  "installedAtlasABI": "SUN7, 12-byte header then seven RG8 layers; four legacy layers preserved byte-exact, new current receivers 4/5/6",
   "preservedLegacyLayersRawSHA256": "5e63439b496fc7a1f8b25ace8c7f81ded40c0f01fd391824e30b88b1330c1c84",
   "preservedLegacyLayersBytes": 7864320,
-  "seconds": 70.0,
+  "seconds": 95.0,
   "threads": 4,
   "counters": {
-    "validReceivers": 1950879,
-    "partialTransmission": 124644,
-    "nonHorizontalRejected": 9531,
-    "outsideYRejected": 5670,
-    "solarRays": 62428128
+    "validReceivers": 2929983,
+    "partialTransmission": 161707,
+    "nonHorizontalRejected": 10862,
+    "outsideYRejected": 8275,
+    "solarRays": 93759456
   },
   "regionStats": [
     {
       "valid": 973592,
       "total": 983040,
-      "fullSun": 259325,
-      "umbra": 655509,
-      "partial": 58758,
+      "fullSun": 257752,
+      "umbra": 657090,
+      "partial": 58750,
       "heightRange": [
         -0.17874015748031494,
         0.8
       ],
-      "meanVisibility": 0.2954251682349042
+      "meanVisibility": 0.293799943415521
     },
     {
       "valid": 977287,
@@ -1248,35 +1260,52 @@
         -0.14409448818897636,
         0.8
       ],
-      "meanVisibility": 0.45249216834511274
+      "meanVisibility": 0.45249210414176405
+    },
+    {
+      "valid": 979104,
+      "total": 983040,
+      "fullSun": 425204,
+      "umbra": 516829,
+      "partial": 37071,
+      "heightRange": [
+        -0.17874015748031494,
+        0.8
+      ],
+      "meanVisibility": 0.4484831029185868
     }
   ],
   "productionABI": true,
-  "previousReferenceMapSHA256": "6e9a6cad7c6cef41ee8cab02ab499eae8eca53ca9f80b5a5b9d0345c5ca70815",
+  "previousReferenceMapSHA256": "f03490c4730161897bb055951a9ff7bc1e80146eda0040c25ae4b6f2803af745",
   "receiverMapDeltaVsReference": [
     {
-      "changedTexels": 3,
-      "changedVisibilityAmongCommonReceivers": 0,
-      "changedReceiverHeight": 3,
+      "changedTexels": 6878,
+      "changedVisibilityAmongCommonReceivers": 2315,
+      "changedReceiverHeight": 5274,
       "newValid": 0,
       "lostValid": 0,
-      "meanAbsoluteVisibilityChangeCommon": 0.0,
+      "meanAbsoluteVisibilityChangeCommon": 0.0018226421374883612,
+      "newFullyShadowedCommon": 1684,
+      "newFullySunlitCommon": 109
+    },
+    {
+      "changedTexels": 2,
+      "changedVisibilityAmongCommonReceivers": 2,
+      "changedReceiverHeight": 0,
+      "newValid": 0,
+      "lostValid": 0,
+      "meanAbsoluteVisibilityChangeCommon": 6.420334869819786e-08,
       "newFullyShadowedCommon": 0,
       "newFullySunlitCommon": 0
     },
     {
-      "changedTexels": 0,
-      "changedVisibilityAmongCommonReceivers": 0,
-      "changedReceiverHeight": 0,
-      "newValid": 0,
-      "lostValid": 0,
-      "meanAbsoluteVisibilityChangeCommon": 0.0,
-      "newFullyShadowedCommon": 0,
-      "newFullySunlitCommon": 0
+      "newRegion": true,
+      "newValid": 979104,
+      "priorReference": null
     }
   ],
-  "sourceLockSHA256": "e429260bde2007b3b90ccdb0ade25be6afb5048110dc3f99dfee0c16484b7093",
-  "captureInputSHA256": "05c55a8fe31a77202233ef7a50728eba3ceb8ac1915ad660c1d27b82c711c998",
-  "cxxExecutableSHA256": "4a5762a93691b548b0c7fb9640eb9ba5a4a6d2816130cc65b2aa741b688cfc85",
-  "physicalScope": "Full native+placed static source, exact legacy exclusions, conservative edge depth caster selection. Recomputed both full grids; no stale pixel retention. Separate GI/contact/native other shadow proofs not modified or claimed updated."
+  "sourceLockSHA256": "6579ac8a66fd3f69ef9f5d34cc38c9b9a93094903098ac4fff4d6c6dbe91c9e0",
+  "captureInputSHA256": "2e5b3c17ecc004244e85fb5e51632197dc971f5cefc1f54b68730f1314db77e5",
+  "cxxExecutableSHA256": "e4e73215a0940c09569e49c95066c3edce06612c827f41b1d46327018daa2026",
+  "physicalScope": "Full native+placed static source, exact legacy exclusions, conservative edge depth caster selection. Recomputed all three full grids; no stale pixel retention. Separate GI/contact/native other shadow proofs not modified or claimed updated."
 }

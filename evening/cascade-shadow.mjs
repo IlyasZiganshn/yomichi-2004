@@ -80,4 +80,4 @@ export function shadowAtlasLayout(max){
  if(max>=2048)return {width:2048,height:2048,near:[0,0,1536,1536],far:[1536,0,512,512],thin:[[1536,512,512,512],[1536,1024,512,512],[0,1536,512,512],[512,1536,512,512]]};
  throw Error('Unexpected WebGL2 maximum shadow texture size');
 }
-export const PLAYABLE_SHADOW_RECEIVERS=[[-31,-1,-84],[78,14,46]];
+export const PLAYABLE_SHADOW_RECEIVERS=[[-48,-1,-84],[78,14,62]];

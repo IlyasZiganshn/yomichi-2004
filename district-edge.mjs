@@ -3,7 +3,9 @@
 // colliders and NPC-free game logic remain untouched. Same scanned native maps
 // and locally measured angular HDR sky. All shader loops bounded/explicit; no
 // sampler2DShadow, dynamic index arrays or implicit texture gradient in a loop.
-import {shadowCompareGLSL} from './shadow-compare.mjs?v=r12';
+import {cascadeShadowGLSL} from './cascade-shadow.mjs?v=r22south';
+import {townGLSL} from './town-field.mjs?v=r22south';
+import {mixedSunGLSL} from './mixed-sun.mjs?v=r22south';
 import {normalize,look,mul,ortho} from './math.js';
 import {constEdgeSky} from './edge-light-coeff.mjs';
 const HEAD='#version 300 es\nprecision highp float; precision highp int;\n';
@@ -25,9 +27,10 @@ void main(){
 const FSInputs=`in vec3 p;in vec3 n;in vec3 tint;in vec2 uv;flat in int tile;in vec2 meta;flat in int edgeKind;
 uniform highp sampler2DArray edgeColor;uniform highp sampler2DArray edgeSurface;`;
 const depthFS=HEAD+FSInputs+`void main(){if(tile==1||(tile==7&&n.y>.85))discard;if(tile==8||tile==10||tile==23){vec4 texel=texture(edgeColor,vec3(uv,float(tile)));if(texel.a<.50)discard;}}`;
-function shader(skyGLSL){return HEAD+FSInputs+skyGLSL+shadowCompareGLSL+`
+function shader(skyGLSL){return HEAD+FSInputs+skyGLSL+`vec2 yLatlong(vec3 d){return vec2(fract(atan(d.z,d.x)*.1591549431+.5),asin(clamp(d.y,-1.,1.))*.3183098862+.5);}`+cascadeShadowGLSL+townGLSL+mixedSunGLSL("edgeMeasuredSun",true)+`
 uniform highp sampler2D edgeShadow;uniform highp sampler2DArray archColor;uniform highp sampler2DArray archSurface;
-uniform mat4 edgeLM;uniform vec3 eye,sunDir,sunRGB;
+uniform mat4 edgeLM,edgeNativeLM;uniform vec3 eye,sunDir,sunRGB;
+uniform highp sampler2D edgeNativeShadow,yDFG;uniform highp sampler2DArray edgeDiffuseSH;
 uniform vec3 e0,e1,e2,e3,e4,e5,e6,e7,e8;
 uniform vec4 edgeClip;uniform float edgeTexel,edgeLamp;
 out vec4 outColor;
@@ -40,13 +43,20 @@ float shadowAt(vec3 P,vec3 N){
  float z=q.z-.00055-.00032*(1.-max(0.,dot(N,sunDir)));vec2 o=vec2(edgeTexel*.85);
  return .25*(yDepthCompare(edgeShadow,vec3(q.xy+o,z))+yDepthCompare(edgeShadow,vec3(q.xy-o,z))+yDepthCompare(edgeShadow,vec3(q.xy+vec2(-o.x,o.y),z))+yDepthCompare(edgeShadow,vec3(q.xy+vec2(o.x,-o.y),z)));
 }
-void main(){
- if(dot(edgeClip,vec4(p,1.))<0.)discard;
+float physicalEdgeWeight(vec3 P){
+  // Measured probe coverage of the now physically accessible southern district.
+  return iTownActive?smoothstep(-52.,-47.,P.x)*(1.-smoothstep(15.5,20.,P.x))*smoothstep(9.,14.,P.z)*(1.-smoothstep(61.,65.,P.z)):0.;
+ }
+ float nativeEdgeVisible(vec3 P,vec3 N){vec3 q=(edgeNativeLM*vec4(P+N*.016,1.)).xyz*.5+.5;
+  if(min(min(q.x,q.y),q.z)<0.||max(max(q.x,q.y),q.z)>1.)return 1.;
+  float z=q.z-.00022-.00029*(1.-max(dot(N,sunDir),0.));return yDepthCompare(edgeNativeShadow,vec3(q.xy,z));}
+ void main(){
+  if(dot(edgeClip,vec4(p,1.))<0.)discard;
  vec2 gx=dFdx(uv),gy=dFdy(uv);vec4 texel=tile<24?textureGrad(edgeColor,vec3(uv,float(tile)),gx,gy):textureGrad(archColor,vec3(uv,float(tile-24)),gx,gy);
  bool foliage=tile==8||tile==10||tile==23;
  if(foliage&&texel.a<.5)discard;
  vec3 C=toLinear(clamp(texel.rgb*tint,vec3(.008),vec3(1.)));
- vec3 N=normalize(n),V=normalize(eye-p);if(dot(N,V)<0.)N=-N;
+ vec3 N=normalize(n),V=normalize(eye-p);if(dot(N,V)<0.)N=-N;vec3 Ng=N;float local=physicalEdgeWeight(p);
  vec3 matData=(tile<24?textureGrad(edgeSurface,vec3(uv,float(tile)),gx,gy):textureGrad(archSurface,vec3(uv,float(tile-24)),gx,gy)).rgb;
  if(edgeKind==1){
   float F=.04258+.95742*pow(1.-max(dot(N,V),0.),5.),R=2.*F/(1.+F);
@@ -55,27 +65,36 @@ void main(){
   // two-interface Fresnel reflection and neutral transmission. No opaque
   // fake-blue facade. Backing geometry is depth tested in the opaque pass.
   if(rd.y<0.)env=diffuseField(rd)*.36;
+  if(local>.001){TownBlend field=iWeights(p+Ng*.08,Ng);env=mix(env,iSpec(field,p,rd,.18),local);}
   float opacity=clamp(R+.035,.07,.98);
   outColor=vec4(max(vec3(0.),env*R/opacity*tint),opacity);return;
  }
  vec3 dp1=dFdx(p),dp2=dFdy(p);vec2 du=dFdx(uv),dv=dFdy(uv);float det=du.x*dv.y-du.y*dv.x;vec3 T=dp1*dv.y-dp2*du.y;T-=N*dot(N,T);
  if(abs(det)>1e-7&&dot(T,T)>1e-12&&tile!=0&&!foliage){T=normalize(T)*sign(det);vec3 B=normalize(cross(N,T))*sign(det);vec2 xy=(matData.rg*2.-1.)*.57;N=normalize(T*xy.x+B*xy.y+N*sqrt(max(.03,1.-dot(xy,xy))));}
  float nl=max(dot(N,sunDir),0.),nv=max(dot(N,V),.001),vis=shadowAt(p,N);
+  if(local>.001){float allStatic=vis*nativeEdgeVisible(p,Ng)*importedVisibility(p,Ng);vis=mix(vis,allStatic,local);}
+  vec2 disk=foliage?vec2(1.,0.):yMixedSun(p,Ng);
+  vis=mix(vis,disk.x,disk.y);
  float metal=edgeKind==3?.82:0.;float rough=foliage?.82:clamp(matData.b,metal>0.?.24:.38,.96);vec3 H=normalize(sunDir+V);
  float nh=max(dot(N,H),0.),vh=max(dot(V,H),0.),a=rough*rough,a2=a*a,denom=nh*nh*(a2-1.)+1.;
  float D=a2/max(3.14159265*denom*denom,1e-7);
  float G=2.*nl/max(.001,nl+sqrt(a2+(1.-a2)*nl*nl))*2.*nv/max(.001,nv+sqrt(a2+(1.-a2)*nv*nv));
  vec3 F0=mix(vec3(.038),C,metal);vec3 F=F0+(1.-F0)*pow(1.-vh,5.);
- vec3 L=(C*diffuseField(N)*meta.x+C*sunRGB*nl*vis)*(1.-.038)*(1.-metal);
+ vec3 E=diffuseField(N)*meta.x,back=diffuseField(-N),ambientSpec=vec3(0.);
+  if(local>.001){TownBlend field=iWeights(p+Ng*.08,Ng);
+    E=mix(E,iDiffuse(edgeDiffuseSH,field,N),local); if(foliage)back=mix(back,iDiffuse(edgeDiffuseSH,field,-N),local);
+    vec2 ab=textureLod(yDFG,vec2(nv,rough),0.).rg;ambientSpec=iSpec(field,p,reflect(-V,N),rough)*(F0*ab.x+ab.y)*local;
+  }
+  vec3 L=(C*E+C*sunRGB*nl*vis)*(1.-F0)*(1.-metal)+ambientSpec;
  L+=sunRGB*3.14159265*nl*vis*D*G*F/max(.002,4.*nl*nv);
- if(foliage)L+=.07*C*(diffuseField(-N)+sunRGB*max(dot(-N,sunDir),0.)*vis);
+ if(foliage)L+=.07*C*(back+sunRGB*max(dot(-N,sunDir),0.)*vis);
  // Low-level domestic light behind glazed source-like window panels; no NPCs.
  L+=meta.y*edgeLamp*vec3(1.,.67,.34);
  // Existing scene's physical distance coefficient; not a blanket fog hide.
  L=mix(L,ySky(normalize(p-eye)),1.-exp(-length(p-eye)*.00085));
  outColor=vec4(max(L,vec3(0.)),1.);
 }`}
-export async function createDistrictEdge(g,{program,arrays,profile,optics,skyGLSL,bytes}){
+export async function createDistrictEdge(g,{program,arrays,profile,optics,dielectric,edgeField,skyGLSL,bytes}){
  // The 23 exact geometry ranges are independently frustum culled by AABB,
  // no distance LOD or replacement silhouette. Original non-house infill
  // remains a distinct unchanged draw. All static opaque objects cast depth.
@@ -142,7 +161,7 @@ export async function createDistrictEdge(g,{program,arrays,profile,optics,skyGLS
  }
  return {
    draw(vM,P,clip,time){
-    g.enable(g.DEPTH_TEST);g.depthMask(true);g.disable(g.CULL_FACE);g.disable(g.BLEND);g.useProgram(lit);g.bindVertexArray(vao);bindArrays(lit);optics.bindSky(lit);g.activeTexture(g.TEXTURE4);g.bindTexture(g.TEXTURE_2D_ARRAY,archColor);g.uniform1i(U("archColor"),4);g.activeTexture(g.TEXTURE5);g.bindTexture(g.TEXTURE_2D_ARRAY,archSurface);g.uniform1i(U("archSurface"),5);
+    g.enable(g.DEPTH_TEST);g.depthMask(true);g.disable(g.CULL_FACE);g.disable(g.BLEND);g.useProgram(lit);g.bindVertexArray(vao);bindArrays(lit);optics.bindSky(lit);g.activeTexture(g.TEXTURE4);g.bindTexture(g.TEXTURE_2D_ARRAY,archColor);g.uniform1i(U("archColor"),4);g.activeTexture(g.TEXTURE8);g.bindTexture(g.TEXTURE_2D_ARRAY,archSurface);g.uniform1i(U("archSurface"),8);dielectric.bind(lit);edgeField(lit);
     g.activeTexture(g.TEXTURE2);g.bindTexture(g.TEXTURE_2D,tex);g.uniform1i(U('edgeShadow'),2);
     g.uniformMatrix4fv(U('mvp'),false,vM);g.uniformMatrix4fv(U('edgeLM'),false,lm);g.uniform3fv(U('eye'),P);g.uniform3fv(U('sunDir'),sun);g.uniform3fv(U('sunRGB'),profile.solarEoverPi);
     g.uniform4fv(U('edgeClip'),clip);g.uniform1f(U('edgeTime'),time);g.uniform1f(U('edgeTexel'),1/size);g.uniform1f(U('edgeLamp'),profile.kind==='day'?0:.008*profile.radianceScale);
