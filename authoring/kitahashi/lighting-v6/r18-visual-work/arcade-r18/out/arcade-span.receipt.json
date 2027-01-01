@@ -1,0 +1,29 @@
+{
+  "file": "arcade-span.glb.gz",
+  "rawSha256": "d0c5426136ce895741a5c1e462ebac7f360a43251d3538e15af5ddef5b9d6d46",
+  "gzipSha256": "ea7e5ea5ef37519ec2440fa9cb8e6e0989551e727c9999950d6161d96817a7e2",
+  "rawBytes": 3209004,
+  "gzipBytes": 787408,
+  "oldTriangles": 22758,
+  "newTriangles": 22758,
+  "changes": [],
+  "components": [],
+  "details": [
+    "MAT_ARC_arcade-straight-span_ivory actual scanned enamel microfinish; original tint/AO/geometry exact",
+    "MAT_ARC_arcade-straight-span_red actual scanned enamel microfinish; original tint/AO/geometry exact",
+    "MAT_ARC_arcade-straight-span_white actual scanned enamel microfinish; original tint/AO/geometry exact",
+    "closed opal polymer, two alpha layers .27 -> nominal 53.3% straight-through transmission; existing 4mm curved shell and structure retained"
+  ],
+  "originalBounds": [
+    [
+      -2.7009997367858887,
+      0.0,
+      -3.4000000953674316
+    ],
+    [
+      2.7009997367858887,
+      8.5600004196167,
+      3.4000000953674316
+    ]
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "rawSHA256": "faa8c48eddaa3544127dc3d06cd38ce62efa819ba51b0cc88bb91dde0c50e9fe",
+  "preservedExactBarkCaps": true,
+  "geometry": [
+    {
+      "prim": 1,
+      "triangles": 16968,
+      "minWorldArea": 0.01698539852775432,
+      "minUVArea": 0.030553195625543594,
+      "normalMaxError": 1.7881393432617188e-07,
+      "duplicateTrianglesWithin1um": 0,
+      "bounds": [
+        [
+          -4.871177255077362,
+          2.0045572247147563,
+          -23.957453642578127
+        ],
+        [
+          -0.27453026391982993,
+          7.04072146016121,
+          -17.129472578878403
+        ]
+      ],
+      "allBuildingEnvelopeCrossings": [
+        [
+          522,
+          0
+        ],
+        [
+          523,
+          0
+        ]
+      ],
+      "newGeometryInRouteBelow2p5m": 0
+    },
+    {
+      "prim": 3,
+      "triangles": 24598,
+      "minWorldArea": 6.500396071627443e-06,
+      "minUVArea": 0.1666666716337204,
+      "normalMaxError": 1.7881393432617188e-07,
+      "duplicateTrianglesWithin1um": 0,
+      "bounds": [
+        [
+          -4.746017397623063,
+          2.006646117632389,
+          -23.9424982453537
+        ],
+        [
+          -0.31155811295509306,
+          6.994172220935822,
+          -17.170930807361604
+        ]
+      ],
+      "allBuildingEnvelopeCrossings": [
+        [
+          522,
+          0
+        ],
+        [
+          523,
+          0
+        ]
+      ],
+      "newGeometryInRouteBelow2p5m": 0
+    },
+    {
+      "prim": 4,
+      "triangles": 8104,
+      "minWorldArea": 0.00011318327026915752,
+      "minUVArea": 0.07500000298023224,
+      "normalMaxError": 1.1920928955078125e-07,
+      "duplicateTrianglesWithin1um": 0,
+      "bounds": [
+        [
+          -4.147158966439367,
+          2.0032932026934627,
+          -23.27782311554909
+        ],
+        [
+          -0.5765405601406095,
+          3.4915079184293747,
+          -17.31336717900276
+        ]
+      ],
+      "allBuildingEnvelopeCrossings": [
+        [
+          522,
+          0
+        ],
+        [
+          523,
+          0
+        ]
+      ],
+      "newGeometryInRouteBelow2p5m": 0
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "sourceRawSha256": "4d58750d85f74d9acd84d983134ff16733ef2eca08cbb60bdd4e8950a2c33f88",
+  "rawSourceSha256": "faa8c48eddaa3544127dc3d06cd38ce62efa819ba51b0cc88bb91dde0c50e9fe",
+  "gzipSha256": "90414289c383c08ee95675d66c0879bbcc618d7c9cf5237012fa2df4ba7b6fac",
+  "decodedBytes": 4111880,
+  "transferBytes": 2367703,
+  "unchangedPlacement": {
+    "landmark": "Aug04 6 sakura",
+    "model": "nature-yamazakura-far-pruned-i6-combined",
+    "position": [
+      -3.89,
+      0.0269,
+      -20.48
+    ],
+    "scale": [
+      0.57254,
+      0.81791,
+      0.57254
+    ],
+    "yaw": 0
+  },
+  "exactBarkAndCapPrimitivesAndOriginalBufferPrefix": true,
+  "leaves": 1013,
+  "cards": 8484,
+  "cardSizeMedianM": [
+    0.45807734273523254,
+    0.13686449101657588
+  ],
+  "cardSizeMaxM": [
+    0.59,
+    0.15254580502138956
+  ],
+  "atlasSHA256": "f7ca42f53c51fbd593cfea3803337c330109592f1f14e0df8fd7290fbb432061",
+  "leafSizeM": {
+    "min": [
+      0.06712803981790395,
+      0.027
+    ],
+    "median": [
+      0.09170841111192303,
+      0.03785792739248237
+    ],
+    "max": [
+      0.11695766657271195,
+      0.05
+    ]
+  },
+  "geometry": {
+    "shootCards": {
+      "vertices": 33936,
+      "triangles": 16968,
+      "minLocalArea": 0.03767719864845276,
+      "minUVArea": 0.030553195625543594,
+      "maxNormalError": 1.7881393432617188e-07,
+      "nearbyBuildingAABBOverlaps": {
+        "522": 0,
+        "523": 0
+      },
+      "minWorldY": 2.0045572247147563,
+      "surfaceAreaM2": 531.5991765944909
+    },
+    "twigs": {
+      "vertices": 26624,
+      "triangles": 24598,
+      "minLocalArea": 1.4271068721427582e-05,
+      "minUVArea": 0.1666666716337204,
+      "maxNormalError": 1.7881393432617188e-07,
+      "nearbyBuildingAABBOverlaps": {
+        "522": 0,
+        "523": 0
+      },
+      "minWorldY": 2.006646117632389,
+      "surfaceAreaM2": 20.5493131997206
+    },
+    "leaf": {
+      "vertices": 8104,
+      "triangles": 8104,
+      "minLocalArea": 0.0002513826184440404,
+      "minUVArea": 0.07500000298023224,
+      "maxNormalError": 1.1920928955078125e-07,
+      "nearbyBuildingAABBOverlaps": {
+        "522": 0,
+        "523": 0
+      },
+      "minWorldY": 2.0032932026934627,
+      "surfaceAreaM2": 2.1015649925529907
+    }
+  },
+  "photoSource": "Poly Haven shrub_02 CC0, actual supplied fallback scan, reprojected",
+  "photoSha256": "25d4b6c01c6bd26ce7560cb591534f62eb53847d016506ecfcf123446241a93e",
+  "minimumBuildingEnvelopeClearanceM": 0.025,
+  "allOriginalCollidersUnchanged": true
+}

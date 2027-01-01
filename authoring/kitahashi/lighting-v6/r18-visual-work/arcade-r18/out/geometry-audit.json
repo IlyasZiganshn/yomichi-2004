@@ -1,0 +1,38 @@
+{
+  "kitahashi-gate": {
+    "modelId": "kitahashi-gate",
+    "contactRowsExact": [],
+    "newTrianglesAudited": 10816,
+    "newDegenerateGeometry": 0,
+    "newDegenerateUV": 0,
+    "maxNormalUnitResidual": 5.960464477539063e-08,
+    "nearCoplanarCandidates": 5408,
+    "positiveAreaPairs": 0,
+    "positiveOverlapArea": 0.0,
+    "examples": []
+  },
+  "arcade-entry": {
+    "modelId": "arcade-entry",
+    "contactRowsExact": [],
+    "newTrianglesAudited": 0,
+    "newDegenerateGeometry": 0,
+    "newDegenerateUV": 0,
+    "maxNormalUnitResidual": 0.0,
+    "nearCoplanarCandidates": 0,
+    "positiveAreaPairs": 0,
+    "positiveOverlapArea": 0.0,
+    "examples": []
+  },
+  "arcade-span": {
+    "modelId": "arcade-span",
+    "contactRowsExact": [],
+    "newTrianglesAudited": 0,
+    "newDegenerateGeometry": 0,
+    "newDegenerateUV": 0,
+    "maxNormalUnitResidual": 0.0,
+    "nearCoplanarCandidates": 0,
+    "positiveAreaPairs": 0,
+    "positiveOverlapArea": 0.0,
+    "examples": []
+  }
+}

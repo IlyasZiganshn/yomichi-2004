@@ -1,0 +1,90 @@
+{
+  "Actual fired clay face atlas diff": {
+    "name": "Actual fired clay face atlas diff",
+    "uri": "../facade-model-maps/f0f2906f42f8ae576af168202336f7c500fa23b2d0f2de6d52d8d5fa43ec7f65.jpg",
+    "mimeType": "image/jpeg",
+    "extras": {
+      "yomichiRaster": {
+        "id": "f0f2906f42f8ae576af168202336f7c500fa23b2d0f2de6d52d8d5fa43ec7f65",
+        "refs": {}
+      }
+    }
+  },
+  "Actual fired clay face atlas nor_gl": {
+    "name": "Actual fired clay face atlas nor_gl",
+    "uri": "../facade-model-maps/46dce4b6bdae88285432bee946151140630d647d38effa96f77fbfca4ae00b8c.jpg",
+    "mimeType": "image/jpeg",
+    "extras": {
+      "yomichiRaster": {
+        "id": "46dce4b6bdae88285432bee946151140630d647d38effa96f77fbfca4ae00b8c",
+        "refs": {}
+      }
+    }
+  },
+  "Actual fired clay face atlas arm": {
+    "name": "Actual fired clay face atlas arm",
+    "uri": "../facade-model-maps/5091d292b990c569295bc4ef7c951c572c95d7abc4dbfd5b435a221f5fb7a194.jpg",
+    "mimeType": "image/jpeg",
+    "extras": {
+      "yomichiRaster": {
+        "id": "5091d292b990c569295bc4ef7c951c572c95d7abc4dbfd5b435a221f5fb7a194",
+        "refs": {}
+      }
+    }
+  },
+  "Scanned enamel microfinish neutral albedo": {
+    "name": "Scanned enamel microfinish neutral albedo",
+    "uri": "../facade-model-maps/eb21cbde9ad9e458a57978ee91c6def7490fa1b73310bc6d95c7ced08add52e7.jpg",
+    "mimeType": "image/jpeg",
+    "extras": {
+      "yomichiRaster": {
+        "id": "eb21cbde9ad9e458a57978ee91c6def7490fa1b73310bc6d95c7ced08add52e7",
+        "refs": {}
+      }
+    }
+  },
+  "Scanned enamel microfinish tangent normal": {
+    "name": "Scanned enamel microfinish tangent normal",
+    "uri": "../facade-model-maps/658e1d09b0b895379e8bd0bf70aa60ff46157614a80698fe55076ac563744307.jpg",
+    "mimeType": "image/jpeg",
+    "extras": {
+      "yomichiRaster": {
+        "id": "658e1d09b0b895379e8bd0bf70aa60ff46157614a80698fe55076ac563744307",
+        "refs": {}
+      }
+    }
+  },
+  "Scanned enamel dielectric roughness": {
+    "name": "Scanned enamel dielectric roughness",
+    "uri": "../facade-model-maps/ab1f5e02a79e06a7d1ff2dfa7e1b0ebe534b2096526ac03b4aa47984979af7d5.jpg",
+    "mimeType": "image/jpeg",
+    "extras": {
+      "yomichiRaster": {
+        "id": "ab1f5e02a79e06a7d1ff2dfa7e1b0ebe534b2096526ac03b4aa47984979af7d5",
+        "refs": {}
+      }
+    }
+  },
+  "Original Kitahashi gate lettering 1240px": {
+    "name": "Original Kitahashi gate lettering 1240px",
+    "uri": "../facade-model-maps/561296b2abfc5121c7d24527c0af9a5e99f9ce94fa25770574c177d2cd362a85.jpg",
+    "mimeType": "image/jpeg",
+    "extras": {
+      "yomichiRaster": {
+        "id": "561296b2abfc5121c7d24527c0af9a5e99f9ce94fa25770574c177d2cd362a85",
+        "refs": {}
+      }
+    }
+  },
+  "Actual mortar scan fine diffuse": {
+    "name": "Actual mortar scan fine diffuse",
+    "uri": "../facade-model-maps/24d73e4d7b386b69f1de6d2484937cdf6cfd76e92dc0095c8109d2cadd44009b.jpg",
+    "mimeType": "image/jpeg",
+    "extras": {
+      "yomichiRaster": {
+        "id": "24d73e4d7b386b69f1de6d2484937cdf6cfd76e92dc0095c8109d2cadd44009b",
+        "refs": {}
+      }
+    }
+  }
+}

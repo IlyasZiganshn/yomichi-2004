@@ -1,0 +1,58 @@
+{
+  "file": "kitahashi-gate.glb.gz",
+  "rawSha256": "ea3148bcb57dafdfc2cfa7d0993a6fd58498e440d1a8542f9303513f75314e5c",
+  "gzipSha256": "45c2d8c33b410bbf00474bf30f738c5430d5b8be4cb9a5c46d2044163d33561a",
+  "rawBytes": 2624160,
+  "gzipBytes": 400349,
+  "oldTriangles": 11700,
+  "newTriangles": 22300,
+  "changes": [
+    {
+      "primitive": 7,
+      "removed": 216,
+      "reason": "actual low-relief clay veneer sleeves instead of printed brick joint pattern",
+      "tileCount": 600
+    }
+  ],
+  "components": [
+    {
+      "primitive": 11,
+      "material": "R16 Arcade sleeve recessed scanned mortar",
+      "triangles": 16,
+      "tags": {
+        "recessed mortar bedding": 16
+      }
+    },
+    {
+      "primitive": 7,
+      "material": "MAT_ARC_arcade-entrance-gate_tile",
+      "triangles": 10800,
+      "tags": {
+        "beveled fired clay face": 1200,
+        "clay edge bevel": 4800,
+        "clay return": 4800
+      }
+    }
+  ],
+  "details": [
+    "MAT_ARC_arcade-entrance-gate_ivory actual scanned enamel microfinish; original tint/AO/geometry exact",
+    "MAT_ARC_arcade-entrance-gate_red actual scanned enamel microfinish; original tint/AO/geometry exact",
+    "MAT_ARC_arcade-entrance-gate_white actual scanned enamel microfinish; original tint/AO/geometry exact",
+    "original fictional sign vector-style artwork redrawn at 1240px from exact source design",
+    "MAT_ARC_arcade-entrance-gate_ivory | exact closed contact face actual scanned enamel microfinish; original tint/AO/geometry exact",
+    "MAT_ARC_arcade-entrance-gate_red | exact closed contact face actual scanned enamel microfinish; original tint/AO/geometry exact",
+    "600 genuinely beveled fired clay slips; 5.5mm head joints and 5.84mm world bed joints; 7.6mm mortar recess; exact collidable envelope and original granite caps."
+  ],
+  "originalBounds": [
+    [
+      -0.4075000286102295,
+      0.0,
+      -3.5
+    ],
+    [
+      0.4075000286102295,
+      9.34000015258789,
+      3.5
+    ]
+  ]
+}
