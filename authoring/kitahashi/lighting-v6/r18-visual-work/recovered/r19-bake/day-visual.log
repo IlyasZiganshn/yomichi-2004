@@ -1,0 +1,13 @@
+boot-status {'label': 'Подготовка улицы…', 'status': 'Загружаем игру', 'qa': False} errors []
+boot-status {'label': 'Подготовка улицы…', 'status': 'Проверяем первый кадр…', 'qa': False} errors []
+boot-status {'label': 'Подготовка улицы…', 'status': 'Проверяем первый кадр…', 'qa': False} errors []
+boot 40.38028624799972
+move 4.72725599999994
+paused for fixed-pose capture False
+gate-roof
+gate-front
+vending
+tree6
+kiosk
+north
+errors [] http [] loss []

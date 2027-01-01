@@ -1,0 +1,44 @@
+{
+  "western residential loop close": {
+    "status": "REJECTED source seam/height needs actual join treatment",
+    "samplesFail": 1129,
+    "triangles": 18270,
+    "maxPenetrationM": 0.03234254539834315,
+    "maxGapM": 0.051119124658153714,
+    "minUpNormal": 0.8909530429518139,
+    "minBoundaryClearance": 0.21213203435596426,
+    "sourceOwners": {
+      "original exact YED2 edge source (same indexed expanded positions)": 361,
+      "552:horizon-southwest": 2133,
+      "native visible retained scene (legacy masks not yet applied to planning raster)": 6860,
+      "550:horizon-west": 238
+    }
+  },
+  "rear-garden to eastern residential frontage": {
+    "status": "REJECTED source seam/height needs actual join treatment",
+    "samplesFail": 2053,
+    "triangles": 5376,
+    "maxPenetrationM": 0.10600000643730162,
+    "maxGapM": 0.11800000643730164,
+    "minUpNormal": 0.5143621595723222,
+    "minBoundaryClearance": 0.21213203435596426,
+    "sourceOwners": {
+      "552:horizon-southwest": 289,
+      "original exact YED2 edge source (same indexed expanded positions)": 337,
+      "native visible retained scene (legacy masks not yet applied to planning raster)": 2269
+    }
+  },
+  "market shoulder to southern lane": {
+    "status": "REJECTED source seam/height needs actual join treatment",
+    "samplesFail": 317,
+    "triangles": 468,
+    "maxPenetrationM": 0.11799999797344207,
+    "maxGapM": 0.16004000743856017,
+    "minUpNormal": 0.556015545706275,
+    "minBoundaryClearance": 1.1423659658795862,
+    "sourceOwners": {
+      "507:district-road": 19,
+      "native visible retained scene (legacy masks not yet applied to planning raster)": 251
+    }
+  }
+}

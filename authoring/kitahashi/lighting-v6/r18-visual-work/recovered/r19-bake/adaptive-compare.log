@@ -1,0 +1,22 @@
+r18-edge-candidate walk 2.37899999999999
+r18-edge-candidate gate {'eyeSeconds': 8, 'eyeFrames': 4, 'eyeLast': 4, 'ev': 0.9630911188004605, 'relativeEV': 2.9808475488004604, 'targetEV': 0.9529411764705875, 'sceneMeanY': 0.059677600244401045, 'absoluteGain': 1.949482384745273}
+r18-edge-candidate hoshino {'eyeSeconds': 12.016699999999997, 'eyeFrames': 6, 'eyeLast': 4, 'ev': -0.03786236063052684, 'relativeEV': 1.979894069369473, 'targetEV': -0.039215686274509665, 'sceneMeanY': 0.1371031224618282, 'absoluteGain': 0.9740971972113286}
+Traceback (most recent call last):
+  File "/workspace/scratch/66ea60c05b76/south-r18/adaptive_r19.py", line 21, in <module>
+    page.evaluate("([x,z,y,p])=>YomichiQA.naturalPose(x,z,y,p)",[x,z,yaw,pitch])
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/sync_api/_generated.py", line 9385, in evaluate
+    self._sync(
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_page.py", line 472, in evaluate
+    return await self._main_frame.evaluate(expression, arg)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_frame.py", line 345, in evaluate
+    await self._channel.send(
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_connection.py", line 76, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_connection.py", line 632, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Page.evaluate: Target crashed 
