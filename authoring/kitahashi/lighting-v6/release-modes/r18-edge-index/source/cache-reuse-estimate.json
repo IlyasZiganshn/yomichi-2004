@@ -1,0 +1,26 @@
+{
+  "method": "Hypothetical fully associative LRU post-transform cache reset at each original draw; not a measured GPU timing or driver guarantee",
+  "estimates": {
+    "16": {
+      "staticOpaqueCornerCount": 979593,
+      "staticOpaqueCacheMissEstimate": 700589,
+      "allMainPassCornerCount": 982953,
+      "allMainSeparateDrawCacheMissEstimate": 703125,
+      "allMainPassEstimatedReuse": 0.2846809562613879
+    },
+    "32": {
+      "staticOpaqueCornerCount": 979593,
+      "staticOpaqueCacheMissEstimate": 698786,
+      "allMainPassCornerCount": 982953,
+      "allMainSeparateDrawCacheMissEstimate": 701322,
+      "allMainPassEstimatedReuse": 0.2865152250412787
+    },
+    "64": {
+      "staticOpaqueCornerCount": 979593,
+      "staticOpaqueCacheMissEstimate": 697740,
+      "allMainPassCornerCount": 982953,
+      "allMainSeparateDrawCacheMissEstimate": 700276,
+      "allMainPassEstimatedReuse": 0.2875793654427017
+    }
+  }
+}

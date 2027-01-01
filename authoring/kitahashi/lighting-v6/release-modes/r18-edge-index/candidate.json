@@ -1,0 +1,15 @@
+{
+  "candidate": "d5d425666b0a030978facd21beae9e5c5435e55e",
+  "parent": "11e60b90f1baa5ab44bd6d1c8f09e17f929bd03b",
+  "tree": "4c0c7f721bd8ae91927e0f391667b8493975057b",
+  "sourceExact": "unindexed geometry unchanged for native bake; expanded indexed streams exact",
+  "qa": "actual fixed 6 views mean absolute RGB max 0.00144/255, p99 zero; ordinary start/WASD and 0 GL/JS/HTTP issues. Windows run commits pending.",
+  "workflow": {
+    "commit_sha": "d25be5acfc9c2afb1f6684ed67c571e29e32199f",
+    "content_sha": "afac923c407197962227fdea173eb008e5acd7e9"
+  },
+  "endurance": {
+    "commit_sha": "2fbed57be8e035aaa270eb8dae87fee5d71502b7",
+    "content_sha": "2d0947579762dacca641f1f1f9400cdd14d974f3"
+  }
+}

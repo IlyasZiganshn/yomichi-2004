@@ -1,0 +1,44 @@
+{
+  "kiosk.png": {
+    "meanAbsRGB": 0.00143359375,
+    "max": 25,
+    "different_pixels": 219,
+    "pixels": 256000,
+    "p99": 0.0
+  },
+  "gate-roof.png": {
+    "meanAbsRGB": 0.00046484375,
+    "max": 11,
+    "different_pixels": 78,
+    "pixels": 256000,
+    "p99": 0.0
+  },
+  "north.png": {
+    "meanAbsRGB": 0.0002109375,
+    "max": 14,
+    "different_pixels": 29,
+    "pixels": 256000,
+    "p99": 0.0
+  },
+  "tree6.png": {
+    "meanAbsRGB": 0.00021223958333333332,
+    "max": 12,
+    "different_pixels": 29,
+    "pixels": 256000,
+    "p99": 0.0
+  },
+  "gate-front.png": {
+    "meanAbsRGB": 0.000390625,
+    "max": 6,
+    "different_pixels": 151,
+    "pixels": 256000,
+    "p99": 0.0
+  },
+  "vending.png": {
+    "meanAbsRGB": 0.00032291666666666666,
+    "max": 8,
+    "different_pixels": 60,
+    "pixels": 256000,
+    "p99": 0.0
+  }
+}

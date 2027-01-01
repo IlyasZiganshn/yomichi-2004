@@ -1,0 +1,35 @@
+{
+  "method": "Strict mocked GL call/VAO trace with identical matrices, not real WebGL or image evidence",
+  "modes": [
+    {
+      "kind": "day",
+      "exactSameShaderSource": true,
+      "exactSameAttributeLayout": true,
+      "staticDepthCalls": 1,
+      "camerasIdentical": 41,
+      "drawCallsIdentical": 525,
+      "orderAndDepthBlendStateIdentical": true,
+      "eboBytes": 3931812
+    },
+    {
+      "kind": "evening",
+      "exactSameShaderSource": true,
+      "exactSameAttributeLayout": true,
+      "staticDepthCalls": 1,
+      "camerasIdentical": 41,
+      "drawCallsIdentical": 525,
+      "orderAndDepthBlendStateIdentical": true,
+      "eboBytes": 3931812
+    },
+    {
+      "kind": "night",
+      "exactSameShaderSource": true,
+      "exactSameAttributeLayout": true,
+      "staticDepthCalls": 0,
+      "camerasIdentical": 41,
+      "drawCallsIdentical": 524,
+      "orderAndDepthBlendStateIdentical": true,
+      "eboBytes": 3931812
+    }
+  ]
+}

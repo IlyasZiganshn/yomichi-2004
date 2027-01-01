@@ -1,0 +1,439 @@
+{
+  "schema": 1,
+  "format": "YEI1",
+  "sourceFormat": "YED2",
+  "sourceFile": "edge-scene.bin.gz",
+  "runtimeFile": "edge-scene-indexed.bin.gz",
+  "sourceGzipSHA256": "a70e8079cf9ddf1adab0c1e7b5cc63fe8053dd85911e957f6c9dd519fe9307da",
+  "sourceRawSHA256": "741d64dd4a205f987f67e35102079de03d9bce304e5aad4a7f306c249e9ed2b8",
+  "sourceOrderedCornerSHA256": "fb43ba15b9eefa69e6461de3ac0e2023c46a298dcc0ee818bffa0f2acc2c9d33",
+  "indexedGzipSHA256": "1216291d8bb0b8b3bb68377538cbb6118e2b9f0aa0b6d4bce7e8b0603ca3d1be",
+  "indexedRawSHA256": "e9d9781841ef3b4065a80c58f3a9482d18bb8e9bd35629ed91775a16a83fd2e8",
+  "expandedOrderedCornerSHA256": "fb43ba15b9eefa69e6461de3ac0e2023c46a298dcc0ee818bffa0f2acc2c9d33",
+  "reconstructedSourceRawSHA256": "741d64dd4a205f987f67e35102079de03d9bce304e5aad4a7f306c249e9ed2b8",
+  "sourceRemainsUnchanged": true,
+  "completeOriginalRawByteExact": true,
+  "attributeStrideFloat32": 16,
+  "attributeStrideBytes": 64,
+  "cornerCount": 982953,
+  "opaqueCornerCount": 979593,
+  "transparentCornerCount": 3360,
+  "triangles": 327651,
+  "uniqueVertexCount": 676064,
+  "maximumIndex": 676063,
+  "triangleOrderPreserved": true,
+  "drawRangesExact": [
+    {
+      "label": "static-depth-opaque",
+      "startCorner": 0,
+      "countCorners": 979593,
+      "indexByteOffset": 0,
+      "orderedTriangleCornersSHA256": "198380970f6830ab66a08b8ee39a5e0c500a44027c2775032dfaab1e60466be1",
+      "exact": true
+    },
+    {
+      "label": "retained-prefix",
+      "startCorner": 0,
+      "countCorners": 32334,
+      "indexByteOffset": 0,
+      "orderedTriangleCornersSHA256": "c963f3c4fe8cd7c65eb72e8216668d448e36d7f4055dcf047ddab6f6990b6273",
+      "exact": true
+    },
+    {
+      "label": "retained-suffix",
+      "startCorner": 921813,
+      "countCorners": 57780,
+      "indexByteOffset": 3687252,
+      "orderedTriangleCornersSHA256": "2b34124aa74771dd757f5091776ef0b9a4de78aa1f336e883e8cedf02b4bcffc",
+      "exact": true
+    },
+    {
+      "label": "lot00-opaque",
+      "startCorner": 32334,
+      "countCorners": 51351,
+      "indexByteOffset": 129336,
+      "orderedTriangleCornersSHA256": "7efc070afbc2ab6b8350d1e2710cd8aead733306ea6c0cdfec497e61327c5eab",
+      "exact": true
+    },
+    {
+      "label": "lot01-opaque",
+      "startCorner": 83685,
+      "countCorners": 60159,
+      "indexByteOffset": 334740,
+      "orderedTriangleCornersSHA256": "d1ae17322e7c435c14b6574767173d53123149de7e04a7b06f98b21311c28270",
+      "exact": true
+    },
+    {
+      "label": "lot02-opaque",
+      "startCorner": 143844,
+      "countCorners": 47421,
+      "indexByteOffset": 575376,
+      "orderedTriangleCornersSHA256": "1d6c73242448fc2a2e7e1c65afb565ea14f936c3ef8bd2e0541c4b1dd6141ee4",
+      "exact": true
+    },
+    {
+      "label": "lot03-opaque",
+      "startCorner": 191265,
+      "countCorners": 50835,
+      "indexByteOffset": 765060,
+      "orderedTriangleCornersSHA256": "2b8a68a8f34781f930eb1c773022a59edeaab3542fa9bb6be7c7b4cb3d4f2e6e",
+      "exact": true
+    },
+    {
+      "label": "lot04-opaque",
+      "startCorner": 242100,
+      "countCorners": 23607,
+      "indexByteOffset": 968400,
+      "orderedTriangleCornersSHA256": "e3f0e0bda39b111836eaade41a611df25ff1c549a78ab448bed16b389f3ee603",
+      "exact": true
+    },
+    {
+      "label": "lot05-opaque",
+      "startCorner": 265707,
+      "countCorners": 52473,
+      "indexByteOffset": 1062828,
+      "orderedTriangleCornersSHA256": "d21933e5e9700ab16278b5f2d79fe7b56e7817e4f534f603847b06d87d1625f5",
+      "exact": true
+    },
+    {
+      "label": "lot06-opaque",
+      "startCorner": 318180,
+      "countCorners": 44451,
+      "indexByteOffset": 1272720,
+      "orderedTriangleCornersSHA256": "131a50329e7057e5802fc61bdf2726121499ddc20fd47173bd5165e195e18bc4",
+      "exact": true
+    },
+    {
+      "label": "lot07-opaque",
+      "startCorner": 362631,
+      "countCorners": 32205,
+      "indexByteOffset": 1450524,
+      "orderedTriangleCornersSHA256": "7573344596983d8d78b054b64ba10fd9bf28ea55d238d9b1b774ec374cea188b",
+      "exact": true
+    },
+    {
+      "label": "lot08-opaque",
+      "startCorner": 394836,
+      "countCorners": 40749,
+      "indexByteOffset": 1579344,
+      "orderedTriangleCornersSHA256": "32e69a1710fa8614ff26f9da62f68e1a5f5df662100a01fb4976dc146d319538",
+      "exact": true
+    },
+    {
+      "label": "lot09-opaque",
+      "startCorner": 435585,
+      "countCorners": 18291,
+      "indexByteOffset": 1742340,
+      "orderedTriangleCornersSHA256": "8e309b29add4059d060aa08007ff97d3dbb5b8eaa0ed8b8a1123e4d9a6ea9952",
+      "exact": true
+    },
+    {
+      "label": "lot10-opaque",
+      "startCorner": 453876,
+      "countCorners": 41781,
+      "indexByteOffset": 1815504,
+      "orderedTriangleCornersSHA256": "afa269ccd4d1b12530a5bfdc7915a29a2499c201365b81ea64f57f28d6801421",
+      "exact": true
+    },
+    {
+      "label": "lot11-opaque",
+      "startCorner": 495657,
+      "countCorners": 55857,
+      "indexByteOffset": 1982628,
+      "orderedTriangleCornersSHA256": "4e8bdfb8e862ba6bd97d3b98efb0b16a8e30a2d9ea019d0145c8bbc65aa0baf1",
+      "exact": true
+    },
+    {
+      "label": "lot12-opaque",
+      "startCorner": 551514,
+      "countCorners": 49755,
+      "indexByteOffset": 2206056,
+      "orderedTriangleCornersSHA256": "edeaab3f492095eac9fb491a74ca9dce93bbcc0fd649620d415c4b86448881c6",
+      "exact": true
+    },
+    {
+      "label": "lot13-opaque",
+      "startCorner": 601269,
+      "countCorners": 48327,
+      "indexByteOffset": 2405076,
+      "orderedTriangleCornersSHA256": "76444a4f2a280b660cb7ad70f9e56f95e0c2ab1715edfc3852cf069090c79471",
+      "exact": true
+    },
+    {
+      "label": "lot14-opaque",
+      "startCorner": 649596,
+      "countCorners": 53439,
+      "indexByteOffset": 2598384,
+      "orderedTriangleCornersSHA256": "38820df519cdbe8d84ed19c4ab40572c15c4cf66acddfc32b3f0d15b8f212c76",
+      "exact": true
+    },
+    {
+      "label": "lot15-opaque",
+      "startCorner": 703035,
+      "countCorners": 13443,
+      "indexByteOffset": 2812140,
+      "orderedTriangleCornersSHA256": "879ab3fcbc51dca8c985fb1548bd069a65846790549a40ddadf36aeb4e3ee124",
+      "exact": true
+    },
+    {
+      "label": "lot16-opaque",
+      "startCorner": 716478,
+      "countCorners": 66009,
+      "indexByteOffset": 2865912,
+      "orderedTriangleCornersSHA256": "da969502886cffb8a49486deee10e00cc4842fb7598b07c6b7d76e9153d7ea42",
+      "exact": true
+    },
+    {
+      "label": "lot17-opaque",
+      "startCorner": 782487,
+      "countCorners": 29697,
+      "indexByteOffset": 3129948,
+      "orderedTriangleCornersSHA256": "d6888ef66955326a290a75b7443dff1d1abd4a5663083055283307b9b27acb1c",
+      "exact": true
+    },
+    {
+      "label": "lot18-opaque",
+      "startCorner": 812184,
+      "countCorners": 21513,
+      "indexByteOffset": 3248736,
+      "orderedTriangleCornersSHA256": "24dd7bff895acd00265c1be9f85fd4a317ce601ef49c2b47feec15bc123e81fa",
+      "exact": true
+    },
+    {
+      "label": "lot19-opaque",
+      "startCorner": 833697,
+      "countCorners": 20835,
+      "indexByteOffset": 3334788,
+      "orderedTriangleCornersSHA256": "bb06c0088869f2828f83680b7d0fee40cac3665e8f75539c35e03333afe41e76",
+      "exact": true
+    },
+    {
+      "label": "lot20-opaque",
+      "startCorner": 854532,
+      "countCorners": 20295,
+      "indexByteOffset": 3418128,
+      "orderedTriangleCornersSHA256": "2eb90034b105690c11f406cbac6b8296fe548b8a14df8c0453b4a891f11550b3",
+      "exact": true
+    },
+    {
+      "label": "lot21-opaque",
+      "startCorner": 874827,
+      "countCorners": 16041,
+      "indexByteOffset": 3499308,
+      "orderedTriangleCornersSHA256": "d6f0d45e976ca8eac5e5781a5fe875095340ca1818ccab371de6ef0f5c43b1b4",
+      "exact": true
+    },
+    {
+      "label": "lot22-opaque",
+      "startCorner": 890868,
+      "countCorners": 30945,
+      "indexByteOffset": 3563472,
+      "orderedTriangleCornersSHA256": "59a7f61ffbe9dd16a93fc43a7ef780d6953c65f2314a173e30cbfe952a99ce60",
+      "exact": true
+    },
+    {
+      "label": "lot00-glass",
+      "startCorner": 979593,
+      "countCorners": 138,
+      "indexByteOffset": 3918372,
+      "orderedTriangleCornersSHA256": "4ab9fe83b7c723df121180aef434c39745e54c4c7f9db2c61595357a9aaa9a0e",
+      "exact": true
+    },
+    {
+      "label": "lot01-glass",
+      "startCorner": 979731,
+      "countCorners": 78,
+      "indexByteOffset": 3918924,
+      "orderedTriangleCornersSHA256": "2a593dce234733f8febdab09f965fc9cd22b3d739d7c5ac15a1f46691ac0a77e",
+      "exact": true
+    },
+    {
+      "label": "lot02-glass",
+      "startCorner": 979809,
+      "countCorners": 174,
+      "indexByteOffset": 3919236,
+      "orderedTriangleCornersSHA256": "23adb3ab98f654c60d3eb9d718f0f6caf364466e2bc25cf4ff3f465e876e9a76",
+      "exact": true
+    },
+    {
+      "label": "lot03-glass",
+      "startCorner": 979983,
+      "countCorners": 210,
+      "indexByteOffset": 3919932,
+      "orderedTriangleCornersSHA256": "09888925ac5c1d565495c4734fb40e033d095a5c70cb2eb4b7a5b5b54e328361",
+      "exact": true
+    },
+    {
+      "label": "lot04-glass",
+      "startCorner": 980193,
+      "countCorners": 174,
+      "indexByteOffset": 3920772,
+      "orderedTriangleCornersSHA256": "923f213ee8a89a4be1c82677693bbb09422d79586edd39705937b81e6e89f034",
+      "exact": true
+    },
+    {
+      "label": "lot05-glass",
+      "startCorner": 980367,
+      "countCorners": 150,
+      "indexByteOffset": 3921468,
+      "orderedTriangleCornersSHA256": "9021e89bb2b08b0a5bc2c620f5119b7bde444025e8f875022380c5c1d3842308",
+      "exact": true
+    },
+    {
+      "label": "lot06-glass",
+      "startCorner": 980517,
+      "countCorners": 204,
+      "indexByteOffset": 3922068,
+      "orderedTriangleCornersSHA256": "1926b99708d2882cd8c4a2b22f7cde6008f3a1e28535035e15cf81f3a236613b",
+      "exact": true
+    },
+    {
+      "label": "lot07-glass",
+      "startCorner": 980721,
+      "countCorners": 162,
+      "indexByteOffset": 3922884,
+      "orderedTriangleCornersSHA256": "7ff514648fb775ed53a2368973ee40acca238757703ad37dd43c2f10f0b9738e",
+      "exact": true
+    },
+    {
+      "label": "lot08-glass",
+      "startCorner": 980883,
+      "countCorners": 204,
+      "indexByteOffset": 3923532,
+      "orderedTriangleCornersSHA256": "088ea8105fc72b1b8e308665efb6f738f0baeb6e9f33bdc25638dabb7ac7d896",
+      "exact": true
+    },
+    {
+      "label": "lot09-glass",
+      "startCorner": 981087,
+      "countCorners": 150,
+      "indexByteOffset": 3924348,
+      "orderedTriangleCornersSHA256": "e1df5c24ffc5da6fa9611abd21a0f8546ce0f8b1b1fdd64d5c3289b7fba6b386",
+      "exact": true
+    },
+    {
+      "label": "lot10-glass",
+      "startCorner": 981237,
+      "countCorners": 180,
+      "indexByteOffset": 3924948,
+      "orderedTriangleCornersSHA256": "b483f442cdce5a7a77197f95735692c9c696df1fd6f04e17c171ffc054663013",
+      "exact": true
+    },
+    {
+      "label": "lot11-glass",
+      "startCorner": 981417,
+      "countCorners": 150,
+      "indexByteOffset": 3925668,
+      "orderedTriangleCornersSHA256": "9c7df25eb36ff7a078f5d0f55543016b952d1c151d4fb64b9c524f8205902de9",
+      "exact": true
+    },
+    {
+      "label": "lot12-glass",
+      "startCorner": 981567,
+      "countCorners": 234,
+      "indexByteOffset": 3926268,
+      "orderedTriangleCornersSHA256": "a8e7c03d767d99bdcf9e74ec020b590327e14ab48bd2a61f24f9d7f37cd23d10",
+      "exact": true
+    },
+    {
+      "label": "lot13-glass",
+      "startCorner": 981801,
+      "countCorners": 78,
+      "indexByteOffset": 3927204,
+      "orderedTriangleCornersSHA256": "6a1a808b3330c6412690d276ebf378787bd07f353efa0ce34070da76d7a2f952",
+      "exact": true
+    },
+    {
+      "label": "lot14-glass",
+      "startCorner": 981879,
+      "countCorners": 204,
+      "indexByteOffset": 3927516,
+      "orderedTriangleCornersSHA256": "4ef5d3a782f27315fbd326222429b0bb417e9f39f778c7a9d8bcbaf390f1857a",
+      "exact": true
+    },
+    {
+      "label": "lot15-glass",
+      "startCorner": 982083,
+      "countCorners": 78,
+      "indexByteOffset": 3928332,
+      "orderedTriangleCornersSHA256": "bb7702933d3c4dcc63ae0a60b794c842fb54227fd9700ac911cf99cbb62e4994",
+      "exact": true
+    },
+    {
+      "label": "lot16-glass",
+      "startCorner": 982161,
+      "countCorners": 174,
+      "indexByteOffset": 3928644,
+      "orderedTriangleCornersSHA256": "d2d1e54faacbf6aedf5dde79694997fbdf9372aeb418eff48c5ff56ee30d28e7",
+      "exact": true
+    },
+    {
+      "label": "lot17-glass",
+      "startCorner": 982335,
+      "countCorners": 150,
+      "indexByteOffset": 3929340,
+      "orderedTriangleCornersSHA256": "596b30ccd9968354f797a4bbcddaee855e501df0bca2e82fa07524a1a931f0ed",
+      "exact": true
+    },
+    {
+      "label": "lot18-glass",
+      "startCorner": 982485,
+      "countCorners": 84,
+      "indexByteOffset": 3929940,
+      "orderedTriangleCornersSHA256": "23a16eedddabd1d79d097b4a96f1cf7b2e7582e741fa1751c47014e80dc2f6fa",
+      "exact": true
+    },
+    {
+      "label": "lot19-glass",
+      "startCorner": 982569,
+      "countCorners": 54,
+      "indexByteOffset": 3930276,
+      "orderedTriangleCornersSHA256": "50b17447487a072e0d5d462292d91a869b6cd888727e4562a49bf6fdef3be8eb",
+      "exact": true
+    },
+    {
+      "label": "lot20-glass",
+      "startCorner": 982623,
+      "countCorners": 114,
+      "indexByteOffset": 3930492,
+      "orderedTriangleCornersSHA256": "745b0a36d4378d3dc498546d47ada408de1c6b61158bb3a5fb8f57124b84906d",
+      "exact": true
+    },
+    {
+      "label": "lot21-glass",
+      "startCorner": 982737,
+      "countCorners": 78,
+      "indexByteOffset": 3930948,
+      "orderedTriangleCornersSHA256": "2f26c3e1d45f8e454a146bd894b03cb4b979fdbbef2ee4b0764a69f9d8e4d835",
+      "exact": true
+    },
+    {
+      "label": "lot22-glass",
+      "startCorner": 982815,
+      "countCorners": 138,
+      "indexByteOffset": 3931260,
+      "orderedTriangleCornersSHA256": "5b07d6657a8d5492203139a8c12f829669fcad18dc99101aec5eb0ef7eb47bb3",
+      "exact": true
+    }
+  ],
+  "sourceVertexBytes": 62908992,
+  "runtimeVertexBytes": 43268096,
+  "runtimeIndexBytes": 3931812,
+  "runtimeGeometryBytes": 47199908,
+  "runtimeMemorySavedBytes": 15709084,
+  "runtimeMemorySavedFraction": 0.2497112654419896,
+  "sourceGzipBytes": 5799343,
+  "indexedGzipBytes": 6413848,
+  "sourceRawBytes": 62909008,
+  "indexedRawBytes": 47199928,
+  "sourceModuleSHA256": "b64616ff25c90d8df8c91b586768c78cff8902396cab162192008d6c8eb823e0",
+  "physicalGIAuthoringSource": "The original edge-scene.bin.gz file remains unchanged and is the source of all existing mixed-ground exact physical provenance. The indexed stream expands bit-identically, including all opacity/material flags and order; no physical re-bake or geometry change. Keep the old asset in the repository, but runtime fetches only indexed payload.",
+  "sourceMixedGroundReportSHA256": "efe6e6f443a3d7327129f1757dca848dbc7c61a1001ab9ae19e44a9bcde3ed8f",
+  "research": [
+    "https://registry.khronos.org/webgl/specs/latest/2.0/",
+    "https://wikis.khronos.org/opengl/Vertex_Array_Objects",
+    "https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/WebGL_best_practices",
+    "https://developer.mozilla.org/en-US/docs/Web/API/WebGLRenderingContext/drawElements"
+  ],
+  "runtimeModuleSHA256": "749002ef7293e699d10d54559776ac060eab99ee23ed4d5c35bc84e45bfa4570"
+}
