@@ -1,0 +1,410 @@
+{
+  "candidate": "b8c3ba7eeb3c78b6f71ab07a4cdf38e4e6716f10",
+  "run": 53189794128,
+  "job": 164712277957,
+  "result": {
+    "seconds": 600.2179999999998,
+    "distanceMetres": 414.7528705832751,
+    "goals": [
+      [
+        0,
+        21,
+        23.95,
+        4.38
+      ],
+      [
+        1,
+        54,
+        23.95,
+        13.64
+      ],
+      [
+        2,
+        32,
+        23.95,
+        46.06
+      ],
+      [
+        3,
+        12,
+        23.95,
+        55.02
+      ],
+      [
+        4,
+        1,
+        23.95,
+        58.2
+      ],
+      [
+        5,
+        1,
+        8,
+        67.28
+      ],
+      [
+        6,
+        1,
+        -12,
+        74.05
+      ],
+      [
+        7,
+        1,
+        8,
+        416.17
+      ],
+      [
+        8,
+        1,
+        23.95,
+        423.41
+      ],
+      [
+        9,
+        40,
+        23.95,
+        474.39
+      ],
+      [
+        10,
+        21,
+        23.95,
+        489.19
+      ],
+      [
+        11,
+        54,
+        23.95,
+        499.88
+      ],
+      [
+        12,
+        32,
+        23.95,
+        523.26
+      ],
+      [
+        13,
+        12,
+        23.95,
+        532.33
+      ],
+      [
+        14,
+        1,
+        23.95,
+        535.67
+      ],
+      [
+        15,
+        1,
+        8,
+        543.31
+      ],
+      [
+        16,
+        1,
+        -12,
+        549.58
+      ],
+      [
+        17,
+        1,
+        8,
+        565.19
+      ],
+      [
+        18,
+        1,
+        23.95,
+        570.83
+      ],
+      [
+        19,
+        40,
+        23.95,
+        597.3
+      ]
+    ],
+    "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "playing": true,
+    "contextLoss": [],
+    "pageErrors": [],
+    "httpErrors": [],
+    "simulationWalkSeconds": 341.02740000003763,
+    "audioReady": 47,
+    "audioExpected": 47
+  },
+  "earlierIdenticalDayRuntimeWitness": {
+    "candidate": "19bf3ba81d5cd804c7c7ca697943327052155c91",
+    "run": 53189256725,
+    "result": {
+      "seconds": 600.156,
+      "distanceMetres": 787.5116653107533,
+      "goals": [
+        [
+          0,
+          21,
+          23.95,
+          2.89
+        ],
+        [
+          1,
+          54,
+          23.95,
+          12.23
+        ],
+        [
+          2,
+          32,
+          23.95,
+          44.23
+        ],
+        [
+          3,
+          12,
+          23.95,
+          54.38
+        ],
+        [
+          4,
+          1,
+          23.95,
+          58.26
+        ],
+        [
+          5,
+          1,
+          8,
+          67.97
+        ],
+        [
+          6,
+          1,
+          -12,
+          74.16
+        ],
+        [
+          7,
+          1,
+          8,
+          93.16
+        ],
+        [
+          8,
+          1,
+          23.95,
+          99.42
+        ],
+        [
+          9,
+          40,
+          23.95,
+          113.62
+        ],
+        [
+          10,
+          21,
+          23.95,
+          128.83
+        ],
+        [
+          11,
+          54,
+          23.95,
+          142.39
+        ],
+        [
+          12,
+          32,
+          23.95,
+          164.45
+        ],
+        [
+          13,
+          12,
+          23.95,
+          175.42
+        ],
+        [
+          14,
+          1,
+          23.95,
+          179.67
+        ],
+        [
+          15,
+          1,
+          8,
+          187.58
+        ],
+        [
+          16,
+          1,
+          -12,
+          194.09
+        ],
+        [
+          17,
+          1,
+          8,
+          220.89
+        ],
+        [
+          18,
+          1,
+          23.95,
+          227.08
+        ],
+        [
+          19,
+          40,
+          23.95,
+          240.2
+        ],
+        [
+          20,
+          21,
+          23.95,
+          256.56
+        ],
+        [
+          21,
+          54,
+          23.95,
+          268.39
+        ],
+        [
+          22,
+          32,
+          23.95,
+          288.34
+        ],
+        [
+          23,
+          12,
+          23.95,
+          298.55
+        ],
+        [
+          24,
+          1,
+          23.95,
+          302.53
+        ],
+        [
+          25,
+          1,
+          8,
+          308.69
+        ],
+        [
+          26,
+          1,
+          -12,
+          315.09
+        ],
+        [
+          27,
+          1,
+          8,
+          346.09
+        ],
+        [
+          28,
+          1,
+          23.95,
+          351.78
+        ],
+        [
+          29,
+          40,
+          23.95,
+          365.94
+        ],
+        [
+          30,
+          21,
+          23.95,
+          388.14
+        ],
+        [
+          31,
+          54,
+          23.95,
+          408.61
+        ],
+        [
+          32,
+          32,
+          23.95,
+          447.75
+        ],
+        [
+          33,
+          12,
+          23.95,
+          464.86
+        ],
+        [
+          34,
+          1,
+          23.95,
+          470.7
+        ],
+        [
+          35,
+          1,
+          8,
+          477.3
+        ],
+        [
+          36,
+          1,
+          -12,
+          528.81
+        ]
+      ],
+      "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "playing": true,
+      "contextLoss": [],
+      "pageErrors": [],
+      "httpErrors": [],
+      "simulationWalkSeconds": 374.632000000044,
+      "audioReady": 47,
+      "audioExpected": 47
+    }
+  },
+  "routeStagnationDiagnosis": {
+    "positionZ": -2.251686736035756,
+    "object": "Commercial delivery LCT | parked kerbside, noon round",
+    "colliderIndex": 623,
+    "placementIndex": 362,
+    "model": "ky-delivery",
+    "actualWorldBBox": [
+      [
+        1.01343262,
+        0.026,
+        -2.05004883
+      ],
+      [
+        3.22656738,
+        2.44225977,
+        3.05004883
+      ]
+    ],
+    "collider": [
+      2.12,
+      0.5,
+      2.193,
+      5.08,
+      2.442,
+      0.026
+    ],
+    "playerRadius": 0.21,
+    "cause": "test controller steered into actual parked van; physical bbox matches collider within ~1cm, z=-2.25 is correct contact with the visible truck. No graphics or gameplay crash; route subsequently recovered. Improve test avoidance, do not remove real collider.",
+    "technicalGate": "PASS 600s; scoped stability, not claim unobstructed autonomous route"
+  },
+  "release": "gh-pages CAS accepted from R18 to exact R19b; live HTTPS verification pending."
+}
