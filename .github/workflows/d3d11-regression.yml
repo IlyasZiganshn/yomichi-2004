@@ -1,0 +1,89 @@
+name: D3D11 startup regression
+on:
+  push:
+    branches: ['qa/windows-d3d11-r12']
+permissions:
+  contents: read
+jobs:
+  startup:
+    runs-on: windows-latest
+    timeout-minutes: 18
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - label: R11-control
+            ref: 0d55612de1907c9bf68aa2e142c7f2d95cadd38f
+          - label: R12
+            ref: bb41458486f28d9dc6804dc630b1c0b0131163c7
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ matrix.ref }}
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Chromium test driver
+        shell: pwsh
+        run: |
+          python -m pip install playwright
+          python -m playwright install chromium
+      - name: Run actual startup using Windows D3D11 WARP
+        shell: pwsh
+        env:
+          DEBUG: pw:browser
+        run: |
+          @'
+          import json, os, threading, time, traceback, http.server
+          from playwright.sync_api import sync_playwright
+          class Quiet(http.server.SimpleHTTPRequestHandler):
+              def log_message(self, fmt, *args):
+                  if self.responses and (len(args)>1 and str(args[1]) not in ('200','304','206')): print(fmt % args, flush=True)
+          server=http.server.ThreadingHTTPServer(('127.0.0.1',0),Quiet)
+          threading.Thread(target=server.serve_forever,daemon=True).start()
+          url='http://127.0.0.1:%s/'%server.server_port
+          failed=False
+          with sync_playwright() as p:
+              browser=p.chromium.launch(headless=True,args=['--use-gl=angle','--use-angle=d3d11-warp','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--enable-logging=stderr','--v=0'])
+              cdp=browser.new_browser_cdp_session()
+              gpu=cdp.send('SystemInfo.getInfo')
+              print('GPU '+json.dumps(gpu),flush=True)
+              for mode in ('','evening/','night/'):
+                  page=browser.new_page(viewport={'width':640,'height':400})
+                  page.add_init_script("""window.__gpuTest=[]; for (const type of ['webglcontextlost','webglcontextcreationerror','webglcontextrestored']) document.addEventListener(type,e=>{window.__gpuTest.push({type,status:e.statusMessage||''});console.error(type,e.statusMessage||'');},true);""")
+                  page.on('console',lambda m: print('console',m.type,m.text[:5000],flush=True) if m.type in ('error','warning') else None)
+                  page.on('pageerror',lambda e: print('pageerror',str(e),flush=True))
+                  try:
+                      page.goto(url+mode,wait_until='domcontentloaded',timeout=60000)
+                      start=time.time()
+                      while time.time()-start<240:
+                          status=page.locator('#status').inner_text(timeout=10000)
+                          button=page.locator('#start').inner_text(timeout=10000)
+                          if 'Начать прогулку' in button and page.locator('#start').is_enabled(): break
+                          if 'Повторить загрузку' in button: raise RuntimeError('startup failed: '+status)
+                          page.wait_for_timeout(1000)
+                      else: raise RuntimeError('startup timeout: '+status)
+                      renderer=page.evaluate("""()=>{const gl=document.querySelector('#world').getContext('webgl2');if(!gl)return null;const ext=gl.getExtension('WEBGL_debug_renderer_info');return {renderer:ext?gl.getParameter(ext.UNMASKED_RENDERER_WEBGL):gl.getParameter(gl.RENDERER),version:gl.getParameter(gl.VERSION),lost:gl.isContextLost(),error:gl.getError()}}""")
+                      print('mode',mode or 'day','renderer',renderer,flush=True)
+                      assert renderer and 'Direct3D11' in renderer['renderer'] and not renderer['lost'] and renderer['error']==0, 'not successful actual ANGLE D3D11'
+                      page.locator('#start').click()
+                      page.wait_for_timeout(1500)
+                      assert page.locator('#hud').is_visible(),'HUD not visible'
+                      page.keyboard.down('w')
+                      page.wait_for_timeout(1200)
+                      page.keyboard.up('w')
+                      print('PASS',mode or 'day',page.evaluate('window.__gpuTest'),flush=True)
+                      assert not any(x['type']!='webglcontextrestored' for x in page.evaluate('window.__gpuTest')), 'context lost'
+                  except Exception as e:
+                      failed=True
+                      print('FAIL',mode or 'day',str(e),flush=True)
+                      try: print('EVENTS',page.evaluate('window.__gpuTest'),flush=True)
+                      except: pass
+                  finally: page.close()
+              browser.close()
+          server.shutdown()
+          if failed: raise SystemExit(1)
+          '@ | Set-Content -Encoding UTF8 d3d11_test.py
+          python -u d3d11_test.py
