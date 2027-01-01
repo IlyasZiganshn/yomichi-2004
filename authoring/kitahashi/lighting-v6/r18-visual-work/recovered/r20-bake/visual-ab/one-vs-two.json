@@ -1,0 +1,44 @@
+{
+  "apartments.png": {
+    "meanAbsDN": 0.0008190104166666667,
+    "P99DN": 0.0,
+    "maxDN": 7.0,
+    "fractionGt3DN": 1.5625e-05
+  },
+  "cafe.png": {
+    "meanAbsDN": 0.00033072916666666667,
+    "P99DN": 0.0,
+    "maxDN": 19.0,
+    "fractionGt3DN": 7.8125e-06
+  },
+  "gate.png": {
+    "meanAbsDN": 0.0006080729166666667,
+    "P99DN": 0.0,
+    "maxDN": 7.0,
+    "fractionGt3DN": 5.208333333333333e-06
+  },
+  "kiosk.png": {
+    "meanAbsDN": 0.0020690104166666665,
+    "P99DN": 0.0,
+    "maxDN": 21.0,
+    "fractionGt3DN": 0.00012239583333333332
+  },
+  "north.png": {
+    "meanAbsDN": 0.00018489583333333333,
+    "P99DN": 0.0,
+    "maxDN": 10.0,
+    "fractionGt3DN": 1.171875e-05
+  },
+  "rain-gutter-front.png": {
+    "meanAbsDN": 0.00042708333333333335,
+    "P99DN": 0.0,
+    "maxDN": 5.0,
+    "fractionGt3DN": 3.90625e-06
+  },
+  "rain-wall-close.png": {
+    "meanAbsDN": 3.255208333333333e-05,
+    "P99DN": 0.0,
+    "maxDN": 2.0,
+    "fractionGt3DN": 0.0
+  }
+}

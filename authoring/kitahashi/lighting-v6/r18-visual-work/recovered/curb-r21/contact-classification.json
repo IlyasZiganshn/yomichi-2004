@@ -1,0 +1,24 @@
+{
+  "strictPairs": 303,
+  "classifiedSubstrateContacts": 303,
+  "unclassified": [],
+  "sourceGroundIDCounts": {
+    "10059": 24,
+    "10058": 68,
+    "11336": 64,
+    "10060": 32,
+    "10050": 24,
+    "10061": 56,
+    "10051": 12,
+    "10052": 6,
+    "10056": 6,
+    "10053": 6,
+    "11337": 3,
+    "10055": 2
+  },
+  "geometryYRange": [
+    -0.012344156180962528,
+    0.034856657261159614
+  ],
+  "scope": "All strict source intersections are intentionally buried lower ground contacts; top clearance 10um. Need actual visual and fresh light. No new native top triangle overlap."
+}

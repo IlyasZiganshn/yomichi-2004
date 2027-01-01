@@ -1,0 +1,2033 @@
+{
+  "faces": 282,
+  "bottomEmbedM": 0.002,
+  "topClearanceM": 1e-05,
+  "sourceGeometrySHA256": "82896e06a00b4c04fbf699acbfcdc110d3df520a1e7d1689a1327e684639e343",
+  "topComponentIds": [
+    [
+      178695,
+      178696,
+      178701,
+      178702,
+      178707,
+      178708
+    ],
+    [
+      179019,
+      179020,
+      179025,
+      179026,
+      179031,
+      179032,
+      179037,
+      179038,
+      179043,
+      179044
+    ]
+  ],
+  "sourceNativeMaps": {
+    "7-c.webp": "f22f8dc95b7d80994a82a840181719365a6f01040135d6d687a77d51b521b391",
+    "7-n.webp": "cc453c2b0bd718b0d48d11b1e15e7864ef7dc2507d4798da5272e02f2f648169"
+  },
+  "nativeColorMean": [
+    0.4694,
+    0.4321,
+    0.3559
+  ],
+  "nativeVertexColorSRGB": [
+    0.4666666666666667,
+    0.4588235294117647,
+    0.4235294117647059
+  ],
+  "faceSource": [
+    {
+      "topTriangle": 178695,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178695,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178695,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178695,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178695,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178695,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178695,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178695,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178695,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178695,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178695,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178695,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178695,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178695,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178696,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178696,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178696,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178696,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178696,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178696,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178696,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178696,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178696,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178696,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178696,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178696,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178696,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178696,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178701,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178701,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178701,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178701,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178701,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178701,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178701,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178701,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178701,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178701,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178701,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178701,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178701,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178701,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178702,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178702,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178702,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178702,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178702,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178702,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178702,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178702,
+      "groundTriangleIds": [
+        10061,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 178702,
+      "groundTriangleIds": [
+        10061,
+        10060
+      ]
+    },
+    {
+      "topTriangle": 178702,
+      "groundTriangleIds": [
+        10061,
+        10060
+      ]
+    },
+    {
+      "topTriangle": 178702,
+      "groundTriangleIds": [
+        10060,
+        10060
+      ]
+    },
+    {
+      "topTriangle": 178702,
+      "groundTriangleIds": [
+        10060,
+        10060
+      ]
+    },
+    {
+      "topTriangle": 178702,
+      "groundTriangleIds": [
+        10060,
+        10060
+      ]
+    },
+    {
+      "topTriangle": 178702,
+      "groundTriangleIds": [
+        10060,
+        10060
+      ]
+    },
+    {
+      "topTriangle": 178707,
+      "groundTriangleIds": [
+        10061,
+        10060
+      ]
+    },
+    {
+      "topTriangle": 178707,
+      "groundTriangleIds": [
+        10061,
+        10060
+      ]
+    },
+    {
+      "topTriangle": 178707,
+      "groundTriangleIds": [
+        10060,
+        10060
+      ]
+    },
+    {
+      "topTriangle": 178707,
+      "groundTriangleIds": [
+        10060,
+        10060
+      ]
+    },
+    {
+      "topTriangle": 178707,
+      "groundTriangleIds": [
+        10060,
+        10060
+      ]
+    },
+    {
+      "topTriangle": 178707,
+      "groundTriangleIds": [
+        10060,
+        10060
+      ]
+    },
+    {
+      "topTriangle": 178707,
+      "groundTriangleIds": [
+        10060,
+        10060
+      ]
+    },
+    {
+      "topTriangle": 178707,
+      "groundTriangleIds": [
+        10060,
+        10060
+      ]
+    },
+    {
+      "topTriangle": 178707,
+      "groundTriangleIds": [
+        10060,
+        10060
+      ]
+    },
+    {
+      "topTriangle": 178707,
+      "groundTriangleIds": [
+        10060,
+        10060
+      ]
+    },
+    {
+      "topTriangle": 178707,
+      "groundTriangleIds": [
+        10060,
+        10060
+      ]
+    },
+    {
+      "topTriangle": 178707,
+      "groundTriangleIds": [
+        10060,
+        10060
+      ]
+    },
+    {
+      "topTriangle": 178708,
+      "groundTriangleIds": [
+        10060,
+        10060
+      ]
+    },
+    {
+      "topTriangle": 178708,
+      "groundTriangleIds": [
+        10060,
+        10060
+      ]
+    },
+    {
+      "topTriangle": 178708,
+      "groundTriangleIds": [
+        10060,
+        10060
+      ]
+    },
+    {
+      "topTriangle": 178708,
+      "groundTriangleIds": [
+        10060,
+        10060
+      ]
+    },
+    {
+      "topTriangle": 178708,
+      "groundTriangleIds": [
+        10060,
+        10060
+      ]
+    },
+    {
+      "topTriangle": 178708,
+      "groundTriangleIds": [
+        10060,
+        10060
+      ]
+    },
+    {
+      "topTriangle": 178708,
+      "groundTriangleIds": [
+        10060,
+        10060
+      ]
+    },
+    {
+      "topTriangle": 178708,
+      "groundTriangleIds": [
+        10060,
+        10060
+      ]
+    },
+    {
+      "topTriangle": 178708,
+      "groundTriangleIds": [
+        10060,
+        10060
+      ]
+    },
+    {
+      "topTriangle": 178708,
+      "groundTriangleIds": [
+        10060,
+        10060
+      ]
+    },
+    {
+      "topTriangle": 178708,
+      "groundTriangleIds": [
+        10060,
+        10060
+      ]
+    },
+    {
+      "topTriangle": 178708,
+      "groundTriangleIds": [
+        10060,
+        10060
+      ]
+    },
+    {
+      "topTriangle": 178708,
+      "groundTriangleIds": [
+        10060,
+        10060
+      ]
+    },
+    {
+      "topTriangle": 178708,
+      "groundTriangleIds": [
+        10060,
+        10060
+      ]
+    },
+    {
+      "topTriangle": 179019,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179019,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179019,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179019,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179019,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179019,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179019,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179019,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179019,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179019,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179019,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179019,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179019,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179019,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179019,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179019,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179019,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179019,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179019,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179019,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179020,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179020,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179020,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179020,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179020,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179020,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179020,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179020,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179020,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179020,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179020,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179020,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179020,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179020,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179020,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179020,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179020,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179020,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179020,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179020,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179025,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179025,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179025,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179025,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179025,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179025,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179025,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179025,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179025,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179025,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179025,
+      "groundTriangleIds": [
+        11336,
+        11337
+      ]
+    },
+    {
+      "topTriangle": 179025,
+      "groundTriangleIds": [
+        11336,
+        11337
+      ]
+    },
+    {
+      "topTriangle": 179025,
+      "groundTriangleIds": [
+        11337,
+        10051
+      ]
+    },
+    {
+      "topTriangle": 179025,
+      "groundTriangleIds": [
+        11337,
+        10051
+      ]
+    },
+    {
+      "topTriangle": 179025,
+      "groundTriangleIds": [
+        10051,
+        10051
+      ]
+    },
+    {
+      "topTriangle": 179025,
+      "groundTriangleIds": [
+        10051,
+        10051
+      ]
+    },
+    {
+      "topTriangle": 179025,
+      "groundTriangleIds": [
+        10051,
+        10051
+      ]
+    },
+    {
+      "topTriangle": 179025,
+      "groundTriangleIds": [
+        10051,
+        10051
+      ]
+    },
+    {
+      "topTriangle": 179025,
+      "groundTriangleIds": [
+        10051,
+        10050
+      ]
+    },
+    {
+      "topTriangle": 179025,
+      "groundTriangleIds": [
+        10051,
+        10050
+      ]
+    },
+    {
+      "topTriangle": 179026,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179026,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179026,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179026,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179026,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179026,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179026,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179026,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179026,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179026,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179026,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179026,
+      "groundTriangleIds": [
+        11336,
+        11336
+      ]
+    },
+    {
+      "topTriangle": 179026,
+      "groundTriangleIds": [
+        11336,
+        10051
+      ]
+    },
+    {
+      "topTriangle": 179026,
+      "groundTriangleIds": [
+        11336,
+        10051
+      ]
+    },
+    {
+      "topTriangle": 179026,
+      "groundTriangleIds": [
+        10051,
+        10051
+      ]
+    },
+    {
+      "topTriangle": 179026,
+      "groundTriangleIds": [
+        10051,
+        10051
+      ]
+    },
+    {
+      "topTriangle": 179026,
+      "groundTriangleIds": [
+        10051,
+        10050
+      ]
+    },
+    {
+      "topTriangle": 179026,
+      "groundTriangleIds": [
+        10051,
+        10050
+      ]
+    },
+    {
+      "topTriangle": 179026,
+      "groundTriangleIds": [
+        10050,
+        10050
+      ]
+    },
+    {
+      "topTriangle": 179026,
+      "groundTriangleIds": [
+        10050,
+        10050
+      ]
+    },
+    {
+      "topTriangle": 179031,
+      "groundTriangleIds": [
+        10050,
+        10050
+      ]
+    },
+    {
+      "topTriangle": 179031,
+      "groundTriangleIds": [
+        10050,
+        10050
+      ]
+    },
+    {
+      "topTriangle": 179031,
+      "groundTriangleIds": [
+        10050,
+        10050
+      ]
+    },
+    {
+      "topTriangle": 179031,
+      "groundTriangleIds": [
+        10050,
+        10050
+      ]
+    },
+    {
+      "topTriangle": 179031,
+      "groundTriangleIds": [
+        10050,
+        10050
+      ]
+    },
+    {
+      "topTriangle": 179031,
+      "groundTriangleIds": [
+        10050,
+        10050
+      ]
+    },
+    {
+      "topTriangle": 179031,
+      "groundTriangleIds": [
+        10050,
+        10050
+      ]
+    },
+    {
+      "topTriangle": 179031,
+      "groundTriangleIds": [
+        10050,
+        10050
+      ]
+    },
+    {
+      "topTriangle": 179031,
+      "groundTriangleIds": [
+        10050,
+        10053
+      ]
+    },
+    {
+      "topTriangle": 179031,
+      "groundTriangleIds": [
+        10050,
+        10053
+      ]
+    },
+    {
+      "topTriangle": 179031,
+      "groundTriangleIds": [
+        10053,
+        10052
+      ]
+    },
+    {
+      "topTriangle": 179031,
+      "groundTriangleIds": [
+        10053,
+        10052
+      ]
+    },
+    {
+      "topTriangle": 179031,
+      "groundTriangleIds": [
+        10052,
+        10056
+      ]
+    },
+    {
+      "topTriangle": 179031,
+      "groundTriangleIds": [
+        10052,
+        10056
+      ]
+    },
+    {
+      "topTriangle": 179031,
+      "groundTriangleIds": [
+        10056,
+        10059
+      ]
+    },
+    {
+      "topTriangle": 179031,
+      "groundTriangleIds": [
+        10056,
+        10059
+      ]
+    },
+    {
+      "topTriangle": 179031,
+      "groundTriangleIds": [
+        10059,
+        10059
+      ]
+    },
+    {
+      "topTriangle": 179031,
+      "groundTriangleIds": [
+        10059,
+        10059
+      ]
+    },
+    {
+      "topTriangle": 179031,
+      "groundTriangleIds": [
+        10059,
+        10059
+      ]
+    },
+    {
+      "topTriangle": 179031,
+      "groundTriangleIds": [
+        10059,
+        10059
+      ]
+    },
+    {
+      "topTriangle": 179032,
+      "groundTriangleIds": [
+        10050,
+        10050
+      ]
+    },
+    {
+      "topTriangle": 179032,
+      "groundTriangleIds": [
+        10050,
+        10050
+      ]
+    },
+    {
+      "topTriangle": 179032,
+      "groundTriangleIds": [
+        10050,
+        10050
+      ]
+    },
+    {
+      "topTriangle": 179032,
+      "groundTriangleIds": [
+        10050,
+        10050
+      ]
+    },
+    {
+      "topTriangle": 179032,
+      "groundTriangleIds": [
+        10050,
+        10050
+      ]
+    },
+    {
+      "topTriangle": 179032,
+      "groundTriangleIds": [
+        10050,
+        10050
+      ]
+    },
+    {
+      "topTriangle": 179032,
+      "groundTriangleIds": [
+        10050,
+        10050
+      ]
+    },
+    {
+      "topTriangle": 179032,
+      "groundTriangleIds": [
+        10050,
+        10050
+      ]
+    },
+    {
+      "topTriangle": 179032,
+      "groundTriangleIds": [
+        10050,
+        10053
+      ]
+    },
+    {
+      "topTriangle": 179032,
+      "groundTriangleIds": [
+        10050,
+        10053
+      ]
+    },
+    {
+      "topTriangle": 179032,
+      "groundTriangleIds": [
+        10053,
+        10052
+      ]
+    },
+    {
+      "topTriangle": 179032,
+      "groundTriangleIds": [
+        10053,
+        10052
+      ]
+    },
+    {
+      "topTriangle": 179032,
+      "groundTriangleIds": [
+        10052,
+        10056
+      ]
+    },
+    {
+      "topTriangle": 179032,
+      "groundTriangleIds": [
+        10052,
+        10056
+      ]
+    },
+    {
+      "topTriangle": 179032,
+      "groundTriangleIds": [
+        10056,
+        10059
+      ]
+    },
+    {
+      "topTriangle": 179032,
+      "groundTriangleIds": [
+        10056,
+        10059
+      ]
+    },
+    {
+      "topTriangle": 179032,
+      "groundTriangleIds": [
+        10059,
+        10059
+      ]
+    },
+    {
+      "topTriangle": 179032,
+      "groundTriangleIds": [
+        10059,
+        10059
+      ]
+    },
+    {
+      "topTriangle": 179032,
+      "groundTriangleIds": [
+        10059,
+        10059
+      ]
+    },
+    {
+      "topTriangle": 179032,
+      "groundTriangleIds": [
+        10059,
+        10059
+      ]
+    },
+    {
+      "topTriangle": 179037,
+      "groundTriangleIds": [
+        10059,
+        10059
+      ]
+    },
+    {
+      "topTriangle": 179037,
+      "groundTriangleIds": [
+        10059,
+        10059
+      ]
+    },
+    {
+      "topTriangle": 179037,
+      "groundTriangleIds": [
+        10059,
+        10059
+      ]
+    },
+    {
+      "topTriangle": 179037,
+      "groundTriangleIds": [
+        10059,
+        10059
+      ]
+    },
+    {
+      "topTriangle": 179037,
+      "groundTriangleIds": [
+        10059,
+        10059
+      ]
+    },
+    {
+      "topTriangle": 179037,
+      "groundTriangleIds": [
+        10059,
+        10059
+      ]
+    },
+    {
+      "topTriangle": 179037,
+      "groundTriangleIds": [
+        10059,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179037,
+      "groundTriangleIds": [
+        10059,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179037,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179037,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179037,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179037,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179037,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179037,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179037,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179037,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179037,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179037,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179037,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179037,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179038,
+      "groundTriangleIds": [
+        10059,
+        10059
+      ]
+    },
+    {
+      "topTriangle": 179038,
+      "groundTriangleIds": [
+        10059,
+        10059
+      ]
+    },
+    {
+      "topTriangle": 179038,
+      "groundTriangleIds": [
+        10059,
+        10059
+      ]
+    },
+    {
+      "topTriangle": 179038,
+      "groundTriangleIds": [
+        10059,
+        10059
+      ]
+    },
+    {
+      "topTriangle": 179038,
+      "groundTriangleIds": [
+        10059,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179038,
+      "groundTriangleIds": [
+        10059,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179038,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179038,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179038,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179038,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179038,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179038,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179038,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179038,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179038,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179038,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179038,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179038,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179038,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179038,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179043,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179043,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179043,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179043,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179043,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179043,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179043,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179043,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179043,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179043,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179043,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179043,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179043,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179043,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179043,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179043,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179043,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179043,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179043,
+      "groundTriangleIds": [
+        10058,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 179043,
+      "groundTriangleIds": [
+        10058,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 179044,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179044,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179044,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179044,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179044,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179044,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179044,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179044,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179044,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179044,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179044,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179044,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179044,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179044,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179044,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179044,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179044,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179044,
+      "groundTriangleIds": [
+        10058,
+        10058
+      ]
+    },
+    {
+      "topTriangle": 179044,
+      "groundTriangleIds": [
+        10058,
+        10061
+      ]
+    },
+    {
+      "topTriangle": 179044,
+      "groundTriangleIds": [
+        10058,
+        10061
+      ]
+    }
+  ],
+  "bounds": [
+    [
+      -6.417709827423096,
+      -0.013494391925632954,
+      -41.95011901855469
+    ],
+    [
+      1.6596499681472778,
+      0.04998999834060669,
+      -40.533260345458984
+    ]
+  ],
+  "rawSHA256": "7bf6a9a96b9736c9b9c8c20ccd4f53de212db11db94f7bcda9413085d631658c",
+  "gzipSHA256": "85b3eb8d7a0dd6ef670db4fe86fe6c5f89274b2f198a44916e95686a0ffeffa8",
+  "scope": "offline source exact exposed return geometry only; retain top triangles/UV, no visible coplanar overlap expected, actual source crossing + visual check + lighting required"
+}

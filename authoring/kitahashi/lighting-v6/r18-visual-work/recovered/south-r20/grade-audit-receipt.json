@@ -1,0 +1,1004 @@
+{
+  "western residential loop close": {
+    "status": "REJECTED source seam/height needs actual join treatment",
+    "samplesFail": 1129,
+    "triangles": 18270,
+    "maxPenetrationM": 0.03234254539834315,
+    "maxGapM": 0.051119124658153714,
+    "minUpNormal": 0.8909530429518139,
+    "minBoundaryClearance": 0.21213203435596426,
+    "sourceOwners": {
+      "original exact YED2 edge source (same indexed expanded positions)": 361,
+      "552:horizon-southwest": 2133,
+      "native visible retained scene (legacy masks not yet applied to planning raster)": 6860,
+      "550:horizon-west": 238
+    },
+    "failureClusters": [
+      [
+        "original exact YED2 edge source (same indexed expanded positions)",
+        -25.5,
+        55.0,
+        74
+      ],
+      [
+        "original exact YED2 edge source (same indexed expanded positions)",
+        -41.0,
+        18.0,
+        55
+      ],
+      [
+        "original exact YED2 edge source (same indexed expanded positions)",
+        -25.5,
+        55.5,
+        54
+      ],
+      [
+        "original exact YED2 edge source (same indexed expanded positions)",
+        -25.5,
+        56.0,
+        43
+      ],
+      [
+        "550:horizon-west",
+        -41.5,
+        19.0,
+        40
+      ],
+      [
+        "original exact YED2 edge source (same indexed expanded positions)",
+        -25.0,
+        54.5,
+        36
+      ],
+      [
+        "550:horizon-west",
+        -41.0,
+        19.0,
+        36
+      ],
+      [
+        "native visible retained scene (legacy masks not yet applied to planning raster)",
+        -35.5,
+        54.5,
+        34
+      ],
+      [
+        "original exact YED2 edge source (same indexed expanded positions)",
+        -25.5,
+        56.5,
+        32
+      ],
+      [
+        "original exact YED2 edge source (same indexed expanded positions)",
+        -25.0,
+        56.5,
+        31
+      ],
+      [
+        "original exact YED2 edge source (same indexed expanded positions)",
+        -25.5,
+        54.5,
+        31
+      ],
+      [
+        "552:horizon-southwest",
+        -36.0,
+        54.5,
+        31
+      ],
+      [
+        "552:horizon-southwest",
+        -37.5,
+        55.0,
+        31
+      ],
+      [
+        "552:horizon-southwest",
+        -37.0,
+        55.0,
+        30
+      ],
+      [
+        "native visible retained scene (legacy masks not yet applied to planning raster)",
+        -36.5,
+        54.5,
+        29
+      ],
+      [
+        "550:horizon-west",
+        -42.0,
+        19.0,
+        27
+      ],
+      [
+        "native visible retained scene (legacy masks not yet applied to planning raster)",
+        -36.0,
+        54.5,
+        25
+      ],
+      [
+        "550:horizon-west",
+        -40.5,
+        19.0,
+        25
+      ],
+      [
+        "original exact YED2 edge source (same indexed expanded positions)",
+        -40.5,
+        18.0,
+        25
+      ],
+      [
+        "native visible retained scene (legacy masks not yet applied to planning raster)",
+        -37.0,
+        55.0,
+        23
+      ],
+      [
+        "native visible retained scene (legacy masks not yet applied to planning raster)",
+        -40.5,
+        19.0,
+        22
+      ],
+      [
+        "native visible retained scene (legacy masks not yet applied to planning raster)",
+        -42.5,
+        19.0,
+        22
+      ],
+      [
+        "550:horizon-west",
+        -41.5,
+        18.0,
+        21
+      ],
+      [
+        "552:horizon-southwest",
+        -35.5,
+        54.5,
+        20
+      ],
+      [
+        "552:horizon-southwest",
+        -26.0,
+        55.5,
+        19
+      ],
+      [
+        "native visible retained scene (legacy masks not yet applied to planning raster)",
+        -41.5,
+        19.0,
+        19
+      ],
+      [
+        "native visible retained scene (legacy masks not yet applied to planning raster)",
+        -42.0,
+        19.0,
+        19
+      ],
+      [
+        "native visible retained scene (legacy masks not yet applied to planning raster)",
+        -41.0,
+        19.0,
+        18
+      ],
+      [
+        "550:horizon-west",
+        -42.5,
+        19.0,
+        16
+      ],
+      [
+        "550:horizon-west",
+        -41.0,
+        18.0,
+        16
+      ]
+    ],
+    "worstExamples": [
+      [
+        0.051119124658153714,
+        [
+          -35.30247590887082,
+          54.385758290435966
+        ],
+        0.051119124658153714,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.049790033264880226,
+        [
+          -35.65789956641391,
+          54.481018883559315
+        ],
+        0.049790033264880226,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.04846094187160689,
+        [
+          -36.01332322395703,
+          54.57627947668266
+        ],
+        0.04846094187160689,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.047131850478333445,
+        [
+          -36.36874688150014,
+          54.671540069806
+        ],
+        0.047131850478333445,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.04359337042250676,
+        [
+          -35.32451190437303,
+          54.38202944755641
+        ],
+        0.04359337042250676,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.042480256380640125,
+        [
+          -35.67993556191614,
+          54.477290040679755
+        ],
+        0.042480256380640125,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.041367142338773685,
+        [
+          -36.03535921945926,
+          54.5725506338031
+        ],
+        0.041367142338773685,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.04132512203828649,
+        [
+          -41.871587828956514,
+          18.839196692316918
+        ],
+        0.04132512203828649,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.04116362425851232,
+        [
+          -40.32529789049694,
+          18.97294523221031
+        ],
+        0.04116362425851232,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.04025402829690719,
+        [
+          -36.390782877002366,
+          54.667811226926446
+        ],
+        0.04025402829690719,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.04000794912726485,
+        [
+          -35.24447011692269,
+          54.347087762470544
+        ],
+        0.04000794912726485,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.04000794912726485,
+        [
+          -35.276884320465896,
+          54.340359529118274
+        ],
+        0.04000794912726485,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.03933352659266663,
+        [
+          -35.37356064037943,
+          54.40481040906064
+        ],
+        0.03933352659266663,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.039140914255040626,
+        [
+          -36.74620653454548,
+          54.76307182004979
+        ],
+        0.039140914255040626,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.03901113058230972,
+        [
+          -35.599893774465784,
+          54.4423483555939
+        ],
+        0.03901113058230972,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.03901113058230969,
+        [
+          -35.632307978008996,
+          54.43562012224162
+        ],
+        0.03901113058230969,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.038336708047711526,
+        [
+          -35.72898429792254,
+          54.50007100218398
+        ],
+        0.038336708047711526,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.038027800213174326,
+        [
+          -37.104871578776134,
+          54.85331794833668
+        ],
+        0.038027800213174326,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.03801431203735477,
+        [
+          -35.955317432008904,
+          54.537608948717235
+        ],
+        0.03801431203735477,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.0380143120373547,
+        [
+          -35.987731635552116,
+          54.53088071536496
+        ],
+        0.0380143120373547,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ]
+    ]
+  },
+  "rear-garden to eastern residential frontage": {
+    "status": "REJECTED source seam/height needs actual join treatment",
+    "samplesFail": 2053,
+    "triangles": 5376,
+    "maxPenetrationM": 0.10600000643730162,
+    "maxGapM": 0.11800000643730164,
+    "minUpNormal": 0.5143621595723222,
+    "minBoundaryClearance": 0.21213203435596426,
+    "sourceOwners": {
+      "552:horizon-southwest": 289,
+      "original exact YED2 edge source (same indexed expanded positions)": 337,
+      "native visible retained scene (legacy masks not yet applied to planning raster)": 2269
+    },
+    "failureClusters": [
+      [
+        "native visible retained scene (legacy masks not yet applied to planning raster)",
+        7.5,
+        32.5,
+        88
+      ],
+      [
+        "native visible retained scene (legacy masks not yet applied to planning raster)",
+        7.0,
+        33.0,
+        86
+      ],
+      [
+        "native visible retained scene (legacy masks not yet applied to planning raster)",
+        7.5,
+        32.0,
+        84
+      ],
+      [
+        "native visible retained scene (legacy masks not yet applied to planning raster)",
+        5.5,
+        33.0,
+        81
+      ],
+      [
+        "native visible retained scene (legacy masks not yet applied to planning raster)",
+        6.0,
+        33.0,
+        76
+      ],
+      [
+        "native visible retained scene (legacy masks not yet applied to planning raster)",
+        7.5,
+        31.0,
+        75
+      ],
+      [
+        "native visible retained scene (legacy masks not yet applied to planning raster)",
+        6.5,
+        33.0,
+        74
+      ],
+      [
+        "native visible retained scene (legacy masks not yet applied to planning raster)",
+        7.5,
+        31.5,
+        74
+      ],
+      [
+        "original exact YED2 edge source (same indexed expanded positions)",
+        7.5,
+        30.5,
+        71
+      ],
+      [
+        "original exact YED2 edge source (same indexed expanded positions)",
+        1.0,
+        45.0,
+        63
+      ],
+      [
+        "native visible retained scene (legacy masks not yet applied to planning raster)",
+        7.5,
+        30.5,
+        58
+      ],
+      [
+        "native visible retained scene (legacy masks not yet applied to planning raster)",
+        1.5,
+        44.0,
+        56
+      ],
+      [
+        "original exact YED2 edge source (same indexed expanded positions)",
+        9.5,
+        30.0,
+        55
+      ],
+      [
+        "native visible retained scene (legacy masks not yet applied to planning raster)",
+        2.0,
+        44.0,
+        54
+      ],
+      [
+        "original exact YED2 edge source (same indexed expanded positions)",
+        9.5,
+        29.5,
+        53
+      ],
+      [
+        "original exact YED2 edge source (same indexed expanded positions)",
+        1.5,
+        45.5,
+        49
+      ],
+      [
+        "original exact YED2 edge source (same indexed expanded positions)",
+        9.5,
+        29.0,
+        49
+      ],
+      [
+        "original exact YED2 edge source (same indexed expanded positions)",
+        8.5,
+        30.5,
+        47
+      ],
+      [
+        "original exact YED2 edge source (same indexed expanded positions)",
+        1.0,
+        45.5,
+        43
+      ],
+      [
+        "original exact YED2 edge source (same indexed expanded positions)",
+        1.5,
+        46.0,
+        42
+      ],
+      [
+        "native visible retained scene (legacy masks not yet applied to planning raster)",
+        1.0,
+        44.0,
+        36
+      ],
+      [
+        "native visible retained scene (legacy masks not yet applied to planning raster)",
+        2.5,
+        44.0,
+        36
+      ],
+      [
+        "original exact YED2 edge source (same indexed expanded positions)",
+        9.0,
+        30.5,
+        36
+      ],
+      [
+        "native visible retained scene (legacy masks not yet applied to planning raster)",
+        7.0,
+        31.0,
+        34
+      ],
+      [
+        "native visible retained scene (legacy masks not yet applied to planning raster)",
+        2.0,
+        46.0,
+        33
+      ],
+      [
+        "original exact YED2 edge source (same indexed expanded positions)",
+        9.5,
+        28.5,
+        31
+      ],
+      [
+        "native visible retained scene (legacy masks not yet applied to planning raster)",
+        7.0,
+        31.5,
+        28
+      ],
+      [
+        "native visible retained scene (legacy masks not yet applied to planning raster)",
+        1.0,
+        44.5,
+        26
+      ],
+      [
+        "native visible retained scene (legacy masks not yet applied to planning raster)",
+        5.0,
+        33.0,
+        26
+      ],
+      [
+        "native visible retained scene (legacy masks not yet applied to planning raster)",
+        9.5,
+        30.0,
+        26
+      ]
+    ],
+    "worstExamples": [
+      [
+        0.11800000643730164,
+        [
+          1.9270664795390302,
+          44.004013885951096
+        ],
+        0.11800000643730164,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.11800000643730164,
+        [
+          1.1175492978797144,
+          44.0062556649488
+        ],
+        0.11800000643730164,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.10600000643730162,
+        [
+          2.1830795740497737,
+          43.992819385265484
+        ],
+        -0.10600000643730162,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.10600000643730162,
+        [
+          2.1378837219477846,
+          43.98595419254113
+        ],
+        -0.10600000643730162,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.10600000643730162,
+        [
+          1.3735623923904579,
+          43.995061164263184
+        ],
+        -0.10600000643730162,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.10600000643730162,
+        [
+          1.328366540288469,
+          43.98819597153883
+        ],
+        -0.10600000643730162,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.10120000219345093,
+        [
+          7.047740945852317,
+          33.12554730306774
+        ],
+        0.10120000219345093,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.10120000219345093,
+        [
+          6.290032230647344,
+          33.12677884464749
+        ],
+        0.10120000219345093,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.10120000219345093,
+        [
+          5.532323515442376,
+          33.12801038622724
+        ],
+        0.10120000219345093,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.10092339283100785,
+        [
+          7.4266118947181505,
+          30.44418684442934
+        ],
+        0.10092339283100785,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.10092339283100785,
+        [
+          7.42637329855986,
+          30.435743941961025
+        ],
+        0.10092339283100785,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.09840000531077386,
+        [
+          1.8939567115877562,
+          44.016513452096504
+        ],
+        0.09840000531077386,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.09840000531077386,
+        [
+          1.0844395299284404,
+          44.018755231094204
+        ],
+        0.09840000531077386,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.09840000531077386,
+        [
+          0.9714498996734685,
+          44.00159224928332
+        ],
+        0.09840000531077386,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.09356774544662351,
+        [
+          7.393399888794604,
+          30.46065833441017
+        ],
+        0.09356774544662351,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.09356774544662351,
+        [
+          7.392445504161444,
+          30.4268867245369
+        ],
+        0.09356774544662351,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.09000000482797622,
+        [
+          1.9948602576920134,
+          44.01431167503762
+        ],
+        0.09000000482797622,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.09000000482797622,
+        [
+          1.9459464516151221,
+          44.03192301264804
+        ],
+        0.09000000482797622,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.09000000482797622,
+        [
+          1.8329568213601501,
+          44.01476003083717
+        ],
+        0.09000000482797622,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.09000000482797622,
+        [
+          1.1853430760326977,
+          44.016553454035325
+        ],
+        0.09000000482797622,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ]
+    ]
+  },
+  "market shoulder to southern lane": {
+    "status": "REJECTED source seam/height needs actual join treatment",
+    "samplesFail": 317,
+    "triangles": 468,
+    "maxPenetrationM": 0.11799999797344207,
+    "maxGapM": 0.16004000743856017,
+    "minUpNormal": 0.556015545706275,
+    "minBoundaryClearance": 1.1423659658795862,
+    "sourceOwners": {
+      "507:district-road": 19,
+      "native visible retained scene (legacy masks not yet applied to planning raster)": 251
+    },
+    "failureClusters": [
+      [
+        "native visible retained scene (legacy masks not yet applied to planning raster)",
+        10.5,
+        26.0,
+        109
+      ],
+      [
+        "507:district-road",
+        11.0,
+        26.5,
+        61
+      ],
+      [
+        "native visible retained scene (legacy masks not yet applied to planning raster)",
+        11.0,
+        26.0,
+        44
+      ],
+      [
+        "native visible retained scene (legacy masks not yet applied to planning raster)",
+        10.0,
+        26.0,
+        31
+      ],
+      [
+        "507:district-road",
+        11.0,
+        26.0,
+        30
+      ],
+      [
+        "native visible retained scene (legacy masks not yet applied to planning raster)",
+        11.0,
+        27.0,
+        29
+      ],
+      [
+        "507:district-road",
+        11.0,
+        27.0,
+        9
+      ],
+      [
+        "native visible retained scene (legacy masks not yet applied to planning raster)",
+        11.0,
+        26.5,
+        4
+      ]
+    ],
+    "worstExamples": [
+      [
+        0.16004000743856017,
+        [
+          11.052555555555555,
+          26.211153846153838
+        ],
+        0.16004000743856017,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.11799999797344207,
+        [
+          10.853222222222222,
+          26.438317307692298
+        ],
+        -0.11799999797344207,
+        "507:district-road"
+      ],
+      [
+        0.11799999797344207,
+        [
+          10.837622222222224,
+          26.42074999999999
+        ],
+        -0.11799999797344207,
+        "507:district-road"
+      ],
+      [
+        0.11799999797344207,
+        [
+          10.821444444444445,
+          26.45346153846153
+        ],
+        -0.11799999797344207,
+        "507:district-road"
+      ],
+      [
+        0.11799999797344207,
+        [
+          10.80411111111111,
+          26.438317307692298
+        ],
+        -0.11799999797344207,
+        "507:district-road"
+      ],
+      [
+        0.11274999999999999,
+        [
+          10.80411111111111,
+          26.68062499999999
+        ],
+        -0.11274999999999999,
+        "507:district-road"
+      ],
+      [
+        0.11274999999999999,
+        [
+          10.80411111111111,
+          26.559471153846143
+        ],
+        -0.11274999999999999,
+        "507:district-road"
+      ],
+      [
+        0.11174999797344208,
+        [
+          10.859,
+          26.44437499999999
+        ],
+        -0.11174999797344208,
+        "507:district-road"
+      ],
+      [
+        0.094,
+        [
+          10.844555555555557,
+          26.477692307692298
+        ],
+        -0.094,
+        "507:district-road"
+      ],
+      [
+        0.094,
+        [
+          10.821444444444445,
+          26.69576923076922
+        ],
+        -0.094,
+        "507:district-road"
+      ],
+      [
+        0.094,
+        [
+          10.821444444444445,
+          26.574615384615374
+        ],
+        -0.094,
+        "507:district-road"
+      ],
+      [
+        0.09399999999999999,
+        [
+          10.821444444444445,
+          26.768461538461526
+        ],
+        -0.09399999999999999,
+        "507:district-road"
+      ],
+      [
+        0.09399999999999999,
+        [
+          10.821444444444445,
+          26.64730769230768
+        ],
+        -0.09399999999999999,
+        "507:district-road"
+      ],
+      [
+        0.09399999999999999,
+        [
+          10.821444444444445,
+          26.526153846153836
+        ],
+        -0.09399999999999999,
+        "507:district-road"
+      ],
+      [
+        0.09299999797344208,
+        [
+          10.890777777777778,
+          26.42923076923076
+        ],
+        -0.09299999797344208,
+        "507:district-road"
+      ],
+      [
+        0.08975,
+        [
+          11.068733333333334,
+          26.784211538461527
+        ],
+        0.08975,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.08975,
+        [
+          10.953177777777778,
+          26.784211538461527
+        ],
+        0.08975,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.08793260753724735,
+        [
+          10.974555555555556,
+          26.202067307692296
+        ],
+        -0.08793260753724735,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.08240760751638572,
+        [
+          10.968777777777778,
+          26.196009615384604
+        ],
+        -0.08240760751638572,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ],
+      [
+        0.08100000000000002,
+        [
+          11.121888888888888,
+          26.792692307692295
+        ],
+        0.08100000000000002,
+        "native visible retained scene (legacy masks not yet applied to planning raster)"
+      ]
+    ]
+  }
+}
