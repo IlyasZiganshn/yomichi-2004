@@ -93,8 +93,11 @@ export async function createTownField(g,base,irr){
  let atlas=g.createTexture(),grid=g.createTexture(),gridLo=[-32,-2,-82],cell=[2.,2.,2.],dims=[53,10,66],levels=d?.levels||[[1,1]],np=active?p.length:1;
  assert(np>=1&&np<=252&&np<=g.getParameter(g.MAX_ARRAY_TEXTURE_LAYERS),'invalid site count');g.bindTexture(g.TEXTURE_2D_ARRAY,atlas);g.texStorage3D(g.TEXTURE_2D_ARRAY,levels.length,g.RGBA16F,...levels[0],np);
  if(active){
-  const u=new URL(d.bin,base);assert(u.origin===location.origin,'expected local radiance data');const r=await fetch(u);assert(r.ok,'capture unavailable');let a=await r.arrayBuffer();
-  if(new Uint8Array(a)[0]===31)a=await new Response(new Blob([a]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+  const u=new URL(d.bin,base);u.searchParams.set('v','r17');assert(u.origin===location.origin,'expected local radiance data');const r=await fetch(u);assert(r.ok,'capture unavailable');let a=await r.arrayBuffer();
+  const hash=async b=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',b)),v=>v.toString(16).padStart(2,'0')).join('');
+  if(new Uint8Array(a)[0]===31){assert(await hash(a)===d.sha256,'radiance compressed SHA mismatch');a=await new Response(new Blob([a]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();}
+  if(d.rawHash)assert(await hash(a)===d.rawHash,'radiance decoded SHA mismatch');
+  else throw Error('District light: missing decoded radiance identity');
   g.bindTexture(g.TEXTURE_2D_ARRAY,atlas);let off=0;
   for(let i=0;i<levels.length;i++){let [w,h]=levels[i],len=w*h*np*4;assert(w===Math.max(1,levels[0][0]>>i)&&h===Math.max(1,levels[0][1]>>i)&&off+len*2<=a.byteLength,'invalid GGX pyramid');g.texSubImage3D(g.TEXTURE_2D_ARRAY,i,0,0,0,w,h,np,g.RGBA,g.HALF_FLOAT,new Uint16Array(a,off,len));off+=len*2;}assert(off===a.byteLength,'extra radiance bytes');
  }else{g.texSubImage3D(g.TEXTURE_2D_ARRAY,0,0,0,0,1,1,1,g.RGBA,g.HALF_FLOAT,new Uint16Array(4));dims=[1,1,1];}
