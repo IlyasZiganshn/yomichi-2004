@@ -1,0 +1,32 @@
+[
+  {
+    "owners": [
+      "western residential loop close",
+      "rear-garden to eastern residential frontage"
+    ],
+    "broadPairs": 0,
+    "positiveAreaPairs": 0,
+    "totalAreaM2": 0,
+    "pairs": []
+  },
+  {
+    "owners": [
+      "western residential loop close",
+      "market shoulder to southern lane"
+    ],
+    "broadPairs": 0,
+    "positiveAreaPairs": 0,
+    "totalAreaM2": 0,
+    "pairs": []
+  },
+  {
+    "owners": [
+      "rear-garden to eastern residential frontage",
+      "market shoulder to southern lane"
+    ],
+    "broadPairs": 136,
+    "positiveAreaPairs": 0,
+    "totalAreaM2": 0,
+    "pairs": []
+  }
+]

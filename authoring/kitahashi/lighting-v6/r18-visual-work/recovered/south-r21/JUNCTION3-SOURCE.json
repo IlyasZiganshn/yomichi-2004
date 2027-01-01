@@ -1,0 +1,57 @@
+{
+  "status": "offline physical candidate; no public/running collision changes; exact old-source intersection corrected 18 top\u21920; 29 side-center joints all below new edge (minimum 3.63mm), relocated shrub actual soil root 2 contact pairs only; private yard boundaries and physically walking surface/actual runtime verification remain",
+  "files": {
+    "grade_junction3.py": {
+      "sha256": "2202cf1dbeb415c8a1c64238d8c517dc95494e553613b4feefa50cf67fd7e978",
+      "bytes": 13002
+    },
+    "junction3-grade-receipt.json.gz": {
+      "sha256": "6ad8bc6eaa831ecd9830badd596cb1ec373e2ccddaae29cf0800ca8fb83e74ca",
+      "bytes": 118841
+    },
+    "junction3-street-links.glb.gz": {
+      "sha256": "e62eaf32e0ef5bf80761c025cd8341ecbbf19c1bf7e953c8d5477a569c047cc5",
+      "bytes": 633909
+    },
+    "junction_overlap3.py": {
+      "sha256": "c34a41dde205e547f9267e837345a2ddf2f39f473a348dfdc2fd3b37b230b456",
+      "bytes": 2385
+    },
+    "junction3-overlap.json": {
+      "sha256": "043cf688c1079e50c87c6005a09e05fe3fd3ca059eecc435f7dd73ac408f3235",
+      "bytes": 628
+    },
+    "source_exact_cross3.py": {
+      "sha256": "40fac02ad1d7f075e5e3a4ce1b973f050ee5b06147d0971dc58a2dd2637e373b",
+      "bytes": 4756
+    },
+    "junction3-source-crossings.json.gz": {
+      "sha256": "cf892050c654d9b42bbc117a5d2c83a5a5e17e7a55b5fdf01b3d076984800695",
+      "bytes": 101313
+    },
+    "relocate_shrub.py": {
+      "sha256": "e43d693a85b843d2ca24b86c019e1c1aaf4243c98f5a6bfcca648ec25d4f6c15",
+      "bytes": 4012
+    },
+    "shrub-relocation.json": {
+      "sha256": "7f5c8b1ea6094c6ee7f9b7e910d41d3bb7e76d74ef3b67457269cccde5bd17ea",
+      "bytes": 1836
+    },
+    "shrub_exact.py": {
+      "sha256": "e3aeff76130823c63215a28253b57d34e79c425540e24dfb39ade8995f4b63d3",
+      "bytes": 1626
+    },
+    "shrub-relocation-crossings.json": {
+      "sha256": "ecd64fe21b981d6f28405a144e2a225eb948c0bf6678e277b7200fa591b3d8b1",
+      "bytes": 2722
+    },
+    "return_contacts.py": {
+      "sha256": "558633f0a1a2da004efa0af7774e65e318e72b5376d40892de4fe552fd4631ae",
+      "bytes": 1692
+    },
+    "return-contact-audit.json": {
+      "sha256": "f4bb0cb04b8aae18c2773f5ae97483929e11f7e7f59f006d9f4cc63ef99f52af",
+      "bytes": 22101
+    }
+  }
+}

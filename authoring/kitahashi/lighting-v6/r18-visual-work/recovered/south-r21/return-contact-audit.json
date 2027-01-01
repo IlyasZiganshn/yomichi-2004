@@ -1,0 +1,876 @@
+{
+  "sourceInput": "42e24779bcd112449db925e48e1a621369f1441ed32661afdc02d5f54abbc27a",
+  "contacts": [
+    {
+      "newTri": 4212,
+      "material": 1,
+      "newSurface": "return",
+      "sourcePackedTri": 927938,
+      "sourceUpNormal": 0.0,
+      "lengthM": 0.07072949392074199,
+      "center": [
+        11.145000457763672,
+        0.04698582684211103,
+        26.413047790527344
+      ],
+      "route": "market shoulder to southern lane",
+      "side": 0,
+      "sourceBounds": [
+        [
+          10.803999900817871,
+          -0.04500000178813934,
+          26.413047790527344
+        ],
+        [
+          11.33630657196045,
+          0.08399999886751175,
+          26.413047790527344
+        ]
+      ],
+      "edgeHeight": 0.08680605389962705,
+      "heightBelowEdgeM": 0.03982022705751602,
+      "horizontalGapM": 4.5776367230132564e-07
+    },
+    {
+      "newTri": 4209,
+      "material": 1,
+      "newSurface": "return",
+      "sourcePackedTri": 927928,
+      "sourceUpNormal": 0.0,
+      "lengthM": 0.048646322171067916,
+      "center": [
+        11.145000457763672,
+        0.006676838407826562,
+        26.140047073364258
+      ],
+      "route": "market shoulder to southern lane",
+      "side": 0,
+      "sourceBounds": [
+        [
+          10.803000450134277,
+          -0.04500000178813934,
+          26.140047073364258
+        ],
+        [
+          11.337306022644043,
+          0.03099999949336052,
+          26.140047073364258
+        ]
+      ],
+      "edgeHeight": 0.07970272341642093,
+      "heightBelowEdgeM": 0.07302588500859436,
+      "horizontalGapM": 4.5776367230132564e-07
+    },
+    {
+      "newTri": 4209,
+      "material": 1,
+      "newSurface": "return",
+      "sourcePackedTri": 927933,
+      "sourceUpNormal": 0.0,
+      "lengthM": 0.048646322171067916,
+      "center": [
+        11.145000457763672,
+        -0.020676840702605385,
+        26.20404815673828
+      ],
+      "route": "market shoulder to southern lane",
+      "side": 0,
+      "sourceBounds": [
+        [
+          10.803000450134277,
+          -0.04500000178813934,
+          26.20404815673828
+        ],
+        [
+          11.337306022644043,
+          0.03099999949336052,
+          26.20404815673828
+        ]
+      ],
+      "edgeHeight": 0.07784137449341712,
+      "heightBelowEdgeM": 0.0985182151960225,
+      "horizontalGapM": 4.5776367230132564e-07
+    },
+    {
+      "newTri": 4250,
+      "material": 1,
+      "newSurface": "return",
+      "sourcePackedTri": 29861,
+      "sourceUpNormal": 0.0,
+      "lengthM": 0.044915958243493315,
+      "center": [
+        10.104999542236328,
+        0.04049197997083967,
+        25.975000381469727
+      ],
+      "route": "market shoulder to southern lane",
+      "side": -1,
+      "sourceBounds": [
+        [
+          10.00100040435791,
+          -0.0005000000237487257,
+          25.975000381469727
+        ],
+        [
+          10.979000091552734,
+          0.07050000131130219,
+          25.975000381469727
+        ]
+      ],
+      "edgeHeight": 0.07528393305297477,
+      "heightBelowEdgeM": 0.034791953082135105,
+      "horizontalGapM": 4.5776367230132564e-07
+    },
+    {
+      "newTri": 3735,
+      "material": 1,
+      "newSurface": "return",
+      "sourcePackedTri": 58357,
+      "sourceUpNormal": 0.0,
+      "lengthM": 0.040307925124577954,
+      "center": [
+        7.34499979019165,
+        0.058846041073594355,
+        30.44668127684826
+      ],
+      "route": "rear-garden to eastern residential frontage",
+      "side": 0,
+      "sourceBounds": [
+        [
+          7.34499979019165,
+          0.017999999225139618,
+          29.100000381469727
+        ],
+        [
+          7.34499979019165,
+          0.07900000363588333,
+          33.06999969482422
+        ]
+      ],
+      "edgeHeight": 0.08251869330123866,
+      "heightBelowEdgeM": 0.02367265222764431,
+      "horizontalGapM": 2.218736451105595e-06
+    },
+    {
+      "newTri": 3732,
+      "material": 1,
+      "newSurface": "return",
+      "sourcePackedTri": 58359,
+      "sourceUpNormal": 0.0,
+      "lengthM": 0.0359713666641476,
+      "center": [
+        7.235000133514404,
+        0.06101432030380953,
+        30.573419674215945
+      ],
+      "route": "rear-garden to eastern residential frontage",
+      "side": 0,
+      "sourceBounds": [
+        [
+          7.235000133514404,
+          0.017999999225139618,
+          29.100000381469727
+        ],
+        [
+          7.235000133514404,
+          0.07900000363588333,
+          33.06999969482422
+        ]
+      ],
+      "edgeHeight": 0.08581448465780872,
+      "heightBelowEdgeM": 0.02480016435399919,
+      "horizontalGapM": 5.06396254589786e-07
+    },
+    {
+      "newTri": 3691,
+      "material": 1,
+      "newSurface": "return",
+      "sourcePackedTri": 58365,
+      "sourceUpNormal": 0.0,
+      "lengthM": 0.028810568302930384,
+      "center": [
+        5.115894002984534,
+        0.06459471948441814,
+        33.01499938964844
+      ],
+      "route": "rear-garden to eastern residential frontage",
+      "side": 0,
+      "sourceBounds": [
+        [
+          3.1700000762939453,
+          0.017999999225139618,
+          33.01499938964844
+        ],
+        [
+          7.289999961853027,
+          0.07900000363588333,
+          33.01499938964844
+        ]
+      ],
+      "edgeHeight": 0.0858522005514283,
+      "heightBelowEdgeM": 0.021257481067010156,
+      "horizontalGapM": 1.4389700519557668e-06
+    },
+    {
+      "newTri": 4209,
+      "material": 1,
+      "newSurface": "return",
+      "sourcePackedTri": 927929,
+      "sourceUpNormal": 0.0,
+      "lengthM": 0.027353679110431947,
+      "center": [
+        11.145000457763672,
+        -0.03132316223292337,
+        26.140047073364258
+      ],
+      "route": "market shoulder to southern lane",
+      "side": 0,
+      "sourceBounds": [
+        [
+          10.803000450134277,
+          -0.04500000178813934,
+          26.140047073364258
+        ],
+        [
+          11.337306022644043,
+          0.03099999949336052,
+          26.140047073364258
+        ]
+      ],
+      "edgeHeight": 0.07970272341642093,
+      "heightBelowEdgeM": 0.11102588564934429,
+      "horizontalGapM": 4.5776367230132564e-07
+    },
+    {
+      "newTri": 4209,
+      "material": 1,
+      "newSurface": "return",
+      "sourcePackedTri": 927932,
+      "sourceUpNormal": 0.0,
+      "lengthM": 0.027353679110431947,
+      "center": [
+        11.145000457763672,
+        0.017323159938144546,
+        26.20404815673828
+      ],
+      "route": "market shoulder to southern lane",
+      "side": 0,
+      "sourceBounds": [
+        [
+          10.803000450134277,
+          -0.04500000178813934,
+          26.20404815673828
+        ],
+        [
+          11.337306022644043,
+          0.03099999949336052,
+          26.20404815673828
+        ]
+      ],
+      "edgeHeight": 0.07784137449341712,
+      "heightBelowEdgeM": 0.06051821455527257,
+      "horizontalGapM": 4.5776367230132564e-07
+    },
+    {
+      "newTri": 3688,
+      "material": 1,
+      "newSurface": "return",
+      "sourcePackedTri": 58363,
+      "sourceUpNormal": 0.0,
+      "lengthM": 0.024915954902739998,
+      "center": [
+        5.020420261526583,
+        0.06406098045709363,
+        33.125
+      ],
+      "route": "rear-garden to eastern residential frontage",
+      "side": 0,
+      "sourceBounds": [
+        [
+          3.1700000762939453,
+          0.017999999225139618,
+          33.125
+        ],
+        [
+          7.289999961853027,
+          0.07900000363588333,
+          33.125
+        ]
+      ],
+      "edgeHeight": 0.08393479620842437,
+      "heightBelowEdgeM": 0.019873815751330737,
+      "horizontalGapM": 5.000627535722527e-07
+    },
+    {
+      "newTri": 4024,
+      "material": 1,
+      "newSurface": "return",
+      "sourcePackedTri": 58363,
+      "sourceUpNormal": 0.0,
+      "lengthM": 0.023809094789896637,
+      "center": [
+        7.139012571231718,
+        0.0663414414970856,
+        33.125
+      ],
+      "route": "rear-garden to eastern residential frontage",
+      "side": -1,
+      "sourceBounds": [
+        [
+          3.1700000762939453,
+          0.017999999225139618,
+          33.125
+        ],
+        [
+          7.289999961853027,
+          0.07900000363588333,
+          33.125
+        ]
+      ],
+      "edgeHeight": 0.08634967622106662,
+      "heightBelowEdgeM": 0.020008234723981028,
+      "horizontalGapM": 4.0919155753387946e-06
+    },
+    {
+      "newTri": 4254,
+      "material": 1,
+      "newSurface": "return",
+      "sourcePackedTri": 29864,
+      "sourceUpNormal": 0.0,
+      "lengthM": 0.008758358068850024,
+      "center": [
+        10.104999542236328,
+        0.05921627445301558,
+        26.225000381469727
+      ],
+      "route": "market shoulder to southern lane",
+      "side": -1,
+      "sourceBounds": [
+        [
+          10.00100040435791,
+          -0.0005000000237487257,
+          26.225000381469727
+        ],
+        [
+          10.979000091552734,
+          0.07050000131130219,
+          26.225000381469727
+        ]
+      ],
+      "edgeHeight": 0.07890663880017337,
+      "heightBelowEdgeM": 0.01969036434715779,
+      "horizontalGapM": 4.5776367230132564e-07
+    },
+    {
+      "newTri": 4255,
+      "material": 1,
+      "newSurface": "return",
+      "sourcePackedTri": 29864,
+      "sourceUpNormal": 0.0,
+      "lengthM": 0.006904547823861573,
+      "center": [
+        10.104999542236328,
+        0.0670477273993714,
+        26.225000381469727
+      ],
+      "route": "market shoulder to southern lane",
+      "side": -1,
+      "sourceBounds": [
+        [
+          10.00100040435791,
+          -0.0005000000237487257,
+          26.225000381469727
+        ],
+        [
+          10.979000091552734,
+          0.07050000131130219,
+          26.225000381469727
+        ]
+      ],
+      "edgeHeight": 0.07890663880017337,
+      "heightBelowEdgeM": 0.011858911400801975,
+      "horizontalGapM": 4.5776367230132564e-07
+    },
+    {
+      "newTri": 3734,
+      "material": 1,
+      "newSurface": "return",
+      "sourcePackedTri": 58356,
+      "sourceUpNormal": 0.0,
+      "lengthM": 0.0062213665449528666,
+      "center": [
+        7.34499979019165,
+        0.035144965191836755,
+        30.44668127684826
+      ],
+      "route": "rear-garden to eastern residential frontage",
+      "side": 0,
+      "sourceBounds": [
+        [
+          7.34499979019165,
+          0.017999999225139618,
+          29.100000381469727
+        ],
+        [
+          7.34499979019165,
+          0.07900000363588333,
+          33.06999969482422
+        ]
+      ],
+      "edgeHeight": 0.08251869330123866,
+      "heightBelowEdgeM": 0.04737372810940191,
+      "horizontalGapM": 2.218736451105595e-06
+    },
+    {
+      "newTri": 4030,
+      "material": 1,
+      "newSurface": "return",
+      "sourcePackedTri": 58356,
+      "sourceUpNormal": 0.0,
+      "lengthM": 0.006023229947363637,
+      "center": [
+        7.34499979019165,
+        0.07318682735356996,
+        32.887668618309924
+      ],
+      "route": "rear-garden to eastern residential frontage",
+      "side": -1,
+      "sourceBounds": [
+        [
+          7.34499979019165,
+          0.017999999225139618,
+          29.100000381469727
+        ],
+        [
+          7.34499979019165,
+          0.07900000363588333,
+          33.06999969482422
+        ]
+      ],
+      "edgeHeight": 0.08680336801694975,
+      "heightBelowEdgeM": 0.013616540663379792,
+      "horizontalGapM": 5.350828975614511e-06
+    },
+    {
+      "newTri": 4250,
+      "material": 1,
+      "newSurface": "return",
+      "sourcePackedTri": 29862,
+      "sourceUpNormal": 0.0,
+      "lengthM": 0.00559464161425427,
+      "center": [
+        10.104999542236328,
+        0.06574727989971348,
+        25.975000381469727
+      ],
+      "route": "market shoulder to southern lane",
+      "side": -1,
+      "sourceBounds": [
+        [
+          10.00100040435791,
+          -0.0005000000237487257,
+          25.975000381469727
+        ],
+        [
+          10.979000091552734,
+          0.07050000131130219,
+          25.975000381469727
+        ]
+      ],
+      "edgeHeight": 0.07528393305297477,
+      "heightBelowEdgeM": 0.009536653153261299,
+      "horizontalGapM": 4.5776367230132564e-07
+    },
+    {
+      "newTri": 3688,
+      "material": 1,
+      "newSurface": "return",
+      "sourcePackedTri": 58362,
+      "sourceUpNormal": 0.0,
+      "lengthM": 0.005361065800107832,
+      "center": [
+        5.020420261526583,
+        0.048922470105669705,
+        33.125
+      ],
+      "route": "rear-garden to eastern residential frontage",
+      "side": 0,
+      "sourceBounds": [
+        [
+          3.1700000762939453,
+          0.017999999225139618,
+          33.125
+        ],
+        [
+          7.289999961853027,
+          0.07900000363588333,
+          33.125
+        ]
+      ],
+      "edgeHeight": 0.08393479620842437,
+      "heightBelowEdgeM": 0.03501232610275466,
+      "horizontalGapM": 5.000627535722527e-07
+    },
+    {
+      "newTri": 3690,
+      "material": 1,
+      "newSurface": "return",
+      "sourcePackedTri": 58364,
+      "sourceUpNormal": 0.0,
+      "lengthM": 0.0032876572971176216,
+      "center": [
+        5.1158940029845335,
+        0.045753354407322776,
+        33.01499938964844
+      ],
+      "route": "rear-garden to eastern residential frontage",
+      "side": 0,
+      "sourceBounds": [
+        [
+          3.1700000762939453,
+          0.017999999225139618,
+          33.01499938964844
+        ],
+        [
+          7.289999961853027,
+          0.07900000363588333,
+          33.01499938964844
+        ]
+      ],
+      "edgeHeight": 0.08585220055142831,
+      "heightBelowEdgeM": 0.040098846144105534,
+      "horizontalGapM": 1.4389700572841156e-06
+    },
+    {
+      "newTri": 4030,
+      "material": 1,
+      "newSurface": "return",
+      "sourcePackedTri": 58357,
+      "sourceUpNormal": 0.0,
+      "lengthM": 0.002801561308631559,
+      "center": [
+        7.34499979019165,
+        0.07759922298156754,
+        32.887668618309924
+      ],
+      "route": "rear-garden to eastern residential frontage",
+      "side": -1,
+      "sourceBounds": [
+        [
+          7.34499979019165,
+          0.017999999225139618,
+          29.100000381469727
+        ],
+        [
+          7.34499979019165,
+          0.07900000363588333,
+          33.06999969482422
+        ]
+      ],
+      "edgeHeight": 0.08680336801694975,
+      "heightBelowEdgeM": 0.009204145035382208,
+      "horizontalGapM": 5.350828975614511e-06
+    },
+    {
+      "newTri": 3691,
+      "material": 1,
+      "newSurface": "return",
+      "sourcePackedTri": 58364,
+      "sourceUpNormal": 0.0,
+      "lengthM": 0.002792252277071361,
+      "center": [
+        5.115894002984534,
+        0.04879330919441727,
+        33.01499938964844
+      ],
+      "route": "rear-garden to eastern residential frontage",
+      "side": 0,
+      "sourceBounds": [
+        [
+          3.1700000762939453,
+          0.017999999225139618,
+          33.01499938964844
+        ],
+        [
+          7.289999961853027,
+          0.07900000363588333,
+          33.01499938964844
+        ]
+      ],
+      "edgeHeight": 0.0858522005514283,
+      "heightBelowEdgeM": 0.03705889135701103,
+      "horizontalGapM": 1.4389700519557668e-06
+    },
+    {
+      "newTri": 3689,
+      "material": 1,
+      "newSurface": "return",
+      "sourcePackedTri": 58363,
+      "sourceUpNormal": 0.0,
+      "lengthM": 0.002481045727419709,
+      "center": [
+        5.020420261526583,
+        0.07775948077217348,
+        33.125
+      ],
+      "route": "rear-garden to eastern residential frontage",
+      "side": 0,
+      "sourceBounds": [
+        [
+          3.1700000762939453,
+          0.017999999225139618,
+          33.125
+        ],
+        [
+          7.289999961853027,
+          0.07900000363588333,
+          33.125
+        ]
+      ],
+      "edgeHeight": 0.08393479620842437,
+      "heightBelowEdgeM": 0.006175315436250883,
+      "horizontalGapM": 5.000627535722527e-07
+    },
+    {
+      "newTri": 4251,
+      "material": 1,
+      "newSurface": "return",
+      "sourcePackedTri": 29862,
+      "sourceUpNormal": 0.0,
+      "lengthM": 0.001955400604461574,
+      "center": [
+        10.104999542236328,
+        0.06952230100907139,
+        25.975000381469727
+      ],
+      "route": "market shoulder to southern lane",
+      "side": -1,
+      "sourceBounds": [
+        [
+          10.00100040435791,
+          -0.0005000000237487257,
+          25.975000381469727
+        ],
+        [
+          10.979000091552734,
+          0.07050000131130219,
+          25.975000381469727
+        ]
+      ],
+      "edgeHeight": 0.07528393305297477,
+      "heightBelowEdgeM": 0.005761632043903384,
+      "horizontalGapM": 4.5776367230132564e-07
+    },
+    {
+      "newTri": 4213,
+      "material": 1,
+      "newSurface": "return",
+      "sourcePackedTri": 927938,
+      "sourceUpNormal": 0.0,
+      "lengthM": 0.0016494250650297276,
+      "center": [
+        11.145000457763672,
+        0.08317528633499688,
+        26.413047790527344
+      ],
+      "route": "market shoulder to southern lane",
+      "side": 0,
+      "sourceBounds": [
+        [
+          10.803999900817871,
+          -0.04500000178813934,
+          26.413047790527344
+        ],
+        [
+          11.33630657196045,
+          0.08399999886751175,
+          26.413047790527344
+        ]
+      ],
+      "edgeHeight": 0.08680605389962705,
+      "heightBelowEdgeM": 0.003630767564630169,
+      "horizontalGapM": 4.5776367230132564e-07
+    },
+    {
+      "newTri": 4026,
+      "material": 1,
+      "newSurface": "return",
+      "sourcePackedTri": 58365,
+      "sourceUpNormal": 0.0,
+      "lengthM": 0.0014818155744329847,
+      "center": [
+        7.234483955818239,
+        0.07774091482056458,
+        33.01499938964844
+      ],
+      "route": "rear-garden to eastern residential frontage",
+      "side": -1,
+      "sourceBounds": [
+        [
+          3.1700000762939453,
+          0.017999999225139618,
+          33.01499938964844
+        ],
+        [
+          7.289999961853027,
+          0.07900000363588333,
+          33.01499938964844
+        ]
+      ],
+      "edgeHeight": 0.087,
+      "heightBelowEdgeM": 0.009259085179435411,
+      "horizontalGapM": 1.5868981962662803e-06
+    },
+    {
+      "newTri": 4026,
+      "material": 1,
+      "newSurface": "return",
+      "sourcePackedTri": 58358,
+      "sourceUpNormal": 0.0,
+      "lengthM": 0.0011457653473808393,
+      "center": [
+        7.235000133514404,
+        0.0775728897070385,
+        33.01440465791941
+      ],
+      "route": "rear-garden to eastern residential frontage",
+      "side": -1,
+      "sourceBounds": [
+        [
+          7.235000133514404,
+          0.017999999225139618,
+          29.100000381469727
+        ],
+        [
+          7.235000133514404,
+          0.07900000363588333,
+          33.06999969482422
+        ]
+      ],
+      "edgeHeight": 0.087,
+      "heightBelowEdgeM": 0.00942711029296149,
+      "horizontalGapM": 1.632062291318489e-06
+    },
+    {
+      "newTri": 4214,
+      "material": 1,
+      "newSurface": "return",
+      "sourcePackedTri": 927942,
+      "sourceUpNormal": 0.0,
+      "lengthM": 0.0009999945759773254,
+      "center": [
+        11.145000457763672,
+        0.08350000157952309,
+        26.503047943115234
+      ],
+      "route": "market shoulder to southern lane",
+      "side": 0,
+      "sourceBounds": [
+        [
+          10.803999900817871,
+          -0.04500000178813934,
+          26.503047943115234
+        ],
+        [
+          11.33630657196045,
+          0.08399999886751175,
+          26.503047943115234
+        ]
+      ],
+      "edgeHeight": 0.09363063574313654,
+      "heightBelowEdgeM": 0.010130634163613456,
+      "horizontalGapM": 4.5776367230132564e-07
+    },
+    {
+      "newTri": 4025,
+      "material": 1,
+      "newSurface": "return",
+      "sourcePackedTri": 58363,
+      "sourceUpNormal": 0.0,
+      "lengthM": 0.0007540147438494099,
+      "center": [
+        7.139012571231717,
+        0.07862299626395863,
+        33.125
+      ],
+      "route": "rear-garden to eastern residential frontage",
+      "side": -1,
+      "sourceBounds": [
+        [
+          3.1700000762939453,
+          0.017999999225139618,
+          33.125
+        ],
+        [
+          7.289999961853027,
+          0.07900000363588333,
+          33.125
+        ]
+      ],
+      "edgeHeight": 0.08634967622106661,
+      "heightBelowEdgeM": 0.007726679957107976,
+      "horizontalGapM": 4.091915574667998e-06
+    },
+    {
+      "newTri": 4027,
+      "material": 1,
+      "newSurface": "return",
+      "sourcePackedTri": 58359,
+      "sourceUpNormal": 0.0,
+      "lengthM": 0.000574486897527135,
+      "center": [
+        7.235000133514404,
+        0.07871276018711976,
+        33.01440465791941
+      ],
+      "route": "rear-garden to eastern residential frontage",
+      "side": -1,
+      "sourceBounds": [
+        [
+          7.235000133514404,
+          0.017999999225139618,
+          29.100000381469727
+        ],
+        [
+          7.235000133514404,
+          0.07900000363588333,
+          33.06999969482422
+        ]
+      ],
+      "edgeHeight": 0.087,
+      "heightBelowEdgeM": 0.008287239812880237,
+      "horizontalGapM": 1.632062291318489e-06
+    },
+    {
+      "newTri": 4027,
+      "material": 1,
+      "newSurface": "return",
+      "sourcePackedTri": 58365,
+      "sourceUpNormal": 0.0,
+      "lengthM": 0.0005181810281022631,
+      "center": [
+        7.234483955818238,
+        0.0787409131218322,
+        33.01499938964844
+      ],
+      "route": "rear-garden to eastern residential frontage",
+      "side": -1,
+      "sourceBounds": [
+        [
+          3.1700000762939453,
+          0.017999999225139618,
+          33.01499938964844
+        ],
+        [
+          7.289999961853027,
+          0.07900000363588333,
+          33.01499938964844
+        ]
+      ],
+      "edgeHeight": 0.087,
+      "heightBelowEdgeM": 0.008259086878167787,
+      "horizontalGapM": 1.5868981962662803e-06
+    }
+  ],
+  "classification": "existing low curb crossing under engineered road top, forming side-to-curb joints. No source top crossing. Actual render inspection still required for joint seam and drainage."
+}
