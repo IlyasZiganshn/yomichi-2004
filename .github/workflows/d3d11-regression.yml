@@ -12,8 +12,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - label: R12
-            ref: bb41458486f28d9dc6804dc630b1c0b0131163c7
+          - label: R13-fixed-slots
+            ref: ${{ github.sha }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -56,8 +56,8 @@ jobs:
               print('GPU '+json.dumps(gpu),flush=True)
               for mode in ('',):
                   page=browser.new_page(viewport={'width':640,'height':400})
-                  page.add_init_script("""(()=>{window.__gpuTest=[];for(const type of ['webglcontextlost','webglcontextcreationerror','webglcontextrestored']) document.addEventListener(type,e=>{window.__gpuTest.push({type,status:e.statusMessage||''});console.error(type,e.statusMessage||'');},true);const P=WebGL2RenderingContext.prototype, src=new WeakMap(),progs=new WeakMap(),shaders=new WeakMap(),seen=new WeakSet();let no=0,active;const hook=(name,fn)=>{const old=P[name];P[name]=function(...args){return fn.call(this,old,args)}};hook('shaderSource',function(old,a){src.set(a[0],a[1]);return old.apply(this,a)});hook('attachShader',function(old,a){if(!shaders.has(a[0]))shaders.set(a[0],[]);shaders.get(a[0]).push(a[1]);return old.apply(this,a)});hook('linkProgram',function(old,a){const ret=old.apply(this,a);const p=a[0],id=++no;progs.set(p,id);const ext=this.getExtension('WEBGL_debug_shaders');for(const s of shaders.get(p)||[]){if(this.getShaderParameter(s,this.SHADER_TYPE)!==this.FRAGMENT_SHADER)continue;let code=ext?ext.getTranslatedShaderSource(s):'';console.log('SHADER '+id+' GLSL '+src.get(s).length+' translated '+code.length+' '+src.get(s).slice(-180));if(code){let ls=code.split('\\n');for(let j=0;j<ls.length;j++)if(/for\\s*\\(|\\[unroll\\]|\\[loop\\]/.test(ls[j])||(j>=800&&j<=870))console.log('HLSL '+id+' '+(j+1)+' '+ls[j]);}}return ret});hook('useProgram',function(old,a){active=a[0];return old.apply(this,a)});for(const name of ['drawArrays','drawElements','drawArraysInstanced','drawElementsInstanced'])hook(name,function(old,a){if(active&&!seen.has(active)){seen.add(active);console.log('FIRSTDRAW '+progs.get(active)+' '+name);}return old.apply(this,a)});})()""")
-                  page.on('console',lambda m: print('console',m.type,m.text[:5000],flush=True) if m.type in ('error','warning') and 'Context has been lost' not in m.text or m.text.startswith(('SHADER ','HLSL ','FIRSTDRAW ')) else None)
+                  page.add_init_script("""window.__gpuTest=[]; for (const type of ['webglcontextlost','webglcontextcreationerror','webglcontextrestored']) document.addEventListener(type,e=>{window.__gpuTest.push({type,status:e.statusMessage||''});console.error(type,e.statusMessage||'');},true);""")
+                  page.on('console',lambda m: print('console',m.type,m.text[:5000],flush=True) if m.type in ('error','warning') and 'Context has been lost' not in m.text else None)
                   page.on('pageerror',lambda e: print('pageerror',str(e),flush=True))
                   try:
                       page.goto(url+mode,wait_until='domcontentloaded',timeout=60000)
