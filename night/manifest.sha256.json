@@ -1227,8 +1227,8 @@
       "sha256": "c342deda5bccd10cc9e5f69e7a1dddb9963b82a92f0a6ef74009e875ba92992c"
     },
     "index.html": {
-      "bytes": 14515,
-      "sha256": "436da1072027d11d6399c451de5d4535f7178a507d22798a6f87181d099cd8e0"
+      "bytes": 14516,
+      "sha256": "fb799df738116614b04f0f80d115abf411291e16b4938d25eb8dbcc0191fbfca"
     },
     "kitahashi.css": {
       "bytes": 2714,
@@ -1263,8 +1263,8 @@
       "sha256": "3384f0f140ccdb761a067c4911dfbe992f946adb5a2a71ddc75eb2a60779b10d"
     },
     "main.js": {
-      "bytes": 20314,
-      "sha256": "e9f9304d3a793c3f2ae6c65bf9428383bc2dabeee4f7b825c8640b30c4566fc1"
+      "bytes": 20315,
+      "sha256": "03411bac7b2d605418de5d0db36a3e72e1ee5237eacb28f555868b48fb0741a5"
     },
     "maps/0-c.webp": {
       "bytes": 528,
@@ -1508,11 +1508,11 @@
     },
     "night-sky-cube.json": {
       "bytes": 1516,
-      "sha256": "c438021f08f48ca14bfce25a90853d8716f346da45fa5c523de665ac39e49ff8"
+      "sha256": "0bd47ceeb29094b8fd769d3c350c78361217cbd022a06c56c3e919498f0492b8"
     },
     "night-sky-cube.mjs": {
-      "bytes": 3536,
-      "sha256": "e46d2ea3a3a97b5dffc3c2d64449ce98d1a9ff3ea1d9db5532074f8126858202"
+      "bytes": 3543,
+      "sha256": "6ecb56a558e85b4a540e8791291157a37b002629e56c0df6cd622614f9d97585"
     },
     "occluders.mjs": {
       "bytes": 1912,
@@ -1523,8 +1523,8 @@
       "sha256": "57ce541261e4f234a45c50b298f9535c21f6db72b30a625d934c76f433aa4719"
     },
     "optical-module.js": {
-      "bytes": 10919,
-      "sha256": "fdc99f45be6c6c109816b42b3b1ce838b6594aa0d5fff63f641e2eec96dcf171"
+      "bytes": 10926,
+      "sha256": "ab35d5b54a388558b0cc8f76cfd35d35a2215bedff4b155ca1a6a2613339f6dc"
     },
     "photographic.mjs": {
       "bytes": 802,
@@ -1559,8 +1559,8 @@
       "sha256": "061ed4ae7f8682ee7ff4fcf593f24da50f99afa6e665c7bef26a41cda6031d60"
     },
     "render.js": {
-      "bytes": 29191,
-      "sha256": "75e70f270261e5d301ccda479e0ff09bee7dc0934200e48a58b428027a4618ce"
+      "bytes": 29192,
+      "sha256": "fcb6d2aac2546200447bbc43c19c1db763891cc3d3e76b0b2a2945a145489a72"
     },
     "rolling/rail-field.bin.gz": {
       "bytes": 638385,
