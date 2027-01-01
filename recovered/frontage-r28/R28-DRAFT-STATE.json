@@ -1,5 +1,5 @@
 {
-  "status": "Uninstalled three authentic lower machiya eaves, exposed support rafters and two actual summer reed screens. Exact source mounting and glTF zero errors. Other-world, self/coplanar, body graph and actual fresh visual/physical light still required.",
+  "status": "Separate R28 diagnostic only. Three genuine lower eaves and two physical woven summer screens, source/world contacts checked, same-facing coplanar zero, additive route body no new blocking cells. Actual visual still in progress; physical lighting not accepted.",
   "models": {
     "horizon-west": {
       "source": "6650b0cb627ea3bd97dfdb281d8d314fb1404312a7e7068670dfeeee59084832",
@@ -18,6 +18,59 @@
           "reedCount": 89,
           "addedFaces": 2056
         }
+      ],
+      "worldUnknownContacts": 0,
+      "sameFacingCoplanar": 0,
+      "newNewContactPairs": 2450,
+      "namedAssemblyCategories": [
+        [
+          "actual woven bamboo reed",
+          "reed tying cord"
+        ],
+        [
+          "actual woven bamboo reed",
+          "exposed structural rafter side"
+        ],
+        [
+          "beam bearing",
+          "exposed structural rafter side"
+        ],
+        [
+          "exposed structural rafter side",
+          "screen top rail"
+        ],
+        [
+          "actual woven bamboo reed",
+          "screen base rail"
+        ],
+        [
+          "reed tying cord",
+          "screen top rail"
+        ],
+        [
+          "actual woven bamboo reed",
+          "screen top rail"
+        ],
+        [
+          "reed tying cord",
+          "timber soffit"
+        ],
+        [
+          "reed tying cord",
+          "screen base rail"
+        ],
+        [
+          "physical folded metal roof",
+          "raised standing seam"
+        ],
+        [
+          "beam bearing",
+          "rafter underside"
+        ],
+        [
+          "actual woven bamboo reed",
+          "rafter underside"
+        ]
       ]
     },
     "horizon-southwest": {
@@ -49,7 +102,84 @@
           "reedCount": 89,
           "addedFaces": 2010
         }
+      ],
+      "worldUnknownContacts": 0,
+      "sameFacingCoplanar": 0,
+      "newNewContactPairs": 2537,
+      "namedAssemblyCategories": [
+        [
+          "actual woven bamboo reed",
+          "reed tying cord"
+        ],
+        [
+          "actual woven bamboo reed",
+          "exposed structural rafter side"
+        ],
+        [
+          "beam bearing",
+          "exposed structural rafter side"
+        ],
+        [
+          "exposed structural rafter side",
+          "screen top rail"
+        ],
+        [
+          "physical folded metal roof",
+          "raised standing seam"
+        ],
+        [
+          "actual woven bamboo reed",
+          "screen base rail"
+        ],
+        [
+          "reed tying cord",
+          "screen top rail"
+        ],
+        [
+          "actual woven bamboo reed",
+          "screen top rail"
+        ],
+        [
+          "beam bearing",
+          "rafter underside"
+        ],
+        [
+          "reed tying cord",
+          "timber soffit"
+        ],
+        [
+          "reed tying cord",
+          "screen base rail"
+        ],
+        [
+          "actual woven bamboo reed",
+          "rafter underside"
+        ]
       ]
     }
+  },
+  "nav": {
+    "priorR27Cells": 124615,
+    "prospectiveR28Cells": 124615,
+    "removedReachableCells": 0,
+    "addedReachableCells": 0,
+    "newProjectedBodyCells": 0,
+    "actualModels": [
+      {
+        "model": "horizon-west",
+        "bodyFaces": 0
+      },
+      {
+        "model": "horizon-southwest",
+        "bodyFaces": 0
+      }
+    ],
+    "allSixSeedsConnected": true,
+    "exteriorLeakCells": 0,
+    "goalsLost": [],
+    "goalsWithinHalfMetreOfNewEave": [],
+    "maxAcceptedStepM": 0.15,
+    "wireSHA256": "1492cddd41664f2db8bc5699e3ca6e68b0e3ad7641f54c01a4f4439d8eec6f19",
+    "scope": "Prospective additive exact R28 awning body geometry on R27 verified navigation wire. Roof removal/replacement all above body height, no removed old body obstacles. Full ordinary actual route required after install."
   }
 }
