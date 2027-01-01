@@ -1,0 +1,87 @@
+{
+  "compare": {
+    "points": 8192,
+    "maxLSB": 0,
+    "meanLSB": 0,
+    "overOne": 0,
+    "glError": 0
+  },
+  "r11base-day": {
+    "walk": 2.3482559999999792,
+    "shaders": 20,
+    "glError": 0
+  },
+  "r11-day": {
+    "walk": 2.098095000000012,
+    "shaders": 20,
+    "glError": 0
+  },
+  "match-day-0": {
+    "mae": 0.001439525462962963,
+    "max": 14,
+    "fraction_gt8": 2.170138888888889e-05
+  },
+  "match-day-1": {
+    "mae": 0.0015914351851851853,
+    "max": 18,
+    "fraction_gt8": 3.472222222222222e-05
+  },
+  "match-day-2": {
+    "mae": 0.0006336805555555556,
+    "max": 14,
+    "fraction_gt8": 4.340277777777778e-06
+  },
+  "r11base-evening": {
+    "walk": 0.6588000000000037,
+    "shaders": 20,
+    "glError": 0
+  },
+  "r11-evening": {
+    "walk": 1.7994389999999898,
+    "shaders": 20,
+    "glError": 0
+  },
+  "match-evening-0": {
+    "mae": 0.004350405092592592,
+    "max": 152,
+    "fraction_gt8": 9.98263888888889e-05
+  },
+  "match-evening-1": {
+    "mae": 0.0009490740740740741,
+    "max": 27,
+    "fraction_gt8": 4.340277777777778e-06
+  },
+  "match-evening-2": {
+    "mae": 0.001060474537037037,
+    "max": 26,
+    "fraction_gt8": 3.0381944444444444e-05
+  },
+  "r11base-night": {
+    "walk": 1.873005000000011,
+    "shaders": 20,
+    "glError": 0
+  },
+  "r11-night": {
+    "walk": 1.4334390000000183,
+    "shaders": 20,
+    "glError": 0
+  },
+  "match-night-0": {
+    "mae": 0.0025636574074074073,
+    "max": 111,
+    "fraction_gt8": 0.00017361111111111112
+  },
+  "match-night-1": {
+    "mae": 0.0012456597222222222,
+    "max": 48,
+    "fraction_gt8": 9.114583333333334e-05
+  },
+  "match-night-2": {
+    "mae": 8.680555555555556e-06,
+    "max": 1,
+    "fraction_gt8": 0.0
+  },
+  "pageErrors": [],
+  "httpErrors": [],
+  "console": []
+}

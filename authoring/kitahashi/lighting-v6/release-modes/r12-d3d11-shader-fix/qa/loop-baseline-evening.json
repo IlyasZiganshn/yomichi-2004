@@ -1,0 +1,415 @@
+{
+  "r12-qa/r11base-evening-shaders/01.glsl": {
+    "loops": 4,
+    "gradientLoopPaths": [
+      {
+        "function": "main",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "for(int x=0;x<15;x++){vec2 q=(vec2(float(x),float(y))+.5)/vec2(15.,11.);vec2 d=(q-.5)*2.;float w=.14+.86*exp(-1.9*dot(d,d));\n  float l=log2(clamp(dot(max(vec3(0.),texture(scene,q*v"
+      },
+      {
+        "function": "main",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "vec2 q=(vec2(float(x),float(y))+.5)/vec2(15.,11.);vec2 d=(q-.5)*2.;float w=.14+.86*exp(-1.9*dot(d,d));\n  float l=log2(clamp(dot(max(vec3(0.),texture(scene,q*viewUV).rgb),vec3(.2126"
+      }
+    ]
+  },
+  "r12-qa/r11base-evening-shaders/03.glsl": {
+    "loops": 16,
+    "gradientLoopPaths": [
+      {
+        "function": "yMirroredGlass",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "if(i>=yPlaneCount)break;vec4 pl=yPlanes[i];\n  if(abs(dot(pl.xyz,P)+pl.w)>.055||abs(dot(pl.xyz,N))<.97)continue;\n  vec4 v=yMirrorM[i]*vec4(P,1.);if(v.w<=0.)continue;vec2 u=v.xy/v.w*"
+      },
+      {
+        "function": "crossingVisibility",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "for(int y=-1;y<=1;y++)s+=texture(crossingSM,vec3((p.xy+vec2(x,y)/crossingSRes)*vec2(.8,1.),p.z-.0005));"
+      },
+      {
+        "function": "crossingVisibility",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "s+=texture(crossingSM,vec3((p.xy+vec2(x,y)/crossingSRes)*vec2(.8,1.),p.z-.0005));"
+      },
+      {
+        "function": "iSearchDepth",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "float m=.5*(lo+hi);if(iTileDepth(rect,u,m)>.5)lo=m;else hi=m;"
+      },
+      {
+        "function": "iSoftPCF",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "vec2 o=iDisk[2*k+1]*search;float d=iTileDepth(rect,p.xy+o,z+dot(dz,o));sum+=d;if(d<.5){count++;}"
+      },
+      {
+        "function": "iSoftPCF",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "vec2 o=iDisk[2*k+1]*search;float zz=z+dot(dz,o);if(count<3&&iTileDepth(rect,p.xy+o,zz)<.5){blocker+=iSearchDepth(rect,p.xy+o,zz)-dot(dz,o);count++;}"
+      },
+      {
+        "function": "iSoftPCF",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "vec2 o=iDisk[k]*radius;vis+=iTileDepth(rect,p.xy+o,z+dot(dz,o));"
+      },
+      {
+        "function": "importedVisibility",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "pass+=iTileDepth(iThinRects[j],p.xy,p.z-.00032);"
+      },
+      {
+        "function": "yAirStaticSun",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "t+=iTileDepth(iThinRects[j],p.xy,p.z-.000015);"
+      },
+      {
+        "function": "yLocalAir",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "\n  float x=(float(k)+.5)/3.;\n  float visible=yAirStaticSun(camera+v*x,legacy,legacyLM);\n  S+=weight*visible;weight*=t;\n "
+      },
+      {
+        "function": "visibility",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "for(int y=-1;y<=1;y++)sum+=texture(sm,vec3(c.xy+vec2(x,y)/sRes,c.z-bias));"
+      },
+      {
+        "function": "visibility",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "sum+=texture(sm,vec3(c.xy+vec2(x,y)/sRes,c.z-bias));"
+      }
+    ]
+  },
+  "r12-qa/r11base-evening-shaders/07.glsl": {
+    "loops": 0,
+    "gradientLoopPaths": []
+  },
+  "r12-qa/r11base-evening-shaders/09.glsl": {
+    "loops": 0,
+    "gradientLoopPaths": []
+  },
+  "r12-qa/r11base-evening-shaders/10.glsl": {
+    "loops": 0,
+    "gradientLoopPaths": []
+  },
+  "r12-qa/r11base-evening-shaders/11.glsl": {
+    "loops": 15,
+    "gradientLoopPaths": [
+      {
+        "function": "crossingVisibility",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "for(int y=-1;y<=1;y++)s+=texture(crossingSM,vec3((p.xy+vec2(x,y)/crossingSRes)*vec2(.8,1.),p.z-.0005));"
+      },
+      {
+        "function": "crossingVisibility",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "s+=texture(crossingSM,vec3((p.xy+vec2(x,y)/crossingSRes)*vec2(.8,1.),p.z-.0005));"
+      },
+      {
+        "function": "iSearchDepth",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "float m=.5*(lo+hi);if(iTileDepth(rect,u,m)>.5)lo=m;else hi=m;"
+      },
+      {
+        "function": "iSoftPCF",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "vec2 o=iDisk[2*k+1]*search;float d=iTileDepth(rect,p.xy+o,z+dot(dz,o));sum+=d;if(d<.5){count++;}"
+      },
+      {
+        "function": "iSoftPCF",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "vec2 o=iDisk[2*k+1]*search;float zz=z+dot(dz,o);if(count<3&&iTileDepth(rect,p.xy+o,zz)<.5){blocker+=iSearchDepth(rect,p.xy+o,zz)-dot(dz,o);count++;}"
+      },
+      {
+        "function": "iSoftPCF",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "vec2 o=iDisk[k]*radius;vis+=iTileDepth(rect,p.xy+o,z+dot(dz,o));"
+      },
+      {
+        "function": "importedVisibility",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "pass+=iTileDepth(iThinRects[j],p.xy,p.z-.00032);"
+      },
+      {
+        "function": "yAirStaticSun",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "t+=iTileDepth(iThinRects[j],p.xy,p.z-.000015);"
+      },
+      {
+        "function": "yLocalAir",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "\n  float x=(float(k)+.5)/3.;\n  float visible=yAirStaticSun(camera+v*x,legacy,legacyLM);\n  S+=weight*visible;weight*=t;\n "
+      },
+      {
+        "function": "directVisibility",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "for(int y=-1;y<=1;y++)sum+=texture(sm,vec3(c.xy+vec2(x,y)/sRes,c.z-bias));"
+      },
+      {
+        "function": "directVisibility",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "sum+=texture(sm,vec3(c.xy+vec2(x,y)/sRes,c.z-bias));"
+      }
+    ]
+  },
+  "r12-qa/r11base-evening-shaders/12.glsl": {
+    "loops": 0,
+    "gradientLoopPaths": []
+  },
+  "r12-qa/r11base-evening-shaders/14.glsl": {
+    "loops": 0,
+    "gradientLoopPaths": []
+  },
+  "r12-qa/r11base-evening-shaders/15.glsl": {
+    "loops": 20,
+    "gradientLoopPaths": [
+      {
+        "function": "crossingVisibility",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "for(int y=-1;y<=1;y++)s+=texture(crossingSM,vec3((p.xy+vec2(x,y)/crossingSRes)*vec2(.8,1.),p.z-.0005));"
+      },
+      {
+        "function": "crossingVisibility",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "s+=texture(crossingSM,vec3((p.xy+vec2(x,y)/crossingSRes)*vec2(.8,1.),p.z-.0005));"
+      },
+      {
+        "function": "iSearchDepth",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "float m=.5*(lo+hi);if(iTileDepth(rect,u,m)>.5)lo=m;else hi=m;"
+      },
+      {
+        "function": "iSoftPCF",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "vec2 o=iDisk[2*k+1]*search;float d=iTileDepth(rect,p.xy+o,z+dot(dz,o));sum+=d;if(d<.5){count++;}"
+      },
+      {
+        "function": "iSoftPCF",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "vec2 o=iDisk[2*k+1]*search;float zz=z+dot(dz,o);if(count<3&&iTileDepth(rect,p.xy+o,zz)<.5){blocker+=iSearchDepth(rect,p.xy+o,zz)-dot(dz,o);count++;}"
+      },
+      {
+        "function": "iSoftPCF",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "vec2 o=iDisk[k]*radius;vis+=iTileDepth(rect,p.xy+o,z+dot(dz,o));"
+      },
+      {
+        "function": "importedVisibility",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "pass+=iTileDepth(iThinRects[j],p.xy,p.z-.00032);"
+      },
+      {
+        "function": "yAirStaticSun",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "t+=iTileDepth(iThinRects[j],p.xy,p.z-.000015);"
+      },
+      {
+        "function": "yLocalAir",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "\n  float x=(float(k)+.5)/3.;\n  float visible=yAirStaticSun(camera+v*x,legacy,legacyLM);\n  S+=weight*visible;weight*=t;\n "
+      },
+      {
+        "function": "iDiffuse",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "if(j>=field.count)break;sum+=field.w[j]*texture(t,vec3(u,float(field.ids[j]))).rgb;"
+      }
+    ]
+  },
+  "r12-qa/r11base-evening-shaders/16.glsl": {
+    "loops": 0,
+    "gradientLoopPaths": []
+  },
+  "r12-qa/r11base-evening-shaders/18.glsl": {
+    "loops": 0,
+    "gradientLoopPaths": []
+  },
+  "r12-qa/r11base-evening-shaders/19.glsl": {
+    "loops": 20,
+    "gradientLoopPaths": [
+      {
+        "function": "crossingVisibility",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "for(int y=-1;y<=1;y++)s+=texture(crossingSM,vec3((p.xy+vec2(x,y)/crossingSRes)*vec2(.8,1.),p.z-.0005));"
+      },
+      {
+        "function": "crossingVisibility",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "s+=texture(crossingSM,vec3((p.xy+vec2(x,y)/crossingSRes)*vec2(.8,1.),p.z-.0005));"
+      },
+      {
+        "function": "iSearchDepth",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "float m=.5*(lo+hi);if(iTileDepth(rect,u,m)>.5)lo=m;else hi=m;"
+      },
+      {
+        "function": "iSoftPCF",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "vec2 o=iDisk[2*k+1]*search;float d=iTileDepth(rect,p.xy+o,z+dot(dz,o));sum+=d;if(d<.5){count++;}"
+      },
+      {
+        "function": "iSoftPCF",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "vec2 o=iDisk[2*k+1]*search;float zz=z+dot(dz,o);if(count<3&&iTileDepth(rect,p.xy+o,zz)<.5){blocker+=iSearchDepth(rect,p.xy+o,zz)-dot(dz,o);count++;}"
+      },
+      {
+        "function": "iSoftPCF",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "vec2 o=iDisk[k]*radius;vis+=iTileDepth(rect,p.xy+o,z+dot(dz,o));"
+      },
+      {
+        "function": "importedVisibility",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "pass+=iTileDepth(iThinRects[j],p.xy,p.z-.00032);"
+      },
+      {
+        "function": "yAirStaticSun",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "t+=iTileDepth(iThinRects[j],p.xy,p.z-.000015);"
+      },
+      {
+        "function": "yLocalAir",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "\n  float x=(float(k)+.5)/3.;\n  float visible=yAirStaticSun(camera+v*x,legacy,legacyLM);\n  S+=weight*visible;weight*=t;\n "
+      },
+      {
+        "function": "iDiffuse",
+        "loop": "for",
+        "indirect_derivatives": [
+          "texture"
+        ],
+        "body": "if(j>=field.count)break;sum+=field.w[j]*texture(t,vec3(u,float(field.ids[j]))).rgb;"
+      }
+    ]
+  }
+}
