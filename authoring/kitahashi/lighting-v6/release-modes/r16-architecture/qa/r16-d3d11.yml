@@ -14,13 +14,13 @@ jobs:
       matrix:
         include:
           - label: day
-            ref: 6d28344c5e3339671a767fa00430a3dbe6b553e2
+            ref: cd6caca8f9cb1ffbcfc250588533cdd0bb0cac99
             mode: ''
           - label: evening
-            ref: 6d28344c5e3339671a767fa00430a3dbe6b553e2
+            ref: cd6caca8f9cb1ffbcfc250588533cdd0bb0cac99
             mode: evening/
           - label: night
-            ref: 6d28344c5e3339671a767fa00430a3dbe6b553e2
+            ref: cd6caca8f9cb1ffbcfc250588533cdd0bb0cac99
             mode: night/
     steps:
       - name: Preserve exact published bytes on Windows
@@ -109,4 +109,3 @@ jobs:
           if failed: raise SystemExit(1)
           '@ | Set-Content -Encoding UTF8 d3d11_test.py
           python -u d3d11_test.py
-

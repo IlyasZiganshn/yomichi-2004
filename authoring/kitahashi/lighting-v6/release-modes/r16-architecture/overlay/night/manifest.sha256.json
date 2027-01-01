@@ -1227,8 +1227,8 @@
       "sha256": "c342deda5bccd10cc9e5f69e7a1dddb9963b82a92f0a6ef74009e875ba92992c"
     },
     "index.html": {
-      "bytes": 13446,
-      "sha256": "f2ec4632444698ea05139646daabd183818b00b505a38a9cd34c3f9aa1446187"
+      "bytes": 13447,
+      "sha256": "3fca2b11594d8b905a65ded8f1d2716a53d6c85f50d275ea1b463c680fd2bbfc"
     },
     "kitahashi.css": {
       "bytes": 2714,
@@ -1263,8 +1263,8 @@
       "sha256": "3384f0f140ccdb761a067c4911dfbe992f946adb5a2a71ddc75eb2a60779b10d"
     },
     "main.js": {
-      "bytes": 19367,
-      "sha256": "0d914b87ddd174c1781ce4fb793326bb5297ac0d022ea7a44de29b39cd34b2d9"
+      "bytes": 19368,
+      "sha256": "609620016fafeeb2dbf97322600535d033601b61024145da6a3129ab4e320e18"
     },
     "maps/0-c.webp": {
       "bytes": 528,
@@ -1559,8 +1559,8 @@
       "sha256": "061ed4ae7f8682ee7ff4fcf593f24da50f99afa6e665c7bef26a41cda6031d60"
     },
     "render.js": {
-      "bytes": 29124,
-      "sha256": "029a33f5d2b15046cf946957058aca56f67ef191de9a9046c6c11cd2029a402f"
+      "bytes": 29185,
+      "sha256": "46109f1d41ded922ea9bcfd95ffd1b4f6ca9fe9fee5f7ef08139ea0a5c640d49"
     },
     "rolling/rail-field.bin.gz": {
       "bytes": 638385,

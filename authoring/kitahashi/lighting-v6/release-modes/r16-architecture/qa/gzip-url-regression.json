@@ -1,0 +1,10 @@
+{
+  "candidateBefore": "6d28344c5e3339671a767fa00430a3dbe6b553e2",
+  "candidateAfter": "cd6caca8f9cb1ffbcfc250588533cdd0bb0cac99",
+  "run": 53178672811,
+  "dayJob": 164677127597,
+  "eveningJob": 164677127506,
+  "nightJob": 164677127212,
+  "cause": "URL query version suffix caused bytes(url) to skip gzip decompression (`url.endsWith('.gz')`). Decoded SUN6 headers/data and four older layers were correct. Night (unchanged URL) passed actual WARP 9.485073 m and no errors. Day/evening failed before GPU startup, no public update made.",
+  "fix": "Detect .gz on URL pathname and exact 1F 8B gzip signature before DecompressionStream; all three main module entry hashes/version queries updated. Same exact recomputed solar maps and all geometry; manifest rebuilt. Re-test actual exact candidate."
+}
