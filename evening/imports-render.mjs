@@ -2,16 +2,16 @@ import {createFacadeSurfaces} from './facade-surfaces.mjs?v=r16';
 import {graphicsBudget,assertGraphics,drainGpu} from './gpu-budget.mjs?v=r11';
 import {aerialPerspectiveGLSL} from './aerial-perspective.mjs?v=r12';
 import {PROFILE} from './lighting-profile.mjs';
-import {loadContactAtlas} from './contact-atlas.mjs?v=r20physical';
+import {loadContactAtlas} from './contact-atlas.mjs?v=r21curb';
 import {thinRT,dielectricGLSL} from './thin-dielectric.mjs';
 import {mixedSunGLSL} from './mixed-sun.mjs';
 // Integrated licensed-model forward pass. One WebGL2 context, camera and linear
 // HDR target. A sun-depth receiver in the native stage preserves already baked
 // soft penumbrae and permits the *new* geometry to shadow the *old* road.
 import {prepareGpuSurfaces} from './gpu-surfaces.mjs?v=r14';
-import {townGLSL,createTownField} from './town-field.mjs?v=r20physical';
+import {townGLSL,createTownField} from './town-field.mjs?v=r21curb';
 import {worldPolygons,preparedBounds,createVisibility,spans} from './visibility.mjs';
-import {loadGLTF,trs,nmatrix,corners,transform,I} from './imports-gltf.mjs?v=r20glass';
+import {loadGLTF,trs,nmatrix,corners,transform,I} from './imports-gltf.mjs?v=r21curb';
 import {mul,look,ortho,normalize} from './math.js';
 const head='#version 300 es\nprecision highp float;precision highp int;\n';
 import {cascadeShadowGLSL,shadowAtlasLayout,PLAYABLE_SHADOW_RECEIVERS} from './cascade-shadow.mjs?v=r12';
@@ -127,12 +127,12 @@ function shTexture(g,doc){
  for(let [name,v]of [[g.TEXTURE_MIN_FILTER,g.LINEAR],[g.TEXTURE_MAG_FILTER,g.LINEAR],[g.TEXTURE_WRAP_S,g.REPEAT],[g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE]])g.texParameteri(g.TEXTURE_2D_ARRAY,name,v);return t;
 }
 export async function createImportsRenderer(g,{program,measuredSun,blockerField,probeGLSL,skyGLSL,roughGLSL,dynamicShadowGLSL,optics,dielectric,moving,SUN,WHITE,lm,sm,sRes}){
- const base=new URL('./imports/placements.json?v=r20physical',location.href);
+ const base=new URL('./imports/placements.json?v=r21curb',location.href);
  const json=async url=>{let r=await fetch(url);if(!r.ok)throw Error('Missing imported-model metadata '+url);return r.json();};
- const [doc,irr]=await Promise.all([json(base),json(new URL('./irradiance.json?v=r20physical',base))]);
+ const [doc,irr]=await Promise.all([json(base),json(new URL('./irradiance.json?v=r21curb',base))]);
  const glassRef=doc.glassRegistry,glassExpected='57ff2bba271313962599527a4c5db8839446777826e319f8eef8bead5a49cf91';
  if(!glassRef||glassRef.sha256!==glassExpected||glassRef.version!==1||irr.glassRegistrySHA256!==glassExpected||!['glass-registry.json','../../imports/glass-registry.json'].includes(glassRef.url))throw Error('Glass registry does not match physical transport');
- const grURL=new URL(glassRef.url,base);grURL.searchParams.set('v','r20glass');
+ const grURL=new URL(glassRef.url,base);grURL.searchParams.set('v','r21curb');
  const grRes=await fetch(grURL);if(!grRes.ok)throw Error('Missing glass source registry');const grBytes=await grRes.arrayBuffer(),grHash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',grBytes)),x=>x.toString(16).padStart(2,'0')).join('');
  if(grHash!==glassExpected)throw Error('Glass registry bytes mismatch');const glass=JSON.parse(new TextDecoder().decode(grBytes));if(glass.version!==1||Object.keys(glass.models).length!==23||Object.entries(glass.models).some(([id,q])=>!doc.models.some(m=>m.id===id&&m.sourceSha256===q.sourceSha256)))throw Error('Glass registry model identities');
 const emKeys=new Set();for(const e of PROFILE.emissiveOverrides||[]){let k=e.modelId+'|'+e.materialName;if(emKeys.has(k)||!doc.models.some(m=>m.id===e.modelId))throw Error('Invalid optical luminaire registry '+k);emKeys.add(k);}

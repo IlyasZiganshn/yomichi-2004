@@ -1,5 +1,5 @@
 {
-  "build": "Yomichi 2004 R20 physical glass / north house weather detail",
+  "build": "Yomichi 2004 R21 Kosen physical curb returns",
   "entry": "index.html",
   "files": {
     ".nojekyll": {
@@ -7,8 +7,8 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "CREDITS.txt": {
-      "bytes": 7899,
-      "sha256": "202c1a25863ab7a84f6bc7f0a5f20c06f771c91f759a294bfb177a3a2d22d29a"
+      "bytes": 8092,
+      "sha256": "497fb72f6ba037fa508df1840965f78d9d425a490f322c46260b2b0eecde7e79"
     },
     "SKY-SOURCES.md": {
       "bytes": 5679,
@@ -255,8 +255,8 @@
       "sha256": "4a1e7bff1faf7b3ab770ec2fafe72dba7f56991df6b0601644af64a5c8cc5140"
     },
     "contact-atlas.mjs": {
-      "bytes": 4435,
-      "sha256": "04a3f8636386ac7b3651ab80827c5cad4f392a1c05657c4b78230908afb97e1e"
+      "bytes": 4427,
+      "sha256": "546069f1ef54b780a4649297e6f1a7349fbad8e5515d9f2e92f67f9dbfb07df9"
     },
     "crossing-render.js": {
       "bytes": 19050,
@@ -307,8 +307,8 @@
       "sha256": "8d0550c8ca98613e7764f5c7a9619844a99ff735e74069c6c159647d5b460974"
     },
     "imports-render.mjs": {
-      "bytes": 33473,
-      "sha256": "7146208e584a08956a9634bf3708a68a0c8866c58498e97499af4d2b24c1cbb1"
+      "bytes": 33455,
+      "sha256": "a51c8d1301a76b7d40dec7d770edbbed90802322759b1f3d41d1cf28e18785e6"
     },
     "imports/architecture/aki-arakawa.glb.gz": {
       "bytes": 1492501,
@@ -472,7 +472,7 @@
     },
     "imports/contact-atlas.json": {
       "bytes": 11793,
-      "sha256": "63601a0c9f8928c7a38f4dd3924c9abd06e20eb689fbed74e35a8fdf191c4300"
+      "sha256": "a3fe41f4b960f74fb21ac74b5878799e73f3a1e04eee1d8d07f9aa71c2f6a755"
     },
     "imports/courtyard/bamboo-lattice.glb.gz": {
       "bytes": 65717,
@@ -815,8 +815,8 @@
       "sha256": "5261a5715580590aacc5cc935d01d814b816aba48ca323690643e5ab1e76625a"
     },
     "imports/district-specular.bin.gz": {
-      "bytes": 2760898,
-      "sha256": "67904a4f4b89be096bd20c71b496c4f9815edd1120b7ed96a9ae0c181fd6be1b"
+      "bytes": 2760890,
+      "sha256": "599587f90707051e63d9c1340e568e775fb5b560ad08b69a23f8d6c7261989f5"
     },
     "imports/district/aki-sedan.glb.gz": {
       "bytes": 299131,
@@ -940,7 +940,7 @@
     },
     "imports/ground-receivers.bin.gz": {
       "bytes": 305421,
-      "sha256": "43dd58ebc489cc94cb3ea65e74f1bcbe937a6391e2b1f4b1a288b4a2a95efef6"
+      "sha256": "1e713bd2ec06b537934cfcdba788ee62f83d73da0ca56732dded512997bf45a3"
     },
     "imports/infra/arcade-entry.glb.gz": {
       "bytes": 611612,
@@ -987,12 +987,12 @@
       "sha256": "fa9015f160d352bdb1000f429b306d3b3c174e5be77b206c04d0824d70c95beb"
     },
     "imports/irradiance.json": {
-      "bytes": 43752,
-      "sha256": "820e0827c2e0a275122eae4535f6f79920447b8e5ecda9c5ed7834ac45e8f014"
+      "bytes": 43746,
+      "sha256": "64c03b3eaf200d794727ab199be7468b15b8b7d9cabf00d833d3a6eae8a293a5"
     },
     "imports/mixed-ground-report.json": {
-      "bytes": 21781,
-      "sha256": "f866c3ea68d4b847d035f34a4e39edcc668dee8263d4edefbaf2d4c0722dd251"
+      "bytes": 21757,
+      "sha256": "e9e2ec267a4ba0ab5f9a076119ee558ee31a0b3b3ae7fdcc62f10ee10037601c"
     },
     "imports/nature/bonsai.glb.gz": {
       "bytes": 390207,
@@ -1191,8 +1191,8 @@
       "sha256": "7e1cd7c3254bd2d40c89db37c2e923089ff272879f6d3ceffabf4bfaf1eb3490"
     },
     "imports/placements.json": {
-      "bytes": 148074,
-      "sha256": "64fc995aeae58773970d52559880066f62b05bbbaa2d3050172947a8dc0d2fc4"
+      "bytes": 148569,
+      "sha256": "4f61750604cbb500105f03da3ffa1ee42f35cd672edc0a52b599448910a30db1"
     },
     "imports/texture-fallback/03579cbecf3f11b1b2050d109301e64345d5dc3c71caebe22e71698ea152cc05.bin": {
       "bytes": 4181085,
@@ -1231,8 +1231,8 @@
       "sha256": "c342deda5bccd10cc9e5f69e7a1dddb9963b82a92f0a6ef74009e875ba92992c"
     },
     "index.html": {
-      "bytes": 14520,
-      "sha256": "7638d26afc627f4ffe7feb205cd1a181d46256548aa6791612e79ccd01b0e4ae"
+      "bytes": 14519,
+      "sha256": "d36ac39f30080202c9567aa9793c507659684db0414e79c15f3e8add3a03b3a9"
     },
     "kitahashi.css": {
       "bytes": 2714,
@@ -1267,8 +1267,8 @@
       "sha256": "3384f0f140ccdb761a067c4911dfbe992f946adb5a2a71ddc75eb2a60779b10d"
     },
     "main.js": {
-      "bytes": 20319,
-      "sha256": "4f0873c6213ec21e13ca80da8233ea1c3c88bdf2bc5e07cb8a6fff717481a03a"
+      "bytes": 20318,
+      "sha256": "174b08dcef9c0b71225d0612b2b6581372900f82a295d189da38e9a74c2e4323"
     },
     "maps/0-c.webp": {
       "bytes": 528,
@@ -1551,8 +1551,8 @@
       "sha256": "061ed4ae7f8682ee7ff4fcf593f24da50f99afa6e665c7bef26a41cda6031d60"
     },
     "render.js": {
-      "bytes": 27080,
-      "sha256": "046fb6e8e1213872d3a7030a02b495d63eda6dd6cb138fe03a6d7fd860016875"
+      "bytes": 27075,
+      "sha256": "e65a92d0f090f4081ffbc1c19af8f0851ec508914267c6f3286bd03ddebafb9f"
     },
     "rolling/rail-field.bin.gz": {
       "bytes": 2809597,
@@ -1643,8 +1643,8 @@
       "sha256": "d6389a867751fcb3d317114ae74d9aed447ec2edb0e7d1ed3af249a55f51685e"
     },
     "town-field.mjs": {
-      "bytes": 9755,
-      "sha256": "41c18c9ac824f3609539a4a5dabee8ca2225ec459ade17dd5584b56607bd56fb"
+      "bytes": 9751,
+      "sha256": "5a22f6988c0a0fc05893907f353683a48d22658c844589c551ec10ced36412cc"
     },
     "verified-fallback.mjs": {
       "bytes": 1570,
@@ -2254,6 +2254,10 @@
         "bytes": 400349,
         "sha256": "45c2d8c33b410bbf00474bf30f738c5430d5b8be4cb9a5c46d2044163d33561a"
       },
+      "imports/infra/kosen-concrete-curb-returns.glb.gz": {
+        "bytes": 1060472,
+        "sha256": "85b3eb8d7a0dd6ef670db4fe86fe6c5f89274b2f198a44916e95686a0ffeffa8"
+      },
       "imports/nature/nature-buna-pruned-i5.glb.gz": {
         "bytes": 754912,
         "sha256": "42c596ff8dd86c4f501de8c13295b3d8a5a387dd492851ae3bae3c27b77b59b2"
@@ -2751,8 +2755,8 @@
         "sha256": "bc9d71da7ae33c65eeaa34f73744915f918b3b703ae9a0d268121a24821734e4"
       },
       "imports/visibility-index-r16.json.gz": {
-        "bytes": 1932305,
-        "sha256": "b127ba790fb600fa22ec0efbc7039ca82cc832f1f3641a131d4d085d01fcd9f4"
+        "bytes": 1936190,
+        "sha256": "08e539ab5fda42b2fe457af0b1a663cb334b4cfcd3d5cf20f6b0eaa6a6c3ee4f"
       },
       "kosen-static-mask.json": {
         "bytes": 7557,

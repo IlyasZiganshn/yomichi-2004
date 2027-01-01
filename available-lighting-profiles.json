@@ -2,11 +2,12 @@
   "default": "day",
   "profiles": [
     {
-      "districtContactSHA256": "b4849377bebe0b69cce9455a416d3f1976b28ee63a24cf86980491a6913dc5c7",
-      "districtGIInputDigest": "b74efc90e51cae64a5cab096879c404e9a637c16596d5f5b5f7fe40d63294fcd",
-      "districtGIReceiptSHA256": "0cdc2ccf3702a964a0b16755628f39967379b1d370c653aae6b9fd8d9891488f",
+      "districtContactSHA256": "a58adb144ddeb1719342f237da747e7cea726f4fbb26f632cfddc8e665d61ba0",
+      "districtGIInputDigest": "256baae287112ff0f59b09dc48476fc02ac4f5404baee30d1c22e3b9f257890f",
+      "districtGIReceiptSHA256": "9ab813c82a2ecf323b3d1bb546e82214df619a426afd6e8d0e099bf504abe70e",
       "districtR19Scope": "Exact new model/material indexed source, physical district probe/contact transport; original legacy native non-contact surfaces retained. Direct additional receiver maps rebaked in sunlit modes.",
       "districtR20Scope": "Exact source-pinned near/midrange 985 optical sheets and north house wall detail, physical district probe/contact transport; original legacy native non-contact surfaces retained. Direct additional receiver maps rebaked in sunlit modes.",
+      "districtR21Scope": "Exact native exposed Kosen concrete curb returns, physical district probe/contact transport; original native concrete tops and UV retained. Direct additional receiver maps rebaked in sunlit modes.",
       "href": "./",
       "id": "day",
       "localTime": "2004-08-16T14:30:00+09:00",
@@ -17,11 +18,12 @@
       "status": "PASS"
     },
     {
-      "districtContactSHA256": "63601a0c9f8928c7a38f4dd3924c9abd06e20eb689fbed74e35a8fdf191c4300",
-      "districtGIInputDigest": "a85788932816b024295b59abd2df99340710c469af0ba02954435b92594cba26",
-      "districtGIReceiptSHA256": "dfa79194ba88831c881939c64c9e9eebce11bfe0b256c08f19b76b05b562f926",
+      "districtContactSHA256": "a3fe41f4b960f74fb21ac74b5878799e73f3a1e04eee1d8d07f9aa71c2f6a755",
+      "districtGIInputDigest": "425d37f2aa1d311e01466ea2fd6703de0e3e013a7c8902e1d167802b6f82d57a",
+      "districtGIReceiptSHA256": "7574213ebf0ffa710d9bdf7bf305a487ba51ac78573684febb95f3ddbe519d8e",
       "districtR19Scope": "Exact new model/material indexed source, physical district probe/contact transport; original legacy native non-contact surfaces retained. Direct additional receiver maps rebaked in sunlit modes.",
       "districtR20Scope": "Exact source-pinned near/midrange 985 optical sheets and north house wall detail, physical district probe/contact transport; original legacy native non-contact surfaces retained. Direct additional receiver maps rebaked in sunlit modes.",
+      "districtR21Scope": "Exact native exposed Kosen concrete curb returns, physical district probe/contact transport; original native concrete tops and UV retained. Direct additional receiver maps rebaked in sunlit modes.",
       "href": "evening/",
       "id": "evening",
       "localTime": "2004-08-16T18:20:00+09:00",
@@ -32,11 +34,12 @@
       "status": "PASS"
     },
     {
-      "districtContactSHA256": "a70e0161265400cc92ab6ec05416e80022f832d699cf89ba75a3065a046d79ba",
-      "districtGIInputDigest": "42e24779bcd112449db925e48e1a621369f1441ed32661afdc02d5f54abbc27a",
-      "districtGIReceiptSHA256": "eec5fd6baf1b3f21fea602b8740ccda26418f4e636257ed655e1f99d5566d566",
+      "districtContactSHA256": "07d0dfdc2e3db6623a6222c5233d363574222dc148610d4250ae22ab1c5a659a",
+      "districtGIInputDigest": "9c499df36b6480d3987dfcd6fe2e7d11f47578290407985e1c6df5b1603bcbb4",
+      "districtGIReceiptSHA256": "bd232ad6231b2edb2d6887b812b8d862e6542b67befc7aa1dc30ea2472b16fbe",
       "districtR19Scope": "Exact new model/material indexed source, physical district probe/contact transport; original legacy native non-contact surfaces retained. Direct additional receiver maps rebaked in sunlit modes.",
       "districtR20Scope": "Exact source-pinned near/midrange 985 optical sheets and north house wall detail, physical district probe/contact transport; original legacy native non-contact surfaces retained. Direct additional receiver maps rebaked in sunlit modes.",
+      "districtR21Scope": "Exact native exposed Kosen concrete curb returns, physical district probe/contact transport; original native concrete tops and UV retained. Direct additional receiver maps rebaked in sunlit modes.",
       "href": "night/",
       "id": "night",
       "localTime": "2004-08-16T22:00:00+09:00",

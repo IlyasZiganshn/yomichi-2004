@@ -74,3 +74,5 @@ R18 road material refinement: aged asphalt_04 and asphalt_02 reuse attributed na
 R19: individual actual clay tile geometry and CC0 scans (Poly Haven red_brick_03, Rob Tuytel, https://polyhaven.com/a/red_brick_03; metal_plate_02 reused from licensed R16 source). Fictional Kitahashi sign authored with Noto Sans CJK JP (OFL). Existing sakura model licensed source retained; reconstructed shoot geometry and original photographic atlas per R18 tree6 source proof.
 
 R20 Kosen rainscreen detail: actual native wall-mounted geometry with CC0 Rob Tuytel old_planks_02 (https://polyhaven.com/a/old_planks_02); historical 105 mm rain gutter and 60 mm downpipe dimensions based on Panasonic historical guide, not a branded product.
+
+R21 Kosen curb repair: native retained CC0 concrete_floor_02 surface, physically reconstructed exposed side faces using source native color/normal/roughness data. Native top and UV unchanged.
