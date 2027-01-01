@@ -1,0 +1,154 @@
+{
+  "run": 53186023007,
+  "job": 164700349454,
+  "candidate": "d5d425666b0a030978facd21beae9e5c5435e55e",
+  "site": "https://ilyasziganshn.github.io/yomichi-2004/",
+  "checked": 15,
+  "verified": 15,
+  "root": {
+    "path": "/",
+    "status": 200,
+    "bytes": 14518,
+    "sha256": "122382e9fc7b811b06fa5b16512c2ae64d4ab89c88317eecf9203124595277dd",
+    "expectedBytes": 14518,
+    "expectedSHA256": "122382e9fc7b811b06fa5b16512c2ae64d4ab89c88317eecf9203124595277dd",
+    "verified": true
+  },
+  "rows": [
+    {
+      "path": "edge-scene-indexed.bin.gz",
+      "status": 200,
+      "bytes": 6413848,
+      "sha256": "1216291d8bb0b8b3bb68377538cbb6118e2b9f0aa0b6d4bce7e8b0603ca3d1be",
+      "expectedBytes": 6413848,
+      "expectedSHA256": "1216291d8bb0b8b3bb68377538cbb6118e2b9f0aa0b6d4bce7e8b0603ca3d1be",
+      "verified": true
+    },
+    {
+      "path": "edge-index-receipt.json",
+      "status": 200,
+      "bytes": 15252,
+      "sha256": "2cac22828f3eb464056a1aa2f0288e654e75450268e7967b618ab8cfa0bb9fbf",
+      "expectedBytes": 15252,
+      "expectedSHA256": "2cac22828f3eb464056a1aa2f0288e654e75450268e7967b618ab8cfa0bb9fbf",
+      "verified": true
+    },
+    {
+      "path": "district-edge.mjs",
+      "status": 200,
+      "bytes": 16592,
+      "sha256": "749002ef7293e699d10d54559776ac060eab99ee23ed4d5c35bc84e45bfa4570",
+      "expectedBytes": 16592,
+      "expectedSHA256": "749002ef7293e699d10d54559776ac060eab99ee23ed4d5c35bc84e45bfa4570",
+      "verified": true
+    },
+    {
+      "path": "manifest.sha256.json",
+      "status": 200,
+      "bytes": 238407,
+      "sha256": "95562432eab60c6c2d2d68b0537c46e5c6a90c2f9760297875e00d75f215e139",
+      "expectedBytes": 238407,
+      "expectedSHA256": "95562432eab60c6c2d2d68b0537c46e5c6a90c2f9760297875e00d75f215e139",
+      "verified": true
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "bytes": 14518,
+      "sha256": "122382e9fc7b811b06fa5b16512c2ae64d4ab89c88317eecf9203124595277dd",
+      "expectedBytes": 14518,
+      "expectedSHA256": "122382e9fc7b811b06fa5b16512c2ae64d4ab89c88317eecf9203124595277dd",
+      "verified": true
+    },
+    {
+      "path": "render.js",
+      "status": 200,
+      "bytes": 29258,
+      "sha256": "c3cd561bba78f689ee3347f1fd82405aa03618544715bf5d4a8748ce469b4015",
+      "expectedBytes": 29258,
+      "expectedSHA256": "c3cd561bba78f689ee3347f1fd82405aa03618544715bf5d4a8748ce469b4015",
+      "verified": true
+    },
+    {
+      "path": "main.js",
+      "status": 200,
+      "bytes": 20318,
+      "sha256": "743aae4aac03def81378a6796ef30e0e7705e04668de99c20c2dc45e6c651293",
+      "expectedBytes": 20318,
+      "expectedSHA256": "743aae4aac03def81378a6796ef30e0e7705e04668de99c20c2dc45e6c651293",
+      "verified": true
+    },
+    {
+      "path": "night/manifest.sha256.json",
+      "status": 200,
+      "bytes": 106953,
+      "sha256": "cbce5a73f00325c4fd38bc6ae61b8bab4e70c3ddc93f0517d1fc893ba3c8c958",
+      "expectedBytes": 106953,
+      "expectedSHA256": "cbce5a73f00325c4fd38bc6ae61b8bab4e70c3ddc93f0517d1fc893ba3c8c958",
+      "verified": true
+    },
+    {
+      "path": "night/index.html",
+      "status": 200,
+      "bytes": 14519,
+      "sha256": "227c45f55097530535039ca376760e1c3f4cd2c1085114850f9e8504038abd1b",
+      "expectedBytes": 14519,
+      "expectedSHA256": "227c45f55097530535039ca376760e1c3f4cd2c1085114850f9e8504038abd1b",
+      "verified": true
+    },
+    {
+      "path": "night/render.js",
+      "status": 200,
+      "bytes": 29200,
+      "sha256": "43cc4c1083aedfaefc412490097f921e0ae234edf035f9d13b228e3cb88162b3",
+      "expectedBytes": 29200,
+      "expectedSHA256": "43cc4c1083aedfaefc412490097f921e0ae234edf035f9d13b228e3cb88162b3",
+      "verified": true
+    },
+    {
+      "path": "night/main.js",
+      "status": 200,
+      "bytes": 20318,
+      "sha256": "743aae4aac03def81378a6796ef30e0e7705e04668de99c20c2dc45e6c651293",
+      "expectedBytes": 20318,
+      "expectedSHA256": "743aae4aac03def81378a6796ef30e0e7705e04668de99c20c2dc45e6c651293",
+      "verified": true
+    },
+    {
+      "path": "evening/manifest.sha256.json",
+      "status": 200,
+      "bytes": 106675,
+      "sha256": "ad759c1e77719c618637c9b6baa8308da9deb5873a15423d5f0acd6b6f10a18b",
+      "expectedBytes": 106675,
+      "expectedSHA256": "ad759c1e77719c618637c9b6baa8308da9deb5873a15423d5f0acd6b6f10a18b",
+      "verified": true
+    },
+    {
+      "path": "evening/index.html",
+      "status": 200,
+      "bytes": 14519,
+      "sha256": "72fa729264c20a86e2808865464345d008db7381495f317921c803425a6dcbb2",
+      "expectedBytes": 14519,
+      "expectedSHA256": "72fa729264c20a86e2808865464345d008db7381495f317921c803425a6dcbb2",
+      "verified": true
+    },
+    {
+      "path": "evening/render.js",
+      "status": 200,
+      "bytes": 27062,
+      "sha256": "bd3631241e51aae6fb6791c68692296bef1cf7b316805d1f037ece3292ca9406",
+      "expectedBytes": 27062,
+      "expectedSHA256": "bd3631241e51aae6fb6791c68692296bef1cf7b316805d1f037ece3292ca9406",
+      "verified": true
+    },
+    {
+      "path": "evening/main.js",
+      "status": 200,
+      "bytes": 20318,
+      "sha256": "743aae4aac03def81378a6796ef30e0e7705e04668de99c20c2dc45e6c651293",
+      "expectedBytes": 20318,
+      "expectedSHA256": "743aae4aac03def81378a6796ef30e0e7705e04668de99c20c2dc45e6c651293",
+      "verified": true
+    }
+  ]
+}
