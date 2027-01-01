@@ -14,13 +14,13 @@ jobs:
       matrix:
         include:
           - label: day
-            ref: cd6caca8f9cb1ffbcfc250588533cdd0bb0cac99
+            ref: 2c1a2a1176c44bb1562f1d8e826d2c5d71ca7b79
             mode: ''
           - label: evening
-            ref: cd6caca8f9cb1ffbcfc250588533cdd0bb0cac99
+            ref: 2c1a2a1176c44bb1562f1d8e826d2c5d71ca7b79
             mode: evening/
           - label: night
-            ref: cd6caca8f9cb1ffbcfc250588533cdd0bb0cac99
+            ref: 2c1a2a1176c44bb1562f1d8e826d2c5d71ca7b79
             mode: night/
     steps:
       - name: Preserve exact published bytes on Windows
