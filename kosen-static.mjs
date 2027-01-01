@@ -7,7 +7,7 @@ export async function loadKosenMask(geo,W,relative,expected){
  const mask=JSON.parse(new TextDecoder().decode(b)),field=JSON.parse(new TextDecoder().decode(ob));
  if(await digest(b)!==expected||mask.version!==1||mask.sourceSha!==W.sourceSha||mask.sourceSha!==field.source||await digest(ob)!==mask.occluderFieldSHA256||await digest(geo)!==mask.sceneUncompressedSHA256)throw Error('Несовпадение проверенных поверхностей Кōсэн');
  const ids=new Set(mask.ids),rects=new Set(mask.occluderIds),dv=new DataView(geo);
- if(ids.size!==mask.ids.length||rects.size!==mask.occluderIds.length||ids.size!==1024||rects.size!==28||[...ids].some(i=>!Number.isInteger(i)||i<0||i>=W.tris||dv.getInt8(i*84+15)<0)||[...rects].some(i=>!Number.isInteger(i)||i<0||i>=field.rectangles.length))throw Error('Некорректный состав удаляемых граней Кōсэн');
+ if(ids.size!==mask.ids.length||rects.size!==mask.occluderIds.length||ids.size!==5009||mask.nativeSoilIds?.length!==3985||new Set(mask.nativeSoilIds).size!==3985||mask.nativeSoilIds.some(i=>!ids.has(i)||dv.getUint8(i*84+27)!==6)||rects.size!==28||[...ids].some(i=>!Number.isInteger(i)||i<0||i>=W.tris||dv.getInt8(i*84+15)<0)||[...rects].some(i=>!Number.isInteger(i)||i<0||i>=field.rectangles.length))throw Error('Некорректный состав удаляемых граней Кōсэн');
  field.rectangles=field.rectangles.filter((_,i)=>!rects.has(i));field.count=field.rectangles.length;
  return {field,ids};
 }

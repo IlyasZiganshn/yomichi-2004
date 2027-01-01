@@ -1,0 +1,9 @@
+{
+  "status": "OFFLINE DIAGNOSTIC ONLY, DO NOT PUBLISH",
+  "basePublic": "R21 2bdab4d822e88bfb04467eda061d5da7bac3fccb",
+  "physicalScene": "R24 exact native ground, R24 mature source grove, real DEM horizon",
+  "visual": "R24 initial ground conversion matched actual local screenshots, complete new grove first-frame GPU timeout under concurrent compute; optimized shader candidate pending actual retest",
+  "lighting": "R23 day and R22 previous evening/night metadata are not R24 fresh lighting, R24 physical transport in progress",
+  "nativeSourceFaceForecast": 4266277,
+  "required": "Fresh day/evening/night GI+contact, direct-solar, night sky metadata; actual ordinary route and 600s Windows WARP D3D11 endurance before publication"
+}

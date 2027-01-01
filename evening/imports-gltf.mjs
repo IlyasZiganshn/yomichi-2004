@@ -79,9 +79,9 @@ export async function loadGLTF(g,modelURL,surfaces,precalc=null,expectedSourceSh
    for(let i=0;i<n.length;i+=3){let v=Math.hypot(n[i],n[i+1],n[i+2])||1;n[i]/=v;n[i+1]/=v;n[i+2]/=v;}return n;}
  async function loadExternalImage(im){
   const url=local(im.uri,modelURL),r=await get(url),name=new URL(url).pathname.split('/').pop();
-  if(!new URL(url).pathname.includes('/facade-model-maps/'))return r.blob();
+  const ground=new URL(url).pathname.includes('/r24-ground-maps/');if(!ground&&!new URL(url).pathname.includes('/facade-model-maps/'))return r.blob();
   const id=im.extras?.yomichiRaster?.id;
-  if(!id||!(/^[a-f0-9]{64}$/.test(id))||name!==id+'.jpg')throw Error('Invalid shared facade image identity '+url);
+  if(!id||!(/^[a-f0-9]{64}$/.test(id))||name!==id+(ground?'.png':'.jpg'))throw Error('Invalid shared facade image identity '+url);
   const a=await r.arrayBuffer(),h=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',a)),v=>v.toString(16).padStart(2,'0')).join('');
   if(h!==id)throw Error('Shared facade image hash mismatch '+url);
   return new Blob([a],{type:im.mimeType||'image/jpeg'});
