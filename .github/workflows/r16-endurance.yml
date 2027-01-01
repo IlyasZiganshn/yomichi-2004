@@ -1,4 +1,4 @@
-name: R17b ordinary ten-minute walk
+name: R18 indexed edge ordinary ten-minute walk
 on:
   push:
     branches: ['qa/r16-d3d11']
@@ -14,7 +14,7 @@ jobs:
         run: git config --global core.autocrlf false
       - uses: actions/checkout@v4
         with:
-          ref: 11e60b90f1baa5ab44bd6d1c8f09e17f929bd03b
+          ref: d5d425666b0a030978facd21beae9e5c5435e55e
           fetch-depth: 1
           persist-credentials: false
       - uses: actions/setup-python@v5
