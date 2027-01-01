@@ -1,0 +1,19 @@
+{
+  "R24Public": "df6cad1ea0bc04fcc4ef6f83e86e586e178c58b7",
+  "R24MainLiveReceipt": "7d764d7a4182b1fdc29dfc649cee94c64cf64935",
+  "R25LocalSourceDiagnostic": "r25-architecture",
+  "R25CorrectedStairSHA256": "a289c029a0bb92f28cee8096d8da27f273c906babd640de9b5c2afe98b380eeb",
+  "R25SourceServiceUnitSHA256": "cb2157bb84df961668be9b1fc7899006f7fb9437ef311d20bff4291300b8423a",
+  "R25SourceServiceUnitCount": 4,
+  "R25SourceServiceUnitTriangles": 11112,
+  "R25SourceGlassRegistrySHA256": "75ead80b8a9d3ad25780f4f91f767be2166fedeb438cca4c90fe879f7ad8fce0",
+  "R25RouteSupportSHA256": "642bf558c8992bce05be7b147b612c19987833f776142a860e0596e6412e8e08",
+  "R25ReachableCells": 124624,
+  "R25ExteriorLeakCells": 0,
+  "R25BodySourceFaces": 4279113,
+  "R25DayPackedInputDigest": "7f77719357243a45b9f7326ed4b3fbf0583b965849b22b2afaf6c130fdf1484e",
+  "R25DayPackedNativeBudgetMiB": 1218.789273262024,
+  "archiveSHA256": "06f605a921b62327a35223a21443c4f162eb18ddb1921f7935ba8aa27c597765",
+  "archiveBytes": 778048,
+  "scope": "Exact new source with corrected rail/actual structural posts, visible fence, actual cabinet fan/cavity and measured mount positions. All source local and world strict unknown intersections zero; glTF validator 0 errors; actual visual diagnostic and fresh R25 transport still pending. Public R24 exact unaffected."
+}
