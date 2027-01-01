@@ -2,27 +2,8 @@
 // 3D index volume holds four *local* captures (including inside buildings).
 // Texture units 3 and 10 are private to the glTF pass and restored by the
 // native geometry pass. Still a single linear HDR scene and WebGL context.
-// D3D11 FXC rejects the dynamic compaction loop in iWeights (X3511).
-// Each candidate now keeps its original fixed slot; zero-weight slots are
-// skipped by consumers. Generated constant indices avoid local-array dynamic
-// writes and shader loop unrolling, without changing the sampled probe set.
-const I_SLOTS=24, I_BLOCKS=6;
-const slots=Array.from({length:I_SLOTS},(_,j)=>j);
-const candidateCode=Array.from({length:I_BLOCKS},(_,b)=>`
- if(iGridBlocks>${b}){
-  uvec4 rawIDs=texelFetch(iCandidates,ivec3(cell.x*iGridBlocks+${b},cell.y,cell.z),0);
-  ${['x','y','z','w'].map((c,i)=>{const j=b*4+i;return `if(rawIDs.${c}!=255u){
-   int id=int(rawIDs.${c});vec3 C=iCenter(id);float d2=dot(S-C,S-C);
-   result.ids[${j}]=id;centers[${j}]=C;dist[${j}]=sqrt(max(0.,d2));result.count++;
-   iInsertNearest(d2,n0,n1,n2,n3,n4);
-  }`;}).join('\n')}
- }`).join('\n');
-const initCode=slots.map(j=>`result.ids[${j}]=0;result.w[${j}]=0.;centers[${j}]=vec3(0.);dist[${j}]=1e30;op[${j}]=0.;`).join('\n');
-const weightCode=slots.map(j=>`if(${j}<result.count){result.w[${j}]=iRawWeight(P,N,centers[${j}],dist[${j}],radius,span,result.ids[${j}],op[${j}]);visible+=result.w[${j}]*op[${j}];}`).join('\n');
-const adjustCode=slots.map(j=>`if(${j}<result.count){result.w[${j}]*=mix(1.,.02+.98*op[${j}],conf);total+=result.w[${j}];}`).join('\n');
-const normCode=slots.map(j=>`if(${j}<result.count)result.w[${j}]/=max(1e-12,total);`).join('\n');
-const diffuseCode=slots.map(j=>`if(field.w[${j}]>0.)sum+=field.w[${j}]*textureLod(t,vec3(u,float(field.ids[${j}])),0.).rgb;`).join('\n');
-const specCode=slots.map(j=>`if(field.w[${j}]>0.)sum+=field.w[${j}]*iSpecOne(field.ids[${j}],P,R,rough);`).join('\n');
+// Fixed candidate slots preserve probe order and all weights while avoiding
+// dynamically compacted shader arrays and data-dependent loop termination.
 export const townGLSL=`
 uniform highp usampler3D iCandidates;
 uniform highp sampler2DArray iCaptured;
@@ -40,34 +21,47 @@ void iInsertNearest(float d,inout float n0,inout float n1,inout float n2,inout f
  t=min(d,n3);d=max(d,n3);n3=t;
  n4=min(d,n4);
 }
-float iRawWeight(vec3 P,vec3 N,vec3 C,float dist,float radius,float span,int id,out float open){
- float support=clamp((radius-dist)/span,0.,1.);open=0.;
- if(support<=0.)return 0.;
- float shape=support*support*(3.-2.*support);
- vec3 q=P-C;float r2=max(.03,dot(q,q));vec3 dir=q*inversesqrt(r2);float r=sqrt(r2);
- float limit=textureLod(iCaptured,vec3(yLatlong(dir),float(id)),0.).a;
- float eps=clamp(.14+.075*r,.2,.68);open=1.-smoothstep(eps,eps+.6,r-limit);
- float hemi=clamp(.50-.50*dot(N,dir),.1,1.);
- return hemi*shape/(.7+r2);
-}
 TownBlend iWeights(vec3 P,vec3 N){
  ivec3 sz=textureSize(iCandidates,0);ivec3 cells=ivec3(sz.x/iGridBlocks,sz.y,sz.z);
  vec3 S=clamp(P,iGridLo,iGridLo+vec3(cells)/iGridScale);
  ivec3 cell=clamp(ivec3(floor((S-iGridLo)*iGridScale)),ivec3(0),cells-1);
  TownBlend result;result.count=0;float dist[I_MAX],op[I_MAX];vec3 centers[I_MAX];
  float n0=1e30,n1=1e30,n2=1e30,n3=1e30,n4=1e30;
- ${initCode}
- ${candidateCode}
+ for(int j=0;j<I_MAX;j++){result.ids[j]=0;result.w[j]=0.;centers[j]=vec3(0.);dist[j]=1e30;op[j]=0.;}
+ for(int b=0;b<6;b++){
+  if(b<iGridBlocks){
+   uvec4 rawIDs=texelFetch(iCandidates,ivec3(cell.x*iGridBlocks+b,cell.y,cell.z),0);
+   for(int j=0;j<4;j++){
+    if(rawIDs[j]!=255u){
+     int i=b*4+j,id=int(rawIDs[j]);vec3 C=iCenter(id);float d2=dot(S-C,S-C);
+     result.ids[i]=id;centers[i]=C;dist[i]=sqrt(max(0.,d2));result.count++;
+     iInsertNearest(d2,n0,n1,n2,n3,n4);
+    }
+   }
+  }
+ }
  float radius=sqrt(n4)+I_MARGIN,span=max(I_MARGIN*.999,radius-sqrt(n0)),visible=0.;
- ${weightCode}
+ for(int j=0;j<I_MAX;j++){
+  if(j<result.count){
+   float support=clamp((radius-dist[j])/span,0.,1.);
+   if(support>0.){
+    float shape=support*support*(3.-2.*support);
+    vec3 q=P-centers[j];float r2=max(.03,dot(q,q));vec3 dir=q*inversesqrt(r2);float r=sqrt(r2);
+    float limit=textureLod(iCaptured,vec3(yLatlong(dir),float(result.ids[j])),0.).a;
+    float eps=clamp(.14+.075*r,.2,.68),open=1.-smoothstep(eps,eps+.6,r-limit);
+    float hemi=clamp(.50-.50*dot(N,dir),.1,1.);
+    result.w[j]=hemi*shape/(.7+r2);op[j]=open;visible+=result.w[j]*open;
+   }
+  }
+ }
  float conf=smoothstep(.001,.025,visible),total=0.;
- ${adjustCode}
- ${normCode}
+ for(int j=0;j<I_MAX;j++){if(j<result.count){result.w[j]*=mix(1.,.02+.98*op[j],conf);total+=result.w[j];}}
+ for(int j=0;j<I_MAX;j++){if(j<result.count)result.w[j]/=max(1e-12,total);}
  return result;
 }
 vec3 iDiffuse(highp sampler2DArray t,TownBlend field,vec3 N){
  vec3 sum=vec3(0.);vec2 u=yLatlong(N);
- ${diffuseCode}
+ for(int j=0;j<I_MAX;j++){if(j<field.count&&field.w[j]>0.)sum+=field.w[j]*textureLod(t,vec3(u,float(field.ids[j])),0.).rgb;}
  return sum;
 }
 bool iSpecStep(int id,vec3 d,vec3 R,inout vec3 L){
@@ -77,14 +71,13 @@ bool iSpecStep(int id,vec3 d,vec3 R,inout vec3 L){
  if(dis<.002)return false;float t=-b+sqrt(dis);
  if(t<.025)return false;L=normalize(d+R*t);return true;
 }
-vec3 iSpecOne(int id,vec3 P,vec3 R,float rough){
- vec3 d=P-iCenter(id),L=R;
- if(rough<.48){if(iSpecStep(id,d,R,L))iSpecStep(id,d,R,L);}
- return textureLod(iCaptured,vec3(yLatlong(L),float(id)),rough*iMaxLod).rgb;
-}
 vec3 iSpec(TownBlend field,vec3 P,vec3 R,float rough){
  vec3 sum=vec3(0.);
- ${specCode}
+ for(int j=0;j<I_MAX;j++){if(j<field.count&&field.w[j]>0.){
+  int id=field.ids[j];vec3 d=P-iCenter(id),L=R;
+  if(rough<.48){if(iSpecStep(id,d,R,L))iSpecStep(id,d,R,L);}
+  sum+=field.w[j]*textureLod(iCaptured,vec3(yLatlong(L),float(id)),rough*iMaxLod).rgb;
+ }}
  return sum;
 }`;
 function assert(ok,why){if(!ok)throw Error('District light: '+why);}

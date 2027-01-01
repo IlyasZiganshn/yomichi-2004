@@ -12,15 +12,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - label: day
+          - label: compact-day
             ref: ${{ github.sha }}
             mode: ''
-          - label: evening
-            ref: ${{ github.sha }}
-            mode: evening/
-          - label: night
-            ref: ${{ github.sha }}
-            mode: night/
     steps:
       - name: Preserve exact published bytes on Windows
         run: git config --global core.autocrlf false
