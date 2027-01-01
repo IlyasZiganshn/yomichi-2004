@@ -22,6 +22,8 @@ jobs:
             ref: ${{ github.sha }}
             mode: night/
     steps:
+      - name: Preserve exact published bytes on Windows
+        run: git config --global core.autocrlf false
       - uses: actions/checkout@v4
         with:
           ref: ${{ matrix.ref }}
