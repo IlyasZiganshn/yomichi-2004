@@ -1,0 +1,25 @@
+{
+  "sourceCommit": "cd5950a95268c269bfa25776fed371cacd",
+  "sourceBranch": "recovery/r28-integrated-source",
+  "qaCommit": "5407593891aeb213b99c7dad8b93c183cfa52b61",
+  "qaBranch": "qa/r28-physical-linux",
+  "run": 53218867329,
+  "jobs": {
+    "day": 164804510508,
+    "evening": 164804510867,
+    "night": 164804510864,
+    "direct": 164804510810
+  },
+  "outputBranches": [
+    "recovery/r28-physical-day-53218867329",
+    "recovery/r28-physical-evening-53218867329",
+    "recovery/r28-physical-night-53218867329",
+    "recovery/r28-direct-53218867329"
+  ],
+  "publicStill": "c9b91696458b7a91a01a6283a5f51f06c8e575a3",
+  "sourceFaces": 4467831,
+  "sourceProbeCount": 236,
+  "sourceProbeRelocations": 0,
+  "estimatedNativeBudgetMiB": 1259.317904472351,
+  "scope": "Independent recovery jobs; do not publish until exact physical outputs, ordinary route, startup all modes, Windows WARP endurance and HTTPS. R25 currently publicly verified."
+}
