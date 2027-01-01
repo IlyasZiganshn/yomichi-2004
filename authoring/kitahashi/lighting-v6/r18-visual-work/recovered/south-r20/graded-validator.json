@@ -1,0 +1,45 @@
+{
+  "numErrors": 0,
+  "numWarnings": 0,
+  "numInfos": 6,
+  "numHints": 0,
+  "messages": [
+    {
+      "code": "URI_GLB",
+      "message": "URI is used in GLB container.",
+      "severity": 2,
+      "pointer": "/images/0/uri"
+    },
+    {
+      "code": "URI_GLB",
+      "message": "URI is used in GLB container.",
+      "severity": 2,
+      "pointer": "/images/1/uri"
+    },
+    {
+      "code": "URI_GLB",
+      "message": "URI is used in GLB container.",
+      "severity": 2,
+      "pointer": "/images/2/uri"
+    },
+    {
+      "code": "URI_GLB",
+      "message": "URI is used in GLB container.",
+      "severity": 2,
+      "pointer": "/images/3/uri"
+    },
+    {
+      "code": "URI_GLB",
+      "message": "URI is used in GLB container.",
+      "severity": 2,
+      "pointer": "/images/4/uri"
+    },
+    {
+      "code": "URI_GLB",
+      "message": "URI is used in GLB container.",
+      "severity": 2,
+      "pointer": "/images/5/uri"
+    }
+  ],
+  "truncated": false
+}

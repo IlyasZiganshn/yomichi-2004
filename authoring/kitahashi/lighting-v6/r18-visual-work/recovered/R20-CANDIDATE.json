@@ -1,0 +1,25 @@
+{
+  "candidate": "a696c15bd8df3ef2b4a9340563fa7ae542061922",
+  "branch": "recovery/r20-physical-candidate",
+  "manifestSHA256": "89c04ff9a849abf2d31da7faa3dbb178bc5c5b12b0f5d04ce0295e7694e6784b",
+  "changedPaths": 56,
+  "parent": "b8c3ba7eeb3c78b6f71ab07a4cdf38e4e6716f10",
+  "qaCommit": "28d09884085316edc9455f0f246c2dddaebccae6",
+  "windowsRuns": [
+    {
+      "id": 53192727653,
+      "name": "R20 glass and north detail ordinary ten-minute walk",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 53192727494,
+      "name": "R20 glass and north detail D3D11 regression",
+      "status": "in_progress",
+      "conclusion": null
+    }
+  ],
+  "physics": "day/evening/night complete exact source probe/contact; direct day/evening confirmed; exact astronomical sky re-bound; no old digest assignment",
+  "visual": "actual day 7 matched one/two pass photos, P99 0 DN all, mean difference <=.00207 DN, visible Kosen north siding and drain; candidate scope only",
+  "status": "Windows regression and endurance pending; not public. R19b remains exact public."
+}
