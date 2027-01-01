@@ -1,0 +1,49 @@
+{
+  "candidate": "c9b91696458b7a91a01a6283a5f51f06c8e575a3",
+  "run": 53216435835,
+  "jobResults": [
+    {
+      "job_id": 164796855438,
+      "mode": "day",
+      "metres": 7.136267999999994,
+      "errors": [],
+      "httpErrors": [],
+      "contextEvents": [],
+      "renderer": {
+        "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "lost": false,
+        "error": 0
+      }
+    },
+    {
+      "job_id": 164796855234,
+      "mode": "evening/",
+      "metres": 8.417634000000021,
+      "errors": [],
+      "httpErrors": [],
+      "contextEvents": [],
+      "renderer": {
+        "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "lost": false,
+        "error": 0
+      }
+    },
+    {
+      "job_id": 164796855439,
+      "mode": "night/",
+      "metres": 7.862961000000006,
+      "errors": [],
+      "httpErrors": [],
+      "contextEvents": [],
+      "renderer": {
+        "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "lost": false,
+        "error": 0
+      }
+    }
+  ],
+  "scope": "Actual Windows GitHub-hosted D3D11 WARP software, not user Acer hardware. All startup jobs success; ordinary 600-second separate."
+}

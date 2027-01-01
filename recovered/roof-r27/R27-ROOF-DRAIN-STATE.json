@@ -1,5 +1,5 @@
 {
-  "status": "Uninstalled R27 corrected roof and 15 actual drainage runs; source cross checked; glTF errors zero. New-new coplanar/self, other-world and ground navigation, fresh physical fields and actual match still pending.",
+  "status": "Uninstalled source diagnostic. Actual local and cross-owner world checks pass, strict same-facing coplanar zero, all 15 outlets physical ground clearance and additive graph 124615 cells with no leaks/lost route goals. New-new noncoplanar review, actual visual witness and fresh physical lighting still pending.",
   "models": {
     "horizon-west": {
       "source": "22a714407788dcd5eaf9e543248ebf64106526a6a6adb3a203f378a43e015431",
@@ -17,7 +17,10 @@
       },
       "previousR26FasciaMounts": 148,
       "validatorErrors": 0,
-      "validatorWarnings": 0
+      "validatorWarnings": 0,
+      "worldUnknownContacts": 0,
+      "sameFacingCoplanarPairs": 0,
+      "oppositeFacingCoplanarPairs": 321
     },
     "horizon-southwest": {
       "source": "df875d8c14b984f12872600adab4c6d408be9a651f44f523f44a11206dcfb295",
@@ -35,7 +38,40 @@
       },
       "previousR26FasciaMounts": 52,
       "validatorErrors": 0,
-      "validatorWarnings": 0
+      "validatorWarnings": 0,
+      "worldUnknownContacts": 0,
+      "sameFacingCoplanarPairs": 0,
+      "oppositeFacingCoplanarPairs": 119
     }
+  },
+  "outletClearance": {
+    "count": 15,
+    "pass": 15,
+    "minM": 0.10121189919893325,
+    "maxM": 0.23317740066308681
+  },
+  "nav": {
+    "priorR26Cells": 124615,
+    "prospectiveR27Cells": 124615,
+    "removedReachableCells": 0,
+    "addedReachableCells": 0,
+    "newProjectedBodyCells": 14,
+    "actualModels": [
+      {
+        "model": "horizon-west",
+        "bodyFaces": 578
+      },
+      {
+        "model": "horizon-southwest",
+        "bodyFaces": 120
+      }
+    ],
+    "allSixSeedsConnected": true,
+    "exteriorLeakCells": 0,
+    "goalsLost": [],
+    "goalsWithinHalfMetreOfNewPipe": [],
+    "maxAcceptedStepM": 0.15,
+    "wireSHA256": "93e27ebae7514ecc33553d9cc24f238d185acecdae2889ac63f9432025dd88fc",
+    "scope": "Prospective additive exact R27 service-body geometry on R26 verified navigation wire. Roof removal/replacement all above body height, no removed old body obstacles. Full ordinary actual route required after install."
   }
 }
