@@ -1,0 +1,12 @@
+{
+  "restoredPublicR24": "df6cad1ea0bc04fcc4ef6f83e86e586e178c58b7",
+  "R24RootSHA256": "dc811b39c8609876518ece597b0620cce3fefe0606c87600e61a78e5acf30d9b",
+  "R24ExactFiles": 1553,
+  "R25RecoveredDiagnosticBranch": "recovery/r25-source-restored",
+  "R25RecoveredDiagnosticCommit": "a2e16df304fed110ca2e9984a9221efc377f3a49",
+  "R25CanonicalGeometry": "71d84cdcbc3213cff21351807e2281a26a1d7ccf3df258e37b90abebb4cdb6e8",
+  "R25RecoveredNewInputDigest": "f97da8775d05cd6aefa463d8b663d6960d0ce4d0a858c4b7871da8c43adcc48f",
+  "R25PhysicalFaceCount": 4279113,
+  "R25PhysicalImageMaps": 768,
+  "R25Scope": "Source canonical geometry exact same as pre-reset; source metadata identity changed and physical light freshly calculated. Public R24 unchanged."
+}
