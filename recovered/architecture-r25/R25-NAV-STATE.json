@@ -1,0 +1,18 @@
+{
+  "R25StairSourceMain": "adf132bccff7995bcf7e42ce9d8adfbf8649d8ae",
+  "R25LocalDiagnostic": "r25-architecture",
+  "oldReachableCells": 124515,
+  "newReachableCells": 124624,
+  "exteriorLeakCellsAfterStairRemovalBeforeFence": 15996,
+  "afterRealVisibleReturn": 0,
+  "sourceSupportSHA256": "642bf558c8992bce05be7b147b612c19987833f776142a860e0596e6412e8e08",
+  "actualNewPanelGeometrySHA256": "92160def1ae013c68cd6c5f1e52c8e5f0f706fbd05b9a56505633380280b2dea",
+  "newPanelLengthM": 0.7481189744953646,
+  "strictPanelIntendedContacts": 28,
+  "strictPanelUnknownContacts": 0,
+  "actualNewPlantBodySourceCandidates": 135940,
+  "glassRegistryReboundSHA256": "aa32d6e986c2ca90b9324f252d92277fecbc1ce78545e5f7795771e6859927a2",
+  "sourceArchiveSHA256": "9c2d408d6823d59a3e089de2e1571a14d070c60530486e57968d1ea8e6e79083",
+  "sourceArchiveBytes": 122168,
+  "scope": "Source geometry and nav isolated R25 candidate with stale R24 light explicitly marked. Actual diagnostics/fresh all-profile transport and final route/Windows validation mandatory before release."
+}
