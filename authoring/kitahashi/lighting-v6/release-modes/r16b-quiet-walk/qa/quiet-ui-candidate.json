@@ -1,0 +1,40 @@
+[
+  {
+    "mode": "desktop",
+    "idle": {
+      "coarse": false,
+      "fine": true,
+      "quiet": "1",
+      "opacity": "0",
+      "date": "0"
+    },
+    "errors": [],
+    "http": [],
+    "HReveal": {
+      "quiet": "0",
+      "opacity": "0.954299",
+      "saved": false
+    },
+    "playerViaL": true,
+    "pause": true
+  },
+  {
+    "mode": "touch",
+    "idle": {
+      "coarse": true,
+      "fine": false,
+      "quiet": "0",
+      "opacity": "1",
+      "date": "1"
+    },
+    "errors": [],
+    "http": [],
+    "touchPlayer": true,
+    "playerButton": {
+      "x": 152,
+      "y": 9,
+      "width": 45,
+      "height": 45
+    }
+  }
+]

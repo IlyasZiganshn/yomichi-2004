@@ -1,0 +1,18 @@
+{
+  "near": "kyoh_data_data72__29",
+  "horizon": "kyoh_data_data72__48",
+  "roofProjectionIntersectionM2": 0.003766592313158587,
+  "nearTriangleYRangeOnCommonProjection": [
+    10.076351268516115,
+    10.246849881646881
+  ],
+  "farTriangleYRangeOnCommonProjection": [
+    10.863774729155121,
+    11.090016610991489
+  ],
+  "nearTrianglesInProjection": 2,
+  "farTrianglesInProjection": 11,
+  "verticalClearanceM": 0.6169248475082405,
+  "regeneratedPositionTrianglesVerifiedAgainstBothExactGLBs": true,
+  "noIntersection": true
+}

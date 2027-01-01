@@ -1,0 +1,425 @@
+[
+  {
+    "a": 534,
+    "b": 507,
+    "idA": "arch-apartments",
+    "idB": "district-road",
+    "labelA": "Rented apartments above and behind the old arcade",
+    "labelB": "",
+    "area": 64.97857126904154,
+    "height": 0.010000000894069674,
+    "lo": [
+      30.884008979797365,
+      0.075,
+      30.463800002932548
+    ],
+    "hi": [
+      39.41751712799073,
+      0.08500000089406967,
+      38.07832033157349
+    ],
+    "coplanar": 0,
+    "maxarea": 0
+  },
+  {
+    "a": 532,
+    "b": 507,
+    "idA": "arch-kyodojo",
+    "idB": "district-road",
+    "labelA": "Neighborhood dojo",
+    "labelB": "",
+    "area": 64.70946969335114,
+    "height": 0.010000000894069674,
+    "lo": [
+      21.691500163078306,
+      0.075,
+      26.82116000004113
+    ],
+    "hi": [
+      30.10849983692169,
+      0.08500000089406967,
+      34.50910964965821
+    ],
+    "coplanar": 0,
+    "maxarea": 0
+  },
+  {
+    "a": 529,
+    "b": 507,
+    "idA": "arch-kyorest",
+    "idB": "district-road",
+    "labelA": "Family restaurant and noren",
+    "labelB": "",
+    "area": 63.01836228598796,
+    "height": 0.010000000894069674,
+    "lo": [
+      36.359999866485595,
+      0.075,
+      13.350532817840577
+    ],
+    "hi": [
+      44.5800001335144,
+      0.08500000089406967,
+      21.017000000178815
+    ],
+    "coplanar": 0,
+    "maxarea": 0
+  },
+  {
+    "a": 530,
+    "b": 507,
+    "idA": "arch-kyomanga",
+    "idB": "district-road",
+    "labelA": "2004 manga reading cafe",
+    "labelB": "",
+    "area": 47.31769511052448,
+    "height": 0.010000000894069674,
+    "lo": [
+      46.16300003051758,
+      0.075,
+      13.627000064849852
+    ],
+    "hi": [
+      52.676999969482424,
+      0.08500000089406967,
+      20.890999996364116
+    ],
+    "coplanar": 0,
+    "maxarea": 0
+  },
+  {
+    "a": 528,
+    "b": 507,
+    "idA": "arch-house1",
+    "idB": "district-road",
+    "labelA": "Residence behind historic tobacco counter",
+    "labelB": "",
+    "area": 37.1447726256128,
+    "height": 0.010000000894069674,
+    "lo": [
+      28.515119972229,
+      0.075,
+      12.620000114440916
+    ],
+    "hi": [
+      34.382245750427245,
+      0.08500000089406967,
+      18.950999999195336
+    ],
+    "coplanar": 0,
+    "maxarea": 0
+  },
+  {
+    "a": 533,
+    "b": 507,
+    "idA": "arch-heiwa",
+    "idB": "district-road",
+    "labelA": "Old shopping arcade food counter",
+    "labelB": "",
+    "area": 18.597577429193564,
+    "height": 0.010000000894069674,
+    "lo": [
+      32.65259996414185,
+      0.075,
+      26.964920000769197
+    ],
+    "hi": [
+      37.747400035858156,
+      0.08500000089406967,
+      30.615225639343265
+    ],
+    "coplanar": 0,
+    "maxarea": 0
+  },
+  {
+    "a": 538,
+    "b": 507,
+    "idA": "arch-inn",
+    "idB": "district-road",
+    "labelA": "Old inn terminating the eastern street",
+    "labelB": "",
+    "area": 13.349104487695172,
+    "height": 0.00500000089406967,
+    "lo": [
+      63.596450000051405,
+      0.08,
+      19.74080009460449
+    ],
+    "hi": [
+      65.0999984741211,
+      0.08500000089406967,
+      28.619199905395508
+    ],
+    "coplanar": 0,
+    "sameFacing": 0,
+    "maxarea": 0,
+    "largestCoplanar": []
+  },
+  {
+    "a": 526,
+    "b": 569,
+    "idA": "arch-flowers",
+    "idB": "garden-ground",
+    "labelA": "Corner florist below the apartments",
+    "labelB": "Kitahashi courtyard | ground",
+    "area": 10.966090897953364,
+    "height": 0.010727453827857975,
+    "lo": [
+      10.90999984741211,
+      0.09,
+      14.744310007095336
+    ],
+    "hi": [
+      12.75414992570877,
+      0.10072745382785797,
+      20.690730001330376
+    ],
+    "coplanar": 0,
+    "maxarea": 0
+  },
+  {
+    "a": 361,
+    "b": 507,
+    "idA": "ky-shop",
+    "idB": "district-road",
+    "labelA": "Hoshikawa | Historic Showa corner counter",
+    "labelB": "",
+    "area": 7.290390373692503,
+    "height": 0.06000000089406967,
+    "lo": [
+      29.915999960899352,
+      0.025,
+      18.874999957084654
+    ],
+    "hi": [
+      32.910000038146975,
+      0.08500000089406967,
+      21.310000019073485
+    ],
+    "coplanar": 32,
+    "sameFacing": 0,
+    "maxarea": 0.984495626692194,
+    "largestCoplanar": [
+      [
+        0.984495626692194,
+        "Stone plinth",
+        "worn scanned concrete footway",
+        -1.0,
+        [
+          31.01666668256124,
+          0.025000000000000005,
+          20.299999988873797
+        ]
+      ],
+      [
+        0.5305295654984548,
+        "Stone plinth",
+        "worn scanned concrete footway",
+        -1.0,
+        [
+          31.01666668256124,
+          0.025000000000000005,
+          20.299999988873797
+        ]
+      ],
+      [
+        0.2258137269038798,
+        "Stone plinth",
+        "worn scanned concrete footway",
+        -1.0,
+        [
+          31.883333317438765,
+          0.025000000000000005,
+          19.63999998251597
+        ]
+      ],
+      [
+        0.10516100079684065,
+        "Stone plinth",
+        "worn scanned concrete footway",
+        -1.0,
+        [
+          31.883333317438765,
+          0.025000000000000005,
+          19.63999998251597
+        ]
+      ],
+      [
+        0.002638658913326708,
+        "Postal red painted cast iron",
+        "worn scanned concrete footway",
+        -1.0,
+        [
+          30.003616245587665,
+          0.025000000000000005,
+          21.060721473693846
+        ]
+      ],
+      [
+        0.0026386557505588826,
+        "Postal red painted cast iron",
+        "worn scanned concrete footway",
+        -1.0,
+        [
+          30.10142273902893,
+          0.025000000000000005,
+          21.013620353539782
+        ]
+      ],
+      [
+        0.002638655750502039,
+        "Postal red painted cast iron",
+        "worn scanned concrete footway",
+        -1.0,
+        [
+          30.07857723236084,
+          0.025000000000000005,
+          21.013620353539782
+        ]
+      ],
+      [
+        0.0026386549305925655,
+        "Postal red painted cast iron",
+        "worn scanned concrete footway",
+        -1.0,
+        [
+          30.17638376553853,
+          0.025000000000000005,
+          21.060721473693846
+        ]
+      ],
+      [
+        0.002638654607153512,
+        "Postal red painted cast iron",
+        "worn scanned concrete footway",
+        -1.0,
+        [
+          30.144278518358863,
+          0.025000000000000005,
+          21.028616226514178
+        ]
+      ],
+      [
+        0.0026386541200054126,
+        "Postal red painted cast iron",
+        "worn scanned concrete footway",
+        -1.0,
+        [
+          30.18629601796468,
+          0.025000000000000005,
+          21.081304566860197
+        ]
+      ],
+      [
+        0.0026386541198917257,
+        "Postal red painted cast iron",
+        "worn scanned concrete footway",
+        -1.0,
+        [
+          29.993703953425086,
+          0.025000000000000005,
+          21.081304566860197
+        ]
+      ],
+      [
+        0.0026386536159748175,
+        "Postal red painted cast iron",
+        "worn scanned concrete footway",
+        -1.0,
+        [
+          30.16213984489441,
+          0.025000000000000005,
+          21.042860147158304
+        ]
+      ],
+      [
+        0.0026386521624885972,
+        "Postal red painted cast iron",
+        "worn scanned concrete footway",
+        -1.0,
+        [
+          30.01786020596822,
+          0.025000000000000005,
+          21.042860147158304
+        ]
+      ],
+      [
+        0.002638651345648668,
+        "Postal red painted cast iron",
+        "worn scanned concrete footway",
+        -1.0,
+        [
+          30.05630452632904,
+          0.025000000000000005,
+          21.018703954219816
+        ]
+      ],
+      [
+        0.002638651345591825,
+        "Postal red painted cast iron",
+        "worn scanned concrete footway",
+        -1.0,
+        [
+          30.12369544506073,
+          0.025000000000000005,
+          21.018703954219816
+        ]
+      ],
+      [
+        0.0026386475927893116,
+        "Postal red painted cast iron",
+        "worn scanned concrete footway",
+        -1.0,
+        [
+          29.988620352745055,
+          0.025000000000000005,
+          21.103577253023783
+        ]
+      ],
+      [
+        0.0026386475926756248,
+        "Postal red painted cast iron",
+        "worn scanned concrete footway",
+        -1.0,
+        [
+          30.191379618644714,
+          0.025000000000000005,
+          21.103577253023783
+        ]
+      ],
+      [
+        0.002638646337118189,
+        "Postal red painted cast iron",
+        "worn scanned concrete footway",
+        -1.0,
+        [
+          30.035721492767333,
+          0.025000000000000005,
+          21.028616226514178
+        ]
+      ],
+      [
+        0.001804360855885534,
+        "Postal red painted cast iron",
+        "worn scanned concrete footway",
+        -1.0,
+        [
+          30.191379618644714,
+          0.025000000000000005,
+          21.126422719955443
+        ]
+      ],
+      [
+        0.0018043608558286905,
+        "Postal red painted cast iron",
+        "worn scanned concrete footway",
+        -1.0,
+        [
+          29.988620352745055,
+          0.025000000000000005,
+          21.126422719955443
+        ]
+      ]
+    ]
+  }
+]

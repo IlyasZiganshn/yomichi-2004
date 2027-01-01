@@ -1,0 +1,53 @@
+{
+  "file": "kyoto-gate.glb.gz",
+  "rawSha256": "734c751516b5353ab0a0e4abba7784636bdd6472015019bb4fa0751ab4aca996",
+  "gzipSha256": "0cc20f2266bca9339f7d5b925070fbeaf232eae48dd423969691902caecfea10",
+  "rawBytes": 10762308,
+  "gzipBytes": 2999872,
+  "oldTriangles": 85026,
+  "newTriangles": 85054,
+  "changes": [
+    {
+      "primitive": 23,
+      "removed": 576,
+      "reason": "replace horizontal floating rafter bars by actual attached pitched rafters"
+    }
+  ],
+  "components": [
+    {
+      "primitive": 34,
+      "material": "R16 arcade residence reused dark sugi frame",
+      "triangles": 596,
+      "tags": {
+        "actual pitched rafter attached to deck underside": 576,
+        "true sloping opaque timber deck underside": 4,
+        "solid rake board closing exposed tile and bearing deck end": 8,
+        "45 mm deck eave edge thickness": 4,
+        "actual timber attic closure panel across street frontage": 4
+      }
+    },
+    {
+      "primitive": 35,
+      "material": "R16 arcade residence side warm lime plaster",
+      "triangles": 8,
+      "tags": {
+        "actual filled gable-to-fa\u00e7ade corner": 8
+      }
+    }
+  ],
+  "details": [
+    "Exact integrated ordinary view exposed one-sided bearing deck from beneath, causing floating stippled diagonal and sky-visible gaps. Build actual 45mm board deck thickness and outward face normals, seal rake and eave ends, pitch original narrow rafters to meet underside continuously, physically close upper external attic strip and side corner gap. Preserve original glass and all prior facade source geometry outside targeted rafters."
+  ],
+  "originalBounds": [
+    [
+      -4.03000020980835,
+      0.07500000298023224,
+      -12.652999877929688
+    ],
+    [
+      4.00500011,
+      6.644999980926514,
+      12.685999870300293
+    ]
+  ]
+}

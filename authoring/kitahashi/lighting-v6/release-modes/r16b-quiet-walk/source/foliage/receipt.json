@@ -1,0 +1,507 @@
+[
+  {
+    "index": 6,
+    "oldId": "nature-yamazakura-far",
+    "newId": "nature-yamazakura-far-pruned-i6",
+    "unchangedTransform": {
+      "landmark": "Aug04 6 sakura",
+      "position": [
+        -4.19,
+        0.0269,
+        -20.48
+      ],
+      "scale": [
+        0.57254,
+        0.81791,
+        0.57254
+      ],
+      "yaw": 0
+    },
+    "obstructingBuildingIndices": [
+      523,
+      522
+    ],
+    "model": {
+      "adaptedSourceSha256": "4333ae12d104e33d378d2da85c0087a8f730c634e309762ccefe1410e2d33058",
+      "decodedBytes": 400564,
+      "id": "nature-yamazakura-far-pruned-i6",
+      "sourceSha256": "4333ae12d104e33d378d2da85c0087a8f730c634e309762ccefe1410e2d33058",
+      "transferBytes": 196400,
+      "url": "nature/nature-yamazakura-far-pruned-i6.glb.gz?v=r16"
+    },
+    "stats": [
+      {
+        "leafTrianglesBefore": 1380,
+        "leafTrianglesAfter": 1212,
+        "originalTrianglesOutsideUntouched": 586,
+        "originalTrianglesClipped": 794,
+        "canopyCardAreaBeforeM2Local": 1553.966449872343,
+        "canopyCardAreaAfterM2Local": 866.6812977374086,
+        "areaRetainedRatio": 0.5577220137594384
+      }
+    ],
+    "barkByteUnchanged": true,
+    "gzipSha256": "016024475b1d43b88b9b36cf6d421c50acfc1408c70288860752348e2c397c45"
+  },
+  {
+    "index": 253,
+    "oldId": "nature-kuro-matsu",
+    "newId": "nature-kuro-matsu-pruned-i253",
+    "unchangedTransform": {
+      "landmark": "Trading alley evening garden black pine",
+      "position": [
+        25.15,
+        -0.023,
+        36.7
+      ],
+      "scale": 0.5644,
+      "yaw": 1.35
+    },
+    "obstructingBuildingIndices": [
+      532
+    ],
+    "model": {
+      "adaptedSourceSha256": "baff0373127c6212ad7cd26124ce87fa83f49fc22c661e6370cd95110b3550dd",
+      "decodedBytes": 1876372,
+      "id": "nature-kuro-matsu-pruned-i253",
+      "sourceSha256": "baff0373127c6212ad7cd26124ce87fa83f49fc22c661e6370cd95110b3550dd",
+      "transferBytes": 758173,
+      "url": "nature/nature-kuro-matsu-pruned-i253.glb.gz?v=r16"
+    },
+    "stats": [
+      {
+        "leafTrianglesBefore": 7412,
+        "leafTrianglesAfter": 7479,
+        "originalTrianglesOutsideUntouched": 7324,
+        "originalTrianglesClipped": 88,
+        "canopyCardAreaBeforeM2Local": 1785.520509435746,
+        "canopyCardAreaAfterM2Local": 1779.68527508693,
+        "areaRetainedRatio": 0.996731914129253
+      }
+    ],
+    "barkByteUnchanged": true,
+    "gzipSha256": "812c83efd871158b51fe855da27abbdd487070cc7de2c69dc212c9dde3fb4f5f"
+  },
+  {
+    "index": 283,
+    "oldId": "nature-momiji-court",
+    "newId": "nature-momiji-court-pruned-i283",
+    "unchangedTransform": {
+      "landmark": "Dojo exchange garden maple",
+      "position": [
+        30.84,
+        -0.023,
+        29.1
+      ],
+      "scale": [
+        0.52219,
+        0.64468,
+        0.52219
+      ],
+      "yaw": -0.31
+    },
+    "obstructingBuildingIndices": [
+      532,
+      534
+    ],
+    "model": {
+      "adaptedSourceSha256": "bbbb3a3579bf187ea2631fc5cdb408f31ce3adfd143a87c431079637318858a2",
+      "decodedBytes": 592448,
+      "id": "nature-momiji-court-pruned-i283",
+      "sourceSha256": "bbbb3a3579bf187ea2631fc5cdb408f31ce3adfd143a87c431079637318858a2",
+      "transferBytes": 256401,
+      "url": "nature/nature-momiji-court-pruned-i283.glb.gz?v=r16"
+    },
+    "stats": [
+      {
+        "leafTrianglesBefore": 1800,
+        "leafTrianglesAfter": 1689,
+        "originalTrianglesOutsideUntouched": 1146,
+        "originalTrianglesClipped": 654,
+        "canopyCardAreaBeforeM2Local": 879.4639907435285,
+        "canopyCardAreaAfterM2Local": 659.2595413234379,
+        "areaRetainedRatio": 0.7496151613508106
+      }
+    ],
+    "barkByteUnchanged": false,
+    "gzipSha256": "90adfa1823a43022d3592b72e1b25348fb7b3c04896b6afc0f1ce3d21a6485d6",
+    "barkPruning": {
+      "affectedBranchComponents": [
+        0,
+        1
+      ],
+      "trimmedTriangleCount": 72,
+      "capTriangles": 10,
+      "retainedBarkSurfaceAreaRatio": 0.9596259918305822,
+      "unchangedRoot": true,
+      "physicalCapClearanceM": 0.05
+    }
+  },
+  {
+    "index": 15,
+    "oldId": "nature-yamazakura-far",
+    "newId": "nature-yamazakura-far-pruned-i15",
+    "unchangedTransform": {
+      "landmark": "West approach | spreading partly pruned sakura",
+      "position": [
+        -4.64,
+        0.023,
+        -25.72
+      ],
+      "scale": [
+        0.51284,
+        0.60334,
+        0.51284
+      ],
+      "yaw": 1.89
+    },
+    "obstructingBuildingIndices": [
+      523
+    ],
+    "model": {
+      "adaptedSourceSha256": "ef81fcad96f78ce10d2d3c848ed0c16be0240bfd4c2b9106b144800e8e8daa84",
+      "decodedBytes": 662632,
+      "id": "nature-yamazakura-far-pruned-i15",
+      "sourceSha256": "ef81fcad96f78ce10d2d3c848ed0c16be0240bfd4c2b9106b144800e8e8daa84",
+      "transferBytes": 258896,
+      "url": "nature/nature-yamazakura-far-pruned-i15.glb.gz?v=r16"
+    },
+    "stats": [
+      {
+        "leafTrianglesBefore": 1380,
+        "leafTrianglesAfter": 1425,
+        "originalTrianglesOutsideUntouched": 1202,
+        "originalTrianglesClipped": 178,
+        "canopyCardAreaBeforeM2Local": 1553.966449872343,
+        "canopyCardAreaAfterM2Local": 1445.3760421232444,
+        "areaRetainedRatio": 0.9301204940698564
+      }
+    ],
+    "barkByteUnchanged": false,
+    "gzipSha256": "7e54fede5af964da233364c08906649ba1a936ef04465374b662f656316a652e",
+    "barkPruning": {
+      "affectedBranchComponents": [
+        0,
+        4
+      ],
+      "trimmedTriangleCount": 36,
+      "capTriangles": 8,
+      "retainedBarkSurfaceAreaRatio": 0.9910602394653109,
+      "unchangedRoot": true,
+      "physicalCapClearanceM": 0.05
+    }
+  },
+  {
+    "index": 282,
+    "oldId": "nature-yanagi",
+    "newId": "nature-yanagi-pruned-i282",
+    "unchangedTransform": {
+      "landmark": "Old inn side court, drooping willow",
+      "position": [
+        62.48,
+        -0.023,
+        29.4
+      ],
+      "scale": [
+        0.42917,
+        0.55022,
+        0.42917
+      ],
+      "yaw": 1.97
+    },
+    "obstructingBuildingIndices": [
+      538
+    ],
+    "model": {
+      "adaptedSourceSha256": "b3346c40c3edcdcafa8863fc9fd6aa3ff3e2772f2b92e10eb57b5ddd4c66fa46",
+      "decodedBytes": 567980,
+      "id": "nature-yanagi-pruned-i282",
+      "sourceSha256": "b3346c40c3edcdcafa8863fc9fd6aa3ff3e2772f2b92e10eb57b5ddd4c66fa46",
+      "transferBytes": 262975,
+      "url": "nature/nature-yanagi-pruned-i282.glb.gz?v=r16"
+    },
+    "stats": [
+      {
+        "leafTrianglesBefore": 1920,
+        "leafTrianglesAfter": 2049,
+        "originalTrianglesOutsideUntouched": 1680,
+        "originalTrianglesClipped": 240,
+        "canopyCardAreaBeforeM2Local": 4533.7489398580665,
+        "canopyCardAreaAfterM2Local": 4225.02339534973,
+        "areaRetainedRatio": 0.9319050197521521
+      }
+    ],
+    "barkByteUnchanged": true,
+    "gzipSha256": "f08c85e72a6b714295cd799b503c5fa89db141482b68db645030402807d62a41"
+  },
+  {
+    "index": 286,
+    "oldId": "nature-yamazakura-far",
+    "newId": "nature-yamazakura-far-pruned-i286",
+    "unchangedTransform": {
+      "landmark": "Merchant garden cherry east end",
+      "position": [
+        62.47,
+        -0.023,
+        18.8
+      ],
+      "scale": [
+        0.52371,
+        0.68015,
+        0.52371
+      ],
+      "yaw": -0.61
+    },
+    "obstructingBuildingIndices": [
+      538
+    ],
+    "model": {
+      "adaptedSourceSha256": "627a096c318e28a1b2c02ec895f2e765d371fe94a47e2ccc24fb78b8dac147f4",
+      "decodedBytes": 655612,
+      "id": "nature-yamazakura-far-pruned-i286",
+      "sourceSha256": "627a096c318e28a1b2c02ec895f2e765d371fe94a47e2ccc24fb78b8dac147f4",
+      "transferBytes": 257372,
+      "url": "nature/nature-yamazakura-far-pruned-i286.glb.gz?v=r16"
+    },
+    "stats": [
+      {
+        "leafTrianglesBefore": 1380,
+        "leafTrianglesAfter": 1416,
+        "originalTrianglesOutsideUntouched": 1224,
+        "originalTrianglesClipped": 156,
+        "canopyCardAreaBeforeM2Local": 1553.966449872343,
+        "canopyCardAreaAfterM2Local": 1438.481838236015,
+        "areaRetainedRatio": 0.9256839736496145
+      }
+    ],
+    "barkByteUnchanged": false,
+    "gzipSha256": "cfce82a15dc37e57397b965bdcf211b2bbc36e370bb30cd2aeb21a3722bed6e0",
+    "barkPruning": {
+      "affectedBranchComponents": [
+        22,
+        23
+      ],
+      "trimmedTriangleCount": 72,
+      "capTriangles": 8,
+      "retainedBarkSurfaceAreaRatio": 0.9847785960181571,
+      "unchangedRoot": true,
+      "physicalCapClearanceM": 0.05
+    }
+  },
+  {
+    "index": 2,
+    "oldId": "nature-yamazakura-arakawa",
+    "newId": "nature-yamazakura-arakawa-pruned-i2",
+    "unchangedTransform": {
+      "landmark": "Arakawa: maintained cherry beside garden loggia",
+      "position": [
+        -2.68,
+        0.0272,
+        -11.73
+      ],
+      "quaternion": [
+        0,
+        0.6301911602,
+        0,
+        0.7764400181
+      ],
+      "scale": [
+        0.4651402,
+        0.7422432,
+        0.4651402
+      ]
+    },
+    "obstructingBuildingIndices": [
+      522
+    ],
+    "model": {
+      "adaptedSourceSha256": "8909c50f3e7b232a1534048106a638b08b1852fe0dc78505742f42b09bfbb435",
+      "decodedBytes": 1223464,
+      "id": "nature-yamazakura-arakawa-pruned-i2",
+      "sourceSha256": "8909c50f3e7b232a1534048106a638b08b1852fe0dc78505742f42b09bfbb435",
+      "transferBytes": 570696,
+      "url": "nature/nature-yamazakura-arakawa-pruned-i2.glb.gz?v=r16"
+    },
+    "stats": [
+      {
+        "leafTrianglesBefore": 3914,
+        "leafTrianglesAfter": 3932,
+        "originalTrianglesOutsideUntouched": 3742,
+        "originalTrianglesClipped": 172,
+        "canopyCardAreaBeforeM2Local": 1425.9185612199628,
+        "canopyCardAreaAfterM2Local": 1390.878204241676,
+        "areaRetainedRatio": 0.9754261162374466
+      }
+    ],
+    "barkByteUnchanged": true,
+    "gzipSha256": "730e8ab25f01e027b455a5b35dd6723ecdaa1dd57b2f370bfd7391bd41007345"
+  },
+  {
+    "index": 5,
+    "oldId": "nature-buna",
+    "newId": "nature-buna-pruned-i5",
+    "unchangedTransform": {
+      "landmark": "Aug04 5 keyaki",
+      "position": [
+        3.57,
+        0.0271,
+        -16.83
+      ],
+      "scale": [
+        0.3989,
+        0.391,
+        0.3989
+      ],
+      "yaw": 3.25
+    },
+    "obstructingBuildingIndices": [
+      525
+    ],
+    "model": {
+      "adaptedSourceSha256": "c08967d0516caf3e37661919ab5e427eaa3cff30e2354815c11581b24a148bc1",
+      "decodedBytes": 1633264,
+      "id": "nature-buna-pruned-i5",
+      "sourceSha256": "c08967d0516caf3e37661919ab5e427eaa3cff30e2354815c11581b24a148bc1",
+      "transferBytes": 754912,
+      "url": "nature/nature-buna-pruned-i5.glb.gz?v=r16"
+    },
+    "stats": [
+      {
+        "leafTrianglesBefore": 5098,
+        "leafTrianglesAfter": 5216,
+        "originalTrianglesOutsideUntouched": 4978,
+        "originalTrianglesClipped": 120,
+        "canopyCardAreaBeforeM2Local": 4317.848357529189,
+        "canopyCardAreaAfterM2Local": 4274.119269836493,
+        "areaRetainedRatio": 0.9898724818308071
+      }
+    ],
+    "barkByteUnchanged": true,
+    "gzipSha256": "42c596ff8dd86c4f501de8c13295b3d8a5a387dd492851ae3bae3c27b77b59b2"
+  },
+  {
+    "index": 257,
+    "oldId": "nature-dogwood",
+    "newId": "nature-dogwood-pruned-i257",
+    "unchangedTransform": {
+      "landmark": "Northern garden layered dogwood",
+      "position": [
+        29.8,
+        -0.023,
+        10.9
+      ],
+      "scale": 1.2406,
+      "yaw": 1.92
+    },
+    "obstructingBuildingIndices": [
+      528
+    ],
+    "model": {
+      "adaptedSourceSha256": "9da79b98a582db35b6380668432acb0c9a47b720621a1537a9530af1e8c623fe",
+      "decodedBytes": 1307908,
+      "id": "nature-dogwood-pruned-i257",
+      "sourceSha256": "9da79b98a582db35b6380668432acb0c9a47b720621a1537a9530af1e8c623fe",
+      "transferBytes": 540979,
+      "url": "nature/nature-dogwood-pruned-i257.glb.gz?v=r16"
+    },
+    "stats": [
+      {
+        "leafTrianglesBefore": 4848,
+        "leafTrianglesAfter": 4894,
+        "originalTrianglesOutsideUntouched": 4718,
+        "originalTrianglesClipped": 130,
+        "canopyCardAreaBeforeM2Local": 307.96642293443495,
+        "canopyCardAreaAfterM2Local": 305.35826387609717,
+        "areaRetainedRatio": 0.9915310278520427
+      }
+    ],
+    "barkByteUnchanged": true,
+    "gzipSha256": "f40853d97024364a08c6fd1fa8266b36d85a09c4d5dcb5bf7caf6a6bab967e94"
+  },
+  {
+    "index": 284,
+    "oldId": "nature-dogwood-far",
+    "newId": "nature-dogwood-far-pruned-i284",
+    "unchangedTransform": {
+      "landmark": "Setback tree between Hoshikawa and restaurant",
+      "position": [
+        35.57,
+        -0.023,
+        19.51
+      ],
+      "scale": [
+        0.70718,
+        0.81285,
+        0.70718
+      ],
+      "yaw": 1.51
+    },
+    "obstructingBuildingIndices": [
+      529
+    ],
+    "model": {
+      "adaptedSourceSha256": "e65e98383a88516c79c724b214d1d5eef75ed5c17a7296e5a9f5e15b6923cfae",
+      "decodedBytes": 533628,
+      "id": "nature-dogwood-far-pruned-i284",
+      "sourceSha256": "e65e98383a88516c79c724b214d1d5eef75ed5c17a7296e5a9f5e15b6923cfae",
+      "transferBytes": 250094,
+      "url": "nature/nature-dogwood-far-pruned-i284.glb.gz?v=r16"
+    },
+    "stats": [
+      {
+        "leafTrianglesBefore": 1840,
+        "leafTrianglesAfter": 1924,
+        "originalTrianglesOutsideUntouched": 1630,
+        "originalTrianglesClipped": 210,
+        "canopyCardAreaBeforeM2Local": 361.59412430376517,
+        "canopyCardAreaAfterM2Local": 346.8569702618839,
+        "areaRetainedRatio": 0.9592439338712788
+      }
+    ],
+    "barkByteUnchanged": true,
+    "gzipSha256": "75b939f092ab1466fbe9fc0ab2db5460d7f55886a4b67eb1278614a38a1aad1e"
+  },
+  {
+    "index": 285,
+    "oldId": "nature-ginkgo-far",
+    "newId": "nature-ginkgo-far-pruned-i285",
+    "unchangedTransform": {
+      "landmark": "Young ginkgo by north pavement",
+      "position": [
+        51.39,
+        -0.023,
+        21.02
+      ],
+      "scale": [
+        0.42806,
+        0.49775,
+        0.42806
+      ],
+      "yaw": 2.03
+    },
+    "obstructingBuildingIndices": [
+      530
+    ],
+    "model": {
+      "adaptedSourceSha256": "21f6ebb43783981a4d24fb9e1cacb1f606ffec1930922bbf9f9f2bf6d633fd7a",
+      "decodedBytes": 480484,
+      "id": "nature-ginkgo-far-pruned-i285",
+      "sourceSha256": "21f6ebb43783981a4d24fb9e1cacb1f606ffec1930922bbf9f9f2bf6d633fd7a",
+      "transferBytes": 233624,
+      "url": "nature/nature-ginkgo-far-pruned-i285.glb.gz?v=r16"
+    },
+    "stats": [
+      {
+        "leafTrianglesBefore": 1644,
+        "leafTrianglesAfter": 1712,
+        "originalTrianglesOutsideUntouched": 968,
+        "originalTrianglesClipped": 676,
+        "canopyCardAreaBeforeM2Local": 239.69522340197636,
+        "canopyCardAreaAfterM2Local": 181.11136584322054,
+        "areaRetainedRatio": 0.7555902169126296
+      }
+    ],
+    "barkByteUnchanged": true,
+    "gzipSha256": "da84c4d0b21159ccc0e65513a4a79553db7abe9d5320fde739371de487b627a8"
+  }
+]

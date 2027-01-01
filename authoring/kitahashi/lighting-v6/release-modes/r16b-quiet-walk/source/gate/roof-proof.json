@@ -1,0 +1,448 @@
+{
+  "glass48Exact": true,
+  "firstFaceRays": [
+    {
+      "pixel": [
+        550,
+        71
+      ],
+      "oldFirstActualFrontFace": {
+        "primitive": 29,
+        "triangle": 342,
+        "material": "R16 arcade residence kawara 0",
+        "distance": 8.324335342071171,
+        "point": [
+          -0.7579366238238006,
+          4.860323984439451,
+          4.927127349947257
+        ],
+        "normal": [
+          -0.1604044447146441,
+          0.8582719538829287,
+          -0.4874829917994746
+        ]
+      },
+      "newFirstActualFrontFace": {
+        "primitive": 34,
+        "triangle": 0,
+        "material": "R16 arcade residence reused dark sugi frame",
+        "distance": 6.289033491834996,
+        "point": [
+          -2.233999967575074,
+          4.0643965432223474,
+          3.7737886593943903
+        ],
+        "normal": [
+          -1.0,
+          0.0,
+          -0.0
+        ]
+      }
+    },
+    {
+      "pixel": [
+        554,
+        67
+      ],
+      "oldFirstActualFrontFace": {
+        "primitive": 31,
+        "triangle": 273,
+        "material": "R16 arcade residence kawara 1",
+        "distance": 8.059691326281358,
+        "point": [
+          -1.008473598446793,
+          4.807776063895654,
+          4.816187356545511
+        ],
+        "normal": [
+          -0.30910141119998963,
+          0.8269494491367352,
+          -0.4696923739711185
+        ]
+      },
+      "newFirstActualFrontFace": {
+        "primitive": 34,
+        "triangle": 577,
+        "material": "R16 arcade residence reused dark sugi frame",
+        "distance": 6.201440158283117,
+        "point": [
+          -2.342621397541243,
+          4.069340543150111,
+          3.754179807024548
+        ],
+        "normal": [
+          0.0,
+          -0.8631199471727683,
+          0.5049989671202089
+        ]
+      }
+    },
+    {
+      "pixel": [
+        560,
+        63
+      ],
+      "oldFirstActualFrontFace": null,
+      "newFirstActualFrontFace": {
+        "primitive": 34,
+        "triangle": 578,
+        "material": "R16 arcade residence reused dark sugi frame",
+        "distance": 6.278631296691331,
+        "point": [
+          -2.345000028610218,
+          4.131634547327746,
+          3.847970461489856
+        ],
+        "normal": [
+          -1.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "pixel": [
+        566,
+        60
+      ],
+      "oldFirstActualFrontFace": {
+        "primitive": 29,
+        "triangle": 285,
+        "material": "R16 arcade residence kawara 0",
+        "distance": 8.257468669593928,
+        "point": [
+          -1.0111512011239228,
+          4.951082675275225,
+          5.061454692284376
+        ],
+        "normal": [
+          -0.30910152242929834,
+          0.826949746712263,
+          -0.46969177685415614
+        ]
+      },
+      "newFirstActualFrontFace": {
+        "primitive": 34,
+        "triangle": 577,
+        "material": "R16 arcade residence reused dark sugi frame",
+        "distance": 6.356068110526604,
+        "point": [
+          -2.342965317505506,
+          4.180599162224649,
+          3.944337687872789
+        ],
+        "normal": [
+          0.0,
+          -0.8631199471727683,
+          0.5049989671202089
+        ]
+      }
+    },
+    {
+      "pixel": [
+        570,
+        57
+      ],
+      "oldFirstActualFrontFace": {
+        "primitive": 30,
+        "triangle": 211,
+        "material": "R16 arcade residence kawara 2",
+        "distance": 7.832303241136533,
+        "point": [
+          -1.3582160225859266,
+          4.808846641406607,
+          4.849150864371526
+        ],
+        "normal": [
+          -0.1604046436728544,
+          0.8582719257688441,
+          -0.48748297583118155
+        ]
+      },
+      "newFirstActualFrontFace": {
+        "primitive": 34,
+        "triangle": 578,
+        "material": "R16 arcade residence reused dark sugi frame",
+        "distance": 6.410729089801258,
+        "point": [
+          -2.3450000286102037,
+          4.227343930129422,
+          4.007138400107147
+        ],
+        "normal": [
+          -1.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "pixel": [
+        578,
+        52
+      ],
+      "oldFirstActualFrontFace": {
+        "primitive": 31,
+        "triangle": 213,
+        "material": "R16 arcade residence kawara 1",
+        "distance": 8.031848986903288,
+        "point": [
+          -1.3132811721647917,
+          4.933939443673275,
+          5.045237224928332
+        ],
+        "normal": [
+          -0.3091008105870986,
+          0.8269499478881274,
+          -0.4696918911182328
+        ]
+      },
+      "newFirstActualFrontFace": {
+        "primitive": 34,
+        "triangle": 578,
+        "material": "R16 arcade residence reused dark sugi frame",
+        "distance": 6.520168013805528,
+        "point": [
+          -2.3450000286102206,
+          4.307396984296712,
+          4.135193208257108
+        ],
+        "normal": [
+          -1.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "pixel": [
+        584,
+        49
+      ],
+      "oldFirstActualFrontFace": null,
+      "newFirstActualFrontFace": {
+        "primitive": 34,
+        "triangle": 578,
+        "material": "R16 arcade residence reused dark sugi frame",
+        "distance": 6.597889799462647,
+        "point": [
+          -2.3450000286102277,
+          4.355529395170458,
+          4.2304773481251585
+        ],
+        "normal": [
+          -1.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "pixel": [
+        590,
+        46
+      ],
+      "oldFirstActualFrontFace": null,
+      "newFirstActualFrontFace": {
+        "primitive": 34,
+        "triangle": 577,
+        "material": "R16 arcade residence reused dark sugi frame",
+        "distance": 6.678582209777512,
+        "point": [
+          -2.3436577444169977,
+          4.404600296178865,
+          4.327189652912909
+        ],
+        "normal": [
+          0.0,
+          -0.8631199471727683,
+          0.5049989671202089
+        ]
+      }
+    },
+    {
+      "pixel": [
+        597,
+        42
+      ],
+      "oldFirstActualFrontFace": {
+        "primitive": 31,
+        "triangle": 285,
+        "material": "R16 arcade residence kawara 1",
+        "distance": 8.800635905051813,
+        "point": [
+          -1.0131489066703159,
+          5.32517041648424,
+          5.703789433548119
+        ],
+        "normal": [
+          -0.30910152242929834,
+          0.826949746712263,
+          -0.46969177685415614
+        ]
+      },
+      "newFirstActualFrontFace": {
+        "primitive": 34,
+        "triangle": 577,
+        "material": "R16 arcade residence reused dark sugi frame",
+        "distance": 6.79737180173758,
+        "point": [
+          -2.3292554779382826,
+          4.478358443581634,
+          4.453253531128102
+        ],
+        "normal": [
+          0.0,
+          -0.8631199471727683,
+          0.5049989671202089
+        ]
+      }
+    },
+    {
+      "pixel": [
+        602,
+        39
+      ],
+      "oldFirstActualFrontFace": {
+        "primitive": 31,
+        "triangle": 284,
+        "material": "R16 arcade residence kawara 1",
+        "distance": 8.912826187267806,
+        "point": [
+          -1.000276362774664,
+          5.396571291926506,
+          5.8210280475923035
+        ],
+        "normal": [
+          -0.30910152242929834,
+          0.826949746712263,
+          -0.46969177685415614
+        ]
+      },
+      "newFirstActualFrontFace": {
+        "primitive": 34,
+        "triangle": 577,
+        "material": "R16 arcade residence reused dark sugi frame",
+        "distance": 6.846044081411921,
+        "point": [
+          -2.3440062718024066,
+          4.5173494228380005,
+          4.519895037640249
+        ],
+        "normal": [
+          0.0,
+          -0.8631199471727683,
+          0.5049989671202089
+        ]
+      }
+    },
+    {
+      "pixel": [
+        560,
+        69
+      ],
+      "oldFirstActualFrontFace": {
+        "primitive": 31,
+        "triangle": 606,
+        "material": "R16 arcade residence kawara 1",
+        "distance": 10.004987830283635,
+        "point": [
+          0.3440026158609033,
+          5.505158065437191,
+          6.034361784733162
+        ],
+        "normal": [
+          -0.1604044447146441,
+          0.8582719538829287,
+          -0.4874829917994746
+        ]
+      },
+      "newFirstActualFrontFace": {
+        "primitive": 34,
+        "triangle": 1,
+        "material": "R16 arcade residence reused dark sugi frame",
+        "distance": 6.392034332212071,
+        "point": [
+          -2.2339999675750715,
+          4.096751582132768,
+          3.9310960295773705
+        ],
+        "normal": [
+          -1.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "pixel": [
+        582,
+        57
+      ],
+      "oldFirstActualFrontFace": {
+        "primitive": 31,
+        "triangle": 764,
+        "material": "R16 arcade residence kawara 1",
+        "distance": 11.38028285130374,
+        "point": [
+          0.9721135594238861,
+          6.181657623388999,
+          7.155285431785143
+        ],
+        "normal": [
+          -0.3091011665078102,
+          0.8269498473003688,
+          -0.46969183398629305
+        ]
+      },
+      "newFirstActualFrontFace": {
+        "primitive": 35,
+        "triangle": 1,
+        "material": "R16 arcade residence side warm lime plaster",
+        "distance": 6.644628335139387,
+        "point": [
+          -2.259999990463257,
+          4.277182169981689,
+          4.265157589548267
+        ],
+        "normal": [
+          -1.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "pixel": [
+        590,
+        61
+      ],
+      "oldFirstActualFrontFace": null,
+      "newFirstActualFrontFace": {
+        "primitive": 35,
+        "triangle": 1,
+        "material": "R16 arcade residence side warm lime plaster",
+        "distance": 6.691520552178747,
+        "point": [
+          -2.2599999904632577,
+          4.21182155169193,
+          4.3830928112572325
+        ],
+        "normal": [
+          -1.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "actualRafterContactVertices": 864,
+  "rafterVertexInstances": 1728,
+  "rafterContactToleranceMetres": 2e-06,
+  "newPrimitiveIDs": [
+    34,
+    35
+  ],
+  "oldPrimaryRawSha256": "774905bf8a344d91a4276bb99692b83ebed8a77e73d89f488ad025a2cc9e33e2",
+  "newRawSha256": "734c751516b5353ab0a0e4abba7784636bdd6472015019bb4fa0751ab4aca996"
+}
