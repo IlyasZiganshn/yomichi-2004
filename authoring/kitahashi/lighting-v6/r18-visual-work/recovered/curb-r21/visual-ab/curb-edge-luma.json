@@ -1,0 +1,11 @@
+{
+  "pose": "central-curb-close, actual same fixed camera/exposure",
+  "maskScope": "6px manual source visible curb edge corridor, x30..540, horizontal+diagonal; not whole scene",
+  "darkOldWitnessCount": 1238,
+  "oldMedianLumaDN": 20.2126,
+  "newMedianLumaDN": 64.2046,
+  "oldBelow45DN": 1238,
+  "newBelow45DN": 25,
+  "deltaMeanDN": 42.952361066235866,
+  "visualReview": "Black missing side strip replaced by actual concrete side, natural remaining contact shadow; scope local only. Other front masonry/materials remain stylized."
+}
