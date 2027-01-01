@@ -10,7 +10,7 @@ import {mixedSunGLSL} from './mixed-sun.mjs';
 import {prepareGpuSurfaces} from './gpu-surfaces.mjs?v=r14';
 import {townGLSL,createTownField} from './town-field.mjs?v=r13';
 import {worldPolygons,preparedBounds,createVisibility,spans} from './visibility.mjs';
-import {loadGLTF,trs,nmatrix,corners,transform,I} from './imports-gltf.mjs?v=r14';
+import {loadGLTF,trs,nmatrix,corners,transform,I} from './imports-gltf.mjs?v=r15';
 import {mul,look,ortho,normalize} from './math.js';
 const head='#version 300 es\nprecision highp float;precision highp int;\n';
 import {cascadeShadowGLSL,shadowAtlasLayout,PLAYABLE_SHADOW_RECEIVERS} from './cascade-shadow.mjs?v=r12';
@@ -117,7 +117,7 @@ function shTexture(g,doc){
  for(let [name,v]of [[g.TEXTURE_MIN_FILTER,g.LINEAR],[g.TEXTURE_MAG_FILTER,g.LINEAR],[g.TEXTURE_WRAP_S,g.REPEAT],[g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE]])g.texParameteri(g.TEXTURE_2D_ARRAY,name,v);return t;
 }
 export async function createImportsRenderer(g,{program,measuredSun,blockerField,probeGLSL,skyGLSL,roughGLSL,dynamicShadowGLSL,optics,dielectric,moving,SUN,WHITE,lm,sm,sRes}){
- const base=new URL('./imports/placements.json?v=r14',location.href);
+ const base=new URL('./imports/placements.json?v=r15',location.href);
  const json=async url=>{let r=await fetch(url);if(!r.ok)throw Error('Missing imported-model metadata '+url);return r.json();};
  const [doc,irr]=await Promise.all([json(base),json(new URL('./irradiance.json',base))]);const emKeys=new Set();for(const e of PROFILE.emissiveOverrides||[]){let k=e.modelId+'|'+e.materialName;if(emKeys.has(k)||!doc.models.some(m=>m.id===e.modelId))throw Error('Invalid optical luminaire registry '+k);emKeys.add(k);}
  let precalc=null;
