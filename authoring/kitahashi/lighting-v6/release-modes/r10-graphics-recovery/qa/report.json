@@ -1,0 +1,1453 @@
+{
+  "checks": [
+    {
+      "url": "http://127.0.0.1:8766/?qa=1",
+      "status": "Улица загружена. Можно идти.",
+      "canvas": [
+        640,
+        360
+      ],
+      "lost": false,
+      "glerr": 0,
+      "qa": {
+        "x": 10.6,
+        "z": 23.95,
+        "yaw": 1.5685,
+        "pitch": 0.1,
+        "y": 1.605,
+        "fov": 66,
+        "inside": false,
+        "scale": 1,
+        "crossing": {
+          "phase": "idle",
+          "time": 0,
+          "phaseTime": 0,
+          "cycle": 0,
+          "gate": "open",
+          "entryAllowed": true,
+          "barriers": [
+            0,
+            0
+          ],
+          "pivot": [
+            [
+              -3.5,
+              1.15,
+              -27.82
+            ],
+            [
+              3.6,
+              1.15,
+              -32
+            ]
+          ],
+          "lamps": [
+            [
+              -4.01067,
+              2.48,
+              -27.18649
+            ],
+            [
+              4.11067,
+              2.48,
+              -32.62351
+            ]
+          ],
+          "fences": [
+            [
+              -27.82,
+              -15.95,
+              -3.82
+            ],
+            [
+              -27.82,
+              3.82,
+              15.95
+            ],
+            [
+              -31.65,
+              3.82,
+              15.95
+            ],
+            [
+              -31.65,
+              -15.95,
+              -10.8
+            ],
+            [
+              -31.65,
+              -4.1,
+              -3.77
+            ]
+          ],
+          "lights": [
+            false,
+            false
+          ],
+          "pulse": -1,
+          "pulsePeriod": 0.45,
+          "warningAge": 0,
+          "warningRemaining": 0,
+          "hold": 0,
+          "cancelled": false,
+          "clock": {
+            "discardedForegroundSeconds": 0
+          },
+          "train": {
+            "visible": false,
+            "centres": [
+              -146.65,
+              -164.43
+            ],
+            "cars": [
+              {
+                "s": -146.65,
+                "O": [
+                  -136.2947255364263,
+                  0.139,
+                  -70.36409392645558
+                ],
+                "axis": [
+                  0.7310068643830011,
+                  0.6823701079509072
+                ],
+                "heading": 1,
+                "roll": -0.0,
+                "joints": [
+                  {
+                    "pos": [
+                      -140.74285637944806,
+                      0.569,
+                      -74.56516896651338
+                    ],
+                    "axis": [
+                      0.7025655402232441,
+                      0.7116190425296537
+                    ],
+                    "s": -152.77
+                  },
+                  {
+                    "pos": [
+                      -139.3994545136179,
+                      0.569,
+                      -73.22158303323437
+                    ],
+                    "axis": [
+                      0.7115227797784376,
+                      0.7026630300907861
+                    ],
+                    "s": -150.87
+                  },
+                  {
+                    "pos": [
+                      -133.23057041600822,
+                      0.569,
+                      -67.46313901208889
+                    ],
+                    "axis": [
+                      0.749912406586074,
+                      0.6615371361067214
+                    ],
+                    "s": -142.43
+                  },
+                  {
+                    "pos": [
+                      -131.79781455385725,
+                      0.569,
+                      -66.21527588950967
+                    ],
+                    "axis": [
+                      0.7582314940699355,
+                      0.6519854303590483
+                    ],
+                    "s": -140.53
+                  },
+                  {
+                    "pos": [
+                      -140.07328279803824,
+                      0.139,
+                      -73.89124893980973
+                    ],
+                    "axis": [
+                      0.7070583404012685,
+                      0.7071552186535881
+                    ],
+                    "s": -151.82
+                  },
+                  {
+                    "pos": [
+                      -132.51616827481442,
+                      0.139,
+                      -66.83693891310142
+                    ],
+                    "axis": [
+                      0.7540870739126572,
+                      0.6567744551654294
+                    ],
+                    "s": -141.48000000000002
+                  }
+                ]
+              },
+              {
+                "s": -164.43,
+                "O": [
+                  -148.5361248641599,
+                  0.139,
+                  -83.23000318634175
+                ],
+                "axis": [
+                  -0.6451831638498886,
+                  -0.7640279347541213
+                ],
+                "heading": -1,
+                "roll": 0,
+                "joints": [
+                  {
+                    "pos": [
+                      -144.56139050863976,
+                      0.569,
+                      -78.57851027633035
+                    ],
+                    "axis": [
+                      -0.675809931491131,
+                      -0.7370759367242651
+                    ],
+                    "s": -158.31
+                  },
+                  {
+                    "pos": [
+                      -145.8365256807469,
+                      0.569,
+                      -79.98704924493452
+                    ],
+                    "axis": [
+                      -0.6664196717004365,
+                      -0.7455768378716459
+                    ],
+                    "s": -160.21
+                  },
+                  {
+                    "pos": [
+                      -151.28115329430346,
+                      0.569,
+                      -86.4345944137647
+                    ],
+                    "axis": [
+                      -0.6234360372415687,
+                      -0.7818743552953564
+                    ],
+                    "s": -168.65
+                  },
+                  {
+                    "pos": [
+                      -152.45624166120098,
+                      0.569,
+                      -87.92761787747962
+                    ],
+                    "axis": [
+                      -0.6134825474834692,
+                      -0.7897082777413398
+                    ],
+                    "s": -170.55
+                  },
+                  {
+                    "pos": [
+                      -145.20118828884824,
+                      0.139,
+                      -79.28076078986136
+                    ],
+                    "axis": [
+                      -0.6711282614009243,
+                      -0.7413412552589884
+                    ],
+                    "s": -159.26000000000002
+                  },
+                  {
+                    "pos": [
+                      -151.8710614394715,
+                      0.139,
+                      -87.17924558282212
+                    ],
+                    "axis": [
+                      -0.6184716961145192,
+                      -0.7858070762631434
+                    ],
+                    "s": -169.6
+                  }
+                ]
+              }
+            ],
+            "z": -29.95,
+            "yRail": 0.139,
+            "heading": 1,
+            "speed": 0,
+            "roll": 0,
+            "front": -138,
+            "tail": -173.07999999999998,
+            "length": 35.08,
+            "progress": 0,
+            "duration": 36.597647058823526,
+            "soundActive": false,
+            "soundProgress": 0,
+            "soundDuration": 18.24470588235294
+          }
+        },
+        "repair": {
+          "active": false,
+          "phase": "rest",
+          "count": 0,
+          "total": 3,
+          "offsetY": 0,
+          "complete": false,
+          "label": "Подкачать велосипед · 0/3"
+        },
+        "playing": false,
+        "headMotion": {
+          "phase": 0,
+          "amount": 0,
+          "side": 0,
+          "vertical": 0,
+          "pitch": 0,
+          "speed": 0
+        },
+        "renderer": {
+          "frames": 1,
+          "waitedFrames": 0,
+          "hdr": true,
+          "tris": 406979,
+          "bytes": 34186236,
+          "visibleTris": 19003,
+          "spatialCells": 2587,
+          "mirrors": {
+            "pixels": 0,
+            "fullPixels": 0,
+            "renderedPlanes": 0,
+            "reusedPlanes": 0,
+            "selected": 0
+          },
+          "staticCulling": {
+            "submitted": 19003,
+            "overdrawAvoided": 0,
+            "importOcclusionAvoided": 125,
+            "visiblePackets": 717,
+            "jsDrawCalls": 1,
+            "solidCones": 0,
+            "multi": true
+          },
+          "fb": [
+            640,
+            360
+          ],
+          "display": [
+            640,
+            360
+          ],
+          "hdrSamples": 1,
+          "nativeWallAtlas": {
+            "encoding": "YFS3",
+            "charts": 1016,
+            "fineCharts": 16,
+            "width": 2048,
+            "height": 477
+          },
+          "displayAllocations": 1,
+          "people": {
+            "active": 0
+          },
+          "crossing": {
+            "opaque": 0,
+            "glass": 0,
+            "shadow": 41024,
+            "last": [],
+            "frames": 1,
+            "sourceEquipment": {
+              "fixedMasts": 2,
+              "fixedDriveBoxes": 4,
+              "workingArms": 4,
+              "warningLenses": 4,
+              "directionArrows": 4
+            }
+          },
+          "imports": {
+            "models": 139,
+            "instances": 633,
+            "peakLoads": 2,
+            "loadMs": 1426,
+            "modelDecodedBytes": 177403824,
+            "textureStorage": {
+              "gpuFormat": "ETC2/EAC",
+              "gpuTextures": 721,
+              "blockBytes": 54357896,
+              "transferPageBytes": 31527846,
+              "maxTextureEdge": 384,
+              "softwareTier": true,
+              "sharedFallbackTextures": 0
+            },
+            "contactAtlas": {
+              "active": true,
+              "rows": 20,
+              "matchedRows": 20,
+              "width": 512,
+              "height": 214,
+              "bytes": 1753088,
+              "chartReceiptSHA256": "9c0a9ea8691b18fcbd12b02ad909d5eda3dcf298a87d638f1718483b0df378ae",
+              "slot": 16
+            },
+            "diagnosticContactOff": false,
+            "diagnosticThinReference": false,
+            "primitives": 818,
+            "totalTriangles": 2737695,
+            "visibleTriangles": 1074164,
+            "drawCalls": 421,
+            "visibility": {
+              "polygons": 9190,
+              "eligible": 361,
+              "covered": 582,
+              "contributed": 86,
+              "frustum": 1080591,
+              "rejected": 6024,
+              "packetRejected": 3694,
+              "packCalls": 58,
+              "enabled": true,
+              "opaqueFast": true,
+              "shaderSpecialized": true
+            },
+            "shadowDraws": 1723,
+            "shadowSize": 2048,
+            "shadowFarSize": 1024,
+            "shadowAtlas": [
+              2048,
+              3072
+            ],
+            "shadowNearTriangles": 2738871,
+            "shadowFarTriangles": 2730261,
+            "shadowNearDraws": 949,
+            "shadowFarDraws": 774,
+            "irradianceProbes": 160,
+            "rangeAwareGGX": true,
+            "transmittingPrimitives": 44,
+            "reflectionCaptures": 160,
+            "textures": 1152,
+            "bounds": [
+              [
+                -146.85050245892904,
+                -0.2549999952316284,
+                -143
+              ],
+              [
+                164.26160146802738,
+                18.23341178894043,
+                104
+              ]
+            ]
+          },
+          "frameTiming": {
+            "samples": 0,
+            "ema": 0,
+            "latest": 0,
+            "cpuMs": {
+              "shadow": 11.599999999976717,
+              "mirrors": 1.1000000000349246,
+              "main": 32.09999999997672,
+              "post": 0.1000000000349246
+            },
+            "gpuMs": null,
+            "querySupport": false
+          },
+          "contextLost": false,
+          "glError": 0
+        }
+      },
+      "distance": 2.1350609999999803,
+      "models": 139,
+      "tris": 2737695,
+      "texture": {
+        "gpuFormat": "ETC2/EAC",
+        "gpuTextures": 721,
+        "blockBytes": 54357896,
+        "transferPageBytes": 31527846,
+        "maxTextureEdge": 384,
+        "softwareTier": true,
+        "sharedFallbackTextures": 0
+      }
+    },
+    {
+      "url": "http://127.0.0.1:8766/?qa=1&gpu=compat",
+      "status": "Совместимый режим. Улица загружена. Можно идти.",
+      "canvas": [
+        640,
+        360
+      ],
+      "lost": false,
+      "glerr": 0,
+      "qa": {
+        "x": 10.6,
+        "z": 23.95,
+        "yaw": 1.5685,
+        "pitch": 0.1,
+        "y": 1.605,
+        "fov": 66,
+        "inside": false,
+        "scale": 1,
+        "crossing": {
+          "phase": "idle",
+          "time": 0,
+          "phaseTime": 0,
+          "cycle": 0,
+          "gate": "open",
+          "entryAllowed": true,
+          "barriers": [
+            0,
+            0
+          ],
+          "pivot": [
+            [
+              -3.5,
+              1.15,
+              -27.82
+            ],
+            [
+              3.6,
+              1.15,
+              -32
+            ]
+          ],
+          "lamps": [
+            [
+              -4.01067,
+              2.48,
+              -27.18649
+            ],
+            [
+              4.11067,
+              2.48,
+              -32.62351
+            ]
+          ],
+          "fences": [
+            [
+              -27.82,
+              -15.95,
+              -3.82
+            ],
+            [
+              -27.82,
+              3.82,
+              15.95
+            ],
+            [
+              -31.65,
+              3.82,
+              15.95
+            ],
+            [
+              -31.65,
+              -15.95,
+              -10.8
+            ],
+            [
+              -31.65,
+              -4.1,
+              -3.77
+            ]
+          ],
+          "lights": [
+            false,
+            false
+          ],
+          "pulse": -1,
+          "pulsePeriod": 0.45,
+          "warningAge": 0,
+          "warningRemaining": 0,
+          "hold": 0,
+          "cancelled": false,
+          "clock": {
+            "discardedForegroundSeconds": 0
+          },
+          "train": {
+            "visible": false,
+            "centres": [
+              -146.65,
+              -164.43
+            ],
+            "cars": [
+              {
+                "s": -146.65,
+                "O": [
+                  -136.2947255364263,
+                  0.139,
+                  -70.36409392645558
+                ],
+                "axis": [
+                  0.7310068643830011,
+                  0.6823701079509072
+                ],
+                "heading": 1,
+                "roll": -0.0,
+                "joints": [
+                  {
+                    "pos": [
+                      -140.74285637944806,
+                      0.569,
+                      -74.56516896651338
+                    ],
+                    "axis": [
+                      0.7025655402232441,
+                      0.7116190425296537
+                    ],
+                    "s": -152.77
+                  },
+                  {
+                    "pos": [
+                      -139.3994545136179,
+                      0.569,
+                      -73.22158303323437
+                    ],
+                    "axis": [
+                      0.7115227797784376,
+                      0.7026630300907861
+                    ],
+                    "s": -150.87
+                  },
+                  {
+                    "pos": [
+                      -133.23057041600822,
+                      0.569,
+                      -67.46313901208889
+                    ],
+                    "axis": [
+                      0.749912406586074,
+                      0.6615371361067214
+                    ],
+                    "s": -142.43
+                  },
+                  {
+                    "pos": [
+                      -131.79781455385725,
+                      0.569,
+                      -66.21527588950967
+                    ],
+                    "axis": [
+                      0.7582314940699355,
+                      0.6519854303590483
+                    ],
+                    "s": -140.53
+                  },
+                  {
+                    "pos": [
+                      -140.07328279803824,
+                      0.139,
+                      -73.89124893980973
+                    ],
+                    "axis": [
+                      0.7070583404012685,
+                      0.7071552186535881
+                    ],
+                    "s": -151.82
+                  },
+                  {
+                    "pos": [
+                      -132.51616827481442,
+                      0.139,
+                      -66.83693891310142
+                    ],
+                    "axis": [
+                      0.7540870739126572,
+                      0.6567744551654294
+                    ],
+                    "s": -141.48000000000002
+                  }
+                ]
+              },
+              {
+                "s": -164.43,
+                "O": [
+                  -148.5361248641599,
+                  0.139,
+                  -83.23000318634175
+                ],
+                "axis": [
+                  -0.6451831638498886,
+                  -0.7640279347541213
+                ],
+                "heading": -1,
+                "roll": 0,
+                "joints": [
+                  {
+                    "pos": [
+                      -144.56139050863976,
+                      0.569,
+                      -78.57851027633035
+                    ],
+                    "axis": [
+                      -0.675809931491131,
+                      -0.7370759367242651
+                    ],
+                    "s": -158.31
+                  },
+                  {
+                    "pos": [
+                      -145.8365256807469,
+                      0.569,
+                      -79.98704924493452
+                    ],
+                    "axis": [
+                      -0.6664196717004365,
+                      -0.7455768378716459
+                    ],
+                    "s": -160.21
+                  },
+                  {
+                    "pos": [
+                      -151.28115329430346,
+                      0.569,
+                      -86.4345944137647
+                    ],
+                    "axis": [
+                      -0.6234360372415687,
+                      -0.7818743552953564
+                    ],
+                    "s": -168.65
+                  },
+                  {
+                    "pos": [
+                      -152.45624166120098,
+                      0.569,
+                      -87.92761787747962
+                    ],
+                    "axis": [
+                      -0.6134825474834692,
+                      -0.7897082777413398
+                    ],
+                    "s": -170.55
+                  },
+                  {
+                    "pos": [
+                      -145.20118828884824,
+                      0.139,
+                      -79.28076078986136
+                    ],
+                    "axis": [
+                      -0.6711282614009243,
+                      -0.7413412552589884
+                    ],
+                    "s": -159.26000000000002
+                  },
+                  {
+                    "pos": [
+                      -151.8710614394715,
+                      0.139,
+                      -87.17924558282212
+                    ],
+                    "axis": [
+                      -0.6184716961145192,
+                      -0.7858070762631434
+                    ],
+                    "s": -169.6
+                  }
+                ]
+              }
+            ],
+            "z": -29.95,
+            "yRail": 0.139,
+            "heading": 1,
+            "speed": 0,
+            "roll": 0,
+            "front": -138,
+            "tail": -173.07999999999998,
+            "length": 35.08,
+            "progress": 0,
+            "duration": 36.597647058823526,
+            "soundActive": false,
+            "soundProgress": 0,
+            "soundDuration": 18.24470588235294
+          }
+        },
+        "repair": {
+          "active": false,
+          "phase": "rest",
+          "count": 0,
+          "total": 3,
+          "offsetY": 0,
+          "complete": false,
+          "label": "Подкачать велосипед · 0/3"
+        },
+        "playing": false,
+        "headMotion": {
+          "phase": 0,
+          "amount": 0,
+          "side": 0,
+          "vertical": 0,
+          "pitch": 0,
+          "speed": 0
+        },
+        "renderer": {
+          "frames": 1,
+          "waitedFrames": 0,
+          "hdr": true,
+          "tris": 406979,
+          "bytes": 34186236,
+          "visibleTris": 19003,
+          "spatialCells": 2587,
+          "mirrors": {
+            "pixels": 0,
+            "fullPixels": 0,
+            "renderedPlanes": 0,
+            "reusedPlanes": 0,
+            "selected": 0
+          },
+          "staticCulling": {
+            "submitted": 19003,
+            "overdrawAvoided": 0,
+            "importOcclusionAvoided": 125,
+            "visiblePackets": 717,
+            "jsDrawCalls": 1,
+            "solidCones": 0,
+            "multi": true
+          },
+          "fb": [
+            640,
+            360
+          ],
+          "display": [
+            640,
+            360
+          ],
+          "hdrSamples": 1,
+          "nativeWallAtlas": {
+            "encoding": "YFS3",
+            "charts": 1016,
+            "fineCharts": 16,
+            "width": 2048,
+            "height": 477
+          },
+          "displayAllocations": 1,
+          "people": {
+            "active": 0
+          },
+          "crossing": {
+            "opaque": 0,
+            "glass": 0,
+            "shadow": 41024,
+            "last": [],
+            "frames": 1,
+            "sourceEquipment": {
+              "fixedMasts": 2,
+              "fixedDriveBoxes": 4,
+              "workingArms": 4,
+              "warningLenses": 4,
+              "directionArrows": 4
+            }
+          },
+          "imports": {
+            "models": 139,
+            "instances": 633,
+            "peakLoads": 1,
+            "loadMs": 2408,
+            "modelDecodedBytes": 177403824,
+            "textureStorage": {
+              "gpuFormat": "ETC2/EAC",
+              "gpuTextures": 721,
+              "blockBytes": 54357896,
+              "transferPageBytes": 31527846,
+              "maxTextureEdge": 384,
+              "softwareTier": true,
+              "sharedFallbackTextures": 0
+            },
+            "contactAtlas": {
+              "active": true,
+              "rows": 20,
+              "matchedRows": 20,
+              "width": 512,
+              "height": 214,
+              "bytes": 1753088,
+              "chartReceiptSHA256": "9c0a9ea8691b18fcbd12b02ad909d5eda3dcf298a87d638f1718483b0df378ae",
+              "slot": 16
+            },
+            "diagnosticContactOff": false,
+            "diagnosticThinReference": false,
+            "primitives": 818,
+            "totalTriangles": 2737695,
+            "visibleTriangles": 1074164,
+            "drawCalls": 421,
+            "visibility": {
+              "polygons": 9190,
+              "eligible": 361,
+              "covered": 582,
+              "contributed": 86,
+              "frustum": 1080591,
+              "rejected": 6024,
+              "packetRejected": 3694,
+              "packCalls": 58,
+              "enabled": true,
+              "opaqueFast": true,
+              "shaderSpecialized": true
+            },
+            "shadowDraws": 1723,
+            "shadowSize": 1536,
+            "shadowFarSize": 512,
+            "shadowAtlas": [
+              2048,
+              2048
+            ],
+            "shadowNearTriangles": 2738871,
+            "shadowFarTriangles": 2730261,
+            "shadowNearDraws": 949,
+            "shadowFarDraws": 774,
+            "irradianceProbes": 160,
+            "rangeAwareGGX": true,
+            "transmittingPrimitives": 44,
+            "reflectionCaptures": 160,
+            "textures": 1152,
+            "bounds": [
+              [
+                -146.85050245892904,
+                -0.2549999952316284,
+                -143
+              ],
+              [
+                164.26160146802738,
+                18.23341178894043,
+                104
+              ]
+            ]
+          },
+          "frameTiming": {
+            "samples": 0,
+            "ema": 0,
+            "latest": 0,
+            "cpuMs": {
+              "shadow": 19.100000000034925,
+              "mirrors": 0.29999999998835847,
+              "main": 40.79999999998836,
+              "post": 0.20000000001164153
+            },
+            "gpuMs": null,
+            "querySupport": false
+          },
+          "contextLost": false,
+          "glError": 0
+        }
+      },
+      "distance": 1.921317000000049,
+      "models": 139,
+      "tris": 2737695,
+      "texture": {
+        "gpuFormat": "ETC2/EAC",
+        "gpuTextures": 721,
+        "blockBytes": 54357896,
+        "transferPageBytes": 31527846,
+        "maxTextureEdge": 384,
+        "softwareTier": true,
+        "sharedFallbackTextures": 0
+      }
+    },
+    {
+      "url": "http://127.0.0.1:8766/evening/?gpu=compat",
+      "status": "Совместимый режим. Улица загружена. Можно идти.",
+      "canvas": [
+        640,
+        360
+      ],
+      "lost": false,
+      "glerr": 0,
+      "qa": null
+    },
+    {
+      "url": "http://127.0.0.1:8766/night/?gpu=compat",
+      "status": "Совместимый режим. Улица загружена. Можно идти.",
+      "canvas": [
+        640,
+        360
+      ],
+      "lost": false,
+      "glerr": 0,
+      "qa": null
+    },
+    {
+      "url": "http://127.0.0.1:8766/?gpu=compat",
+      "status": "Совместимый режим. Улица загружена. Можно идти.",
+      "canvas": [
+        640,
+        360
+      ],
+      "lost": false,
+      "glerr": 0,
+      "qa": null
+    },
+    {
+      "url": "http://127.0.0.1:8766/?qa=1&gpu=compat",
+      "status": "Совместимый режим. Улица загружена. Можно идти.",
+      "canvas": [
+        640,
+        360
+      ],
+      "lost": false,
+      "glerr": 0,
+      "qa": {
+        "x": 10.6,
+        "z": 23.95,
+        "yaw": 1.5685,
+        "pitch": 0.1,
+        "y": 1.605,
+        "fov": 66,
+        "inside": false,
+        "scale": 1,
+        "crossing": {
+          "phase": "idle",
+          "time": 0,
+          "phaseTime": 0,
+          "cycle": 0,
+          "gate": "open",
+          "entryAllowed": true,
+          "barriers": [
+            0,
+            0
+          ],
+          "pivot": [
+            [
+              -3.5,
+              1.15,
+              -27.82
+            ],
+            [
+              3.6,
+              1.15,
+              -32
+            ]
+          ],
+          "lamps": [
+            [
+              -4.01067,
+              2.48,
+              -27.18649
+            ],
+            [
+              4.11067,
+              2.48,
+              -32.62351
+            ]
+          ],
+          "fences": [
+            [
+              -27.82,
+              -15.95,
+              -3.82
+            ],
+            [
+              -27.82,
+              3.82,
+              15.95
+            ],
+            [
+              -31.65,
+              3.82,
+              15.95
+            ],
+            [
+              -31.65,
+              -15.95,
+              -10.8
+            ],
+            [
+              -31.65,
+              -4.1,
+              -3.77
+            ]
+          ],
+          "lights": [
+            false,
+            false
+          ],
+          "pulse": -1,
+          "pulsePeriod": 0.45,
+          "warningAge": 0,
+          "warningRemaining": 0,
+          "hold": 0,
+          "cancelled": false,
+          "clock": {
+            "discardedForegroundSeconds": 0
+          },
+          "train": {
+            "visible": false,
+            "centres": [
+              -146.65,
+              -164.43
+            ],
+            "cars": [
+              {
+                "s": -146.65,
+                "O": [
+                  -136.2947255364263,
+                  0.139,
+                  -70.36409392645558
+                ],
+                "axis": [
+                  0.7310068643830011,
+                  0.6823701079509072
+                ],
+                "heading": 1,
+                "roll": -0.0,
+                "joints": [
+                  {
+                    "pos": [
+                      -140.74285637944806,
+                      0.569,
+                      -74.56516896651338
+                    ],
+                    "axis": [
+                      0.7025655402232441,
+                      0.7116190425296537
+                    ],
+                    "s": -152.77
+                  },
+                  {
+                    "pos": [
+                      -139.3994545136179,
+                      0.569,
+                      -73.22158303323437
+                    ],
+                    "axis": [
+                      0.7115227797784376,
+                      0.7026630300907861
+                    ],
+                    "s": -150.87
+                  },
+                  {
+                    "pos": [
+                      -133.23057041600822,
+                      0.569,
+                      -67.46313901208889
+                    ],
+                    "axis": [
+                      0.749912406586074,
+                      0.6615371361067214
+                    ],
+                    "s": -142.43
+                  },
+                  {
+                    "pos": [
+                      -131.79781455385725,
+                      0.569,
+                      -66.21527588950967
+                    ],
+                    "axis": [
+                      0.7582314940699355,
+                      0.6519854303590483
+                    ],
+                    "s": -140.53
+                  },
+                  {
+                    "pos": [
+                      -140.07328279803824,
+                      0.139,
+                      -73.89124893980973
+                    ],
+                    "axis": [
+                      0.7070583404012685,
+                      0.7071552186535881
+                    ],
+                    "s": -151.82
+                  },
+                  {
+                    "pos": [
+                      -132.51616827481442,
+                      0.139,
+                      -66.83693891310142
+                    ],
+                    "axis": [
+                      0.7540870739126572,
+                      0.6567744551654294
+                    ],
+                    "s": -141.48000000000002
+                  }
+                ]
+              },
+              {
+                "s": -164.43,
+                "O": [
+                  -148.5361248641599,
+                  0.139,
+                  -83.23000318634175
+                ],
+                "axis": [
+                  -0.6451831638498886,
+                  -0.7640279347541213
+                ],
+                "heading": -1,
+                "roll": 0,
+                "joints": [
+                  {
+                    "pos": [
+                      -144.56139050863976,
+                      0.569,
+                      -78.57851027633035
+                    ],
+                    "axis": [
+                      -0.675809931491131,
+                      -0.7370759367242651
+                    ],
+                    "s": -158.31
+                  },
+                  {
+                    "pos": [
+                      -145.8365256807469,
+                      0.569,
+                      -79.98704924493452
+                    ],
+                    "axis": [
+                      -0.6664196717004365,
+                      -0.7455768378716459
+                    ],
+                    "s": -160.21
+                  },
+                  {
+                    "pos": [
+                      -151.28115329430346,
+                      0.569,
+                      -86.4345944137647
+                    ],
+                    "axis": [
+                      -0.6234360372415687,
+                      -0.7818743552953564
+                    ],
+                    "s": -168.65
+                  },
+                  {
+                    "pos": [
+                      -152.45624166120098,
+                      0.569,
+                      -87.92761787747962
+                    ],
+                    "axis": [
+                      -0.6134825474834692,
+                      -0.7897082777413398
+                    ],
+                    "s": -170.55
+                  },
+                  {
+                    "pos": [
+                      -145.20118828884824,
+                      0.139,
+                      -79.28076078986136
+                    ],
+                    "axis": [
+                      -0.6711282614009243,
+                      -0.7413412552589884
+                    ],
+                    "s": -159.26000000000002
+                  },
+                  {
+                    "pos": [
+                      -151.8710614394715,
+                      0.139,
+                      -87.17924558282212
+                    ],
+                    "axis": [
+                      -0.6184716961145192,
+                      -0.7858070762631434
+                    ],
+                    "s": -169.6
+                  }
+                ]
+              }
+            ],
+            "z": -29.95,
+            "yRail": 0.139,
+            "heading": 1,
+            "speed": 0,
+            "roll": 0,
+            "front": -138,
+            "tail": -173.07999999999998,
+            "length": 35.08,
+            "progress": 0,
+            "duration": 36.597647058823526,
+            "soundActive": false,
+            "soundProgress": 0,
+            "soundDuration": 18.24470588235294
+          }
+        },
+        "repair": {
+          "active": false,
+          "phase": "rest",
+          "count": 0,
+          "total": 3,
+          "offsetY": 0,
+          "complete": false,
+          "label": "Подкачать велосипед · 0/3"
+        },
+        "playing": false,
+        "headMotion": {
+          "phase": 0,
+          "amount": 0,
+          "side": 0,
+          "vertical": 0,
+          "pitch": 0,
+          "speed": 0
+        },
+        "renderer": {
+          "frames": 1,
+          "waitedFrames": 0,
+          "hdr": true,
+          "tris": 406979,
+          "bytes": 34186236,
+          "visibleTris": 19003,
+          "spatialCells": 2587,
+          "mirrors": {
+            "pixels": 0,
+            "fullPixels": 0,
+            "renderedPlanes": 0,
+            "reusedPlanes": 0,
+            "selected": 0
+          },
+          "staticCulling": {
+            "submitted": 19003,
+            "overdrawAvoided": 0,
+            "importOcclusionAvoided": 125,
+            "visiblePackets": 717,
+            "jsDrawCalls": 1,
+            "solidCones": 0,
+            "multi": true
+          },
+          "fb": [
+            640,
+            360
+          ],
+          "display": [
+            640,
+            360
+          ],
+          "hdrSamples": 1,
+          "nativeWallAtlas": {
+            "encoding": "YFS3",
+            "charts": 1016,
+            "fineCharts": 16,
+            "width": 2048,
+            "height": 477
+          },
+          "displayAllocations": 1,
+          "people": {
+            "active": 0
+          },
+          "crossing": {
+            "opaque": 0,
+            "glass": 0,
+            "shadow": 41024,
+            "last": [],
+            "frames": 1,
+            "sourceEquipment": {
+              "fixedMasts": 2,
+              "fixedDriveBoxes": 4,
+              "workingArms": 4,
+              "warningLenses": 4,
+              "directionArrows": 4
+            }
+          },
+          "imports": {
+            "models": 139,
+            "instances": 633,
+            "peakLoads": 1,
+            "loadMs": 2299,
+            "modelDecodedBytes": 177403824,
+            "textureStorage": {
+              "gpuFormat": "ETC2/EAC",
+              "gpuTextures": 721,
+              "blockBytes": 54357896,
+              "transferPageBytes": 31527846,
+              "maxTextureEdge": 384,
+              "softwareTier": true,
+              "sharedFallbackTextures": 0
+            },
+            "contactAtlas": {
+              "active": true,
+              "rows": 20,
+              "matchedRows": 20,
+              "width": 512,
+              "height": 214,
+              "bytes": 1753088,
+              "chartReceiptSHA256": "9c0a9ea8691b18fcbd12b02ad909d5eda3dcf298a87d638f1718483b0df378ae",
+              "slot": 16
+            },
+            "diagnosticContactOff": false,
+            "diagnosticThinReference": false,
+            "primitives": 818,
+            "totalTriangles": 2737695,
+            "visibleTriangles": 1074164,
+            "drawCalls": 421,
+            "visibility": {
+              "polygons": 9190,
+              "eligible": 361,
+              "covered": 582,
+              "contributed": 86,
+              "frustum": 1080591,
+              "rejected": 6024,
+              "packetRejected": 3694,
+              "packCalls": 58,
+              "enabled": true,
+              "opaqueFast": true,
+              "shaderSpecialized": true
+            },
+            "shadowDraws": 1723,
+            "shadowSize": 1536,
+            "shadowFarSize": 512,
+            "shadowAtlas": [
+              2048,
+              2048
+            ],
+            "shadowNearTriangles": 2738871,
+            "shadowFarTriangles": 2730261,
+            "shadowNearDraws": 949,
+            "shadowFarDraws": 774,
+            "irradianceProbes": 160,
+            "rangeAwareGGX": true,
+            "transmittingPrimitives": 44,
+            "reflectionCaptures": 160,
+            "textures": 1152,
+            "bounds": [
+              [
+                -146.85050245892904,
+                -0.2549999952316284,
+                -143
+              ],
+              [
+                164.26160146802738,
+                18.23341178894043,
+                104
+              ]
+            ]
+          },
+          "frameTiming": {
+            "samples": 0,
+            "ema": 0,
+            "latest": 0,
+            "cpuMs": {
+              "shadow": 20.29999999998836,
+              "mirrors": 0.7000000000116415,
+              "main": 38.40000000002328,
+              "post": 0.29999999998835847
+            },
+            "gpuMs": null,
+            "querySupport": false
+          },
+          "contextLost": false,
+          "glError": 0
+        }
+      },
+      "distance": 1.720199999999992,
+      "models": 139,
+      "tris": 2737695,
+      "texture": {
+        "gpuFormat": "ETC2/EAC",
+        "gpuTextures": 721,
+        "blockBytes": 54357896,
+        "transferPageBytes": 31527846,
+        "maxTextureEdge": 384,
+        "softwareTier": true,
+        "sharedFallbackTextures": 0
+      }
+    }
+  ],
+  "pageErrors": [],
+  "requestFailures": [],
+  "console": []
+}
