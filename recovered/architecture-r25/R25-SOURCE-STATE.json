@@ -1,0 +1,31 @@
+{
+  "status": "isolated R25 physical source reconstruction; not installed, not yet actual visual tested",
+  "R24Recovery": "38b51f6a8345b7cf5997c7dc4b1ffcfc20ad70a6",
+  "oldSourceApartmentSHA256": "fd5ca91a6e5b90076edcddf0d189cb21c9aa65514a1b185bb59fd2db47f325c6",
+  "newActualSourceSHA256": "7a32bef771aed297617e14d03a93ab4d18d04697728e13fa1fa9cf71c6c934d8",
+  "newModelGzipSHA256": "9cbac24fe3a71e3d8b3a41bf0d4b38765e657d8a05da13abd6fe22db6d0fba6c",
+  "oldNarrowWidthsM": [
+    0.2736,
+    0.304
+  ],
+  "newStairWidthsM": [
+    0.7848,
+    0.8720000000000001
+  ],
+  "riserHeightsM": [
+    0.18357142857142855,
+    0.1780642857142857
+  ],
+  "newActualSourceTriangles": 1618,
+  "oldStrictSourceContacts": 6,
+  "oldContactsScope": "2 intended concrete gallery side seam, 4 intended butt-joint steel railing connections; source copied glass sheet indices and material byte exact",
+  "newCoplanarOppositeFacingInternalContacts": 193,
+  "newSameFacingCoplanarPairs": 0,
+  "actualWorldIntentionalGroundContacts": 216,
+  "actualWorldUnknownContacts": 0,
+  "officialGlTFValidatorErrors": 0,
+  "officialGlTFValidatorWarnings": 0,
+  "archiveSHA256": "53f67df5178def69891de9c5ce1c01b79bb6e3670c87350ede94e7981acc5676",
+  "archiveBytes": 154892,
+  "next": "Do not mix into R24 release. After R24 ordinary/Windows acceptance, install R25 separate candidate, replace model source SHA and explicitly rebind unchanged glass registry source identity (42 sheets original byte exact); fresh transport/contact/direct, actual rear-garden and actual left-side views. Continue whole district facade/source details."
+}
