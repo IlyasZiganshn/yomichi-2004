@@ -1,0 +1,975 @@
+{
+  "candidate": "a696c15bd8df3ef2b4a9340563fa7ae542061922",
+  "manifest": "89c04ff9a849abf2d31da7faa3dbb178bc5c5b12b0f5d04ce0295e7694e6784b",
+  "windowsStartupRun": 53192727494,
+  "windowsEnduranceRun": 53192727653,
+  "enduranceJob": 164721595038,
+  "actualOrdinary": {
+    "seconds": 600.141,
+    "distanceMetres": 1341.760727788627,
+    "goals": [
+      [
+        0,
+        21,
+        23.95,
+        2.75
+      ],
+      [
+        1,
+        54,
+        23.95,
+        11.92
+      ],
+      [
+        2,
+        32,
+        23.95,
+        30.83
+      ],
+      [
+        3,
+        12,
+        23.95,
+        38.69
+      ],
+      [
+        4,
+        1,
+        23.95,
+        41.97
+      ],
+      [
+        5,
+        1,
+        8,
+        49.81
+      ],
+      [
+        6,
+        0,
+        3.8,
+        51.8
+      ],
+      [
+        7,
+        0,
+        -3.2,
+        53.88
+      ],
+      [
+        8,
+        1,
+        -12,
+        57.3
+      ],
+      [
+        9,
+        0,
+        -3.2,
+        64.05
+      ],
+      [
+        10,
+        0,
+        3.8,
+        66.86
+      ],
+      [
+        11,
+        1,
+        8,
+        68.59
+      ],
+      [
+        12,
+        1,
+        23.95,
+        74.38
+      ],
+      [
+        13,
+        40,
+        23.95,
+        87.23
+      ],
+      [
+        14,
+        21,
+        23.95,
+        97.06
+      ],
+      [
+        15,
+        54,
+        23.95,
+        107.77
+      ],
+      [
+        16,
+        32,
+        23.95,
+        122.42
+      ],
+      [
+        17,
+        12,
+        23.95,
+        131.12
+      ],
+      [
+        18,
+        1,
+        23.95,
+        134.56
+      ],
+      [
+        19,
+        1,
+        8,
+        140.42
+      ],
+      [
+        20,
+        0,
+        3.8,
+        142.77
+      ],
+      [
+        21,
+        0,
+        -3.2,
+        145.14
+      ],
+      [
+        22,
+        1,
+        -12,
+        148.41
+      ],
+      [
+        23,
+        0,
+        -3.2,
+        155.86
+      ],
+      [
+        24,
+        0,
+        3.8,
+        158.19
+      ],
+      [
+        25,
+        1,
+        8,
+        161.73
+      ],
+      [
+        26,
+        1,
+        23.95,
+        168.59
+      ],
+      [
+        27,
+        40,
+        23.95,
+        181.62
+      ],
+      [
+        28,
+        21,
+        23.95,
+        192.44
+      ],
+      [
+        29,
+        54,
+        23.95,
+        205.17
+      ],
+      [
+        30,
+        32,
+        23.95,
+        222.44
+      ],
+      [
+        31,
+        12,
+        23.95,
+        229.88
+      ],
+      [
+        32,
+        1,
+        23.95,
+        233.03
+      ],
+      [
+        33,
+        1,
+        8,
+        238.53
+      ],
+      [
+        34,
+        0,
+        3.8,
+        240.28
+      ],
+      [
+        35,
+        0,
+        -3.2,
+        242.72
+      ],
+      [
+        36,
+        1,
+        -12,
+        245.5
+      ],
+      [
+        37,
+        0,
+        -3.2,
+        254.58
+      ],
+      [
+        38,
+        0,
+        3.8,
+        259.94
+      ],
+      [
+        39,
+        1,
+        8,
+        261.58
+      ],
+      [
+        40,
+        1,
+        23.95,
+        266.48
+      ],
+      [
+        41,
+        40,
+        23.95,
+        279.48
+      ],
+      [
+        42,
+        21,
+        23.95,
+        290.41
+      ],
+      [
+        43,
+        54,
+        23.95,
+        301.34
+      ],
+      [
+        44,
+        32,
+        23.95,
+        315.45
+      ],
+      [
+        45,
+        12,
+        23.95,
+        323.34
+      ],
+      [
+        46,
+        1,
+        23.95,
+        326.91
+      ],
+      [
+        47,
+        1,
+        8,
+        332.52
+      ],
+      [
+        48,
+        0,
+        3.8,
+        334.2
+      ],
+      [
+        49,
+        0,
+        -3.2,
+        336.41
+      ],
+      [
+        50,
+        1,
+        -12,
+        338.62
+      ],
+      [
+        51,
+        0,
+        -3.2,
+        343.95
+      ],
+      [
+        52,
+        0,
+        3.8,
+        347.41
+      ],
+      [
+        53,
+        1,
+        8,
+        349.3
+      ],
+      [
+        54,
+        1,
+        23.95,
+        354.34
+      ],
+      [
+        55,
+        40,
+        23.95,
+        368.56
+      ],
+      [
+        56,
+        21,
+        23.95,
+        379.55
+      ],
+      [
+        57,
+        54,
+        23.95,
+        390.97
+      ],
+      [
+        58,
+        32,
+        23.95,
+        406.2
+      ],
+      [
+        59,
+        12,
+        23.95,
+        413.64
+      ],
+      [
+        60,
+        1,
+        23.95,
+        416.72
+      ],
+      [
+        61,
+        1,
+        8,
+        423.25
+      ],
+      [
+        62,
+        0,
+        3.8,
+        427.73
+      ],
+      [
+        63,
+        0,
+        -3.2,
+        432.88
+      ],
+      [
+        64,
+        1,
+        -12,
+        435.98
+      ],
+      [
+        65,
+        0,
+        -3.2,
+        441.83
+      ],
+      [
+        66,
+        0,
+        3.8,
+        445.11
+      ],
+      [
+        67,
+        1,
+        8,
+        446.55
+      ],
+      [
+        68,
+        1,
+        23.95,
+        451.58
+      ],
+      [
+        69,
+        40,
+        23.95,
+        464.28
+      ],
+      [
+        70,
+        21,
+        23.95,
+        475.05
+      ],
+      [
+        71,
+        54,
+        23.95,
+        486.3
+      ],
+      [
+        72,
+        32,
+        23.95,
+        501.98
+      ],
+      [
+        73,
+        12,
+        23.95,
+        508.12
+      ],
+      [
+        74,
+        1,
+        23.95,
+        512.19
+      ],
+      [
+        75,
+        1,
+        8,
+        517.53
+      ],
+      [
+        76,
+        0,
+        3.8,
+        519.23
+      ],
+      [
+        77,
+        0,
+        -3.2,
+        521.8
+      ],
+      [
+        78,
+        1,
+        -12,
+        524.64
+      ],
+      [
+        79,
+        0,
+        -3.2,
+        530.53
+      ],
+      [
+        80,
+        0,
+        3.8,
+        534.48
+      ],
+      [
+        81,
+        1,
+        8,
+        535.78
+      ],
+      [
+        82,
+        1,
+        23.95,
+        540.48
+      ],
+      [
+        83,
+        40,
+        23.95,
+        554.03
+      ],
+      [
+        84,
+        21,
+        23.95,
+        564.41
+      ],
+      [
+        85,
+        54,
+        23.95,
+        575.61
+      ],
+      [
+        86,
+        32,
+        23.95,
+        589.45
+      ],
+      [
+        87,
+        12,
+        23.95,
+        597.67
+      ]
+    ],
+    "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "playing": true,
+    "contextLoss": [],
+    "pageErrors": [],
+    "httpErrors": [],
+    "simulationWalkSeconds": 483.99700000007215,
+    "audioReady": 47,
+    "audioExpected": 47
+  },
+  "startup": [
+    {
+      "id": 164721595065,
+      "results": [
+        "2027-01-01T20:10:24.9504702Z R16_WALK_RESULT {\"mode\": \"day\", \"metres\": 9.296033999999986, \"errors\": [], \"httpErrors\": [], \"contextEvents\": [], \"renderer\": {\"renderer\": \"ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)\", \"version\": \"WebGL 2.0 (OpenGL ES 3.0 Chromium)\", \"lost\": false, \"error\": 0}}\r"
+      ]
+    },
+    {
+      "id": 164721595397,
+      "results": [
+        "2027-01-01T20:10:33.5375083Z R16_WALK_RESULT {\"mode\": \"evening/\", \"metres\": 9.040017000000049, \"errors\": [], \"httpErrors\": [], \"contextEvents\": [], \"renderer\": {\"renderer\": \"ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)\", \"version\": \"WebGL 2.0 (OpenGL ES 3.0 Chromium)\", \"lost\": false, \"error\": 0}}\r"
+      ]
+    },
+    {
+      "id": 164721595435,
+      "results": [
+        "2027-01-01T20:10:36.3375579Z R16_WALK_RESULT {\"mode\": \"night/\", \"metres\": 8.05767300000003, \"errors\": [], \"httpErrors\": [], \"contextEvents\": [], \"renderer\": {\"renderer\": \"ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)\", \"version\": \"WebGL 2.0 (OpenGL ES 3.0 Chromium)\", \"lost\": false, \"error\": 0}}\r"
+      ]
+    }
+  ],
+  "ghPagesRefUpdated": true,
+  "publicHttps": "verified exact root plus all 56 changed files",
+  "scope": "Windows software WARP D3D11 only, no Acer hardware phenotype or physical iOS acceptance.",
+  "livePath": "R20-LIVE.json",
+  "verifiedHTTPS": {
+    "site": "https://ilyasziganshn.github.io/yomichi-2004/",
+    "checked": 56,
+    "verified": 56,
+    "seconds": 11.95103870300045,
+    "rows": [
+      {
+        "path": "CREDITS.txt",
+        "status": 200,
+        "bytes": 7505,
+        "sha256": "398b4d9d28875c1d9017411afa87df76661b00abdc25e99a596bc862090cc27d",
+        "verified": true
+      },
+      {
+        "path": "available-lighting-profiles.json",
+        "status": 200,
+        "bytes": 3945,
+        "sha256": "4e441cf70b9e89ebef4378fe59a876d92f313d19f838aab0d6ea0f065e1cfa86",
+        "verified": true
+      },
+      {
+        "path": "contact-atlas.mjs",
+        "status": 200,
+        "bytes": 4435,
+        "sha256": "04a3f8636386ac7b3651ab80827c5cad4f392a1c05657c4b78230908afb97e1e",
+        "verified": true
+      },
+      {
+        "path": "evening/CREDITS.txt",
+        "status": 200,
+        "bytes": 7899,
+        "sha256": "202c1a25863ab7a84f6bc7f0a5f20c06f771c91f759a294bfb177a3a2d22d29a",
+        "verified": true
+      },
+      {
+        "path": "evening/contact-atlas.mjs",
+        "status": 200,
+        "bytes": 4435,
+        "sha256": "04a3f8636386ac7b3651ab80827c5cad4f392a1c05657c4b78230908afb97e1e",
+        "verified": true
+      },
+      {
+        "path": "evening/imports/contact-atlas.bin.gz",
+        "status": 200,
+        "bytes": 86284,
+        "sha256": "8933f3992a892dcda1b40d938fbe4a5ca98c9a081d07df956f40f76611f373ba",
+        "verified": true
+      },
+      {
+        "path": "evening/imports/contact-atlas.json",
+        "status": 200,
+        "bytes": 11793,
+        "sha256": "63601a0c9f8928c7a38f4dd3924c9abd06e20eb689fbed74e35a8fdf191c4300",
+        "verified": true
+      },
+      {
+        "path": "evening/imports/district-specular.bin.gz",
+        "status": 200,
+        "bytes": 2760898,
+        "sha256": "67904a4f4b89be096bd20c71b496c4f9815edd1120b7ed96a9ae0c181fd6be1b",
+        "verified": true
+      },
+      {
+        "path": "evening/imports/ground-receivers.bin.gz",
+        "status": 200,
+        "bytes": 305421,
+        "sha256": "43dd58ebc489cc94cb3ea65e74f1bcbe937a6391e2b1f4b1a288b4a2a95efef6",
+        "verified": true
+      },
+      {
+        "path": "evening/imports/irradiance.json",
+        "status": 200,
+        "bytes": 43752,
+        "sha256": "820e0827c2e0a275122eae4535f6f79920447b8e5ecda9c5ed7834ac45e8f014",
+        "verified": true
+      },
+      {
+        "path": "evening/imports/mixed-ground-report.json",
+        "status": 200,
+        "bytes": 21781,
+        "sha256": "f866c3ea68d4b847d035f34a4e39edcc668dee8263d4edefbaf2d4c0722dd251",
+        "verified": true
+      },
+      {
+        "path": "evening/imports/placements.json",
+        "status": 200,
+        "bytes": 148074,
+        "sha256": "64fc995aeae58773970d52559880066f62b05bbbaa2d3050172947a8dc0d2fc4",
+        "verified": true
+      },
+      {
+        "path": "evening/imports-gltf.mjs",
+        "status": 200,
+        "bytes": 21119,
+        "sha256": "8d0550c8ca98613e7764f5c7a9619844a99ff735e74069c6c159647d5b460974",
+        "verified": true
+      },
+      {
+        "path": "evening/imports-render.mjs",
+        "status": 200,
+        "bytes": 33473,
+        "sha256": "7146208e584a08956a9634bf3708a68a0c8866c58498e97499af4d2b24c1cbb1",
+        "verified": true
+      },
+      {
+        "path": "evening/index.html",
+        "status": 200,
+        "bytes": 14520,
+        "sha256": "7638d26afc627f4ffe7feb205cd1a181d46256548aa6791612e79ccd01b0e4ae",
+        "verified": true
+      },
+      {
+        "path": "evening/main.js",
+        "status": 200,
+        "bytes": 20319,
+        "sha256": "4f0873c6213ec21e13ca80da8233ea1c3c88bdf2bc5e07cb8a6fff717481a03a",
+        "verified": true
+      },
+      {
+        "path": "evening/manifest.sha256.json",
+        "status": 200,
+        "bytes": 112368,
+        "sha256": "aa16cac10b50cf95eec5708ae2ed36e0ae4733c5dbfd9e7d86aa0d5ba3ef280a",
+        "verified": true
+      },
+      {
+        "path": "evening/render.js",
+        "status": 200,
+        "bytes": 27080,
+        "sha256": "046fb6e8e1213872d3a7030a02b495d63eda6dd6cb138fe03a6d7fd860016875",
+        "verified": true
+      },
+      {
+        "path": "evening/town-field.mjs",
+        "status": 200,
+        "bytes": 9755,
+        "sha256": "41c18c9ac824f3609539a4a5dabee8ca2225ec459ade17dd5584b56607bd56fb",
+        "verified": true
+      },
+      {
+        "path": "evening/world.json",
+        "status": 200,
+        "bytes": 82649,
+        "sha256": "09e475714d1467fe5ba57bb62aa4e20857bac6eaea148b5090382223e697f60b",
+        "verified": true
+      },
+      {
+        "path": "imports/architecture/north-rain-detail.glb.gz",
+        "status": 200,
+        "bytes": 50160,
+        "sha256": "a63eec778b5a9eacd13f4836cc042ec10cf0eacb77e432f136e32e358ab0598b",
+        "verified": true
+      },
+      {
+        "path": "imports/contact-atlas.bin.gz",
+        "status": 200,
+        "bytes": 8908,
+        "sha256": "98ead743e5630c2193f8de07f9b6efa7ad62263d3cc500f326f3e96fa004fd46",
+        "verified": true
+      },
+      {
+        "path": "imports/contact-atlas.json",
+        "status": 200,
+        "bytes": 11792,
+        "sha256": "b4849377bebe0b69cce9455a416d3f1976b28ee63a24cf86980491a6913dc5c7",
+        "verified": true
+      },
+      {
+        "path": "imports/district-specular.bin.gz",
+        "status": 200,
+        "bytes": 2872824,
+        "sha256": "260c79b6e1863ad62c8df06a31c763231ce2aefe3108078480edc32c34c400ae",
+        "verified": true
+      },
+      {
+        "path": "imports/glass-registry.json",
+        "status": 200,
+        "bytes": 242895,
+        "sha256": "57ff2bba271313962599527a4c5db8839446777826e319f8eef8bead5a49cf91",
+        "verified": true
+      },
+      {
+        "path": "imports/ground-receivers.bin.gz",
+        "status": 200,
+        "bytes": 464705,
+        "sha256": "6e9a6cad7c6cef41ee8cab02ab499eae8eca53ca9f80b5a5b9d0345c5ca70815",
+        "verified": true
+      },
+      {
+        "path": "imports/irradiance.json",
+        "status": 200,
+        "bytes": 44470,
+        "sha256": "f5614147317db7fa68f0cb99ff67cf14bbf8392e1e7cfc620880641197b8b692",
+        "verified": true
+      },
+      {
+        "path": "imports/mixed-ground-report.json",
+        "status": 200,
+        "bytes": 21673,
+        "sha256": "0f4dec3397a013b6c29254d8fea595140bae727dae30a364539426692b2a74f8",
+        "verified": true
+      },
+      {
+        "path": "imports/placements.json",
+        "status": 200,
+        "bytes": 147220,
+        "sha256": "02f753c76110d812283bb4dbb241561348e9e4df1c82892b328165caa7c5128f",
+        "verified": true
+      },
+      {
+        "path": "imports/visibility-index-r16.json.gz",
+        "status": 200,
+        "bytes": 1932305,
+        "sha256": "b127ba790fb600fa22ec0efbc7039ca82cc832f1f3641a131d4d085d01fcd9f4",
+        "verified": true
+      },
+      {
+        "path": "imports-gltf.mjs",
+        "status": 200,
+        "bytes": 21119,
+        "sha256": "8d0550c8ca98613e7764f5c7a9619844a99ff735e74069c6c159647d5b460974",
+        "verified": true
+      },
+      {
+        "path": "imports-render.mjs",
+        "status": 200,
+        "bytes": 33393,
+        "sha256": "17e27a87ae99aae0e7cbcce59ade50adae7d90dda178342f9e371a8059eb8779",
+        "verified": true
+      },
+      {
+        "path": "index.html",
+        "status": 200,
+        "bytes": 14519,
+        "sha256": "4495063483e446c8277ba9451ee2dcebf34362759c8828ebf5b8148b5c659857",
+        "verified": true
+      },
+      {
+        "path": "main.js",
+        "status": 200,
+        "bytes": 20319,
+        "sha256": "4f0873c6213ec21e13ca80da8233ea1c3c88bdf2bc5e07cb8a6fff717481a03a",
+        "verified": true
+      },
+      {
+        "path": "manifest.sha256.json",
+        "status": 200,
+        "bytes": 244166,
+        "sha256": "89c04ff9a849abf2d31da7faa3dbb178bc5c5b12b0f5d04ce0295e7694e6784b",
+        "verified": true
+      },
+      {
+        "path": "night/CREDITS.txt",
+        "status": 200,
+        "bytes": 7904,
+        "sha256": "a9ffb0e196b39600bbcdbc5d41ba41e81354d09877473b6126ac48f1ac9ef669",
+        "verified": true
+      },
+      {
+        "path": "night/contact-atlas.mjs",
+        "status": 200,
+        "bytes": 4435,
+        "sha256": "04a3f8636386ac7b3651ab80827c5cad4f392a1c05657c4b78230908afb97e1e",
+        "verified": true
+      },
+      {
+        "path": "night/imports/contact-atlas.bin.gz",
+        "status": 200,
+        "bytes": 37571,
+        "sha256": "5fa8ec59e74964cc0827e883a52b65ba68cf68f0dfc6d2eed756c8e6231bfc9c",
+        "verified": true
+      },
+      {
+        "path": "night/imports/contact-atlas.json",
+        "status": 200,
+        "bytes": 11793,
+        "sha256": "a70e0161265400cc92ab6ec05416e80022f832d699cf89ba75a3065a046d79ba",
+        "verified": true
+      },
+      {
+        "path": "night/imports/district-specular.bin.gz",
+        "status": 200,
+        "bytes": 2221729,
+        "sha256": "8481a56d82d4d070a83ca906f85e161601d82cad207af947d372cf95f07f755a",
+        "verified": true
+      },
+      {
+        "path": "night/imports/irradiance.json",
+        "status": 200,
+        "bytes": 40256,
+        "sha256": "2328e5bb3478409b612d3658b7a63485b7e3e3a5d23c78d7946d1f5faa7eefa9",
+        "verified": true
+      },
+      {
+        "path": "night/imports/placements.json",
+        "status": 200,
+        "bytes": 148074,
+        "sha256": "6f20ba2f7e6708dc3226dae51116a28c9b6d1ae2b52787caed8908bf6884e6dd",
+        "verified": true
+      },
+      {
+        "path": "night/imports-gltf.mjs",
+        "status": 200,
+        "bytes": 21121,
+        "sha256": "b2a228d13327c5230cbdda3f04873c1002211b533b66d39f3de9a96cccf572d9",
+        "verified": true
+      },
+      {
+        "path": "night/imports-render.mjs",
+        "status": 200,
+        "bytes": 33395,
+        "sha256": "d43427e1b95ba555bac7b42fe8d99e4a7486388575777ca3a4ffa2254087b346",
+        "verified": true
+      },
+      {
+        "path": "night/index.html",
+        "status": 200,
+        "bytes": 14523,
+        "sha256": "92b02318b621727e3e5269326a384c243b0e2ea2ca512ec06231f8090306f625",
+        "verified": true
+      },
+      {
+        "path": "night/main.js",
+        "status": 200,
+        "bytes": 20322,
+        "sha256": "1a27120e8fa7d51b3631e53f2e5043673273dcd616c42580d4cda6a9a24d8b02",
+        "verified": true
+      },
+      {
+        "path": "night/manifest.sha256.json",
+        "status": 200,
+        "bytes": 112646,
+        "sha256": "717e84f3c0342239fe93f5a5f3ea2358c62339db2ee9f8dd3c8888aae056d385",
+        "verified": true
+      },
+      {
+        "path": "night/night-sky-cube.json",
+        "status": 200,
+        "bytes": 1516,
+        "sha256": "681b0e52be4dadc64c354ef016ee8b0610dc1d420743f9364f362eac543d7c80",
+        "verified": true
+      },
+      {
+        "path": "night/night-sky-cube.mjs",
+        "status": 200,
+        "bytes": 3564,
+        "sha256": "8e18cb8fbba6f082618a9f94acdf536cf50ef6f0b3464548507b044defbcd7d5",
+        "verified": true
+      },
+      {
+        "path": "night/optical-module.js",
+        "status": 200,
+        "bytes": 10933,
+        "sha256": "f1b630e2fc453c77c8e0101600ecd3426a4046292c045a1c4c781748b3eec340",
+        "verified": true
+      },
+      {
+        "path": "night/render.js",
+        "status": 200,
+        "bytes": 29217,
+        "sha256": "01d797df20dcf437ebb018020de401c6f598a5196b3dc5664b32e883ef2349dd",
+        "verified": true
+      },
+      {
+        "path": "night/town-field.mjs",
+        "status": 200,
+        "bytes": 9755,
+        "sha256": "41c18c9ac824f3609539a4a5dabee8ca2225ec459ade17dd5584b56607bd56fb",
+        "verified": true
+      },
+      {
+        "path": "night/world.json",
+        "status": 200,
+        "bytes": 82649,
+        "sha256": "09e475714d1467fe5ba57bb62aa4e20857bac6eaea148b5090382223e697f60b",
+        "verified": true
+      },
+      {
+        "path": "render.js",
+        "status": 200,
+        "bytes": 29276,
+        "sha256": "a0ea0c5d2076dbbfc91a8d3d98d9a5e07152b56a5e3c2f9154ba1e743079d3d3",
+        "verified": true
+      },
+      {
+        "path": "town-field.mjs",
+        "status": 200,
+        "bytes": 9755,
+        "sha256": "41c18c9ac824f3609539a4a5dabee8ca2225ec459ade17dd5584b56607bd56fb",
+        "verified": true
+      },
+      {
+        "path": "world.json",
+        "status": 200,
+        "bytes": 82649,
+        "sha256": "09e475714d1467fe5ba57bb62aa4e20857bac6eaea148b5090382223e697f60b",
+        "verified": true
+      }
+    ]
+  },
+  "verifiedRootManifestSHA256": "89c04ff9a849abf2d31da7faa3dbb178bc5c5b12b0f5d04ce0295e7694e6784b",
+  "verifiedPublicRef": "a696c15bd8df3ef2b4a9340563fa7ae542061922"
+}
