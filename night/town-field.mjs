@@ -12,7 +12,7 @@ const candidateCode=Array.from({length:I_BLOCKS},(_,b)=>`
  if(iGridBlocks>${b}){
   uvec4 rawIDs=texelFetch(iCandidates,ivec3(cell.x*iGridBlocks+${b},cell.y,cell.z),0);
   ${['x','y','z','w'].map((c,i)=>{const j=b*4+i;return `if(rawIDs.${c}!=255u){
-   int id=int(rawIDs.${c});vec3 C=iCenter(id);float d2=dot(S-C,S-C);
+   int id=int(rawIDs.${c});vec3 C=iCenter(id);float d2=dot(S-C,S-C);nearestActual=min(nearestActual,dot(P-C,P-C));
    result.ids[${j}]=id;centers[${j}]=C;dist[${j}]=sqrt(max(0.,d2));result.count++;
    iInsertNearest(d2,n0,n1,n2,n3,n4);
   }`;}).join('\n')}
@@ -32,7 +32,7 @@ uniform float iMaxLod;uniform bool iTownActive;
 uniform int iGridBlocks;
 const int I_MAX=24;
 const float I_MARGIN=.25;
-struct TownBlend{int count;int ids[I_MAX];float w[I_MAX];};
+struct TownBlend{int count;int ids[I_MAX];float w[I_MAX];float nearest;};
 void iInsertNearest(float d,inout float n0,inout float n1,inout float n2,inout float n3,inout float n4){
  float t=min(d,n0);d=max(d,n0);n0=t;
  t=min(d,n1);d=max(d,n1);n1=t;
@@ -55,7 +55,7 @@ TownBlend iWeights(vec3 P,vec3 N){
  vec3 S=clamp(P,iGridLo,iGridLo+vec3(cells)/iGridScale);
  ivec3 cell=clamp(ivec3(floor((S-iGridLo)*iGridScale)),ivec3(0),cells-1);
  TownBlend result;result.count=0;float dist[I_MAX],op[I_MAX];vec3 centers[I_MAX];
- float n0=1e30,n1=1e30,n2=1e30,n3=1e30,n4=1e30;
+ float n0=1e30,n1=1e30,n2=1e30,n3=1e30,n4=1e30,nearestActual=1e30;
  ${initCode}
  ${candidateCode}
  float radius=sqrt(n4)+I_MARGIN,span=max(I_MARGIN*.999,radius-sqrt(n0)),visible=0.;
@@ -63,7 +63,7 @@ TownBlend iWeights(vec3 P,vec3 N){
  float conf=smoothstep(.001,.025,visible),total=0.;
  ${adjustCode}
  ${normCode}
- return result;
+ result.nearest=sqrt(nearestActual);return result;
 }
 vec3 iDiffuse(highp sampler2DArray t,TownBlend field,vec3 N){
  vec3 sum=vec3(0.);vec2 u=yLatlong(N);
@@ -90,10 +90,10 @@ vec3 iSpec(TownBlend field,vec3 P,vec3 R,float rough){
 function assert(ok,why){if(!ok)throw Error('District light: '+why);}
 export async function createTownField(g,base,irr){
  const d=irr.radiance,p=irr.positions,active=!!d;
- let atlas=g.createTexture(),grid=g.createTexture(),gridLo=[-32,-2,-82],cell=[2.,2.,2.],dims=[53,10,66],levels=d?.levels||[[1,1]],np=active?p.length:1;
+ let atlas=g.createTexture(),grid=g.createTexture(),gridLo=[-48,-2,-82],cell=[2.,2.,2.],dims=[61,10,72],levels=d?.levels||[[1,1]],np=active?p.length:1;
  assert(np>=1&&np<=252&&np<=g.getParameter(g.MAX_ARRAY_TEXTURE_LAYERS),'invalid site count');g.bindTexture(g.TEXTURE_2D_ARRAY,atlas);g.texStorage3D(g.TEXTURE_2D_ARRAY,levels.length,g.RGBA16F,...levels[0],np);
  if(active){
-  const u=new URL(d.bin,base);u.searchParams.set('v','r21curb');assert(u.origin===location.origin,'expected local radiance data');const r=await fetch(u);assert(r.ok,'capture unavailable');let a=await r.arrayBuffer();
+  const u=new URL(d.bin,base);u.searchParams.set('v','r24phys');assert(u.origin===location.origin,'expected local radiance data');const r=await fetch(u);assert(r.ok,'capture unavailable');let a=await r.arrayBuffer();
   const hash=async b=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',b)),v=>v.toString(16).padStart(2,'0')).join('');
   if(new Uint8Array(a)[0]===31){assert(await hash(a)===d.sha256,'radiance compressed SHA mismatch');a=await new Response(new Blob([a]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();}
   if(d.rawHash)assert(await hash(a)===d.rawHash,'radiance decoded SHA mismatch');

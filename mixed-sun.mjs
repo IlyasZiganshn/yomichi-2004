@@ -8,6 +8,7 @@ vec2 yMixedSun(vec3 P,vec3 geom){
  if(textureSize(${atlas},0).z<6||P.y<-.30||P.y>.80||geom.y<.79)return vec2(1.,0.);
  vec2 u=vec2((P.z-4.)/32.,(P.x-8.)/60.);vec2 dx=vec2(gx.y/32.,gx.x/60.),dy=vec2(gy.y/32.,gy.x/60.);int layer=4;
  if(min(u.x,u.y)<=0.||max(u.x,u.y)>=1.){u=(P.xz+vec2(23.,74.))/vec2(38.,39.);dx=gx/vec2(38.,39.);dy=gy/vec2(38.,39.);layer=5;}
+ if(layer==5&&(min(u.x,u.y)<=0.||max(u.x,u.y)>=1.)&&textureSize(${atlas},0).z>=7){u=vec2((P.z-14.)/46.5,(P.x+46.)/61.5);dx=vec2(gx.y/46.5,gx.x/61.5);dy=vec2(gy.y/46.5,gy.x/61.5);layer=6;}
  vec2 wh=vec2(textureSize(${atlas},0).xy);
  vec2 e=min(u,1.-u)*wh;float edge=smoothstep(1.25,4.,min(e.x,e.y));if(edge<=0.)return vec2(1.,0.);
  vec2 p=u*wh-.5,F=fract(p);ivec2 at=ivec2(floor(p));float sum=0.,value=0.;
