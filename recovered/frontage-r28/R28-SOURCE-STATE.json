@@ -24,5 +24,11 @@
       "newTransferBytes": 1915950
     }
   },
-  "scope": "Actual source diagnostic, exact source map and geometry; full fresh three modes and direct sun must be computed before QA/publication."
+  "scope": "Actual source 4467831 faces; preflight native memory bound 1259.32MiB and all 236 exact existing sites physically validated, zero relocation. Updated 4.5M hard face limit retains 1536MiB memory guard. Full transport pending.",
+  "physicalProbeCount": 236,
+  "probeRelocations": [],
+  "scoutMinimumFirstHitRatio": 0.832424,
+  "scoutMaximumNearHitRatio": 0.177083,
+  "nativeFaceLimit": 4500000,
+  "memoryBudgetLimitMiB": 1536
 }
