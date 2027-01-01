@@ -1,0 +1,118 @@
+{
+  "sourcePlanSHA256": "6407f7c7092df62486044c17094b3651bc63e95a9da28714f8d6b1a733709291",
+  "newTriangles": 924,
+  "components": {
+    "individual concrete footing": 48,
+    "graded timber post": 48,
+    "chamfered protective post cap": 48,
+    "individual cedar slat": 564,
+    "rear structural rail": 96,
+    "gate leaf stile": 48,
+    "gate hinge strap": 48,
+    "worn gate pull": 24
+  },
+  "bounds": [
+    [
+      -39.834999084472656,
+      -0.08213401585817337,
+      17.565000534057617
+    ],
+    [
+      -34.46500015258789,
+      1.4130150079727173,
+      17.735000610351562
+    ]
+  ],
+  "rawSHA256": "1f011e39406fb645fbe0848f9a201a441dec99ae69b021c4dde14a9a4d276849",
+  "gzipSHA256": "69e59a71e663624da3ca85fb33c48435a5901f646b8a0476aab129fcb087c9a3",
+  "rawBytes": 149940,
+  "gzipBytes": 18728,
+  "proposedColliders": [
+    [
+      -39.75,
+      17.65,
+      0.17,
+      0.17,
+      1.42,
+      0.012014993543691385,
+      "private timber fence post"
+    ],
+    [
+      -38.42,
+      17.65,
+      0.17,
+      0.17,
+      1.42,
+      -0.01989295509101936,
+      "private timber fence post"
+    ],
+    [
+      -36.49,
+      17.65,
+      0.17,
+      0.17,
+      1.42,
+      -0.06621347248185822,
+      "private timber fence post"
+    ],
+    [
+      -34.55,
+      17.65,
+      0.17,
+      0.17,
+      1.42,
+      -0.048500001430511475,
+      "private timber fence post"
+    ],
+    [
+      -39.085,
+      17.65,
+      1.225999999999999,
+      0.108,
+      1.17,
+      0.13076746472504383,
+      "private cedar screen"
+    ],
+    [
+      -37.917500000000004,
+      17.65,
+      0.9010000000000034,
+      0.108,
+      1.17,
+      0.09885951608992874,
+      "closed private cedar gate"
+    ],
+    [
+      -36.9925,
+      17.65,
+      0.9009999999999962,
+      0.108,
+      1.17,
+      0.09885951608992874,
+      "closed private cedar gate"
+    ],
+    [
+      -35.519999999999996,
+      17.65,
+      1.8360000000000056,
+      0.108,
+      1.17,
+      0.07149999856948852,
+      "private cedar screen"
+    ]
+  ],
+  "placement": {
+    "model": "west-private-frontage",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ]
+  },
+  "scope": "offline geometry anchored to source terrain, not admitted navigation; exact intersection and final route/visual validation required"
+}

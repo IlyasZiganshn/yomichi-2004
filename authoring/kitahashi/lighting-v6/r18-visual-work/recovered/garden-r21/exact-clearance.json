@@ -1,0 +1,8 @@
+{
+  "sourceStrictFootingContacts": 34,
+  "unclassified": 0,
+  "routeMeshBroadIntersectingTriangles": 0,
+  "minimumConservativeXZGapM": 0.5013602125940856,
+  "routeMesh": "junction8-street-links.glb",
+  "scope": "actual fence model/source ground anchors and exact road separation; installation and visible route acceptance pending"
+}

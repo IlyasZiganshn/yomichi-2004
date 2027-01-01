@@ -1,0 +1,57 @@
+{
+  "status": "offline candidate supersedes junction3 in west: actual old byway collision x-34.5..-42; re-routed along physical frontage to flat existing asphalt x-26,z18.2 after rejected 4\u20137. 3 links total 93.82m 26470 triangles, all physical sampled source no top intersections, 2793 buried ground and 33 low side joins min3.63mm below own edge, no cross-link overlaps, slopes \u226412%, terminal lips\u22648.99mm. New wood private frontage separately audited. Navigation, complete visible boundaries, source physical light and actual gameplay pending.",
+  "files": {
+    "grade_junction8.py": {
+      "sha256": "00b5cc7ef87439c23bd367e1bc2df6def183897ae5477e5438037c21b305235e",
+      "bytes": 13592
+    },
+    "byway_realign3.py": {
+      "sha256": "e6a8c003e3d03b1b68a3d938581f2792a616a3c26c1c4c61d04b74fc9a370b54",
+      "bytes": 754
+    },
+    "byway-realign3.json": {
+      "sha256": "1155097c418eb7a2f9dbcb449d1f0ce6530af022519f38ad033ffeaba434e37a",
+      "bytes": 1140
+    },
+    "junction8-grade-receipt.json.gz": {
+      "sha256": "1720f77633e3efb8457cde2afbbb7368c2a55be15fe9b7ad8b149bfa0feb0b86",
+      "bytes": 143892
+    },
+    "junction8-street-links.glb.gz": {
+      "sha256": "b6fd53ba1f01b26a2b7312355af464dfcbeaf1ecd831b210715f1b8010eaa6c6",
+      "bytes": 792812
+    },
+    "junction_overlap8.py": {
+      "sha256": "f97c614f84899c85c6383f3df4874eb465ff715ef771adaa217782b2fc9f22fc",
+      "bytes": 2385
+    },
+    "junction8-overlap.json": {
+      "sha256": "043cf688c1079e50c87c6005a09e05fe3fd3ca059eecc435f7dd73ac408f3235",
+      "bytes": 628
+    },
+    "source_exact_cross8.py": {
+      "sha256": "1c20ae65917a840cf217380a1fa9f87d3c52d2b0362fd1ad98312d7adec67277",
+      "bytes": 4756
+    },
+    "junction8-source-crossings.json.gz": {
+      "sha256": "11848575e67a2f9d969630bc6daab19da262dfc9544a16ea1a75c9926411befc",
+      "bytes": 121980
+    },
+    "return_contacts8.py": {
+      "sha256": "2ee1a6d6f1347aed4428f052474f527e9d7ce52cb6cd8e77a59ac00aa4714666",
+      "bytes": 1693
+    },
+    "return-contact-audit8.json": {
+      "sha256": "792248d8a64bcb494bed8300d2023f380906c42c0855a03cfb9e7b56a3dffc6a",
+      "bytes": 24855
+    },
+    "route_connectivity.py": {
+      "sha256": "2f02cb0cd82766357097de3070aba40f879519659dd42c2e0c34a4c2f9d59a95",
+      "bytes": 3299
+    },
+    "route-connectivity.json": {
+      "sha256": "9a0874c340a6e5ed8b63f819e6fa99666939c3f95b61e1e234057ad158ee135b",
+      "bytes": 279335
+    }
+  }
+}

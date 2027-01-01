@@ -1,0 +1,48 @@
+{
+  "source": "Actual western byway centre intersects visible horizon-west model between x~-34.5 and -42, loop endpoint shifted to clear source location. This source-backed realignment is candidate; must model actual road and lot edges, audit joins and source faces.",
+  "route": {
+    "inputEndpoints": [
+      [
+        -29.25,
+        18.5
+      ],
+      [
+        -41.275,
+        19.175
+      ]
+    ],
+    "actualEndpoints": [
+      [
+        -29.275000000000006,
+        18.57499999999999
+      ],
+      [
+        -41.275000000000006,
+        19.174999999999997
+      ]
+    ],
+    "clearanceM": 1.45,
+    "minSampledClearanceM": 1.7999999999999998,
+    "lengthM": 13.137494866844527,
+    "worldPoints": [
+      [
+        -29.275000000000006,
+        18.57499999999999
+      ],
+      [
+        -33.925,
+        21.27499999999999
+      ],
+      [
+        -36.775000000000006,
+        19.77499999999999
+      ],
+      [
+        -41.275000000000006,
+        19.174999999999997
+      ]
+    ],
+    "pathCells": 81,
+    "status": "planning candidate only; must model road surfaces, lot boundaries and real colliders; not runtime proof"
+  }
+}

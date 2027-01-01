@@ -1,0 +1,57 @@
+{
+  "numErrors": 0,
+  "numWarnings": 0,
+  "numInfos": 8,
+  "numHints": 0,
+  "messages": [
+    {
+      "code": "URI_GLB",
+      "message": "URI is used in GLB container.",
+      "severity": 2,
+      "pointer": "/images/0/uri"
+    },
+    {
+      "code": "URI_GLB",
+      "message": "URI is used in GLB container.",
+      "severity": 2,
+      "pointer": "/images/1/uri"
+    },
+    {
+      "code": "URI_GLB",
+      "message": "URI is used in GLB container.",
+      "severity": 2,
+      "pointer": "/images/2/uri"
+    },
+    {
+      "code": "URI_GLB",
+      "message": "URI is used in GLB container.",
+      "severity": 2,
+      "pointer": "/images/3/uri"
+    },
+    {
+      "code": "URI_GLB",
+      "message": "URI is used in GLB container.",
+      "severity": 2,
+      "pointer": "/images/4/uri"
+    },
+    {
+      "code": "URI_GLB",
+      "message": "URI is used in GLB container.",
+      "severity": 2,
+      "pointer": "/images/5/uri"
+    },
+    {
+      "code": "UNUSED_MESH_TANGENT",
+      "message": "Tangents are not used because the material has no normal texture.",
+      "severity": 2,
+      "pointer": "/meshes/0/primitives/2/attributes/TANGENT"
+    },
+    {
+      "code": "UNUSED_OBJECT",
+      "message": "This object may be unused.",
+      "severity": 2,
+      "pointer": "/meshes/0/primitives/2/attributes/TEXCOORD_0"
+    }
+  ],
+  "truncated": false
+}
