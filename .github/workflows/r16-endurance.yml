@@ -1,4 +1,4 @@
-name: R19b verified sky binding ordinary ten-minute walk
+name: R20 glass and north detail ordinary ten-minute walk
 on:
   push:
     branches: ['qa/r16-d3d11']
@@ -14,7 +14,7 @@ jobs:
         run: git config --global core.autocrlf false
       - uses: actions/checkout@v4
         with:
-          ref: b8c3ba7eeb3c78b6f71ab07a4cdf38e4e6716f10
+          ref: a696c15bd8df3ef2b4a9340563fa7ae542061922
           fetch-depth: 1
           persist-credentials: false
       - uses: actions/setup-python@v5
@@ -54,7 +54,7 @@ jobs:
               page.wait_for_function("typeof __qaReadAudio==='function' && __qaReadAudio().player && __qaReadAudio().state==='running' && __qaReadAudio().walkSeconds>0 && document.querySelector('#cover').hidden",timeout=120000)
               def read():return page.evaluate("""()=>({player:__qaReadAudio().player,playing:document.querySelector('#cover').hidden&&!document.hidden,loss:window.__loss.slice(),walkSeconds:__qaReadAudio().walkSeconds,ready:__qaReadAudio().ready,expected:__qaReadAudio().expected})""")
               def delta(a,b):return (a-b+math.pi)%(2*math.pi)-math.pi
-              goals=[(21,23.95),(54,23.95),(32,23.95),(12,23.95),(1,23.95),(1,8),(1,-12),(1,8),(1,23.95),(40,23.95)]
+              goals=[(21,23.95),(54,23.95),(32,23.95),(12,23.95),(1,23.95),(1,8),(0,3.8),(0,-3.2),(1,-12),(0,-3.2),(0,3.8),(1,8),(1,23.95),(40,23.95)]
               held=set()
               def keys(wanted):
                   global held
@@ -67,7 +67,8 @@ jobs:
                   s=read();pos=s['player'];assert s['playing'] and not s['loss'],s
                   moved+=math.hypot(pos['x']-prev['x'],pos['z']-prev['z']);prev=pos
                   gx,gz=goals[goal%len(goals)];dist=math.hypot(gx-pos['x'],gz-pos['z'])
-                  if dist<1.35:
+                  threshold=.42 if gx==0 and gz in (3.8,-3.2) else 1.35
+                  if dist<threshold:
                       passed.append([goal,gx,gz,round(time.monotonic()-begin,2)])
                       goal+=1;gx,gz=goals[goal%len(goals)]
                   target=math.atan2(gx-pos['x'],-(gz-pos['z']));err=delta(target,pos['yaw'])

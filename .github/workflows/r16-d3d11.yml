@@ -1,4 +1,4 @@
-name: R19b verified sky binding D3D11 regression
+name: R20 glass and north detail D3D11 regression
 on:
   push:
     branches: ['qa/r16-d3d11']
@@ -14,13 +14,13 @@ jobs:
       matrix:
         include:
           - label: day
-            ref: b8c3ba7eeb3c78b6f71ab07a4cdf38e4e6716f10
+            ref: a696c15bd8df3ef2b4a9340563fa7ae542061922
             mode: ''
           - label: evening
-            ref: b8c3ba7eeb3c78b6f71ab07a4cdf38e4e6716f10
+            ref: a696c15bd8df3ef2b4a9340563fa7ae542061922
             mode: evening/
           - label: night
-            ref: b8c3ba7eeb3c78b6f71ab07a4cdf38e4e6716f10
+            ref: a696c15bd8df3ef2b4a9340563fa7ae542061922
             mode: night/
     steps:
       - name: Preserve exact published bytes on Windows
