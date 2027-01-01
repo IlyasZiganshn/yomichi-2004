@@ -1,0 +1,9 @@
+{
+  "stage": "d94cd303a03064970159681c479ae90744354dd0",
+  "branch": "recovery/r20-glass-north-unbaked",
+  "registrySHA256": "57ff2bba271313962599527a4c5db8839446777826e319f8eef8bead5a49cf91",
+  "physicalDayGeometryDigest": "b74efc90e51cae64a5cab096879c404e9a637c16596d5f5b5f7fe40d63294fcd",
+  "dayProbeStatus": "PASS, contact still pending",
+  "directDayEveningStatus": "both source-bound maps verified, 62,428,128 rays each; no lost ground receivers",
+  "status": "not a playable release; apply day contact and all other fresh modes then real QA"
+}

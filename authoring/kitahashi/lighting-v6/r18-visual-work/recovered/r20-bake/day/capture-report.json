@@ -1,0 +1,53 @@
+{
+  "geometryDigest": "b74efc90e51cae64a5cab096879c404e9a637c16596d5f5b5f7fe40d63294fcd",
+  "canonicalGeometry": "1150b59fe097933787a0e8f8b9beb14105882e879c498a3a3ca4cfe62339b5e5",
+  "lightingProfile": {
+    "sourceSHA256": "4658d2ea090c6d2261b825e6b79baa2d95c9cedf8bbd3a176a1d487d90655a2e",
+    "kind": "day",
+    "solarDirection": [
+      -0.5919413022675578,
+      0.7631466064581747,
+      0.2592542221857912
+    ],
+    "solarEoverPi": [
+      3.791770896,
+      3.4980663,
+      2.849058445
+    ],
+    "solarDiskRadiusRad": 0.00464257581,
+    "radianceScale": 1,
+    "skyAngularSHA256": "fd261ba2928a3cef7e5893105d492d4984244625e5125b78e705f7b4d068e539",
+    "skyDisplaySHA256": "b57bcfc9a4d536daa19a889cbd886b87304159721cfd0bad9dafb3edf2e99c67",
+    "nativeWireSHA256": "0897719624bdd690f0a6ad4ecc615d41455648fff1edda9aa70d4735aa686a9c"
+  },
+  "triangles": 3721702,
+  "models": 152,
+  "instances": 635,
+  "materials": 1543,
+  "imageMaps": 752,
+  "positions": 160,
+  "resolution": [
+    64,
+    32
+  ],
+  "samples": 64,
+  "primaryPaths": 20971520,
+  "traceSeconds": 191.69,
+  "threads": 5,
+  "memoryBudget": {
+    "faces": 3721702,
+    "estimatedNativeMiB": 1097.3000392913818,
+    "availableMemoryMiB": 8896.99609375
+  },
+  "directVsSH_absP95": 0.0187996089956112,
+  "maxRawRadiance": 132.2089080810547,
+  "sourceLockSHA256": "6ac36c7cb8193ef7c2bdd43c47ae224a98682b1a75ef3b13e517d91623b8f8b5",
+  "captureInputSHA256": "f6938ad90e15172a38c50081a139d944669221601ca5b31386dc1b20148daa9a",
+  "solverSHA256": "4633b25583a0e461243af52610a88075eba88dcbf7ed473421841867919f6ddc",
+  "profileEmitterAudit": [],
+  "sha256": {
+    "irradiance.json": "13377e6d81476643eb7c3f2c3ae8ba3628f85341936f03af8b015b4c97bdc1ed",
+    "reflections.json": "7cde7777dd71b1aba45b04545ffc0b56e0b3badac910cc63a5e4dff656f5de94",
+    "reflections.bin.gz": "932763cc76e9fc336e3341f06725574dcfaefbd86dc6e9611190742687e9f516"
+  }
+}
