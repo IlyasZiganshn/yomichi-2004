@@ -1,0 +1,28 @@
+{
+  "parentPublic": "c9b91696458b7a91a01a6283a5f51f06c8e575a3",
+  "sourceCommit": "cd5950a95268c269bfa25776fed371cac3ecbacd",
+  "sourceBranch": "recovery/r28-integrated-source",
+  "sourceFaces": 4467831,
+  "sourceMaterials": 1594,
+  "maps": 771,
+  "dayInputDigest": "89532d199b430cf33df8d3a9f5f57e217627da6946e35f97add97441fe77797c",
+  "dayCanonicalGeometry": "59140a7c484f1df7d9ee322add3e220d7eeb3e790de27d2e98c362cf988454e9",
+  "boundedNativeBudgetMiB": 1259.317904472351,
+  "modelSHA256": {
+    "horizon-west": {
+      "oldSourceSHA256": "6eae3047d0e2b60d2d67ec99a7371794c42acd27de7b8ae5e4443b69907d8e47",
+      "newSourceSHA256": "8e606cc5cd40222ec91b533373ff62e6a0e4e80138c37d34cb8e905367efce16",
+      "allBinaryGeometryExact": true,
+      "newDecodedBytes": 34047164,
+      "newTransferBytes": 3686641
+    },
+    "horizon-southwest": {
+      "oldSourceSHA256": "4f31a9c27718466efa53702e8b2c46bdd07de57466a93620675ff29980536f1a",
+      "newSourceSHA256": "56b651273977aaf782f88934f21778407f5569c7aee68577468204982b07ab94",
+      "allBinaryGeometryExact": true,
+      "newDecodedBytes": 17529368,
+      "newTransferBytes": 1915950
+    }
+  },
+  "scope": "Actual source diagnostic, exact source map and geometry; full fresh three modes and direct sun must be computed before QA/publication."
+}
