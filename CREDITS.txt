@@ -55,3 +55,5 @@ imports/credits/HOSHINO-CREDITS.txt
 Physical sky provenance, catalogue and attribution: SKY-SOURCES.md
 
 R14 renewed facades and shop reconstruction: imports/credits/FACADE-R14-CREDITS.txt
+
+R15: physically assigned plaster, cedar, boards, kawara and inset window materials replace the blurry scanned facade collage of the eight surveyed Kyoto housing groups. No source photo facade images stretched on walls. Original survey geometry, positions, colliders and original asset attribution retained. Shared material maps derived from publicly released Poly Haven CC0 scans; exact image SHA-256 is verified by the loader.

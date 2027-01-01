@@ -67,8 +67,17 @@ export async function loadGLTF(g,modelURL,surfaces,precalc=null,expectedSourceSh
     const u=[0,1,2].map(k=>pos[b+k]-pos[a+k]),v=[0,1,2].map(k=>pos[c+k]-pos[a+k]),k=[u[1]*v[2]-u[2]*v[1],u[2]*v[0]-u[0]*v[2],u[0]*v[1]-u[1]*v[0]];
     for(let i of [a,b,c])for(let t=0;t<3;t++)n[i+t]+=k[t];}
    for(let i=0;i<n.length;i+=3){let v=Math.hypot(n[i],n[i+1],n[i+2])||1;n[i]/=v;n[i+1]/=v;n[i+2]/=v;}return n;}
+ async function loadExternalImage(im){
+  const url=local(im.uri,modelURL),r=await get(url),name=new URL(url).pathname.split('/').pop();
+  if(!new URL(url).pathname.includes('/facade-model-maps/'))return r.blob();
+  const id=im.extras?.yomichiRaster?.id;
+  if(!id||!(/^[a-f0-9]{64}$/.test(id))||name!==id+'.jpg')throw Error('Invalid shared facade image identity '+url);
+  const a=await r.arrayBuffer(),h=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',a)),v=>v.toString(16).padStart(2,'0')).join('');
+  if(h!==id)throw Error('Shared facade image hash mismatch '+url);
+  return new Blob([a],{type:im.mimeType||'image/jpeg'});
+ }
  const imgPromises=new Map();
- function imageBlob(i){if(!imgPromises.has(i))imgPromises.set(i,(async()=>{const im=d.images[i];return im.uri?(im.extras?.yomichiFallback?verifiedFallbackImage(local(im.uri,modelURL),im.extras.yomichiFallback):(await get(local(im.uri,modelURL))).blob()):new Blob([viewBytes(im.bufferView)],{type:im.mimeType});})());return imgPromises.get(i);}
+ function imageBlob(i){if(!imgPromises.has(i))imgPromises.set(i,(async()=>{const im=d.images[i];return im.uri?(im.extras?.yomichiFallback?verifiedFallbackImage(local(im.uri,modelURL),im.extras.yomichiFallback):loadExternalImage(im)):new Blob([viewBytes(im.bufferView)],{type:im.mimeType});})());return imgPromises.get(i);}
  async function texture(info,role){
   const isSrgb=role==='s';
   if(!info)return null;const tex=d.textures[info.index],i=tex.extensions?.EXT_texture_webp?.source??tex.source,sam=d.samplers?.[tex.sampler]||{};
