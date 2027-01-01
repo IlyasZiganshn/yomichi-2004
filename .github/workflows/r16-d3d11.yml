@@ -1,4 +1,4 @@
-name: R20 glass and north detail D3D11 regression
+name: R21 native concrete side return D3D11 regression
 on:
   push:
     branches: ['qa/r16-d3d11']
@@ -14,13 +14,13 @@ jobs:
       matrix:
         include:
           - label: day
-            ref: a696c15bd8df3ef2b4a9340563fa7ae542061922
+            ref: 2bdab4d822e88bfb04467eda061d5da7bac3fccb
             mode: ''
           - label: evening
-            ref: a696c15bd8df3ef2b4a9340563fa7ae542061922
+            ref: 2bdab4d822e88bfb04467eda061d5da7bac3fccb
             mode: evening/
           - label: night
-            ref: a696c15bd8df3ef2b4a9340563fa7ae542061922
+            ref: 2bdab4d822e88bfb04467eda061d5da7bac3fccb
             mode: night/
     steps:
       - name: Preserve exact published bytes on Windows

@@ -1,4 +1,4 @@
-name: R20 glass and north detail ordinary ten-minute walk
+name: R21 native concrete side return ordinary ten-minute walk
 on:
   push:
     branches: ['qa/r16-d3d11']
@@ -14,7 +14,7 @@ jobs:
         run: git config --global core.autocrlf false
       - uses: actions/checkout@v4
         with:
-          ref: a696c15bd8df3ef2b4a9340563fa7ae542061922
+          ref: 2bdab4d822e88bfb04467eda061d5da7bac3fccb
           fetch-depth: 1
           persist-credentials: false
       - uses: actions/setup-python@v5
