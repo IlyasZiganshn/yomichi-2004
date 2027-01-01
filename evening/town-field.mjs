@@ -93,7 +93,7 @@ export async function createTownField(g,base,irr){
  let atlas=g.createTexture(),grid=g.createTexture(),gridLo=[-32,-2,-82],cell=[2.,2.,2.],dims=[53,10,66],levels=d?.levels||[[1,1]],np=active?p.length:1;
  assert(np>=1&&np<=252&&np<=g.getParameter(g.MAX_ARRAY_TEXTURE_LAYERS),'invalid site count');g.bindTexture(g.TEXTURE_2D_ARRAY,atlas);g.texStorage3D(g.TEXTURE_2D_ARRAY,levels.length,g.RGBA16F,...levels[0],np);
  if(active){
-  const u=new URL(d.bin,base);u.searchParams.set('v','r17');assert(u.origin===location.origin,'expected local radiance data');const r=await fetch(u);assert(r.ok,'capture unavailable');let a=await r.arrayBuffer();
+  const u=new URL(d.bin,base);u.searchParams.set('v','r19visual');assert(u.origin===location.origin,'expected local radiance data');const r=await fetch(u);assert(r.ok,'capture unavailable');let a=await r.arrayBuffer();
   const hash=async b=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',b)),v=>v.toString(16).padStart(2,'0')).join('');
   if(new Uint8Array(a)[0]===31){assert(await hash(a)===d.sha256,'radiance compressed SHA mismatch');a=await new Response(new Blob([a]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();}
   if(d.rawHash)assert(await hash(a)===d.rawHash,'radiance decoded SHA mismatch');

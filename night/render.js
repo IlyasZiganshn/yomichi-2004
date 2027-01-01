@@ -4,7 +4,7 @@ import {PROFILE} from './lighting-profile.mjs';
 import {mixedSunGLSL} from './mixed-sun.mjs';
 import {frameTiming} from './frame-timing.mjs';
 import {createDayRoad,roadGLSL} from './day-road.mjs?v=r16';
-import {createImportsRenderer, importedShadowGLSL} from './imports-render.mjs?v=r17';
+import {createImportsRenderer, importedShadowGLSL} from './imports-render.mjs?v=r19visual';
 import {createCrossingRenderer,dynamicShadowGLSL} from './crossing-render.js?v=r12';
 import {packets}from './chunks.js?v=kosen16';
 import {loadKosenMask} from '../kosen-static.mjs?v=kosen16';

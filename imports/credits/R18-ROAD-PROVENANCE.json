@@ -1,0 +1,308 @@
+{
+  "scope": "R18 district-road material and UV source repair; no changed geometry",
+  "license": "CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/",
+  "nativeInputSources": {
+    "sources": [
+      {
+        "id": "asphalt_04",
+        "author": "Jenelle van Heerden, Sergej Majboroda",
+        "license": "CC0 1.0 Universal",
+        "url": "https://polyhaven.com/a/asphalt_04",
+        "real_width_metres": 4.0,
+        "source": [
+          {
+            "channel": "Diffuse",
+            "size": 3999385,
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_04/asphalt_04_diff_2k.jpg",
+            "md5": "a9c6f84cfd568368607898351fce9b51",
+            "sha256": "e02ac16d23ea97008c2507cf58bfad7c18a3b5933b5bdea14f7f90f33a784976"
+          },
+          {
+            "channel": "nor_gl",
+            "size": 4581129,
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_04/asphalt_04_nor_gl_2k.jpg",
+            "md5": "7c908104ea09ed7749d287a85bdae485",
+            "sha256": "16ab393a8e9135ff1f30545bc0bc46b7b7f79da8db881bcb0da22cd12d528257"
+          },
+          {
+            "channel": "Rough",
+            "size": 2281861,
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_04/asphalt_04_rough_2k.jpg",
+            "md5": "804e7744df23ce11b2936d1c657dd1a6",
+            "sha256": "4a5090564b400e481af564f97e2f8ba0db820a61f6b2d50d0cfe92160a7161ab"
+          }
+        ]
+      },
+      {
+        "id": "asphalt_02",
+        "author": "Rob Tuytel",
+        "license": "CC0 1.0 Universal",
+        "url": "https://polyhaven.com/a/asphalt_02",
+        "real_width_metres": 3.0,
+        "source": [
+          {
+            "channel": "Diffuse",
+            "size": 3075676,
+            "md5": "336af399fd98a39ab986d8b3bf73b4ff",
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_02/asphalt_02_diff_2k.jpg",
+            "sha256": "28f5ba8690553f192c0e5e1a5ff40f34765b4b93f4cc7059b1a3e9c795b6c28c"
+          },
+          {
+            "channel": "nor_gl",
+            "size": 4943950,
+            "md5": "77ebd1cc0b020ccaa1c6b58f103d1f75",
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_02/asphalt_02_nor_gl_2k.jpg",
+            "sha256": "ffe49db71a0fd34c1e259625df66a302a237597d6ef655307987ec4e45bc6f21"
+          },
+          {
+            "channel": "Rough",
+            "size": 2230457,
+            "md5": "6fe669ab38640ef2009d6a28d1ad5ee9",
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_02/asphalt_02_rough_2k.jpg",
+            "sha256": "b9a516b61b7040a9245ac206642d5f767ad9589a0169c4a1668221429e8a998c"
+          }
+        ]
+      }
+    ],
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "notes": "Area resampled from 2k to 1k, normal vectors renormalized, roughness packed with XY. Ages/utility reinstatements authored separately in world space. Attribution is courtesy; all source scans CC0."
+  },
+  "nativeInputFiles": [
+    {
+      "file": "surface0-color.webp",
+      "sha256": "3bedf0a1530f6e97e7f16cfbba78a2a5ae7a56feb1c28b4d26d0ea72f6e4c5e9"
+    },
+    {
+      "file": "surface0-nrough.webp",
+      "sha256": "db86882e600a275dae8aac468afd06d3e2f1e5012cd643347e9e1051181b1a71"
+    },
+    {
+      "file": "surface1-color.webp",
+      "sha256": "de272988f9805dca8a02d198cbb026c2e77eff3242e800c5d855092bd775c721"
+    },
+    {
+      "file": "surface1-nrough.webp",
+      "sha256": "512ef91a9d1c71f31b41f09cee2b2b606940bc22aed882e28479354be338721d"
+    }
+  ],
+  "concreteSources": [
+    {
+      "id": "brushed_concrete_2",
+      "author": "Dimitrios Savva (photography), Dario Barresi (processing)",
+      "widthMetres": 2.5,
+      "license": "CC0",
+      "assetURL": "https://polyhaven.com/a/brushed_concrete_2",
+      "channels": [
+        {
+          "role": "diff",
+          "file": "brushed_concrete_2_diff_2k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brushed_concrete_2/brushed_concrete_2_diff_2k.jpg",
+          "sha256": "4bc03d76fcc2a706ebb040e6bbc124a2b4b2dfe8c83c3fa14faaddaa0d24f12e",
+          "bytes": 3058351
+        },
+        {
+          "role": "nor_gl",
+          "file": "brushed_concrete_2_nor_gl_2k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brushed_concrete_2/brushed_concrete_2_nor_gl_2k.jpg",
+          "sha256": "829095e5e7b78ea711bd05ef616a6096347bc22bbe662c0772944f7809154f18",
+          "bytes": 3628754
+        },
+        {
+          "role": "arm",
+          "file": "brushed_concrete_2_arm_2k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brushed_concrete_2/brushed_concrete_2_arm_2k.jpg",
+          "sha256": "753cf9521485fd187398a4de1f27c66b7a4c3626adb1947a50ebaa93c5f510fe",
+          "bytes": 3391141
+        }
+      ]
+    },
+    {
+      "id": "gravel_concrete_04",
+      "author": "Dimitrios Savva",
+      "widthMetres": 2.0,
+      "license": "CC0",
+      "assetURL": "https://polyhaven.com/a/gravel_concrete_04",
+      "channels": [
+        {
+          "role": "diff",
+          "file": "gravel_concrete_04_diff_2k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_concrete_04/gravel_concrete_04_diff_2k.jpg",
+          "sha256": "43e06b21376c1a470fd85065a86a25e8fd3edc05bffab007b032b6e3bbbed738",
+          "bytes": 3572430
+        },
+        {
+          "role": "nor_gl",
+          "file": "gravel_concrete_04_nor_gl_2k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_concrete_04/gravel_concrete_04_nor_gl_2k.jpg",
+          "sha256": "6cb627fac55b3f30b9663f38d89a0a906f3623a711fa2a4f5d143562327d9f33",
+          "bytes": 5225464
+        },
+        {
+          "role": "arm",
+          "file": "gravel_concrete_04_arm_2k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_concrete_04/gravel_concrete_04_arm_2k.jpg",
+          "sha256": "4b2cc558cbc0de813dc3cc1c51aaa0ef49f34e60a05cf16f300f105ab63e5988",
+          "bytes": 3742112
+        }
+      ]
+    }
+  ],
+  "outputMaps": {
+    "Poly Haven asphalt_04 metric aged aggregate diffuse": {
+      "file": "d2c4f60bab4c03a31dfac221f8a764a7ad089997f642dc9b5e47da00e4dd6aa5.jpg",
+      "dims": [
+        1024,
+        1024
+      ],
+      "image": 12,
+      "texture": 12,
+      "bytes": 595501,
+      "expectedUri": "../facade-model-maps/d2c4f60bab4c03a31dfac221f8a764a7ad089997f642dc9b5e47da00e4dd6aa5.jpg",
+      "decodedMode": "RGB",
+      "packedRefs": "intentionally empty for exact SHA-verified runtime fallback; page packer may reencode but must compute real role/mip records"
+    },
+    "Poly Haven asphalt_04 metric aged aggregate normal GL": {
+      "file": "eb4f5c0188fff58301847c2469d68c60610aafe9a265c4bce5b6d3987da85e9b.jpg",
+      "dims": [
+        1024,
+        1024
+      ],
+      "image": 13,
+      "texture": 13,
+      "bytes": 1044449,
+      "expectedUri": "../facade-model-maps/eb4f5c0188fff58301847c2469d68c60610aafe9a265c4bce5b6d3987da85e9b.jpg",
+      "decodedMode": "RGB",
+      "packedRefs": "intentionally empty for exact SHA-verified runtime fallback; page packer may reencode but must compute real role/mip records"
+    },
+    "Poly Haven asphalt_04 metric aged aggregate dielectric roughness": {
+      "file": "9438a50ef02a2fc57da76c165233b39bff19dab397f6fca7b36739771866988a.jpg",
+      "dims": [
+        1024,
+        1024
+      ],
+      "image": 14,
+      "texture": 14,
+      "bytes": 291173,
+      "expectedUri": "../facade-model-maps/9438a50ef02a2fc57da76c165233b39bff19dab397f6fca7b36739771866988a.jpg",
+      "decodedMode": "RGB",
+      "packedRefs": "intentionally empty for exact SHA-verified runtime fallback; page packer may reencode but must compute real role/mip records"
+    },
+    "Poly Haven asphalt_02 metric reinstatement diffuse": {
+      "file": "5f31e8d1d92432193b3016f7973ac250ce98e0bffad47ecb58263b1d268b21f3.jpg",
+      "dims": [
+        1024,
+        1024
+      ],
+      "image": 15,
+      "texture": 15,
+      "bytes": 737868,
+      "expectedUri": "../facade-model-maps/5f31e8d1d92432193b3016f7973ac250ce98e0bffad47ecb58263b1d268b21f3.jpg",
+      "decodedMode": "RGB",
+      "packedRefs": "intentionally empty for exact SHA-verified runtime fallback; page packer may reencode but must compute real role/mip records"
+    },
+    "Poly Haven asphalt_02 metric reinstatement normal GL": {
+      "file": "f691fa0bfee0fdcb8173248cd17c5a23e57ca2cf62abfceb095cb8599340f1c1.jpg",
+      "dims": [
+        1024,
+        1024
+      ],
+      "image": 16,
+      "texture": 16,
+      "bytes": 1400781,
+      "expectedUri": "../facade-model-maps/f691fa0bfee0fdcb8173248cd17c5a23e57ca2cf62abfceb095cb8599340f1c1.jpg",
+      "decodedMode": "RGB",
+      "packedRefs": "intentionally empty for exact SHA-verified runtime fallback; page packer may reencode but must compute real role/mip records"
+    },
+    "Poly Haven asphalt_02 metric reinstatement dielectric roughness": {
+      "file": "6af22f129424812e4efd38202fb78387180258d5db3d68f4a4fd458a1d59c71c.jpg",
+      "dims": [
+        1024,
+        1024
+      ],
+      "image": 17,
+      "texture": 17,
+      "bytes": 1186089,
+      "expectedUri": "../facade-model-maps/6af22f129424812e4efd38202fb78387180258d5db3d68f4a4fd458a1d59c71c.jpg",
+      "decodedMode": "RGB",
+      "packedRefs": "intentionally empty for exact SHA-verified runtime fallback; page packer may reencode but must compute real role/mip records"
+    },
+    "Poly Haven brushed_concrete_2 metric diffuse": {
+      "file": "f5b6771ad42fedf9ac93c127b602d58aca6cfce809605631e7cc76911599a42f.jpg",
+      "dims": [
+        1024,
+        1024
+      ],
+      "image": 18,
+      "texture": 18,
+      "bytes": 531728,
+      "expectedUri": "../facade-model-maps/f5b6771ad42fedf9ac93c127b602d58aca6cfce809605631e7cc76911599a42f.jpg",
+      "decodedMode": "RGB",
+      "packedRefs": "intentionally empty for exact SHA-verified runtime fallback; page packer may reencode but must compute real role/mip records"
+    },
+    "Poly Haven brushed_concrete_2 metric normal GL": {
+      "file": "f9ebea439aaabb657f4b9db78be5bec52edcd14fca86cbb68fa50e31130f7ae0.jpg",
+      "dims": [
+        1024,
+        1024
+      ],
+      "image": 19,
+      "texture": 19,
+      "bytes": 883435,
+      "expectedUri": "../facade-model-maps/f9ebea439aaabb657f4b9db78be5bec52edcd14fca86cbb68fa50e31130f7ae0.jpg",
+      "decodedMode": "RGB",
+      "packedRefs": "intentionally empty for exact SHA-verified runtime fallback; page packer may reencode but must compute real role/mip records"
+    },
+    "Poly Haven brushed_concrete_2 dielectric roughness": {
+      "file": "915c0dce02fa83c406f83b0d9b061b7da0e65b795c6f6baa4f9db0bc8db0fb2f.jpg",
+      "dims": [
+        1024,
+        1024
+      ],
+      "image": 20,
+      "texture": 20,
+      "bytes": 738398,
+      "expectedUri": "../facade-model-maps/915c0dce02fa83c406f83b0d9b061b7da0e65b795c6f6baa4f9db0bc8db0fb2f.jpg",
+      "decodedMode": "RGB",
+      "packedRefs": "intentionally empty for exact SHA-verified runtime fallback; page packer may reencode but must compute real role/mip records"
+    },
+    "Poly Haven gravel_concrete_04 metric diffuse": {
+      "file": "bdd284d48b12c1a35ae18e1964a3761c9bdbeb85b79c8641cb5251bd0c17e862.jpg",
+      "dims": [
+        1024,
+        1024
+      ],
+      "image": 21,
+      "texture": 21,
+      "bytes": 724060,
+      "expectedUri": "../facade-model-maps/bdd284d48b12c1a35ae18e1964a3761c9bdbeb85b79c8641cb5251bd0c17e862.jpg",
+      "decodedMode": "RGB",
+      "packedRefs": "intentionally empty for exact SHA-verified runtime fallback; page packer may reencode but must compute real role/mip records"
+    },
+    "Poly Haven gravel_concrete_04 metric normal GL": {
+      "file": "86511b15356eac357b4a58ab27f123144b65aa6657c129bcf20e3348ecbb3e0a.jpg",
+      "dims": [
+        1024,
+        1024
+      ],
+      "image": 22,
+      "texture": 22,
+      "bytes": 1519230,
+      "expectedUri": "../facade-model-maps/86511b15356eac357b4a58ab27f123144b65aa6657c129bcf20e3348ecbb3e0a.jpg",
+      "decodedMode": "RGB",
+      "packedRefs": "intentionally empty for exact SHA-verified runtime fallback; page packer may reencode but must compute real role/mip records"
+    },
+    "Poly Haven gravel_concrete_04 dielectric roughness": {
+      "file": "8fc9d8f0f527909575a1e02b5d7db4e5c74cfab0266f19bfa9daeca8213656d1.jpg",
+      "dims": [
+        1024,
+        1024
+      ],
+      "image": 23,
+      "texture": 23,
+      "bytes": 970661,
+      "expectedUri": "../facade-model-maps/8fc9d8f0f527909575a1e02b5d7db4e5c74cfab0266f19bfa9daeca8213656d1.jpg",
+      "decodedMode": "RGB",
+      "packedRefs": "intentionally empty for exact SHA-verified runtime fallback; page packer may reencode but must compute real role/mip records"
+    }
+  }
+}
