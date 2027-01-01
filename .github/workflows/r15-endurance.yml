@@ -7,7 +7,7 @@ permissions:
 jobs:
   ordinary:
     runs-on: windows-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     steps:
       - name: Keep published bytes exact
         run: git config --global core.autocrlf false
@@ -49,8 +49,9 @@ jobs:
               render=page.evaluate("""()=>{const g=document.querySelector('#world').getContext('webgl2'),e=g.getExtension('WEBGL_debug_renderer_info');return g.getParameter(e.UNMASKED_RENDERER_WEBGL)}""")
               assert 'Direct3D11' in render,render
               page.locator('#start').click(timeout=120000)
-              page.wait_for_function("typeof __audioRead==='function' && __audioRead().player && __audioRead().state==='running'",timeout=120000)
-              def read():return page.evaluate("""()=>({player:__audioRead().player,playing:document.querySelector('#cover').hidden,loss:window.__loss.slice()})""")
+              page.evaluate("async()=>{const m=await import('./audio/game-audio.js');window.__qaReadAudio=m.statusAudio}")
+              page.wait_for_function("typeof __qaReadAudio==='function' && __qaReadAudio().player && __qaReadAudio().state==='running' && __qaReadAudio().walkSeconds>0 && document.querySelector('#cover').hidden",timeout=120000)
+              def read():return page.evaluate("""()=>({player:__qaReadAudio().player,playing:document.querySelector('#cover').hidden&&!document.hidden,loss:window.__loss.slice(),walkSeconds:__qaReadAudio().walkSeconds,ready:__qaReadAudio().ready,expected:__qaReadAudio().expected})""")
               def delta(a,b):return (a-b+math.pi)%(2*math.pi)-math.pi
               goals=[(21,23.95),(54,23.95),(32,23.95),(12,23.95),(1,23.95),(1,8),(1,-12),(1,8),(1,23.95),(40,23.95)]
               held=set()
@@ -71,12 +72,12 @@ jobs:
                   target=math.atan2(gx-pos['x'],-(gz-pos['z']));err=delta(target,pos['yaw'])
                   if abs(err)>.35:keys({'ArrowRight'}if err>0 else {'ArrowLeft'})
                   else:keys({'w','Shift'} if abs(err)<.15 else {'w','ArrowRight' if err>0 else 'ArrowLeft'})
-                  page.wait_for_timeout(450)
+                  page.wait_for_timeout(180)
                   elapsed=time.monotonic()-begin
                   if elapsed-lastLog>=30:
                       print('ENDURANCE',round(elapsed,2),'distance',round(moved,2),'goals',len(passed),'position',pos['x'],pos['z'],flush=True);lastLog=elapsed
                   assert not errors and not http,(errors,http)
-              keys(set());s=read();result={'seconds':time.monotonic()-begin,'distanceMetres':moved,'goals':passed,'renderer':render,'playing':s['playing'],'contextLoss':s['loss'],'pageErrors':errors,'httpErrors':http}
+              keys(set());s=read();result={'seconds':time.monotonic()-begin,'distanceMetres':moved,'goals':passed,'renderer':render,'playing':s['playing'],'contextLoss':s['loss'],'pageErrors':errors,'httpErrors':http,'simulationWalkSeconds':s['walkSeconds'],'audioReady':s['ready'],'audioExpected':s['expected']}
               print('ENDURANCE_RESULT',json.dumps(result),flush=True)
               assert result['seconds']>=600 and moved>=30 and len(passed)>=1 and s['playing'] and not s['loss'] and not errors and not http,result
               b.close()
