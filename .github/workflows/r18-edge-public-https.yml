@@ -1,0 +1,52 @@
+name: R18 exact public HTTPS verification
+on:
+  push:
+    branches: ['qa/r16-d3d11']
+    paths: ['.github/workflows/r18-edge-public-https.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: d5d425666b0a030978facd21beae9e5c5435e55e
+          fetch-depth: 1
+          persist-credentials: false
+      - name: Verify normal canonical HTTPS bytes with no cache-busting query
+        run: |
+          python -u - <<'PY'
+          import hashlib,urllib.request,time,json,concurrent.futures,pathlib
+          base='https://ilyasziganshn.github.io/yomichi-2004/'
+          files=['edge-scene-indexed.bin.gz','edge-index-receipt.json','district-edge.mjs']+[m+f for m in ('','night/','evening/') for f in ('manifest.sha256.json','index.html','render.js','main.js')]
+          def sha(x): return hashlib.sha256(x).hexdigest()
+          def req(path,local=None):
+              expected=pathlib.Path(local or path).read_bytes()
+              try:
+                  with urllib.request.urlopen(urllib.request.Request(base+path,headers={'Cache-Control':'no-cache','User-Agent':'YomichiReleaseQA/1.0'}),timeout=35) as r:
+                      data=r.read()
+                      return {'path':path or '/', 'status':r.status,'bytes':len(data),'sha256':sha(data),'expectedBytes':len(expected),'expectedSHA256':sha(expected),'verified':r.status==200 and data==expected}
+              except Exception as e:return {'path':path or '/','verified':False,'error':str(e),'expectedSHA256':sha(expected)}
+          for i in range(40):
+              root=req('', 'index.html')
+              print('CANONICAL_ROOT', json.dumps(root),flush=True)
+              if root['verified']:break
+              time.sleep(10)
+          else:raise SystemExit(1)
+          for i in range(5):
+              with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool: rows=list(pool.map(req, files))
+              if all(x['verified'] for x in rows):break
+              time.sleep(12)
+          result={'candidate':'d5d425666b0a030978facd21beae9e5c5435e55e','site':base,'checked':len(rows),'verified':sum(x['verified'] for x in rows),'root':root,'rows':rows}
+          print('PUBLIC_HTTPS_RESULT '+json.dumps(result),flush=True)
+          pathlib.Path('public-https.json').write_text(json.dumps(result,indent=2))
+          assert result['verified']==result['checked']
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: public-https-proof
+          path: public-https.json
+          retention-days: 14
