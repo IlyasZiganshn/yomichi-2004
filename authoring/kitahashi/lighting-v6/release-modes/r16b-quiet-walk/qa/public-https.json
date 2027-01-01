@@ -1,0 +1,883 @@
+{
+  "site": "https://ilyasziganshn.github.io/yomichi-2004/",
+  "checked": 125,
+  "verified": 125,
+  "seconds": 20.976338436999868,
+  "rows": [
+    {
+      "path": "CREDITS.txt",
+      "status": 200,
+      "bytes": 6122,
+      "sha256": "1c8addf44cdf9e8d53eb0cd1076e4f0476a5a5337b70217440bdc8918795d1df",
+      "verified": true
+    },
+    {
+      "path": "chunks.js",
+      "status": 200,
+      "bytes": 2826,
+      "sha256": "4a1e7bff1faf7b3ab770ec2fafe72dba7f56991df6b0601644af64a5c8cc5140",
+      "verified": true
+    },
+    {
+      "path": "day-road.mjs",
+      "status": 200,
+      "bytes": 5509,
+      "sha256": "d569a05b7371e26ae221d23d15955d7f0381760f53ac4c9f09c876ad37e19a4f",
+      "verified": true
+    },
+    {
+      "path": "district-edge.mjs",
+      "status": 200,
+      "bytes": 15582,
+      "sha256": "b64616ff25c90d8df8c91b586768c78cff8902396cab162192008d6c8eb823e0",
+      "verified": true
+    },
+    {
+      "path": "edge-layout.json",
+      "status": 200,
+      "bytes": 160564,
+      "sha256": "5224e5ed8cebdd1682ac3d15162e72d850ebf47fff777bcca88c939b2f840b84",
+      "verified": true
+    },
+    {
+      "path": "edge-materials/agedWood-base.webp",
+      "status": 200,
+      "bytes": 51220,
+      "sha256": "f10dbf1579d686e7b2967004b5629d3575ac3ed71855dc9d5bc2577b3650c37b",
+      "verified": true
+    },
+    {
+      "path": "edge-materials/agedWood-packed.webp",
+      "status": 200,
+      "bytes": 438016,
+      "sha256": "5ba665d2ccc70a663cf3ae2ff70142c6d4e26b7dda698733aa060886bd336f07",
+      "verified": true
+    },
+    {
+      "path": "edge-materials/cedar-base.webp",
+      "status": 200,
+      "bytes": 53120,
+      "sha256": "141d1265750ea9fe2b1081bda81bb39b64df6107d5315fbf363be765d21c6366",
+      "verified": true
+    },
+    {
+      "path": "edge-materials/cedar-packed.webp",
+      "status": 200,
+      "bytes": 403760,
+      "sha256": "917ed36139cb5c2bfee7837b1f42bb2956e0c71c631bc287354f2cc564516f0c",
+      "verified": true
+    },
+    {
+      "path": "edge-materials/flatMetal-base.webp",
+      "status": 200,
+      "bytes": 53818,
+      "sha256": "cc39978106e2ad0d88d2f3885e9d7f87e8fda67ce5b4ce59d41765992834d4f2",
+      "verified": true
+    },
+    {
+      "path": "edge-materials/flatMetal-packed.webp",
+      "status": 200,
+      "bytes": 294758,
+      "sha256": "7a265344df52ceca5e9faf50b785a7227537fcccb4dd9fa0a4ae4161fdd20423",
+      "verified": true
+    },
+    {
+      "path": "edge-materials/materials.json",
+      "status": 200,
+      "bytes": 10728,
+      "sha256": "cb1e7f7bc2783fdb576777df69f52145bc7808270baf037d86dc60819322cac4",
+      "verified": true
+    },
+    {
+      "path": "edge-materials/paintedMetal-base.webp",
+      "status": 200,
+      "bytes": 21988,
+      "sha256": "43acdde50b0873066c4a68febb759480fb81545c3ca0b8bf9ef3efe1436ff948",
+      "verified": true
+    },
+    {
+      "path": "edge-materials/paintedMetal-packed.webp",
+      "status": 200,
+      "bytes": 46570,
+      "sha256": "b9045db2e299ef16aaf2ed89cbd9486bd489e81e2d827b26a37598696c9fee57",
+      "verified": true
+    },
+    {
+      "path": "edge-materials/plaster-base.webp",
+      "status": 200,
+      "bytes": 50352,
+      "sha256": "3eefab34a47de3ec3568dfe6d6b09a03b78b1f7b25c8c5dfd215030cb5556ada",
+      "verified": true
+    },
+    {
+      "path": "edge-materials/plaster-packed.webp",
+      "status": 200,
+      "bytes": 355650,
+      "sha256": "9859c4958e2ec026a13b8a5525e3795d19c96bc497a65b8dac5a25c44f1faa2e",
+      "verified": true
+    },
+    {
+      "path": "edge-materials/roof-base.webp",
+      "status": 200,
+      "bytes": 23354,
+      "sha256": "b6d39dd2a70bd12961721a8fae969d8b1896407f02dd1377756b1e4c0ea606eb",
+      "verified": true
+    },
+    {
+      "path": "edge-materials/roof-packed.webp",
+      "status": 200,
+      "bytes": 87448,
+      "sha256": "1bf886ac8f71615c4e1c72bf68f29a31625a3a784f0ad99342369520048a25c7",
+      "verified": true
+    },
+    {
+      "path": "edge-materials/white-base.webp",
+      "status": 200,
+      "bytes": 88074,
+      "sha256": "0631e259714bff7ff0ee0077f3f6dcbd312630bf721c503e78b4b47b9476f020",
+      "verified": true
+    },
+    {
+      "path": "edge-materials/white-packed.webp",
+      "status": 200,
+      "bytes": 415616,
+      "sha256": "a1c85677cb2187a7da54572c379fdae8ff693881ab633dbfe3911fb17331e8f6",
+      "verified": true
+    },
+    {
+      "path": "edge-materials/yakisugi-base.webp",
+      "status": 200,
+      "bytes": 12784,
+      "sha256": "2e0b6df8ab5cf6d2c207394a1420e9d8c269d1de6d87c5966b1735b2a2d15d9b",
+      "verified": true
+    },
+    {
+      "path": "edge-materials/yakisugi-packed.webp",
+      "status": 200,
+      "bytes": 291536,
+      "sha256": "31f625436568407aa5e34452a02a6a3321a93d37aecee36e59259a6a1c761ff4",
+      "verified": true
+    },
+    {
+      "path": "edge-scene.bin.gz",
+      "status": 200,
+      "bytes": 5799343,
+      "sha256": "a70e8079cf9ddf1adab0c1e7b5cc63fe8053dd85911e957f6c9dd519fe9307da",
+      "verified": true
+    },
+    {
+      "path": "evening/CREDITS.txt",
+      "status": 200,
+      "bytes": 6516,
+      "sha256": "3c3852759d3af42a8e9f2230a70836d66ab38387531c6e9970a65e1023efe030",
+      "verified": true
+    },
+    {
+      "path": "evening/chunks.js",
+      "status": 200,
+      "bytes": 2826,
+      "sha256": "4a1e7bff1faf7b3ab770ec2fafe72dba7f56991df6b0601644af64a5c8cc5140",
+      "verified": true
+    },
+    {
+      "path": "evening/day-road.mjs",
+      "status": 200,
+      "bytes": 5509,
+      "sha256": "d569a05b7371e26ae221d23d15955d7f0381760f53ac4c9f09c876ad37e19a4f",
+      "verified": true
+    },
+    {
+      "path": "evening/facade-surfaces.mjs",
+      "status": 200,
+      "bytes": 7624,
+      "sha256": "c068ac08d717a56aee76ccc0455b604b5461e6864c5b0e9ee708abce9f5ed881",
+      "verified": true
+    },
+    {
+      "path": "evening/imports-gltf.mjs",
+      "status": 200,
+      "bytes": 19278,
+      "sha256": "19484ac6a6921bd4bc0a113c78bb28a62705fd1e27cb299b002020aebade83b6",
+      "verified": true
+    },
+    {
+      "path": "evening/imports-render.mjs",
+      "status": 200,
+      "bytes": 31970,
+      "sha256": "01d9a7f77ce8e7ad28e179e75a62b122be74e098a8b3b4b159683940aec37cda",
+      "verified": true
+    },
+    {
+      "path": "evening/imports/ground-receivers.bin.gz",
+      "status": 200,
+      "bytes": 305407,
+      "sha256": "7d616d5708a4a2ac5a53b242a02eaa7aa525210c2c1df3bd8bc6d490e998236e",
+      "verified": true
+    },
+    {
+      "path": "evening/imports/mixed-ground-report.json",
+      "status": 200,
+      "bytes": 21636,
+      "sha256": "fda98c3a0c6e73267424b4edd17ad175502d2c1abc2fe4fd309345c2348d748c",
+      "verified": true
+    },
+    {
+      "path": "evening/imports/placements.json",
+      "status": 200,
+      "bytes": 147739,
+      "sha256": "d37def3431285811ae94ef1331406f10afcaa0bdcd844568656dc3e099f3bc33",
+      "verified": true
+    },
+    {
+      "path": "evening/index.html",
+      "status": 200,
+      "bytes": 13691,
+      "sha256": "69b30a23d3d4a9601fd8c1a0194ad56bccee76c91f77c5ad77c55dc8643ed470",
+      "verified": true
+    },
+    {
+      "path": "evening/main.js",
+      "status": 200,
+      "bytes": 20315,
+      "sha256": "cbf07e5bffea2363d30f9cdd765bef3ab9051487d318c7f687dedfde20c1fae3",
+      "verified": true
+    },
+    {
+      "path": "evening/manifest.sha256.json",
+      "status": 200,
+      "bytes": 106674,
+      "sha256": "c997650a92c763bae2b577d5ed783be650e07a9c22b4a0026999d14ed8a44d84",
+      "verified": true
+    },
+    {
+      "path": "evening/materials/road/sign-originals-r16.webp",
+      "status": 200,
+      "bytes": 206218,
+      "sha256": "fd42366daf762f302b0d3eb54464a64850d3ddc713cbba8bdc120b3cccac1a35",
+      "verified": true
+    },
+    {
+      "path": "evening/render.js",
+      "status": 200,
+      "bytes": 27048,
+      "sha256": "183b1b470ddbc6f5abd18e6b7d8206b5c4799e022065ee8019d4b35989785182",
+      "verified": true
+    },
+    {
+      "path": "evening/style.css",
+      "status": 200,
+      "bytes": 15566,
+      "sha256": "7baacdd2075b1d285487a3d2d9f872634cc4d4cc5522a28f45d00ed1c433d7e6",
+      "verified": true
+    },
+    {
+      "path": "evening/world.json",
+      "status": 200,
+      "bytes": 82485,
+      "sha256": "2df481033aa9be9bbc682e6c6b75875d17e6f112d09f7e59402c896297acb003",
+      "verified": true
+    },
+    {
+      "path": "facade-surfaces.mjs",
+      "status": 200,
+      "bytes": 7624,
+      "sha256": "c068ac08d717a56aee76ccc0455b604b5461e6864c5b0e9ee708abce9f5ed881",
+      "verified": true
+    },
+    {
+      "path": "imports-gltf.mjs",
+      "status": 200,
+      "bytes": 19278,
+      "sha256": "19484ac6a6921bd4bc0a113c78bb28a62705fd1e27cb299b002020aebade83b6",
+      "verified": true
+    },
+    {
+      "path": "imports-render.mjs",
+      "status": 200,
+      "bytes": 31890,
+      "sha256": "2b019dfeb31b0eaac21fe6fed7a9af8443aabeaab5c77f388c3eb143b577bf6f",
+      "verified": true
+    },
+    {
+      "path": "imports/architecture/aki-arakawa-r16.glb.gz",
+      "status": 200,
+      "bytes": 1499155,
+      "sha256": "5e5cb08ed8b08aa83223a296aae6746b3673a87df5d110db4853def08786e013",
+      "verified": true
+    },
+    {
+      "path": "imports/architecture/aki-hinata-r16.glb.gz",
+      "status": 200,
+      "bytes": 206123,
+      "sha256": "ac003713da17f03b8f20610494ca3b308640e143793bb45441f5944162bad8a5",
+      "verified": true
+    },
+    {
+      "path": "imports/architecture/aki-hoshino-r16.glb.gz",
+      "status": 200,
+      "bytes": 8399383,
+      "sha256": "6cfb738dc1deb7a66b93ecf1b2f3e3c12795236f346fb2123a1b5d0a3389fed4",
+      "verified": true
+    },
+    {
+      "path": "imports/architecture/aki-imai-r16.glb.gz",
+      "status": 200,
+      "bytes": 1650097,
+      "sha256": "e8a92190497e735bb16b276fbc31d4d2da23b24d3068d4cad869461666bc79e1",
+      "verified": true
+    },
+    {
+      "path": "imports/architecture/aki-kikuya-r16.glb.gz",
+      "status": 200,
+      "bytes": 2011410,
+      "sha256": "20eca0f49b55f42907d60408a3b63b49ecfef118ca47fec283d63e72a8154290",
+      "verified": true
+    },
+    {
+      "path": "imports/architecture/aki-komatsu-r16.glb.gz",
+      "status": 200,
+      "bytes": 505279,
+      "sha256": "d5dd307e76673317ee116e4db2d784ba862fa33b3d335976bdac99ece29e9ef4",
+      "verified": true
+    },
+    {
+      "path": "imports/architecture/aki-moriyama-r16.glb.gz",
+      "status": 200,
+      "bytes": 859452,
+      "sha256": "e37ae58062434aba626ca88093894e99e12271e0d1ab273901989cd98c8ba957",
+      "verified": true
+    },
+    {
+      "path": "imports/architecture/aki-nakatani-r16.glb.gz",
+      "status": 200,
+      "bytes": 674615,
+      "sha256": "7a266e05c2a30792298b50541d0d85a0f7b7c3583ac0fd35f8a38bb46a2f7b3a",
+      "verified": true
+    },
+    {
+      "path": "imports/architecture/aki-tada-r16.glb.gz",
+      "status": 200,
+      "bytes": 1624395,
+      "sha256": "f7d537f021acaae7b9c6e670e3c6e1f845e4f032ee14980bbfc6d6cb53f903e5",
+      "verified": true
+    },
+    {
+      "path": "imports/architecture/aki-weaver-r16.glb.gz",
+      "status": 200,
+      "bytes": 4420230,
+      "sha256": "239e3174890acc21a8013eb2cc375b1b0e54e6eb2bc12c5c5455ac4b3e951cbc",
+      "verified": true
+    },
+    {
+      "path": "imports/architecture/apartments-r16.glb.gz",
+      "status": 200,
+      "bytes": 155802,
+      "sha256": "ee55da9da9cd2ca81dab85c31a161532bcfc46e56b8e77e3a6eaea061664aaae",
+      "verified": true
+    },
+    {
+      "path": "imports/architecture/chuo-r16.glb.gz",
+      "status": 200,
+      "bytes": 5753925,
+      "sha256": "6f47810b191470ef489448fff2c82587ff435a11bcdc0691cad56c24845c2fa0",
+      "verified": true
+    },
+    {
+      "path": "imports/architecture/flowers-r16.glb.gz",
+      "status": 200,
+      "bytes": 302011,
+      "sha256": "854f0162e11532e11093374b53db36676ac1e5e0bbbc9390f6d2387fd0f9bb3b",
+      "verified": true
+    },
+    {
+      "path": "imports/architecture/heiwa-r16.glb.gz",
+      "status": 200,
+      "bytes": 436778,
+      "sha256": "557028a6a520224b75ae5a518a0a84ace5cee083e08f65bd1a49b27866910249",
+      "verified": true
+    },
+    {
+      "path": "imports/architecture/horizon-north-r16.glb.gz",
+      "status": 200,
+      "bytes": 1218609,
+      "sha256": "0258dfbbf4b7f1cae97507bf35a9f1dbaeb3bc625140ab0357b7158a441c3b4e",
+      "verified": true
+    },
+    {
+      "path": "imports/architecture/horizon-southeast-r16.glb.gz",
+      "status": 200,
+      "bytes": 1154848,
+      "sha256": "117f3ea98a25352d3c2856b54de20e3b223b92e113dff0824e924bc27aff47b7",
+      "verified": true
+    },
+    {
+      "path": "imports/architecture/horizon-southwest-r16.glb.gz",
+      "status": 200,
+      "bytes": 875250,
+      "sha256": "f2002904febb7a0758dcdef4c75504a68f100c25326d154808e5819c9dc485e8",
+      "verified": true
+    },
+    {
+      "path": "imports/architecture/horizon-west-r16.glb.gz",
+      "status": 200,
+      "bytes": 1215939,
+      "sha256": "abc26ab00e7c9b04277957f922010a3c36bb2222b87865abe4443f4ac92d04a2",
+      "verified": true
+    },
+    {
+      "path": "imports/architecture/house1-r16.glb.gz",
+      "status": 200,
+      "bytes": 196288,
+      "sha256": "2ffd3f4b5e9c1ce5d73e18a1ab443d07d0a4b8d1edebf5e316dcdb13b38a9f27",
+      "verified": true
+    },
+    {
+      "path": "imports/architecture/house2-r16.glb.gz",
+      "status": 200,
+      "bytes": 98895,
+      "sha256": "48bf1a2d544141ad7f00d3eaeea7aa475399ee19e7b8577f4fc64aab938e97d5",
+      "verified": true
+    },
+    {
+      "path": "imports/architecture/house3-r16.glb.gz",
+      "status": 200,
+      "bytes": 95881,
+      "sha256": "b86a5690b038e0eb6d6628759ee0697726473b7e98ba815c286149ec36ef24fd",
+      "verified": true
+    },
+    {
+      "path": "imports/architecture/inn-r16.glb.gz",
+      "status": 200,
+      "bytes": 364597,
+      "sha256": "fca3706e222b835fbfe3d37cb8ffde54c38fdfb7093518690f0a81784c2d4f4a",
+      "verified": true
+    },
+    {
+      "path": "imports/architecture/kosen-legacy-rebuild.glb.gz",
+      "status": 200,
+      "bytes": 411408,
+      "sha256": "df878bf1d11711e6c1b7c62499ef72cffa86e0cb65ca189579c21ef47e975d14",
+      "verified": true
+    },
+    {
+      "path": "imports/architecture/kyodojo-r16.glb.gz",
+      "status": 200,
+      "bytes": 434525,
+      "sha256": "a3743b5284099d1e95dde742504f7d64859f867f0a1d6b98452c9365ca7c11aa",
+      "verified": true
+    },
+    {
+      "path": "imports/architecture/kyomanga-r16.glb.gz",
+      "status": 200,
+      "bytes": 283973,
+      "sha256": "bf5ba647d4d2f56eef6ebd985f610bb0bcc4acdfb97908bc6c9e26b3e175705a",
+      "verified": true
+    },
+    {
+      "path": "imports/architecture/kyorest-r16.glb.gz",
+      "status": 200,
+      "bytes": 570829,
+      "sha256": "729ae16db3d708da817d1e799c7d9e6884eeaa87d612f325265a03118aef12eb",
+      "verified": true
+    },
+    {
+      "path": "imports/architecture/kyoto-east-r16.glb.gz",
+      "status": 200,
+      "bytes": 185092,
+      "sha256": "509b800832f9d3f66392528bf390b7570853a2d1934aa08a4d0df91388f54daa",
+      "verified": true
+    },
+    {
+      "path": "imports/architecture/kyoto-exchange-r16.glb.gz",
+      "status": 200,
+      "bytes": 229736,
+      "sha256": "41ce092c0c489a80cf5650f6bc797d9daaab29c563072cc5e3408dff3e47bca9",
+      "verified": true
+    },
+    {
+      "path": "imports/architecture/kyoto-exchange-south-r16.glb.gz",
+      "status": 200,
+      "bytes": 272964,
+      "sha256": "b8cd15124f9d8b1838a9fb90b4bb27a8e0fa30ddabc83ba89f56fad96d4cdf1b",
+      "verified": true
+    },
+    {
+      "path": "imports/architecture/kyoto-gate-r16.glb.gz",
+      "status": 200,
+      "bytes": 2999872,
+      "sha256": "0cc20f2266bca9339f7d5b925070fbeaf232eae48dd423969691902caecfea10",
+      "verified": true
+    },
+    {
+      "path": "imports/architecture/kyoto-north-r16.glb.gz",
+      "status": 200,
+      "bytes": 213860,
+      "sha256": "984bd128d2d33a4edfffd0b6fd6adbe0890c3c8e3573ed28aff36b271d81e28f",
+      "verified": true
+    },
+    {
+      "path": "imports/architecture/kyoto-northeast-r16.glb.gz",
+      "status": 200,
+      "bytes": 172280,
+      "sha256": "979f1c2bf318ccc3b50656b3388e142aa1526504a5d4eea964f6f7c9dd800ab4",
+      "verified": true
+    },
+    {
+      "path": "imports/architecture/kyoto-northwest-r16.glb.gz",
+      "status": 200,
+      "bytes": 161460,
+      "sha256": "b9b50946c740d0792fe074452bd930fcdd7de32d6455166875e2fea9f2d4b049",
+      "verified": true
+    },
+    {
+      "path": "imports/architecture/kyoto-south-r16.glb.gz",
+      "status": 200,
+      "bytes": 152855,
+      "sha256": "fb6ebdfe337b943edea11f52f856989f694e375747b5abc172e7faa55ddcd813",
+      "verified": true
+    },
+    {
+      "path": "imports/architecture/kyoto-west-r16.glb.gz",
+      "status": 200,
+      "bytes": 266744,
+      "sha256": "8b896f91d2e3f2309f1d6061e6fc42073e6abbe06d3457d466a9f9293435646b",
+      "verified": true
+    },
+    {
+      "path": "imports/architecture/machiya-r16.glb.gz",
+      "status": 200,
+      "bytes": 2884843,
+      "sha256": "999da2ae45a4fcdfb31c64ed87916f03d7ac5888aa32a556790c0189d6a74bc0",
+      "verified": true
+    },
+    {
+      "path": "imports/architecture/store-r16.glb.gz",
+      "status": 200,
+      "bytes": 8525707,
+      "sha256": "910dd10c9c059a9ca3903dcd7f08b82ae78578e908247254b6bcc7e9406b2f1a",
+      "verified": true
+    },
+    {
+      "path": "imports/architecture/takeout-r16.glb.gz",
+      "status": 200,
+      "bytes": 812396,
+      "sha256": "6428a7f66dd2842348ea9a7081446883100098e7037d4cb179d88fdd114e75e7",
+      "verified": true
+    },
+    {
+      "path": "imports/architecture/timber-r16.glb.gz",
+      "status": 200,
+      "bytes": 1286169,
+      "sha256": "7925ea2de8abdefd8156679328b1b32afa71a5c47f4d6923b10939a2c63ee17c",
+      "verified": true
+    },
+    {
+      "path": "imports/architecture/village-r16.glb.gz",
+      "status": 200,
+      "bytes": 2951629,
+      "sha256": "d465534dcfd4534e81fe17a33317c998310c06d882a11f7be3ddacb3a0531464",
+      "verified": true
+    },
+    {
+      "path": "imports/district/ky-shop-r16.glb.gz",
+      "status": 200,
+      "bytes": 5041580,
+      "sha256": "82b47345b3365dc93eaacf3ffa898f7edec26888fa14900306b30ed42f863984",
+      "verified": true
+    },
+    {
+      "path": "imports/district/vending.glb.gz",
+      "status": 200,
+      "bytes": 1635353,
+      "sha256": "60e3e792d18d5ec151e059e19f22f3c84ae21ec3f82d811247ac7087f3f842a5",
+      "verified": true
+    },
+    {
+      "path": "imports/facade-surfaces/grayMetal-base.webp",
+      "status": 200,
+      "bytes": 828470,
+      "sha256": "b06e5836637bc8457391271feff3508ac96693347ec05916bdedc9e754e11a25",
+      "verified": true
+    },
+    {
+      "path": "imports/facade-surfaces/greenMetal-base.webp",
+      "status": 200,
+      "bytes": 778118,
+      "sha256": "1d1cd0e32590ee3437047f9a14fa36356f7fda5f8b71f836f3edb2aebb59beea",
+      "verified": true
+    },
+    {
+      "path": "imports/facade-surfaces/materials.json",
+      "status": 200,
+      "bytes": 24532,
+      "sha256": "1f62367bb4b499d03bcc0438630afd1ffceb0c72f1ee0435c714e704673ee431",
+      "verified": true
+    },
+    {
+      "path": "imports/ground-receivers.bin.gz",
+      "status": 200,
+      "bytes": 464264,
+      "sha256": "035d7f238d0baf9ae1d60146fbcc613d9c41bea3a45c2d2a03b054a9ca1748dc",
+      "verified": true
+    },
+    {
+      "path": "imports/mixed-ground-report.json",
+      "status": 200,
+      "bytes": 21673,
+      "sha256": "efe6e6f443a3d7327129f1757dca848dbc7c61a1001ab9ae19e44a9bcde3ed8f",
+      "verified": true
+    },
+    {
+      "path": "imports/nature/nature-buna-pruned-i5.glb.gz",
+      "status": 200,
+      "bytes": 754912,
+      "sha256": "42c596ff8dd86c4f501de8c13295b3d8a5a387dd492851ae3bae3c27b77b59b2",
+      "verified": true
+    },
+    {
+      "path": "imports/nature/nature-dogwood-far-pruned-i284.glb.gz",
+      "status": 200,
+      "bytes": 250094,
+      "sha256": "75b939f092ab1466fbe9fc0ab2db5460d7f55886a4b67eb1278614a38a1aad1e",
+      "verified": true
+    },
+    {
+      "path": "imports/nature/nature-dogwood-pruned-i257.glb.gz",
+      "status": 200,
+      "bytes": 540979,
+      "sha256": "f40853d97024364a08c6fd1fa8266b36d85a09c4d5dcb5bf7caf6a6bab967e94",
+      "verified": true
+    },
+    {
+      "path": "imports/nature/nature-ginkgo-far-pruned-i285.glb.gz",
+      "status": 200,
+      "bytes": 233624,
+      "sha256": "da84c4d0b21159ccc0e65513a4a79553db7abe9d5320fde739371de487b627a8",
+      "verified": true
+    },
+    {
+      "path": "imports/nature/nature-kuro-matsu-pruned-i253.glb.gz",
+      "status": 200,
+      "bytes": 758173,
+      "sha256": "812c83efd871158b51fe855da27abbdd487070cc7de2c69dc212c9dde3fb4f5f",
+      "verified": true
+    },
+    {
+      "path": "imports/nature/nature-momiji-court-pruned-i283.glb.gz",
+      "status": 200,
+      "bytes": 256401,
+      "sha256": "90adfa1823a43022d3592b72e1b25348fb7b3c04896b6afc0f1ce3d21a6485d6",
+      "verified": true
+    },
+    {
+      "path": "imports/nature/nature-yamazakura-arakawa-pruned-i2.glb.gz",
+      "status": 200,
+      "bytes": 570696,
+      "sha256": "730e8ab25f01e027b455a5b35dd6723ecdaa1dd57b2f370bfd7391bd41007345",
+      "verified": true
+    },
+    {
+      "path": "imports/nature/nature-yamazakura-far-pruned-i15.glb.gz",
+      "status": 200,
+      "bytes": 258896,
+      "sha256": "7e54fede5af964da233364c08906649ba1a936ef04465374b662f656316a652e",
+      "verified": true
+    },
+    {
+      "path": "imports/nature/nature-yamazakura-far-pruned-i286.glb.gz",
+      "status": 200,
+      "bytes": 257372,
+      "sha256": "cfce82a15dc37e57397b965bdcf211b2bbc36e370bb30cd2aeb21a3722bed6e0",
+      "verified": true
+    },
+    {
+      "path": "imports/nature/nature-yamazakura-far-pruned-i6-combined.glb.gz",
+      "status": 200,
+      "bytes": 224473,
+      "sha256": "344efa433a479ff58b2252c594e892b84f35826d904c6f4efc9a21890441f115",
+      "verified": true
+    },
+    {
+      "path": "imports/nature/nature-yanagi-pruned-i282.glb.gz",
+      "status": 200,
+      "bytes": 262975,
+      "sha256": "f08c85e72a6b714295cd799b503c5fa89db141482b68db645030402807d62a41",
+      "verified": true
+    },
+    {
+      "path": "imports/placements.json",
+      "status": 200,
+      "bytes": 146969,
+      "sha256": "220ce96f48f9aa4315ecc9b5dc595f902cca084f1ce9aa86ed3a1c7c25a6b348",
+      "verified": true
+    },
+    {
+      "path": "imports/visibility-index-r16.json.gz",
+      "status": 200,
+      "bytes": 1861859,
+      "sha256": "7dc69fd43fe3ca7a481ddcdd27631da7bcbd269cc599f0ce440b01f2187fb847",
+      "verified": true
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "bytes": 13690,
+      "sha256": "980393311664b3afb3d9e8702aa7ed031ee27c706f87b02d73e8a821a8cc01ee",
+      "verified": true
+    },
+    {
+      "path": "kosen-static-mask.json",
+      "status": 200,
+      "bytes": 7557,
+      "sha256": "87fb3c173bfcb94b8c33720e185ec792eed07ba9e9376261ca468e3729c11a27",
+      "verified": true
+    },
+    {
+      "path": "kosen-static.mjs",
+      "status": 200,
+      "bytes": 1646,
+      "sha256": "1d3e352afa2f38e915a3617012f13fd6b11aecb7c2b7fb451fd832454923d2f5",
+      "verified": true
+    },
+    {
+      "path": "main.js",
+      "status": 200,
+      "bytes": 20315,
+      "sha256": "cbf07e5bffea2363d30f9cdd765bef3ab9051487d318c7f687dedfde20c1fae3",
+      "verified": true
+    },
+    {
+      "path": "manifest.sha256.json",
+      "status": 200,
+      "bytes": 238113,
+      "sha256": "ce7b47d5e46c7e5e0c2e8cf5873dd97ebc4b736f8a830d240edad28aadfe8c1b",
+      "verified": true
+    },
+    {
+      "path": "materials/road/sign-originals-r16.webp",
+      "status": 200,
+      "bytes": 206218,
+      "sha256": "fd42366daf762f302b0d3eb54464a64850d3ddc713cbba8bdc120b3cccac1a35",
+      "verified": true
+    },
+    {
+      "path": "night/CREDITS.txt",
+      "status": 200,
+      "bytes": 6521,
+      "sha256": "c132e983f4e772493a3f2d36a28f175a270e617d26d7670cd0f973876448ca8c",
+      "verified": true
+    },
+    {
+      "path": "night/chunks.js",
+      "status": 200,
+      "bytes": 2826,
+      "sha256": "4a1e7bff1faf7b3ab770ec2fafe72dba7f56991df6b0601644af64a5c8cc5140",
+      "verified": true
+    },
+    {
+      "path": "night/day-road.mjs",
+      "status": 200,
+      "bytes": 5509,
+      "sha256": "d569a05b7371e26ae221d23d15955d7f0381760f53ac4c9f09c876ad37e19a4f",
+      "verified": true
+    },
+    {
+      "path": "night/facade-surfaces.mjs",
+      "status": 200,
+      "bytes": 7624,
+      "sha256": "c068ac08d717a56aee76ccc0455b604b5461e6864c5b0e9ee708abce9f5ed881",
+      "verified": true
+    },
+    {
+      "path": "night/imports-gltf.mjs",
+      "status": 200,
+      "bytes": 19280,
+      "sha256": "487d2098e90f7c93feba4766fd307f099486ee2e46bfc5c4de4feefa9dba4edf",
+      "verified": true
+    },
+    {
+      "path": "night/imports-render.mjs",
+      "status": 200,
+      "bytes": 31892,
+      "sha256": "eaede37792808997d5e12cd755342978b7366c164dbb57e04d0757bbe6b630f8",
+      "verified": true
+    },
+    {
+      "path": "night/imports/placements.json",
+      "status": 200,
+      "bytes": 147739,
+      "sha256": "a72b89a2b9bfc7bcbaac8090d4b4940fb9b9eb93518fb4dc4ec10c877bcc1a81",
+      "verified": true
+    },
+    {
+      "path": "night/index.html",
+      "status": 200,
+      "bytes": 13691,
+      "sha256": "f17a8e7d2e95daa9f75ec7a1b7382a10546864959be3ff185396c8e682e94685",
+      "verified": true
+    },
+    {
+      "path": "night/main.js",
+      "status": 200,
+      "bytes": 20315,
+      "sha256": "cbf07e5bffea2363d30f9cdd765bef3ab9051487d318c7f687dedfde20c1fae3",
+      "verified": true
+    },
+    {
+      "path": "night/manifest.sha256.json",
+      "status": 200,
+      "bytes": 106952,
+      "sha256": "4ae78c7861743af4fca09c695b37c68229a1e9e69d250ca50e7eaecd1e5add45",
+      "verified": true
+    },
+    {
+      "path": "night/materials/road/sign-originals-r16.webp",
+      "status": 200,
+      "bytes": 206218,
+      "sha256": "fd42366daf762f302b0d3eb54464a64850d3ddc713cbba8bdc120b3cccac1a35",
+      "verified": true
+    },
+    {
+      "path": "night/render.js",
+      "status": 200,
+      "bytes": 29185,
+      "sha256": "46109f1d41ded922ea9bcfd95ffd1b4f6ca9fe9fee5f7ef08139ea0a5c640d49",
+      "verified": true
+    },
+    {
+      "path": "night/style.css",
+      "status": 200,
+      "bytes": 15566,
+      "sha256": "7baacdd2075b1d285487a3d2d9f872634cc4d4cc5522a28f45d00ed1c433d7e6",
+      "verified": true
+    },
+    {
+      "path": "night/world.json",
+      "status": 200,
+      "bytes": 82485,
+      "sha256": "2df481033aa9be9bbc682e6c6b75875d17e6f112d09f7e59402c896297acb003",
+      "verified": true
+    },
+    {
+      "path": "render.js",
+      "status": 200,
+      "bytes": 29244,
+      "sha256": "e27714b0494407dae9a8fb545bf7319c172e9f8b3076bfb6723653eb5f424d5b",
+      "verified": true
+    },
+    {
+      "path": "style.css",
+      "status": 200,
+      "bytes": 15566,
+      "sha256": "7baacdd2075b1d285487a3d2d9f872634cc4d4cc5522a28f45d00ed1c433d7e6",
+      "verified": true
+    },
+    {
+      "path": "world.json",
+      "status": 200,
+      "bytes": 82485,
+      "sha256": "2df481033aa9be9bbc682e6c6b75875d17e6f112d09f7e59402c896297acb003",
+      "verified": true
+    }
+  ]
+}
