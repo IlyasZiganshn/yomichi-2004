@@ -1,0 +1,299 @@
+{
+  "inputGzipSHA256": "6af70b4f6d542d53d937007bebbd11f2ad4e716ed60868b63793fda3b7e3f9d6",
+  "rawSHA256": "f7d32bb9dfa6e9ea4c8f2ceebefcb21f1530ae5bb4763493059250174e7e5275",
+  "gzipSHA256": "a4254f2e64f45f729f138200821181879ffbe522c526de0f77e8ff36f293ebf9",
+  "gzipBytes": 172337,
+  "mapCount": 12,
+  "maps": {
+    "Poly Haven asphalt_04 metric aged aggregate diffuse": {
+      "file": "d2c4f60bab4c03a31dfac221f8a764a7ad089997f642dc9b5e47da00e4dd6aa5.jpg",
+      "dims": [
+        1024,
+        1024
+      ],
+      "image": 12,
+      "texture": 12
+    },
+    "Poly Haven asphalt_04 metric aged aggregate normal GL": {
+      "file": "eb4f5c0188fff58301847c2469d68c60610aafe9a265c4bce5b6d3987da85e9b.jpg",
+      "dims": [
+        1024,
+        1024
+      ],
+      "image": 13,
+      "texture": 13
+    },
+    "Poly Haven asphalt_04 metric aged aggregate dielectric roughness": {
+      "file": "9438a50ef02a2fc57da76c165233b39bff19dab397f6fca7b36739771866988a.jpg",
+      "dims": [
+        1024,
+        1024
+      ],
+      "image": 14,
+      "texture": 14
+    },
+    "Poly Haven asphalt_02 metric reinstatement diffuse": {
+      "file": "5f31e8d1d92432193b3016f7973ac250ce98e0bffad47ecb58263b1d268b21f3.jpg",
+      "dims": [
+        1024,
+        1024
+      ],
+      "image": 15,
+      "texture": 15
+    },
+    "Poly Haven asphalt_02 metric reinstatement normal GL": {
+      "file": "f691fa0bfee0fdcb8173248cd17c5a23e57ca2cf62abfceb095cb8599340f1c1.jpg",
+      "dims": [
+        1024,
+        1024
+      ],
+      "image": 16,
+      "texture": 16
+    },
+    "Poly Haven asphalt_02 metric reinstatement dielectric roughness": {
+      "file": "6af22f129424812e4efd38202fb78387180258d5db3d68f4a4fd458a1d59c71c.jpg",
+      "dims": [
+        1024,
+        1024
+      ],
+      "image": 17,
+      "texture": 17
+    },
+    "Poly Haven brushed_concrete_2 metric diffuse": {
+      "file": "f5b6771ad42fedf9ac93c127b602d58aca6cfce809605631e7cc76911599a42f.jpg",
+      "dims": [
+        1024,
+        1024
+      ],
+      "image": 18,
+      "texture": 18
+    },
+    "Poly Haven brushed_concrete_2 metric normal GL": {
+      "file": "f9ebea439aaabb657f4b9db78be5bec52edcd14fca86cbb68fa50e31130f7ae0.jpg",
+      "dims": [
+        1024,
+        1024
+      ],
+      "image": 19,
+      "texture": 19
+    },
+    "Poly Haven brushed_concrete_2 dielectric roughness": {
+      "file": "915c0dce02fa83c406f83b0d9b061b7da0e65b795c6f6baa4f9db0bc8db0fb2f.jpg",
+      "dims": [
+        1024,
+        1024
+      ],
+      "image": 20,
+      "texture": 20
+    },
+    "Poly Haven gravel_concrete_04 metric diffuse": {
+      "file": "bdd284d48b12c1a35ae18e1964a3761c9bdbeb85b79c8641cb5251bd0c17e862.jpg",
+      "dims": [
+        1024,
+        1024
+      ],
+      "image": 21,
+      "texture": 21
+    },
+    "Poly Haven gravel_concrete_04 metric normal GL": {
+      "file": "86511b15356eac357b4a58ab27f123144b65aa6657c129bcf20e3348ecbb3e0a.jpg",
+      "dims": [
+        1024,
+        1024
+      ],
+      "image": 22,
+      "texture": 22
+    },
+    "Poly Haven gravel_concrete_04 dielectric roughness": {
+      "file": "8fc9d8f0f527909575a1e02b5d7db4e5c74cfab0266f19bfa9daeca8213656d1.jpg",
+      "dims": [
+        1024,
+        1024
+      ],
+      "image": 23,
+      "texture": 23
+    }
+  },
+  "primitives": {
+    "0": {
+      "material": "Poly Haven scanned aged asphalt",
+      "retainedTriangles": 784,
+      "oldUV": {
+        "uvSingularMetersMin": [
+          3.79979305491973,
+          3.628936452490361
+        ],
+        "uvSingularMetersMax": [
+          3.986492799457753,
+          3.7998025016641828
+        ],
+        "uvSingularMetersMedian": [
+          3.8114739994995936,
+          3.7802358699330405
+        ],
+        "degenerateUV": 0
+      },
+      "newUV": {
+        "uvSingularMetersMin": [
+          4.000029334441301,
+          3.999985879595309
+        ],
+        "uvSingularMetersMax": [
+          4.000660966296634,
+          4.000014120554233
+        ],
+        "uvSingularMetersMedian": [
+          4.000192436621623,
+          4.0
+        ],
+        "degenerateUV": 0
+      },
+      "authoredScanMetres": 4.0,
+      "effectiveBaseLinearMean": [
+        0.06239651322986906,
+        0.05857527626268899,
+        0.05528304418584153
+      ],
+      "effectiveNormalXYStd": [
+        0.0666981677196977,
+        0.0724755289845938
+      ],
+      "roughnessMean": 0.9333439957861809
+    },
+    "1": {
+      "material": "scanned concrete roadside gully",
+      "retainedTriangles": 5132,
+      "oldUV": {
+        "uvSingularMetersMin": [
+          0.6333333581686026,
+          0.06399917602539062
+        ],
+        "uvSingularMetersMax": [
+          1.0750000294918822,
+          0.8500097463512097
+        ],
+        "uvSingularMetersMedian": [
+          0.7916667054717748,
+          0.5323066711425781
+        ],
+        "degenerateUV": 0
+      },
+      "newUV": {
+        "uvSingularMetersMin": [
+          2.499986754616016,
+          2.499925495455223
+        ],
+        "uvSingularMetersMax": [
+          2.5000529829394935,
+          2.5000179160097464
+        ],
+        "uvSingularMetersMedian": [
+          2.5,
+          2.4999993872879402
+        ],
+        "degenerateUV": 0
+      },
+      "authoredScanMetres": 2.5,
+      "effectiveBaseLinearMean": [
+        0.14879998467995614,
+        0.12349258784241565,
+        0.09791940799269981
+      ],
+      "effectiveNormalXYStd": [
+        0.06188194227319219,
+        0.06378539094411605
+      ],
+      "roughnessMean": 0.836021105448405
+    },
+    "2": {
+      "material": "worn scanned concrete footway",
+      "retainedTriangles": 454,
+      "oldUV": {
+        "uvSingularMetersMin": [
+          1.569837914607903,
+          1.567875953282139
+        ],
+        "uvSingularMetersMax": [
+          2.1000028087154674,
+          2.099998783860358
+        ],
+        "uvSingularMetersMedian": [
+          1.5700051434441786,
+          1.5699965160964742
+        ],
+        "degenerateUV": 0
+      },
+      "newUV": {
+        "uvSingularMetersMin": [
+          1.9999999999999998,
+          1.9999964698863657
+        ],
+        "uvSingularMetersMax": [
+          2.000007060252192,
+          2.0
+        ],
+        "uvSingularMetersMedian": [
+          2.0,
+          2.0
+        ],
+        "degenerateUV": 0
+      },
+      "authoredScanMetres": 2.0,
+      "effectiveBaseLinearMean": [
+        0.1620360394713489,
+        0.14784546582067495,
+        0.11006634056252473
+      ],
+      "effectiveNormalXYStd": [
+        0.1614447403616049,
+        0.1703509303484859
+      ],
+      "roughnessMean": 0.9199299980612363
+    },
+    "5": {
+      "material": "reinstated pavement patch",
+      "retainedTriangles": 6,
+      "oldUV": {
+        "uvSingularMetersMin": [
+          1.5100004946144112,
+          1.5099976652454299
+        ],
+        "uvSingularMetersMax": [
+          1.5100107145404744,
+          1.5099997890596424
+        ],
+        "uvSingularMetersMedian": [
+          1.5100057850469029,
+          1.5099994409800757
+        ],
+        "degenerateUV": 0
+      },
+      "newUV": {
+        "uvSingularMetersMin": [
+          2.999997683383372,
+          2.9999976158176196
+        ],
+        "uvSingularMetersMax": [
+          3.000006502331086,
+          3.0000014597069784
+        ],
+        "uvSingularMetersMedian": [
+          3.0000011920926113,
+          3.0
+        ],
+        "degenerateUV": 0
+      },
+      "authoredScanMetres": 3.0,
+      "effectiveBaseLinearMean": [
+        0.05468347484255177,
+        0.05423044071949638,
+        0.04787659501108622
+      ],
+      "effectiveNormalXYStd": [
+        0.11768841125381795,
+        0.12644703323509818
+      ],
+      "roughnessMean": 0.7722747914931354
+    }
+  }
+}

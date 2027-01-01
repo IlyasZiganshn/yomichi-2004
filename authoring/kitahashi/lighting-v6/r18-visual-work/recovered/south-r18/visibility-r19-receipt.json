@@ -1,0 +1,26 @@
+{
+  "models": [
+    {
+      "model": "district-road",
+      "primitives": 7
+    },
+    {
+      "model": "kitahashi-gate",
+      "primitives": 12
+    },
+    {
+      "model": "arcade-entry",
+      "primitives": 10
+    },
+    {
+      "model": "arcade-span",
+      "primitives": 10
+    },
+    {
+      "model": "nature-yamazakura-far-pruned-i6-combined",
+      "primitives": 5
+    }
+  ],
+  "bytes": 1926442,
+  "sha256": "204b53528f11cddbfc0a02507b855e45768713c28515af3e923fdaeae5051bcb"
+}
