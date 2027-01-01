@@ -149,12 +149,12 @@ function shTexture(g,doc){
  for(let [name,v]of [[g.TEXTURE_MIN_FILTER,g.LINEAR],[g.TEXTURE_MAG_FILTER,g.LINEAR],[g.TEXTURE_WRAP_S,g.REPEAT],[g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE]])g.texParameteri(g.TEXTURE_2D_ARRAY,name,v);return t;
 }
 export async function createImportsRenderer(g,{program,measuredSun,blockerField,probeGLSL,skyGLSL,roughGLSL,dynamicShadowGLSL,optics,dielectric,moving,SUN,WHITE,lm,sm,sRes}){
- const base=new URL('./imports/placements.json?v=r24phys',location.href);
+ const base=new URL('./imports/placements.json?v=r25services',location.href);
  const json=async url=>{let r=await fetch(url);if(!r.ok)throw Error('Missing imported-model metadata '+url);return r.json();};
- const [doc,irr]=await Promise.all([json(base),json(new URL('./irradiance.json?v=r24phys',base))]);
- const glassRef=doc.glassRegistry,glassExpected='57ff2bba271313962599527a4c5db8839446777826e319f8eef8bead5a49cf91';
+ const [doc,irr]=await Promise.all([json(base),json(new URL('./irradiance.json?v=r25services',base))]);
+ const glassRef=doc.glassRegistry,glassExpected='75ead80b8a9d3ad25780f4f91f767be2166fedeb438cca4c90fe879f7ad8fce0';
  if(!glassRef||glassRef.sha256!==glassExpected||glassRef.version!==1||irr.glassRegistrySHA256!==glassExpected||!['glass-registry.json','../../imports/glass-registry.json'].includes(glassRef.url))throw Error('Glass registry does not match physical transport');
- const grURL=new URL(glassRef.url,base);grURL.searchParams.set('v','r22south');
+ const grURL=new URL(glassRef.url,base);grURL.searchParams.set('v','r25services');
  const grRes=await fetch(grURL);if(!grRes.ok)throw Error('Missing glass source registry');const grBytes=await grRes.arrayBuffer(),grHash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',grBytes)),x=>x.toString(16).padStart(2,'0')).join('');
  if(grHash!==glassExpected)throw Error('Glass registry bytes mismatch');const glass=JSON.parse(new TextDecoder().decode(grBytes));if(glass.version!==1||Object.keys(glass.models).length!==23||Object.entries(glass.models).some(([id,q])=>!doc.models.some(m=>m.id===id&&m.sourceSha256===q.sourceSha256)))throw Error('Glass registry model identities');
 const emKeys=new Set();for(const e of PROFILE.emissiveOverrides||[]){let k=e.modelId+'|'+e.materialName;if(emKeys.has(k)||!doc.models.some(m=>m.id===e.modelId))throw Error('Invalid optical luminaire registry '+k);emKeys.add(k);}
