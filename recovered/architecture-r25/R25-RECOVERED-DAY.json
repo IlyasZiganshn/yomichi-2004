@@ -1,0 +1,11 @@
+{
+  "commit": "e14eee389813f892b7e8749d8178b36b0582de64",
+  "branch": "recovery/r25-source-restored",
+  "proofSHA256": "db6e6cd58354317765ce60e3ff67790d7d0eb8fc04476d03ed4a0759a43d0e07",
+  "dayInput": "f97da8775d05cd6aefa463d8b663d6960d0ce4d0a858c4b7871da8c43adcc48f",
+  "dayRawRadiance": "1a856adf0893e5c8df646e2ec0a4eeedab85078d915550f054d224d938f45030",
+  "contactValid": 2360,
+  "daySun": "c9bf0fc7d6a5bf2e1d42489d733d0c57a5da4c732f65052367cb525a7c605b90",
+  "eveningSun": "32acf4c14e59c10e1a44d94b372dba4f9b2aee5f8d0c81748cc3cc01ce38e2e3",
+  "status": "Day physical + both solar maps durable; evening/night and normal QA pending, not public."
+}
