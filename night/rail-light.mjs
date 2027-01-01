@@ -2,13 +2,13 @@
 export const railLightGLSL=`
 uniform highp sampler2DArray yRailEnv;uniform highp sampler2DArray yRailSun;uniform float yRailK[40];
 vec3 yRailKnotPair(float s){int l=0,h=39;for(int i=0;i<6;i++){int m=(l+h)/2;if(s<yRailK[m])h=m;else l=m;}int b=min(39,l+1);return vec3(float(l),float(b),clamp((s-yRailK[l])/max(yRailK[b]-yRailK[l],.01),0.,1.));}
-vec3 yRailBin(float s,vec3 direction,int k){vec3 ab=yRailKnotPair(s);vec2 uv=yLatlong(normalize(direction));return mix(texture(yRailEnv,vec3(uv,ab.x*6.+float(k))).rgb,texture(yRailEnv,vec3(uv,ab.y*6.+float(k))).rgb,ab.z);}
+vec3 yRailBin(float s,vec3 direction,int k){vec3 ab=yRailKnotPair(s);vec2 uv=yLatlong(normalize(direction));return mix(textureLod(yRailEnv,vec3(uv,ab.x*6.+float(k)),0.).rgb,textureLod(yRailEnv,vec3(uv,ab.y*6.+float(k)),0.).rgb,ab.z);}
 vec3 railDiffuse(float s,vec3 worldNormal){return yRailBin(s,worldNormal,5);}
 vec3 railRadiance(float s,vec3 worldDirection,float r){float t=r<=.30?(r-.08)/.22:1.+(r-.30)/.23;t=clamp(t,0.,4.);vec3 ab=yRailKnotPair(s);vec2 uv=yLatlong(normalize(worldDirection));float k=floor(t),j=min(k+1.,4.);
- vec3 a=mix(texture(yRailEnv,vec3(uv,ab.x*6.+k)).rgb,texture(yRailEnv,vec3(uv,ab.x*6.+j)).rgb,t-k);
- vec3 b=mix(texture(yRailEnv,vec3(uv,ab.y*6.+k)).rgb,texture(yRailEnv,vec3(uv,ab.y*6.+j)).rgb,t-k);return mix(a,b,ab.z);}
+ vec3 a=mix(textureLod(yRailEnv,vec3(uv,ab.x*6.+k),0.).rgb,textureLod(yRailEnv,vec3(uv,ab.x*6.+j),0.).rgb,t-k);
+ vec3 b=mix(textureLod(yRailEnv,vec3(uv,ab.y*6.+k),0.).rgb,textureLod(yRailEnv,vec3(uv,ab.y*6.+j),0.).rgb,t-k);return mix(a,b,ab.z);}
 vec4 yRailCenter(float s){float sg=s<0.?-1.:1.,t=max(0.,abs(s)-34.),ang=min(t/150.,.959931089),b=max(0.,t-150.*.959931089),c=cos(ang),a=sin(ang);return vec4(t>0.?sg*(34.+150.*a+b*c):s,-29.95+sg*(150.*(1.-c)+b*a),c,a);}
-float railSunVisibility(float s,vec3 P){vec4 rail=yRailCenter(s);float n=dot(P.xz-rail.xy,vec2(-rail.w,rail.z)),ix=clamp((s+175.)*2.,0.,700.),iy=clamp((n+1.8)/3.6*10.,0.,10.),iz=clamp((P.y-.139)/5.5*12.,0.,12.);vec2 uv=(vec2(ix,iy)+.5)/vec2(701.,11.);float k=floor(iz);return mix(texture(yRailSun,vec3(uv,k)).r,texture(yRailSun,vec3(uv,min(k+1.,12.))).r,fract(iz));}
+float railSunVisibility(float s,vec3 P){vec4 rail=yRailCenter(s);float n=dot(P.xz-rail.xy,vec2(-rail.w,rail.z)),ix=clamp((s+175.)*2.,0.,700.),iy=clamp((n+1.8)/3.6*10.,0.,10.),iz=clamp((P.y-.139)/5.5*12.,0.,12.);vec2 uv=(vec2(ix,iy)+.5)/vec2(701.,11.);float k=floor(iz);return mix(textureLod(yRailSun,vec3(uv,k),0.).r,textureLod(yRailSun,vec3(uv,min(k+1.,12.)),0.).r,fract(iz));}
 float railSunVisibility(float s){vec4 c=yRailCenter(s);return railSunVisibility(s,vec3(c.x,2.52,c.y));}
 `;
 export async function loadRailLighting(g,bytes,program,U){

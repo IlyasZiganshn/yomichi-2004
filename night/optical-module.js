@@ -47,7 +47,7 @@ void main(){
  float geomWeight=0.,skyWeight=0.,skyLogSum=0.;
  for(int y=0;y<11;y++)for(int x=0;x<15;x++){
   vec2 q=(vec2(float(x),float(y))+.5)/vec2(15.,11.),d=(q-.5)*2.;float w=.14+.86*exp(-1.9*dot(d,d));
-  vec4 c=texture(scene,q*viewUV);float l=log2(clamp(dot(max(vec3(0.),c.rgb),vec3(.2126,.7152,.0722)),exp2(lo),exp2(hi)));
+  vec4 c=textureLod(scene,q*viewUV,0.);float l=log2(clamp(dot(max(vec3(0.),c.rgb),vec3(.2126,.7152,.0722)),exp2(lo),exp2(hi)));
   // MSAA or transparent surfaces contribute actual fractional coverage.
   // The sky itself is alpha=0 only in HDR atmosphere; final display alpha stays 1.
   float g=w*clamp(c.a,0.,1.),s=w-g;int k=int(clamp(floor((l-lo)*3.123467914302),0.,127.000000000000));hist[k]+=g;mom[k]+=l*g;geomWeight+=g;skyWeight+=s;
@@ -70,7 +70,7 @@ void main(){
  // dark if their physical luminance falls below the fully dark-adapted sky reference.
  geomEV=min(geomEV,skyEV);float skyFraction=skyWeight/max(geomWeight+skyWeight,.001);float skyFocus=smoothstep(.55,.90,skyFraction);
  float target=clamp(mix(geomEV,skyEV,skyFocus),-7.019908796275,22.980091203725);
- vec2 b=texture(lastEV,vec2(.5)).rg;float prev=(b.x+b.y/255.)*30.000000000000+(-7.019908796275);float delta=target-prev;
+ vec2 b=textureLod(lastEV,vec2(.5),0.).rg;float prev=(b.x+b.y/255.)*30.000000000000+(-7.019908796275);float delta=target-prev;
  // Physically inspired rapid light adaptation, slower dark adaptation. Actual
  // foreground exposure crosses gradually to the global sky exposure as the eye looks up.
  float tau=delta<0.?.22:2.0;float speed=1.-exp(-clamp(dt,0.,4.)/tau);float current=firstReading!=0?target:abs(delta)<.018?prev:prev+delta*speed;

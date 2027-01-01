@@ -1,17 +1,20 @@
-// Two static solar receiver cascades in *one* compare-depth atlas.
+import {shadowCompareGLSL} from './shadow-compare.mjs?v=r12';
+// Two static solar receiver cascades in *one* raw depth atlas with explicit comparisons.
 // Near map fits the entire walkable district + old Aki/court, not horizon bounds.
 // Four alpha-transmission depth bands share the near projection. Far silhouettes
 // retain their own independent whole-world map. No map recapture while walking.
 export const cascadeShadowGLSL=`
-uniform highp sampler2DShadow iShadow;
+${shadowCompareGLSL}
+uniform highp sampler2D iShadow;
 uniform mat4 iLM,iFarLM;
 uniform vec4 iNearRect,iFarRect,iThinRects[4];
 uniform vec2 iTexel;
 uniform int iHasThin,iSoftDisk;
-float iTileDepth(vec4 rect,vec2 u,float z){
+YDepthQuad iTileQuad(vec4 rect,vec2 u){
  vec2 size=vec2(textureSize(iShadow,0)),inset=.53/(rect.zw*size);
- return texture(iShadow,vec3(rect.xy+clamp(u,inset,1.-inset)*rect.zw,z));
+ return yDepthQuad(iShadow,rect.xy+clamp(u,inset,1.-inset)*rect.zw);
 }
+float iTileDepth(vec4 rect,vec2 u,float z){return yCompareQuad(iTileQuad(rect,u),z);}
 float iClipValid(vec3 p){return step(0.,min(min(p.x,p.y),p.z))*step(max(max(p.x,p.y),p.z),1.);}
 float iPCF(vec3 p,vec3 gx,vec3 gy,vec4 rect,float tx){
  float det=gx.x*gy.y-gy.x*gx.y;
@@ -25,9 +28,9 @@ float iPCF(vec3 p,vec3 gx,vec3 gy,vec4 rect,float tx){
 // Sun angular radius 0.266 degrees. Search/filter ellipse uses orthographic
 // projection row lengths, not ad-hoc screen pixels or a global shadow blur.
 float iSearchDepth(vec4 rect,vec2 u,float receiver){
- float lo=0.,hi=clamp(receiver,0.,1.);
+ float lo=0.,hi=clamp(receiver,0.,1.);YDepthQuad q=iTileQuad(rect,u);
  // At a physical blocker, binary comparisons recover approximate first depth.
- for(int j=0;j<7;j++){float m=.5*(lo+hi);if(iTileDepth(rect,u,m)>.5)lo=m;else hi=m;}
+ for(int j=0;j<7;j++){float m=.5*(lo+hi);if(yCompareQuad(q,m)>.5)lo=m;else hi=m;}
  return .5*(lo+hi);
 }
 vec2 iUVScale(mat4 lm){return .5*vec2(length(vec3(lm[0].x,lm[1].x,lm[2].x)),length(vec3(lm[0].y,lm[1].y,lm[2].y)));}

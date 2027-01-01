@@ -10,7 +10,7 @@ vec3 yMirroredGlass(vec3 P,vec3 V,vec3 N,float r){
   if(abs(dot(pl.xyz,P)+pl.w)>.055||abs(dot(pl.xyz,N))<.97)continue;
   vec4 v=yMirrorM[i]*vec4(P,1.);if(v.w<=0.)continue;vec2 u=v.xy/v.w*.5+.5;
   float edge=min(min(u.x,u.y),min(1.-u.x,1.-u.y));if(edge<.002)continue;
-  vec3 c=i==0?texture(yMirrorA,u).rgb:texture(yMirrorB,u).rgb;
+  vec3 c=i==0?textureLod(yMirrorA,u,0.).rgb:textureLod(yMirrorB,u,0.).rgb;
   if(edge>=.02)return c;
   return mix(yWindowReflection(P,V,N,r),c,smoothstep(.002,.02,edge));}
  return yWindowReflection(P,V,N,r);}

@@ -2,9 +2,9 @@
 // sky_profiles.py. Coefficients are its actual km^-1 values converted to m^-1.
 // Do not mix the already-integrated infinite-distance sky into finite segments.
 export const aerialPerspectiveGLSL=`
-float yAirStaticSun(vec3 P,highp sampler2DShadow legacy,mat4 legacyLM){
+float yAirStaticSun(vec3 P,highp sampler2D legacy,mat4 legacyLM){
  vec3 q=(legacyLM*vec4(P,1.)).xyz*.5+.5;
- float a=iClipValid(q)>.5?texture(legacy,vec3(q.xy,q.z-.000015)):1.;
+ float a=iClipValid(q)>.5?yDepthCompare(legacy,vec3(q.xy,q.z-.000015)):1.;
  vec3 p=(iLM*vec4(P,1.)).xyz*.5+.5,f=(iFarLM*vec4(P,1.)).xyz*.5+.5;
  float edge=min(min(p.x,p.y),min(1.-p.x,1.-p.y));
  float useNear=iClipValid(p)*smoothstep(.012,.050,edge),nearSun=1.,farSun=1.;
@@ -21,7 +21,7 @@ float yAirStaticSun(vec3 P,highp sampler2DShadow legacy,mat4 legacyLM){
  if(useNear<.999&&iClipValid(f)>.5)farSun=iTileDepth(iFarRect,f.xy,f.z-.000015);
  return a*mix(farSun,nearSun,useNear);
 }
-vec3 yLocalAir(vec3 surface,vec3 P,vec3 camera,vec3 sunDirection,vec3 sunEoverPi,highp sampler2DShadow legacy,mat4 legacyLM){
+vec3 yLocalAir(vec3 surface,vec3 P,vec3 camera,vec3 sunDirection,vec3 sunEoverPi,highp sampler2D legacy,mat4 legacyLM){
  vec3 v=P-camera;float d=length(v);
  if(d<.01)return surface;
  vec3 ray=v/d;

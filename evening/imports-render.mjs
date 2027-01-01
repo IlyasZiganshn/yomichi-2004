@@ -1,5 +1,5 @@
 import {graphicsBudget,assertGraphics,drainGpu} from './gpu-budget.mjs?v=r11';
-import {aerialPerspectiveGLSL} from './aerial-perspective.mjs';
+import {aerialPerspectiveGLSL} from './aerial-perspective.mjs?v=r12';
 import {PROFILE} from './lighting-profile.mjs';
 import {loadContactAtlas} from './contact-atlas.mjs';
 import {thinRT,dielectricGLSL} from './thin-dielectric.mjs';
@@ -8,12 +8,12 @@ import {mixedSunGLSL} from './mixed-sun.mjs';
 // HDR target. A sun-depth receiver in the native stage preserves already baked
 // soft penumbrae and permits the *new* geometry to shadow the *old* road.
 import {prepareGpuSurfaces} from './gpu-surfaces.mjs?v=r11';
-import {townGLSL,createTownField} from './town-field.mjs';
+import {townGLSL,createTownField} from './town-field.mjs?v=r12';
 import {worldPolygons,preparedBounds,createVisibility,spans} from './visibility.mjs';
 import {loadGLTF,trs,nmatrix,corners,transform,I} from './imports-gltf.mjs?v=r11';
 import {mul,look,ortho,normalize} from './math.js';
 const head='#version 300 es\nprecision highp float;precision highp int;\n';
-import {cascadeShadowGLSL,shadowAtlasLayout,PLAYABLE_SHADOW_RECEIVERS} from './cascade-shadow.mjs';
+import {cascadeShadowGLSL,shadowAtlasLayout,PLAYABLE_SHADOW_RECEIVERS} from './cascade-shadow.mjs?v=r12';
 export const importedShadowGLSL=cascadeShadowGLSL;
 const depthVertex=head+`
 layout(location=0)in vec3 pos;layout(location=1)in vec3 nrm;
@@ -42,12 +42,12 @@ vec4 baseColour(){return texture(baseTex,tx(0,uvSet.x))*baseFactor*col;}
 `;
 const shadow=head+sampling+dielectricGLSL+`uniform float thinLevel,iThinIOR,iThinTau;uniform vec3 sunDir;void main(){float a=baseColour().a;if(iThinIOR>1.)a=1.-iThinRT(dot(normalize(wn),sunDir),iThinIOR,iThinTau).y;if((alphaThreshold>=0.||thinLevel>0.)&&a<max(alphaThreshold,thinLevel))discard;}`;
 function makeFS(probeGLSL,skyGLSL,roughGLSL,dyn){return head+sampling+probeGLSL+skyGLSL+roughGLSL+dyn+importedShadowGLSL+aerialPerspectiveGLSL+townGLSL+mixedSunGLSL('mixedSunAtlas',true)+dielectricGLSL+`
-in vec2 iChartUV;flat in float iChartEnabled;uniform highp sampler2DArray iContactAtlas;uniform float iThinIOR,iThinTau;uniform int iThinPass,iContactOn;uniform mat4 oldLM;uniform highp sampler2DShadow oldShadow;uniform highp sampler2DArray diffuseSH;
+in vec2 iChartUV;flat in float iChartEnabled;uniform highp sampler2DArray iContactAtlas;uniform float iThinIOR,iThinTau;uniform int iThinPass,iContactOn;uniform mat4 oldLM;uniform highp sampler2D oldShadow;uniform highp sampler2DArray diffuseSH;
 uniform vec4 clip;uniform vec3 eye,sunDir,sunRGB,emFactor;
 uniform vec4 material; // roughness factor, metalness factor, normal scale, occlusion strength
 uniform bool iNormalRG,iMetalRG;uniform float specF0;uniform int hasNormal,hasTangent,unlit,alphaBlend,isFoliage;out vec4 outColour;
 float oldVisible(vec3 P,vec3 N){vec3 q=(oldLM*vec4(P+N*.016,1.)).xyz*.5+.5;if(min(min(q.x,q.y),q.z)<0.||max(max(q.x,q.y),q.z)>1.)return 1.;
- float z=q.z-.00022-.00029*(1.-max(dot(N,sunDir),0.));return texture(oldShadow,vec3(q.xy,z));}
+ float z=q.z-.00022-.00029*(1.-max(dot(N,sunDir),0.));return yDepthCompare(oldShadow,vec3(q.xy,z));}
 vec3 normalAt(vec3 ng){if(hasNormal==0)return ng;
  vec2 u=tx(2,uvSet.z);vec3 tn=texture(normTex,u).rgb*2.-1.;if(iNormalRG)tn.z=sqrt(max(.000001,1.-dot(tn.xy,tn.xy)));tn.xy*=material.z;tn=normalize(tn);
  vec3 T,B;if(hasTangent!=0){T=wt.xyz-ng*dot(ng,wt.xyz);if(dot(T,T)<.00001)return ng;T=normalize(T);B=normalize(cross(ng,T))*sign(wt.w);}
@@ -73,23 +73,23 @@ void main(){if(dot(clip,vec4(wp,1.))<0.)discard;
  vec3 direct=sunRGB*nl*sh*((1.-F)*(1.-metal)*C.rgb+3.141593*D*Vis*F);
  TownBlend townField;if(iTownActive)townField=iWeights(wp+Ng*.08,Ng);
  if(iThinPass!=0){vec2 rt=iThinRT(dot(Ng,V),iThinIOR,iThinTau);if(iThinPass==1){outColour=vec4(vec3(rt.y),0.);return;}
-  vec2 ab=texture(yDFG,vec2(nv,r)).rg;vec3 reflected=iSpec(townField,wp,reflect(-V,N),r)*(rt.x*clamp(ab.x+ab.y,0.,1.));
+  vec2 ab=textureLod(yDFG,vec2(nv,r),0.).rg;vec3 reflected=iSpec(townField,wp,reflect(-V,N),r)*(rt.x*clamp(ab.x+ab.y,0.,1.));
   float rr=iThinRT(vh,iThinIOR,iThinTau).x;vec3 directR=sunRGB*nl*sh*(3.141593*D*Vis*rr);
   outColour=vec4(max(vec3(0.),reflected+directR),0.);return;}
- vec2 nUV=yLatlong(N);vec3 E=iTownActive?iDiffuse(diffuseSH,townField,N):mix(texture(diffuseSH,vec3(nUV,field.x)).rgb,texture(diffuseSH,vec3(nUV,field.y)).rgb,field.z);
+ vec2 nUV=yLatlong(N);vec3 E=iTownActive?iDiffuse(diffuseSH,townField,N):mix(textureLod(diffuseSH,vec3(nUV,field.x),0.).rgb,textureLod(diffuseSH,vec3(nUV,field.y),0.).rgb,field.z);
  // Perspective-correct irradiance evaluated at the authored smooth normal.
  // Exact two-sided surface selection. Only actual indirect diffuse changes.
- vec4 baked=vec4(0.);if(iContactOn!=0&&iChartEnabled>.5&&all(greaterThanEqual(iChartUV,vec2(0.))))baked=texture(iContactAtlas,vec3(iChartUV,gl_FrontFacing?0.:1.));
+ vec4 baked=vec4(0.);if(iContactOn!=0&&iChartEnabled>.5&&all(greaterThanEqual(iChartUV,vec2(0.))))baked=textureLod(iContactAtlas,vec3(iChartUV,gl_FrontFacing?0.:1.),0.);
  // The measured field uses the actual authored smooth normal; reject extreme mapped normal deviation.
  baked*=smoothstep(.5,.8660254,dot(N,Ng));float measured=clamp(baked.a,0.,1.);E=E*(1.-measured)+baked.rgb;
  float ao=mix(1.,texture(aoTex,tx(3,uvSet.w)).r,material.w);vec3 ambient=C.rgb*(1.-f0)*(1.-metal)*E;
- if(isFoliage!=0){vec2 bUV=yLatlong(-N);vec3 back=iTownActive?iDiffuse(diffuseSH,townField,-N):mix(texture(diffuseSH,vec3(bUV,field.x)).rgb,texture(diffuseSH,vec3(bUV,field.y)).rgb,field.z);
+ if(isFoliage!=0){vec2 bUV=yLatlong(-N);vec3 back=iTownActive?iDiffuse(diffuseSH,townField,-N):mix(textureLod(diffuseSH,vec3(bUV,field.x),0.).rgb,textureLod(diffuseSH,vec3(bUV,field.y),0.).rgb,field.z);
   // Modest thin-leaf transmission; pigment determines absorption, no emission.
   ambient+=.08*C.rgb*(back+sunRGB*max(dot(-N,sunDir),0.)*sh);}
  vec3 sp;
- if(iTownActive){vec2 ab=texture(yDFG,vec2(nv,r)).rg;sp=iSpec(townField,wp,reflect(-V,N),r)*(f0*ab.x+ab.y);}
+ if(iTownActive){vec2 ab=textureLod(yDFG,vec2(nv,r),0.).rg;sp=iSpec(townField,wp,reflect(-V,N),r)*(f0*ab.x+ab.y);}
  else{sp=yRoughLight(wp,N,V,nv,max(.32,r),f0);
-  if(r<.32){vec2 ab=texture(yDFG,vec2(nv,r)).rg;vec3 sharp=yReflection(wp,reflect(-V,N),r)*(f0*ab.x+ab.y);sp=mix(sharp,sp,smoothstep(.1,.32,r));}}
+  if(r<.32){vec2 ab=textureLod(yDFG,vec2(nv,r),0.).rg;vec3 sharp=yReflection(wp,reflect(-V,N),r)*(f0*ab.x+ab.y);sp=mix(sharp,sp,smoothstep(.1,.32,r));}}
  // Measured diffuse already contains actual modeled contact occlusion.
  // Do not multiply it by the same authored macro-AO a second time.
  // Keep authored AO on probe-based specular and entirely unmeasured rows.
@@ -139,7 +139,7 @@ export async function createImportsRenderer(g,{program,measuredSun,blockerField,
  let activeFragment=fullFragment;
  if(active){if(!lat)throw Error('Missing angular lookup ABI');
   activeFragment=makeFS(lat+'\n',skyGLSL,'uniform highp sampler2D yDFG;\n',dynamicShadowGLSL).replace('uniform bool iTownActive;','const bool iTownActive=true;');
-  const fallback='else{sp=yRoughLight(wp,N,V,nv,max(.32,r),f0);\n  if(r<.32){vec2 ab=texture(yDFG,vec2(nv,r)).rg;vec3 sharp=yReflection(wp,reflect(-V,N),r)*(f0*ab.x+ab.y);sp=mix(sharp,sp,smoothstep(.1,.32,r));}}';
+  const fallback='else{sp=yRoughLight(wp,N,V,nv,max(.32,r),f0);\n  if(r<.32){vec2 ab=textureLod(yDFG,vec2(nv,r),0.).rg;vec3 sharp=yReflection(wp,reflect(-V,N),r)*(f0*ab.x+ab.y);sp=mix(sharp,sp,smoothstep(.1,.32,r));}}';
   if(!activeFragment.includes(fallback))throw Error('Legacy glossy fallback changed');
   activeFragment=activeFragment.replace(fallback,'');
  }
@@ -183,7 +183,7 @@ export async function createImportsRenderer(g,{program,measuredSun,blockerField,
  let nearPlanes=planes(iLM),farPlanes=planes(iFarLM),shadowNearTriangles=0,shadowFarTriangles=0,shadowNearDraws=0,shadowFarDraws=0;
  const uvRect=r=>[r[0]/atlas.width,r[1]/atlas.height,r[2]/atlas.width,r[3]/atlas.height],nearRect=uvRect(atlas.near),farRect=uvRect(atlas.far),thinRects=atlas.thin.flatMap(uvRect);
  g.bindTexture(g.TEXTURE_2D,is);g.texStorage2D(g.TEXTURE_2D,1,g.DEPTH_COMPONENT24,atlas.width,atlas.height);
- for(let [p,v] of [[g.TEXTURE_COMPARE_MODE,g.COMPARE_REF_TO_TEXTURE],[g.TEXTURE_COMPARE_FUNC,g.LEQUAL],[g.TEXTURE_MIN_FILTER,g.LINEAR],[g.TEXTURE_MAG_FILTER,g.LINEAR],[g.TEXTURE_WRAP_S,g.CLAMP_TO_EDGE],[g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE]])g.texParameteri(g.TEXTURE_2D,p,v);
+ for(let [p,v] of [[g.TEXTURE_COMPARE_MODE,g.NONE],[g.TEXTURE_COMPARE_FUNC,g.LEQUAL],[g.TEXTURE_MIN_FILTER,g.NEAREST],[g.TEXTURE_MAG_FILTER,g.NEAREST],[g.TEXTURE_WRAP_S,g.CLAMP_TO_EDGE],[g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE]])g.texParameteri(g.TEXTURE_2D,p,v);
  g.bindFramebuffer(g.FRAMEBUFFER,sf);g.framebufferTexture2D(g.FRAMEBUFFER,g.DEPTH_ATTACHMENT,g.TEXTURE_2D,is,0);g.drawBuffers([g.NONE]);g.readBuffer(g.NONE);if(g.checkFramebufferStatus(g.FRAMEBUFFER)!==g.FRAMEBUFFER_COMPLETE)throw Error('Import shadow framebuffer incomplete');
  function bind(i,type,t){g.activeTexture(g.TEXTURE0+i);g.bindTexture(type,t);}
  let crankAngle=0;function material(m,U,isDepth,hasTan){g.uniform1f(U('kitahashiCrankAngle'),m.label==='Kitahashi | physical rotary grip'?-crankAngle:0);

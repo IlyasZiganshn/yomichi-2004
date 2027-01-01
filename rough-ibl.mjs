@@ -1,7 +1,7 @@
 // True local captured light, preintegrated with a rough GGX distribution; Fresnel/Smith split-sum weights.
 export const roughGLSL=`
 uniform highp sampler2DArray yRough;uniform highp sampler2D yDFG;uniform int yNrough;
-vec3 yLayer(int loc,float t,vec2 uv){float low=floor(t);vec3 a=texture(yRough,vec3(uv,float(loc*5)+low)).rgb,b=texture(yRough,vec3(uv,float(loc*5)+min(low+1.,4.))).rgb;return mix(a,b,fract(t));}
+vec3 yLayer(int loc,float t,vec2 uv){float low=floor(t);vec3 a=textureLod(yRough,vec3(uv,float(loc*5)+low),0.).rgb,b=textureLod(yRough,vec3(uv,float(loc*5)+min(low+1.,4.)),0.).rgb;return mix(a,b,fract(t));}
 int yStreetIndex(int i){return i>6?22+(i-7)*2:2*i;}
 vec3 yRoughLightSide(vec3 P,vec3 N,vec3 G,vec3 V,float nv,float rough,vec3 F0){
  vec2 uv=yLatlong(reflect(-V,N));float t=clamp((rough-.32)/.165,0.,4.);vec3 Li;
@@ -40,7 +40,7 @@ vec3 yRoughLightSide(vec3 P,vec3 N,vec3 G,vec3 V,float nv,float rough,vec3 F0){
  if(roomSide.y>=2.91&&roomSide.y<5.2&&roomSide.x> -4.37&&roomSide.x<.96&&roomSide.z> -48.46&&roomSide.z< -43.23)Li=yLayer(49,t,uv);
  if(roomSide.y>=2.9&&roomSide.y<5.1&&roomSide.x> -9.18&&roomSide.x< -5.33&&roomSide.z> -10.&&roomSide.z< -6.46)Li=yLayer(50,t,uv);
  }
- vec2 ab=texture(yDFG,vec2(nv,rough)).rg;return Li*(F0*ab.x+ab.y);
+ vec2 ab=textureLod(yDFG,vec2(nv,rough),0.).rg;return Li*(F0*ab.x+ab.y);
 }
 // Dormant imported legacy fallback ABI; active district shader removes this.
 // Native production calls the explicit geometric normal side variant.

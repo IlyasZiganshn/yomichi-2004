@@ -15,8 +15,8 @@
       "sha256": "45ab72eb04e5187658614bf349cc10e571a427675f8af4e223f6bccdf73d2dec"
     },
     "aerial-perspective.mjs": {
-      "bytes": 2832,
-      "sha256": "832374d316d1829b15f590da568ce2adddee549efde6584bf9ae5171f5f4c354"
+      "bytes": 2826,
+      "sha256": "dd1e3afbb1a99757eeda7523460fd21da6ae63ba61b6fdbaca434bb5cc72cd68"
     },
     "audio/assets/CREDITS.txt": {
       "bytes": 2240,
@@ -247,8 +247,8 @@
       "sha256": "f35711867f489fdff253cf4c0115552e6328431bf4b0d542e17a51d0a5e6503f"
     },
     "cascade-shadow.mjs": {
-      "bytes": 5129,
-      "sha256": "cb21cf719503571bd8da6886a7b5bc5935ab88b63b730ce2235d3827cbe735b1"
+      "bytes": 5333,
+      "sha256": "649368ba2b847bbaf3d916dace57e3227726e813b4d1bb300d794b1f138f22a6"
     },
     "chunks.js": {
       "bytes": 2794,
@@ -259,8 +259,8 @@
       "sha256": "f2952c2c5295cb2e8128b31a7e37cfb0db274fc4024267513067d66162301462"
     },
     "crossing-render.js": {
-      "bytes": 18917,
-      "sha256": "7154d5d5042f677f3d5271a3c897edf9ab457b2ad18cb275a33ac38db972d0ba"
+      "bytes": 19050,
+      "sha256": "fd4176377673dece59ba25ca56b877422e78e73356f1caa095874341f19117d3"
     },
     "crossing.js": {
       "bytes": 8681,
@@ -303,8 +303,8 @@
       "sha256": "1f8eb263da17bbed0411d0266088a5ba0c40994f57b72e14b3e36bb825f8f8e7"
     },
     "imports-render.mjs": {
-      "bytes": 31085,
-      "sha256": "7a305cd27edd773ea1b7f85f673d3c3428308ee094a814b49ac56c1d5c541211"
+      "bytes": 31141,
+      "sha256": "473a06b01e91f24825dbaf424dcc6881b6dad75407890e03894b5602507ee3a9"
     },
     "imports/architecture/aki-arakawa.glb.gz": {
       "bytes": 1492501,
@@ -1224,7 +1224,7 @@
     },
     "index.html": {
       "bytes": 13446,
-      "sha256": "b9f153b45c47b22102273a9c84416c031f1b3d9ad5ce2c6521378bd7952160af"
+      "sha256": "a1d3ee40ad2cd35c207fa220fbb138e1016176e420d0c6d270f9b6322b599c67"
     },
     "kitahashi.css": {
       "bytes": 2714,
@@ -1260,7 +1260,7 @@
     },
     "main.js": {
       "bytes": 19367,
-      "sha256": "a3f908c23ab83d5c8413bfd9ae8f7c0ea47d9787cb7f345ea2b1270e0e6f09fa"
+      "sha256": "952f798fe1a7b7479ed2fa9fc59c533eef0bf0c6ebd2d299c29c48310c06fa28"
     },
     "maps/0-c.webp": {
       "bytes": 528,
@@ -1503,16 +1503,16 @@
       "sha256": "57ce541261e4f234a45c50b298f9535c21f6db72b30a625d934c76f433aa4719"
     },
     "optical-module.js": {
-      "bytes": 9455,
-      "sha256": "3e281a237ad99ab3fdf2bce1224b4c84b23aee8816606bbc466a37da9ae36d06"
+      "bytes": 9467,
+      "sha256": "4d00281370904942da5b8a9d15d46f21c420f865ce0b9d2b8ab5216d8d331697"
     },
     "photographic.mjs": {
       "bytes": 764,
       "sha256": "c031684c00d905c7ee296a57c9f17730fb117a5236939af36dccf5a08f1b4d42"
     },
     "planars.mjs": {
-      "bytes": 5820,
-      "sha256": "376248143d95e4b069ba36066faeccce5aa8b034a410dfc41c2e56479d0ff8a5"
+      "bytes": 5832,
+      "sha256": "d874615730ce6408cf6e909831d565804c36ab301aaca8cb71140b0e4a2c151c"
     },
     "pocket-player.mjs": {
       "bytes": 17960,
@@ -1531,16 +1531,16 @@
       "sha256": "7afce12f409cee24bf2d525511941063b7d994759ac24fb49ae2b0c90dd74743"
     },
     "rail-light.mjs": {
-      "bytes": 3496,
-      "sha256": "25f85de2ec4471d352e8002843310c0ea1b8f702b777652d001bd5f821710151"
+      "bytes": 3544,
+      "sha256": "5cc48127f609333487b2876d68f415bdf8782e1699fcd420aad61bfb65b7b1aa"
     },
     "rail-pose.mjs": {
       "bytes": 531,
       "sha256": "061ed4ae7f8682ee7ff4fcf593f24da50f99afa6e665c7bef26a41cda6031d60"
     },
     "render.js": {
-      "bytes": 26435,
-      "sha256": "d10130c57868acdb98ebc5a6d68280090efc23322ba816931e365f55054e6021"
+      "bytes": 26467,
+      "sha256": "26ba700be0988482b0e0f62e690930a4e1be1c2d21678705a5f96cd0a6e6df33"
     },
     "rolling/rail-field.bin.gz": {
       "bytes": 2809597,
@@ -1583,12 +1583,16 @@
       "sha256": "3b6568ed2429704897bd0922ed5de6cea60ac56c20f7454cb5d5c6f04e1d79fd"
     },
     "rough-ibl.mjs": {
-      "bytes": 5293,
-      "sha256": "114dd4247dd3719aa2027564b21b693b25ab9cd8bfc5202b8817936db22aed44"
+      "bytes": 5311,
+      "sha256": "e3a99b20898eee17333a0084a8054495d820ea088c77046bc2b716f7953daaf1"
     },
     "scene.bin.gz": {
       "bytes": 4657784,
       "sha256": "1cc8bbc5ed7273000a2f0a93fb7bbe544ba18b2686f030961ce20e54041ad1df"
+    },
+    "shadow-compare.mjs": {
+      "bytes": 1155,
+      "sha256": "3c39bc3218c321617a541610ce96baa90771560617a4276b5492bb431021d70b"
     },
     "sky-angular.bin.gz": {
       "bytes": 24585,
@@ -1627,8 +1631,8 @@
       "sha256": "d6389a867751fcb3d317114ae74d9aed447ec2edb0e7d1ed3af249a55f51685e"
     },
     "town-field.mjs": {
-      "bytes": 8087,
-      "sha256": "6e0ec48b671621e683c73b1647b07864d783d32e9f0ee231de382c0e06b8907d"
+      "bytes": 8093,
+      "sha256": "4b8a38639ac7aede780a2d37452bb48ae9863012ab2c4b62432ba0b5a1a9572b"
     },
     "verified-fallback.mjs": {
       "bytes": 1570,

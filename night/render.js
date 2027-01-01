@@ -3,13 +3,13 @@ import {PROFILE} from './lighting-profile.mjs';
 import {mixedSunGLSL} from './mixed-sun.mjs';
 import {frameTiming} from './frame-timing.mjs';
 import {createDayRoad,roadGLSL} from './day-road.mjs';
-import {createImportsRenderer, importedShadowGLSL} from './imports-render.mjs?v=r11';
-import {createCrossingRenderer,dynamicShadowGLSL} from './crossing-render.js';
+import {createImportsRenderer, importedShadowGLSL} from './imports-render.mjs?v=r12';
+import {createCrossingRenderer,dynamicShadowGLSL} from './crossing-render.js?v=r12';
 import {packets}from './chunks.js';
-import {planarGLSL,makePlanars} from './planars.mjs';
+import {planarGLSL,makePlanars} from './planars.mjs?v=r12';
 import {daylightGain,transferGLSL} from './photographic.mjs';
-import {roughGLSL,loadRough} from './rough-ibl.mjs';
-import {probeGLSL,skyGLSL,nightSkyDisplayGLSL,loadOptics} from './optical-module.js';
+import {roughGLSL,loadRough} from './rough-ibl.mjs?v=r12';
+import {probeGLSL,skyGLSL,nightSkyDisplayGLSL,loadOptics} from './optical-module.js?v=r12';
 import {normalize,cross,mul,look,persp,ortho}from './math.js';
 const SUN=normalize(PROFILE.solarDirection),WHITE=PROFILE.solarEoverPi;const II='#version 300 es\nprecision highp float;precision highp int;\n';
 const unpack=II+`layout(location=0)in vec3 aPos;layout(location=1)in vec4 aNormFlag;layout(location=2)in vec2 aUv;layout(location=3)in vec4 aColorTile;
@@ -20,7 +20,7 @@ gl_Position=mvp*vec4(p,1.);}`;
 const material= `in vec2 yBary;in vec3 p;in vec3 n;in vec3 clr;in vec2 uv;flat in int kind;flat in int tile;flat in int tri;
 uniform highp sampler2DArray colorTex;uniform highp sampler2DArray surfaceTex;uniform vec3 mean[24];`;
 const depths=II+material+`void main(){if(kind==1)discard;if(kind==2&&tile>=8&&texture(colorTex,vec3(uv,float(tile))).a<.5)discard;}`;
-const lit=II+material+roadGLSL+probeGLSL+roughGLSL+skyGLSL+planarGLSL+dynamicShadowGLSL+importedShadowGLSL+`uniform highp sampler2DShadow sm;uniform highp sampler2DArray yGroundSun;uniform vec2 yGroundZ;uniform float yGroundWest;uniform highp sampler2D irradiance;uniform highp sampler2D ySurface;uniform vec3 eye;uniform mat4 lm;uniform vec3 sunDir;uniform vec3 sunRGB;uniform float sRes;uniform int triCount;uniform float atmWet;uniform int transparentOnly;
+const lit=II+material+roadGLSL+probeGLSL+roughGLSL+skyGLSL+planarGLSL+dynamicShadowGLSL+importedShadowGLSL+`uniform highp sampler2D sm;uniform highp sampler2DArray yGroundSun;uniform vec2 yGroundZ;uniform float yGroundWest;uniform highp sampler2D irradiance;uniform highp sampler2D ySurface;uniform vec3 eye;uniform mat4 lm;uniform vec3 sunDir;uniform vec3 sunRGB;uniform float sRes;uniform int triCount;uniform float atmWet;uniform int transparentOnly;
 out vec4 outColor;
 ${mixedSunGLSL('yGroundSun')}
 const float PI=3.14159265;
@@ -35,14 +35,14 @@ float visibility(vec3 P,vec3 N){
   vec2 field=textureGrad(yGroundSun,vec3(guv,sl),vec2(dFdx(P.x)/xl,dFdx(P.z)/zl),vec2(dFdy(P.x)/xl,dFdy(P.z)/zl)).rg;float h=-.16+.62*(field.g*255.-1.)/254.;
   if(field.g>.003 && abs(h-P.y)<.022)return mix(field.r*importedVisibility(P,N),measured.x,measured.y)*crossingVisibility(P,N);
  }
- vec4 v=lm*vec4(P+N*.016,1.);vec3 c=v.xyz*.5+.5;float sum=0.;float bias=.00016+.00032*(1.-clamp(dot(N,sunDir),0.,1.));for(int x=-1;x<=1;x++)for(int y=-1;y<=1;y++)sum+=texture(sm,vec3(c.xy+vec2(x,y)/sRes,c.z-bias));return mix(sum/9.*importedVisibility(P,N),measured.x,measured.y)*crossingVisibility(P,N);}
+ vec4 v=lm*vec4(P+N*.016,1.);vec3 c=v.xyz*.5+.5;float sum=0.;float bias=.00016+.00032*(1.-clamp(dot(N,sunDir),0.,1.));for(int x=-1;x<=1;x++)for(int y=-1;y<=1;y++)sum+=yDepthCompare(sm,vec3(c.xy+vec2(x,y)/sRes,c.z-bias));return mix(sum/9.*importedVisibility(P,N),measured.x,measured.y)*crossingVisibility(P,N);}
 void main(){if(dot(yClip,vec4(p,1.))<0.)discard;if((transparentOnly==0&&kind==1)||(transparentOnly==1&&kind!=1))discard;
 vec4 t=texture(colorTex,vec3(uv,float(tile)));if(kind==2&&tile>=8&&t.a<.5)discard;vec3 m=texture(surfaceTex,vec3(uv,float(tile))).rgb;
 vec3 C=lin(clamp((tile>=14&&tile<=19)?t.rgb:clr*(tile==0?vec3(1.):t.rgb/max(mean[tile],vec3(.1))),.008,1.));vec3 N=normalize(n),V=normalize(eye-p);if(dot(N,V)<0.)N=-N;
 vec3 dp1=dFdx(p),dp2=dFdy(p);vec2 du=dFdx(uv),dv=dFdy(uv);float det=du.x*dv.y-du.y*dv.x;vec3 T=dp1*dv.y-dp2*du.y;T-=N*dot(N,T);
 if(abs(det)>.0000001&&dot(T,T)>.000000000001&&tile!=0){T=normalize(T)*sign(det);vec3 B=normalize(cross(N,T))*sign(det);vec2 xy=(m.rg*2.-1.)*.64;N=normalize(T*xy.x+B*xy.y+N*sqrt(max(.02,1.-dot(xy,xy))));}
 if(tile==1&&n.y>.78&&p.y<.6){vec3 oldC=C,oldN=N;measurePavement(p,n,clr,oldC,oldN,C,N,m);}
-float nl=max(dot(N,sunDir),0.),nv=max(dot(N,V),.001);ivec2 wh=textureSize(irradiance,0);vec4 field=texelFetch(irradiance,ivec2(tri%wh.x,tri/wh.x),0);vec4 opposite=texelFetch(irradiance,ivec2((tri+triCount)%wh.x,(tri+triCount)/wh.x),0);if(kind==2&&dot(n,V)<0.){vec4 temp=field;field=opposite;opposite=temp;}if(field.a<0.){int k=int(-field.a-1.),j=2*triCount+k;ivec2 atlas=textureSize(ySurface,0);vec4 rect=texelFetch(irradiance,ivec2(j%wh.x,j/wh.x),0);vec2 coord=(rect.xy+.5+clamp(yBary,vec2(0.),vec2(1.))*(rect.z-1.))/vec2(atlas);field.rgb=texture(ySurface,coord).rgb;}float shadow=visibility(p,N);
+float nl=max(dot(N,sunDir),0.),nv=max(dot(N,V),.001);ivec2 wh=textureSize(irradiance,0);vec4 field=texelFetch(irradiance,ivec2(tri%wh.x,tri/wh.x),0);vec4 opposite=texelFetch(irradiance,ivec2((tri+triCount)%wh.x,(tri+triCount)/wh.x),0);if(kind==2&&dot(n,V)<0.){vec4 temp=field;field=opposite;opposite=temp;}if(field.a<0.){int k=int(-field.a-1.),j=2*triCount+k;ivec2 atlas=textureSize(ySurface,0);vec4 rect=texelFetch(irradiance,ivec2(j%wh.x,j/wh.x),0);vec2 coord=(rect.xy+.5+clamp(yBary,vec2(0.),vec2(1.))*(rect.z-1.))/vec2(atlas);field.rgb=textureLod(ySurface,coord,0.).rgb;}float shadow=visibility(p,N);
 vec3 H=normalize(sunDir+V);float nh=max(dot(N,H),0.),vh=max(dot(V,H),0.);float r=kind==1?.10:kind==4?.37:clamp(m.b,.32,.98);if(atmWet>0.&&tile==1){r=mix(r,.17,atmWet);C*=mix(1.,.58,atmWet);}
 float a=r*r,a2=a*a,d=nh*nh*(a2-1.)+1.;float D=a2/max(PI*d*d,.0000001);
 float G=2.*nl/max(.001,nl+sqrt(a2+(1.-a2)*nl*nl))*2.*nv/max(.001,nv+sqrt(a2+(1.-a2)*nv*nv));vec3 F0=kind==4?mix(vec3(.38),C,.35):vec3(.038);vec3 F=F0+(1.-F0)*pow(1.-vh,5.);
@@ -60,7 +60,7 @@ o=vec4(min(vec3(60000.),s),0.);}`;
 const tonemap=II+transferGLSL+`in vec2 uv;out vec4 o;uniform sampler2D scene;uniform sampler2D meter;uniform vec2 viewUV;uniform float exposure;uniform float yScreenAA;
 // The HDR alpha marks sky (0) versus opaque geometry (1); blended
 // glass may have intermediate alpha. It is evidence, not sample-perfect coverage.
-vec4 scenePixel(vec2 q){vec2 t=1./vec2(textureSize(scene,0));return texture(scene,clamp(q,t*.5,viewUV-t*.5));}
+vec4 scenePixel(vec2 q){vec2 t=1./vec2(textureSize(scene,0));return textureLod(scene,clamp(q,t*.5,viewUV-t*.5),0.);}
 vec3 mapPixel(vec2 q,float scale){return yPhotographic(scenePixel(q).rgb*scale);}
 float screenLuma(vec3 c){return dot(c,vec3(.299,.587,.114));}
 vec3 reconstructEdge(vec2 q,float scale){
@@ -114,7 +114,7 @@ vec3 reconstructEdge(vec2 q,float scale){
  vec3 resolved=yPhotographic(mix(keepHDR,nHDR,blendWeight)*scale);
  return mix(original,resolved,gate);
 }
-void main(){vec2 m=texture(meter,vec2(.5)).rg;float autoEV=(m.x+m.y/255.)*30.000000000000+(-7.019908796275);float scale=exposure>0.?exposure*129275.665282975970:exp2(autoEV);
+void main(){vec2 m=textureLod(meter,vec2(.5),0.).rg;float autoEV=(m.x+m.y/255.)*30.000000000000+(-7.019908796275);float scale=exposure>0.?exposure*129275.665282975970:exp2(autoEV);
 o=vec4(reconstructEdge(uv*viewUV,scale),1.);}`;
 function program(g,v,f){let p=g.createProgram();for(const [type,src]of [[g.VERTEX_SHADER,v],[g.FRAGMENT_SHADER,f]]){let s=g.createShader(type);g.shaderSource(s,src);g.compileShader(s);if(!g.getShaderParameter(s,g.COMPILE_STATUS))throw Error(g.getShaderInfoLog(s));g.attachShader(p,s);}g.linkProgram(p);if(!g.getProgramParameter(p,g.LINK_STATUS))throw Error(g.getProgramInfoLog(p));return p}
 async function bytes(url){let r=await fetch(url);if(!r.ok)throw Error(r.status+' '+url);let b=await r.arrayBuffer();if(url.endsWith('.gz')&&new Uint8Array(b)[0]==31)b=await new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();return b}
@@ -136,7 +136,7 @@ for(let i=0;i<sk;i++){let id,x,y,z;if(isFine){let off=20+i*16;id=si.getUint32(of
  if(id>=W.tris||seen.has(id)||z<2||z>128||x+z>sw0||y+z>sh0)throw Error('Неверный адрес физической карты стены');seen.add(id);ids[i]=id;sRects.set([x,y,z,0],i*4);if(z>14)fineCharts++;}
 const sTex=g.createTexture();g.bindTexture(g.TEXTURE_2D,sTex);g.texImage2D(g.TEXTURE_2D,0,g.RGBA16F,sw0,sh0,0,g.RGBA,g.HALF_FLOAT,new Uint16Array(sr,sOff));for(let [k,v]of [[g.TEXTURE_MIN_FILTER,g.LINEAR],[g.TEXTURE_MAG_FILTER,g.LINEAR],[g.TEXTURE_WRAP_S,g.CLAMP_TO_EDGE],[g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE]])g.texParameteri(g.TEXTURE_2D,k,v);
 let rad=g.createTexture(),rw=1024,rh=Math.ceil((W.tris*2+sk)/rw);g.bindTexture(g.TEXTURE_2D,rad);let pdata=new Float32Array(rw*rh*4);pdata.set(new Float32Array(ir));for(let i=0;i<ids.length;i++)pdata[4*ids[i]+3]=-i-1;let hv=new Uint16Array(back);for(let i=0;i<hv.length;i++){let h=hv[i],e=h>>10&31,m=h&1023;pdata[W.tris*4+i]=(h&32768?-1:1)*(e?Math.pow(2,e-15)*(1+m/1024):m*5.960464477539063e-8);}pdata.set(sRects,W.tris*8);g.texImage2D(g.TEXTURE_2D,0,g.RGBA32F,rw,rh,0,g.RGBA,g.FLOAT,pdata);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_MIN_FILTER,g.NEAREST);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_MAG_FILTER,g.NEAREST);
-let Nres=Math.min(budget.shadowLimit,g.getParameter(g.MAX_TEXTURE_SIZE)),sh=g.createTexture(),sf=g.createFramebuffer();g.bindTexture(g.TEXTURE_2D,sh);g.texStorage2D(g.TEXTURE_2D,1,g.DEPTH_COMPONENT24,Nres,Nres);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_COMPARE_MODE,g.COMPARE_REF_TO_TEXTURE);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_COMPARE_FUNC,g.LEQUAL);for(let [p,v]of [[g.TEXTURE_MIN_FILTER,g.LINEAR],[g.TEXTURE_MAG_FILTER,g.LINEAR],[g.TEXTURE_WRAP_S,g.CLAMP_TO_EDGE],[g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE]])g.texParameteri(g.TEXTURE_2D,p,v);g.bindFramebuffer(g.FRAMEBUFFER,sf);g.framebufferTexture2D(g.FRAMEBUFFER,g.DEPTH_ATTACHMENT,g.TEXTURE_2D,sh,0);g.drawBuffers([g.NONE]);g.readBuffer(g.NONE);if(g.checkFramebufferStatus(g.FRAMEBUFFER)!=g.FRAMEBUFFER_COMPLETE)throw Error('Shadow framebuffer incomplete');
+let Nres=Math.min(budget.shadowLimit,g.getParameter(g.MAX_TEXTURE_SIZE)),sh=g.createTexture(),sf=g.createFramebuffer();g.bindTexture(g.TEXTURE_2D,sh);g.texStorage2D(g.TEXTURE_2D,1,g.DEPTH_COMPONENT24,Nres,Nres);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_COMPARE_MODE,g.NONE);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_COMPARE_FUNC,g.LEQUAL);for(let [p,v]of [[g.TEXTURE_MIN_FILTER,g.NEAREST],[g.TEXTURE_MAG_FILTER,g.NEAREST],[g.TEXTURE_WRAP_S,g.CLAMP_TO_EDGE],[g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE]])g.texParameteri(g.TEXTURE_2D,p,v);g.bindFramebuffer(g.FRAMEBUFFER,sf);g.framebufferTexture2D(g.FRAMEBUFFER,g.DEPTH_ATTACHMENT,g.TEXTURE_2D,sh,0);g.drawBuffers([g.NONE]);g.readBuffer(g.NONE);if(g.checkFramebufferStatus(g.FRAMEBUFFER)!=g.FRAMEBUFFER_COMPLETE)throw Error('Shadow framebuffer incomplete');
 const locations=new WeakMap();const U=(p,n)=>{let m=locations.get(p);if(!m){m=new Map();locations.set(p,m);}if(!m.has(n))m.set(n,g.getUniformLocation(p,n));return m.get(n);};let mirrors=makePlanars(g,geo,mul,U);let mid=[0,3,-11],lpos=mid.map((x,i)=>x+SUN[i]*85),lm=mul(ortho(54,49,10,160),look(lpos,SUN.map(x=>-x)));const moving=await createCrossingRenderer(g,{bytes,program,U,probeGLSL,skyGLSL,roughGLSL,optics,dielectric,SUN,WHITE,lm,sm:sh,sRes:Nres});const imports=await createImportsRenderer(g,{program,measuredSun:gsTex,blockerField,probeGLSL,skyGLSL,roughGLSL,dynamicShadowGLSL,optics,dielectric,moving,SUN,WHITE,lm,sm:sh,sRes:Nres});
 assertGraphics(g,'модели и свет');let sfDirty=true,lastRepairShadow=0;let target=g.createFramebuffer(),ct=g.createTexture(),dr=g.createRenderbuffer(),ww=0,hh=0,frames=0,ex=1.;
 function bindTex(i,target,t){g.activeTexture(g.TEXTURE0+i);g.bindTexture(target,t)}

@@ -44,7 +44,7 @@ TownBlend iWeights(vec3 P,vec3 N){
  for(int j=0;j<I_MAX;j++){if(j>=result.count)break;result.w[j]/=max(1e-12,total);}
  return result;
 }
-vec3 iDiffuse(highp sampler2DArray t,TownBlend field,vec3 N){vec3 sum=vec3(0.);vec2 u=yLatlong(N);for(int j=0;j<I_MAX;j++){if(j>=field.count)break;sum+=field.w[j]*texture(t,vec3(u,float(field.ids[j]))).rgb;}return sum;}
+vec3 iDiffuse(highp sampler2DArray t,TownBlend field,vec3 N){vec3 sum=vec3(0.);vec2 u=yLatlong(N);for(int j=0;j<I_MAX;j++){if(j>=field.count)break;sum+=field.w[j]*textureLod(t,vec3(u,float(field.ids[j])),0.).rgb;}return sum;}
 vec3 iSpec(TownBlend field,vec3 P,vec3 R,float rough){
  vec3 sum=vec3(0.);for(int j=0;j<I_MAX;j++){if(j>=field.count)break;if(field.w[j]<=0.)continue;int id=field.ids[j];vec3 d=P-iCenter(id),L=R;
   if(rough<.48){for(int k=0;k<2;k++){float range=textureLod(iCaptured,vec3(yLatlong(L),float(id)),0.).a;
