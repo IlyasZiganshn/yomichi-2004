@@ -1,10 +1,10 @@
 {
-  "status": "Uninstalled R26 draft. Local/whole-world source cross and glTF validation pass; physical support/route/visual/transport have NOT been accepted. Independent new-new noncoplanar and ground outlet clearance still required.",
+  "status": "Uninstalled R26 draft; source/world strict cross and glTF validation pass. Noncoplanar new-new intersections are limited to named local physical assembly seams, largest 24 mm; visual and light acceptance pending. No changes to R25.",
   "parentSourceRepository": "abf68951c3f5831a6dc135a919d67a478db89340",
   "models": {
     "horizon-west": {
       "newFaces": 13970,
-      "candidateSHA256": "1bbf5984a5c4cc3e6f200a6b2cfbb7441171e4ac55bd8ded5b59e9fb1a7d9ec7",
+      "candidateSHA256": "22a714407788dcd5eaf9e543248ebf64106526a6a6adb3a203f378a43e015431",
       "oldGutterFacesRemoved": 100,
       "retainedSourceBufferExact": true,
       "wallAndFasciaAttachmentCrossings": 779,
@@ -13,7 +13,105 @@
       "sameFacingCoplanarPairs": 0,
       "oppositeFacingJointPairs": 440,
       "validationErrors": 0,
-      "validationWarnings": 0
+      "validationWarnings": 0,
+      "assemblyContacts": [
+        {
+          "parts": [
+            "gutter cradle edge",
+            "open gutter shell"
+          ],
+          "count": 2134,
+          "maxM": 0.010213106844280615
+        },
+        {
+          "parts": [
+            "gutter cradle rim",
+            "open gutter shell"
+          ],
+          "count": 89,
+          "maxM": 0.01800060694848907
+        },
+        {
+          "parts": [
+            "gutter end stop",
+            "open gutter shell"
+          ],
+          "count": 185,
+          "maxM": 0.009821739876015754
+        },
+        {
+          "parts": [
+            "collector transition",
+            "open gutter shell"
+          ],
+          "count": 310,
+          "maxM": 0.018557538363831616
+        },
+        {
+          "parts": [
+            "actual outlet cut thickness",
+            "collector transition"
+          ],
+          "count": 60,
+          "maxM": 0.002078521060114769
+        },
+        {
+          "parts": [
+            "clamp return",
+            "continuous mitered downpipe outer"
+          ],
+          "count": 1680,
+          "maxM": 0.011444950295998974
+        },
+        {
+          "parts": [
+            "gutter end stop",
+            "gutter rim"
+          ],
+          "count": 2,
+          "maxM": 0.0024012512235797976
+        },
+        {
+          "parts": [
+            "collar support",
+            "continuous mitered downpipe outer"
+          ],
+          "count": 84,
+          "maxM": 0.012009816745246482
+        },
+        {
+          "parts": [
+            "collar support",
+            "drain securing collar"
+          ],
+          "count": 392,
+          "maxM": 0.022567631061715776
+        },
+        {
+          "parts": [
+            "fascia hanger lower arm",
+            "fascia hanger stem"
+          ],
+          "count": 136,
+          "maxM": 0.01703927133840045
+        },
+        {
+          "parts": [
+            "fascia hanger backing",
+            "fascia hanger stem"
+          ],
+          "count": 74,
+          "maxM": 0.01999933342731631
+        },
+        {
+          "parts": [
+            "collar support",
+            "verified wall anchor"
+          ],
+          "count": 132,
+          "maxM": 0.023999625208502746
+        }
+      ]
     },
     "horizon-southwest": {
       "newFaces": 10400,
@@ -26,11 +124,334 @@
       "sameFacingCoplanarPairs": 0,
       "oppositeFacingJointPairs": 304,
       "validationErrors": 0,
-      "validationWarnings": 0
+      "validationWarnings": 0,
+      "assemblyContacts": [
+        {
+          "parts": [
+            "gutter cradle edge",
+            "open gutter shell"
+          ],
+          "count": 1428,
+          "maxM": 0.010127294479715021
+        },
+        {
+          "parts": [
+            "gutter end stop",
+            "open gutter shell"
+          ],
+          "count": 162,
+          "maxM": 0.009821748129250572
+        },
+        {
+          "parts": [
+            "collector transition",
+            "open gutter shell"
+          ],
+          "count": 248,
+          "maxM": 0.018557153658096424
+        },
+        {
+          "parts": [
+            "gutter cradle rim",
+            "open gutter shell"
+          ],
+          "count": 40,
+          "maxM": 0.017999296411782134
+        },
+        {
+          "parts": [
+            "actual outlet cut thickness",
+            "collector transition"
+          ],
+          "count": 48,
+          "maxM": 0.0020740606007479735
+        },
+        {
+          "parts": [
+            "clamp return",
+            "continuous mitered downpipe outer"
+          ],
+          "count": 1488,
+          "maxM": 0.011426753116020724
+        },
+        {
+          "parts": [
+            "collar support",
+            "continuous mitered downpipe outer"
+          ],
+          "count": 76,
+          "maxM": 0.012004967907294883
+        },
+        {
+          "parts": [
+            "collar support",
+            "verified wall anchor"
+          ],
+          "count": 150,
+          "maxM": 0.021846270816785918
+        },
+        {
+          "parts": [
+            "collar support",
+            "drain securing collar"
+          ],
+          "count": 350,
+          "maxM": 0.02256684095326733
+        },
+        {
+          "parts": [
+            "fascia hanger backing",
+            "fascia hanger stem"
+          ],
+          "count": 57,
+          "maxM": 0.019997080689997473
+        },
+        {
+          "parts": [
+            "fascia hanger lower arm",
+            "fascia hanger stem"
+          ],
+          "count": 89,
+          "maxM": 0.01703782995447586
+        },
+        {
+          "parts": [
+            "gutter end stop",
+            "gutter rim"
+          ],
+          "count": 2,
+          "maxM": 0.002399987469143414
+        }
+      ]
     }
   },
   "eligibleStreetFrontages": 12,
   "confirmedDrainageCandidates": 9,
   "roofStructureStudy": 6,
-  "source": "actual R25 mesh plus PLATEAU architecture adaptation and official Japanese gutter and roof documentation"
+  "source": "actual R25 mesh plus PLATEAU architecture adaptation and official Japanese gutter and roof documentation",
+  "physicalGroundOutletChecks": [
+    {
+      "house": "kyoh_data_data75__201",
+      "worldXZ": [
+        -37.477587517055674,
+        41.94134842686024
+      ],
+      "outletY": -0.0159999918937683,
+      "actualGroundY": -0.09025342207393558,
+      "clearanceM": 0.07425343018016728,
+      "actualSourceOwner": "legacy",
+      "sourceFace": 39239,
+      "status": "pass"
+    },
+    {
+      "house": "kyoh_data_data75__126",
+      "worldXZ": [
+        -28.46979293592306,
+        31.171079940544555
+      ],
+      "outletY": -0.0159999918937683,
+      "actualGroundY": -0.1459999978542328,
+      "clearanceM": 0.1300000059604645,
+      "actualSourceOwner": "legacy",
+      "sourceFace": 39246,
+      "status": "pass"
+    },
+    {
+      "house": "kyoh_data_data75__13",
+      "worldXZ": [
+        -30.124591346207517,
+        16.142790538232887
+      ],
+      "outletY": 0.024000008106231707,
+      "actualGroundY": -0.048500001430511475,
+      "clearanceM": 0.07250000953674318,
+      "actualSourceOwner": "r24-native-soil-replacement",
+      "sourceFace": 3937787,
+      "status": "pass"
+    },
+    {
+      "house": "kyoh_data_data79__107",
+      "worldXZ": [
+        1.1767445323206065,
+        53.6623445104657
+      ],
+      "outletY": -0.016284976601600637,
+      "actualGroundY": -0.17817678720542438,
+      "clearanceM": 0.16189181060382374,
+      "actualSourceOwner": "r24-native-soil-replacement",
+      "sourceFace": 3939627,
+      "status": "pass"
+    },
+    {
+      "house": "kyoh_data_data75__133",
+      "worldXZ": [
+        -39.151030919589594,
+        16.71534085501076
+      ],
+      "outletY": 0.01810712695121766,
+      "actualGroundY": -0.04627322270524178,
+      "clearanceM": 0.06438034965645945,
+      "actualSourceOwner": "r24-native-soil-replacement",
+      "sourceFace": 3934530,
+      "status": "pass"
+    },
+    {
+      "house": "kyoh_data_data75__64",
+      "worldXZ": [
+        -45.35083300040352,
+        15.808225166951548
+      ],
+      "outletY": 0.163365598320961,
+      "actualGroundY": 0.1019762482063746,
+      "clearanceM": 0.061389350114586405,
+      "actualSourceOwner": "r24-native-soil-replacement",
+      "sourceFace": 3933878,
+      "status": "pass"
+    },
+    {
+      "house": "kyoh_data_data80__68",
+      "worldXZ": [
+        -23.311156838655204,
+        58.86670392786952
+      ],
+      "outletY": -0.0159999918937683,
+      "actualGroundY": -0.1459999978542328,
+      "clearanceM": 0.1300000059604645,
+      "actualSourceOwner": "r24-native-soil-replacement",
+      "sourceFace": 3935184,
+      "status": "pass"
+    },
+    {
+      "house": "kyoh_data_data80__71",
+      "worldXZ": [
+        -24.751452871343375,
+        70.80440968434118
+      ],
+      "outletY": -0.0159999918937683,
+      "actualGroundY": -0.1459999978542328,
+      "clearanceM": 0.1300000059604645,
+      "actualSourceOwner": "r24-native-soil-replacement",
+      "sourceFace": 3929294,
+      "status": "pass"
+    },
+    {
+      "house": "kyoh_data_data79__146",
+      "worldXZ": [
+        10.621940654498566,
+        51.42763453801031
+      ],
+      "outletY": -0.019413788318634023,
+      "actualGroundY": -0.18000000715255737,
+      "clearanceM": 0.16058621883392335,
+      "actualSourceOwner": "r24-native-soil-replacement",
+      "sourceFace": 3929479,
+      "status": "pass"
+    }
+  ],
+  "navigation": {
+    "wireSHA256": "463c3825384528447f9aa5c9beec560f7a19ba4b6dadc1d490de45ad73481303",
+    "wireBytes": 907224,
+    "grid": {
+      "width": 630,
+      "height": 480,
+      "pitch": 0.1,
+      "originXZ": [
+        -47.0,
+        13.0
+      ],
+      "heightEncoding": "signed int16 mm",
+      "flagBits": {
+        "1": "physically reachable new area",
+        "2": "source ground valid",
+        "4": "body-radius source clearance",
+        "8": "legacy allowed interface",
+        "16": "new ribbon / old road path for audio (old material approximation)"
+      }
+    },
+    "physicsRadiusM": 0.21,
+    "maxStepM": 0.16,
+    "maxAcceptedGraphStepM": 0.14971964061260223,
+    "heightGraphCells": 124615,
+    "unconstrainedPhysicalCells": 124676,
+    "heightRejectedCells": 61,
+    "exteriorLeakCells": 0,
+    "allSourceSeedsConnected": true,
+    "seedPoints": [
+      [
+        -41,
+        26
+      ],
+      [
+        -24,
+        55.5
+      ],
+      [
+        -18.8,
+        28.85
+      ],
+      [
+        0,
+        28.85
+      ],
+      [
+        10.5,
+        28.9
+      ],
+      [
+        1.0,
+        48.7
+      ]
+    ],
+    "interfaces": [
+      {
+        "name": "central former invisible z=25.75",
+        "newReachableApproach": [
+          0.75,
+          25.85
+        ],
+        "oldReachableApproach": [
+          0.75,
+          25.75
+        ],
+        "newGroundY": -0.012000000104308128,
+        "oldSourceGroundY": -0.012000000104308128,
+        "distanceToExpectedStopM": 0.10000000000000142,
+        "interfaceStepM": 0.0
+      },
+      {
+        "name": "market former invisible z=25.75",
+        "newReachableApproach": [
+          10.550000000000004,
+          25.85
+        ],
+        "oldReachableApproach": [
+          10.550000000000004,
+          25.75
+        ],
+        "newGroundY": 0.06661217659711838,
+        "oldSourceGroundY": 0.05461211875081062,
+        "distanceToExpectedStopM": 0.10000000000000142,
+        "interfaceStepM": 0.012000057846307755
+      },
+      {
+        "name": "west old core interface",
+        "newReachableApproach": [
+          -16.049999999999997,
+          18.15
+        ],
+        "oldReachableApproach": [
+          -15.95,
+          18.15
+        ],
+        "newGroundY": -0.001500001410022378,
+        "oldSourceGroundY": -0.001500001410022378,
+        "distanceToExpectedStopM": 0.07071067811865324,
+        "interfaceStepM": 0.0
+      }
+    ],
+    "scope": "offline body-clear projected physical source grid and height-aware adjacency; legitimate fences/ground define reachable component. Actual normal keyboard and visible scene required.",
+    "priorCells": 124624,
+    "removedClearanceAtOldRouteGoals": [],
+    "goalsWithChangedClearance": []
+  }
 }
