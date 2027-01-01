@@ -1,3 +1,4 @@
+import {graphicsBudget,assertGraphics} from './gpu-budget.mjs?v=r10';
 import {PROFILE} from './lighting-profile.mjs';
 import {loadContactAtlas} from './contact-atlas.mjs';
 import {thinRT,dielectricGLSL} from './thin-dielectric.mjs';
@@ -5,10 +6,10 @@ import {mixedSunGLSL} from './mixed-sun.mjs';
 // Integrated licensed-model forward pass. One WebGL2 context, camera and linear
 // HDR target. A sun-depth receiver in the native stage preserves already baked
 // soft penumbrae and permits the *new* geometry to shadow the *old* road.
-import {prepareGpuSurfaces} from './gpu-surfaces.mjs';
+import {prepareGpuSurfaces} from './gpu-surfaces.mjs?v=r10';
 import {townGLSL,createTownField} from './town-field.mjs';
 import {worldPolygons,preparedBounds,createVisibility,spans} from './visibility.mjs';
-import {loadGLTF,trs,nmatrix,corners,transform,I} from './imports-gltf.mjs';
+import {loadGLTF,trs,nmatrix,corners,transform,I} from './imports-gltf.mjs?v=r10';
 import {mul,look,ortho,normalize} from './math.js';
 const head='#version 300 es\nprecision highp float;precision highp int;\n';
 import {cascadeShadowGLSL,shadowAtlasLayout,PLAYABLE_SHADOW_RECEIVERS} from './cascade-shadow.mjs';
@@ -127,9 +128,9 @@ export async function createImportsRenderer(g,{program,measuredSun,blockerField,
  const gpu=await prepareGpuSurfaces(g,doc,base);const table=new Map(),queue=[...doc.models];const started=performance.now();let inFlight=0,peakLoads=0;
  // Avoid decoding fifty GLBs/textures concurrently on a phone. Duplicate
  // placements reuse the single, fully uploaded resource for that model.
- async function worker(){while(queue.length){const row=queue.shift();let u=new URL(row.url,base);if(u.origin!==location.origin)throw Error('Models must be bundled');
+ async function worker(){while(queue.length&&!g.isContextLost()){const row=queue.shift();let u=new URL(row.url,base);if(u.origin!==location.origin)throw Error('Models must be bundled');
   inFlight++;peakLoads=Math.max(peakLoads,inFlight);try{table.set(row.id,await loadGLTF(g,u.href,gpu,precalc&&precalc[row.id]?.sha256===row.sourceSha256?precalc[row.id]:null,row.sourceSha256||null,row.id,PROFILE.emissiveOverrides||[]));}finally{inFlight--;}}}
- await Promise.all(Array.from({length:Math.min(4,queue.length)},worker));const loadMs=performance.now()-started;
+ await Promise.all(Array.from({length:Math.min(graphicsBudget(g).decodeWorkers,queue.length)},worker));assertGraphics(g,'загрузка моделей');const loadMs=performance.now()-started;
  const flags=new URL(location.href).searchParams,thinReference=flags.get('qa')==='1'&&flags.has('thinGlassReference'),contactReference=flags.get('qa')==='1'&&flags.has('noContactAtlas'),exactBaseline=flags.has('exactBaseline'),disableVis=exactBaseline||flags.has('noOcclusion'),active=!!irr.radiance,fullFragment=makeFS(probeGLSL,skyGLSL,roughGLSL,dynamicShadowGLSL);
  // Explicit source specialization, not a driver-dependent promise that dead
  // code frees old sampler uniforms. Reuse identical GGX/lat-long formulas.
@@ -177,7 +178,7 @@ export async function createImportsRenderer(g,{program,measuredSun,blockerField,
  const visibility=createVisibility(polygons,blockerField?.rectangles??[]);
  const multi=g.getExtension('WEBGL_multi_draw');
  let counts=new Int32Array(32),offsets=new Int32Array(32),instances=new Int32Array(32).fill(1),visStats={};
- const atlas=shadowAtlasLayout(g.getParameter(g.MAX_TEXTURE_SIZE)),shadowSize=atlas.near[2],iLM=shadowProjection(bounds,SUN,PLAYABLE_SHADOW_RECEIVERS),iFarLM=shadowProjection(bounds,SUN),is=g.createTexture(),sf=g.createFramebuffer();
+ const atlas=shadowAtlasLayout(Math.min(graphicsBudget(g).compatible?2048:Infinity,g.getParameter(g.MAX_TEXTURE_SIZE))),shadowSize=atlas.near[2],iLM=shadowProjection(bounds,SUN,PLAYABLE_SHADOW_RECEIVERS),iFarLM=shadowProjection(bounds,SUN),is=g.createTexture(),sf=g.createFramebuffer();
  let nearPlanes=planes(iLM),farPlanes=planes(iFarLM),shadowNearTriangles=0,shadowFarTriangles=0,shadowNearDraws=0,shadowFarDraws=0;
  const uvRect=r=>[r[0]/atlas.width,r[1]/atlas.height,r[2]/atlas.width,r[3]/atlas.height],nearRect=uvRect(atlas.near),farRect=uvRect(atlas.far),thinRects=atlas.thin.flatMap(uvRect);
  g.bindTexture(g.TEXTURE_2D,is);g.texStorage2D(g.TEXTURE_2D,1,g.DEPTH_COMPONENT24,atlas.width,atlas.height);

@@ -75,7 +75,7 @@ export async function loadGLTF(g,modelURL,surfaces,precalc=null,expectedSourceSh
   if(!textureCache.has(key))textureCache.set(key,(async()=>{
    if(block)return block;
    const shared=surfaces?.fallback,sharedKey=packed&&[packed.id,isSrgb,sam.minFilter||9987,sam.magFilter||9729,sam.wrapS||10497,sam.wrapT||10497].join('/');
-   const decode=async()=>{const b=await createImageBitmap(await imageBlob(i),{colorSpaceConversion:'none',premultiplyAlpha:'none',imageOrientation:'none'}),t=g.createTexture();g.bindTexture(g.TEXTURE_2D,t);
+   const decode=async()=>{const bitmapOptions={colorSpaceConversion:'none',premultiplyAlpha:'none',imageOrientation:'none'};let b=await createImageBitmap(await imageBlob(i),bitmapOptions);const edge=surfaces?.edgeCap||2048;if(Math.max(b.width,b.height)>edge){const scale=edge/Math.max(b.width,b.height),small=await createImageBitmap(b,{...bitmapOptions,resizeWidth:Math.max(1,Math.round(b.width*scale)),resizeHeight:Math.max(1,Math.round(b.height*scale)),resizeQuality:'high'});b.close();b=small;}const t=g.createTexture();g.bindTexture(g.TEXTURE_2D,t);
     g.texImage2D(g.TEXTURE_2D,0,isSrgb?g.SRGB8_ALPHA8:g.RGBA8,g.RGBA,g.UNSIGNED_BYTE,b);b.close();g.generateMipmap(g.TEXTURE_2D);
     for(const [k,v]of [[g.TEXTURE_MIN_FILTER,sam.minFilter||9987],[g.TEXTURE_MAG_FILTER,sam.magFilter||9729],[g.TEXTURE_WRAP_S,sam.wrapS||10497],[g.TEXTURE_WRAP_T,sam.wrapT||10497]])g.texParameteri(g.TEXTURE_2D,k,v);
     if(aniso)g.texParameterf(g.TEXTURE_2D,aniso.TEXTURE_MAX_ANISOTROPY_EXT,maxAniso);return t;};

@@ -28,7 +28,7 @@ export function modeDestination(currentHref,siteRoot,row){
  try{
   const loc=new URL(currentHref),root=new URL(siteRoot,loc),dest=new URL(row.href,root);
   if(dest.origin!==loc.origin||root.origin!==loc.origin||!dest.pathname.startsWith(root.pathname)||!['http:','https:'].includes(dest.protocol))return null;
-  return dest.href;
+  if(loc.searchParams.get('gpu')==='compat')dest.searchParams.set('gpu','compat');return dest.href;
  }catch{return null}
 }
 export function mountLightingSelector({profile,doc=document,nav=href=>doc.defaultView.location.assign(href)}={}){

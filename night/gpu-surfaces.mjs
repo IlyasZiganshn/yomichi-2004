@@ -1,3 +1,4 @@
+import {graphicsBudget,assertGraphics} from './gpu-budget.mjs?v=r10';
 // Native GPU block storage. Source / authoring GLBs keep full original maps;
 // GPU textures keep the same width and height, and truly use ~1/8–1/4 the
 // memory of RGBA8. Embedded smaller maps are used only without the extension.
@@ -7,7 +8,7 @@ export async function prepareGpuSurfaces(g,doc,base){
  map=new Map(),fallback=new Map();
  const dbg=g.getExtension('WEBGL_debug_renderer_info');const renderer=dbg?g.getParameter(dbg.UNMASKED_RENDERER_WEBGL):'';
  const software=/swiftshader|llvmpipe|software rasterizer/i.test(renderer);const small=software||(navigator.deviceMemory&&navigator.deviceMemory<=4)||matchMedia('(pointer:coarse)').matches;
- const edgeCap=software?384:small?640:2048;
+ const budget=graphicsBudget(g),edgeCap=budget.edgeCap;
  let bytes=0,uploadedBytes=0,uploads=0;const d=doc.textureStorage&&etc?new URL(doc.textureStorage,base):null;
  if(d){
   if(d.origin!==location.origin)throw Error('Expected locally packaged material pages');
@@ -18,7 +19,7 @@ export async function prepareGpuSurfaces(g,doc,base){
    for(const [n,off,a,b] of (rec.segments||[[rec.page,rec.offset,0,rec.levels.length]]))if(b>first)byPage[n].push([id,rec,a,b,off,first]);
   }
   const indices=meta.pages.map((_,i)=>i).filter(i=>byPage[i].length);
-  async function worker(){while(indices.length){const pg=indices.shift(),q=meta.pages[pg],url=new URL(q.url,d);if(url.origin!==location.origin)throw Error('Expected local GPU page');const res=await fetch(url);if(!res.ok)throw Error('Недоступна карта материалов: '+q.url);let b=await res.arrayBuffer();uploadedBytes+=q.transferBytes;
+  async function worker(){while(indices.length&&!g.isContextLost()){const pg=indices.shift(),q=meta.pages[pg],url=new URL(q.url,d);if(url.origin!==location.origin)throw Error('Expected local GPU page');const res=await fetch(url);if(!res.ok)throw Error('Недоступна карта материалов: '+q.url);let b=await res.arrayBuffer();uploadedBytes+=q.transferBytes;
    if(new Uint8Array(b)[0]===31&&new Uint8Array(b)[1]===139)b=await new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
    if(b.byteLength!==q.decodedBytes)throw Error('Неполная текстурная страница '+q.url);
    for(const[id,rec,start,end,offset,first]of byPage[pg]){
@@ -29,7 +30,7 @@ export async function prepareGpuSurfaces(g,doc,base){
     if(an)g.texParameterf(g.TEXTURE_2D,an.TEXTURE_MAX_ANISOTROPY_EXT,anMax);
    }
   }}
-  await Promise.all([worker(),worker()]);if(g.isContextLost())throw Error('Не удалось выделить память для материалов');
+  await Promise.all(Array.from({length:budget.textureWorkers},worker));assertGraphics(g,'материалы квартала');
  }
- return {get:(id)=>map.get(id),fallback,stats:()=>({gpuFormat:d?'ETC2/EAC':'embedded',gpuTextures:uploads,blockBytes:bytes,transferPageBytes:uploadedBytes,maxTextureEdge:edgeCap,softwareTier:software,sharedFallbackTextures:fallback.size})};
+ return {get:(id)=>map.get(id),fallback,edgeCap,stats:()=>({gpuFormat:d?'ETC2/EAC':'embedded',gpuTextures:uploads,blockBytes:bytes,transferPageBytes:uploadedBytes,maxTextureEdge:edgeCap,softwareTier:software,sharedFallbackTextures:fallback.size})};
 }
