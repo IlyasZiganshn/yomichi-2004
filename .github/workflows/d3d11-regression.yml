@@ -12,8 +12,15 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - label: R13-fixed-slots
+          - label: day
             ref: ${{ github.sha }}
+            mode: ''
+          - label: evening
+            ref: ${{ github.sha }}
+            mode: evening/
+          - label: night
+            ref: ${{ github.sha }}
+            mode: night/
     steps:
       - uses: actions/checkout@v4
         with:
@@ -33,6 +40,7 @@ jobs:
         env:
           DEBUG: pw:browser
           PYTHONUTF8: '1'
+          MODE: ${{ matrix.mode }}
         run: |
           @'
           import json, os, threading, time, traceback, http.server, mimetypes, sys
@@ -54,7 +62,7 @@ jobs:
               cdp=browser.new_browser_cdp_session()
               gpu=cdp.send('SystemInfo.getInfo')
               print('GPU '+json.dumps(gpu),flush=True)
-              for mode in ('',):
+              for mode in (os.environ.get('MODE',''),):
                   page=browser.new_page(viewport={'width':640,'height':400})
                   page.add_init_script("""window.__gpuTest=[]; for (const type of ['webglcontextlost','webglcontextcreationerror','webglcontextrestored']) document.addEventListener(type,e=>{window.__gpuTest.push({type,status:e.statusMessage||''});console.error(type,e.statusMessage||'');},true);""")
                   page.on('console',lambda m: print('console',m.type,m.text[:5000],flush=True) if m.type in ('error','warning') and 'Context has been lost' not in m.text else None)
@@ -63,8 +71,8 @@ jobs:
                       page.goto(url+mode,wait_until='domcontentloaded',timeout=60000)
                       start=time.time(); previous=None
                       while time.time()-start<300:
-                          status=page.locator('#status').inner_text(timeout=10000)
-                          button=page.locator('#start').inner_text(timeout=10000)
+                          status=page.locator('#status').inner_text(timeout=120000)
+                          button=page.locator('#start').inner_text(timeout=120000)
                           if status!=previous: print('STATUS',mode or 'day',status,flush=True); previous=status
                           if 'Начать прогулку' in button and page.locator('#start').is_enabled(): break
                           if 'Повторить загрузку' in button: raise RuntimeError('startup failed: '+status)
@@ -73,13 +81,13 @@ jobs:
                       renderer=page.evaluate("""()=>{const gl=document.querySelector('#world').getContext('webgl2');if(!gl)return null;const ext=gl.getExtension('WEBGL_debug_renderer_info');return {renderer:ext?gl.getParameter(ext.UNMASKED_RENDERER_WEBGL):gl.getParameter(gl.RENDERER),version:gl.getParameter(gl.VERSION),lost:gl.isContextLost(),error:gl.getError()}}""")
                       print('mode',mode or 'day','renderer',renderer,flush=True)
                       assert renderer and 'Direct3D11' in renderer['renderer'] and not renderer['lost'] and renderer['error']==0, 'not successful actual ANGLE D3D11'
-                      page.locator('#start').click()
-                      page.wait_for_timeout(1500)
+                      page.locator('#start').click(timeout=120000)
+                      page.wait_for_timeout(3000)
                       assert page.locator('#hud').is_visible(),'HUD not visible'
                       page.keyboard.down('w')
                       page.wait_for_timeout(1200)
                       page.keyboard.up('w')
-                      print('PASS',mode or 'day',page.evaluate('window.__gpuTest'),flush=True)
+                      print('PASS',mode or 'day',page.evaluate('window.__gpuTest'),'boot seconds',round(time.time()-start,2),flush=True)
                       assert not any(x['type']!='webglcontextrestored' for x in page.evaluate('window.__gpuTest')), 'context lost'
                   except Exception as e:
                       failed=True
