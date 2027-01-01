@@ -1,4 +1,4 @@
-name: R24 native ground and source trees D3D11 regression
+name: R25 physical residential reconstruction D3D11 startup
 on:
   push:
     branches: ['qa/r16-d3d11']
@@ -14,13 +14,13 @@ jobs:
       matrix:
         include:
           - label: day
-            ref: df6cad1ea0bc04fcc4ef6f83e86e586e178c58b7
+            ref: c9b91696458b7a91a01a6283a5f51f06c8e575a3
             mode: ''
           - label: evening
-            ref: df6cad1ea0bc04fcc4ef6f83e86e586e178c58b7
+            ref: c9b91696458b7a91a01a6283a5f51f06c8e575a3
             mode: evening/
           - label: night
-            ref: df6cad1ea0bc04fcc4ef6f83e86e586e178c58b7
+            ref: c9b91696458b7a91a01a6283a5f51f06c8e575a3
             mode: night/
     steps:
       - name: Preserve exact published bytes on Windows
@@ -88,7 +88,7 @@ jobs:
                       assert renderer and 'Direct3D11' in renderer['renderer'] and not renderer['lost'] and renderer['error']==0, 'not successful actual ANGLE D3D11'
                       page.locator('#start').click(timeout=120000)
                       page.evaluate("async()=>{const m=await import('./audio/game-audio.js');window.__r16read=m.statusAudio}")
-                      page.wait_for_function("typeof __r16read==='function' && __r16read().state==='running' && __r16read().walkSeconds>0 && document.querySelector('#cover').hidden",timeout=120000)
+                      page.wait_for_function("typeof __r16read==='function' && __r16read().state==='running' && __r16read().walkSeconds>0 && __r16read().ready===47 && document.querySelector('#cover').hidden",timeout=120000)
                       assert page.locator('#hud').is_visible(),'HUD not visible'
                       before=page.evaluate('__r16read().player')
                       page.keyboard.down('w');page.wait_for_timeout(5000);page.keyboard.up('w')
