@@ -1,0 +1,3095 @@
+{
+  "candidate": "d5d425666b0a030978facd21beae9e5c5435e55e",
+  "pitch": 0.15,
+  "originXZ": [
+    -115.0,
+    -100.0
+  ],
+  "source": [
+    {
+      "name": "native visible retained scene (legacy masks not yet applied to planning raster)",
+      "inputTriangles": 113398,
+      "intersectingXZ": 95788,
+      "groundTriangles": 20475,
+      "heightClippedObstaclePolygons": 39722
+    },
+    {
+      "name": "original exact YED2 edge source (same indexed expanded positions)",
+      "inputTriangles": 327651,
+      "intersectingXZ": 327651,
+      "groundTriangles": 10190,
+      "heightClippedObstaclePolygons": 43861
+    },
+    {
+      "name": "361:ky-shop",
+      "inputTriangles": 5482,
+      "intersectingXZ": 5482,
+      "groundTriangles": 122,
+      "heightClippedObstaclePolygons": 2506
+    },
+    {
+      "name": "362:ky-delivery",
+      "inputTriangles": 18500,
+      "intersectingXZ": 18500,
+      "groundTriangles": 303,
+      "heightClippedObstaclePolygons": 14937
+    },
+    {
+      "name": "363:ky-vending",
+      "inputTriangles": 8230,
+      "intersectingXZ": 8230,
+      "groundTriangles": 94,
+      "heightClippedObstaclePolygons": 6822
+    },
+    {
+      "name": "364:ky-capsule",
+      "inputTriangles": 16610,
+      "intersectingXZ": 16610,
+      "groundTriangles": 201,
+      "heightClippedObstaclePolygons": 15522
+    },
+    {
+      "name": "365:ky-motocompo",
+      "inputTriangles": 11850,
+      "intersectingXZ": 11850,
+      "groundTriangles": 809,
+      "heightClippedObstaclePolygons": 8126
+    },
+    {
+      "name": "366:ky-roadster",
+      "inputTriangles": 18800,
+      "intersectingXZ": 18800,
+      "groundTriangles": 900,
+      "heightClippedObstaclePolygons": 15754
+    },
+    {
+      "name": "367:aki-86-sedan",
+      "inputTriangles": 21815,
+      "intersectingXZ": 21815,
+      "groundTriangles": 593,
+      "heightClippedObstaclePolygons": 20231
+    },
+    {
+      "name": "368:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "369:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "370:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "371:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "372:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "373:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "374:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "375:market-momo",
+      "inputTriangles": 460,
+      "intersectingXZ": 460,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 460
+    },
+    {
+      "name": "376:market-momo",
+      "inputTriangles": 460,
+      "intersectingXZ": 460,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 460
+    },
+    {
+      "name": "377:market-momo",
+      "inputTriangles": 460,
+      "intersectingXZ": 460,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 460
+    },
+    {
+      "name": "378:market-momo",
+      "inputTriangles": 460,
+      "intersectingXZ": 460,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 460
+    },
+    {
+      "name": "379:market-momo",
+      "inputTriangles": 460,
+      "intersectingXZ": 460,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 460
+    },
+    {
+      "name": "380:market-momo",
+      "inputTriangles": 460,
+      "intersectingXZ": 460,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 460
+    },
+    {
+      "name": "381:market-momo",
+      "inputTriangles": 460,
+      "intersectingXZ": 460,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 460
+    },
+    {
+      "name": "382:market-momo",
+      "inputTriangles": 460,
+      "intersectingXZ": 460,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 460
+    },
+    {
+      "name": "383:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "384:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "385:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "386:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "387:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "388:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "389:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "390:market-momo",
+      "inputTriangles": 460,
+      "intersectingXZ": 460,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 460
+    },
+    {
+      "name": "391:market-momo",
+      "inputTriangles": 460,
+      "intersectingXZ": 460,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 460
+    },
+    {
+      "name": "392:market-momo",
+      "inputTriangles": 460,
+      "intersectingXZ": 460,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 460
+    },
+    {
+      "name": "393:market-momo",
+      "inputTriangles": 460,
+      "intersectingXZ": 460,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 460
+    },
+    {
+      "name": "394:market-momo",
+      "inputTriangles": 460,
+      "intersectingXZ": 460,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 460
+    },
+    {
+      "name": "395:market-momo",
+      "inputTriangles": 460,
+      "intersectingXZ": 460,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 460
+    },
+    {
+      "name": "396:market-momo",
+      "inputTriangles": 460,
+      "intersectingXZ": 460,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 460
+    },
+    {
+      "name": "397:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "398:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "399:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "400:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "401:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "402:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "403:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "404:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "405:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "406:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "407:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "408:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "409:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "410:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "411:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "412:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "413:market-momo",
+      "inputTriangles": 460,
+      "intersectingXZ": 460,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 460
+    },
+    {
+      "name": "414:market-momo",
+      "inputTriangles": 460,
+      "intersectingXZ": 460,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 460
+    },
+    {
+      "name": "415:market-momo",
+      "inputTriangles": 460,
+      "intersectingXZ": 460,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 460
+    },
+    {
+      "name": "416:market-momo",
+      "inputTriangles": 460,
+      "intersectingXZ": 460,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 460
+    },
+    {
+      "name": "417:market-momo",
+      "inputTriangles": 460,
+      "intersectingXZ": 460,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 460
+    },
+    {
+      "name": "418:market-momo",
+      "inputTriangles": 460,
+      "intersectingXZ": 460,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 460
+    },
+    {
+      "name": "419:market-momo",
+      "inputTriangles": 460,
+      "intersectingXZ": 460,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 460
+    },
+    {
+      "name": "420:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "421:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "422:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "423:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "424:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "425:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "426:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "427:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "428:market-momo",
+      "inputTriangles": 460,
+      "intersectingXZ": 460,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 460
+    },
+    {
+      "name": "429:market-momo",
+      "inputTriangles": 460,
+      "intersectingXZ": 460,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 460
+    },
+    {
+      "name": "430:market-momo",
+      "inputTriangles": 460,
+      "intersectingXZ": 460,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 460
+    },
+    {
+      "name": "431:market-momo",
+      "inputTriangles": 460,
+      "intersectingXZ": 460,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 460
+    },
+    {
+      "name": "432:market-momo",
+      "inputTriangles": 460,
+      "intersectingXZ": 460,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 460
+    },
+    {
+      "name": "433:market-momo",
+      "inputTriangles": 460,
+      "intersectingXZ": 460,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 460
+    },
+    {
+      "name": "434:market-momo",
+      "inputTriangles": 460,
+      "intersectingXZ": 460,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 460
+    },
+    {
+      "name": "435:market-momo",
+      "inputTriangles": 460,
+      "intersectingXZ": 460,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 460
+    },
+    {
+      "name": "436:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "437:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "438:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "439:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "440:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "441:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "442:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "443:market-kosui",
+      "inputTriangles": 440,
+      "intersectingXZ": 440,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 440
+    },
+    {
+      "name": "444:market-goya",
+      "inputTriangles": 2898,
+      "intersectingXZ": 2898,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 2898
+    },
+    {
+      "name": "445:market-goya",
+      "inputTriangles": 2898,
+      "intersectingXZ": 2898,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 2898
+    },
+    {
+      "name": "446:market-goya",
+      "inputTriangles": 2898,
+      "intersectingXZ": 2898,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 2898
+    },
+    {
+      "name": "447:market-goya",
+      "inputTriangles": 2898,
+      "intersectingXZ": 2898,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 2898
+    },
+    {
+      "name": "448:market-bento",
+      "inputTriangles": 5998,
+      "intersectingXZ": 5998,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 5998
+    },
+    {
+      "name": "449:market-onigiri",
+      "inputTriangles": 3898,
+      "intersectingXZ": 3898,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 3898
+    },
+    {
+      "name": "450:market-lanterns",
+      "inputTriangles": 3899,
+      "intersectingXZ": 3899,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 0
+    },
+    {
+      "name": "451:mamachari-child",
+      "inputTriangles": 32000,
+      "intersectingXZ": 32000,
+      "groundTriangles": 472,
+      "heightClippedObstaclePolygons": 29912
+    },
+    {
+      "name": "452:mamachari-carrier",
+      "inputTriangles": 30312,
+      "intersectingXZ": 30312,
+      "groundTriangles": 472,
+      "heightClippedObstaclePolygons": 28244
+    },
+    {
+      "name": "453:camera-canon-ae1p",
+      "inputTriangles": 3500,
+      "intersectingXZ": 3500,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 3500
+    },
+    {
+      "name": "454:camera-yashica-mat",
+      "inputTriangles": 4200,
+      "intersectingXZ": 4200,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 4200
+    },
+    {
+      "name": "455:camera-baby-pearl",
+      "inputTriangles": 4058,
+      "intersectingXZ": 4058,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 4058
+    },
+    {
+      "name": "456:camera-asahi-h2",
+      "inputTriangles": 5183,
+      "intersectingXZ": 5183,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 5183
+    },
+    {
+      "name": "457:camera-olympus-film",
+      "inputTriangles": 13727,
+      "intersectingXZ": 13727,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 13727
+    },
+    {
+      "name": "458:rail-mast",
+      "inputTriangles": 28188,
+      "intersectingXZ": 28188,
+      "groundTriangles": 886,
+      "heightClippedObstaclePolygons": 7823
+    },
+    {
+      "name": "459:rail-mast",
+      "inputTriangles": 28188,
+      "intersectingXZ": 28188,
+      "groundTriangles": 888,
+      "heightClippedObstaclePolygons": 7823
+    },
+    {
+      "name": "460:rail-gearbox",
+      "inputTriangles": 4112,
+      "intersectingXZ": 4112,
+      "groundTriangles": 18,
+      "heightClippedObstaclePolygons": 4094
+    },
+    {
+      "name": "461:rail-gearbox",
+      "inputTriangles": 4112,
+      "intersectingXZ": 4112,
+      "groundTriangles": 18,
+      "heightClippedObstaclePolygons": 4094
+    },
+    {
+      "name": "462:rail-gearbox",
+      "inputTriangles": 4112,
+      "intersectingXZ": 4112,
+      "groundTriangles": 18,
+      "heightClippedObstaclePolygons": 4094
+    },
+    {
+      "name": "463:rail-gearbox",
+      "inputTriangles": 4112,
+      "intersectingXZ": 4112,
+      "groundTriangles": 18,
+      "heightClippedObstaclePolygons": 4094
+    },
+    {
+      "name": "464:komatsu-worn-crates",
+      "inputTriangles": 2816,
+      "intersectingXZ": 2816,
+      "groundTriangles": 72,
+      "heightClippedObstaclePolygons": 2522
+    },
+    {
+      "name": "465:hoshino-crt",
+      "inputTriangles": 3716,
+      "intersectingXZ": 3716,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 3716
+    },
+    {
+      "name": "466:hoshino-nec-keyboard",
+      "inputTriangles": 7530,
+      "intersectingXZ": 7530,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 7530
+    },
+    {
+      "name": "467:hoshino-stock-rack",
+      "inputTriangles": 8416,
+      "intersectingXZ": 8416,
+      "groundTriangles": 48,
+      "heightClippedObstaclePolygons": 6096
+    },
+    {
+      "name": "468:hoshino-shipping-carton",
+      "inputTriangles": 3600,
+      "intersectingXZ": 3600,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 3600
+    },
+    {
+      "name": "469:hoshino-parcel",
+      "inputTriangles": 1446,
+      "intersectingXZ": 1446,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 1446
+    },
+    {
+      "name": "470:hoshino-archive-carton",
+      "inputTriangles": 258,
+      "intersectingXZ": 258,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 258
+    },
+    {
+      "name": "471:hoshino-parcel",
+      "inputTriangles": 1446,
+      "intersectingXZ": 1446,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 1446
+    },
+    {
+      "name": "472:hoshino-shipping-carton",
+      "inputTriangles": 3600,
+      "intersectingXZ": 3600,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 3600
+    },
+    {
+      "name": "473:hoshino-archive-carton",
+      "inputTriangles": 258,
+      "intersectingXZ": 258,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 200
+    },
+    {
+      "name": "474:hoshino-shipping-carton",
+      "inputTriangles": 3600,
+      "intersectingXZ": 3600,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 2884
+    },
+    {
+      "name": "475:hoshino-parcel",
+      "inputTriangles": 1446,
+      "intersectingXZ": 1446,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 1050
+    },
+    {
+      "name": "476:hoshino-shipping-carton",
+      "inputTriangles": 3600,
+      "intersectingXZ": 3600,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 0
+    },
+    {
+      "name": "477:hoshino-parcel",
+      "inputTriangles": 1446,
+      "intersectingXZ": 1446,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 0
+    },
+    {
+      "name": "478:hoshino-stock-rack",
+      "inputTriangles": 8416,
+      "intersectingXZ": 8416,
+      "groundTriangles": 48,
+      "heightClippedObstaclePolygons": 6096
+    },
+    {
+      "name": "479:hoshino-parcel",
+      "inputTriangles": 1446,
+      "intersectingXZ": 1446,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 1446
+    },
+    {
+      "name": "480:hoshino-archive-carton",
+      "inputTriangles": 258,
+      "intersectingXZ": 258,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 258
+    },
+    {
+      "name": "481:hoshino-shipping-carton",
+      "inputTriangles": 3600,
+      "intersectingXZ": 3600,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 3600
+    },
+    {
+      "name": "482:hoshino-archive-carton",
+      "inputTriangles": 258,
+      "intersectingXZ": 258,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 258
+    },
+    {
+      "name": "483:hoshino-shipping-carton",
+      "inputTriangles": 3600,
+      "intersectingXZ": 3600,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 3600
+    },
+    {
+      "name": "484:hoshino-parcel",
+      "inputTriangles": 1446,
+      "intersectingXZ": 1446,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 1446
+    },
+    {
+      "name": "485:hoshino-parcel",
+      "inputTriangles": 1446,
+      "intersectingXZ": 1446,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 1032
+    },
+    {
+      "name": "486:hoshino-archive-carton",
+      "inputTriangles": 258,
+      "intersectingXZ": 258,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 200
+    },
+    {
+      "name": "487:hoshino-parcel",
+      "inputTriangles": 1446,
+      "intersectingXZ": 1446,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 0
+    },
+    {
+      "name": "488:hoshino-archive-carton",
+      "inputTriangles": 258,
+      "intersectingXZ": 258,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 0
+    },
+    {
+      "name": "489:hoshino-stock-rack",
+      "inputTriangles": 8416,
+      "intersectingXZ": 8416,
+      "groundTriangles": 48,
+      "heightClippedObstaclePolygons": 6096
+    },
+    {
+      "name": "490:hoshino-archive-carton",
+      "inputTriangles": 258,
+      "intersectingXZ": 258,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 258
+    },
+    {
+      "name": "491:hoshino-shipping-carton",
+      "inputTriangles": 3600,
+      "intersectingXZ": 3600,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 3600
+    },
+    {
+      "name": "492:hoshino-shipping-carton",
+      "inputTriangles": 3600,
+      "intersectingXZ": 3600,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 3600
+    },
+    {
+      "name": "493:hoshino-parcel",
+      "inputTriangles": 1446,
+      "intersectingXZ": 1446,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 1446
+    },
+    {
+      "name": "494:hoshino-archive-carton",
+      "inputTriangles": 258,
+      "intersectingXZ": 258,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 258
+    },
+    {
+      "name": "495:hoshino-parcel",
+      "inputTriangles": 1446,
+      "intersectingXZ": 1446,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 957
+    },
+    {
+      "name": "496:hoshino-archive-carton",
+      "inputTriangles": 258,
+      "intersectingXZ": 258,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 200
+    },
+    {
+      "name": "497:hoshino-shipping-carton",
+      "inputTriangles": 3600,
+      "intersectingXZ": 3600,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 3069
+    },
+    {
+      "name": "498:hoshino-archive-carton",
+      "inputTriangles": 258,
+      "intersectingXZ": 258,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 0
+    },
+    {
+      "name": "499:hoshino-archive-carton",
+      "inputTriangles": 258,
+      "intersectingXZ": 258,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 0
+    },
+    {
+      "name": "500:hoshino-shipping-carton",
+      "inputTriangles": 3600,
+      "intersectingXZ": 3600,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 0
+    },
+    {
+      "name": "501:hoshino-archive-carton",
+      "inputTriangles": 258,
+      "intersectingXZ": 258,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 0
+    },
+    {
+      "name": "502:hoshino-shipping-carton",
+      "inputTriangles": 3600,
+      "intersectingXZ": 3600,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 0
+    },
+    {
+      "name": "503:hoshino-archive-carton",
+      "inputTriangles": 258,
+      "intersectingXZ": 258,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 0
+    },
+    {
+      "name": "504:hoshino-twin-fluorescent",
+      "inputTriangles": 2404,
+      "intersectingXZ": 2404,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 0
+    },
+    {
+      "name": "505:hoshino-twin-fluorescent",
+      "inputTriangles": 2404,
+      "intersectingXZ": 2404,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 0
+    },
+    {
+      "name": "506:hoshino-twin-fluorescent",
+      "inputTriangles": 2404,
+      "intersectingXZ": 2404,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 0
+    },
+    {
+      "name": "507:district-road",
+      "inputTriangles": 10280,
+      "intersectingXZ": 10280,
+      "groundTriangles": 3416,
+      "heightClippedObstaclePolygons": 0
+    },
+    {
+      "name": "508:kitahashi-gate",
+      "inputTriangles": 11700,
+      "intersectingXZ": 11700,
+      "groundTriangles": 36,
+      "heightClippedObstaclePolygons": 264
+    },
+    {
+      "name": "509:arcade-entry",
+      "inputTriangles": 20797,
+      "intersectingXZ": 20797,
+      "groundTriangles": 704,
+      "heightClippedObstaclePolygons": 2334
+    },
+    {
+      "name": "510:arcade-span",
+      "inputTriangles": 22758,
+      "intersectingXZ": 22758,
+      "groundTriangles": 704,
+      "heightClippedObstaclePolygons": 2032
+    },
+    {
+      "name": "511:suzuran-light",
+      "inputTriangles": 12052,
+      "intersectingXZ": 12052,
+      "groundTriangles": 412,
+      "heightClippedObstaclePolygons": 742
+    },
+    {
+      "name": "512:banner-light",
+      "inputTriangles": 3544,
+      "intersectingXZ": 3544,
+      "groundTriangles": 300,
+      "heightClippedObstaclePolygons": 374
+    },
+    {
+      "name": "513:suzuran-light",
+      "inputTriangles": 12052,
+      "intersectingXZ": 12052,
+      "groundTriangles": 412,
+      "heightClippedObstaclePolygons": 742
+    },
+    {
+      "name": "514:banner-light",
+      "inputTriangles": 3544,
+      "intersectingXZ": 3544,
+      "groundTriangles": 300,
+      "heightClippedObstaclePolygons": 374
+    },
+    {
+      "name": "515:kitahashi-map",
+      "inputTriangles": 8548,
+      "intersectingXZ": 8548,
+      "groundTriangles": 900,
+      "heightClippedObstaclePolygons": 3244
+    },
+    {
+      "name": "516:green-booth",
+      "inputTriangles": 6156,
+      "intersectingXZ": 6156,
+      "groundTriangles": 76,
+      "heightClippedObstaclePolygons": 5853
+    },
+    {
+      "name": "517:power-lines",
+      "inputTriangles": 10528,
+      "intersectingXZ": 10528,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 0
+    },
+    {
+      "name": "518:municipal-pole",
+      "inputTriangles": 1229,
+      "intersectingXZ": 1229,
+      "groundTriangles": 55,
+      "heightClippedObstaclePolygons": 92
+    },
+    {
+      "name": "519:municipal-pole",
+      "inputTriangles": 1229,
+      "intersectingXZ": 1229,
+      "groundTriangles": 55,
+      "heightClippedObstaclePolygons": 92
+    },
+    {
+      "name": "520:municipal-pole",
+      "inputTriangles": 1229,
+      "intersectingXZ": 1229,
+      "groundTriangles": 55,
+      "heightClippedObstaclePolygons": 92
+    },
+    {
+      "name": "521:municipal-pole",
+      "inputTriangles": 1229,
+      "intersectingXZ": 1229,
+      "groundTriangles": 55,
+      "heightClippedObstaclePolygons": 92
+    },
+    {
+      "name": "522:arch-house2",
+      "inputTriangles": 9022,
+      "intersectingXZ": 9022,
+      "groundTriangles": 94,
+      "heightClippedObstaclePolygons": 2964
+    },
+    {
+      "name": "523:arch-house1",
+      "inputTriangles": 15024,
+      "intersectingXZ": 15024,
+      "groundTriangles": 76,
+      "heightClippedObstaclePolygons": 2674
+    },
+    {
+      "name": "524:arch-machiya",
+      "inputTriangles": 46850,
+      "intersectingXZ": 46850,
+      "groundTriangles": 240,
+      "heightClippedObstaclePolygons": 2174
+    },
+    {
+      "name": "525:arch-house3",
+      "inputTriangles": 9616,
+      "intersectingXZ": 9616,
+      "groundTriangles": 104,
+      "heightClippedObstaclePolygons": 3419
+    },
+    {
+      "name": "526:arch-flowers",
+      "inputTriangles": 12050,
+      "intersectingXZ": 12050,
+      "groundTriangles": 114,
+      "heightClippedObstaclePolygons": 6645
+    },
+    {
+      "name": "527:arch-store",
+      "inputTriangles": 10856,
+      "intersectingXZ": 10856,
+      "groundTriangles": 166,
+      "heightClippedObstaclePolygons": 3076
+    },
+    {
+      "name": "528:arch-house1",
+      "inputTriangles": 15024,
+      "intersectingXZ": 15024,
+      "groundTriangles": 76,
+      "heightClippedObstaclePolygons": 2674
+    },
+    {
+      "name": "529:arch-kyorest",
+      "inputTriangles": 24696,
+      "intersectingXZ": 24696,
+      "groundTriangles": 108,
+      "heightClippedObstaclePolygons": 4350
+    },
+    {
+      "name": "530:arch-kyomanga",
+      "inputTriangles": 11350,
+      "intersectingXZ": 11350,
+      "groundTriangles": 94,
+      "heightClippedObstaclePolygons": 5853
+    },
+    {
+      "name": "531:arch-chuo",
+      "inputTriangles": 147681,
+      "intersectingXZ": 147681,
+      "groundTriangles": 1086,
+      "heightClippedObstaclePolygons": 29658
+    },
+    {
+      "name": "532:arch-kyodojo",
+      "inputTriangles": 23602,
+      "intersectingXZ": 23602,
+      "groundTriangles": 110,
+      "heightClippedObstaclePolygons": 2412
+    },
+    {
+      "name": "533:arch-heiwa",
+      "inputTriangles": 8928,
+      "intersectingXZ": 8928,
+      "groundTriangles": 58,
+      "heightClippedObstaclePolygons": 1931
+    },
+    {
+      "name": "534:arch-apartments",
+      "inputTriangles": 13300,
+      "intersectingXZ": 13300,
+      "groundTriangles": 134,
+      "heightClippedObstaclePolygons": 4551
+    },
+    {
+      "name": "535:arch-timber",
+      "inputTriangles": 52122,
+      "intersectingXZ": 52122,
+      "groundTriangles": 2,
+      "heightClippedObstaclePolygons": 17219
+    },
+    {
+      "name": "536:arch-takeout",
+      "inputTriangles": 53223,
+      "intersectingXZ": 53223,
+      "groundTriangles": 2227,
+      "heightClippedObstaclePolygons": 25777
+    },
+    {
+      "name": "537:arch-village",
+      "inputTriangles": 113367,
+      "intersectingXZ": 113367,
+      "groundTriangles": 1149,
+      "heightClippedObstaclePolygons": 5259
+    },
+    {
+      "name": "538:arch-inn",
+      "inputTriangles": 13484,
+      "intersectingXZ": 13484,
+      "groundTriangles": 64,
+      "heightClippedObstaclePolygons": 2900
+    },
+    {
+      "name": "539:arch-house2",
+      "inputTriangles": 9022,
+      "intersectingXZ": 9022,
+      "groundTriangles": 84,
+      "heightClippedObstaclePolygons": 3004
+    },
+    {
+      "name": "540:arch-apartments",
+      "inputTriangles": 13300,
+      "intersectingXZ": 13300,
+      "groundTriangles": 132,
+      "heightClippedObstaclePolygons": 4655
+    },
+    {
+      "name": "541:arch-kyoto-gate",
+      "inputTriangles": 85054,
+      "intersectingXZ": 85054,
+      "groundTriangles": 2177,
+      "heightClippedObstaclePolygons": 38649
+    },
+    {
+      "name": "542:arch-kyoto-south",
+      "inputTriangles": 9662,
+      "intersectingXZ": 9662,
+      "groundTriangles": 4,
+      "heightClippedObstaclePolygons": 3146
+    },
+    {
+      "name": "543:arch-kyoto-north",
+      "inputTriangles": 14414,
+      "intersectingXZ": 14414,
+      "groundTriangles": 6,
+      "heightClippedObstaclePolygons": 5188
+    },
+    {
+      "name": "544:arch-kyoto-northwest",
+      "inputTriangles": 10458,
+      "intersectingXZ": 10458,
+      "groundTriangles": 100,
+      "heightClippedObstaclePolygons": 3098
+    },
+    {
+      "name": "545:arch-kyoto-northeast",
+      "inputTriangles": 11416,
+      "intersectingXZ": 11416,
+      "groundTriangles": 100,
+      "heightClippedObstaclePolygons": 3346
+    },
+    {
+      "name": "546:arch-kyoto-west",
+      "inputTriangles": 17916,
+      "intersectingXZ": 17916,
+      "groundTriangles": 158,
+      "heightClippedObstaclePolygons": 5164
+    },
+    {
+      "name": "547:arch-kyoto-east",
+      "inputTriangles": 11940,
+      "intersectingXZ": 11940,
+      "groundTriangles": 112,
+      "heightClippedObstaclePolygons": 3464
+    },
+    {
+      "name": "548:arch-kyoto-exchange",
+      "inputTriangles": 15016,
+      "intersectingXZ": 15016,
+      "groundTriangles": 142,
+      "heightClippedObstaclePolygons": 4652
+    },
+    {
+      "name": "549:arch-kyoto-exchange-south",
+      "inputTriangles": 17734,
+      "intersectingXZ": 17734,
+      "groundTriangles": 166,
+      "heightClippedObstaclePolygons": 5090
+    },
+    {
+      "name": "550:horizon-west",
+      "inputTriangles": 80413,
+      "intersectingXZ": 80413,
+      "groundTriangles": 670,
+      "heightClippedObstaclePolygons": 20199
+    },
+    {
+      "name": "551:horizon-north",
+      "inputTriangles": 79488,
+      "intersectingXZ": 9804,
+      "groundTriangles": 13,
+      "heightClippedObstaclePolygons": 1226
+    },
+    {
+      "name": "552:horizon-southwest",
+      "inputTriangles": 56825,
+      "intersectingXZ": 56825,
+      "groundTriangles": 1487,
+      "heightClippedObstaclePolygons": 16626
+    },
+    {
+      "name": "553:horizon-southeast",
+      "inputTriangles": 76733,
+      "intersectingXZ": 76733,
+      "groundTriangles": 673,
+      "heightClippedObstaclePolygons": 17703
+    },
+    {
+      "name": "554:aki-hinata",
+      "inputTriangles": 6584,
+      "intersectingXZ": 6584,
+      "groundTriangles": 60,
+      "heightClippedObstaclePolygons": 1387
+    },
+    {
+      "name": "555:aki-hoshino",
+      "inputTriangles": 174208,
+      "intersectingXZ": 174208,
+      "groundTriangles": 90,
+      "heightClippedObstaclePolygons": 1758
+    },
+    {
+      "name": "556:aki-kikuya",
+      "inputTriangles": 56685,
+      "intersectingXZ": 56685,
+      "groundTriangles": 108,
+      "heightClippedObstaclePolygons": 2844
+    },
+    {
+      "name": "557:aki-imai",
+      "inputTriangles": 66294,
+      "intersectingXZ": 66294,
+      "groundTriangles": 158,
+      "heightClippedObstaclePolygons": 7781
+    },
+    {
+      "name": "558:aki-nakatani",
+      "inputTriangles": 29691,
+      "intersectingXZ": 29691,
+      "groundTriangles": 22,
+      "heightClippedObstaclePolygons": 11597
+    },
+    {
+      "name": "559:aki-arakawa",
+      "inputTriangles": 57843,
+      "intersectingXZ": 57843,
+      "groundTriangles": 276,
+      "heightClippedObstaclePolygons": 22531
+    },
+    {
+      "name": "560:aki-komatsu",
+      "inputTriangles": 21921,
+      "intersectingXZ": 21921,
+      "groundTriangles": 339,
+      "heightClippedObstaclePolygons": 9152
+    },
+    {
+      "name": "561:aki-moriyama",
+      "inputTriangles": 21929,
+      "intersectingXZ": 21929,
+      "groundTriangles": 62,
+      "heightClippedObstaclePolygons": 8567
+    },
+    {
+      "name": "562:aki-tada",
+      "inputTriangles": 72933,
+      "intersectingXZ": 72933,
+      "groundTriangles": 425,
+      "heightClippedObstaclePolygons": 24598
+    },
+    {
+      "name": "563:aki-weaver",
+      "inputTriangles": 105624,
+      "intersectingXZ": 105624,
+      "groundTriangles": 3008,
+      "heightClippedObstaclePolygons": 45756
+    },
+    {
+      "name": "564:garden-summer-wisteria",
+      "inputTriangles": 40198,
+      "intersectingXZ": 40198,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 2671
+    },
+    {
+      "name": "565:garden-climbing-ivy",
+      "inputTriangles": 1264,
+      "intersectingXZ": 1264,
+      "groundTriangles": 8,
+      "heightClippedObstaclePolygons": 1140
+    },
+    {
+      "name": "566:garden-climbing-ivy",
+      "inputTriangles": 1264,
+      "intersectingXZ": 1264,
+      "groundTriangles": 11,
+      "heightClippedObstaclePolygons": 1022
+    },
+    {
+      "name": "569:garden-ground",
+      "inputTriangles": 4829,
+      "intersectingXZ": 4829,
+      "groundTriangles": 3598,
+      "heightClippedObstaclePolygons": 0
+    },
+    {
+      "name": "570:garden-bamboo-screen",
+      "inputTriangles": 4272,
+      "intersectingXZ": 4272,
+      "groundTriangles": 120,
+      "heightClippedObstaclePolygons": 3948
+    },
+    {
+      "name": "571:garden-bamboo-screen",
+      "inputTriangles": 4272,
+      "intersectingXZ": 4272,
+      "groundTriangles": 120,
+      "heightClippedObstaclePolygons": 3948
+    },
+    {
+      "name": "572:garden-bamboo-screen",
+      "inputTriangles": 4272,
+      "intersectingXZ": 4272,
+      "groundTriangles": 120,
+      "heightClippedObstaclePolygons": 3948
+    },
+    {
+      "name": "573:garden-bamboo-screen",
+      "inputTriangles": 4272,
+      "intersectingXZ": 4272,
+      "groundTriangles": 120,
+      "heightClippedObstaclePolygons": 3948
+    },
+    {
+      "name": "574:garden-bamboo-lattice",
+      "inputTriangles": 3559,
+      "intersectingXZ": 3559,
+      "groundTriangles": 30,
+      "heightClippedObstaclePolygons": 3451
+    },
+    {
+      "name": "575:garden-bamboo-lattice",
+      "inputTriangles": 3559,
+      "intersectingXZ": 3559,
+      "groundTriangles": 30,
+      "heightClippedObstaclePolygons": 3451
+    },
+    {
+      "name": "576:garden-bamboo-lattice",
+      "inputTriangles": 3559,
+      "intersectingXZ": 3559,
+      "groundTriangles": 30,
+      "heightClippedObstaclePolygons": 3451
+    },
+    {
+      "name": "577:garden-bamboo-screen",
+      "inputTriangles": 4272,
+      "intersectingXZ": 4272,
+      "groundTriangles": 120,
+      "heightClippedObstaclePolygons": 4152
+    },
+    {
+      "name": "578:garden-bamboo-screen",
+      "inputTriangles": 4272,
+      "intersectingXZ": 4272,
+      "groundTriangles": 120,
+      "heightClippedObstaclePolygons": 4152
+    },
+    {
+      "name": "579:garden-bamboo-screen",
+      "inputTriangles": 4272,
+      "intersectingXZ": 4272,
+      "groundTriangles": 120,
+      "heightClippedObstaclePolygons": 4152
+    },
+    {
+      "name": "580:garden-bamboo-screen",
+      "inputTriangles": 4272,
+      "intersectingXZ": 4272,
+      "groundTriangles": 120,
+      "heightClippedObstaclePolygons": 4152
+    },
+    {
+      "name": "581:garden-bamboo-lattice",
+      "inputTriangles": 3559,
+      "intersectingXZ": 3559,
+      "groundTriangles": 31,
+      "heightClippedObstaclePolygons": 3451
+    },
+    {
+      "name": "582:garden-bamboo-lattice",
+      "inputTriangles": 3559,
+      "intersectingXZ": 3559,
+      "groundTriangles": 31,
+      "heightClippedObstaclePolygons": 3451
+    },
+    {
+      "name": "583:garden-bamboo-lattice",
+      "inputTriangles": 3559,
+      "intersectingXZ": 3559,
+      "groundTriangles": 31,
+      "heightClippedObstaclePolygons": 3451
+    },
+    {
+      "name": "584:garden-bamboo-lattice",
+      "inputTriangles": 3559,
+      "intersectingXZ": 3559,
+      "groundTriangles": 31,
+      "heightClippedObstaclePolygons": 3451
+    },
+    {
+      "name": "585:garden-bamboo-lattice",
+      "inputTriangles": 3559,
+      "intersectingXZ": 3559,
+      "groundTriangles": 192,
+      "heightClippedObstaclePolygons": 3451
+    },
+    {
+      "name": "586:garden-pergola",
+      "inputTriangles": 8535,
+      "intersectingXZ": 8535,
+      "groundTriangles": 684,
+      "heightClippedObstaclePolygons": 1888
+    },
+    {
+      "name": "587:garden-slatted-bench",
+      "inputTriangles": 4368,
+      "intersectingXZ": 4368,
+      "groundTriangles": 272,
+      "heightClippedObstaclePolygons": 3474
+    },
+    {
+      "name": "588:garden-stone-basin",
+      "inputTriangles": 1720,
+      "intersectingXZ": 1720,
+      "groundTriangles": 10,
+      "heightClippedObstaclePolygons": 1688
+    },
+    {
+      "name": "589:garden-street-board",
+      "inputTriangles": 3388,
+      "intersectingXZ": 3388,
+      "groundTriangles": 404,
+      "heightClippedObstaclePolygons": 2392
+    },
+    {
+      "name": "590:garden-street-board",
+      "inputTriangles": 3388,
+      "intersectingXZ": 3388,
+      "groundTriangles": 404,
+      "heightClippedObstaclePolygons": 2054
+    },
+    {
+      "name": "591:garden-notice-outside",
+      "inputTriangles": 2,
+      "intersectingXZ": 2,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 2
+    },
+    {
+      "name": "592:garden-notice-inside",
+      "inputTriangles": 2,
+      "intersectingXZ": 2,
+      "groundTriangles": 0,
+      "heightClippedObstaclePolygons": 2
+    },
+    {
+      "name": "633:legacy-kosen-r16",
+      "inputTriangles": 40523,
+      "intersectingXZ": 40523,
+      "groundTriangles": 122,
+      "heightClippedObstaclePolygons": 4944
+    }
+  ],
+  "skipped": [],
+  "oldMaskRoadCells": 502,
+  "additionalSafeRoadCells": 17479,
+  "lines": [
+    [
+      {
+        "x": 0.75,
+        "z": 24.0,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": true,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.75,
+        "z": 24.25,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": true,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.75,
+        "z": 24.5,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": true,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.75,
+        "z": 24.75,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": true,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.75,
+        "z": 25.0,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": true,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.75,
+        "z": 25.25,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": true,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.75,
+        "z": 25.5,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": true,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.75,
+        "z": 25.75,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.75,
+        "z": 26.0,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.75,
+        "z": 26.25,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.75,
+        "z": 26.5,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.75,
+        "z": 26.75,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.75,
+        "z": 27.0,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.75,
+        "z": 27.25,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.75,
+        "z": 27.5,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.75,
+        "z": 27.75,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.75,
+        "z": 28.0,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.75,
+        "z": 28.25,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.75,
+        "z": 28.5,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.75,
+        "z": 28.75,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.75,
+        "z": 29.0,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.75,
+        "z": 29.25,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.75,
+        "z": 29.5,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.75,
+        "z": 29.75,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.75,
+        "z": 30.0,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.75,
+        "z": 30.25,
+        "ground": true,
+        "clearance": false,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.75,
+        "z": 30.5,
+        "ground": true,
+        "clearance": false,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": true,
+        "solid": true
+      },
+      {
+        "x": 0.75,
+        "z": 30.75,
+        "ground": true,
+        "clearance": false,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": true,
+        "solid": true
+      },
+      {
+        "x": 0.75,
+        "z": 31.0,
+        "ground": true,
+        "clearance": false,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": true,
+        "solid": true
+      },
+      {
+        "x": 0.75,
+        "z": 31.25,
+        "ground": true,
+        "clearance": false,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": true,
+        "solid": true
+      },
+      {
+        "x": 0.75,
+        "z": 31.5,
+        "ground": true,
+        "clearance": false,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": true,
+        "solid": true
+      },
+      {
+        "x": 0.75,
+        "z": 31.75,
+        "ground": true,
+        "clearance": false,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": true,
+        "solid": true
+      },
+      {
+        "x": 0.75,
+        "z": 32.0,
+        "ground": true,
+        "clearance": false,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": true,
+        "solid": true
+      },
+      {
+        "x": 0.75,
+        "z": 32.25,
+        "ground": true,
+        "clearance": false,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": true,
+        "solid": true
+      },
+      {
+        "x": 0.75,
+        "z": 32.5,
+        "ground": true,
+        "clearance": false,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": true,
+        "solid": true
+      },
+      {
+        "x": 0.75,
+        "z": 32.75,
+        "ground": true,
+        "clearance": false,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": true,
+        "solid": true
+      },
+      {
+        "x": 0.75,
+        "z": 33.0,
+        "ground": true,
+        "clearance": false,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": true,
+        "solid": true
+      },
+      {
+        "x": 0.75,
+        "z": 33.25,
+        "ground": true,
+        "clearance": false,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": true,
+        "solid": true
+      },
+      {
+        "x": 0.75,
+        "z": 33.5,
+        "ground": true,
+        "clearance": false,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": true,
+        "solid": true
+      },
+      {
+        "x": 0.75,
+        "z": 33.75,
+        "ground": true,
+        "clearance": false,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": true,
+        "solid": true
+      }
+    ],
+    [
+      {
+        "x": 0.0,
+        "z": 24.0,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": true,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.0,
+        "z": 24.25,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": true,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.0,
+        "z": 24.5,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": true,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.0,
+        "z": 24.75,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": true,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.0,
+        "z": 25.0,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": true,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.0,
+        "z": 25.25,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": true,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.0,
+        "z": 25.5,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": true,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.0,
+        "z": 25.75,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.0,
+        "z": 26.0,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.0,
+        "z": 26.25,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.0,
+        "z": 26.5,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.0,
+        "z": 26.75,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.0,
+        "z": 27.0,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.0,
+        "z": 27.25,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.0,
+        "z": 27.5,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.0,
+        "z": 27.75,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.0,
+        "z": 28.0,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.0,
+        "z": 28.25,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.0,
+        "z": 28.5,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.0,
+        "z": 28.75,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.0,
+        "z": 29.0,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.0,
+        "z": 29.25,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.0,
+        "z": 29.5,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.0,
+        "z": 29.75,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.0,
+        "z": 30.0,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.0,
+        "z": 30.25,
+        "ground": true,
+        "clearance": false,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 0.0,
+        "z": 30.5,
+        "ground": true,
+        "clearance": false,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": true,
+        "solid": true
+      },
+      {
+        "x": 0.0,
+        "z": 30.75,
+        "ground": true,
+        "clearance": false,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": true,
+        "solid": true
+      },
+      {
+        "x": 0.0,
+        "z": 31.0,
+        "ground": true,
+        "clearance": false,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": true,
+        "solid": true
+      },
+      {
+        "x": 0.0,
+        "z": 31.25,
+        "ground": true,
+        "clearance": false,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": true,
+        "solid": true
+      },
+      {
+        "x": 0.0,
+        "z": 31.5,
+        "ground": true,
+        "clearance": false,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": true,
+        "solid": true
+      },
+      {
+        "x": 0.0,
+        "z": 31.75,
+        "ground": true,
+        "clearance": false,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": true,
+        "solid": true
+      },
+      {
+        "x": 0.0,
+        "z": 32.0,
+        "ground": true,
+        "clearance": false,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": true,
+        "solid": true
+      },
+      {
+        "x": 0.0,
+        "z": 32.25,
+        "ground": true,
+        "clearance": false,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": true,
+        "solid": true
+      },
+      {
+        "x": 0.0,
+        "z": 32.5,
+        "ground": true,
+        "clearance": false,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": true,
+        "solid": true
+      },
+      {
+        "x": 0.0,
+        "z": 32.75,
+        "ground": true,
+        "clearance": false,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": true,
+        "solid": true
+      },
+      {
+        "x": 0.0,
+        "z": 33.0,
+        "ground": true,
+        "clearance": false,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": true,
+        "solid": true
+      },
+      {
+        "x": 0.0,
+        "z": 33.25,
+        "ground": true,
+        "clearance": false,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": true,
+        "solid": true
+      },
+      {
+        "x": 0.0,
+        "z": 33.5,
+        "ground": true,
+        "clearance": false,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": true,
+        "solid": true
+      },
+      {
+        "x": 0.0,
+        "z": 33.75,
+        "ground": true,
+        "clearance": false,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": true,
+        "solid": true
+      }
+    ],
+    [
+      {
+        "x": 10.55,
+        "z": 24.0,
+        "ground": true,
+        "clearance": true,
+        "road": false,
+        "oldMask": true,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 10.55,
+        "z": 24.25,
+        "ground": true,
+        "clearance": true,
+        "road": false,
+        "oldMask": true,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 10.55,
+        "z": 24.5,
+        "ground": true,
+        "clearance": true,
+        "road": false,
+        "oldMask": true,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 10.55,
+        "z": 24.75,
+        "ground": true,
+        "clearance": true,
+        "road": false,
+        "oldMask": true,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 10.55,
+        "z": 25.0,
+        "ground": true,
+        "clearance": true,
+        "road": false,
+        "oldMask": true,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 10.55,
+        "z": 25.25,
+        "ground": true,
+        "clearance": true,
+        "road": false,
+        "oldMask": true,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 10.55,
+        "z": 25.5,
+        "ground": true,
+        "clearance": true,
+        "road": false,
+        "oldMask": true,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 10.55,
+        "z": 25.75,
+        "ground": true,
+        "clearance": true,
+        "road": false,
+        "oldMask": true,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 10.55,
+        "z": 26.0,
+        "ground": true,
+        "clearance": true,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 10.55,
+        "z": 26.25,
+        "ground": true,
+        "clearance": true,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 10.55,
+        "z": 26.5,
+        "ground": true,
+        "clearance": true,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 10.55,
+        "z": 26.75,
+        "ground": true,
+        "clearance": true,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 10.55,
+        "z": 27.0,
+        "ground": true,
+        "clearance": true,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 10.55,
+        "z": 27.25,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 10.55,
+        "z": 27.5,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 10.55,
+        "z": 27.75,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 10.55,
+        "z": 28.0,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 10.55,
+        "z": 28.25,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 10.55,
+        "z": 28.5,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 10.55,
+        "z": 28.75,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 10.55,
+        "z": 29.0,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 10.55,
+        "z": 29.25,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 10.55,
+        "z": 29.5,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 10.55,
+        "z": 29.75,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 10.55,
+        "z": 30.0,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 10.55,
+        "z": 30.25,
+        "ground": true,
+        "clearance": true,
+        "road": true,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 10.55,
+        "z": 30.5,
+        "ground": true,
+        "clearance": true,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 10.55,
+        "z": 30.75,
+        "ground": true,
+        "clearance": true,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 10.55,
+        "z": 31.0,
+        "ground": true,
+        "clearance": true,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 10.55,
+        "z": 31.25,
+        "ground": true,
+        "clearance": true,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 10.55,
+        "z": 31.5,
+        "ground": true,
+        "clearance": true,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 10.55,
+        "z": 31.75,
+        "ground": true,
+        "clearance": false,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": false,
+        "solid": false
+      },
+      {
+        "x": 10.55,
+        "z": 32.0,
+        "ground": true,
+        "clearance": false,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": true,
+        "solid": true
+      },
+      {
+        "x": 10.55,
+        "z": 32.25,
+        "ground": true,
+        "clearance": false,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": true,
+        "solid": true
+      },
+      {
+        "x": 10.55,
+        "z": 32.5,
+        "ground": true,
+        "clearance": false,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": true,
+        "solid": true
+      },
+      {
+        "x": 10.55,
+        "z": 32.75,
+        "ground": true,
+        "clearance": false,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": true,
+        "solid": true
+      },
+      {
+        "x": 10.55,
+        "z": 33.0,
+        "ground": true,
+        "clearance": false,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": true,
+        "solid": true
+      },
+      {
+        "x": 10.55,
+        "z": 33.25,
+        "ground": true,
+        "clearance": false,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": true,
+        "solid": true
+      },
+      {
+        "x": 10.55,
+        "z": 33.5,
+        "ground": true,
+        "clearance": false,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": true,
+        "solid": true
+      },
+      {
+        "x": 10.55,
+        "z": 33.75,
+        "ground": true,
+        "clearance": false,
+        "road": false,
+        "oldMask": false,
+        "native": false,
+        "edge": false,
+        "import": true,
+        "solid": true
+      }
+    ]
+  ],
+  "caveats": [
+    "Conservative 10cm height-clipped triangle raster, not a final continuous collision/navmesh. Native legacy ID mask not applied; inspect any false obstacles. Imported foliage excluded only where existing physical colliders used. Exact material alpha and low steps not classified. Missing ground, slope or HEAD-level visual source prevent release."
+  ]
+}
