@@ -1,0 +1,64 @@
+{
+  "scope": "Actual matched normal entry and source reachable camera QA. Both use R25 fresh day transport; R26 source geometry changed, transport intentionally stale, not public or visual parity. No clipping observed in sampled views. New actual downpipe silhouettes visible.",
+  "modeResults": [
+    {
+      "label": "R25-fresh-day",
+      "bootSeconds": 39.41510736800001,
+      "walkMetres": 3.44643899999995,
+      "gl": {
+        "error": 0,
+        "lost": false,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "errors": [],
+      "httpErrors": [],
+      "contextLoss": []
+    },
+    {
+      "label": "R26-source",
+      "bootSeconds": 37.89797128800001,
+      "walkMetres": 4.849133999999922,
+      "gl": {
+        "error": 0,
+        "lost": false,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "errors": [],
+      "httpErrors": [],
+      "contextLoss": []
+    }
+  ],
+  "comparison": [
+    {
+      "pose": "kyoh_data_data75__201",
+      "meanAbsDN": 0.5330583333333333,
+      "pixelsDifferentOver5DN": 3595
+    },
+    {
+      "pose": "kyoh_data_data75__126",
+      "meanAbsDN": 0.15869583333333334,
+      "pixelsDifferentOver5DN": 3278
+    },
+    {
+      "pose": "kyoh_data_data75__13",
+      "meanAbsDN": 0.4308941666666667,
+      "pixelsDifferentOver5DN": 3862
+    },
+    {
+      "pose": "kyoh_data_data79__107",
+      "meanAbsDN": 0.16968083333333334,
+      "pixelsDifferentOver5DN": 2841
+    },
+    {
+      "pose": "kyoh_data_data75__133",
+      "meanAbsDN": 1.1362633333333334,
+      "pixelsDifferentOver5DN": 24726
+    },
+    {
+      "pose": "kyoh_data_data80__68",
+      "meanAbsDN": 0.17869833333333332,
+      "pixelsDifferentOver5DN": 2868
+    }
+  ],
+  "sourceRoofNext": "R27 roof draft is separate; not installed."
+}
