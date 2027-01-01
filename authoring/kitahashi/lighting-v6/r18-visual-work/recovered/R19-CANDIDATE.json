@@ -1,0 +1,10 @@
+{
+  "candidate": "19bf3ba81d5cd804c7c7ca697943327052155c91",
+  "branch": "recovery/r19-physical-candidate",
+  "manifestSHA256": "07bc8e2aae8f341621a419c6079641976778628d54851856e47ac4c79db3995d",
+  "changedPaths": 73,
+  "qaCommit": "f31c81c24ff611a951b66735c3d0eac2858dbc7b",
+  "windowsStartupRun": 53189256677,
+  "windowsEnduranceRun": 53189256725,
+  "status": "all three physical transport/contact source checks complete; local ordinary day pass, evening/night in progress; Windows regressions started, not promoted; no claim boundary fixed or Afterlight fidelity"
+}
