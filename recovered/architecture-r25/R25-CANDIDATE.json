@@ -1,0 +1,66 @@
+{
+  "candidateCommit": "c9b91696458b7a91a01a6283a5f51f06c8e575a3",
+  "candidateBranch": "recovery/r25-physical-candidate",
+  "publicStill": "df6cad1ea0bc04fcc4ef6f83e86e586e178c58b7",
+  "rootManifestSHA256": "43f54653289b74fdda034e04209d6ef83ebad3bc700e9d7bed8cae2811975ede",
+  "changedPaths": 50,
+  "physicalModes": {
+    "day": {
+      "mode": "day",
+      "newPhysicalInputDigest": "f97da8775d05cd6aefa463d8b663d6960d0ce4d0a858c4b7871da8c43adcc48f",
+      "installedIrradianceSha": "9e6c71f13c90de940c145e81c6858f10a5da59bac7401216804eb21c049cce24",
+      "rawRadianceSha": "1a856adf0893e5c8df646e2ec0a4eeedab85078d915550f054d224d938f45030",
+      "contactAtlasSha": "e2c17074625ae576d37859da84c462638aa092bd8c4360474a2e5cfd9a6c574d",
+      "validTexels": 2360,
+      "originalInstallManifestSha": "fac3aa10542737bea8a49a54e2643f524bce517cc275f0952d196ced2c20b909",
+      "directSunMapInstalled": true,
+      "notes": "Exact physical data; derived decoded-byte identity field only, geometry unchanged. Existing native legacy non-contact fields retained.",
+      "directSunMapSHA256": "c9bf0fc7d6a5bf2e1d42489d733d0c57a5da4c732f65052367cb525a7c605b90"
+    },
+    "evening": {
+      "mode": "evening",
+      "newPhysicalInputDigest": "21233835f155e289dfd7bb55f73216b9bb16a9d243d50e80cf2e4a4853403cee",
+      "installedIrradianceSha": "c0491b6f4776e46b572d716b84cdebc6a64a362714769abfd268434e8bae3634",
+      "rawRadianceSha": "693c5594fad7bfc465b68b500719bbdc7f0453d87f0e4c20882e568f3b1ab7f4",
+      "contactAtlasSha": "a8eedee9b71014e5cd9ba0042d439fb18582de4329241b839cf016a8862c3f38",
+      "validTexels": 14959,
+      "originalInstallManifestSha": "112b21da4e0418759879dcb303389825fc67608f386dd749e28bcd63ff407765",
+      "directSunMapInstalled": true,
+      "notes": "Exact physical data; derived decoded-byte identity field only, geometry unchanged. Existing native legacy non-contact fields retained.",
+      "directSunMapSHA256": "32acf4c14e59c10e1a44d94b372dba4f9b2aee5f8d0c81748cc3cc01ce38e2e3"
+    },
+    "night": {
+      "mode": "night",
+      "newPhysicalInputDigest": "0d179e6836ff4c0c18052cc48f7a81c9590f508b93e0bae34185bc601e2013eb",
+      "installedIrradianceSha": "3ffee8fe3ce1ba4d41490b7d26d7fd5ef05da47b650925cfc601884db61d193a",
+      "rawRadianceSha": "3831f38d4965b266d87782303a4c33ee4f3a599878b787912494c8140d3c32a0",
+      "contactAtlasSha": "aac364caeb8d4a74ff873dcac542b344216ec20d52feb4a8a259b11922602daf",
+      "validTexels": 18101,
+      "originalInstallManifestSha": "6b16f220f9994bc0df1426116711e75c326d12432f8bb4e27a15cf8a795aa8ca",
+      "directSunMapInstalled": false,
+      "notes": "Exact physical data; derived decoded-byte identity field only, geometry unchanged. Existing native legacy non-contact fields retained."
+    }
+  },
+  "durableModeRefs": {
+    "day": "e14eee389813f892b7e8749d8178b36b0582de64",
+    "evening": "6f4ba10579b7a547772c7a6939fc9f70a99e9f30",
+    "night": "a344670305182ac3853da7e6304b0571b780f579"
+  },
+  "actualLinuxRun": 53214988913,
+  "duplicateLinuxRun": 53215016034,
+  "duplicateRunNote": "Duplicate first create and second push both launched. First successful run has exact proof branches. Duplicate branch push rejected non-fast-forward, not a physical test failure. Do not redo.",
+  "ordinaryDayBeforeFinalCacheBump": {
+    "goals": 116,
+    "metres": 329.3497496037863,
+    "seconds": 308.12146400999995,
+    "audioReady": 47,
+    "gl": {
+      "error": 0,
+      "lost": false
+    },
+    "errors": [],
+    "httpErrors": []
+  },
+  "windowsQACommit": "06781662c98c32b4b4a0200c398e9fc60b24c63b",
+  "scope": "All physical modes integrated; exact source candidate only, local all-mode ordinary test and Windows D3D11 WARP 600s pending. Public R24 unaffected."
+}
