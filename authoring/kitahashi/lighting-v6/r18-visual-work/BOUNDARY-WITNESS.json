@@ -1,0 +1,204 @@
+{
+  "candidate": "11e60b90f1baa5ab44bd6d1c8f09e17f929bd03b",
+  "run": 53185421253,
+  "job": 164698437146,
+  "result": {
+    "reports": [
+      {
+        "name": "market-south",
+        "before": {
+          "filename": "Yomichi-2004-08-16-1430.png",
+          "position": {
+            "x": 10.6,
+            "y": 1.605,
+            "z": 23.95,
+            "yaw": 3.1649999999999885
+          }
+        },
+        "end": {
+          "filename": "Yomichi-2004-08-16-1430.png",
+          "position": {
+            "x": 10.553990367874198,
+            "y": 1.605,
+            "z": 25.755166358264002,
+            "yaw": 3.1649999999999885
+          }
+        },
+        "distance": 1.8057526041117802,
+        "stationarySeconds": 7.687999999999988
+      },
+      {
+        "name": "central-south",
+        "before": {
+          "filename": "Yomichi-2004-08-16-1430.png",
+          "position": {
+            "x": 0.43036136902358224,
+            "y": 1.605,
+            "z": 23.573600835362083,
+            "yaw": 3.12314999999999
+          }
+        },
+        "end": {
+          "filename": "Yomichi-2004-08-16-1430.png",
+          "position": {
+            "x": 0.7495108064142058,
+            "y": 1.605,
+            "z": 25.748185960523987,
+            "yaw": 3.12314999999999
+          }
+        },
+        "distance": 2.197880076337689,
+        "stationarySeconds": 3.4069999999999823
+      },
+      {
+        "name": "central-west",
+        "before": {
+          "filename": "Yomichi-2004-08-16-1430.png",
+          "position": {
+            "x": -0.03552418459878528,
+            "y": 1.605,
+            "z": 2.363337644017518,
+            "yaw": 4.4981550000000095
+          }
+        },
+        "end": {
+          "filename": "Yomichi-2004-08-16-1430.png",
+          "position": {
+            "x": -5.399707307576481,
+            "y": 1.605,
+            "z": 4.823825926893504,
+            "yaw": 4.4981550000000095
+          }
+        },
+        "distance": 5.901564467749951,
+        "stationarySeconds": 7.2339999999999804
+      },
+      {
+        "name": "east-inn",
+        "before": {
+          "filename": "Yomichi-2004-08-16-1430.png",
+          "position": {
+            "x": 62.740385036409585,
+            "y": 1.605,
+            "z": 23.938244790987884,
+            "yaw": 7.908620000000005
+          }
+        },
+        "end": {
+          "filename": "Yomichi-2004-08-16-1430.png",
+          "position": {
+            "x": 63.71340582326329,
+            "y": 1.605,
+            "z": 25.269415181149018,
+            "yaw": 7.908620000000005
+          }
+        },
+        "distance": 1.6488735728645612,
+        "stationarySeconds": 2.1569999999999823
+      }
+    ],
+    "routes": [
+      {
+        "target": [
+          10.6,
+          23.5
+        ],
+        "position": {
+          "x": 10.568837257353227,
+          "y": 1.605,
+          "z": 24.0252799017976,
+          "yaw": 6.595615000000033
+        },
+        "distance": 0.5262034699256218
+      },
+      {
+        "target": [
+          0,
+          23.5
+        ],
+        "position": {
+          "x": 0.43036136902358224,
+          "y": 1.605,
+          "z": 23.573600835362083,
+          "yaw": 4.988575000000031
+        },
+        "distance": 0.4366096550854645
+      },
+      {
+        "target": [
+          0,
+          23.5
+        ],
+        "position": {
+          "x": 0.0022447641056176425,
+          "y": 1.605,
+          "z": 23.958097275007905,
+          "yaw": 5.887729999999972
+        },
+        "distance": 0.458102774861229
+      },
+      {
+        "target": [
+          0,
+          2
+        ],
+        "position": {
+          "x": -0.03552418459878528,
+          "y": 1.605,
+          "z": 2.363337644017518,
+          "yaw": 6.3631150000000325
+        },
+        "distance": 0.36507014565917223
+      },
+      {
+        "target": [
+          0,
+          2
+        ],
+        "position": {
+          "x": -0.25469226848706134,
+          "y": 1.605,
+          "z": 2.149090497616147,
+          "yaw": 7.3605399999999905
+        },
+        "distance": 0.295120531489281
+      },
+      {
+        "target": [
+          0,
+          23.5
+        ],
+        "position": {
+          "x": -0.07626863664162742,
+          "y": 1.605,
+          "z": 22.963882638002563,
+          "yaw": 9.515350000000002
+        },
+        "distance": 0.5415152174872502
+      },
+      {
+        "target": [
+          63,
+          23.95
+        ],
+        "position": {
+          "x": 62.740385036409585,
+          "y": 1.605,
+          "z": 23.938244790987884,
+          "yaw": 7.908620000000005
+        },
+        "distance": 0.25988096170933966
+      }
+    ],
+    "errors": [],
+    "http": [],
+    "loss": []
+  },
+  "visualReview": [
+    "market-south: reaches open soil and stops well before visible front wall; right open approach is plausible traversable continuation. Invisible movement mask confirmed at z25.7552.",
+    "central-south: paved frontage remains visibly open before house; arbitrary z25.7482 stop. Actual south connector Aki southern frontage [0,26.03]→[0,27.2] width 5.7 and Shitamachi lane z28.85 already authored; route mask must be made congruent with physical public road/private yard boundaries.",
+    "central-west: actual heading drifted to 4.498155 (not exact west); stopped on visible wooden lattice at x−5.4,z4.82. This run does NOT verify x−16.01 lead. Repeat tighter actual heading/route.",
+    "east-inn: normal visible wall/lattice stopped x63.7134, validates positive control. Preserve."
+  ],
+  "note": "All four approached by real Start/WASD/arrow rotation; native P downloads and independent thumbnail visual review. No teleport. Zero JS/HTTP/GL context events. Not hardware performance."
+}
