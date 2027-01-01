@@ -1,0 +1,11 @@
+{
+  "mode": "night",
+  "newPhysicalInputDigest": "98f7a1295ac87bda755e10b7c0d8a69b87725aeeadace98cc31ffe4640b2ecd6",
+  "originalSourceIrradianceSha": "3d3f2f9b49867ad2c0869f32a5bed68d48e6ce69c8b423639df793ffcb2895b4",
+  "installedIrradianceSha": "1828c8a01733a88cbaf674e5fadaa1d451cd22968f1bd457521e869b1242e579",
+  "rawRadianceSha": "2da47b0c3142753e257a0ebf3b9864359869834c13bf92596c8ed70a9c0ac3d9",
+  "contactAtlasSha": "33f39fd2fb2c0ac292e7e475f21470436c8dc77fd7b58490ed22b47d21c025cf",
+  "contactSourceRows": 20,
+  "validTexels": 18101,
+  "note": "Derived decoded-byte integrity field only; numerical lighting data and physical input digest unchanged."
+}

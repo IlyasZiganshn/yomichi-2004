@@ -1,5 +1,0 @@
-Thu Dec 31 23:09:20 UTC 2026
-python yomichi/qa-v6/v6_field_walk_incremental.py yomichi/v6-r9-day-pages yomichi/qa-v6/r9-live-final yomichi/qa-v6/r7-runtime-route-with-rail-colliders-v2.json --visibility yomichi/qa-v6/r7-final-static/visibility-detailed.json --expect-manifest 40ad4df5db35454e6110b3e393acf6efeb2f66533b7f2b6c4b8b465724cc12b1 --matched-reference yomichi/qa-v6/r7-live-rerun/report.json --matched-label Komatsu\ open\ shop --prior-exact-train-report yomichi/qa-v6/r8-live-final/report.json --prior-exact-train-root yomichi/v6-r7-day-r8-pages --reuse-exact-prior-material-close --seconds 600 --w 480 --h 320 --mode both --browser /tmp/chromium 
-7367c242265468217e026e91ca8f8dfae209eb1e91ad7e30e17e336a7e3fb6ec  yomichi/qa-v6/v6_field_walk_incremental.py
-6bea17062474a928f6ff3f0ff0b9afea57821cf938bebf94ef1fb41fa723c5bb  yomichi/qa-v6/r8-live-final/report.json
-40ad4df5db35454e6110b3e393acf6efeb2f66533b7f2b6c4b8b465724cc12b1  yomichi/v6-r9-day-pages/manifest.sha256.json

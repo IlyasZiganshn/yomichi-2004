@@ -1,8 +1,0 @@
-{
-  "width": 1536,
-  "height": 768,
-  "encoding": "rgba16f-linear",
-  "bin": "sky-display.bin.gz",
-  "source": "new-moon diffuse night airglow plus actual catalogued stellar flux, no fabricated moon or urban glow",
-  "sha256": "b37d6e18949edc9c42a63e7511a19a64254c4b3e92bedfac34179fd39c561e57"
-}

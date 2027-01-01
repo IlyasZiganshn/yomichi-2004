@@ -1,0 +1,124 @@
+{
+  "scope": "Exact frozen R16-b imported mixed static scene probe, GGX and reconstructed old-approved contact UV receivers. Current legacy non-contact GI remains unchanged; not whole-surface Afterlight parity.",
+  "profiles": {
+    "day": {
+      "installer": "r16-bake/day-install-manifest.json",
+      "installerSHA256": "bbbabf3045e640a0fe9c35bb938c9c59789d6675ed9f287f9aa188b0a3839c45",
+      "profileInputDigest": "393ee81ca0b0b533b0b1aa05738f2b3e06e3b3ac8733e06204849eb6e1453945",
+      "packedGeometrySHA256": "37f44e56fe1ded05c2a783871b10f54501e8b8d2bd4e883774e958d7975b30ce",
+      "movingExclusionSHA256": "f693403a8160389002bea18d6502776306668bdee0fada24b6bf32984fe2e9f0",
+      "materialRecordSHA256": "e2839549f5ff3172423c0462a61d75f08104133cad72418c1288689f37cf8fcd",
+      "triangleCount": 3661042,
+      "materials": 1535,
+      "images": 745,
+      "sites": 160,
+      "raysPerAngularBin": 64,
+      "probePrimaryPaths": 20971520,
+      "contactValidTexels": 2360,
+      "contactPrimaryPaths": 735488,
+      "oldSHLuminanceDCQuantiles": [
+        0.0459901556,
+        0.14867896111,
+        1.5587276371,
+        2.5930288811599995,
+        3.1622706253999997
+      ],
+      "newSHLuminanceDCQuantiles": [
+        0.0455049956,
+        0.1467867554,
+        1.4949094346,
+        2.5975367988199998,
+        3.1523529704
+      ],
+      "absoluteLuminanceDCDifferenceQuantiles": [
+        2.5085200000107832e-05,
+        0.0018875622900000222,
+        0.03138839190000009,
+        0.19546016999999968,
+        0.47169899640000024
+      ],
+      "sourceAndReceiverValidation": true
+    },
+    "evening": {
+      "installer": "r16-bake/evening-install-manifest.json",
+      "installerSHA256": "bec5794239d2e3a8c73100f8e391a503623c57e2efcde5c5e845288208d0b542",
+      "profileInputDigest": "360c1b552c8655297f3215ef044dd4e9aca6c43b4019a70b30f88d274656e704",
+      "packedGeometrySHA256": "37f44e56fe1ded05c2a783871b10f54501e8b8d2bd4e883774e958d7975b30ce",
+      "movingExclusionSHA256": "f693403a8160389002bea18d6502776306668bdee0fada24b6bf32984fe2e9f0",
+      "materialRecordSHA256": "5e4f445890f8f91061d52c0b7d1190305c1199f70a25a1da9451472d9d1e228c",
+      "triangleCount": 3661042,
+      "materials": 1539,
+      "images": 745,
+      "sites": 160,
+      "raysPerAngularBin": 64,
+      "probePrimaryPaths": 20971520,
+      "contactValidTexels": 14959,
+      "contactPrimaryPaths": 1925120,
+      "oldSHLuminanceDCQuantiles": [
+        0.0022394513999999996,
+        0.011056737749999998,
+        0.0677328224,
+        0.15266605283999998,
+        0.2888418446
+      ],
+      "newSHLuminanceDCQuantiles": [
+        0.0022881738,
+        0.00708931632,
+        0.0613988875,
+        0.13990031965999988,
+        0.1846208488
+      ],
+      "absoluteLuminanceDCDifferenceQuantiles": [
+        3.7712800000005986e-05,
+        0.0001709761799999992,
+        0.002775594399999994,
+        0.022600006839999732,
+        0.142153718
+      ],
+      "sourceAndReceiverValidation": true
+    },
+    "night": {
+      "installer": "r16-bake/night-install-manifest.json",
+      "installerSHA256": "bdc263e5eb8bfae6dcc5a3e57a435da55924a4ee9a80e70f80e352fb83fb6112",
+      "profileInputDigest": "98f7a1295ac87bda755e10b7c0d8a69b87725aeeadace98cc31ffe4640b2ecd6",
+      "packedGeometrySHA256": "37f44e56fe1ded05c2a783871b10f54501e8b8d2bd4e883774e958d7975b30ce",
+      "movingExclusionSHA256": "f693403a8160389002bea18d6502776306668bdee0fada24b6bf32984fe2e9f0",
+      "materialRecordSHA256": "5e4f445890f8f91061d52c0b7d1190305c1199f70a25a1da9451472d9d1e228c",
+      "triangleCount": 3661042,
+      "materials": 1539,
+      "images": 745,
+      "sites": 160,
+      "raysPerAngularBin": 64,
+      "probePrimaryPaths": 20971520,
+      "contactValidTexels": 18101,
+      "contactPrimaryPaths": 2316928,
+      "oldSHLuminanceDCQuantiles": [
+        0.0,
+        3.04401e-06,
+        0.016709743,
+        0.7025004233699991,
+        5.823117970399999
+      ],
+      "newSHLuminanceDCQuantiles": [
+        1.1404e-06,
+        1.429198e-05,
+        0.015373125000000001,
+        0.7008882806099989,
+        5.8616901511999995
+      ],
+      "absoluteLuminanceDCDifferenceQuantiles": [
+        2.12600000000002e-07,
+        4.183469999999999e-06,
+        0.0004306798999999927,
+        0.016944472270000132,
+        0.059823224200000025
+      ],
+      "sourceAndReceiverValidation": true
+    }
+  },
+  "allProfilesIdenticalPackedGeometry": true,
+  "allProfilesIdenticalValidatedPositions": true,
+  "allProfilesIdenticalMovingExclusion": true,
+  "totalProbePrimaryPaths": 62914560,
+  "totalContactPrimaryPaths": 4977536
+}

@@ -1,0 +1,13 @@
+{
+  "retainedByteExact": [
+    "lighting-profile.json",
+    "sky-angular.bin.gz",
+    "sky-display.bin.gz",
+    "night-sky-cube.bin.gz",
+    "sky-radiance.json"
+  ],
+  "oldInputDigest": "ac4d94dcc7fd75168508338d29e6d8a08eb4e50d7bd79fade31d1f17ca881d78",
+  "newInputDigest": "98f7a1295ac87bda755e10b7c0d8a69b87725aeeadace98cc31ffe4640b2ecd6",
+  "newDisplayMetadataSHA256": "0bd47ceeb29094b8fd769d3c350c78361217cbd022a06c56c3e919498f0492b8",
+  "physicalExplanation": "Visible display-only angular sky cube from original verified stellar catalogue and unchanged physical sky, not world-surface indirect transport. Bind same sky to fresh verified irradiance input digest; no changes to cube or physical sky bytes."
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "mode": "day",
+    "bootSeconds": 33.02168315600011,
+    "walkMetres": 5.605838999999935,
+    "contextLoss": [],
+    "errors": [],
+    "httpErrors": [],
+    "gl": {
+      "error": 0,
+      "lost": false,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+    },
+    "audio": {
+      "ready": 47,
+      "expected": 47,
+      "state": "running"
+    }
+  },
+  {
+    "mode": "evening",
+    "bootSeconds": 30.13171034800007,
+    "walkMetres": 7.71619499999997,
+    "contextLoss": [],
+    "errors": [],
+    "httpErrors": [],
+    "gl": {
+      "error": 0,
+      "lost": false,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+    },
+    "audio": {
+      "ready": 47,
+      "expected": 47,
+      "state": "running"
+    }
+  }
+]

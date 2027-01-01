@@ -1,0 +1,4 @@
+2027-01-01T18:50:18.0844640Z 2027-01-01T18:50:18.083Z pw:browser [pid=1052][err] [0101/185018.083:INFO:CONSOLE:97] "Error: Night sky cube: stale physical profile or native field", source: http://127.0.0.1:49233/night/main.js?v=r17 (97)
+2027-01-01T18:50:18.0852474Z console error Error: Night sky cube: stale physical profile or native field
+2027-01-01T18:50:18.8642933Z STATUS night/ Не удалось открыть улицу: Night sky cube: stale physical profile or native field
+2027-01-01T18:50:18.8643606Z FAIL night/ startup failed: Не удалось открыть улицу: Night sky cube: stale physical profile or native field

@@ -1,0 +1,50 @@
+[
+  {
+    "pose": "gate-front.png",
+    "meanRGBAbs": 0.9906263020833334,
+    "p95PixelAbs": 5.0,
+    "changedPixelsRGBMaxGT3": 21636,
+    "meanLumaBefore": 40.8573921890625,
+    "meanLumaAfter": 40.121755634375006
+  },
+  {
+    "pose": "gate-roof.png",
+    "meanRGBAbs": 0.7596145833333333,
+    "p95PixelAbs": 4.0,
+    "changedPixelsRGBMaxGT3": 14340,
+    "meanLumaBefore": 51.590715354687504,
+    "meanLumaAfter": 50.9985488921875
+  },
+  {
+    "pose": "kiosk.png",
+    "meanRGBAbs": 2.1004244791666666,
+    "p95PixelAbs": 7.0,
+    "changedPixelsRGBMaxGT3": 55909,
+    "meanLumaBefore": 53.842989584375,
+    "meanLumaAfter": 52.8255469640625
+  },
+  {
+    "pose": "north.png",
+    "meanRGBAbs": 0.06520703125,
+    "p95PixelAbs": 1.0,
+    "changedPixelsRGBMaxGT3": 304,
+    "meanLumaBefore": 77.54398242421874,
+    "meanLumaAfter": 77.4770198953125
+  },
+  {
+    "pose": "tree6.png",
+    "meanRGBAbs": 0.5728346354166667,
+    "p95PixelAbs": 2.0,
+    "changedPixelsRGBMaxGT3": 2017,
+    "meanLumaBefore": 31.817594149999998,
+    "meanLumaAfter": 31.33959374296875
+  },
+  {
+    "pose": "vending.png",
+    "meanRGBAbs": 1.0648190104166666,
+    "p95PixelAbs": 5.0,
+    "changedPixelsRGBMaxGT3": 22911,
+    "meanLumaBefore": 65.39939523046874,
+    "meanLumaAfter": 65.01377411093749
+  }
+]

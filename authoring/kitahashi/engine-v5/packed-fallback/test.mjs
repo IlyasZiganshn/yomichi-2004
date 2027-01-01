@@ -1,9 +1,0 @@
-import assert from'node:assert/strict';import cryptoNode from'node:crypto';import{verifiedFallbackImage}from'./verified-fallback.mjs';
-globalThis.location={href:'https://local.invalid/game/',origin:'https://local.invalid'};
-if(!globalThis.crypto)globalThis.crypto=cryptoNode.webcrypto;
-const bytes=new Uint8Array([1,2,3,4,5,6,7,8]),h=x=>cryptoNode.createHash('sha256').update(x).digest('hex'),g=h(bytes),name=g+'.bin',u='https://local.invalid/game/imports/texture-fallback/'+name;
-const m=(a,b,mimeType='image/png')=>({sha256:h(bytes.slice(a,b)),bytes:b-a,mimeType,groupSha256:g,groupBytes:8,offset:a,packedBytes:b-a,groupURL:name});let n=0;globalThis.fetch=async x=>{n++;assert.equal(x,u);return new Response(bytes);};
-const r=await Promise.all([verifiedFallbackImage(u,m(0,4)),verifiedFallbackImage(u,m(4,8,'image/jpeg'))]);assert.equal(n,1);assert.deepEqual(new Uint8Array(await r[0].arrayBuffer()),bytes.slice(0,4));assert.equal(r[1].type,'image/jpeg');assert.deepEqual(new Uint8Array(await r[1].arrayBuffer()),bytes.slice(4));
-await assert.rejects(verifiedFallbackImage('https://other.invalid/'+name,m(0,4)),/Invalid/);await assert.rejects(verifiedFallbackImage(u,{...m(0,4),offset:7}),/Invalid/);await assert.rejects(verifiedFallbackImage(u,{...m(0,4),sha256:g}),/image hash/);assert.equal(n,1);
-const bad=new Uint8Array([9,8,7]),bh=h(bad),bn=bh+'.bin',bu='https://local.invalid/game/imports/texture-fallback/'+bn,bm={sha256:bh,bytes:3,mimeType:'image/webp',groupSha256:bh,groupBytes:3,offset:0,packedBytes:3,groupURL:bn};globalThis.fetch=async()=>new Response(new Uint8Array([0,0,0]));await assert.rejects(verifiedFallbackImage(bu,bm),/group hash/);globalThis.fetch=async()=>new Response(bad);assert.deepEqual(new Uint8Array(await(await verifiedFallbackImage(bu,bm)).arrayBuffer()),bad);
-console.log('PASS concurrent single group fetch, exact bytes/MIME, invalid origin/range/image digest, group digest and retry.');

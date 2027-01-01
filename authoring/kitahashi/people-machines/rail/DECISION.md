@@ -1,6 +1,0 @@
-# Freight-free local electric service — source audit, not release evidence
-The playable 17.30 m car remains untouched. Track gauge 1.067 m, 0.48 m coupler gap; axle stations ±6.12, ±4.22 m on 0.43 m tread radius, bogie stations ±5.17 m. Train front/tail, glass/lamps, gates and collision derive from the same simulation.
-
-The real CC0 archival file in commuter-rejected.json is a standard-length modern urban four-door car, not this compact local. Its leading body shell is 19.05 m before the complete cab and rear end. Four measured axle centres are ±7.95, ±5.85 m; bogie pivots ±6.90 m. That would require 25% bogie-spacing compression and around 13% car compression. There is no matching pantograph on its supplied cab. A simple affine replacement would move axles off the proven wheel poses and distort doors/windows, so the model is *not* in the game.
-
-The independent CC0 railway-crossing source is genuine sourced Japanese-style topology (public source build, not a physical scan): 27 arm/case parts, 78 warning-mast parts and 10 advance-sign parts. Original dual lamp centres x±.36 m / Y2.48 m. The original 5 m arm is mounted on a .95 m axis. Any visual substitution must explicitly calibrate to the existing 3.45 m arm / Y1.15 m axis and preserve one authoritative simulation.

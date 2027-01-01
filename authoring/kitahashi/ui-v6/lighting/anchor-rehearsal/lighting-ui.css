@@ -1,5 +1,0 @@
-#lighting-setting .setting-row{margin:7px 0}
-#lighting-mode{max-width:100%;min-width:110px}
-#lighting-apply{width:100%;min-height:44px;padding:8px 11px;background:var(--accent);color:white;border:1px solid var(--accent-dark);border-radius:2px;font-weight:600;font-size:.85rem}
-#lighting-apply:disabled{background:#d6d9cf;color:#47574a;border-color:var(--line);opacity:1}
-#lighting-note{margin:7px 0 0;color:var(--tone);font-size:.77rem;line-height:1.4}

@@ -1,3 +1,0 @@
-Thu Dec 31 23:21:19 UTC 2026
-python yomichi/qa-v6/combined_selector_smoke.py yomichi/v6-r9-combined-pages yomichi/qa-v6/r9-combined-selector-live --day-manifest 2a36200296a6192532125685c1f7a58f7bf3a8739aec2dc53390f0676b8f2774 --evening-manifest 0bd8dc4848b45b9e27231acfaad83bef167589a70c27c1564618435cdc59b909 --night-manifest 68a62d0dfdc51e63d5e0ba9cf8ddd9068d4fab769e328fac5dda213a63b5bccf --browser /tmp/chromium --w 480 --h 320 
-10449d2493a2217cf6d17fe4055f72158504f74b7f39fa7828739baaf555968d  yomichi/qa-v6/combined_selector_smoke.py

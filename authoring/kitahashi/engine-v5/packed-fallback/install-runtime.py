@@ -1,7 +1,0 @@
-#!/usr/bin/env python3
-from pathlib import Path
-import argparse,shutil,json
-q=argparse.ArgumentParser();q.add_argument('stage',type=Path);q.add_argument('--check-only',action='store_true');a=q.parse_args();d=a.stage.resolve();f=d/'imports-gltf.mjs';g=d/'gpu-surfaces.mjs';s=f.read_text();t=g.read_text();doc=json.loads((d/'imports/placements.json').read_text());assert doc.get('textureFallback',{}).get('version')==2,'Expected verified packed fallback stage';old="return im.uri?(await get(local(im.uri,modelURL))).blob():new Blob([viewBytes(im.bufferView)],{type:im.mimeType});";new="return im.uri?(im.extras?.yomichiFallback?verifiedFallbackImage(local(im.uri,modelURL),im.extras.yomichiFallback):(await get(local(im.uri,modelURL))).blob()):new Blob([viewBytes(im.bufferView)],{type:im.mimeType});";assert s.count(old)==1;anchor="const etc=g.getExtension('WEBGL_compressed_texture_etc'),";assert t.count(anchor)==1;t=t.replace(anchor,"const diagnostic=new URL(location.href).searchParams,forceFallback=diagnostic.has('qa')&&diagnostic.has('forceFallback');const etc=forceFallback?null:g.getExtension('WEBGL_compressed_texture_etc'),");s="import {verifiedFallbackImage} from './verified-fallback.mjs';\n"+s.replace(old,new)
-if not a.check_only:
- f.write_text(s);g.write_text(t);shutil.copy2(Path(__file__).with_name('verified-fallback.mjs'),d/'verified-fallback.mjs')
-print('V5 optional packed group loader anchors PASS; ordinary ETC skips fallback requests')

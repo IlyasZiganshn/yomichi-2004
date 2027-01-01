@@ -1,8 +1,0 @@
-{
-  "width": 1536,
-  "height": 768,
-  "encoding": "rgba16f-linear",
-  "bin": "sky-display.bin.gz",
-  "source": "clear spherical atmosphere single-scattering Rayleigh+Mie+ozone; actual Earth shadow, no LUT color grade; multiple scatter/clouds omitted",
-  "sha256": "f60ecd937d25b6068daf05d894b45c0d57c382686f4ec1b25dfbcc149c2a1bd1"
-}

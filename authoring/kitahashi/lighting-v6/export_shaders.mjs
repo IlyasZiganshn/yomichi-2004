@@ -1,9 +1,0 @@
-import fs from 'node:fs';import path from 'node:path';import {pathToFileURL} from 'node:url';
-const [stage,out]=process.argv.slice(2);fs.mkdirSync(out,{recursive:true});
-async function exposed(name,extra){let p=path.resolve(stage,'.v6-check-'+name+'.mjs');fs.writeFileSync(p,fs.readFileSync(path.resolve(stage,name),'utf8')+'\n'+extra);try{return await import(pathToFileURL(p));}finally{fs.unlinkSync(p);}}
-const i=await exposed('imports-render.mjs','export {vertex,depthVertex,shadow,makeFS};');const r=await exposed('render.js','export {lit,unpack,full,depths,atmosphere,tonemap};');
-const {dynamicShadowGLSL}=await import(pathToFileURL(path.resolve(stage,'crossing-render.js')));const {probeGLSL,skyGLSL,meterFS}=await import(pathToFileURL(path.resolve(stage,'optical-module.js')));
-const lat=probeGLSL.match(/vec2 yLatlong\(vec3 d\)\{[^}]+\}/)?.[0];
-let frag=i.makeFS(lat+'\n',skyGLSL,'uniform highp sampler2D yDFG;\n',dynamicShadowGLSL).replace('uniform bool iTownActive;','const bool iTownActive=true;');
-const fallback='else{sp=yRoughLight(wp,N,V,nv,max(.32,r),f0);\n  if(r<.32){vec2 ab=texture(yDFG,vec2(nv,r)).rg;vec3 sharp=yReflection(wp,reflect(-V,N),r)*(f0*ab.x+ab.y);sp=mix(sharp,sp,smoothstep(.1,.32,r));}}';if(!frag.includes(fallback))throw Error('changed specialization anchor');frag=frag.replace(fallback,'');
-const pairs={'imported':[i.vertex,frag],'imported-opaque':[i.vertex,frag.replace('if(dot(clip,vec4(wp,1.))<0.)discard;','').replace('if(alphaThreshold>=0.&&C.a<alphaThreshold)discard;','')],'imported-depth':[i.depthVertex,i.shadow],native:[r.unpack,r.lit],'native-depth':[r.unpack,r.depths],sky:[r.full,r.atmosphere],tonemap:[r.full,r.tonemap],meter:[r.full,'#version 300 es\nprecision highp float;precision highp int;\n'+meterFS]};for(let [k,[v,f]]of Object.entries(pairs)){fs.writeFileSync(path.join(out,k+'.vert'),v);fs.writeFileSync(path.join(out,k+'.frag'),f);}console.log(Object.keys(pairs));

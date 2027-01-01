@@ -1,7 +1,0 @@
-# Aki V2 / dry August, 14:30
-
-Playable first street, not a full city or a comparison pass against Afterlight. The first-person camera frames were taken **in the running game** (Chromium, WebGL 2, cloud SwiftShader, 800×450). `ordinary-play.png` is the standard Start; `reverse.png` uses the fixed reverse test camera. Release manifest SHA-256: `8c26072ea2d70c80dcf591ef67b4e03acc5eec91b441886aeb708a84426cc62c`.
-
-The 162.01-second local test included 33.824 metres of real W+Shift input, an interaction with an envelope followed by looking at its print, and forward movement physically stopped by the studio wall (x=9.02425). 192 HTTP responses, no HTTP/JS errors or lost WebGL context. The portable package was separately extracted and all 101 files matched. Clean rebuild from the source in this commit: all 99 runtime file contents matched, including geometry, native indirect-light and probe bytes. This test does not establish real-device frame rate, real-device audio playback, full historical accuracy, or visual parity. Known visual gaps: repeating marks in the asphalt, jagged shadows, dark vitrines and simple distant dwellings.
-
-The released Pages branch commit is 6e9adfcf17b2ac44c818624d0fd2753567d84346. Its HTTPS endpoint returned 101/101 identical file hashes, and the ordinary Start plus W moved 0.6403 metres. Touch input emulation (Chromium, 390×844) additionally moved 0.898 m, turned 0.275 rad and paused; that is not an iOS Safari test.

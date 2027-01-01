@@ -1,0 +1,712 @@
+{
+  "scope": "Day private R16 snapshot, before pending corrected west/gate/tree geometry changes; physically matched source capture candidate, not final release. Old distributed R9 probe/SH field vs new full-material exact-source geometry holdout. Not a rendered visual A/B.",
+  "sites": 16,
+  "spp": 64,
+  "W": 64,
+  "H": 32,
+  "primaryPaths": 2097152,
+  "traceSeconds": 36.761,
+  "directionRangeChangedGt0_5m": 2015,
+  "totalDirectionTexels": 32768,
+  "medianAbsRelativeAmbientChange": 0.025613543259260463,
+  "medianRatioAmbient": 0.981415781118952,
+  "ambientCardinalRatiosMinMax": [
+    0.3726636335727467,
+    1.6675796938881098
+  ],
+  "SHApproxAbsP95": 0.021719748798451965,
+  "maxRawRadiance": 50.743560791015625,
+  "nearSiteBlockers": [],
+  "actualOldFieldSHA256": "e10b551c54ac11104109da4fd0a8f8ed60cee5b3d5bc50b9d567a4821715c557",
+  "captureInputDigest": "9f6127f89b696ef855ee17b69f1833b27c19dd24faad39e4d323de1ed584187f",
+  "perSite": [
+    {
+      "siteIndex": 1,
+      "sitePosition": [
+        -5,
+        1.48,
+        24.1
+      ],
+      "ambientLumaOld": {
+        "east": 0.514235,
+        "west": 0.960183,
+        "up": 1.173002,
+        "down": 0.623764,
+        "south": 0.656204,
+        "north": 0.614858
+      },
+      "ambientLumaNew": {
+        "east": 0.510207,
+        "west": 0.940101,
+        "up": 1.153689,
+        "down": 0.618024,
+        "south": 0.588986,
+        "north": 0.607171
+      },
+      "ratiosNewOverOld": {
+        "east": 0.992,
+        "west": 0.979,
+        "up": 0.984,
+        "down": 0.991,
+        "south": 0.898,
+        "north": 0.987
+      },
+      "upLumaRatio": 0.9835354578024216,
+      "northFacingFacadeLumaRatio": 0.9874977141327581,
+      "medianRangeOldM": 10.171875,
+      "medianRangeNewM": 9.711400985717773,
+      "nearOpaqueRangeFracOld": 0.0,
+      "nearOpaqueRangeFracNew": 0.0,
+      "visibleSkyOld": 0.3567703043903631,
+      "visibleSkyNew": 0.34482312259319925,
+      "directionTexelsRangeChangedGt0_5m": 109,
+      "directionTexelsRadianceMeanOld": 0.7570440493118827,
+      "directionTexelsRadianceMeanNew": 0.7363630567774825
+    },
+    {
+      "siteIndex": 4,
+      "sitePosition": [
+        3,
+        1.48,
+        24.1
+      ],
+      "ambientLumaOld": {
+        "east": 0.538649,
+        "west": 0.957772,
+        "up": 1.17984,
+        "down": 0.615323,
+        "south": 0.642786,
+        "north": 0.588244
+      },
+      "ambientLumaNew": {
+        "east": 0.547942,
+        "west": 0.923019,
+        "up": 1.176055,
+        "down": 0.609772,
+        "south": 0.595035,
+        "north": 0.610713
+      },
+      "ratiosNewOverOld": {
+        "east": 1.017,
+        "west": 0.964,
+        "up": 0.997,
+        "down": 0.991,
+        "south": 0.926,
+        "north": 1.038
+      },
+      "upLumaRatio": 0.9967918026573328,
+      "northFacingFacadeLumaRatio": 1.0381966406944314,
+      "medianRangeOldM": 10.03515625,
+      "medianRangeNewM": 9.697216033935547,
+      "nearOpaqueRangeFracOld": 0.0,
+      "nearOpaqueRangeFracNew": 0.0,
+      "visibleSkyOld": 0.34598913825544453,
+      "visibleSkyNew": 0.33160651501472055,
+      "directionTexelsRangeChangedGt0_5m": 113,
+      "directionTexelsRadianceMeanOld": 0.7537624077252331,
+      "directionTexelsRadianceMeanNew": 0.7437562816740446
+    },
+    {
+      "siteIndex": 7,
+      "sitePosition": [
+        10,
+        1.48,
+        24.1
+      ],
+      "ambientLumaOld": {
+        "east": 0.371514,
+        "west": 0.955621,
+        "up": 1.110598,
+        "down": 0.505392,
+        "south": 0.60873,
+        "north": 0.450946
+      },
+      "ambientLumaNew": {
+        "east": 0.356128,
+        "west": 0.952178,
+        "up": 1.11659,
+        "down": 0.495758,
+        "south": 0.57011,
+        "north": 0.450166
+      },
+      "ratiosNewOverOld": {
+        "east": 0.959,
+        "west": 0.996,
+        "up": 1.005,
+        "down": 0.981,
+        "south": 0.937,
+        "north": 0.998
+      },
+      "upLumaRatio": 1.0053948298880424,
+      "northFacingFacadeLumaRatio": 0.9982719902327544,
+      "medianRangeOldM": 6.158203125,
+      "medianRangeNewM": 6.2556538581848145,
+      "nearOpaqueRangeFracOld": 0.0,
+      "nearOpaqueRangeFracNew": 0.0,
+      "visibleSkyOld": 0.2919966883242281,
+      "visibleSkyNew": 0.28284947662180115,
+      "directionTexelsRangeChangedGt0_5m": 159,
+      "directionTexelsRadianceMeanOld": 0.6671375774652293,
+      "directionTexelsRadianceMeanNew": 0.6568217700624068
+    },
+    {
+      "siteIndex": 10,
+      "sitePosition": [
+        13,
+        1.48,
+        24.1
+      ],
+      "ambientLumaOld": {
+        "east": 0.327344,
+        "west": 0.78632,
+        "up": 1.017752,
+        "down": 0.285194,
+        "south": 0.521566,
+        "north": 0.391825
+      },
+      "ambientLumaNew": {
+        "east": 0.330109,
+        "west": 0.784029,
+        "up": 1.029546,
+        "down": 0.278164,
+        "south": 0.491983,
+        "north": 0.383692
+      },
+      "ratiosNewOverOld": {
+        "east": 1.008,
+        "west": 0.997,
+        "up": 1.012,
+        "down": 0.975,
+        "south": 0.943,
+        "north": 0.979
+      },
+      "upLumaRatio": 1.011588414990218,
+      "northFacingFacadeLumaRatio": 0.9792424648127834,
+      "medianRangeOldM": 5.966796875,
+      "medianRangeNewM": 5.959072113037109,
+      "nearOpaqueRangeFracOld": 0.0,
+      "nearOpaqueRangeFracNew": 0.0,
+      "visibleSkyOld": 0.2647502735359503,
+      "visibleSkyNew": 0.2582179979525973,
+      "directionTexelsRangeChangedGt0_5m": 125,
+      "directionTexelsRadianceMeanOld": 0.5550022146233877,
+      "directionTexelsRadianceMeanNew": 0.5495871114192035
+    },
+    {
+      "siteIndex": 14,
+      "sitePosition": [
+        16,
+        1.48,
+        24.1
+      ],
+      "ambientLumaOld": {
+        "east": 0.219599,
+        "west": 0.818649,
+        "up": 1.011438,
+        "down": 0.259392,
+        "south": 0.453861,
+        "north": 0.298647
+      },
+      "ambientLumaNew": {
+        "east": 0.22527,
+        "west": 0.812862,
+        "up": 1.011625,
+        "down": 0.258748,
+        "south": 0.439403,
+        "north": 0.294973
+      },
+      "ratiosNewOverOld": {
+        "east": 1.026,
+        "west": 0.993,
+        "up": 1.0,
+        "down": 0.998,
+        "south": 0.968,
+        "north": 0.988
+      },
+      "upLumaRatio": 1.0001848279313672,
+      "northFacingFacadeLumaRatio": 0.9876981910855906,
+      "medianRangeOldM": 4.71875,
+      "medianRangeNewM": 4.7170939445495605,
+      "nearOpaqueRangeFracOld": 0.0,
+      "nearOpaqueRangeFracNew": 0.0,
+      "visibleSkyOld": 0.21411776097586951,
+      "visibleSkyNew": 0.20818951874113992,
+      "directionTexelsRangeChangedGt0_5m": 79,
+      "directionTexelsRadianceMeanOld": 0.510263818376144,
+      "directionTexelsRadianceMeanNew": 0.5071468700495527
+    },
+    {
+      "siteIndex": 18,
+      "sitePosition": [
+        20,
+        1.48,
+        24.1
+      ],
+      "ambientLumaOld": {
+        "east": 0.169122,
+        "west": 0.662432,
+        "up": 0.582715,
+        "down": 0.199347,
+        "south": 0.252561,
+        "north": 0.205938
+      },
+      "ambientLumaNew": {
+        "east": 0.160433,
+        "west": 0.655932,
+        "up": 0.578054,
+        "down": 0.200244,
+        "south": 0.242044,
+        "north": 0.20889
+      },
+      "ratiosNewOverOld": {
+        "east": 0.949,
+        "west": 0.99,
+        "up": 0.992,
+        "down": 1.005,
+        "south": 0.958,
+        "north": 1.014
+      },
+      "upLumaRatio": 0.9920016966979885,
+      "northFacingFacadeLumaRatio": 1.0143345364361742,
+      "medianRangeOldM": 3.9921875,
+      "medianRangeNewM": 4.027599334716797,
+      "nearOpaqueRangeFracOld": 0.0,
+      "nearOpaqueRangeFracNew": 0.0,
+      "visibleSkyOld": 0.13252159968359198,
+      "visibleSkyNew": 0.12709009457993753,
+      "directionTexelsRangeChangedGt0_5m": 101,
+      "directionTexelsRadianceMeanOld": 0.3453509502683883,
+      "directionTexelsRadianceMeanNew": 0.34093291735659825
+    },
+    {
+      "siteIndex": 22,
+      "sitePosition": [
+        24,
+        1.48,
+        26.7
+      ],
+      "ambientLumaOld": {
+        "east": 0.127561,
+        "west": 0.135047,
+        "up": 0.16597,
+        "down": 0.038641,
+        "south": 0.053168,
+        "north": 0.13871
+      },
+      "ambientLumaNew": {
+        "east": 0.077358,
+        "west": 0.126325,
+        "up": 0.102029,
+        "down": 0.027425,
+        "south": 0.019814,
+        "north": 0.121519
+      },
+      "ratiosNewOverOld": {
+        "east": 0.606,
+        "west": 0.935,
+        "up": 0.615,
+        "down": 0.71,
+        "south": 0.373,
+        "north": 0.876
+      },
+      "upLumaRatio": 0.6147464296146236,
+      "northFacingFacadeLumaRatio": 0.8760628858816548,
+      "medianRangeOldM": 1.54736328125,
+      "medianRangeNewM": 1.8796806335449219,
+      "nearOpaqueRangeFracOld": 0.0,
+      "nearOpaqueRangeFracNew": 0.0,
+      "visibleSkyOld": 0.05790466862009949,
+      "visibleSkyNew": 0.043482318755117634,
+      "directionTexelsRangeChangedGt0_5m": 489,
+      "directionTexelsRadianceMeanOld": 0.10984844950410923,
+      "directionTexelsRadianceMeanNew": 0.07907837690099623
+    },
+    {
+      "siteIndex": 39,
+      "sitePosition": [
+        44,
+        1.48,
+        24.1
+      ],
+      "ambientLumaOld": {
+        "east": 0.334276,
+        "west": 0.621276,
+        "up": 0.964406,
+        "down": 0.228178,
+        "south": 0.437956,
+        "north": 0.286588
+      },
+      "ambientLumaNew": {
+        "east": 0.344912,
+        "west": 0.623051,
+        "up": 0.968647,
+        "down": 0.230038,
+        "south": 0.427721,
+        "north": 0.30268
+      },
+      "ratiosNewOverOld": {
+        "east": 1.032,
+        "west": 1.003,
+        "up": 1.004,
+        "down": 1.008,
+        "south": 0.977,
+        "north": 1.056
+      },
+      "upLumaRatio": 1.0043978905388502,
+      "northFacingFacadeLumaRatio": 1.056149846753892,
+      "medianRangeOldM": 5.517578125,
+      "medianRangeNewM": 5.229073524475098,
+      "nearOpaqueRangeFracOld": 0.0,
+      "nearOpaqueRangeFracNew": 0.0,
+      "visibleSkyOld": 0.2750218709269105,
+      "visibleSkyNew": 0.2713806846731895,
+      "directionTexelsRangeChangedGt0_5m": 159,
+      "directionTexelsRadianceMeanOld": 0.4787774175912344,
+      "directionTexelsRadianceMeanNew": 0.48284148446402575
+    },
+    {
+      "siteIndex": 46,
+      "sitePosition": [
+        52,
+        1.48,
+        24.1
+      ],
+      "ambientLumaOld": {
+        "east": 0.322702,
+        "west": 0.733022,
+        "up": 1.086504,
+        "down": 0.266207,
+        "south": 0.515756,
+        "north": 0.280141
+      },
+      "ambientLumaNew": {
+        "east": 0.320843,
+        "west": 0.749244,
+        "up": 1.102883,
+        "down": 0.267537,
+        "south": 0.508167,
+        "north": 0.298446
+      },
+      "ratiosNewOverOld": {
+        "east": 0.994,
+        "west": 1.022,
+        "up": 1.015,
+        "down": 1.005,
+        "south": 0.985,
+        "north": 1.065
+      },
+      "upLumaRatio": 1.0150748702382333,
+      "northFacingFacadeLumaRatio": 1.0653435734226386,
+      "medianRangeOldM": 5.419921875,
+      "medianRangeNewM": 5.612043857574463,
+      "nearOpaqueRangeFracOld": 0.0,
+      "nearOpaqueRangeFracNew": 0.0,
+      "visibleSkyOld": 0.2746525286977107,
+      "visibleSkyNew": 0.27729028052345894,
+      "directionTexelsRangeChangedGt0_5m": 133,
+      "directionTexelsRadianceMeanOld": 0.5340468450580494,
+      "directionTexelsRadianceMeanNew": 0.5411866111349884
+    },
+    {
+      "siteIndex": 63,
+      "sitePosition": [
+        28,
+        1.63,
+        18.65
+      ],
+      "ambientLumaOld": {
+        "east": 0.252577,
+        "west": 0.370287,
+        "up": 0.873556,
+        "down": 0.104484,
+        "south": 0.359802,
+        "north": 0.167351
+      },
+      "ambientLumaNew": {
+        "east": 0.421193,
+        "west": 0.329477,
+        "up": 0.814542,
+        "down": 0.14831,
+        "south": 0.331958,
+        "north": 0.244354
+      },
+      "ratiosNewOverOld": {
+        "east": 1.668,
+        "west": 0.89,
+        "up": 0.932,
+        "down": 1.419,
+        "south": 0.923,
+        "north": 1.46
+      },
+      "upLumaRatio": 0.9324443000026064,
+      "northFacingFacadeLumaRatio": 1.4601293491248142,
+      "medianRangeOldM": 2.77734375,
+      "medianRangeNewM": 2.4644150733947754,
+      "nearOpaqueRangeFracOld": 0.0,
+      "nearOpaqueRangeFracNew": 0.0,
+      "visibleSkyOld": 0.17584375014058465,
+      "visibleSkyNew": 0.13044694462794956,
+      "directionTexelsRangeChangedGt0_5m": 473,
+      "directionTexelsRadianceMeanOld": 0.3546683870925683,
+      "directionTexelsRadianceMeanNew": 0.3816388394933902
+    },
+    {
+      "siteIndex": 83,
+      "sitePosition": [
+        -2.1,
+        1.58,
+        -65.3
+      ],
+      "ambientLumaOld": {
+        "east": 0.108163,
+        "west": 0.155335,
+        "up": 0.106357,
+        "down": 0.16177,
+        "south": 0.285683,
+        "north": 0.031433
+      },
+      "ambientLumaNew": {
+        "east": 0.097462,
+        "west": 0.145851,
+        "up": 0.095666,
+        "down": 0.158841,
+        "south": 0.275603,
+        "north": 0.024264
+      },
+      "ratiosNewOverOld": {
+        "east": 0.901,
+        "west": 0.939,
+        "up": 0.899,
+        "down": 0.982,
+        "south": 0.965,
+        "north": 0.772
+      },
+      "upLumaRatio": 0.8994884559950146,
+      "northFacingFacadeLumaRatio": 0.7719521415104422,
+      "medianRangeOldM": 1.8076171875,
+      "medianRangeNewM": 1.8072845935821533,
+      "nearOpaqueRangeFracOld": 0.0,
+      "nearOpaqueRangeFracNew": 0.0,
+      "visibleSkyOld": 0.028712070892193724,
+      "visibleSkyNew": 0.028712070892193724,
+      "directionTexelsRangeChangedGt0_5m": 7,
+      "directionTexelsRadianceMeanOld": 0.14145688557889521,
+      "directionTexelsRadianceMeanNew": 0.13294798323014126
+    },
+    {
+      "siteIndex": 87,
+      "sitePosition": [
+        -10,
+        1.58,
+        -59.2
+      ],
+      "ambientLumaOld": {
+        "east": 0.312215,
+        "west": 0.832857,
+        "up": 1.134442,
+        "down": 0.448966,
+        "south": 0.612481,
+        "north": 0.471854
+      },
+      "ambientLumaNew": {
+        "east": 0.304285,
+        "west": 0.809219,
+        "up": 1.129327,
+        "down": 0.443014,
+        "south": 0.608932,
+        "north": 0.443106
+      },
+      "ratiosNewOverOld": {
+        "east": 0.975,
+        "west": 0.972,
+        "up": 0.995,
+        "down": 0.987,
+        "south": 0.994,
+        "north": 0.939
+      },
+      "upLumaRatio": 0.9954912137519291,
+      "northFacingFacadeLumaRatio": 0.9390760780941984,
+      "medianRangeOldM": 6.3671875,
+      "medianRangeNewM": 6.366774082183838,
+      "nearOpaqueRangeFracOld": 0.0,
+      "nearOpaqueRangeFracNew": 0.0,
+      "visibleSkyOld": 0.31553149994824203,
+      "visibleSkyNew": 0.3118856546191086,
+      "directionTexelsRangeChangedGt0_5m": 19,
+      "directionTexelsRadianceMeanOld": 0.6354625502206371,
+      "directionTexelsRadianceMeanNew": 0.6229806638505287
+    },
+    {
+      "siteIndex": 90,
+      "sitePosition": [
+        6.5,
+        1.58,
+        -56.7
+      ],
+      "ambientLumaOld": {
+        "east": 0.023245,
+        "west": 0.232017,
+        "up": 0.046955,
+        "down": 0.097472,
+        "south": 0.076093,
+        "north": 0.076248
+      },
+      "ambientLumaNew": {
+        "east": 0.02327,
+        "west": 0.220808,
+        "up": 0.046179,
+        "down": 0.093836,
+        "south": 0.074922,
+        "north": 0.069157
+      },
+      "ratiosNewOverOld": {
+        "east": 1.001,
+        "west": 0.952,
+        "up": 0.983,
+        "down": 0.963,
+        "south": 0.985,
+        "north": 0.907
+      },
+      "upLumaRatio": 0.9834732608301027,
+      "northFacingFacadeLumaRatio": 0.906998210214596,
+      "medianRangeOldM": 1.4453125,
+      "medianRangeNewM": 1.4454286098480225,
+      "nearOpaqueRangeFracOld": 0.0,
+      "nearOpaqueRangeFracNew": 0.0,
+      "visibleSkyOld": 0.014809162253409131,
+      "visibleSkyNew": 0.01404340334458444,
+      "directionTexelsRangeChangedGt0_5m": 8,
+      "directionTexelsRadianceMeanOld": 0.0920052832479498,
+      "directionTexelsRadianceMeanNew": 0.08802870841781767
+    },
+    {
+      "siteIndex": 124,
+      "sitePosition": [
+        -1.7,
+        1.45,
+        -55.1
+      ],
+      "ambientLumaOld": {
+        "east": 0.402874,
+        "west": 0.767684,
+        "up": 0.966599,
+        "down": 0.37966,
+        "south": 0.592767,
+        "north": 0.365025
+      },
+      "ambientLumaNew": {
+        "east": 0.393441,
+        "west": 0.750797,
+        "up": 0.958585,
+        "down": 0.376294,
+        "south": 0.565873,
+        "north": 0.354751
+      },
+      "ratiosNewOverOld": {
+        "east": 0.977,
+        "west": 0.978,
+        "up": 0.992,
+        "down": 0.991,
+        "south": 0.955,
+        "north": 0.972
+      },
+      "upLumaRatio": 0.9917095930516769,
+      "northFacingFacadeLumaRatio": 0.9718535844521743,
+      "medianRangeOldM": 5.359375,
+      "medianRangeNewM": 5.358799934387207,
+      "nearOpaqueRangeFracOld": 0.0,
+      "nearOpaqueRangeFracNew": 0.0,
+      "visibleSkyOld": 0.2960850628080802,
+      "visibleSkyNew": 0.2946482842166799,
+      "directionTexelsRangeChangedGt0_5m": 15,
+      "directionTexelsRadianceMeanOld": 0.5790972089759958,
+      "directionTexelsRadianceMeanNew": 0.5666234870915593
+    },
+    {
+      "siteIndex": 152,
+      "sitePosition": [
+        -4.26,
+        1.63,
+        -69.45
+      ],
+      "ambientLumaOld": {
+        "east": 0.033277,
+        "west": 0.060101,
+        "up": 0.039722,
+        "down": 0.026172,
+        "south": 0.07321,
+        "north": 0.019442
+      },
+      "ambientLumaNew": {
+        "east": 0.025938,
+        "west": 0.05407,
+        "up": 0.032035,
+        "down": 0.025857,
+        "south": 0.065897,
+        "north": 0.016329
+      },
+      "ratiosNewOverOld": {
+        "east": 0.779,
+        "west": 0.9,
+        "up": 0.806,
+        "down": 0.988,
+        "south": 0.9,
+        "north": 0.84
+      },
+      "upLumaRatio": 0.8064754237226766,
+      "northFacingFacadeLumaRatio": 0.8398531404008637,
+      "medianRangeOldM": 1.474609375,
+      "medianRangeNewM": 1.4741792678833008,
+      "nearOpaqueRangeFracOld": 0.0,
+      "nearOpaqueRangeFracNew": 0.0,
+      "visibleSkyOld": 0.008751084292885243,
+      "visibleSkyNew": 0.007957232808870625,
+      "directionTexelsRangeChangedGt0_5m": 17,
+      "directionTexelsRadianceMeanOld": 0.04198750259279457,
+      "directionTexelsRadianceMeanNew": 0.03668772093738547
+    },
+    {
+      "siteIndex": 156,
+      "sitePosition": [
+        -15.92,
+        1.55,
+        -51.55
+      ],
+      "ambientLumaOld": {
+        "east": 0.316341,
+        "west": 0.0451,
+        "up": 0.161398,
+        "down": 0.079519,
+        "south": 0.162979,
+        "north": 0.156294
+      },
+      "ambientLumaNew": {
+        "east": 0.305409,
+        "west": 0.044992,
+        "up": 0.15678,
+        "down": 0.077437,
+        "south": 0.152682,
+        "north": 0.145322
+      },
+      "ratiosNewOverOld": {
+        "east": 0.965,
+        "west": 0.998,
+        "up": 0.971,
+        "down": 0.974,
+        "south": 0.937,
+        "north": 0.93
+      },
+      "upLumaRatio": 0.971385602440984,
+      "northFacingFacadeLumaRatio": 0.9298027731793918,
+      "medianRangeOldM": 1.65625,
+      "medianRangeNewM": 1.656233310699463,
+      "nearOpaqueRangeFracOld": 0.0,
+      "nearOpaqueRangeFracNew": 0.0,
+      "visibleSkyOld": 0.11193585193773622,
+      "visibleSkyNew": 0.11117009302891152,
+      "directionTexelsRangeChangedGt0_5m": 9,
+      "directionTexelsRadianceMeanOld": 0.15360421650731204,
+      "directionTexelsRadianceMeanNew": 0.1471036466211747
+    }
+  ]
+}

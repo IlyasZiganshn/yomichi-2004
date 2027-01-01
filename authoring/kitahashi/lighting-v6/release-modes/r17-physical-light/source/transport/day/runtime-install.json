@@ -1,0 +1,11 @@
+{
+  "mode": "day",
+  "newPhysicalInputDigest": "393ee81ca0b0b533b0b1aa05738f2b3e06e3b3ac8733e06204849eb6e1453945",
+  "originalSourceIrradianceSha": "0eebcd5067b6970110aa7277611ecf4a5dbb6ba6a32f1fd692e2c19d5154d84f",
+  "installedIrradianceSha": "0591a94eca9b3400abc97df764a97dd28ffb5f73674fd4ed12e2f1f573591d16",
+  "rawRadianceSha": "f97b7eefb1d9f697983338a5a6a9d5bd58b7ad5f9c63608639a614026d344904",
+  "contactAtlasSha": "6302b89174f5793fec94ab9434a680b252a55b7a64b365c3c3d460c1b81c2829",
+  "contactSourceRows": 20,
+  "validTexels": 2360,
+  "note": "Derived decoded-byte integrity field only; numerical lighting data and physical input digest unchanged."
+}
