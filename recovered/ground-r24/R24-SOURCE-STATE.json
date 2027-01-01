@@ -1,0 +1,23 @@
+{
+  "R21Public": "2bdab4d822e88bfb04467eda061d5da7bac3fccb",
+  "R22ArchiveCommit": "ac59772ccb2ac08562c7350940bc7b00b05106ed",
+  "R23SourceMain": "1e7a3114772c03c27a74232bdd4192b37c481b83",
+  "R24LocalCandidate": "r24-meadow",
+  "sourceFacesMasked": 3985,
+  "nativeReplacementTriangles": 13479,
+  "actualMeadowAreaM2": 192547.6959281079,
+  "groundFringeAreaM2": 2594.4732372564845,
+  "maxSourcePlaneErrorM": 1.830901892742324e-07,
+  "nativeSoilNearCoplanarExistingPairs": 0,
+  "newOriginalDenseTreePlacements": 5,
+  "R24StaleVisualEvidence": "Ordinary browser start/move 5.3249m, four actual views, 0 GL/JS/HTTP/context errors. Matched field witness green share 0\u2192100% at one window; far sparse trees remained, new source grove and far same grass maps added subsequently. Full fresh physical bake and final QA still mandatory.",
+  "originalPineLodRejected": "Bark1 max distance .65m; original complete source mesh used instead.",
+  "archiveSHA256": "b6f1987ffc09d6a3c8950ca8ca758b47fa5c9b48bb85ba0355d15997b2bf0a73",
+  "archiveBytes": 171376,
+  "R24DiagnosticRecoveryCommit": "38b51f6a8345b7cf5997c7dc4b1ffcfc20ad70a6",
+  "R24DiagnosticRecoveryBranch": "recovery/r24-diagnostic-candidate",
+  "visualStatus": "Old R24 converted terrain actual matched four views passed, added mature grove first frame timed out while concurrent CPU-heavy jobs active. Reduced shader probe reads and conservative exact far terrain sector culling, retest pending.",
+  "actualR24PackedTriangles": 4266277,
+  "actualR24DayInputDigest": "960633fe1c152ae7ec44c45cd6bdb3af04d508396abe392ff6c1c97d2c652113",
+  "R24DayGeometryBudgetMiB": 1215.5808420181274
+}
