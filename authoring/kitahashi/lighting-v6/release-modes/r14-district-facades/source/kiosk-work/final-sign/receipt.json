@@ -1,0 +1,22 @@
+{
+  "sourceSha256": "72eb47689b1b958f05f5505be9da28507d4108d4c219b39860665248101e31e9",
+  "adaptedSourceSha256": "72eb47689b1b958f05f5505be9da28507d4108d4c219b39860665248101e31e9",
+  "decodedBytes": 5500964,
+  "transferBytes": 5025135,
+  "gZipSha256": "67bf68a4ff38d92aeee6beb6c6451f16906d3534638cd92d5afb075aa7e6aada",
+  "materials": 20,
+  "images": 21,
+  "triangles": 4448,
+  "bounds": [
+    [
+      -1.534000039100647,
+      0.0,
+      -1.2050000429153442
+    ],
+    [
+      1.4600000381469727,
+      2.684000015258789,
+      1.2300000190734863
+    ]
+  ]
+}

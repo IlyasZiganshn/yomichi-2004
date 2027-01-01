@@ -1,0 +1,20 @@
+R14 | Japanese district facade reconstruction (2027-01-01)
+Original game models and placements maintained; Hoshikawa kiosk and Showa kissaten rebuilt from physical Japanese street references without reproducing a real business or commercial artwork.
+All new source surface scans are licensed CC0-1.0, Poly Haven: https://polyhaven.com/license
+https://polyhaven.com/a/painted_plaster_wall
+https://polyhaven.com/a/white_plaster_02
+https://polyhaven.com/a/old_planks_02
+https://polyhaven.com/a/japanese_cedar_planks
+https://polyhaven.com/a/japanese_wooden_wall
+https://polyhaven.com/a/grey_roof_tiles
+https://polyhaven.com/a/corrugated_iron_02
+https://polyhaven.com/a/metal_plate_02
+Additional kiosk and cafe physical material maps: https://polyhaven.com/a/metal_plate_02 ; https://polyhaven.com/a/corrugated_iron_02 ; https://polyhaven.com/a/rough_linen (publicly released CC0).
+Sources and modifications: source photographs calibrated into metric PBR maps; CJK original fictional business signage, newspaper and menu textures authored for this project (Noto CJK, SIL OFL). No third-party newspaper art copied.
+Reference for historic architectural elements: Kyoto City building design guide and Kyomachiya conservation case studies:
+https://kyomachiya.city.kyoto.lg.jp/wp-content/uploads/2021/11/pamphlet_keikan.pdf
+https://commons.wikimedia.org/wiki/File:2006_news_kiosk_Tokyo_199295270.jpg (visual reference, image not embedded).
+https://commons.wikimedia.org/wiki/File:Yomiuri_YC.jpg (visual reference, image not embedded).
+Material registry and exact source-map hashes: imports/facade-surfaces/materials.json (shared canonical root). Original project credits remain in force.
+
+Visual district infill: original mesh based on Kyoto City architectural guidance; bundled existing CC0 texture maps and measured HDR sky, no NPCs. Source edge-layout.json (canonical root).
