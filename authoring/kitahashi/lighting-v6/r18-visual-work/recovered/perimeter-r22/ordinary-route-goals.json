@@ -1,0 +1,592 @@
+{
+  "goals": [
+    {
+      "x": 10.650000000000006,
+      "z": 23.950000000000003,
+      "section": "market crossing old boundary"
+    },
+    {
+      "x": 10.650000000000006,
+      "z": 25.65,
+      "section": "market crossing old boundary"
+    },
+    {
+      "x": 10.650000000000006,
+      "z": 26.55,
+      "section": "market crossing old boundary"
+    },
+    {
+      "x": 10.650000000000006,
+      "z": 28.05,
+      "section": "market crossing old boundary"
+    },
+    {
+      "x": 10.650000000000006,
+      "z": 28.950000000000003,
+      "section": "southern rear lane loop"
+    },
+    {
+      "x": 9.75,
+      "z": 28.950000000000003,
+      "section": "southern rear lane loop"
+    },
+    {
+      "x": 7.850000000000001,
+      "z": 30.95,
+      "section": "southern rear lane loop"
+    },
+    {
+      "x": 6.050000000000004,
+      "z": 33.05,
+      "section": "southern rear lane loop"
+    },
+    {
+      "x": 4.150000000000006,
+      "z": 35.05,
+      "section": "southern rear lane loop"
+    },
+    {
+      "x": 2.8500000000000014,
+      "z": 36.85,
+      "section": "southern rear lane loop"
+    },
+    {
+      "x": 2.8500000000000014,
+      "z": 39.55,
+      "section": "southern rear lane loop"
+    },
+    {
+      "x": 2.8500000000000014,
+      "z": 42.25,
+      "section": "southern rear lane loop"
+    },
+    {
+      "x": 2.450000000000003,
+      "z": 44.95,
+      "section": "southern rear lane loop"
+    },
+    {
+      "x": 1.5500000000000043,
+      "z": 47.550000000000004,
+      "section": "southern rear lane loop"
+    },
+    {
+      "x": 1.0500000000000043,
+      "z": 48.75,
+      "section": "southern rear lane loop"
+    },
+    {
+      "x": -0.3499999999999943,
+      "z": 46.35,
+      "section": "southern rear lane loop"
+    },
+    {
+      "x": -0.9499999999999957,
+      "z": 45.35,
+      "section": "southern rear lane loop"
+    },
+    {
+      "x": -3.6499999999999986,
+      "z": 45.35,
+      "section": "southern rear lane loop"
+    },
+    {
+      "x": -6.349999999999994,
+      "z": 45.35,
+      "section": "southern rear lane loop"
+    },
+    {
+      "x": -9.049999999999997,
+      "z": 44.75,
+      "section": "southern rear lane loop"
+    },
+    {
+      "x": -9.25,
+      "z": 44.650000000000006,
+      "section": "southern rear lane loop"
+    },
+    {
+      "x": -11.949999999999996,
+      "z": 44.650000000000006,
+      "section": "southern rear lane loop"
+    },
+    {
+      "x": -14.649999999999999,
+      "z": 44.650000000000006,
+      "section": "southern rear lane loop"
+    },
+    {
+      "x": -17.349999999999998,
+      "z": 44.650000000000006,
+      "section": "southern rear lane loop"
+    },
+    {
+      "x": -19.45,
+      "z": 44.25,
+      "section": "southern rear lane loop"
+    },
+    {
+      "x": -20.25,
+      "z": 44.25,
+      "section": "southern rear lane loop"
+    },
+    {
+      "x": -20.25,
+      "z": 41.55,
+      "section": "southern rear lane loop"
+    },
+    {
+      "x": -20.25,
+      "z": 38.85,
+      "section": "southern rear lane loop"
+    },
+    {
+      "x": -20.15,
+      "z": 38.55,
+      "section": "southern rear lane loop"
+    },
+    {
+      "x": -20.15,
+      "z": 35.85,
+      "section": "southern rear lane loop"
+    },
+    {
+      "x": -19.75,
+      "z": 33.150000000000006,
+      "section": "southern rear lane loop"
+    },
+    {
+      "x": -18.75,
+      "z": 31.05,
+      "section": "southern rear lane loop"
+    },
+    {
+      "x": -18.75,
+      "z": 28.85,
+      "section": "southern rear lane loop"
+    },
+    {
+      "x": -16.049999999999997,
+      "z": 28.85,
+      "section": "southern rear lane loop"
+    },
+    {
+      "x": -13.350000000000001,
+      "z": 28.85,
+      "section": "southern rear lane loop"
+    },
+    {
+      "x": -10.649999999999999,
+      "z": 28.85,
+      "section": "southern rear lane loop"
+    },
+    {
+      "x": -10.350000000000001,
+      "z": 28.85,
+      "section": "southern rear lane loop"
+    },
+    {
+      "x": -7.649999999999999,
+      "z": 28.85,
+      "section": "southern rear lane loop"
+    },
+    {
+      "x": -4.949999999999996,
+      "z": 28.85,
+      "section": "southern rear lane loop"
+    },
+    {
+      "x": -3.3499999999999943,
+      "z": 28.85,
+      "section": "southern rear lane loop"
+    },
+    {
+      "x": -0.6499999999999986,
+      "z": 28.85,
+      "section": "southern rear lane loop"
+    },
+    {
+      "x": 0.75,
+      "z": 28.85,
+      "section": "southern rear lane loop"
+    },
+    {
+      "x": 0.75,
+      "z": 26.15,
+      "section": "central previous stop return and reenter"
+    },
+    {
+      "x": 0.75,
+      "z": 25.85,
+      "section": "central previous stop return and reenter"
+    },
+    {
+      "x": 0.75,
+      "z": 24.950000000000003,
+      "section": "central previous stop return and reenter"
+    },
+    {
+      "x": 0.75,
+      "z": 26.85,
+      "section": "central previous stop return and reenter"
+    },
+    {
+      "x": 0.75,
+      "z": 28.85,
+      "section": "central previous stop return and reenter"
+    },
+    {
+      "x": -1.9499999999999957,
+      "z": 28.85,
+      "section": "west public full loop"
+    },
+    {
+      "x": -4.649999999999999,
+      "z": 28.85,
+      "section": "west public full loop"
+    },
+    {
+      "x": -7.349999999999994,
+      "z": 28.85,
+      "section": "west public full loop"
+    },
+    {
+      "x": -10.049999999999997,
+      "z": 28.85,
+      "section": "west public full loop"
+    },
+    {
+      "x": -10.350000000000001,
+      "z": 28.85,
+      "section": "west public full loop"
+    },
+    {
+      "x": -13.049999999999997,
+      "z": 28.85,
+      "section": "west public full loop"
+    },
+    {
+      "x": -15.75,
+      "z": 28.85,
+      "section": "west public full loop"
+    },
+    {
+      "x": -18.45,
+      "z": 28.85,
+      "section": "west public full loop"
+    },
+    {
+      "x": -18.75,
+      "z": 28.85,
+      "section": "west public full loop"
+    },
+    {
+      "x": -18.75,
+      "z": 31.05,
+      "section": "west public full loop"
+    },
+    {
+      "x": -18.75,
+      "z": 33.75,
+      "section": "west public full loop"
+    },
+    {
+      "x": -19.15,
+      "z": 36.45,
+      "section": "west public full loop"
+    },
+    {
+      "x": -20.15,
+      "z": 38.55,
+      "section": "west public full loop"
+    },
+    {
+      "x": -20.15,
+      "z": 41.25,
+      "section": "west public full loop"
+    },
+    {
+      "x": -20.15,
+      "z": 43.95,
+      "section": "west public full loop"
+    },
+    {
+      "x": -20.15,
+      "z": 46.65,
+      "section": "west public full loop"
+    },
+    {
+      "x": -20.25,
+      "z": 47.050000000000004,
+      "section": "west public full loop"
+    },
+    {
+      "x": -20.349999999999998,
+      "z": 49.75,
+      "section": "west public full loop"
+    },
+    {
+      "x": -22.049999999999997,
+      "z": 51.95,
+      "section": "west public full loop"
+    },
+    {
+      "x": -23.25,
+      "z": 54.45,
+      "section": "west public full loop"
+    },
+    {
+      "x": -23.75,
+      "z": 55.45,
+      "section": "west public full loop"
+    },
+    {
+      "x": -26.45,
+      "z": 55.45,
+      "section": "west public full loop"
+    },
+    {
+      "x": -29.15,
+      "z": 55.45,
+      "section": "west public full loop"
+    },
+    {
+      "x": -31.85,
+      "z": 55.45,
+      "section": "west public full loop"
+    },
+    {
+      "x": -34.55,
+      "z": 56.050000000000004,
+      "section": "west public full loop"
+    },
+    {
+      "x": -35.25,
+      "z": 56.35,
+      "section": "west public full loop"
+    },
+    {
+      "x": -36.75,
+      "z": 54.150000000000006,
+      "section": "west public full loop"
+    },
+    {
+      "x": -36.75,
+      "z": 51.45,
+      "section": "west public full loop"
+    },
+    {
+      "x": -36.75,
+      "z": 48.75,
+      "section": "west public full loop"
+    },
+    {
+      "x": -36.75,
+      "z": 46.050000000000004,
+      "section": "west public full loop"
+    },
+    {
+      "x": -37.05,
+      "z": 44.85,
+      "section": "west public full loop"
+    },
+    {
+      "x": -38.95,
+      "z": 42.95,
+      "section": "west public full loop"
+    },
+    {
+      "x": -40.85,
+      "z": 40.95,
+      "section": "west public full loop"
+    },
+    {
+      "x": -40.95,
+      "z": 40.650000000000006,
+      "section": "west public full loop"
+    },
+    {
+      "x": -40.95,
+      "z": 37.95,
+      "section": "west public full loop"
+    },
+    {
+      "x": -40.95,
+      "z": 35.25,
+      "section": "west public full loop"
+    },
+    {
+      "x": -40.95,
+      "z": 32.55,
+      "section": "west public full loop"
+    },
+    {
+      "x": -40.95,
+      "z": 29.85,
+      "section": "west public full loop"
+    },
+    {
+      "x": -41.25,
+      "z": 27.15,
+      "section": "west public full loop"
+    },
+    {
+      "x": -41.25,
+      "z": 24.450000000000003,
+      "section": "west public full loop"
+    },
+    {
+      "x": -41.25,
+      "z": 21.75,
+      "section": "west public full loop"
+    },
+    {
+      "x": -41.25,
+      "z": 19.15,
+      "section": "west public full loop"
+    },
+    {
+      "x": -38.55,
+      "z": 19.15,
+      "section": "west public full loop"
+    },
+    {
+      "x": -36.75,
+      "z": 19.75,
+      "section": "west public full loop"
+    },
+    {
+      "x": -34.35,
+      "z": 21.05,
+      "section": "west public full loop"
+    },
+    {
+      "x": -33.95,
+      "z": 21.25,
+      "section": "west public full loop"
+    },
+    {
+      "x": -31.35,
+      "z": 20.25,
+      "section": "west public full loop"
+    },
+    {
+      "x": -29.25,
+      "z": 18.55,
+      "section": "west public full loop"
+    },
+    {
+      "x": -27.349999999999998,
+      "z": 18.15,
+      "section": "west public full loop"
+    },
+    {
+      "x": -25.95,
+      "z": 18.15,
+      "section": "west public full loop"
+    },
+    {
+      "x": -24.849999999999998,
+      "z": 18.05,
+      "section": "west public full loop"
+    },
+    {
+      "x": -22.15,
+      "z": 18.05,
+      "section": "west public full loop"
+    },
+    {
+      "x": -19.45,
+      "z": 18.05,
+      "section": "west public full loop"
+    },
+    {
+      "x": -16.95,
+      "z": 18.05,
+      "section": "west public full loop"
+    },
+    {
+      "x": -15.149999999999999,
+      "z": 18.05,
+      "section": "west public full loop"
+    },
+    {
+      "x": -13.949999999999996,
+      "z": 18.05,
+      "section": "ordinary old-core return"
+    },
+    {
+      "x": -11.25,
+      "z": 18.05,
+      "section": "ordinary old-core return"
+    },
+    {
+      "x": -8.549999999999997,
+      "z": 18.05,
+      "section": "ordinary old-core return"
+    },
+    {
+      "x": -7.949999999999996,
+      "z": 18.05,
+      "section": "ordinary old-core return"
+    },
+    {
+      "x": -5.25,
+      "z": 18.05,
+      "section": "ordinary old-core return"
+    },
+    {
+      "x": -2.549999999999997,
+      "z": 18.05,
+      "section": "ordinary old-core return"
+    },
+    {
+      "x": -0.9499999999999957,
+      "z": 18.05,
+      "section": "ordinary old-core return"
+    },
+    {
+      "x": -0.3499999999999943,
+      "z": 20.75,
+      "section": "ordinary old-core return"
+    },
+    {
+      "x": 0.45000000000000284,
+      "z": 23.35,
+      "section": "ordinary old-core return"
+    },
+    {
+      "x": 1.0500000000000043,
+      "z": 23.950000000000003,
+      "section": "ordinary old-core return"
+    },
+    {
+      "x": 3.75,
+      "z": 23.950000000000003,
+      "section": "ordinary old-core return"
+    },
+    {
+      "x": 6.450000000000003,
+      "z": 23.950000000000003,
+      "section": "ordinary old-core return"
+    },
+    {
+      "x": 9.150000000000006,
+      "z": 23.950000000000003,
+      "section": "ordinary old-core return"
+    },
+    {
+      "x": 10.650000000000006,
+      "z": 23.950000000000003,
+      "section": "ordinary old-core return"
+    }
+  ],
+  "sections": [
+    "market crossing old boundary",
+    "southern rear lane loop",
+    "central previous stop return and reenter",
+    "west public full loop",
+    "ordinary old-core return"
+  ],
+  "scope": "planned actual input control from source grid. Not proof of actual movement."
+}

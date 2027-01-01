@@ -1,0 +1,201 @@
+{
+  "status": "R22 functional prototype local only, R21 published pending HTTPS. 30432\u219230360 actual source parcel boundary after exact trims; final source hash 727f3cca047ed0470e9b8052fcb96b8cfea0fa7f665272c8020f7102f34b1e6d; 72 varied bays, no new/old gate intersection, 1468 buried support, 4 buried downward faces,19 low curb attachment, no unclassified. 155 panels/posts min mesh road gap .59684m. Physically sourced height-aware district graph 124515 cells (1245.15m\u00b2), exterior leak 0 without ghost perimeter, all6 route sources connected, <=.14972 max adjacent step; 3 old interfaces 0,12,0mm. Physical visible support wire SHA bd05cbc2cc2723ab957bec76204c380e30ac5dcb66359115bde6085460f19a85. Runtime source now staging with actual input normal diagnostic ongoing; no visual/lighting acceptance until fresh physical transport. Expanded 236 probe sites old160+67 street+9 upper, max nearest4.249m, p95=3.265m, grid 43920 cells max candidate16, width244 \u2264 WebGL min256. New actual direct third source grid SUN7 calculated later, no stale lighting claim.",
+  "sourceFiles": {
+    "navigation-source-receipt.json": {
+      "sha256": "f87a397335b44bb84a008c25b5046746825f02ae0f1f25fa887c1a0bfa278892",
+      "bytes": 831
+    },
+    "probe-grid-test.mjs": {
+      "sha256": "4f7720357a2df705640c7af485039114a8ec766039ae9e6dbd94cf48d0bc6e5d",
+      "bytes": 1531
+    },
+    "route-clearance.json.gz": {
+      "sha256": "598680101d59deb91e246b52f0cf1a8077251296861f52768c6915bb3813f898",
+      "bytes": 4640
+    },
+    "route-clearance.py": {
+      "sha256": "a26882ea645e0f58bb36572b217d2661c88a0114568476a2b69ad82fd76cb9b1",
+      "bytes": 2921
+    },
+    "probe-grid-test.json": {
+      "sha256": "72d5f48dfb3ff496312a59bd9d583a34e8db363c6aa38e1ee8f8384b97caf463",
+      "bytes": 258
+    },
+    "source_exact_cross.py": {
+      "sha256": "b1fcd9f8bf0e1e3d07877675dba517dcb1d6c9f333c1b57df49635e6cf1ae329",
+      "bytes": 4756
+    },
+    "ordinary-diagnostic.py": {
+      "sha256": "14952460a2fe2328d83b62c0b7f90f53a3e1a627a7b857f98ac3119179256247",
+      "bytes": 5416
+    },
+    "build1.py": {
+      "sha256": "110fe4cd0a237c556d79f81859b4937ad0c75d252be86c4efe8f50fdf33b41f1",
+      "bytes": 12098
+    },
+    "seal-audit.json.gz": {
+      "sha256": "3f36012d4b6cb5348556c58d602954517dad35139329cf87febeb013a9107aa8",
+      "bytes": 79903
+    },
+    "gate-joint-audit.py": {
+      "sha256": "a8bdf1640785c9378f8c2586660791c270dcf13f79086fe5fd21fbf2129e948c",
+      "bytes": 1971
+    },
+    "height-graph-receipt.json": {
+      "sha256": "b4c50f2bc25d978e74e582d2cdfeb3661cfe664614ee48787f4be7ab87e15878",
+      "bytes": 2413
+    },
+    "plan2.json.gz": {
+      "sha256": "44e19973a0ef5846958863751874f7bcad623ee65b573fc0ddfe043524544da4",
+      "bytes": 39756
+    },
+    "residential-parcel-edges.glb.gz": {
+      "sha256": "52b3fc18fdf365dd1c37c1e715ed848b62663caca1035b105b9363ad649bac94",
+      "bytes": 451908
+    },
+    "receipt.json.gz": {
+      "sha256": "5eac0880ff43597dbd5df790158663e405d90db30dd46d2a78b554a9a4b8f841",
+      "bytes": 10529
+    },
+    "validate.cjs": {
+      "sha256": "274725edc6aa33e2d5716bc17649078c737322fed20e3134925828aa3a6e82c9",
+      "bytes": 908
+    },
+    "install-r22.py": {
+      "sha256": "623042daa0087c87f191a735f4f5be8efa7defee120b060926060b33a42389eb",
+      "bytes": 4800
+    },
+    "build.py": {
+      "sha256": "9502f299b5a6431bb6169074b66becc8b3c5158aa4b67e6e6a738d0cc9cd948f",
+      "bytes": 12907
+    },
+    "height-graph.py": {
+      "sha256": "7c1000c5b219493c5c113c2f24b766815aeeb770d271dfcbd8925281a4071e87",
+      "bytes": 4446
+    },
+    "source-crossings.log": {
+      "sha256": "3caa27d64e74452ce55445c6b3cda11f070dffe73d3d4a597e834fecf151ba55",
+      "bytes": 1357
+    },
+    "contact-classification.json": {
+      "sha256": "7bd146ebb39061eced9f09fef36e7ea7733e4e14fbce0d0b77e7441cb201c69f",
+      "bytes": 437
+    },
+    "ordinary-route-goals.json": {
+      "sha256": "d79fec50bea10b45d964cd85a763be80ebf60ef4bd25b4d55256756710ead3d0",
+      "bytes": 12001
+    },
+    "plan2.py": {
+      "sha256": "7012e3910dc8e7ae1dcb736b137e3402565f8f52438f1ea602ef9248cf4ed9eb",
+      "bytes": 3701
+    },
+    "plan.py": {
+      "sha256": "38e749111dfc534f7d1a3944752fdf6b9acf0c6e859b8a086e4fd5e242de6a8a",
+      "bytes": 3660
+    },
+    "precalc.mjs": {
+      "sha256": "235b813aa14657d1dc4bc8eb0cc952357e737f083810b1bda7f946eafc002931",
+      "bytes": 3200
+    },
+    "route-qa-plan.py": {
+      "sha256": "7d8b6cde6c29f1042de8505d0617297aad067991b62e8c35ccf6e3737c357dcf",
+      "bytes": 3488
+    },
+    "source-crossings.json.gz": {
+      "sha256": "38d9367f82b2570bb508ea9bcc5b28427e8b7d6a02cbb9f86742c74682f0a9f5",
+      "bytes": 63020
+    },
+    "classify-source.py": {
+      "sha256": "a31283ca0670694d11815b8b82760996e992725bc08f59d1c3ac337536b22d16",
+      "bytes": 2413
+    },
+    "build2.py": {
+      "sha256": "ac98435514045d7db4c8ff81d8e88c8a87494004eb21a82553c17939fd483dba",
+      "bytes": 12660
+    },
+    "walk-support-r22.bin": {
+      "sha256": "bd05cbc2cc2723ab957bec76204c380e30ac5dcb66359115bde6085460f19a85",
+      "bytes": 907224
+    },
+    "validator.json": {
+      "sha256": "ffb9c387969a8330fce58af17f41f12782ecb232f2903be3ddea1c359cdf486d",
+      "bytes": 1112
+    },
+    "probe-plan.py": {
+      "sha256": "479f5f34f26058cec5524875123b30d366f0608227c3bf0311c5151cfac6c7da",
+      "bytes": 2459
+    },
+    "visibility-r22-receipt.json": {
+      "sha256": "34774e4be585eabaa5edc48ced2053da6f3a81f2b363cfe8f9a34e6d6d14507d",
+      "bytes": 350
+    },
+    "install-light-runtime.py": {
+      "sha256": "89aece042292c15d334ea084f7ebfd6d7ba13996ed581978ddc038aeea3deec7",
+      "bytes": 1233
+    },
+    "navigation-source.py": {
+      "sha256": "1738f9709680c5074fe1bfaa6fecf3e9b4ff8f9ee776cc2731d5d9bad47ff0e4",
+      "bytes": 8424
+    },
+    "route-clearance.json": {
+      "sha256": "6c0e860aca649e67b2946366aefaa2c144e548944208e4cf755da6e483937b74",
+      "bytes": 36142
+    },
+    "receipt.json": {
+      "sha256": "f037d1c07776303b435cf91b7e252d44af5411e2ca2be42db16323facb904714",
+      "bytes": 60592
+    },
+    "walk-support-r22.mjs": {
+      "sha256": "78d855c7ea6f33d52dacdff13c4efa7d10f426f8faf9f290e7c20f03d26fe1c1",
+      "bytes": 2527
+    },
+    "navigation-flood.png": {
+      "sha256": "bcb5596926fbee0022664480398a1be6cbff979dd8c3473847774a01b1ceb784",
+      "bytes": 15782
+    },
+    "seal-audit.log": {
+      "sha256": "990dfbfc5e919a204866ab40701ab9dedbe8c657814b3bcdf82bdf1e96e936c7",
+      "bytes": 1287
+    },
+    "height-graph.npz": {
+      "sha256": "7dec7eb31aeb467673bab68246fb249b63377113a77503a2d6df0e691ba8e068",
+      "bytes": 8462
+    },
+    "plan.json": {
+      "sha256": "0969ec5fea3936ed07272f44c2da9bdc72d4c0b84a0f5232a5007f078512a586",
+      "bytes": 264027
+    },
+    "probe-plan.json": {
+      "sha256": "4caa6c973a92e8e641c2cfd5470a00755fa10be2dea2b73ac3f87193247b6ecc",
+      "bytes": 12095
+    },
+    "navigation-source.npz": {
+      "sha256": "f9b60bed35e0caf4bf6962e6f53402156bf1ce092b50c46c96134fe3ecd01f03",
+      "bytes": 613981
+    },
+    "seal-audit.py": {
+      "sha256": "4d2c36602070338c5b2dee22746ae9b89ee3d43ec91ae7985cc175ef6aa9013d",
+      "bytes": 5239
+    },
+    "plan2.json": {
+      "sha256": "0bd087e37a9736b18f3570633ea26e1b5b66ba4aa24574eae9f20d529e563cdb",
+      "bytes": 270484
+    },
+    "seal-audit.json": {
+      "sha256": "88679593127a6057347c2f0ecb58685de47c961ab609f9ddf6a2f349ce0dc779",
+      "bytes": 793974
+    },
+    "source-crossings.json": {
+      "sha256": "f38b1f377352b522ab984435d9c4be30584c5a9265f8b4ad2bb75a7c74bd4714",
+      "bytes": 453354
+    },
+    "gate-joint-audit.json": {
+      "sha256": "d6cb524fcf7edcbb6172d5aa1c4d73f23df2b6383bb3b56647a2ed20da93d3d3",
+      "bytes": 196
+    },
+    "navigation-source.log": {
+      "sha256": "18c5f49fa6f0fb4faccf2cbdb5ef4f80dbe31da28d95034b6467ce12ef39c2b4",
+      "bytes": 141
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "gridLo": [
+    -48,
+    -2,
+    -82
+  ],
+  "cell": [
+    2,
+    2,
+    2
+  ],
+  "dims": [
+    61,
+    10,
+    72
+  ],
+  "sites": 236,
+  "cells": 43920,
+  "maxCandidates": 16,
+  "where": [
+    1,
+    15,
+    3
+  ],
+  "above24": 0,
+  "textureWidth": 244
+}

@@ -1,0 +1,55 @@
+{
+  "gridPitchM": 0.1,
+  "boundsXZ": [
+    [
+      -47.0,
+      13.0
+    ],
+    [
+      16.0,
+      61.0
+    ]
+  ],
+  "groundCells": 302400,
+  "sourceObstaclePolygons": 114789,
+  "bodyRadiusM": 0.21,
+  "minRasterClearanceM": 0.24,
+  "seedPoints": [
+    [
+      -41,
+      26
+    ],
+    [
+      -24,
+      55.5
+    ],
+    [
+      -18.8,
+      28.85
+    ],
+    [
+      0,
+      28.85
+    ],
+    [
+      10.5,
+      28.9
+    ],
+    [
+      1.0,
+      48.7
+    ]
+  ],
+  "seedLabels": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+  ],
+  "reachableCells": 124576,
+  "exteriorLeakCells": 0,
+  "boundaryCrossingPoints": [],
+  "scope": "Offline actual source geometry and physical newly modeled barrier flood; not playable. No fake domain boundary used to restrict flood. Height-aware connected steps and ordinary movement must still pass."
+}

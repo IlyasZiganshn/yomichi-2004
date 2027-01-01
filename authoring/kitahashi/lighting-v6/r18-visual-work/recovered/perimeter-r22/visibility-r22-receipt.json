@@ -1,0 +1,18 @@
+{
+  "models": [
+    {
+      "model": "south-r22-street-links",
+      "primitives": 2
+    },
+    {
+      "model": "west-private-frontage",
+      "primitives": 3
+    },
+    {
+      "model": "residential-parcel-edges",
+      "primitives": 2
+    }
+  ],
+  "bytes": 1955234,
+  "sha256": "72ff93ff8b97fd1a6a64f73ffd986cd79f8e5b0ea7511e18e789d476af1f1378"
+}

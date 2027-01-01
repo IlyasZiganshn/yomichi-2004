@@ -1,0 +1,103 @@
+{
+  "wireSHA256": "bd05cbc2cc2723ab957bec76204c380e30ac5dcb66359115bde6085460f19a85",
+  "wireBytes": 907224,
+  "grid": {
+    "width": 630,
+    "height": 480,
+    "pitch": 0.1,
+    "originXZ": [
+      -47.0,
+      13.0
+    ],
+    "heightEncoding": "signed int16 mm",
+    "flagBits": {
+      "1": "physically reachable new area",
+      "2": "source ground valid",
+      "4": "body-radius source clearance",
+      "8": "legacy allowed interface",
+      "16": "new ribbon / old road path for audio (old material approximation)"
+    }
+  },
+  "physicsRadiusM": 0.21,
+  "maxStepM": 0.16,
+  "maxAcceptedGraphStepM": 0.14971964061260223,
+  "heightGraphCells": 124515,
+  "unconstrainedPhysicalCells": 124576,
+  "heightRejectedCells": 61,
+  "exteriorLeakCells": 0,
+  "allSourceSeedsConnected": true,
+  "seedPoints": [
+    [
+      -41,
+      26
+    ],
+    [
+      -24,
+      55.5
+    ],
+    [
+      -18.8,
+      28.85
+    ],
+    [
+      0,
+      28.85
+    ],
+    [
+      10.5,
+      28.9
+    ],
+    [
+      1.0,
+      48.7
+    ]
+  ],
+  "interfaces": [
+    {
+      "name": "central former invisible z=25.75",
+      "newReachableApproach": [
+        0.75,
+        25.85
+      ],
+      "oldReachableApproach": [
+        0.75,
+        25.75
+      ],
+      "newGroundY": -0.012000000104308128,
+      "oldSourceGroundY": -0.012000000104308128,
+      "distanceToExpectedStopM": 0.10000000000000142,
+      "interfaceStepM": 0.0
+    },
+    {
+      "name": "market former invisible z=25.75",
+      "newReachableApproach": [
+        10.550000000000004,
+        25.85
+      ],
+      "oldReachableApproach": [
+        10.550000000000004,
+        25.75
+      ],
+      "newGroundY": 0.06661217659711838,
+      "oldSourceGroundY": 0.05461211875081062,
+      "distanceToExpectedStopM": 0.10000000000000142,
+      "interfaceStepM": 0.012000057846307755
+    },
+    {
+      "name": "west old core interface",
+      "newReachableApproach": [
+        -16.049999999999997,
+        18.15
+      ],
+      "oldReachableApproach": [
+        -15.95,
+        18.15
+      ],
+      "newGroundY": -0.001500001410022378,
+      "oldSourceGroundY": -0.001500001410022378,
+      "distanceToExpectedStopM": 0.07071067811865324,
+      "interfaceStepM": 0.0
+    }
+  ],
+  "scope": "offline body-clear projected physical source grid and height-aware adjacency; legitimate fences/ground define reachable component. Actual normal keyboard and visible scene required."
+}
