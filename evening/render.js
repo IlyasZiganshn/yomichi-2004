@@ -1,4 +1,4 @@
-import {createFarTerrain} from '../terrain-far.mjs?v=r24phys';
+import {createFarTerrain} from '../terrain-far.mjs?v=r25phys';
 import {createDistrictEdge} from '../district-edge.mjs?v=r24latedepth';
 import {compatible,graphicsBudget,assertGraphics,drainGpu} from './gpu-budget.mjs?v=r11';
 import {aerialPerspectiveGLSL} from './aerial-perspective.mjs?v=r12';
@@ -6,10 +6,10 @@ import {PROFILE} from './lighting-profile.mjs';
 import {mixedSunGLSL} from './mixed-sun.mjs?v=r22south';
 import {frameTiming} from './frame-timing.mjs';
 import {createDayRoad,roadGLSL} from './day-road.mjs?v=r16';
-import {createImportsRenderer, importedShadowGLSL} from './imports-render.mjs?v=r24phys';
-import {createCrossingRenderer,dynamicShadowGLSL} from './crossing-render.js?v=r24phys';
+import {createImportsRenderer, importedShadowGLSL} from './imports-render.mjs?v=r25phys';
+import {createCrossingRenderer,dynamicShadowGLSL} from './crossing-render.js?v=r25phys';
 import {packets}from './chunks.js?v=kosen16';
-import {loadKosenMask} from '../kosen-static.mjs?v=r24phys';
+import {loadKosenMask} from '../kosen-static.mjs?v=r25phys';
 import {planarGLSL,makePlanars} from './planars.mjs?v=r12';
 import {daylightGain,transferGLSL} from './photographic.mjs';
 import {roughGLSL,loadRough} from './rough-ibl.mjs?v=r12';
@@ -94,12 +94,12 @@ o=vec4(reconstructEdge(uv*viewUV,scale),1.);}`;
 function program(g,v,f){let p=g.createProgram();for(const [type,src]of [[g.VERTEX_SHADER,v],[g.FRAGMENT_SHADER,f]]){let s=g.createShader(type);g.shaderSource(s,src);g.compileShader(s);if(!g.getShaderParameter(s,g.COMPILE_STATUS))throw Error(g.getShaderInfoLog(s));g.attachShader(p,s);}g.linkProgram(p);if(!g.getProgramParameter(p,g.LINK_STATUS))throw Error(g.getProgramInfoLog(p));return p}
 async function bytes(url){let r=await fetch(url);if(!r.ok)throw Error(r.status+' '+url);let b=await r.arrayBuffer();if(new URL(url,location.href).pathname.endsWith('.gz')&&new Uint8Array(b)[0]===31&&new Uint8Array(b)[1]===139)b=await new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();return b}
 export async function openScene(canvas,notify){const g=canvas.getContext('webgl2',{alpha:false,antialias:false,depth:true,powerPreference:'default',preserveDrawingBuffer:false});if(!g)throw Error('Для этой версии нужен WebGL 2. Включите аппаратное ускорение браузера.');const budget=graphicsBudget(g);let hdr=!!g.getExtension('EXT_color_buffer_float');if(PROFILE.kind==='night'&&!hdr)throw Error('Ночной режим требует HDR WebGL2');
-const gsBytes=await bytes('imports/ground-receivers.bin.gz?v=r24phys'),hSun=new DataView(gsBytes);const sw=hSun.getUint32(4,true),shh=hSun.getUint32(8,true);
+const gsBytes=await bytes('imports/ground-receivers.bin.gz?v=r25phys'),hSun=new DataView(gsBytes);const sw=hSun.getUint32(4,true),shh=hSun.getUint32(8,true);
 const gm=hSun.getUint32(0,true),glayers=gm===0x374e5553?7:gm===0x364e5553?6:(gm===0x344e5553||gm===0x354e5553)?4:gm===0x324e5553?2:1;
 if((gm!==0x314e5553&&gm!==0x324e5553&&gm!==0x344e5553&&gm!==0x354e5553&&gm!==0x364e5553&&gm!==0x374e5553)||gsBytes.byteLength!==12+sw*shh*2*glayers)throw Error('Неверная карта солнечного диска');
 const gsTex=g.createTexture();g.bindTexture(g.TEXTURE_2D_ARRAY,gsTex);g.texImage3D(g.TEXTURE_2D_ARRAY,0,g.RG8,sw,shh,glayers,0,g.RG,g.UNSIGNED_BYTE,new Uint8Array(gsBytes,12));g.generateMipmap(g.TEXTURE_2D_ARRAY);
 for(let [k,x] of [[g.TEXTURE_MIN_FILTER,g.LINEAR_MIPMAP_LINEAR],[g.TEXTURE_MAG_FILTER,g.LINEAR],[g.TEXTURE_WRAP_S,g.CLAMP_TO_EDGE],[g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE]])g.texParameteri(g.TEXTURE_2D_ARRAY,k,x);
-const W=await fetch('world.json?v=r22south').then(r=>r.json());notify('Загружаем улицу и физическое освещение '+PROFILE.kind+'…');const [geo,ir,back,images]=await Promise.all([bytes('scene.bin.gz'),bytes('light.bin.gz'),bytes('leaf-back.bin.gz'),Promise.all(W.materials.map(async(_,i)=>await Promise.all(['c','n'].map(async c=>{let r=await fetch('maps/'+i+'-'+c+'.webp');if(!r.ok)throw Error('Недоступен материал '+i);return createImageBitmap(await r.blob(),{colorSpaceConversion:'none',premultiplyAlpha:'none',...(compatible?{resizeWidth:256,resizeHeight:256,resizeQuality:'high'}:{})});}))))]);
+const W=await fetch('world.json?v=r25services').then(r=>r.json());notify('Загружаем улицу и физическое освещение '+PROFILE.kind+'…');const [geo,ir,back,images]=await Promise.all([bytes('scene.bin.gz'),bytes('light.bin.gz'),bytes('leaf-back.bin.gz'),Promise.all(W.materials.map(async(_,i)=>await Promise.all(['c','n'].map(async c=>{let r=await fetch('maps/'+i+'-'+c+'.webp');if(!r.ok)throw Error('Недоступен материал '+i);return createImageBitmap(await r.blob(),{colorSpaceConversion:'none',premultiplyAlpha:'none',...(compatible?{resizeWidth:256,resizeHeight:256,resizeQuality:'high'}:{})});}))))]);
 assertGraphics(g,'основные данные');if(geo.byteLength!==W.vertexBytes||ir.byteLength!==W.tris*16)throw Error('Данные улицы и нативного освещения относятся к разным сборкам');notify('Подготавливаем поверхности…');
 let road=await createDayRoad(g);let dielectric=await loadRough(g,bytes);let optics=await loadOptics(g,bytes,program,II,full,W.displaySky);let main=program(g,unpack,lit),depth=program(g,unpack,depths),sSky=program(g,full,atmosphere),ton=program(g,full,tonemap);let va=g.createVertexArray();g.bindVertexArray(va);let vb=g.createBuffer();g.bindBuffer(g.ARRAY_BUFFER,vb);g.bufferData(g.ARRAY_BUFFER,geo,g.STATIC_DRAW);[[0,3,g.FLOAT,false,0],[1,4,g.BYTE,true,12],[2,2,g.FLOAT,false,16],[3,4,g.UNSIGNED_BYTE,true,24]].forEach(([i,size,type,norm,off])=>{g.enableVertexAttribArray(i);g.vertexAttribPointer(i,size,type,norm,28,off)});g.bindVertexArray(null);
 const kosenMask=await loadKosenMask(geo,W,'../kosen-static-mask.json','b01cb3813a0d62005f6a0728b6eaa48725eeac00c4cc36704d0f22e201ae27cf');const blockerField=kosenMask.field;const groups=packets(g,geo,W.tris,va,blockerField,kosenMask.ids);let drawn=0;
