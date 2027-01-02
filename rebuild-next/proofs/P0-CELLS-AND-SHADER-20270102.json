@@ -1,0 +1,114 @@
+{
+  "scope": "P0 CPU source byte preservation and actual browser shader test; not gameplay or hardware performance",
+  "geometryManifest": "a80905955b67e06cb09215d7ffd49212c84e74895acc2d1af920d8c88b3db266",
+  "gpuWorkflow": 53296340607,
+  "gpuTestCommit": "aba5eac6df1556103ff02d40e3352aa76367c4bb",
+  "gpu": {
+    "webgl2": {
+      "artifactId": 18464627801,
+      "reportSHA256": "2e181e818ddaf13a5e604f8655651bfc96dc8ba35284fd9216162b086932af2d",
+      "screenshotSHA256": "3bd18bd7f25023caf82e9b7b8619b3ca5d4d1d82b81a3917f7b7a5d0981007b2",
+      "result": {
+        "passed": true,
+        "caseCount": 36,
+        "channels": 324,
+        "maxAbsolute": 0.00044720873096082414,
+        "maxRelative": 7.272172950622374e-05,
+        "failures": [],
+        "status": "PASS",
+        "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "glError": 0
+      },
+      "pageErrors": []
+    },
+    "webgpu": {
+      "artifactId": 18464549824,
+      "reportSHA256": "6fe10450dfe84a8438ae5155caf804c014536c15e871558f9f5332948f0f31b7",
+      "screenshotSHA256": "bead5a38093cf6247b044a821c44022984ec0497778a75735c624431a9016a78",
+      "result": {
+        "status": "BLOCKED",
+        "reason": "No WebGPU adapter"
+      },
+      "pageErrors": []
+    }
+  },
+  "nativeLighting": {
+    "day": {
+      "triangles": 406979,
+      "cells": 315,
+      "packetBytes": 14594732,
+      "atlasAudit": {
+        "charts": 1016,
+        "directCharts": 2,
+        "pixelCount": 396938,
+        "negativeInsideReceiverCentres": 0,
+        "negativeExtrapolationTexelsOutsideTriangle": 2859,
+        "negativeHypotenuseMidpoints": 0,
+        "hypotenuseMidpointsChecked": 14000
+      },
+      "exactOriginalRowsAndReceiverTiles": true,
+      "runtimeAllowed": false
+    },
+    "evening": {
+      "triangles": 406979,
+      "cells": 315,
+      "packetBytes": 13490732,
+      "atlasAudit": {
+        "charts": 1016,
+        "directCharts": 0,
+        "pixelCount": 258938,
+        "negativeInsideReceiverCentres": 0,
+        "negativeExtrapolationTexelsOutsideTriangle": 3052,
+        "negativeHypotenuseMidpoints": 0,
+        "hypotenuseMidpointsChecked": 13978
+      },
+      "exactOriginalRowsAndReceiverTiles": true,
+      "runtimeAllowed": false
+    },
+    "night": {
+      "triangles": 406979,
+      "cells": 315,
+      "packetBytes": 13380508,
+      "atlasAudit": {
+        "charts": 1016,
+        "directCharts": 0,
+        "pixelCount": 245160,
+        "negativeInsideReceiverCentres": 0,
+        "negativeExtrapolationTexelsOutsideTriangle": 2717,
+        "negativeHypotenuseMidpoints": 0,
+        "hypotenuseMidpointsChecked": 13828
+      },
+      "exactOriginalRowsAndReceiverTiles": true,
+      "runtimeAllowed": false
+    }
+  },
+  "importedTerrain": {
+    "r23-dem-transport-near": {
+      "sourceSHA256": "b353f882e04084710c23fed26243ea374aa21b919ab05530cbeb6e2e36b188b0",
+      "primitives": 1,
+      "triangles": 9024,
+      "cells": 168,
+      "cellSizeM": 96,
+      "packedBytes": 713793,
+      "decodedBytes": 1558176,
+      "exactFacesIndicesAttributes": true,
+      "rendered": false
+    },
+    "r24-native-soil-replacement": {
+      "sourceSHA256": "71d7e25a847468377ef3c57c79437ed63123120867f76284a91ab6b9783079b1",
+      "primitives": 32,
+      "triangles": 52685,
+      "cells": 315,
+      "cellSizeM": 24,
+      "packedBytes": 1708396,
+      "decodedBytes": 9076408,
+      "exactFacesIndicesAttributes": true,
+      "rendered": false
+    }
+  },
+  "testCount": {
+    "python": 18,
+    "node": 19
+  },
+  "runtimeApproved": false
+}

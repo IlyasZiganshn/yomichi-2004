@@ -1,0 +1,38 @@
+name: P0 actual source terrain cell draw (Windows WARP)
+on:
+  push:
+    branches: [next/rebuild-work-20270102]
+    paths:
+      - 'rebuild-next/cook_terrain.py'
+      - 'rebuild-next/terrain-cell.mjs'
+      - 'rebuild-next/terrain-gl.mjs'
+      - 'rebuild-next/diagnostic/terrain*'
+      - 'rebuild-next/tests/run_terrain_render.py'
+      - '.github/workflows/rebuild-p0-terrain-draw.yml'
+permissions:
+  contents: read
+jobs:
+  source-terrain:
+    runs-on: windows-latest
+    timeout-minutes: 16
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - shell: pwsh
+        env:
+          PYTHONUTF8: '1'
+        run: |
+          python -m pip install numpy playwright==1.66.1
+          python -m playwright install chromium
+          python rebuild-next/cook_terrain.py . --out generated/terrain
+          python -u rebuild-next/tests/run_terrain_render.py
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rebuild-p0-terrain-draw
+          path: terrain-render-receipt

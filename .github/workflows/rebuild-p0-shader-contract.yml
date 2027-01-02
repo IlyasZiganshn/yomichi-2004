@@ -3,7 +3,10 @@ on:
   push:
     branches: [next/rebuild-work-20270102]
     paths:
-      - 'rebuild-next/**'
+      - 'rebuild-next/material-lighting.wgsl'
+      - 'rebuild-next/lighting-reference.mjs'
+      - 'rebuild-next/diagnostic/gpu-contract.mjs'
+      - 'rebuild-next/tests/run_gpu_contract.py'
       - '.github/workflows/rebuild-p0-shader-contract.yml'
 permissions:
   contents: read
