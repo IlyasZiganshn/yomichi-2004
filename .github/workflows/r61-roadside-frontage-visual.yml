@@ -1,0 +1,105 @@
+name: R61 exact measured physical roadside garden frontages matched day and evening views
+on:
+  push:
+    branches: ['qa/r16-d3d11']
+    paths: ['.github/workflows/r61-roadside-frontage-visual.yml']
+permissions:
+  contents: read
+jobs:
+  night:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - label: r60-day
+            folder: ""
+            ref: 0d4dd4f7bfce5227826d98f02778fc08cbae5bc3
+          - label: r60-evening
+            folder: evening/
+            ref: 0d4dd4f7bfce5227826d98f02778fc08cbae5bc3
+          - label: r61-day
+            folder: ""
+            ref: 25da1dfc5c0946825dc775a5d6ffe1173dd34a0a
+          - label: r61-evening
+            folder: evening/
+            ref: 25da1dfc5c0946825dc775a5d6ffe1173dd34a0a
+    runs-on: windows-latest
+    timeout-minutes: 18
+    steps:
+      - name: Keep exact bytes
+        run: git config --global core.autocrlf false
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ matrix.ref }}
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - shell: pwsh
+        run: |
+          python -m pip install playwright pillow
+          python -m playwright install chromium
+      - name: Render exact source-visible frontage sections and broad public lanes
+        shell: pwsh
+        env:
+          PYTHONUTF8: '1'
+          LABEL: ${{ matrix.label }}
+          FOLDER: ${{ matrix.folder }}
+        run: |
+          @'
+          import json,os,sys,math,time,http.server,threading,mimetypes,base64,io,hashlib
+          from pathlib import Path
+          from PIL import Image,ImageDraw
+          from playwright.sync_api import sync_playwright
+          sys.stdout.reconfigure(encoding='utf-8',errors='replace')
+          mimetypes.add_type('text/javascript','.mjs');mimetypes.add_type('text/javascript','.js')
+          class Q(http.server.SimpleHTTPRequestHandler):
+              def log_message(self,*args): pass
+          srv=http.server.ThreadingHTTPServer(('127.0.0.1',0),Q);threading.Thread(target=srv.serve_forever,daemon=True).start()
+          D=Path('mode-visual');D.mkdir()
+          poses=[('centre-market', 18.15, 24.1, 3.141592653589793, 0.06), ('west-lane', -41.0, 35.0, 0.0, 0.03), ('north-lane-1', -29.0, -94.19999999999999, 3.141592653589793, -0.11), ('north-lane-2', -37.4, -105.4, 3.141592653589793, -0.11), ('north-lane-3', -29.4, -102.19999999999999, 3.141592653589793, -0.11), ('north-lane-4', 37.400000000000006, -131.8, 0.0, -0.11), ('north-lane-5', -1.0, -88.6, -2.356194490192345, -0.11), ('north-lane-6', 20.200000000000003, -130.2, 0.0, -0.11), ('frontage-0-kyoh_data_data72__46', -37.34999969229102, -122.50882316446479, -2.6493426156700974, -0.27742470483642956), ('frontage-1-kyoh_data_data72__74', -37.64999969676137, -123.84999965503812, 2.109614940628362, -0.3690030467056226), ('frontage-2-kyoh_data_data72__74', -37.34999969229102, -119.38529370615588, 1.4985431296551792, -0.4210760853087341), ('frontage-3-kyoh_data_data71__46', 3.5900009177625183, -93.18999919816852, 2.314876711733246, -0.5248306754401665), ('frontage-5-kyoh_data_data72__16', -27.34999954327941, -103.54999935254455, -0.9899548513843505, -0.18657253552127065), ('frontage-6-kyoh_data_data72__113', -29.549999576061964, -87.44999911263585, -1.3640783975212674, -0.19965961874322596), ('frontage-7-kyoh_data_data72__74', -37.34999969229102, -117.28529367486344, 1.6847210329294016, -0.4290123390626619), ('frontage-10-kyoh_data_data71__110', 37.35000142082572, -135.0166664881011, 1.591384555762238, -0.4930200626715176), ('frontage-11-kyoh_data_data71__110', 37.35000142082572, -128.24999972060323, 0.4828599947374479, -0.13945703229894676), ('frontage-13-kyoh_data_data72__16', -29.34166623962422, -110.50833278956513, -0.15619210461005203, -0.18389024944138413), ('frontage-14-kyoh_data_data71__110', 36.070001401752236, -126.96999970152974, 0.9210771758456013, -0.17378216191091742), ('frontage-15-kyoh_data_data72__113', -29.304166239065427, -101.32083265266071, -1.5348278704653242, -0.19921076133662038), ('frontage-16-kyoh_data_data71__21', 20.250001166015863, -137.37499985657632, -2.6503593242138814, -0.3399939594035279), ('frontage-19-kyoh_data_data71__46', 1.4600008860230442, -91.05999916642904, -1.7406685595096507, -0.2556729481308301), ('frontage-21-kyoh_data_data71__110', 20.206251165363938, -133.1874997941777, 1.5340644361244196, -0.40988911447578286), ('frontage-22-kyoh_data_data72__74', -29.349999573081732, -112.64999948814511, -1.285400374263603, -0.1528824194524808)]
+          errors=[];http=[];res=[]
+          with sync_playwright() as p:
+              b=p.chromium.launch(headless=True,args=['--use-gl=angle','--use-angle=d3d11-warp','--ignore-gpu-blocklist'])
+              page=b.new_page(viewport={'width':800,'height':500})
+              page.add_init_script("window.__loss=[];document.addEventListener('webglcontextlost',e=>window.__loss.push('lost'),true);")
+              page.on('pageerror',lambda e:errors.append(str(e)))
+              page.on('console',lambda m:errors.append(m.text) if m.type=='error' else None)
+              page.on('response',lambda r:http.append((r.status,r.url)) if r.status>=400 else None)
+              page.goto(f'http://127.0.0.1:{srv.server_port}/'+os.environ['FOLDER']+'?qa=1',wait_until='domcontentloaded',timeout=60000)
+              begin=time.monotonic()
+              while time.monotonic()-begin<260:
+                  ready=page.evaluate("""()=>({body:document.body.innerText.slice(0,1600),button:document.querySelector('#start')?.textContent,disabled:document.querySelector('#start')?.disabled,ready:!!window.YomichiQA})""")
+                  print('BOOT_STATUS',json.dumps(ready,ensure_ascii=False), 'errors',json.dumps(errors[-5:],ensure_ascii=False),'http',json.dumps(http[-6:]),flush=True)
+                  if ready['ready'] and not ready['disabled'] and 'Начать прогулку' in ready['button']:break
+                  if ready['button'] and ('Повторить' in ready['button'] or 'Не удалось' in ready['body']):raise AssertionError(ready)
+                  if errors or http:raise AssertionError((ready,errors,http))
+                  page.wait_for_timeout(5000)
+              else:raise AssertionError(('boot timeout',ready,errors,http))
+              page.locator('#start').click(timeout=120000);page.wait_for_timeout(2000)
+              a=page.evaluate('YomichiQA.state()');page.keyboard.down('w');page.wait_for_timeout(3000);page.keyboard.up('w');c=page.evaluate('YomichiQA.state()')
+              assert c['playing'] and math.hypot(c['x']-a['x'],c['z']-a['z'])>.05
+              page.keyboard.press('Escape');page.wait_for_timeout(300)
+              sheet=Image.new('RGB',(1200,270*math.ceil(len(poses)/3)));draw=ImageDraw.Draw(sheet)
+              for i,(name,x,z,yaw,pitch) in enumerate(poses):
+                  # naturalPose uses exact physical ground, no lockExposure, normal exposure metering.
+                  q=page.evaluate("([x,z,y,p,night])=>{if(night)YomichiQA.naturalPose(x,z,y,p);else YomichiQA.pose(x,z,y,p);return {png:YomichiQA.capture(),state:YomichiQA.state(),eye:YomichiQA.eye()}}",[x,z,yaw,pitch,os.environ['LABEL']=='night'])
+                  data=base64.b64decode(q['png'].split(',')[1]);(D/(name+'.png')).write_bytes(data)
+                  im=Image.open(io.BytesIO(data)).convert('RGB');im.thumbnail((400,250));xx=(i%3)*400;yy=(i//3)*270;sheet.paste(im,(xx,yy));draw.text((xx+4,yy+251),name,fill=(255,255,255));res.append({'pose':name,'state':q['state'],'eye':q['eye'],'sha256':hashlib.sha256(data).hexdigest()})
+                  print('NIGHT_POSE',name,flush=True)
+              g=page.evaluate("()=>{const g=document.querySelector('#world').getContext('webgl2'),e=g.getExtension('WEBGL_debug_renderer_info');return {error:g.getError(),lost:g.isContextLost(),renderer:g.getParameter(e.UNMASKED_RENDERER_WEBGL)}}")
+              assert not errors and not http and not page.evaluate('window.__loss') and g['error']==0 and not g['lost'] and 'Direct3D11' in g['renderer']
+              report={'label':os.environ['LABEL'],'views':res,'errors':errors,'httpErrors':http,'contextLoss':page.evaluate('window.__loss'),'gl':g}
+              (D/'report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2,default=str),encoding='utf8');sheet.save(D/'sheet.jpg',quality=82)
+              raw=base64.b64encode((D/'sheet.jpg').read_bytes()).decode()
+              for k in range(0,len(raw),8000):print('NIGHT_SHEET_PART',k//8000,raw[k:k+8000],flush=True)
+              print('NIGHT_RESULT',json.dumps({'label':report['label'],'views':len(res),'gl':g,'sheetSHA256':hashlib.sha256((D/'sheet.jpg').read_bytes()).hexdigest()}),flush=True)
+              b.close()
+          srv.shutdown()
+          '@ | Set-Content -Encoding UTF8 night_visual.py
+          python -u night_visual.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r46-mode-${{ matrix.label }}
+          path: mode-visual
