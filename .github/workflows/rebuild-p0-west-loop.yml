@@ -1,0 +1,68 @@
+name: P0 actual west return loop (Windows WARP)
+on:
+  push:
+    branches: [next/rebuild-work-20270102]
+    paths:
+      - 'rebuild-next/tests/run_west_loop_view.py'
+      - 'rebuild-next/tests/run_west_loop_route.py'
+      - '.github/workflows/rebuild-p0-west-loop.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  west-loop:
+    strategy:
+      fail-fast: false
+      matrix:
+        test: [view, route]
+    runs-on: windows-latest
+    timeout-minutes: 55
+    steps:
+      - shell: pwsh
+        run: git config --global core.autocrlf false
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+      - uses: actions/download-artifact@v4
+        with:
+          name: rebuild-p0-west-lane
+          run-id: 53324773560
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: exact-west-source
+      - uses: actions/download-artifact@v4
+        with:
+          name: rebuild-p0-west-loop-source
+          run-id: 53327132443
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: exact-loop-source
+      - uses: actions/download-artifact@v4
+        with:
+          name: rebuild-p0-west-yards
+          run-id: 53326579490
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: exact-yard-source
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - shell: pwsh
+        env:
+          PYTHONUTF8: '1'
+        run: |
+          python -m pip install numpy playwright==1.66.1
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python -m playwright install chromium
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python rebuild-next/compile_slice.py . --out generated/aki-slice
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          New-Item -ItemType Directory -Path generated/aki-slice/art -Force | Out-Null
+          Copy-Item exact-west-source/generated/aki-slice/art/west-lane* generated/aki-slice/art -Force
+          if ((Get-FileHash generated/aki-slice/art/west-lane.glb.gz -Algorithm SHA256).Hash.ToLower() -ne "b4fe8f45e65bd4d7b48c3b78ddda537927de27e2ec0e15a5248115643ccbba6e") { throw "Exact west artifact mismatch" }
+          Copy-Item exact-loop-source/west-loop* generated/aki-slice/art -Force
+          Copy-Item exact-yard-source/generated/aki-slice/art/west-yards* generated/aki-slice/art -Force
+          python -u rebuild-next/tests/run_west_loop_${{ matrix.test }}.py
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rebuild-p0-west-loop-${{ matrix.test }}
+          path: west-loop-${{ matrix.test }}-receipt
