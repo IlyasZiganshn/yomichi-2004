@@ -14984,6 +14984,21 @@
         1.4314789503457506
       ],
       "yaw": 0.814824900950264
+    },
+    {
+      "landmark": "R55 real source Poly Haven grass tuft local growth on 27 actual soil beds",
+      "model": "nature-r55-real-grass-beds",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "yaw": 0
     }
   ],
   "models": [
@@ -16405,6 +16420,14 @@
       "sourceSha256": "cc54de1cc332ccc503932bfbdd83ac8a82f9967f9c4ea6a2d91e66e35ebc9c33",
       "transferBytes": 240041,
       "url": "../../imports/infra/r47-allotment-stakes-and-cord.glb.gz?v=r47source"
+    },
+    {
+      "adaptedSourceSha256": "eb167ec701d760c2a3009db2de507827c0ba951d2a15e254171433f202083a86",
+      "decodedBytes": 4142852,
+      "id": "nature-r55-real-grass-beds",
+      "sourceSha256": "eb167ec701d760c2a3009db2de507827c0ba951d2a15e254171433f202083a86",
+      "transferBytes": 2528592,
+      "url": "../../imports/nature/r55-real-grass-beds.glb.gz?v=r55source"
     }
   ],
   "replacedShadowAreas": [
