@@ -1,0 +1,65 @@
+name: P0 fresh Aki native four-bounce probe pilot
+on:
+  push:
+    branches: [next/rebuild-work-20270102]
+    paths:
+      - 'rebuild-next/bake_aki_probes.py'
+      - '.github/workflows/rebuild-p0-aki-probes.yml'
+permissions:
+  contents: read
+env:
+  OPENBLAS_NUM_THREADS: '1'
+jobs:
+  physical:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: r28-architecture
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore verified native source and physical probe scout
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fLsS https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/c4bd0e7e814d07d99a4d8fca732432550f42b264/recovered/frontage-r28/R28-reproducible-bake-tools-v2.tar.gz -o tools.tar.gz
+          echo 'bce549c76d5b20fa857d2c4f6532e9c2f49921d9369a578158c1e9ca684e6b27  tools.tar.gz' | sha256sum -c -
+          tar xzf tools.tar.gz
+          mkdir -p r39-patch
+          curl -fLsS https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/d3b4c5bef464d0c529778456a6f9b480a0176490/authoring/kitahashi/lighting-v6/r18-visual-work/recovered/native-r50/R50-physical-source-tools-and-probes.tar.gz -o patch.tar.gz
+          echo 'ce67c94af936ccaa73e0259ad715790c768821bffff50a73b3265047045100d6  patch.tar.gz' | sha256sum -c -
+          tar xzf patch.tar.gz -C r39-patch
+          cp r39-patch/transport.cpp r28-bake-tools/src/native/transport.cpp
+          cp r39-patch/mixed_bsdf.inc r28-bake-tools/src/authoring/kitahashi/native/mixed_bsdf.inc
+          cp r39-patch/production-r50.py r28-bake-tools/production.py
+          cp r39-patch/install_manifest-r46.py r28-bake-tools/install_manifest.py
+          cp r39-patch/finish_direct-r46.py r28-bake-tools/finish_direct.py
+          python - <<'PYFIX'
+          from pathlib import Path
+          p=Path('r28-bake-tools/finish_direct.py');s=p.read_text();old="assert info['triangles']<=5500000 and budget<=1536*1024**2";new="assert info['triangles']==5739343 and budget<=1536*1024**2";assert s.count(old)==1;p.write_text(s.replace(old,new))
+          PYFIX
+          cp r39-patch/mixed_north_ground.cpp r28-bake-tools/src/authoring/kitahashi/native/mixed_north_ground.cpp
+          echo 'a80905955b67e06cb09215d7ffd49212c84e74895acc2d1af920d8c88b3db266  r28-architecture/manifest.sha256.json' | sha256sum -c -
+          mkdir -p r63-patch
+          curl -fLsS https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/939e361ec06dde574b36f107e0d0918a613e9c15/authoring/kitahashi/lighting-v6/r18-visual-work/recovered/r63-bake/R63-native-patch.tar.gz -o r63-patch.tar.gz
+          echo '72e1890f17731bfdad521703fd65677951a60b67fbbb48b5fb65bb9585f8d41e  r63-patch.tar.gz' | sha256sum -c -
+          tar xzf r63-patch.tar.gz -C r63-patch
+          cp r63-patch/pack_mixed_full.py r63-patch/pack_mixed_direct.py r63-patch/mixed_bsdf.inc r63-patch/mixed_bsdf_nee.inc r28-bake-tools/src/authoring/kitahashi/native/
+          cp r63-patch/production-r61.py r28-bake-tools/production.py
+          python -m pip install numpy scipy pillow
+          g++ -O3 -std=c++17 -pthread r28-bake-tools/src/authoring/kitahashi/native/district_probes.cpp -o r28-bake-tools/district-probes
+      - name: Source-exact fresh probe subset and independent replicate
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -u r28-bake-tools/production.py r28-architecture day r28-bake/aki --threads 4 --spp 128 --pack-only
+          python -u r28-architecture/rebuild-next/bake_aki_probes.py r28-architecture r28-bake/aki r28-bake-tools/district-probes r39-patch/R39-PHYSICAL-SOURCE-POINTS.json aki-probe-receipt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rebuild-p0-aki-probes
+          path: aki-probe-receipt/

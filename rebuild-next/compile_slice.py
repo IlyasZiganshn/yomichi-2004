@@ -20,7 +20,7 @@ def sky_irradiance_sh(raw):
     basis=np.stack([np.ones_like(x)*.2820947918,.4886025119*y,.4886025119*z,.4886025119*x,1.0925484306*x*y,1.0925484306*y*z,.3153915653*(3*z*z-1),1.0925484306*x*z,.5462742153*(x*x-y*y)],axis=-1)
     c=np.einsum('hwk,hwc->kc',basis,a)*(2*np.pi/(48*96))
     c*=np.array([np.pi]+[2*np.pi/3]*3+[np.pi/4]*5)[:,None]
-    return c.tolist()
+    return c.round(10).tolist()
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('root',type=Path);p.add_argument('--out',required=True,type=Path);a=p.parse_args()
     raw=(a.root/'manifest.sha256.json').read_bytes();require(digest(raw)==SOURCE_MANIFEST,'Wrong source manifest')

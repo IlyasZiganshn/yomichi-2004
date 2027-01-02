@@ -43,7 +43,8 @@ export async function openSlice(canvas,notify){
  }
  const nativeVA=gl.createVertexArray(),nb=gl.createBuffer();gl.bindVertexArray(nativeVA);gl.bindBuffer(gl.ARRAY_BUFFER,nb);gl.bufferData(gl.ARRAY_BUFFER,geo,gl.STATIC_DRAW);
  for(const [i,n,t,norm,o] of [[0,3,gl.FLOAT,false,0],[1,4,gl.BYTE,true,12],[2,2,gl.FLOAT,false,16],[3,4,gl.UNSIGNED_BYTE,true,24]]){gl.enableVertexAttribArray(i);gl.vertexAttribPointer(i,n,t,norm,28,o)}gl.bindVertexArray(null);
- const native=packets(gl,geo,world.tris,nativeVA,field,exclude);
+ const nativeWire=geo.byteOffset===0&&geo.byteLength===geo.buffer.byteLength?geo.buffer:geo.buffer.slice(geo.byteOffset,geo.byteOffset+geo.byteLength);
+ const native=packets(gl,nativeWire,world.tris,nativeVA,field,exclude);
  const skyMeta=json(await exact('sky-display.json')),skyData=await unzip(await exact(skyMeta.bin));req(skyData.byteLength===skyMeta.width*skyMeta.height*8,'Sky display ABI mismatch');const sky=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,sky);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA16F,skyMeta.width,skyMeta.height,0,gl.RGBA,gl.HALF_FLOAT,new Uint16Array(skyData.buffer,skyData.byteOffset,skyData.byteLength/2));gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.REPEAT);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
  const registry=json(await exact('imports/glass-registry.json'));req(await sha(await exact('imports/glass-registry.json'))===placements.glassRegistry.sha256,'Glass source mismatch');
  const precalc=json(await unzip(await exact('imports/visibility-index-r16.json.gz'))).models;

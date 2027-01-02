@@ -1,0 +1,28 @@
+{
+  "workflow": 53299138622,
+  "artifact": 18465728353,
+  "commit": "c41661837764c84f61bae0e02aae4792da5c8fef",
+  "reportSHA256": "1514f9c6239c64ff4b476a270ae484cbf00ae5e6a17fe846065b7b2f49f1ebc4",
+  "screenshotSHA256": "b952a90f945c8236d1039d010f86d56ba98e96996c7de39ed150215819a51247",
+  "receipt": {
+    "status": "PASS",
+    "scope": "Actual YGT1 terrain cell upload and source albedo draw only; no shadows, GI, game or hardware performance claim",
+    "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "glError": 0,
+    "cells": 16,
+    "triangleCount": 7111,
+    "baseColorTextures": 5,
+    "sourceMaterialCount": 5,
+    "vertexBytes": 1023984,
+    "indexBytes": 85332,
+    "nonBackgroundPixels": 407990,
+    "quantizedColors": 118,
+    "sourceManifest": "a80905955b67e06cb09215d7ffd49212c84e74895acc2d1af920d8c88b3db266",
+    "sourceModel": "71d7e25a847468377ef3c57c79437ed63123120867f76284a91ab6b9783079b1",
+    "pageErrors": [],
+    "httpErrors": [],
+    "console": [],
+    "environment": "Windows software WARP requested, no gameplay/hardware FPS claim"
+  },
+  "scope": "actual GPU pipeline source material draw on software WARP, not game or visual quality acceptance"
+}
