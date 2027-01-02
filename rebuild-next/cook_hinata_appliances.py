@@ -136,8 +136,8 @@ class Mesh:
         self.ring(5,[(-.038,.219),(-.022,.214),(.015,.216),(.038,.211),(.073,.211)])
         self.drum()
         # One curved thin glass surface; visibly transparent, not fake opaque disk.
-        self.ring(11,[(-.034,.219),(-.022,.188),(.002,.135),(.018,.07)])
-        self.disk(11,.018,.07,.398,0)
+        self.ring(11,[(-.034,.219),(-.022,.188),(.002,.135),(.018,.07)],radial=lambda a,b:(-1,0,0))
+        self.disk(11,.018,.07,.398,0,segments=96)
         # Mechanical door latch, screws, coin acceptor, simple pre-2004 timer.
         self.box(7,-.055,-.032,.34,.46,.218,.257)
         self.box(3,-.082,-.056,.345,.455,.23,.251)

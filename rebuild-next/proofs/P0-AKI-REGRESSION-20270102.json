@@ -1,0 +1,505 @@
+{
+  "scope": "Actual first-person internal direct/sky-only slice, WARP, not final; no physical hardware FPS claim",
+  "bootSeconds": 8.78200000000001,
+  "bootStatus": "\u0423\u043b\u0438\u0446\u0430 \u0437\u0430\u0433\u0440\u0443\u0436\u0435\u043d\u0430. \u0412\u043d\u0443\u0442\u0440\u0435\u043d\u043d\u044f\u044f \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0430 \u043f\u0440\u044f\u043c\u043e\u0433\u043e \u0441\u0432\u0435\u0442\u0430.",
+  "before": {
+    "x": -0.28,
+    "y": 1.605,
+    "z": 14.15,
+    "yaw": 0.035,
+    "pitch": 0.051,
+    "playing": true,
+    "walking": 0,
+    "frames": 5,
+    "ready": true,
+    "stats": {
+      "artCandidate": null,
+      "artTriangles": 0,
+      "removedLegacyFaces": 0,
+      "sourceTriangles": 2574443,
+      "sourceModels": 121,
+      "placements": 344,
+      "shadowMode": 1,
+      "pilotEnabled": 0,
+      "pilotRawSHA256": "59f06e216a66e95e5fb2ce3fe53d0a747065306b881a170f2d7c8def62ab105f",
+      "terrainCells": 217,
+      "shadowDraw": {
+        "triangles": 2677818,
+        "drawCalls": 1378
+      },
+      "last": {
+        "triangles": 1499943,
+        "drawCalls": 780
+      },
+      "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "glError": 0,
+      "contextLost": false,
+      "sourceManifest": "a80905955b67e06cb09215d7ffd49212c84e74895acc2d1af920d8c88b3db266",
+      "lighting": "direct solar shadow + unoccluded sky SH; no bounced GI"
+    }
+  },
+  "startShadowComparison": [
+    {
+      "x": -0.28,
+      "y": 1.605,
+      "z": 14.15,
+      "yaw": 0.035,
+      "pitch": 0.051,
+      "playing": true,
+      "walking": 0,
+      "frames": 22,
+      "ready": true,
+      "stats": {
+        "artCandidate": null,
+        "artTriangles": 0,
+        "removedLegacyFaces": 0,
+        "sourceTriangles": 2574443,
+        "sourceModels": 121,
+        "placements": 344,
+        "shadowMode": 0,
+        "pilotEnabled": 0,
+        "pilotRawSHA256": "59f06e216a66e95e5fb2ce3fe53d0a747065306b881a170f2d7c8def62ab105f",
+        "terrainCells": 217,
+        "shadowDraw": {
+          "triangles": 2677818,
+          "drawCalls": 1378
+        },
+        "last": {
+          "triangles": 1499943,
+          "drawCalls": 780
+        },
+        "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "glError": 0,
+        "contextLost": false,
+        "sourceManifest": "a80905955b67e06cb09215d7ffd49212c84e74895acc2d1af920d8c88b3db266",
+        "lighting": "direct solar shadow + unoccluded sky SH; no bounced GI"
+      }
+    },
+    {
+      "x": -0.28,
+      "y": 1.605,
+      "z": 14.15,
+      "yaw": 0.035,
+      "pitch": 0.051,
+      "playing": true,
+      "walking": 0,
+      "frames": 42,
+      "ready": true,
+      "stats": {
+        "artCandidate": null,
+        "artTriangles": 0,
+        "removedLegacyFaces": 0,
+        "sourceTriangles": 2574443,
+        "sourceModels": 121,
+        "placements": 344,
+        "shadowMode": 1,
+        "pilotEnabled": 0,
+        "pilotRawSHA256": "59f06e216a66e95e5fb2ce3fe53d0a747065306b881a170f2d7c8def62ab105f",
+        "terrainCells": 217,
+        "shadowDraw": {
+          "triangles": 2677818,
+          "drawCalls": 1378
+        },
+        "last": {
+          "triangles": 1499943,
+          "drawCalls": 780
+        },
+        "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "glError": 0,
+        "contextLost": false,
+        "sourceManifest": "a80905955b67e06cb09215d7ffd49212c84e74895acc2d1af920d8c88b3db266",
+        "lighting": "direct solar shadow + unoccluded sky SH; no bounced GI"
+      }
+    },
+    {
+      "x": -0.28,
+      "y": 1.605,
+      "z": 14.15,
+      "yaw": 0.035,
+      "pitch": 0.051,
+      "playing": true,
+      "walking": 0,
+      "frames": 62,
+      "ready": true,
+      "stats": {
+        "artCandidate": null,
+        "artTriangles": 0,
+        "removedLegacyFaces": 0,
+        "sourceTriangles": 2574443,
+        "sourceModels": 121,
+        "placements": 344,
+        "shadowMode": 2,
+        "pilotEnabled": 0,
+        "pilotRawSHA256": "59f06e216a66e95e5fb2ce3fe53d0a747065306b881a170f2d7c8def62ab105f",
+        "terrainCells": 217,
+        "shadowDraw": {
+          "triangles": 2677818,
+          "drawCalls": 1378
+        },
+        "last": {
+          "triangles": 1499943,
+          "drawCalls": 780
+        },
+        "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "glError": 0,
+        "contextLost": false,
+        "sourceManifest": "a80905955b67e06cb09215d7ffd49212c84e74895acc2d1af920d8c88b3db266",
+        "lighting": "direct solar shadow + unoccluded sky SH; no bounced GI"
+      }
+    }
+  ],
+  "startGIComparison": [
+    {
+      "x": -0.28,
+      "y": 1.605,
+      "z": 14.15,
+      "yaw": 0.035,
+      "pitch": 0.051,
+      "playing": true,
+      "walking": 0,
+      "frames": 83,
+      "ready": true,
+      "stats": {
+        "artCandidate": null,
+        "artTriangles": 0,
+        "removedLegacyFaces": 0,
+        "sourceTriangles": 2574443,
+        "sourceModels": 121,
+        "placements": 344,
+        "shadowMode": 1,
+        "pilotEnabled": 0,
+        "pilotRawSHA256": "59f06e216a66e95e5fb2ce3fe53d0a747065306b881a170f2d7c8def62ab105f",
+        "terrainCells": 217,
+        "shadowDraw": {
+          "triangles": 2677818,
+          "drawCalls": 1378
+        },
+        "last": {
+          "triangles": 1499943,
+          "drawCalls": 780
+        },
+        "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "glError": 0,
+        "contextLost": false,
+        "sourceManifest": "a80905955b67e06cb09215d7ffd49212c84e74895acc2d1af920d8c88b3db266",
+        "lighting": "direct solar shadow + unoccluded sky SH; no bounced GI"
+      }
+    },
+    {
+      "x": -0.28,
+      "y": 1.605,
+      "z": 14.15,
+      "yaw": 0.035,
+      "pitch": 0.051,
+      "playing": true,
+      "walking": 0,
+      "frames": 102,
+      "ready": true,
+      "stats": {
+        "artCandidate": null,
+        "artTriangles": 0,
+        "removedLegacyFaces": 0,
+        "sourceTriangles": 2574443,
+        "sourceModels": 121,
+        "placements": 344,
+        "shadowMode": 1,
+        "pilotEnabled": 1,
+        "pilotRawSHA256": "59f06e216a66e95e5fb2ce3fe53d0a747065306b881a170f2d7c8def62ab105f",
+        "terrainCells": 217,
+        "shadowDraw": {
+          "triangles": 2677818,
+          "drawCalls": 1378
+        },
+        "last": {
+          "triangles": 1499943,
+          "drawCalls": 780
+        },
+        "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "glError": 0,
+        "contextLost": false,
+        "sourceManifest": "a80905955b67e06cb09215d7ffd49212c84e74895acc2d1af920d8c88b3db266",
+        "lighting": "direct solar shadow + fresh source probe range-gated pilot (not receiver acceptance)"
+      }
+    }
+  ],
+  "after": {
+    "x": 0.2530790474711818,
+    "y": 1.605,
+    "z": -1.074610164229013,
+    "yaw": 0.035,
+    "pitch": 0.051,
+    "playing": true,
+    "walking": 15.233939999999937,
+    "frames": 194,
+    "ready": true,
+    "stats": {
+      "artCandidate": null,
+      "artTriangles": 0,
+      "removedLegacyFaces": 0,
+      "sourceTriangles": 2574443,
+      "sourceModels": 121,
+      "placements": 344,
+      "shadowMode": 1,
+      "pilotEnabled": 0,
+      "pilotRawSHA256": "59f06e216a66e95e5fb2ce3fe53d0a747065306b881a170f2d7c8def62ab105f",
+      "terrainCells": 217,
+      "shadowDraw": {
+        "triangles": 2677818,
+        "drawCalls": 1378
+      },
+      "last": {
+        "triangles": 964618,
+        "drawCalls": 546
+      },
+      "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "glError": 0,
+      "contextLost": false,
+      "sourceManifest": "a80905955b67e06cb09215d7ffd49212c84e74895acc2d1af920d8c88b3db266",
+      "lighting": "direct solar shadow + unoccluded sky SH; no bounced GI"
+    }
+  },
+  "afterShadowComparison": [
+    {
+      "x": 0.2530790474711818,
+      "y": 1.605,
+      "z": -1.074610164229013,
+      "yaw": 0.035,
+      "pitch": 0.051,
+      "playing": true,
+      "walking": 15.233939999999937,
+      "frames": 237,
+      "ready": true,
+      "stats": {
+        "artCandidate": null,
+        "artTriangles": 0,
+        "removedLegacyFaces": 0,
+        "sourceTriangles": 2574443,
+        "sourceModels": 121,
+        "placements": 344,
+        "shadowMode": 0,
+        "pilotEnabled": 0,
+        "pilotRawSHA256": "59f06e216a66e95e5fb2ce3fe53d0a747065306b881a170f2d7c8def62ab105f",
+        "terrainCells": 217,
+        "shadowDraw": {
+          "triangles": 2677818,
+          "drawCalls": 1378
+        },
+        "last": {
+          "triangles": 964618,
+          "drawCalls": 546
+        },
+        "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "glError": 0,
+        "contextLost": false,
+        "sourceManifest": "a80905955b67e06cb09215d7ffd49212c84e74895acc2d1af920d8c88b3db266",
+        "lighting": "direct solar shadow + unoccluded sky SH; no bounced GI"
+      }
+    },
+    {
+      "x": 0.2530790474711818,
+      "y": 1.605,
+      "z": -1.074610164229013,
+      "yaw": 0.035,
+      "pitch": 0.051,
+      "playing": true,
+      "walking": 15.233939999999937,
+      "frames": 258,
+      "ready": true,
+      "stats": {
+        "artCandidate": null,
+        "artTriangles": 0,
+        "removedLegacyFaces": 0,
+        "sourceTriangles": 2574443,
+        "sourceModels": 121,
+        "placements": 344,
+        "shadowMode": 1,
+        "pilotEnabled": 0,
+        "pilotRawSHA256": "59f06e216a66e95e5fb2ce3fe53d0a747065306b881a170f2d7c8def62ab105f",
+        "terrainCells": 217,
+        "shadowDraw": {
+          "triangles": 2677818,
+          "drawCalls": 1378
+        },
+        "last": {
+          "triangles": 964618,
+          "drawCalls": 546
+        },
+        "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "glError": 0,
+        "contextLost": false,
+        "sourceManifest": "a80905955b67e06cb09215d7ffd49212c84e74895acc2d1af920d8c88b3db266",
+        "lighting": "direct solar shadow + unoccluded sky SH; no bounced GI"
+      }
+    },
+    {
+      "x": 0.2530790474711818,
+      "y": 1.605,
+      "z": -1.074610164229013,
+      "yaw": 0.035,
+      "pitch": 0.051,
+      "playing": true,
+      "walking": 15.233939999999937,
+      "frames": 279,
+      "ready": true,
+      "stats": {
+        "artCandidate": null,
+        "artTriangles": 0,
+        "removedLegacyFaces": 0,
+        "sourceTriangles": 2574443,
+        "sourceModels": 121,
+        "placements": 344,
+        "shadowMode": 2,
+        "pilotEnabled": 0,
+        "pilotRawSHA256": "59f06e216a66e95e5fb2ce3fe53d0a747065306b881a170f2d7c8def62ab105f",
+        "terrainCells": 217,
+        "shadowDraw": {
+          "triangles": 2677818,
+          "drawCalls": 1378
+        },
+        "last": {
+          "triangles": 964618,
+          "drawCalls": 546
+        },
+        "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "glError": 0,
+        "contextLost": false,
+        "sourceManifest": "a80905955b67e06cb09215d7ffd49212c84e74895acc2d1af920d8c88b3db266",
+        "lighting": "direct solar shadow + unoccluded sky SH; no bounced GI"
+      }
+    }
+  ],
+  "afterGIComparison": [
+    {
+      "x": 0.2530790474711818,
+      "y": 1.605,
+      "z": -1.074610164229013,
+      "yaw": 0.035,
+      "pitch": 0.051,
+      "playing": true,
+      "walking": 15.233939999999937,
+      "frames": 303,
+      "ready": true,
+      "stats": {
+        "artCandidate": null,
+        "artTriangles": 0,
+        "removedLegacyFaces": 0,
+        "sourceTriangles": 2574443,
+        "sourceModels": 121,
+        "placements": 344,
+        "shadowMode": 1,
+        "pilotEnabled": 0,
+        "pilotRawSHA256": "59f06e216a66e95e5fb2ce3fe53d0a747065306b881a170f2d7c8def62ab105f",
+        "terrainCells": 217,
+        "shadowDraw": {
+          "triangles": 2677818,
+          "drawCalls": 1378
+        },
+        "last": {
+          "triangles": 964618,
+          "drawCalls": 546
+        },
+        "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "glError": 0,
+        "contextLost": false,
+        "sourceManifest": "a80905955b67e06cb09215d7ffd49212c84e74895acc2d1af920d8c88b3db266",
+        "lighting": "direct solar shadow + unoccluded sky SH; no bounced GI"
+      }
+    },
+    {
+      "x": 0.2530790474711818,
+      "y": 1.605,
+      "z": -1.074610164229013,
+      "yaw": 0.035,
+      "pitch": 0.051,
+      "playing": true,
+      "walking": 15.233939999999937,
+      "frames": 324,
+      "ready": true,
+      "stats": {
+        "artCandidate": null,
+        "artTriangles": 0,
+        "removedLegacyFaces": 0,
+        "sourceTriangles": 2574443,
+        "sourceModels": 121,
+        "placements": 344,
+        "shadowMode": 1,
+        "pilotEnabled": 1,
+        "pilotRawSHA256": "59f06e216a66e95e5fb2ce3fe53d0a747065306b881a170f2d7c8def62ab105f",
+        "terrainCells": 217,
+        "shadowDraw": {
+          "triangles": 2677818,
+          "drawCalls": 1378
+        },
+        "last": {
+          "triangles": 964618,
+          "drawCalls": 546
+        },
+        "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "glError": 0,
+        "contextLost": false,
+        "sourceManifest": "a80905955b67e06cb09215d7ffd49212c84e74895acc2d1af920d8c88b3db266",
+        "lighting": "direct solar shadow + fresh source probe range-gated pilot (not receiver acceptance)"
+      }
+    }
+  ],
+  "movementM": 15.23393999999994,
+  "turn": {
+    "x": 0.2530790474711818,
+    "y": 1.605,
+    "z": -1.074610164229013,
+    "yaw": 2.1598999999999866,
+    "pitch": 0.051,
+    "playing": true,
+    "walking": 15.233939999999937,
+    "frames": 340,
+    "ready": true,
+    "stats": {
+      "artCandidate": null,
+      "artTriangles": 0,
+      "removedLegacyFaces": 0,
+      "sourceTriangles": 2574443,
+      "sourceModels": 121,
+      "placements": 344,
+      "shadowMode": 1,
+      "pilotEnabled": 0,
+      "pilotRawSHA256": "59f06e216a66e95e5fb2ce3fe53d0a747065306b881a170f2d7c8def62ab105f",
+      "terrainCells": 217,
+      "shadowDraw": {
+        "triangles": 2677818,
+        "drawCalls": 1378
+      },
+      "last": {
+        "triangles": 1269698,
+        "drawCalls": 709
+      },
+      "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "glError": 0,
+      "contextLost": false,
+      "sourceManifest": "a80905955b67e06cb09215d7ffd49212c84e74895acc2d1af920d8c88b3db266",
+      "lighting": "direct solar shadow + unoccluded sky SH; no bounced GI"
+    }
+  },
+  "status": "PASS",
+  "pageErrors": [],
+  "httpErrors": [],
+  "console": [],
+  "screenshots": {
+    "after-gi-0.png": "63f83c63bcd7bccd6dc4847dfe8f27183f5bd8d1e2db50eb504e42aa504e73b0",
+    "after-gi-1.png": "f1c8fb8d77f742d30c73c4fb270b718c3c41c2f9dcbb249c54a6f1842c9fbc35",
+    "after-shadow-0.png": "75c80fd01c29c24f28f127e897ddb14d0b0b32283df5f15dd541fb1dc5119a7a",
+    "after-shadow-1.png": "63f83c63bcd7bccd6dc4847dfe8f27183f5bd8d1e2db50eb504e42aa504e73b0",
+    "after-shadow-2.png": "636e5243c66933ca5fdaedf0feef09d63f91884845c323d79c06d2dfcdd7be99",
+    "after-w.png": "63f83c63bcd7bccd6dc4847dfe8f27183f5bd8d1e2db50eb504e42aa504e73b0",
+    "start-gi-0.png": "a54d43ca4f77aeabbc8d060dce1b8186469b25a6699007f1b05f74154cba0593",
+    "start-gi-1.png": "750b430558fcc45d913ff7a33ba1cb80f128e4c6cbee7ca03836e58b18641e0d",
+    "start-shadow-0.png": "60b294f0a148e6b19a9b87f459c5a1e9f1eb8b1001b0f8755911f4abc9b670fa",
+    "start-shadow-1.png": "a54d43ca4f77aeabbc8d060dce1b8186469b25a6699007f1b05f74154cba0593",
+    "start-shadow-2.png": "2c2b3c750290f0ede9518afc9c57c3ea0fde72b56921c241f8527eda362a8c30",
+    "start.png": "a54d43ca4f77aeabbc8d060dce1b8186469b25a6699007f1b05f74154cba0593",
+    "turn.png": "c9302c670052f9b2f8b66b0a493a1e53e1a8d0e104f82561212fce5c8076c221"
+  },
+  "workflowRun": 53301678139,
+  "artifactId": 18467597022,
+  "artifactSHA256": "ab8dd156f4b574263b24132218ebce8fab8961e8e723af72aec8f4d37518ace4",
+  "visualFinding": "Actual ordinary W 15.23m, corrected shadows remain, zero GL/context/HTTP/JS errors. Fresh original-source GI pilot remains diagnostic; not used on art geometry."
+}
