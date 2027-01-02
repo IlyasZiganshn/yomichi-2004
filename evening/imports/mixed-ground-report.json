@@ -1,6 +1,6 @@
 {
-  "geometryDigest": "3860cc90273b8d3365441f4c9edae7fda77068cf9d6a51b972ec47248848056b",
-  "canonicalGeometry": "d8504f97aa2b8ea5beecc2093ec6da3470702fa21374a494e171575cccbc270a",
+  "geometryDigest": "7e0328e198dfc2fcfae679a7d51a3f25f7ffd9de1a16b470b3e42a6c4fe0c62e",
+  "canonicalGeometry": "8fd8227e228775c2fdebf62098be9da8acb66abfd0fb8e02c61f27b585e97c10",
   "lightingProfile": {
     "sourceSHA256": "42f4b040aab6ffb125fbcafba2f50e54dd32bcad717988eb2f908294c0b0fae0",
     "kind": "evening",
@@ -5221,21 +5221,21 @@
     ],
     "projection": "Conservative AABB over every direction in continuous physical solar disk and receiver y[-.30,.8]; only exact original opaque prefix caster geometry, tile1 and tile7 upward discarded per depth shader; static time zero alpha-cutout source layer tiles 8,10,23; no glass suffix. Margin 15mm includes ray bias."
   },
-  "sourceTriangles": 5557659,
-  "models": 166,
-  "instances": 1101,
+  "sourceTriangles": 5588294,
+  "models": 167,
+  "instances": 1102,
   "alphaMapCount": 43,
-  "sourceGeometryBudgetMiB": 1309.354,
-  "rawHash": "243e390d7713b33563d08d4741e79d7f0bc45da7496b13990f2fbabeec06f7ad",
-  "sha256": "e441f68f1b7fb66a12b228657f821277aa511b33efe4efa46825b470efc76a4d",
-  "bytes": 146227,
-  "installedAtlasSHA256": "c2fe617d7ad67bd7c993f1d67a80ab22a0b9d8bccbae326ca0c68626661dd8ed",
-  "installedAtlasRawSHA256": "e47d6c3506adf641cfab1a8441a2d0bb2da683724d4e3bd77c34754768473510",
-  "installedAtlasBytes": 387541,
+  "sourceGeometryBudgetMiB": 1315.813,
+  "rawHash": "cad3180d5677563c2047489e5e94c1bc89fe905054736292f58c1090f861354f",
+  "sha256": "c0a08d0b9d1a907f9761fe1c58e350bbc8f90a1506e56ce6bc0e1e8e926c2f8d",
+  "bytes": 146224,
+  "installedAtlasSHA256": "6ae7a5624ba2566b6a6c6da42eb96f69cd4a9d14d6e58154c7e4a3a042294b0c",
+  "installedAtlasRawSHA256": "86f84a564e6fa28c1a70a38524277282567d9a9c385830342c4b1a5f1d0c179e",
+  "installedAtlasBytes": 387538,
   "installedAtlasABI": "SUN8, 12-byte header then eight RG8 layers; four legacy retained, three fresh core and one fresh exact north source-bound receiver layer",
   "preservedLegacyLayersRawSHA256": "31ebef9878b5b179ae99df7f50a0dc4193f990b620f863172a931b93f603d3b5",
   "preservedLegacyLayersBytes": 7864320,
-  "seconds": 139.0,
+  "seconds": 127.0,
   "threads": 4,
   "counters": {
     "validReceivers": 2929530,
@@ -5286,9 +5286,9 @@
   "previousReferenceMapSHA256": "76a5476d10ce5f95622696f0df865c8852cbb351f46a9f40be0aa76c487d092f",
   "receiverMapDeltaVsReference": [
     {
-      "changedTexels": 31,
+      "changedTexels": 16,
       "changedVisibilityAmongCommonReceivers": 0,
-      "changedReceiverHeight": 31,
+      "changedReceiverHeight": 16,
       "newValid": 0,
       "lostValid": 0,
       "meanAbsoluteVisibilityChangeCommon": 0.0,
@@ -5316,8 +5316,8 @@
       "newFullySunlitCommon": 0
     }
   ],
-  "sourceLockSHA256": "e4a03f25f7bc3f9483a7c1d77a98e4d9861bbf87f33603640e30168d87978318",
-  "captureInputSHA256": "163877d7e4ec34164d152d3f2de130e6d291c79c3e5c94c31dd1d766a719283c",
+  "sourceLockSHA256": "49d7f7741501a595dbfe149a68f05b41ba63fa330e6cf1ec05e647952f10f0e1",
+  "captureInputSHA256": "81e7c51252a8423d572bb31b61c029b3935db4152f1c664593c3431328d457d6",
   "cxxExecutableSHA256": "0923fd4f8c10a11653a9570b844fc9d7005a7e629dad363d767ca32c3b5b0f73",
   "physicalScope": "Full native+placed static source, exact legacy exclusions, conservative edge depth caster selection. Recomputed all three full grids; no stale pixel retention. Separate GI/contact/native other shadow proofs not modified or claimed updated.",
   "northReceiver": {
