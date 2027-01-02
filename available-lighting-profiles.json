@@ -2,7 +2,7 @@
   "default": "day",
   "profiles": [
     {
-      "districtContactSHA256": "f7bfe482bba6d92b360000440ccebde336d4b1c89e8efab237a26b7f251ab18f",
+      "districtContactSHA256": "95061f91abc69ef84a1ec96ece51756417ff426484ccce2181661f84dd4bdfa2",
       "districtGIInputDigest": "89532d199b430cf33df8d3a9f5f57e217627da6946e35f97add97441fe77797c",
       "districtGIReceiptSHA256": "3ccb894698ce3d09d7948f356d030f926a75ba9781dad2685080d226d498ff7d",
       "districtR19Scope": "Exact new model/material indexed source, physical district probe/contact transport; original legacy native non-contact surfaces retained. Direct additional receiver maps rebaked in sunlit modes.",
@@ -12,6 +12,8 @@
       "districtR24Scope": "R22 physically connected 1245m² residential district and 93.82m graded paths, R24 exact original native terrain plane material replacement, source-derived SRTM far relief and mature licensed Japanese tree-line. 236 source-scouted four-bounce probe sites, physical contact transport and three direct-solar receiver regions day/evening. Existing native other legacy noncontact fields retained.",
       "districtR25Scope": "R25 physically reconstructed stairs and four 2003-style condenser units, source verified parcel return, 236 source-scouted four-bounce probes, physical contacts, direct solar day/evening. Native legacy noncontact fields retained.",
       "districtR28Scope": "R28 reconstructed six paired gable roofs, 7200 actual J53A tile profiles, 24 exterior drain runs, three street awnings and two real bamboo reed screens. Fresh four-bounce source probes, contacts and direct solar. Native legacy noncontact fields retained.",
+      "districtR29ChartReceiptSHA256": "600d855cd9a8cbe00e00a513749e10c574cf40288013876f4fada8a10b2bd911",
+      "districtR29Scope": "31 physically traced exterior charts, 136239 independent receivers per mode, previous contact atlas retained exactly. Geometry and optical sources unchanged; no global exposure adjustment.",
       "href": "./",
       "id": "day",
       "localTime": "2004-08-16T14:30:00+09:00",
@@ -22,7 +24,7 @@
       "status": "PASS"
     },
     {
-      "districtContactSHA256": "c802368709e396303d0f15447eda1804f9edd7f9cd01649bdd0433893053370c",
+      "districtContactSHA256": "01ae926376e94cc9f1ea09ea160a74bfc0adae528844a57b2cfc8eb3e7dee5f5",
       "districtGIInputDigest": "31d607806142f15d8b0ae99dc80bf47879c982251f0104faf9ab2f11a2350ebb",
       "districtGIReceiptSHA256": "dfd3e4605d5687afd90e395e818bdc5d0ad2f1eb80d4c78ab4ed3ba2953f4e1a",
       "districtR19Scope": "Exact new model/material indexed source, physical district probe/contact transport; original legacy native non-contact surfaces retained. Direct additional receiver maps rebaked in sunlit modes.",
@@ -32,6 +34,8 @@
       "districtR24Scope": "R22 physically connected 1245m² residential district and 93.82m graded paths, R24 exact original native terrain plane material replacement, source-derived SRTM far relief and mature licensed Japanese tree-line. 236 source-scouted four-bounce probe sites, physical contact transport and three direct-solar receiver regions day/evening. Existing native other legacy noncontact fields retained.",
       "districtR25Scope": "R25 physically reconstructed stairs and four 2003-style condenser units, source verified parcel return, 236 source-scouted four-bounce probes, physical contacts, direct solar day/evening. Native legacy noncontact fields retained.",
       "districtR28Scope": "R28 reconstructed six paired gable roofs, 7200 actual J53A tile profiles, 24 exterior drain runs, three street awnings and two real bamboo reed screens. Fresh four-bounce source probes, contacts and direct solar. Native legacy noncontact fields retained.",
+      "districtR29ChartReceiptSHA256": "f7d41d61fe7d9c27054ff38e026e5cf057ad12ede4622befec21f2e1e2f5ed24",
+      "districtR29Scope": "31 physically traced exterior charts, 136239 independent receivers per mode, previous contact atlas retained exactly. Geometry and optical sources unchanged; no global exposure adjustment.",
       "href": "evening/",
       "id": "evening",
       "localTime": "2004-08-16T18:20:00+09:00",
@@ -42,7 +46,7 @@
       "status": "PASS"
     },
     {
-      "districtContactSHA256": "d3f97991445ad6fe4d7733339ef1badeb1348a47107972f46270838496f65b7a",
+      "districtContactSHA256": "d4f783a54834027bcb123e95abc89b22e3e724a4dfdf8ddf4c6dd04d774d0de2",
       "districtGIInputDigest": "12537a1266db03166acf92b89eec1145cd22cff73ed0bf59c0a0f12d46916462",
       "districtGIReceiptSHA256": "cc92c5d8f66eac356415fca306bdcc7f92d935d8c98825b347033d24b4c4093b",
       "districtR19Scope": "Exact new model/material indexed source, physical district probe/contact transport; original legacy native non-contact surfaces retained. Direct additional receiver maps rebaked in sunlit modes.",
@@ -52,6 +56,8 @@
       "districtR24Scope": "R22 physically connected 1245m² residential district and 93.82m graded paths, R24 exact original native terrain plane material replacement, source-derived SRTM far relief and mature licensed Japanese tree-line. 236 source-scouted four-bounce probe sites, physical contact transport and three direct-solar receiver regions day/evening. Existing native other legacy noncontact fields retained.",
       "districtR25Scope": "R25 physically reconstructed stairs and four 2003-style condenser units, source verified parcel return, 236 source-scouted four-bounce probes, physical contacts, direct solar day/evening. Native legacy noncontact fields retained.",
       "districtR28Scope": "R28 reconstructed six paired gable roofs, 7200 actual J53A tile profiles, 24 exterior drain runs, three street awnings and two real bamboo reed screens. Fresh four-bounce source probes, contacts and direct solar. Native legacy noncontact fields retained.",
+      "districtR29ChartReceiptSHA256": "5217850175cf44568f05102694bdaa228601ffafa192d20eb80c62b2b2a1e5e8",
+      "districtR29Scope": "31 physically traced exterior charts, 136239 independent receivers per mode, previous contact atlas retained exactly. Geometry and optical sources unchanged; no global exposure adjustment.",
       "href": "night/",
       "id": "night",
       "localTime": "2004-08-16T22:00:00+09:00",
