@@ -1,5 +1,5 @@
 {
-  "build": "Yomichi 2004 R39 exact all-mode source draft, native north route graph and vegetation; physical fields stale",
+  "build": "Yomichi 2004 R42 exact all-mode source draft, overhead utility, roof tile profiles, summer understory; physical fields deliberately stale",
   "entry": "index.html",
   "files": {
     ".nojekyll": {
@@ -7,8 +7,8 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "CREDITS.txt": {
-      "bytes": 12931,
-      "sha256": "7113e39a4fad7330f8e07e2f105698538c06fa256bf40131624c2ef2e4d4518b"
+      "bytes": 13177,
+      "sha256": "e65ded20e21b7d8586026eb02b2f727222ed9930e2c1f14b7662b6673af83676"
     },
     "SKY-SOURCES.md": {
       "bytes": 5679,
@@ -1191,8 +1191,8 @@
       "sha256": "7e1cd7c3254bd2d40c89db37c2e923089ff272879f6d3ceffabf4bfaf1eb3490"
     },
     "imports/placements.json": {
-      "bytes": 196089,
-      "sha256": "da6e3f1e827a4b5c7e34ef783fa18d0754c067883e9a25f66cad86c026b0ea9d"
+      "bytes": 231829,
+      "sha256": "e373997bd794e3b9bd09fc730e1dd5f218646d5fa6679520f81964700c1e346a"
     },
     "imports/texture-fallback/03579cbecf3f11b1b2050d109301e64345d5dc3c71caebe22e71698ea152cc05.bin": {
       "bytes": 4181085,
@@ -1826,6 +1826,10 @@
         "bytes": 1228669,
         "sha256": "06dbf81958cb462a05692f8891e8cf1f69960a22ea7b1f69442c3ce1eddb5a1f"
       },
+      "imports/architecture/horizon-north-r41-roofs.glb.gz": {
+        "bytes": 2544705,
+        "sha256": "0b8453cfb7df895a34662d98bd7133a05411eb0fd961087cd7fa774db3b5926a"
+      },
       "imports/architecture/horizon-southeast-r16.glb.gz": {
         "bytes": 1154848,
         "sha256": "117f3ea98a25352d3c2856b54de20e3b223b92e113dff0824e924bc27aff47b7"
@@ -2410,6 +2414,10 @@
         "bytes": 1060472,
         "sha256": "85b3eb8d7a0dd6ef670db4fe86fe6c5f89274b2f198a44916e95686a0ffeffa8"
       },
+      "imports/infra/r40-north-utility-wires.glb.gz": {
+        "bytes": 83697,
+        "sha256": "32d227732a619860fbe60d0587b7c8a90bda3dcf8ea2c637100c41d09195a261"
+      },
       "imports/infra/south-r22-street-links.glb.gz": {
         "bytes": 792812,
         "sha256": "b6fd53ba1f01b26a2b7312355af464dfcbeaf1ecd831b210715f1b8010eaa6c6"
@@ -2453,6 +2461,10 @@
       "imports/nature/nature-yamazakura-far-pruned-i6-combined.glb.gz": {
         "bytes": 2367703,
         "sha256": "90414289c383c08ee95675d66c0879bbcc618d7c9cf5237012fa2df4ba7b6fac"
+      },
+      "imports/nature/nature-yamazakura-r41-pruned-i827.glb.gz": {
+        "bytes": 374022,
+        "sha256": "acbc2cd0038334c165503daf8a4b0f799ee4f195fc7a47a9481490eabcd8d150"
       },
       "imports/nature/nature-yanagi-pruned-i282.glb.gz": {
         "bytes": 262975,
