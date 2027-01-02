@@ -1,3 +1,17 @@
-// Pending exact actual physical capture and field package. Never enable
-// expandedLight until a verified actual receipt binds all eight GLBs.
-export const westExpandedBinding=null;
+// Exact actual CI physical field, artifact 18479730697; no stale light on other geometry.
+export const westExpandedBinding={
+  "metadataSHA256": "f643da396e9cb7a10d9dc3de58f72ee60b997beec1eb6b87d2d6a5e704dfbe88",
+  "inputDigest": "e751005aec60f913af09e3c894c0c2917ee3342809b160e019295731ce3d1bc3",
+  "canonicalGeometry": "8bdfefeb0717710cfcb98e7b0040a3b9840cca473c549ca1a814108af12e1414",
+  "artSHA256": [
+    "6fa179b5ae1c9eddd82223603bf45f702a6d8e6cc9d2616543d813a42c2c1ac1",
+    "80564d5cc5c2451d8664a9baaccc1d2a453b68cf9df83b6ce939024f5735e58c",
+    "6088223e0206b169511a246db783ca9bd686e210a85fa4305ed5be210b0481f3",
+    "ada72cf92e51203a05ff3b4f6541362a3d88e15a5d7067d52693f0308c733d42",
+    "fbc431d82bf8c47a5899a83ba977616cc832ec0ec92307c46bde90f7481405fc",
+    "4cb5f4751f746230a79376eeab75b27d7c8cebc7275f5ad6f2212d71ffaea038",
+    "d6c34e73213564f7aa7512f0d0be2974528a8b334ef18dad85ec662538097013",
+    "68ebb56ef08f2a9e34a73ce36efb2f9fa5ed3fce29a55eff955db9c6667cf853"
+  ],
+  "roomMetadataSHA256": "773a06d21b24c5aab509c037f3cb3b04747d4a825944d3803b22bd2dcdc57915"
+};
