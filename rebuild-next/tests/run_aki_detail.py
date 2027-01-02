@@ -29,7 +29,7 @@ with sync_playwright() as p:
    receipt['variants'].append({'detail':detail,'views':views,'before':before,'after':after,'movedM':moved,'pageErrors':e,'httpErrors':h,'consoleErrors':l});page.close()
   a,c=[v['views'][0]['stats']for v in receipt['variants']]
   delta=c['importedTextureBytes']-a['importedTextureBytes'];receipt['textureDeltaBytes']=delta
-  assert c['importedTextureLarge']>a['importedTextureLarge'] and 0<delta<=160*1024**2
+  assert c['importedTextureLarge']>a['importedTextureLarge'] and 0<delta<=48*1024**2
   assert a['sourceTriangles']==c['sourceTriangles'] and a['placements']==c['placements'] and a['candidateFieldSHA256']==c['candidateFieldSHA256']
   assert all(v['view']==w['view'] for v,w in zip(receipt['variants'][0]['views'],receipt['variants'][1]['views']))
   receipt['status']='PASS'

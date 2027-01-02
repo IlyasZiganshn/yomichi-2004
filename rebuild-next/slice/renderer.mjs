@@ -92,21 +92,21 @@ export async function openSlice(canvas,notify){
  const precalc=json(await unzip(await exact('imports/visibility-index-r16.json.gz'))).models;
  // Reuse audited source loader and metric facade maps, not legacy lighting.
  // The fallback image path avoids eager all-district material page upload.
- // Actual source map residency, separate cache keys by approved decode cap.
- // A larger cap never upsamples and cannot replace a smaller shared raster.
+ // Actual source map residency: in detail QA, highest fidelity models load first
+ // and reuse the same source raster across all models. No duplicated low/high textures.
  const allocated=new Map(),cohorts=new Map();let textureBytes=0;
- const capFor=id=>!detail?384:/^(arch-house[123]|arch-machiya)$/.test(id)?768:/^aki-(hoshino|imai|kikuya|arakawa|hinata|nakatani)$/.test(id)?512:384;
- const cacheFor=cap=>{if(!cohorts.has(cap))cohorts.set(cap,new Map());return cohorts.get(cap)};
+ const capFor=id=>!detail?384:/^(arch-house2|arch-machiya)$/.test(id)?640:/^aki-(hoshino|kikuya)$/.test(id)?512:384;
+ const cacheFor=cap=>{const k=detail?0:cap;if(!cohorts.has(k))cohorts.set(k,new Map());return cohorts.get(k)};
  const textureCost=(w,h)=>{let bytes=0;while(true){bytes+=w*h*4;if(w===1&&h===1)return bytes;w=Math.max(1,w>>1);h=Math.max(1,h>>1)}};
- const surface={edgeCap:detail?768:384,fallback:cacheFor(384),get:()=>null,registerFallback:(tex,blob,sw,sh,srgb,sam,edge)=>{
+ const surface={edgeCap:detail?640:384,fallback:cacheFor(384),get:()=>null,registerFallback:(tex,blob,sw,sh,srgb,sam,edge)=>{
   if(allocated.has(tex))return;const scale=Math.min(1,edge/Math.max(sw,sh)),w=Math.max(1,Math.round(sw*scale)),h=Math.max(1,Math.round(sh*scale)),bytes=textureCost(w,h);
   allocated.set(tex,{w,h,bytes,sourceW:sw,sourceH:sh,srgb});textureBytes+=bytes;
-  if(detail)req(textureBytes<=480*1024**2,'Bounded imported texture allocation exceeded');
+  if(detail)req(textureBytes<=480*1024**2,'Bounded imported texture allocation exceeded: '+textureBytes+' bytes');
  }};
 
  surface.facade=await createFacadeSurfaces(gl,surface,placements,new URL('imports/placements.json',root));
  const table=new Map(),rows=[],meshes=new Map();
- const models=[...Object.keys(cat.models),...Object.keys(cat.terrain)];
+ const models=[...Object.keys(cat.models),...Object.keys(cat.terrain)];if(detail)models.sort((a,b)=>capFor(b)-capFor(a));
  let loaded=0;
  for(const id of models){
   const r=placements.models.find(m=>m.id===id);req(r,'Missing source GLB '+id);
