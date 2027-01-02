@@ -1,0 +1,929 @@
+{
+  "scope": "Source texture, original architectural and natural placement provenance; R34 physical transport not yet baked.",
+  "materialSourceInputs": [
+    {
+      "asset": "weathered_brown_planks",
+      "map": "Diffuse",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/weathered_brown_planks/weathered_brown_planks_diff_1k.jpg",
+      "bytes": 226049,
+      "md5": "e2fbdf7ed402e272e33e3f7ba707cf69",
+      "sha256": "94833feda44e025a9139f7b5723ea84e4f0258d3b54939a79e1013c133085e29",
+      "license": "CC0"
+    },
+    {
+      "asset": "weathered_brown_planks",
+      "map": "arm",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/weathered_brown_planks/weathered_brown_planks_arm_1k.jpg",
+      "bytes": 204214,
+      "md5": "be352d1156f18f438a44b290b494192e",
+      "sha256": "a428a3a6f89f7bb5c945c9668f2ac6ec268736fda7a4a421fd3ec80d3946929c",
+      "license": "CC0"
+    },
+    {
+      "asset": "weathered_brown_planks",
+      "map": "nor_gl",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/weathered_brown_planks/weathered_brown_planks_nor_gl_1k.jpg",
+      "bytes": 223250,
+      "md5": "1180a2ce3566529b25128252e02bd049",
+      "sha256": "8d38f02f121c0e58eaedc19cd668faea21381ae3ff4d5332cd90de75e6683393",
+      "license": "CC0"
+    },
+    {
+      "asset": "raw_plank_wall",
+      "map": "Diffuse",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/raw_plank_wall/raw_plank_wall_diff_1k.jpg",
+      "bytes": 640551,
+      "md5": "2eef61339d80b5f7ba8ce389861d2b10",
+      "sha256": "c1cb9c95325897e40c3173ed86ad862feaa394cf6c091952b0b1ca0403ac8b43",
+      "license": "CC0"
+    },
+    {
+      "asset": "raw_plank_wall",
+      "map": "arm",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/raw_plank_wall/raw_plank_wall_arm_1k.jpg",
+      "bytes": 579601,
+      "md5": "c66543befd889495b3d4acf0062669ab",
+      "sha256": "5a768cce76a552391c339ba74746e8b4f3d2537ab9a296b545bd56d77779eb27",
+      "license": "CC0"
+    },
+    {
+      "asset": "raw_plank_wall",
+      "map": "nor_gl",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/raw_plank_wall/raw_plank_wall_nor_gl_1k.jpg",
+      "bytes": 741259,
+      "md5": "bf50f16e4682cb30d565e895026f1404",
+      "sha256": "30cf91ffb06844f8b11107a20a3bbd3155d8e965460e0a8547e11a1989fa12e4",
+      "license": "CC0"
+    },
+    {
+      "asset": "wood_planks_grey",
+      "map": "Diffuse",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_planks_grey/wood_planks_grey_diff_1k.jpg",
+      "bytes": 228279,
+      "md5": "f2b4a70fed329c13850917c5f2d1498c",
+      "sha256": "d758be23e8fe7bfbd73bc4ab257cfd59406e1835f6557c12a67cd4fdb15de0d8",
+      "license": "CC0"
+    },
+    {
+      "asset": "wood_planks_grey",
+      "map": "arm",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_planks_grey/wood_planks_grey_arm_1k.jpg",
+      "bytes": 155198,
+      "md5": "2da2c5b43105bd0b1bcc8712e8164406",
+      "sha256": "0464853147811dd6dcf9f286ca3753fb63fa654d081ae708070fbf0fd4614d97",
+      "license": "CC0"
+    },
+    {
+      "asset": "wood_planks_grey",
+      "map": "nor_gl",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_planks_grey/wood_planks_grey_nor_gl_1k.jpg",
+      "bytes": 157419,
+      "md5": "fe633ea606ac22b732d4204a7fa52b03",
+      "sha256": "5e570e57d688b016b217b9e8e0592f9a8b3364406e22bf6cd775da990452bdb6",
+      "license": "CC0"
+    },
+    {
+      "asset": "dark_planks",
+      "map": "Diffuse",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dark_planks/dark_planks_diff_1k.jpg",
+      "bytes": 379047,
+      "md5": "8fcc9957942c4a187269030c2cdf1342",
+      "sha256": "df66caef5af1bbd98d2efa553053e8c5700f2ebd4824832d3fa8aac3ebb85290",
+      "license": "CC0"
+    },
+    {
+      "asset": "dark_planks",
+      "map": "arm",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dark_planks/dark_planks_arm_1k.jpg",
+      "bytes": 100786,
+      "md5": "7a15fe930353711d862c837cabc96e8d",
+      "sha256": "c61de9d8b636be3943edc8f600774a32e90271853106446a40613fe7be7696ed",
+      "license": "CC0"
+    },
+    {
+      "asset": "dark_planks",
+      "map": "nor_gl",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dark_planks/dark_planks_nor_gl_1k.jpg",
+      "bytes": 409238,
+      "md5": "38bbe50031892895c0c30b0b09c8f291",
+      "sha256": "635c53e734eb48b2bccab29d06ae06fdcf4546ce55c0c28f290ad26b819cd680",
+      "license": "CC0"
+    }
+  ],
+  "materialChanges": [
+    {
+      "model": "horizon-west-r31-shutters.glb.gz",
+      "material": "wood-brown",
+      "faces": 3996,
+      "sourceAsset": "old_planks_02 existing",
+      "before": {
+        "median": 0.04553598631174661,
+        "p10": 0.03310376412836614,
+        "p90": 0.05707011085148875,
+        "meanRGB": [
+          0.07014984558131565,
+          0.04029641425531092,
+          0.019786447954860818
+        ]
+      },
+      "after": {
+        "median": 0.08888835696882312,
+        "p10": 0.06447053390471098,
+        "p90": 0.11142374044292797,
+        "meanRGB": [
+          0.11568571025694394,
+          0.08334031130066918,
+          0.054253163747367335
+        ]
+      },
+      "newFactor": [
+        0.94,
+        0.91,
+        0.85,
+        1
+      ]
+    },
+    {
+      "model": "horizon-west-r31-shutters.glb.gz",
+      "material": "wood-cream",
+      "faces": 2688,
+      "sourceAsset": "raw_plank_wall",
+      "before": {
+        "median": 0.038333059823843406,
+        "p10": 0.02780194633325092,
+        "p90": 0.047988213845218376,
+        "meanRGB": [
+          0.05538145703826317,
+          0.03480144867497711,
+          0.01850990292564531
+        ]
+      },
+      "after": {
+        "median": 0.18565844309169754,
+        "p10": 0.09010719772531547,
+        "p90": 0.23074893041471162,
+        "meanRGB": [
+          0.2636766375796924,
+          0.15846974446668072,
+          0.0715711448708545
+        ]
+      },
+      "newFactor": [
+        0.68,
+        0.7,
+        0.73,
+        1
+      ]
+    },
+    {
+      "model": "horizon-west-r31-shutters.glb.gz",
+      "material": "wood-gray",
+      "faces": 2292,
+      "sourceAsset": "wood_planks_grey",
+      "before": {
+        "median": 0.0481201568462243,
+        "p10": 0.03490817634644116,
+        "p90": 0.060344898074697104,
+        "meanRGB": [
+          0.06030425321923049,
+          0.04579137983548405,
+          0.02999880818966159
+        ]
+      },
+      "after": {
+        "median": 0.057312380879021727,
+        "p10": 0.03461581190611496,
+        "p90": 0.0871355319169129,
+        "meanRGB": [
+          0.061157759229100536,
+          0.05945824841224268,
+          0.05310128601385449
+        ]
+      },
+      "newFactor": [
+        0.96,
+        0.98,
+        1,
+        1
+      ]
+    },
+    {
+      "model": "horizon-west-r31-shutters.glb.gz",
+      "material": "wood-aged",
+      "faces": 624,
+      "sourceAsset": "weathered_brown_planks",
+      "before": {
+        "median": 0.08187469581480655,
+        "p10": 0.04527986068967717,
+        "p90": 0.10303948861211282,
+        "meanRGB": [
+          0.1981404541860415,
+          0.04990673384055689,
+          0.0013190133372809408
+        ]
+      },
+      "after": {
+        "median": 0.07676861678895919,
+        "p10": 0.041150200089524726,
+        "p90": 0.12316079281459343,
+        "meanRGB": [
+          0.11739680712270759,
+          0.07236476206216891,
+          0.04300084705194195
+        ]
+      },
+      "newFactor": [
+        0.97,
+        0.97,
+        0.96,
+        1
+      ]
+    },
+    {
+      "model": "horizon-west-r31-shutters.glb.gz",
+      "material": "wood-dark",
+      "faces": 2316,
+      "sourceAsset": "old_planks_02 existing",
+      "before": {
+        "median": 0.02417982085903751,
+        "p10": 0.017523346165299637,
+        "p90": 0.030271424705847805,
+        "meanRGB": [
+          0.03445957326828483,
+          0.021979862320944295,
+          0.012765450293496168
+        ]
+      },
+      "after": {
+        "median": 0.04968830651524964,
+        "p10": 0.036037296668991095,
+        "p90": 0.06229903132379567,
+        "meanRGB": [
+          0.06399635035512566,
+          0.04670720743199089,
+          0.0312753532191674
+        ]
+      },
+      "newFactor": [
+        0.52,
+        0.51,
+        0.49,
+        1
+      ]
+    },
+    {
+      "model": "horizon-southwest-r28.glb.gz",
+      "material": "wood-brown",
+      "faces": 3528,
+      "sourceAsset": "old_planks_02 existing",
+      "before": {
+        "median": 0.04553598631174661,
+        "p10": 0.03310376412836614,
+        "p90": 0.05707011085148875,
+        "meanRGB": [
+          0.07014984558131565,
+          0.04029641425531092,
+          0.019786447954860818
+        ]
+      },
+      "after": {
+        "median": 0.08888835696882312,
+        "p10": 0.06447053390471098,
+        "p90": 0.11142374044292797,
+        "meanRGB": [
+          0.11568571025694394,
+          0.08334031130066918,
+          0.054253163747367335
+        ]
+      },
+      "newFactor": [
+        0.94,
+        0.91,
+        0.85,
+        1
+      ]
+    },
+    {
+      "model": "horizon-southwest-r28.glb.gz",
+      "material": "wood-gray",
+      "faces": 1404,
+      "sourceAsset": "wood_planks_grey",
+      "before": {
+        "median": 0.0481201568462243,
+        "p10": 0.03490817634644116,
+        "p90": 0.060344898074697104,
+        "meanRGB": [
+          0.06030425321923049,
+          0.04579137983548405,
+          0.02999880818966159
+        ]
+      },
+      "after": {
+        "median": 0.057312380879021727,
+        "p10": 0.03461581190611496,
+        "p90": 0.0871355319169129,
+        "meanRGB": [
+          0.061157759229100536,
+          0.05945824841224268,
+          0.05310128601385449
+        ]
+      },
+      "newFactor": [
+        0.96,
+        0.98,
+        1,
+        1
+      ]
+    },
+    {
+      "model": "horizon-southwest-r28.glb.gz",
+      "material": "wood-aged",
+      "faces": 1308,
+      "sourceAsset": "weathered_brown_planks",
+      "before": {
+        "median": 0.08187469581480655,
+        "p10": 0.04527986068967717,
+        "p90": 0.10303948861211282,
+        "meanRGB": [
+          0.1981404541860415,
+          0.04990673384055689,
+          0.0013190133372809408
+        ]
+      },
+      "after": {
+        "median": 0.07676861678895919,
+        "p10": 0.041150200089524726,
+        "p90": 0.12316079281459343,
+        "meanRGB": [
+          0.11739680712270759,
+          0.07236476206216891,
+          0.04300084705194195
+        ]
+      },
+      "newFactor": [
+        0.97,
+        0.97,
+        0.96,
+        1
+      ]
+    },
+    {
+      "model": "horizon-southwest-r28.glb.gz",
+      "material": "wood-pale",
+      "faces": 504,
+      "sourceAsset": "raw_plank_wall",
+      "before": {
+        "median": 0.11103104090749978,
+        "p10": 0.06135303097651797,
+        "p90": 0.139814324906525,
+        "meanRGB": [
+          0.2655925236958182,
+          0.06862175903079012,
+          0.0017457529464017837
+        ]
+      },
+      "after": {
+        "median": 0.24272989612847726,
+        "p10": 0.1177418078560538,
+        "p90": 0.3015034639913955,
+        "meanRGB": [
+          0.3489837850302707,
+          0.2060106678064948,
+          0.09117967771244666
+        ]
+      },
+      "newFactor": [
+        0.9,
+        0.91,
+        0.93,
+        1
+      ]
+    },
+    {
+      "model": "horizon-southwest-r28.glb.gz",
+      "material": "wood-cream",
+      "faces": 1356,
+      "sourceAsset": "raw_plank_wall",
+      "before": {
+        "median": 0.038333059823843406,
+        "p10": 0.02780194633325092,
+        "p90": 0.047988213845218376,
+        "meanRGB": [
+          0.05538145703826317,
+          0.03480144867497711,
+          0.01850990292564531
+        ]
+      },
+      "after": {
+        "median": 0.18565844309169754,
+        "p10": 0.09010719772531547,
+        "p90": 0.23074893041471162,
+        "meanRGB": [
+          0.2636766375796924,
+          0.15846974446668072,
+          0.0715711448708545
+        ]
+      },
+      "newFactor": [
+        0.68,
+        0.7,
+        0.73,
+        1
+      ]
+    },
+    {
+      "model": "horizon-southwest-r28.glb.gz",
+      "material": "wood-dark",
+      "faces": 624,
+      "sourceAsset": "old_planks_02 existing",
+      "before": {
+        "median": 0.02417982085903751,
+        "p10": 0.017523346165299637,
+        "p90": 0.030271424705847805,
+        "meanRGB": [
+          0.03445957326828483,
+          0.021979862320944295,
+          0.012765450293496168
+        ]
+      },
+      "after": {
+        "median": 0.04968830651524964,
+        "p10": 0.036037296668991095,
+        "p90": 0.06229903132379567,
+        "meanRGB": [
+          0.06399635035512566,
+          0.04670720743199089,
+          0.0312753532191674
+        ]
+      },
+      "newFactor": [
+        0.52,
+        0.51,
+        0.49,
+        1
+      ]
+    },
+    {
+      "model": "horizon-north-r16.glb.gz",
+      "material": "wood-pale",
+      "faces": 3072,
+      "sourceAsset": "raw_plank_wall",
+      "before": {
+        "median": 0.11103104090749978,
+        "p10": 0.06135303097651797,
+        "p90": 0.139814324906525,
+        "meanRGB": [
+          0.2655925236958182,
+          0.06862175903079012,
+          0.0017457529464017837
+        ]
+      },
+      "after": {
+        "median": 0.24272989612847726,
+        "p10": 0.1177418078560538,
+        "p90": 0.3015034639913955,
+        "meanRGB": [
+          0.3489837850302707,
+          0.2060106678064948,
+          0.09117967771244666
+        ]
+      },
+      "newFactor": [
+        0.9,
+        0.91,
+        0.93,
+        1
+      ]
+    },
+    {
+      "model": "horizon-north-r16.glb.gz",
+      "material": "wood-aged",
+      "faces": 3168,
+      "sourceAsset": "weathered_brown_planks",
+      "before": {
+        "median": 0.08187469581480655,
+        "p10": 0.04527986068967717,
+        "p90": 0.10303948861211282,
+        "meanRGB": [
+          0.1981404541860415,
+          0.04990673384055689,
+          0.0013190133372809408
+        ]
+      },
+      "after": {
+        "median": 0.07676861678895919,
+        "p10": 0.041150200089524726,
+        "p90": 0.12316079281459343,
+        "meanRGB": [
+          0.11739680712270759,
+          0.07236476206216891,
+          0.04300084705194195
+        ]
+      },
+      "newFactor": [
+        0.97,
+        0.97,
+        0.96,
+        1
+      ]
+    },
+    {
+      "model": "horizon-north-r16.glb.gz",
+      "material": "wood-brown",
+      "faces": 1644,
+      "sourceAsset": "old_planks_02 existing",
+      "before": {
+        "median": 0.04553598631174661,
+        "p10": 0.03310376412836614,
+        "p90": 0.05707011085148875,
+        "meanRGB": [
+          0.07014984558131565,
+          0.04029641425531092,
+          0.019786447954860818
+        ]
+      },
+      "after": {
+        "median": 0.08888835696882312,
+        "p10": 0.06447053390471098,
+        "p90": 0.11142374044292797,
+        "meanRGB": [
+          0.11568571025694394,
+          0.08334031130066918,
+          0.054253163747367335
+        ]
+      },
+      "newFactor": [
+        0.94,
+        0.91,
+        0.85,
+        1
+      ]
+    },
+    {
+      "model": "horizon-north-r16.glb.gz",
+      "material": "wood-gray",
+      "faces": 84,
+      "sourceAsset": "wood_planks_grey",
+      "before": {
+        "median": 0.0481201568462243,
+        "p10": 0.03490817634644116,
+        "p90": 0.060344898074697104,
+        "meanRGB": [
+          0.06030425321923049,
+          0.04579137983548405,
+          0.02999880818966159
+        ]
+      },
+      "after": {
+        "median": 0.057312380879021727,
+        "p10": 0.03461581190611496,
+        "p90": 0.0871355319169129,
+        "meanRGB": [
+          0.061157759229100536,
+          0.05945824841224268,
+          0.05310128601385449
+        ]
+      },
+      "newFactor": [
+        0.96,
+        0.98,
+        1,
+        1
+      ]
+    },
+    {
+      "model": "horizon-north-r16.glb.gz",
+      "material": "wood-cream",
+      "faces": 2832,
+      "sourceAsset": "raw_plank_wall",
+      "before": {
+        "median": 0.038333059823843406,
+        "p10": 0.02780194633325092,
+        "p90": 0.047988213845218376,
+        "meanRGB": [
+          0.05538145703826317,
+          0.03480144867497711,
+          0.01850990292564531
+        ]
+      },
+      "after": {
+        "median": 0.18565844309169754,
+        "p10": 0.09010719772531547,
+        "p90": 0.23074893041471162,
+        "meanRGB": [
+          0.2636766375796924,
+          0.15846974446668072,
+          0.0715711448708545
+        ]
+      },
+      "newFactor": [
+        0.68,
+        0.7,
+        0.73,
+        1
+      ]
+    },
+    {
+      "model": "horizon-north-r16.glb.gz",
+      "material": "wood-dark",
+      "faces": 792,
+      "sourceAsset": "old_planks_02 existing",
+      "before": {
+        "median": 0.02417982085903751,
+        "p10": 0.017523346165299637,
+        "p90": 0.030271424705847805,
+        "meanRGB": [
+          0.03445957326828483,
+          0.021979862320944295,
+          0.012765450293496168
+        ]
+      },
+      "after": {
+        "median": 0.04968830651524964,
+        "p10": 0.036037296668991095,
+        "p90": 0.06229903132379567,
+        "meanRGB": [
+          0.06399635035512566,
+          0.04670720743199089,
+          0.0312753532191674
+        ]
+      },
+      "newFactor": [
+        0.52,
+        0.51,
+        0.49,
+        1
+      ]
+    },
+    {
+      "model": "horizon-southeast-r16.glb.gz",
+      "material": "wood-pale",
+      "faces": 2472,
+      "sourceAsset": "raw_plank_wall",
+      "before": {
+        "median": 0.11103104090749978,
+        "p10": 0.06135303097651797,
+        "p90": 0.139814324906525,
+        "meanRGB": [
+          0.2655925236958182,
+          0.06862175903079012,
+          0.0017457529464017837
+        ]
+      },
+      "after": {
+        "median": 0.24272989612847726,
+        "p10": 0.1177418078560538,
+        "p90": 0.3015034639913955,
+        "meanRGB": [
+          0.3489837850302707,
+          0.2060106678064948,
+          0.09117967771244666
+        ]
+      },
+      "newFactor": [
+        0.9,
+        0.91,
+        0.93,
+        1
+      ]
+    },
+    {
+      "model": "horizon-southeast-r16.glb.gz",
+      "material": "wood-gray",
+      "faces": 1548,
+      "sourceAsset": "wood_planks_grey",
+      "before": {
+        "median": 0.0481201568462243,
+        "p10": 0.03490817634644116,
+        "p90": 0.060344898074697104,
+        "meanRGB": [
+          0.06030425321923049,
+          0.04579137983548405,
+          0.02999880818966159
+        ]
+      },
+      "after": {
+        "median": 0.057312380879021727,
+        "p10": 0.03461581190611496,
+        "p90": 0.0871355319169129,
+        "meanRGB": [
+          0.061157759229100536,
+          0.05945824841224268,
+          0.05310128601385449
+        ]
+      },
+      "newFactor": [
+        0.96,
+        0.98,
+        1,
+        1
+      ]
+    },
+    {
+      "model": "horizon-southeast-r16.glb.gz",
+      "material": "wood-cream",
+      "faces": 2172,
+      "sourceAsset": "raw_plank_wall",
+      "before": {
+        "median": 0.038333059823843406,
+        "p10": 0.02780194633325092,
+        "p90": 0.047988213845218376,
+        "meanRGB": [
+          0.05538145703826317,
+          0.03480144867497711,
+          0.01850990292564531
+        ]
+      },
+      "after": {
+        "median": 0.18565844309169754,
+        "p10": 0.09010719772531547,
+        "p90": 0.23074893041471162,
+        "meanRGB": [
+          0.2636766375796924,
+          0.15846974446668072,
+          0.0715711448708545
+        ]
+      },
+      "newFactor": [
+        0.68,
+        0.7,
+        0.73,
+        1
+      ]
+    },
+    {
+      "model": "horizon-southeast-r16.glb.gz",
+      "material": "wood-brown",
+      "faces": 3228,
+      "sourceAsset": "old_planks_02 existing",
+      "before": {
+        "median": 0.04553598631174661,
+        "p10": 0.03310376412836614,
+        "p90": 0.05707011085148875,
+        "meanRGB": [
+          0.07014984558131565,
+          0.04029641425531092,
+          0.019786447954860818
+        ]
+      },
+      "after": {
+        "median": 0.08888835696882312,
+        "p10": 0.06447053390471098,
+        "p90": 0.11142374044292797,
+        "meanRGB": [
+          0.11568571025694394,
+          0.08334031130066918,
+          0.054253163747367335
+        ]
+      },
+      "newFactor": [
+        0.94,
+        0.91,
+        0.85,
+        1
+      ]
+    },
+    {
+      "model": "horizon-southeast-r16.glb.gz",
+      "material": "wood-aged",
+      "faces": 2052,
+      "sourceAsset": "weathered_brown_planks",
+      "before": {
+        "median": 0.08187469581480655,
+        "p10": 0.04527986068967717,
+        "p90": 0.10303948861211282,
+        "meanRGB": [
+          0.1981404541860415,
+          0.04990673384055689,
+          0.0013190133372809408
+        ]
+      },
+      "after": {
+        "median": 0.07676861678895919,
+        "p10": 0.041150200089524726,
+        "p90": 0.12316079281459343,
+        "meanRGB": [
+          0.11739680712270759,
+          0.07236476206216891,
+          0.04300084705194195
+        ]
+      },
+      "newFactor": [
+        0.97,
+        0.97,
+        0.96,
+        1
+      ]
+    }
+  ],
+  "shutters": {
+    "scope": "Historical-informed original upper-floor shutter storage cases. Actual R28 source/world cross zero, same-facing coplanar zero, self intersections intentional exact spacer/backing joints only, all faces above body travel, validator zero errors. NOT installed/physical lighting pending.",
+    "oldSourceSHA256": "8e606cc5cd40222ec91b533373ff62e6a0e4e80138c37d34cb8e905367efce16",
+    "newSourceSHA256": "fc36cd8e5d2c74b45cb1ebc6b86021a4da49828702bae37b0bfee1256502ffa0",
+    "newFaces": 884,
+    "allOriginalBinaryBytesExact": true,
+    "houses": [
+      {
+        "house": "kyoh_data_data75__126",
+        "caseType": "1980s aluminium sliding shutter box",
+        "side": 0,
+        "story": 1,
+        "faces": 182,
+        "sourceOpaqueCoverage": 1.0,
+        "sourceBoundsUV": [
+          0.5435613849679383,
+          4.218151842522622,
+          1.732315731864665,
+          6.412122741496563
+        ],
+        "sourceElevationMinM": 3.9921518506288534
+      },
+      {
+        "house": "kyoh_data_data75__133",
+        "caseType": "traditional timber sliding shutter box",
+        "side": 2,
+        "story": 1,
+        "faces": 230,
+        "sourceOpaqueCoverage": 1.0,
+        "sourceBoundsUV": [
+          0.7665774906348025,
+          4.923283652091027,
+          1.8436808114812058,
+          6.948692925548554
+        ],
+        "sourceElevationMinM": 4.731390779042244
+      },
+      {
+        "house": "kyoh_data_data75__64",
+        "caseType": "traditional timber sliding shutter box",
+        "side": 2,
+        "story": 1,
+        "faces": 242,
+        "sourceOpaqueCoverage": 1.0,
+        "sourceBoundsUV": [
+          0.8004667030868314,
+          4.879997634613515,
+          1.9227556405359398,
+          6.887254707193375
+        ],
+        "sourceElevationMinM": 4.833363232934476
+      },
+      {
+        "house": "kyoh_data_data75__144",
+        "caseType": "traditional timber sliding shutter box",
+        "side": 2,
+        "story": 1,
+        "faces": 230,
+        "sourceOpaqueCoverage": 1.0,
+        "sourceBoundsUV": [
+          -2.0694268566491067,
+          3.712566797252,
+          -1.1146815870272813,
+          5.230256099325419
+        ],
+        "sourceElevationMinM": 3.8020726154401903
+      }
+    ],
+    "unknownSourceCrossings": 0,
+    "unknownWorldCrossings": 0,
+    "sameFacingCoplanar": 0,
+    "intentionalSelfJoinCount": 64,
+    "validatorErrors": 0,
+    "validatorWarnings": 0,
+    "minMountY": 3.8020726154401903
+  },
+  "approaches": {
+    "scope": "Separate exact coplanar source partition prototype: two verified entrance approaches, only original grass faces split along polygons, no new overlay/height shift. Actual source R28 grass geometry untouched elsewhere. Need full world intersection/nav and physical light rebake; not public.",
+    "sourceSHA256": "4bde0b8e9ea12de815a9caffcac82ebb791a74e1445182d9e3b367aec3a017dc",
+    "newSHA256": "16bafc70878af1421981ba335e822a69172e82ea0dc72ff73dceb0c6fd5ed2db",
+    "transferBytes": 415700,
+    "originalGrassFaces": 5631,
+    "changedGrassFaces": 3,
+    "unchangedGrassFaces": 5628,
+    "newGrassRemainderFaces": 17,
+    "newConcreteFaces": 6,
+    "maxProjectedAreaResidualM2": 2.842170943040401e-14,
+    "sourceAffectedAreaM2": 168.76832008361816,
+    "newConcreteAreaM2": 5.907689758254288,
+    "pathPolygonAreaM2": 5.907689758254297,
+    "allOriginalBinaryBytesRetainedExact": true,
+    "unchangedOtherPrimitives": true,
+    "sourceMaterial": "Poly Haven brushed_concrete_2, existing licensed exact maps, 2.5m width",
+    "actualSourcePlans": 2,
+    "sourceChangedFaceIDs": [
+      3753,
+      3754,
+      3795
+    ]
+  },
+  "plants": {
+    "sourcePlan": "Exact transformed plant triangles versus actual R28 whole-world nearby source. Only original grass-root contacts <=7cm allowed; all other intersections reject placement. New plant radii and nav-distance verified in plan; no physical bake yet.",
+    "count": 34,
+    "references": [
+      "https://www.kahaku.go.jp/research/db/botany/wild_p100/summer/27_enokorogusa.html",
+      "https://www.kobepharma-u.ac.jp/botanical-gardens/gallery/summer/post-57.html",
+      "https://polyhaven.com/a/fern_02",
+      "https://3d.freegameui.net/en/models/nature-terrain-grass-detail-kit"
+    ]
+  }
+}
