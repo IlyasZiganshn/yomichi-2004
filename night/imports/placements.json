@@ -17107,12 +17107,12 @@
       "url": "../../imports/district/r23-dem-transport-near.glb.gz?v=r24native"
     },
     {
-      "adaptedSourceSha256": "89e724f215299b23e1443b1fc9f17c0743a92ec6d2e2c150ab2457f323e0aa82",
-      "decodedBytes": 8485160,
+      "adaptedSourceSha256": "9c531ad59b4012b4262a6adec38fc882f19ce1f9ca9fca276a1c99281a7f6170",
+      "decodedBytes": 9492660,
       "id": "r24-native-soil-replacement",
-      "sourceSha256": "89e724f215299b23e1443b1fc9f17c0743a92ec6d2e2c150ab2457f323e0aa82",
-      "transferBytes": 1571405,
-      "url": "../../imports/district/r60-native-soil-blended-specular.glb.gz?v=r60source"
+      "sourceSha256": "9c531ad59b4012b4262a6adec38fc882f19ce1f9ca9fca276a1c99281a7f6170",
+      "transferBytes": 1778777,
+      "url": "../../imports/district/r64-native-soil-foundation-gravel.glb.gz?v=r64source"
     },
     {
       "adaptedSourceSha256": "92160def1ae013c68cd6c5f1e52c8e5f0f706fbd05b9a56505633380280b2dea",
@@ -17195,12 +17195,12 @@
       "url": "../../imports/architecture/r62-coherent-roadside-frontage.glb.gz?v=r62source"
     },
     {
-      "adaptedSourceSha256": "8771cb7918f281c75ddd382d00d86a89644d7ad2c29696080f660fbc0539c344",
-      "decodedBytes": 2963848,
+      "adaptedSourceSha256": "d23b2f4a6b8dba8fd415e2c0d9922e7a95d3e1110a824e29585f6280dc77a7df",
+      "decodedBytes": 2963928,
       "id": "nature-r63-real-fern",
-      "sourceSha256": "8771cb7918f281c75ddd382d00d86a89644d7ad2c29696080f660fbc0539c344",
-      "transferBytes": 2893217,
-      "url": "../../imports/nature/r63-real-fern-source.glb.gz?v=r63source"
+      "sourceSha256": "d23b2f4a6b8dba8fd415e2c0d9922e7a95d3e1110a824e29585f6280dc77a7df",
+      "transferBytes": 2893281,
+      "url": "../../imports/nature/r64-fern-photometric-calibration.glb.gz?v=r64source"
     }
   ],
   "replacedShadowAreas": [
