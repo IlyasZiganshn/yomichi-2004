@@ -37,7 +37,7 @@ jobs:
           echo '2dd177006dfdde3a4d4ae3fe5279c323a8253fb555ec6257f837d3c18047abe9  jobs.tar.gz' | sha256sum -c -
           tar xzf jobs.tar.gz
           curl -fLsS "https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/$GITHUB_SHA/recovered/surface-r29/render-production-modes.py" -o surface-r29/render-production-modes.py
-          echo '1ec4217715d9c3d4cc15501c8ad26f165d8f17efa3204629d8cb93008ca3c17c  surface-r29/render-production-modes.py' | sha256sum -c -
+          echo '125a152f7339eefce8ea8d7ea9a2c584ad73734709face44359e617829ba6b35  surface-r29/render-production-modes.py' | sha256sum -c -
           python -m pip install numpy scipy pillow
           g++ -O3 -std=c++17 -pthread r28-bake-tools/src/authoring/kitahashi/contact-atlas/chart_samples.cpp -o r28-bake-tools/chart-samples
           python -u r28-bake-tools/production.py r28-architecture "$MODE" "r28-bake/$MODE" --threads 4 --spp 64 --pack-only
