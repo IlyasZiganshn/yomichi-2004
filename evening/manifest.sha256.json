@@ -1,5 +1,5 @@
 {
-  "build": "Yomichi 2004 R52 exact all-mode source draft, scanned late-century horizontal cladding on five north buildings; physical fields deliberately stale",
+  "build": "Yomichi 2004 R54 exact all-mode source draft, actual residential services and corrected seven detached balconies; physical fields deliberately stale",
   "entry": "index.html",
   "files": {
     ".nojekyll": {
@@ -7,8 +7,8 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "CREDITS.txt": {
-      "bytes": 16577,
-      "sha256": "f99926c3d05443f59a2dcd15e392bc4d62de1ce296149211557e9ab2759a89c4"
+      "bytes": 17139,
+      "sha256": "f73d52bf934259dd85efe55ebe6807586740cc2b99d6f708fd1a9c5d2799cd5e"
     },
     "SKY-SOURCES.md": {
       "bytes": 5679,
@@ -1191,8 +1191,8 @@
       "sha256": "7e1cd7c3254bd2d40c89db37c2e923089ff272879f6d3ceffabf4bfaf1eb3490"
     },
     "imports/placements.json": {
-      "bytes": 390594,
-      "sha256": "ffac3ce4ca8a7183bb8e2a66ea0900063038ce2d6599b5ed631ddf0920423658"
+      "bytes": 390607,
+      "sha256": "c3081d1a92289c9d350f4f3fc0b7a51d025d5266bcfa3bbca0ff1a3c109e77f7"
     },
     "imports/texture-fallback/03579cbecf3f11b1b2050d109301e64345d5dc3c71caebe22e71698ea152cc05.bin": {
       "bytes": 4181085,
@@ -1841,6 +1841,10 @@
       "imports/architecture/horizon-north-r52-siding.glb.gz": {
         "bytes": 4242416,
         "sha256": "2e6b10e982dddc30f5f50a41a358d70701f43a90989404c2a87519ffa1a9c1bb"
+      },
+      "imports/architecture/horizon-north-r54-connected-balconies.glb.gz": {
+        "bytes": 4961468,
+        "sha256": "dc36d2859dc8e00d9688e9cbb0ea1990992513720fd6c4d38f528108f27e2a31"
       },
       "imports/architecture/horizon-southeast-r16.glb.gz": {
         "bytes": 1154848,
