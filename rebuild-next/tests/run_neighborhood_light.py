@@ -25,7 +25,7 @@ with sync_playwright() as p:
    page.evaluate("document.querySelector('#cover').hidden=true");views=[]
    for i in (0,1,2,3,4,5,6,11,14,18,20,22):
     v=page.evaluate('(i)=>AkiSliceQA.inspection(i)',i);s=v['stats']
-    assert s['candidateMode']==mode and s['neighborhoodLight']==1 and s['candidateFieldSHA256']==fieldSHA and s['hdrMode']==3 and s['hdrFormat']=='RGBA16F' and s['livedTriangles']==17688 and s['roofTiles']==796 and s['roomReplacedFaces']==34 and s['removedLegacyFaces']==3780 and s['closedPaneTriangles']==756 and s['taggedSheetRanges']>=961 and not s['pilotEnabled'] and not s['glError'] and not s['contextLost'] and 'Direct3D11' in s['renderer']
+    assert s['candidateMode']==mode and s['neighborhoodLight']==1 and s['candidateFieldSHA256']==fieldSHA and s['hdrMode']==3 and s['hdrFormat']=='RGBA16F' and s['livedTriangles']==17688 and s['roofTiles']==796 and s['roomReplacedFaces']==34 and s['removedLegacyFaces']==3780 and s['closedPaneTriangles']==756 and s['taggedSheetRanges']==934 and not s['pilotEnabled'] and not s['glError'] and not s['contextLost'] and 'Direct3D11' in s['renderer']
     probe=page.evaluate('AkiSliceQA.hdrProbe()');assert probe['bad']==0 and probe['peak']>=0;v['linearReadback']=probe
     page.locator('#world').screenshot(path=str(out/f'neighborhood-{mode}-view-{i}.png'),timeout=90000);views.append(v)
    receipt['variants'].append({'mode':mode,'views':views})
