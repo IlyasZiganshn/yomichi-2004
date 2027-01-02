@@ -1,0 +1,182 @@
+[
+  {
+    "path": "available-lighting-profiles.json",
+    "bytes": 9759,
+    "sha256": "5989e8a4f21c1f9b0f2bfcda530d55d7ea899afe86af38ba75f0c783e91f932a",
+    "gitBlobSHA1": "efcece5c8b266e7fd931fd0226c48ece0823f640"
+  },
+  {
+    "path": "contact-atlas.mjs",
+    "bytes": 4935,
+    "sha256": "44cbcce1e77fd5ddb83f99d0059c44effc8643bbf28702752afd7605d491be42",
+    "gitBlobSHA1": "cf3e2f4d3e0d8b2cba70c08ed03e7019447d8f7e"
+  },
+  {
+    "path": "evening/contact-atlas.mjs",
+    "bytes": 4935,
+    "sha256": "44cbcce1e77fd5ddb83f99d0059c44effc8643bbf28702752afd7605d491be42",
+    "gitBlobSHA1": "cf3e2f4d3e0d8b2cba70c08ed03e7019447d8f7e"
+  },
+  {
+    "path": "evening/imports/contact-atlas.bin.gz",
+    "bytes": 914506,
+    "sha256": "1bf14d2ca64d55b3a2468940885dbfa1adb840f7b5735eb3267af1a630b5fa5d",
+    "gitBlobSHA1": "1eea8edf8f86254c09c1692f38df016e9468d218"
+  },
+  {
+    "path": "evening/imports/contact-atlas.json",
+    "bytes": 20608,
+    "sha256": "01ae926376e94cc9f1ea09ea160a74bfc0adae528844a57b2cfc8eb3e7dee5f5",
+    "gitBlobSHA1": "d1817df16fda8228af23603ce7559f64292917fd"
+  },
+  {
+    "path": "evening/imports/placements.json",
+    "bytes": 156597,
+    "sha256": "afb24dbf926dc91e39d01678c70c980cc1da30c1a6c4c513fc39e2a4dd895708",
+    "gitBlobSHA1": "4b75202250709664059c492b2014dc223cdc0faa"
+  },
+  {
+    "path": "evening/imports-render.mjs",
+    "bytes": 36485,
+    "sha256": "2eca7dfea4c73111ffb4352ae8e5df9d414d002e28e74dacfd4af03d7ba21d81",
+    "gitBlobSHA1": "e57d0a1252c3c1be5d68bfd7d4ad329cfc34cd75"
+  },
+  {
+    "path": "evening/index.html",
+    "bytes": 14525,
+    "sha256": "f4a14dd5fb7934f746a244ef388160a7b521ebd51385e81c4556f9e53a162aba",
+    "gitBlobSHA1": "bfd06abf8dd98df32f356d841cd2995c622ffbf3"
+  },
+  {
+    "path": "evening/main.js",
+    "bytes": 20896,
+    "sha256": "e11d9ef11d36a9cf0b5ef64e39bff3dc5ef33f5418bf80670c6112babbea4eac",
+    "gitBlobSHA1": "dcbefe476824937fcb60cb983477ea30481c1804"
+  },
+  {
+    "path": "evening/manifest.sha256.json",
+    "bytes": 119813,
+    "sha256": "35e0229b79ce9911144b13ef09a7b58fb5c70fa4fd758e9ffb9a9f2ffddcf815",
+    "gitBlobSHA1": "3d4c6aa1ae7bb19bd35e10935a04ce01aeab868e"
+  },
+  {
+    "path": "evening/render.js",
+    "bytes": 28131,
+    "sha256": "4aed3e40ffee9c68679840ffa791023d88963ee6c151d6f2e7dc8dba3677dc03",
+    "gitBlobSHA1": "c2302e0fa4b179f8258dc9baea0091b46b6d4240"
+  },
+  {
+    "path": "imports/architecture/horizon-southwest-r29-chart.glb.gz",
+    "bytes": 1925890,
+    "sha256": "db4b5d848098e628d89c5329f7a76ca8c179aa2888a155fb78bab4f7669a2430",
+    "gitBlobSHA1": "76234c2fb78955039d2407a154603d4da609f144"
+  },
+  {
+    "path": "imports/architecture/horizon-west-r29-chart.glb.gz",
+    "bytes": 3699067,
+    "sha256": "48853f63403ad487b4b89ead1fedf4bbde0ead6dc22627524faac20ecbcff01a",
+    "gitBlobSHA1": "ea18620903f0b4646bde80e41f9e64344b4dc63a"
+  },
+  {
+    "path": "imports/contact-atlas.bin.gz",
+    "bytes": 830553,
+    "sha256": "b6662c314bfada785a44523ab6da5723fd7fec2ee02fe5a4352cd764d0cc2386",
+    "gitBlobSHA1": "b5e86a15b5cbe8d80ace9847738641f5b7728105"
+  },
+  {
+    "path": "imports/contact-atlas.json",
+    "bytes": 20608,
+    "sha256": "95061f91abc69ef84a1ec96ece51756417ff426484ccce2181661f84dd4bdfa2",
+    "gitBlobSHA1": "7d537502298b7b93e206630ee0787c2e58956a20"
+  },
+  {
+    "path": "imports/placements.json",
+    "bytes": 155631,
+    "sha256": "716151323d29088eeb6471fbcd7103bda4d00e5f5a7d7aaa872c821110c69d04",
+    "gitBlobSHA1": "0663e3ad36c84418f91541432e0ae6ceec899d5a"
+  },
+  {
+    "path": "imports-render.mjs",
+    "bytes": 36485,
+    "sha256": "2eca7dfea4c73111ffb4352ae8e5df9d414d002e28e74dacfd4af03d7ba21d81",
+    "gitBlobSHA1": "e57d0a1252c3c1be5d68bfd7d4ad329cfc34cd75"
+  },
+  {
+    "path": "index.html",
+    "bytes": 14524,
+    "sha256": "0da5c85be3624847385982955128f9d1b71909a469bca31b633bf8079b060178",
+    "gitBlobSHA1": "0b167b6362b1835af9026c4f11bc8f289ac5921d"
+  },
+  {
+    "path": "main.js",
+    "bytes": 20895,
+    "sha256": "dfb4b6159d0aeb279ce5abac625945c4d466a6a62d74c5520a42dbc1d20fc4bf",
+    "gitBlobSHA1": "6cc71bf787bb55837c8c8373b042695b06516b4c"
+  },
+  {
+    "path": "manifest.sha256.json",
+    "bytes": 251312,
+    "sha256": "3f8a4968344a3bc03113b0a5e51ee22c7e7b7f9bdab6f453cba73bc61199702f",
+    "gitBlobSHA1": "e73eb43e4f5a4a4227f3a1ecf7dc62a38a3c2be4"
+  },
+  {
+    "path": "night/contact-atlas.mjs",
+    "bytes": 4935,
+    "sha256": "44cbcce1e77fd5ddb83f99d0059c44effc8643bbf28702752afd7605d491be42",
+    "gitBlobSHA1": "cf3e2f4d3e0d8b2cba70c08ed03e7019447d8f7e"
+  },
+  {
+    "path": "night/imports/contact-atlas.bin.gz",
+    "bytes": 755830,
+    "sha256": "7b0e5e6f66b4473c204fc714b34fdd04993b46484ad8b4b5339b23adee21fd2f",
+    "gitBlobSHA1": "047ed3780e8f560d7fa9cb01514b880524abedc2"
+  },
+  {
+    "path": "night/imports/contact-atlas.json",
+    "bytes": 20608,
+    "sha256": "d4f783a54834027bcb123e95abc89b22e3e724a4dfdf8ddf4c6dd04d774d0de2",
+    "gitBlobSHA1": "6d0c89e1132263e0f067af1a5cfbc2ae1ee30574"
+  },
+  {
+    "path": "night/imports/placements.json",
+    "bytes": 156597,
+    "sha256": "da4ea102a7539b493686961d9f6f5cad5c121bb22f914e7d08c10b2431026783",
+    "gitBlobSHA1": "c0e465db1daf5e5ce988c3e31243512797d0ff19"
+  },
+  {
+    "path": "night/imports-render.mjs",
+    "bytes": 36485,
+    "sha256": "2eca7dfea4c73111ffb4352ae8e5df9d414d002e28e74dacfd4af03d7ba21d81",
+    "gitBlobSHA1": "e57d0a1252c3c1be5d68bfd7d4ad329cfc34cd75"
+  },
+  {
+    "path": "night/index.html",
+    "bytes": 14525,
+    "sha256": "61ee1c0376abacc95ab3ccf313cc470b0de5d9e40759d1f846d099d3b549d0a3",
+    "gitBlobSHA1": "53b4db5713fe1f6677aba121c4697a927b6d9a5f"
+  },
+  {
+    "path": "night/main.js",
+    "bytes": 20896,
+    "sha256": "e11d9ef11d36a9cf0b5ef64e39bff3dc5ef33f5418bf80670c6112babbea4eac",
+    "gitBlobSHA1": "dcbefe476824937fcb60cb983477ea30481c1804"
+  },
+  {
+    "path": "night/manifest.sha256.json",
+    "bytes": 120091,
+    "sha256": "70eae2ee5f5fa00cf9866ca217a093730915c8cba22b776e56f771530753310f",
+    "gitBlobSHA1": "86e8017fdb3093864b442f525397a600c9b482de"
+  },
+  {
+    "path": "night/render.js",
+    "bytes": 30268,
+    "sha256": "b839cc36e1bc8f32be238524f3fd701e950aba54662e6cc17fbaa4cd27564d10",
+    "gitBlobSHA1": "de8ed3a81c2aa5b0b031761ce2124587af1b726c"
+  },
+  {
+    "path": "render.js",
+    "bytes": 30326,
+    "sha256": "3548cffeaf5f245a49711812691d0c24ad1693fddb4b275e7501be0e5be9d5bb",
+    "gitBlobSHA1": "2daa9fae952f9ad4544a85719ec5d951f1b7d2e0"
+  }
+]

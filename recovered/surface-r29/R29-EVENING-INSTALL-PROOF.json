@@ -1,0 +1,25 @@
+{
+  "mode": "evening",
+  "parentLegacyPhysicsInputDigest": "31d607806142f15d8b0ae99dc80bf47879c982251f0104faf9ab2f11a2350ebb",
+  "physicalCanonicalGeometry": "3a64c48fcd3aae8b2cbac0968cf4a9971a406762cf06367140a723f3e4016aa2",
+  "modeReceiverPhysicalInputDigest": "3b28550b6a9a7f23ee41fc6debb7d594bcb706c259b0fba4b58d0b83f49bc7fd",
+  "publicParentRepackInputDigest": "3b28550b6a9a7f23ee41fc6debb7d594bcb706c259b0fba4b58d0b83f49bc7fd",
+  "metadataAdaptedInputDigest": "e4f526105e1993b46ddb765cf4133f62f32fded5131064b98d5a4c7e6b59e26a",
+  "sourcePhysicalArraysExact": true,
+  "legacyAtlasRawSHA256": "de5b96745085a71811be7e12d4675d35f7c5dc0697d4c88483ff7311cce955d6",
+  "legacyAtlasSize": [
+    512,
+    214
+  ],
+  "legacyBytesRetainedExact": true,
+  "physicalNewReceivers": 136239,
+  "newSourceAtlasSHA256": "a869282fc3a3bf831a582fbadb805ab93f21ed799baecc7c117175494a6d53b3",
+  "newSourceAtlasRawSHA256": "92bea0579a1329073adf3dca345823aefaf6ef2b565f3766427ad4b2a842ab8f",
+  "acceptedCharts": 31,
+  "independentChartWitnesses": 496,
+  "totalNewPhysicalRays": 50719488,
+  "combinedSHA256": "1bf14d2ca64d55b3a2468940885dbfa1adb840f7b5735eb3267af1a630b5fa5d",
+  "combinedRawHash": "f37e7e3f9ee43af587ed18e775daf5d7bc081a425d9c70c6ebf67159f68991c7",
+  "combinedValidTexels": 151198,
+  "scope": "Exact mode-specific physical irradiance on unchanged packed triangles/materials, then UV-only adaptation. Existing legacy atlas coordinates/bytes exactly preserved. New exterior front-side only; unmeasured sides remain invalid and use existing physical SH. No global exposure change."
+}

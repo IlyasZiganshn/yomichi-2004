@@ -1,0 +1,219 @@
+{
+  "scope": "Source-exact preliminary housing placement; no new geometry, not a full intersection test. Only real opaque wall coverage and source volume interior face check. Need manufacture-accurate original geometry and full triangle/world/nav QA before install.",
+  "references": [
+    {
+      "url": "https://www.city.kyoto.lg.jp/sogo/page/0000035741.html",
+      "note": "Kyoto city planning report 2000: traditional exterior composition differs with house type, period and neighborhood."
+    },
+    {
+      "url": "https://www.city.kyoto.lg.jp/tokei/cmsfiles/contents/0000161/161706/kyomachiyadekirukotoshu-R3.pdf#page=55",
+      "note": "Exterior wooden rain-shutter storage case mounted on column, exact facade component."
+    },
+    {
+      "url": "https://www.lixil.co.jp/corporate/csr/report/pdf/tostem/2005-allpages.pdf#page=59",
+      "note": "Tostem historical chronology: 1979 Dan insulated rain shutter sash; 1986 aluminum sash and blind shutters."
+    },
+    {
+      "url": "https://www2.lixil.co.jp/rp/dfw/lixila1330ex/metalproductinfo/ui/drawing/DrawList.aspx?pageFrom=local_category&pgindex=1&shouhinCategory=%E7%AA%93%E3%83%BB%E3%82%B7%E3%83%A3%E3%83%83%E3%82%BF%E3%83%BC&shouhinSeries=%E9%9B%A8%E6%88%B8%E3%82%B5%E3%83%83%E3%82%B7%EF%BC%A4%EF%BD%81%EF%BD%8E%EF%BC%88%E5%86%85%E4%BB%98%EF%BC%89&zumenCategory=%E5%9F%BA%E6%9C%AC%E5%9B%B3",
+      "note": "LIXIL DAN historical storage box product drawings with 1974\u20131981 dated products. No exact product identity claimed."
+    }
+  ],
+  "rows": [
+    {
+      "model": "horizon-west",
+      "house": "kyoh_data_data75__126",
+      "year": 1982,
+      "type": "family",
+      "side": 0,
+      "story": 1,
+      "window": [
+        -1.6989473088255154,
+        0.5285613849679383,
+        4.233151842522622,
+        6.397122741496563,
+        "sliding"
+      ],
+      "caseSide": "right",
+      "caseBoundsUV": [
+        0.5435613849679383,
+        4.218151842522622,
+        1.732315731864665,
+        6.412122741496563
+      ],
+      "sourcePlaneV": 5.285021335484839,
+      "outerDepth": 0.19,
+      "opaqueWallCoverage": 1.0,
+      "existingSourceFacesStrictlyInsideVolume": 0,
+      "sourceSHA256": "8e606cc5cd40222ec91b533373ff62e6a0e4e80138c37d34cb8e905367efce16",
+      "preliminaryAccepted": true
+    },
+    {
+      "model": "horizon-west",
+      "house": "kyoh_data_data75__133",
+      "year": 1917,
+      "type": "machiya",
+      "side": 2,
+      "story": 1,
+      "window": [
+        -1.2526291510580043,
+        0.7515774906348025,
+        4.938283652091027,
+        6.933692925548554,
+        "window"
+      ],
+      "caseSide": "left",
+      "caseBoundsUV": [
+        -2.3447324719044076,
+        4.923283652091027,
+        -1.2676291510580042,
+        6.948692925548554
+      ],
+      "sourcePlaneV": 6.6340537517451965,
+      "outerDepth": 0.19,
+      "opaqueWallCoverage": 1.0,
+      "existingSourceFacesStrictlyInsideVolume": 110,
+      "sourceSHA256": "8e606cc5cd40222ec91b533373ff62e6a0e4e80138c37d34cb8e905367efce16",
+      "preliminaryAccepted": false
+    },
+    {
+      "model": "horizon-west",
+      "house": "kyoh_data_data75__133",
+      "year": 1917,
+      "type": "machiya",
+      "side": 2,
+      "story": 1,
+      "window": [
+        -1.2526291510580043,
+        0.7515774906348025,
+        4.938283652091027,
+        6.933692925548554,
+        "window"
+      ],
+      "caseSide": "right",
+      "caseBoundsUV": [
+        0.7665774906348025,
+        4.923283652091027,
+        1.8436808114812058,
+        6.948692925548554
+      ],
+      "sourcePlaneV": 6.6340537517451965,
+      "outerDepth": 0.19,
+      "opaqueWallCoverage": 1.0,
+      "existingSourceFacesStrictlyInsideVolume": 0,
+      "sourceSHA256": "8e606cc5cd40222ec91b533373ff62e6a0e4e80138c37d34cb8e905367efce16",
+      "preliminaryAccepted": true
+    },
+    {
+      "model": "horizon-west",
+      "house": "kyoh_data_data75__64",
+      "year": 1912,
+      "type": "machiya",
+      "side": 2,
+      "story": 1,
+      "window": [
+        -1.3091111718113857,
+        0.7854667030868314,
+        4.894997634613515,
+        6.872254707193376,
+        "window"
+      ],
+      "caseSide": "left",
+      "caseBoundsUV": [
+        -2.4464001092604946,
+        4.879997634613515,
+        -1.3241111718113856,
+        6.887254707193375
+      ],
+      "sourcePlaneV": 6.353400216657659,
+      "outerDepth": 0.19,
+      "opaqueWallCoverage": 1.0,
+      "existingSourceFacesStrictlyInsideVolume": 110,
+      "sourceSHA256": "8e606cc5cd40222ec91b533373ff62e6a0e4e80138c37d34cb8e905367efce16",
+      "preliminaryAccepted": false
+    },
+    {
+      "model": "horizon-west",
+      "house": "kyoh_data_data75__64",
+      "year": 1912,
+      "type": "machiya",
+      "side": 2,
+      "story": 1,
+      "window": [
+        -1.3091111718113857,
+        0.7854667030868314,
+        4.894997634613515,
+        6.872254707193376,
+        "window"
+      ],
+      "caseSide": "right",
+      "caseBoundsUV": [
+        0.8004667030868314,
+        4.879997634613515,
+        1.9227556405359398,
+        6.887254707193375
+      ],
+      "sourcePlaneV": 6.353400216657659,
+      "outerDepth": 0.19,
+      "opaqueWallCoverage": 1.0,
+      "existingSourceFacesStrictlyInsideVolume": 0,
+      "sourceSHA256": "8e606cc5cd40222ec91b533373ff62e6a0e4e80138c37d34cb8e905367efce16",
+      "preliminaryAccepted": true
+    },
+    {
+      "model": "horizon-west",
+      "house": "kyoh_data_data75__144",
+      "year": 1917,
+      "type": "machiya",
+      "side": 2,
+      "story": 1,
+      "window": [
+        -1.0996815870272814,
+        0.6598089522163688,
+        3.727566797252,
+        5.215256099325419,
+        "window"
+      ],
+      "caseSide": "left",
+      "caseBoundsUV": [
+        -2.0694268566491067,
+        3.712566797252,
+        -1.1146815870272813,
+        5.230256099325419
+      ],
+      "sourcePlaneV": 6.3862179927223055,
+      "outerDepth": 0.19,
+      "opaqueWallCoverage": 1.0,
+      "existingSourceFacesStrictlyInsideVolume": 0,
+      "sourceSHA256": "8e606cc5cd40222ec91b533373ff62e6a0e4e80138c37d34cb8e905367efce16",
+      "preliminaryAccepted": true
+    },
+    {
+      "model": "horizon-west",
+      "house": "kyoh_data_data75__144",
+      "year": 1917,
+      "type": "machiya",
+      "side": 2,
+      "story": 1,
+      "window": [
+        -1.0996815870272814,
+        0.6598089522163688,
+        3.727566797252,
+        5.215256099325419,
+        "window"
+      ],
+      "caseSide": "right",
+      "caseBoundsUV": [
+        0.6748089522163688,
+        3.712566797252,
+        1.629554221838194,
+        5.230256099325419
+      ],
+      "sourcePlaneV": 6.3862179927223055,
+      "outerDepth": 0.19,
+      "opaqueWallCoverage": 1.0,
+      "existingSourceFacesStrictlyInsideVolume": 0,
+      "sourceSHA256": "8e606cc5cd40222ec91b533373ff62e6a0e4e80138c37d34cb8e905367efce16",
+      "preliminaryAccepted": true
+    }
+  ]
+}

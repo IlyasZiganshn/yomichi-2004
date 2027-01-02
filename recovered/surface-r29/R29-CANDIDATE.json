@@ -1,0 +1,20 @@
+{
+  "candidate": "b1dcec6830050b4bfd18e1dd1d90ef2a6eaf2c54",
+  "rootManifest": "3f8a4968344a3bc03113b0a5e51ee22c7e7b7f9bdab6f453cba73bc61199702f",
+  "parentLive": "cebd4ae24a0d24343a5768915f26d430b4d7d028",
+  "changedPaths": 30,
+  "physicalModeAccepted": [
+    31,
+    31,
+    31
+  ],
+  "receiversPerMode": 136239,
+  "physicalRays": 158176512,
+  "dayPhysicalBranch": "acba2f80a0f2f596e7989c6dbdb93ddcaea2dd41",
+  "nightIndependentPhysicalBranch": "6d8b9e8fb2181e402123259c3a312369d7285d57",
+  "nightIndependentOutputByteExact": true,
+  "startupRun": 53223809833,
+  "enduranceRun": 53223809743,
+  "qaCommit": "cebe0325f189ee07bd293f197d79fdd637ae3b96",
+  "status": "candidate only; pending actual final renderer review, ordinary all modes and Windows QA"
+}
