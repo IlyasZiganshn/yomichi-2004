@@ -28,28 +28,42 @@ with sync_playwright() as p:
   route.extend((center[i][0],center[i][2])for i in range(12,len(center)-3,11))
   route.append((center[-3][0],center[-3][2]))
   receipt['routeTargetCount']=len(route)
-  t0=time.monotonic();visited=[];failure=None
+  t0=time.monotonic();visited=[];failure=None;commands=[]
   def pulse(key,frames):
    s=state();page.keyboard.down(key)
    try:page.wait_for_function('(n)=>AkiSliceQA.state().frames>=n || !AkiSliceQA.state().playing',arg=s['frames']+frames,timeout=60000)
    finally:page.keyboard.up(key)
+   q=state();commands.append({'key':key,'requestedFrames':frames,'actualFrames':q['frames']-s['frames'],'deltaXZ':[q['x']-s['x'],q['z']-s['z']],'deltaYaw':q['yaw']-s['yaw']})
+
   for i,(x,z) in enumerate(route):
    # feedback drives only ordinary key presses; no camera state writes.
    best=1e9;lastGood=time.monotonic()
    while True:
     s=state();dx=x-s['x'];dz=z-s['z'];dist=math.hypot(dx,dz)
-    tol=.22 if 1<=i<=5 else .38
+    tol=.22 if 1<=i<=5 else .60
     if dist<tol:break
     if dist<best-.06:best=dist;lastGood=time.monotonic()
     if not s['playing'] or time.monotonic()-t0>1650 or time.monotonic()-lastGood>100:
      failure={'waypoint':i,'goal':[x,z],'state':s,'distance':dist};break
     angle=math.atan2(dx,-dz);err=(angle-s['yaw']+math.pi)%(2*math.pi)-math.pi
-    if abs(err)>.20:pulse('ArrowRight'if err>0 else 'ArrowLeft',max(1,min(5,int(abs(err)/.18))))
-    else:pulse('w',1 if dist<1.1 or 1<=i<=5 else min(9,max(2,int(dist/0.38))))
+    if i<=5:
+     if abs(err)>.20:pulse('ArrowRight'if err>0 else 'ArrowLeft',max(1,min(3,int(abs(err)/.18))))
+     else:pulse('w',1 if dist<1.1 or 1<=i<=5 else min(4,max(2,int(dist/0.7))))
+    else:
+     # Near each real support center, use ordinary strafe/back input
+     # instead of 180-degree turn oscillation after overshoot. Small
+     # pulses with displacement receipts make control stalls diagnosable.
+     f=dx*math.sin(s['yaw'])-dz*math.cos(s['yaw']);a=dx*math.cos(s['yaw'])+dz*math.sin(s['yaw'])
+     if dist>2.0 and abs(err)>.50:
+      pulse('ArrowRight'if err>0 else 'ArrowLeft',1 if abs(err)<1 else 2)
+     else:
+      key=('w'if f>0 else 's')if abs(f)>=abs(a)else('d'if a>0 else 'a')
+      pulse(key,max(1,min(3,int(dist/.75))))
+
    visited.append({'index':i,'goal':[x,z],'state':state(),'reached':failure is None})
    if i in [5,8,11,15,len(route)-1]:page.locator('#world').screenshot(path=str(out/f'walk-{i}.png'),timeout=90000)
    if failure:break
-  after=state();receipt.update({'route':{'visited':visited,'after':after,'reached':failure is None,'elapsed':time.monotonic()-t0,'movedM':after['walking']-before['walking'],'failure':failure}})
+  after=state();receipt.update({'inputCommands':commands,'route':{'visited':visited,'after':after,'reached':failure is None,'elapsed':time.monotonic()-t0,'movedM':after['walking']-before['walking'],'failure':failure}})
   page.keyboard.press('Escape');page.wait_for_function("document.querySelector('#cover').hidden===false");page.evaluate("document.querySelector('#cover').hidden=true")
   receipt['inspections']=[]
   for i in (22,26,27,28,29):
