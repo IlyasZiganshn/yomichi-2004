@@ -1,0 +1,16 @@
+{
+  "schema": "yomichi/roof-glass-registry-rebind/1",
+  "originalGLB": "58ce7deef947d3323ba664fdcdc60b2fcb4e0267bad6d0893bbaf72f60b180f4",
+  "replacementGLB": "6088223e0206b169511a246db783ca9bd686e210a85fa4305ed5be210b0481f3",
+  "exactUnchangedRegisteredPrimitives": [
+    {
+      "materialIndex": 18,
+      "meshIndex": 0,
+      "primitiveIndex": 18,
+      "sheets": 27
+    }
+  ],
+  "sourceRegistrySHA256": "75ead80b8a9d3ad25780f4f91f767be2166fedeb438cca4c90fe879f7ad8fce0",
+  "scope": "Only source digest rebinding; original registered optical panes and geometry byte-identical.",
+  "reboundSHA256": "b4ea05053d89f3b9bb7643166f135cae0b912749956ee1f4616698465d04014a"
+}
