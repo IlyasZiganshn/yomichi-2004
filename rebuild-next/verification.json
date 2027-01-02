@@ -1,0 +1,68 @@
+{
+  "date": "2027-01-02",
+  "scope": "Static and CPU verification, no GPU/visual or performance release approval",
+  "r59b": {
+    "commit": "b90abe63ff1402d1301a90c9a71aebf235c3690b",
+    "manifestSHA256": "da3eecc438e3308a1509a0a2aabce8ce4841f3122ad3c0aa2a625c69e9c3b580",
+    "manifestVerifiedFiles": 1680,
+    "manifestMismatchCount": 0,
+    "catalog": {
+      "cellCount": 110,
+      "duplicateAliasBytes": 267699639,
+      "globalInstances": 3,
+      "importedTriangleInstances": 5362072,
+      "instances": 1102,
+      "manifestBytes": 876497480,
+      "manifestFiles": 1680,
+      "modelDecodedBytes": 387886652,
+      "modelTransferBytes": 107139185,
+      "models": 167,
+      "uniqueTransportBytes": 608797841,
+      "uniqueTransportObjects": 876
+    }
+  },
+  "r64b": {
+    "commit": "8b2898ee7659d31497679c3feab503ab7478169e",
+    "manifestSHA256": "a80905955b67e06cb09215d7ffd49212c84e74895acc2d1af920d8c88b3db266",
+    "manifestVerifiedFiles": 1689,
+    "manifestMismatchCount": 0,
+    "catalog": {
+      "cellCount": 110,
+      "duplicateAliasBytes": 237854453,
+      "globalInstances": 3,
+      "importedTriangleInstances": 5513121,
+      "instances": 1139,
+      "manifestBytes": 872917696,
+      "manifestFiles": 1689,
+      "modelDecodedBytes": 391074680,
+      "modelTransferBytes": 110265900,
+      "models": 169,
+      "uniqueTransportBytes": 635063243,
+      "uniqueTransportObjects": 905
+    }
+  },
+  "native": {
+    "triangles": 406979,
+    "cells": 315,
+    "packetBytes": 35820452,
+    "originalBytes": 34186236,
+    "originalTriangleIDsPreserved": true,
+    "sourceGeometrySHA256": "82896e06a00b4c04fbf699acbfcdc110d3df520a1e7d1689a1327e684639e343"
+  },
+  "tests": {
+    "pythonPassed": 8,
+    "nodeResourceAndCellPassed": 6,
+    "nodeLightingPassed": 6,
+    "realGLBPoolChecked": 169,
+    "peakPoolDecodedResidentBytes": 100600376,
+    "poolBudgetBytes": 100663296,
+    "marketPrefetchModels": 140,
+    "globalModels": 3,
+    "marketPlannedDecodedBytes": 312952032,
+    "visualA_B": false,
+    "wgslGPUCompiled": false,
+    "runtimeIntegrated": false,
+    "hardwareFPS": null,
+    "releaseApproved": false
+  }
+}
