@@ -1,0 +1,94 @@
+name: R50 exact all-mode physical visual with cultivated plots and woods
+on:
+  push:
+    branches: ['qa/r16-d3d11']
+    paths: ['.github/workflows/r50-all-mode-visual.yml']
+permissions:
+  contents: read
+jobs:
+  night:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - label: day
+            folder: ""
+            ref: 89f8c22e229f50c69785438ee20b390b7a1ece2d
+          - label: evening
+            folder: "evening/"
+            ref: 89f8c22e229f50c69785438ee20b390b7a1ece2d
+          - label: night
+            folder: "night/"
+            ref: 89f8c22e229f50c69785438ee20b390b7a1ece2d
+    runs-on: windows-latest
+    timeout-minutes: 18
+    steps:
+      - name: Keep exact bytes
+        run: git config --global core.autocrlf false
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ matrix.ref }}
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - shell: pwsh
+        run: |
+          python -m pip install playwright pillow
+          python -m playwright install chromium
+      - name: Render exact same eye positions with ordinary night exposure
+        shell: pwsh
+        env:
+          PYTHONUTF8: '1'
+          LABEL: ${{ matrix.label }}
+          FOLDER: ${{ matrix.folder }}
+        run: |
+          @'
+          import json,os,sys,math,time,http.server,threading,mimetypes,base64,io,hashlib
+          from pathlib import Path
+          from PIL import Image,ImageDraw
+          from playwright.sync_api import sync_playwright
+          sys.stdout.reconfigure(encoding='utf-8',errors='replace')
+          mimetypes.add_type('text/javascript','.mjs');mimetypes.add_type('text/javascript','.js')
+          class Q(http.server.SimpleHTTPRequestHandler):
+              def log_message(self,*args): pass
+          srv=http.server.ThreadingHTTPServer(('127.0.0.1',0),Q);threading.Thread(target=srv.serve_forever,daemon=True).start()
+          D=Path('mode-visual');D.mkdir()
+          poses=[('centre-market', 18.15, 24.1, 3.141592653589793, 0.06), ('west-lane', -41.0, 35.0, 0.0, 0.03), ('southeast-lane', 70.2, 46.0, 3.141592653589793, 0.025), ('north-lane-1', -29.0, -94.19999999999999, 3.141592653589793, -0.11), ('north-lane-2', -37.4, -105.4, 3.141592653589793, -0.11), ('north-lane-3', -29.4, -102.19999999999999, 3.141592653589793, -0.11), ('north-lane-4', 37.400000000000006, -131.8, 0.0, -0.11), ('north-lane-5', -1.0, -88.6, -2.356194490192345, -0.11), ('north-lane-6', 20.200000000000003, -130.2, 0.0, -0.11), ('garden-bed-1', -29.25416623832037, -89.07083247012149, 2.0673680116107978, -0.26), ('garden-bed-2', -37.34999969229102, -118.32941133748082, -2.0821784267804238, -0.26), ('garden-bed-3', -24.74999950453639, -83.94999906048179, -0.17982452384165087, -0.26), ('garden-bed-5', 3.5900009177625183, -93.18999919816852, 2.9481747878621007, -0.26), ('garden-bed-6', 20.250001166015863, -128.1499997191131, 1.0745855702048652, -0.26), ('roof-21', 20.250001166015863, -137.37499985657632, -2.558805500210659, 0.18695649632333985), ('roof-16', -37.34999969229102, -119.37352900009822, 2.1744873840381556, 0.33722318533357487), ('roof-46', -37.34999969229102, -108.97352884512614, -0.28786101984133633, 0.3147436777514897), ('roof-73', -37.34999969229102, -112.06470536177649, 2.2488921176433845, 0.2685675113165216), ('lamp-0', 7.350000973790884, -69.39999884366989, -2.928697800048461, 0.27), ('lamp-4', -37.34999969229102, -116.26176424784695, 0.40586098524553804, 0.27), ('lamp-7', 1.6166675550242262, -83.34999905154109, -0.5338034353324652, 0.27), ('plot-1-from-route-1', -37.34999969229102, -116.24117601224604, -1.5926187449126852, -0.07900745082432549), ('plot-1-from-route-2', -37.34999969229102, -113.13823478953803, -1.3173808551240667, -0.05994457712856318), ('plot-1-from-route-3', -37.34999969229102, -119.37352900009822, -1.8671053980192804, -0.09192545155408574), ('plot-2-from-route-1', -37.34999969229102, -102.66764639822, -1.0333112145863717, -0.05577245639952494), ('plot-2-from-route-2', -37.34999969229102, -114.15294068701127, -2.125328747680937, -0.11874707852339571), ('plot-2-from-route-3', -37.34999969229102, -111.05588181733208, -1.8545545202991836, -0.114916128235041)]
+          errors=[];http=[];res=[]
+          with sync_playwright() as p:
+              b=p.chromium.launch(headless=True,args=['--use-gl=angle','--use-angle=d3d11-warp','--ignore-gpu-blocklist'])
+              page=b.new_page(viewport={'width':800,'height':500})
+              page.add_init_script("window.__loss=[];document.addEventListener('webglcontextlost',e=>window.__loss.push('lost'),true);")
+              page.on('pageerror',lambda e:errors.append(str(e)))
+              page.on('console',lambda m:errors.append(m.text) if m.type=='error' else None)
+              page.on('response',lambda r:http.append((r.status,r.url)) if r.status>=400 else None)
+              page.goto(f'http://127.0.0.1:{srv.server_port}/'+os.environ['FOLDER']+'?qa=1',wait_until='domcontentloaded',timeout=60000)
+              page.wait_for_function("window.YomichiQA&&document.querySelector('#start').textContent.includes('Начать прогулку')&&!document.querySelector('#start').disabled",timeout=360000)
+              page.locator('#start').click(timeout=120000);page.wait_for_timeout(2000)
+              a=page.evaluate('YomichiQA.state()');page.keyboard.down('w');page.wait_for_timeout(3000);page.keyboard.up('w');c=page.evaluate('YomichiQA.state()')
+              assert c['playing'] and math.hypot(c['x']-a['x'],c['z']-a['z'])>.05
+              page.keyboard.press('Escape');page.wait_for_timeout(300)
+              sheet=Image.new('RGB',(1200,270*math.ceil(len(poses)/3)));draw=ImageDraw.Draw(sheet)
+              for i,(name,x,z,yaw,pitch) in enumerate(poses):
+                  # naturalPose uses exact physical ground, no lockExposure, normal exposure metering.
+                  q=page.evaluate("([x,z,y,p,night])=>{if(night)YomichiQA.naturalPose(x,z,y,p);else YomichiQA.pose(x,z,y,p);return {png:YomichiQA.capture(),state:YomichiQA.state(),eye:YomichiQA.eye()}}",[x,z,yaw,pitch,os.environ['LABEL']=='night'])
+                  data=base64.b64decode(q['png'].split(',')[1]);(D/(name+'.png')).write_bytes(data)
+                  im=Image.open(io.BytesIO(data)).convert('RGB');im.thumbnail((400,250));xx=(i%3)*400;yy=(i//3)*270;sheet.paste(im,(xx,yy));draw.text((xx+4,yy+251),name,fill=(255,255,255));res.append({'pose':name,'state':q['state'],'eye':q['eye'],'sha256':hashlib.sha256(data).hexdigest()})
+                  print('NIGHT_POSE',name,flush=True)
+              g=page.evaluate("()=>{const g=document.querySelector('#world').getContext('webgl2'),e=g.getExtension('WEBGL_debug_renderer_info');return {error:g.getError(),lost:g.isContextLost(),renderer:g.getParameter(e.UNMASKED_RENDERER_WEBGL)}}")
+              assert not errors and not http and not page.evaluate('window.__loss') and g['error']==0 and not g['lost'] and 'Direct3D11' in g['renderer']
+              report={'label':os.environ['LABEL'],'views':res,'errors':errors,'httpErrors':http,'contextLoss':page.evaluate('window.__loss'),'gl':g}
+              (D/'report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2,default=str),encoding='utf8');sheet.save(D/'sheet.jpg',quality=82)
+              raw=base64.b64encode((D/'sheet.jpg').read_bytes()).decode()
+              for k in range(0,len(raw),8000):print('NIGHT_SHEET_PART',k//8000,raw[k:k+8000],flush=True)
+              print('NIGHT_RESULT',json.dumps({'label':report['label'],'views':len(res),'gl':g,'sheetSHA256':hashlib.sha256((D/'sheet.jpg').read_bytes()).hexdigest()}),flush=True)
+              b.close()
+          srv.shutdown()
+          '@ | Set-Content -Encoding UTF8 night_visual.py
+          python -u night_visual.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r46-mode-${{ matrix.label }}
+          path: mode-visual
