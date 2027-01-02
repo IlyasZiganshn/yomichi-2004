@@ -1,0 +1,21 @@
+// Exact road surface triangles: walk support from actual mesh rows, not a
+// nearest center guess. User movement restricted to supported asphalt strip.
+const req=(v,m)=>{if(!v)throw Error(m)};
+function bary(x,z,a,b,c){
+ const ux=b[0]-a[0],uz=b[2]-a[2],vx=c[0]-a[0],vz=c[2]-a[2],det=ux*vz-uz*vx;
+ if(Math.abs(det)<1e-10)return null;
+ const qx=x-a[0],qz=z-a[2],s=(qx*vz-qz*vx)/det,t=(ux*qz-uz*qx)/det;
+ if(s< -1e-6||t< -1e-6||s+t>1+1e-6)return null;
+ return a[1]+s*(b[1]-a[1])+t*(c[1]-a[1]);
+}
+export function createWestPath(report){
+ req(report?.schema==='yomichi/west-lane-original/1'&&report.supportRows?.length===report.centerRoute?.length&&report.supportRows.length>180&&report.plots?.length===6,'West exact support ABI');
+ const tris=[];for(let i=0;i<report.supportRows.length-1;i++){
+  let a=report.supportRows[i],b=report.supportRows[i+1];req(a.length===7&&b.length===7&&[...a,...b].every(q=>q.length===3&&q.every(Number.isFinite)),'Invalid asphalt support row');
+  for(let j of [2,3]){for(const t of [[a[j],a[j+1],b[j+1]],[a[j],b[j+1],b[j]]])tris.push({t,loX:Math.min(...t.map(q=>q[0])),hiX:Math.max(...t.map(q=>q[0])),loZ:Math.min(...t.map(q=>q[2])),hiZ:Math.max(...t.map(q=>q[2]))});}
+ }
+ function height(x,z){let top=null;for(const r of tris){if(x<r.loX||x>r.hiX||z<r.loZ||z>r.hiZ)continue;const v=bary(x,z,...r.t);if(v!==null)top=top===null?v:Math.max(top,v);}return top;}
+ // A capsule radius .21 must remain entirely on actual supported paved strip.
+ function supported(x,z){return height(x,z)!==null&&[[.21,0],[-.21,0],[0,.21],[0,-.21]].every(([a,b])=>height(x+a,z+b)!==null);}
+ return {height,supported,triangles:tris.length,solids:report.plots.map(q=>q.solid),length:report.routeLengthM};
+}

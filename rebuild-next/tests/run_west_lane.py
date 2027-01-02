@@ -1,0 +1,60 @@
+"""Actual WARP west source-support walk, keyboard only; no teleports,
+no simulated motion substituted. Distinct fixed facade/raised inspections."""
+import hashlib,http.server,json,mimetypes,math,threading,time,traceback
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+mimetypes.add_type('text/javascript','.mjs');mimetypes.add_type('text/javascript','.js')
+class H(http.server.SimpleHTTPRequestHandler):
+ def log_message(self,*args):pass
+server=http.server.ThreadingHTTPServer(('127.0.0.1',0),H);threading.Thread(target=server.serve_forever,daemon=True).start()
+out=Path('west-lane-receipt');out.mkdir(exist_ok=True)
+receipt={'scope':'Original six western houses and real source-supported asphalt, direct-only full source context. Ordinary keyboard walk from original spawn; fixed raised inspection explicitly not gameplay.'}
+with sync_playwright() as p:
+ b=p.chromium.launch(headless=True,args=['--use-gl=angle','--use-angle=d3d11-warp','--ignore-gpu-blocklist'])
+ try:
+  page=b.new_page(viewport={'width':900,'height':600});e=[];h=[];l=[]
+  page.on('pageerror',lambda x:e.append(str(x)));page.on('response',lambda x:h.append(x.url) if x.status>=400 else None);page.on('console',lambda x:l.append(x.text)if x.type=='error'else None)
+  page.goto(f'http://127.0.0.1:{server.server_port}/rebuild-next/slice/?qa=1&width=900&context=2&west=1&leaves=1',wait_until='domcontentloaded')
+  page.wait_for_function("document.querySelector('#start')?.disabled===false || document.querySelector('#status')?.textContent.includes('Не удалось')",timeout=420000)
+  assert not page.locator('#start').is_disabled(),page.locator('#status').inner_text()
+  page.get_by_role('button',name='Начать прогулку').click();page.wait_for_function('AkiSliceQA.state().frames>0',timeout=90000)
+  state=lambda:page.evaluate('AkiSliceQA.state()')
+  before=state();receipt['before']=before;assert before['stats']['westTriangles']==32326 and before['stats']['westSupportTriangles']==756 and before['stats']['contextExtraPlacements']==793 and not before['stats']['candidateMode']
+  route=[(0,-17.7),(0,-18.5),(-3.0,-18.5),(-9.6,-18.5),(-10.4,-20.2),(-12.5,-20.6),(-28,-20.6),(-34,-20.4),(-37,-18.7),(-41,-17),(-46,-17.5),(-54,-19.1),(-61,-18),(-67,-16.7),(-73,-16.2),(-74.6,-13.2)]
+  t0=time.monotonic();visited=[];failure=None
+  def pulse(key,frames):
+   s=state();page.keyboard.down(key)
+   try:page.wait_for_function('(n)=>AkiSliceQA.state().frames>=n || !AkiSliceQA.state().playing',s['frames']+frames,timeout=60000)
+   finally:page.keyboard.up(key)
+  for i,(x,z) in enumerate(route):
+   # feedback drives only ordinary key presses; no camera state writes.
+   best=1e9;lastGood=time.monotonic()
+   while True:
+    s=state();dx=x-s['x'];dz=z-s['z'];dist=math.hypot(dx,dz)
+    tol=.22 if 1<=i<=5 else .38
+    if dist<tol:break
+    if dist<best-.06:best=dist;lastGood=time.monotonic()
+    if not s['playing'] or time.monotonic()-t0>1000 or time.monotonic()-lastGood>100:
+     failure={'waypoint':i,'goal':[x,z],'state':s,'distance':dist};break
+    angle=math.atan2(dx,-dz);err=(angle-s['yaw']+math.pi)%(2*math.pi)-math.pi
+    if abs(err)>.20:pulse('ArrowRight'if err>0 else 'ArrowLeft',max(1,min(5,int(abs(err)/.18))))
+    else:pulse('w',1 if dist<1.1 or 1<=i<=5 else min(9,max(2,int(dist/0.38))))
+   visited.append({'index':i,'goal':[x,z],'state':state(),'reached':failure is None})
+   if i in [5,8,11,15]:page.locator('#world').screenshot(path=str(out/f'walk-{i}.png'),timeout=90000)
+   if failure:break
+  after=state();receipt.update({'route':{'visited':visited,'after':after,'reached':failure is None,'elapsed':time.monotonic()-t0,'movedM':after['walking']-before['walking'],'failure':failure}})
+  page.keyboard.press('Escape');page.wait_for_function("document.querySelector('#cover').hidden===false");page.evaluate("document.querySelector('#cover').hidden=true")
+  receipt['inspections']=[]
+  for i in (22,26,27,28,29):
+   q=page.evaluate('(i)=>AkiSliceQA.inspection(i)',i);receipt['inspections'].append(q);page.locator('#world').screenshot(path=str(out/f'west-view-{i}.png'),timeout=90000)
+  receipt.update(pageErrors=e,httpErrors=h,consoleErrors=l,raisedStaticViewIndices=[22,29])
+  assert not e and not h and not l and after['stats']['glError']==0 and not after['stats']['contextLost'] and receipt['route']['movedM']>1
+  receipt['status']='PASS' if failure is None else 'PARTIAL_ROUTE'
+ except Exception as e:
+  receipt['status']='FAIL';receipt['failure']=str(e);print(traceback.format_exc(),flush=True)
+  try:page.screenshot(path=str(out/'failure.png'),timeout=12000)
+  except Exception:pass
+  raise
+ finally:
+  receipt['screenshots']={f.name:hashlib.sha256(f.read_bytes()).hexdigest()for f in out.glob('*.png')}
+  (out/'report.json').write_text(json.dumps(receipt,indent=2),encoding='utf-8');print(json.dumps(receipt,ensure_ascii=False,indent=2),flush=True);b.close();server.shutdown()
