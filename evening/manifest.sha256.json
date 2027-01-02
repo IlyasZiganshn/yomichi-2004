@@ -1,5 +1,5 @@
 {
-  "build": "Yomichi 2004 R48 exact all-mode source draft, actual dark cultivated earth and fuller peripheral garden context; physical fields deliberately stale",
+  "build": "Yomichi 2004 R49 exact all-mode source draft, dry grass calibrated roughness and matching root beds; physical fields deliberately stale",
   "entry": "index.html",
   "files": {
     ".nojekyll": {
@@ -7,8 +7,8 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "CREDITS.txt": {
-      "bytes": 14880,
-      "sha256": "e8272355ddbffae30fcc1a684fe6ff8a779d2184aa28a3d8d60c25d07c9f6aa1"
+      "bytes": 15188,
+      "sha256": "1fb9ff6fb358d4d99a1298501fa345345deabe390c2cd88063338c16dc4f38c6"
     },
     "SKY-SOURCES.md": {
       "bytes": 5679,
@@ -1191,8 +1191,8 @@
       "sha256": "7e1cd7c3254bd2d40c89db37c2e923089ff272879f6d3ceffabf4bfaf1eb3490"
     },
     "imports/placements.json": {
-      "bytes": 247312,
-      "sha256": "65cfa55d0eb37c29539d22b9626aa013bbf08324e9539a1d290f8a0dc55823bc"
+      "bytes": 369049,
+      "sha256": "ddd9e582baa01c843af1a5750a2c8eec4bba529498ed6d1f1014a50a74fffae9"
     },
     "imports/texture-fallback/03579cbecf3f11b1b2050d109301e64345d5dc3c71caebe22e71698ea152cc05.bin": {
       "bytes": 4181085,
@@ -2046,6 +2046,10 @@
         "bytes": 1134973,
         "sha256": "03f214ee18f13597c2ce0f2590382395785b941d89b9c76758ea19cfb2486f6b"
       },
+      "imports/district/r49-native-soil-dry-grass.glb.gz": {
+        "bytes": 1135074,
+        "sha256": "cdcb0c2dbf7069ec10ff0a6f691245b01df1568cac33dadcf83c8c3c6769a463"
+      },
       "imports/district/vending.glb.gz": {
         "bytes": 1635353,
         "sha256": "60e3e792d18d5ec151e059e19f22f3c84ae21ec3f82d811247ac7087f3f842a5"
@@ -2073,6 +2077,10 @@
       "imports/facade-model-maps/1791105a8944bbf7bd06f953ad87c23801eee5391a911cde6e885f688db1551c.jpg": {
         "bytes": 465170,
         "sha256": "1791105a8944bbf7bd06f953ad87c23801eee5391a911cde6e885f688db1551c"
+      },
+      "imports/facade-model-maps/186f1fc11441e70f498073697d57480ad1dabc13f8bddf924bf25dc636daead6.png": {
+        "bytes": 1339397,
+        "sha256": "186f1fc11441e70f498073697d57480ad1dabc13f8bddf924bf25dc636daead6"
       },
       "imports/facade-model-maps/19c6b17a1a56f2f6ee5c3b6e377942b3e8d201a8714262bd1de5817fc62707aa.jpg": {
         "bytes": 271851,
@@ -2258,6 +2266,10 @@
         "bytes": 104298,
         "sha256": "ab1f5e02a79e06a7d1ff2dfa7e1b0ebe534b2096526ac03b4aa47984979af7d5"
       },
+      "imports/facade-model-maps/afca647993053684697e9390291d8f1244aaa193e34e5fd714532fb475ef28b5.png": {
+        "bytes": 1933295,
+        "sha256": "afca647993053684697e9390291d8f1244aaa193e34e5fd714532fb475ef28b5"
+      },
       "imports/facade-model-maps/b49f5e914e063aae9f552c9ea5580a88e5008820d1e6ca7e1f3f7e99296122c7.jpg": {
         "bytes": 386185,
         "sha256": "b49f5e914e063aae9f552c9ea5580a88e5008820d1e6ca7e1f3f7e99296122c7"
@@ -2301,6 +2313,10 @@
       "imports/facade-model-maps/e3343e71220ddd0935b0ea2602df8522173160f10243ff9787c4d7ffafad8cb2.jpg": {
         "bytes": 547609,
         "sha256": "e3343e71220ddd0935b0ea2602df8522173160f10243ff9787c4d7ffafad8cb2"
+      },
+      "imports/facade-model-maps/ea7ce72311940a47602fc80f057ddfa359271381b399236adc2b047646251594.png": {
+        "bytes": 1933979,
+        "sha256": "ea7ce72311940a47602fc80f057ddfa359271381b399236adc2b047646251594"
       },
       "imports/facade-model-maps/eb21cbde9ad9e458a57978ee91c6def7490fa1b73310bc6d95c7ced08add52e7.jpg": {
         "bytes": 44142,

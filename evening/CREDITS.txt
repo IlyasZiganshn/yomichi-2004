@@ -108,3 +108,5 @@ R46 source: rejected R44 hard rings replaced by 27 softly blended real source PB
 R47 source: two west-north private cultivated plots with low physical contour rows, source mesh leafy crop starts/late summer sunflower edges, small supply boxes and sparse seedgrass; original credited CC0 Ground003 soil and old_planks_02 timber. No new raster assets. Actual public walk mask untouched; lighting source draft stale.
 
 R48 source: true dark cultivated earth from ambientCG Ground048 photogrammetry, 1.4m metric, CC0 (https://ambientcg.com/view?id=Ground048); exact source ZIP download verified. Fuller varied planting and four individual peripheral tree silhouettes from previously credited meshes. Fresh source transport pending.
+
+R49 dry grass effective roughness: calibrated from ambientCG Grass001 (CC0) https://ambientcg.com/view?id=Grass001 and Poly Haven Leafy Grass (Charlotte Baglioni, CC0) https://polyhaven.com/a/leafy_grass, applied to original Grass004 scan without changing albedo or normals; matching bed atlas ARM rebuilt.
