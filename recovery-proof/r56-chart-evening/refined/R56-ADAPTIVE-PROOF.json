@@ -1,0 +1,94 @@
+{
+  "mode": "evening",
+  "scope": "Physically adaptive re-trace of suspected high variance actual texels (robust local peak selection plus adjacent exact source receivers). Original legacy atlas unchanged. No filtering/tint/clamp, independently measured replacement; unresolved highly unstable individual texels use explicit existing SH fallback with alpha=0.",
+  "initialSourceSHA256": "90dd091e673c752c57bc7cceade98f7e9c25194748ae1f022916e6d59865d2e7",
+  "targetedReceivers": 3675,
+  "originalFailingWitnessesCovered": true,
+  "passes": [
+    {
+      "label": "pass-a",
+      "receivers": 3675,
+      "spp": 1024,
+      "salt": 581201,
+      "rays": 3763200,
+      "sha256": "c78e7f9af73743e4a50d0d3cd6211075fc1367fa20d0c0dff40b1638ab90cde5"
+    },
+    {
+      "label": "pass-b",
+      "receivers": 3675,
+      "spp": 1024,
+      "salt": 581203,
+      "rays": 3763200,
+      "sha256": "206058f0280a6b7fae925479e50e024d17761c26d4647f8ab0ca6d74b86d1213"
+    },
+    {
+      "label": "refine-0-a",
+      "receivers": 119,
+      "spp": 1024,
+      "salt": 581207,
+      "rays": 121856,
+      "sha256": "3bb31bf6319381a5e4210244df106e949065338b39af57db26a6b575dc531f38"
+    },
+    {
+      "label": "refine-0-b",
+      "receivers": 119,
+      "spp": 1024,
+      "salt": 581209,
+      "rays": 121856,
+      "sha256": "8ed565383986cc6a80b4d752d465e8c20ac85104122ebabf0700b9b9622b1f1d"
+    },
+    {
+      "label": "refine-1-a",
+      "receivers": 87,
+      "spp": 1024,
+      "salt": 581213,
+      "rays": 89088,
+      "sha256": "2ca20215f0b1ed6de5a09bbd839d3a58404a0c808d999a4032d29658d3b903e7"
+    },
+    {
+      "label": "refine-1-b",
+      "receivers": 87,
+      "spp": 1024,
+      "salt": 581219,
+      "rays": 89088,
+      "sha256": "27f8de9de36a6f8fd09c5eb3082372fbc62cadb720a58afcf02140ebe8e8e029"
+    },
+    {
+      "label": "refine-2-a",
+      "receivers": 79,
+      "spp": 1024,
+      "salt": 581221,
+      "rays": 80896,
+      "sha256": "b2ba4303d276404d12d592d2b47ca3f0e83f8f7bded373cb3e1c16634ae6e0e8"
+    },
+    {
+      "label": "refine-2-b",
+      "receivers": 79,
+      "spp": 1024,
+      "salt": 581227,
+      "rays": 80896,
+      "sha256": "acea2d9fd18124fc93af2fe2a3e2c1b97a2db54dbf4ffcf5661dfedf1731c458"
+    },
+    {
+      "label": "post-independent",
+      "receivers": 273,
+      "spp": 1024,
+      "salt": 581231,
+      "rays": 279552,
+      "sha256": "81f850e299c735f6eda1540192864150fe02b5c85c6048a92de3e63f8fb12e25"
+    }
+  ],
+  "unresolvedTexels": 60,
+  "lastIndependentWitnessRecheck": [],
+  "independentPostWitnesses": 273,
+  "postMedianRelative": 0.01732792120856134,
+  "postP90Relative": 0.053879801628845085,
+  "postMaxRelative": 0.25737586439716414,
+  "postAbove35pct": 0,
+  "sppPerRefinedReceiver": {
+    "2048": 3556,
+    "4096": 32,
+    "6144": 8,
+    "8192": 79
+  }
+}
