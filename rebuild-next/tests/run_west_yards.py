@@ -20,7 +20,7 @@ with sync_playwright() as p:
    page.evaluate("document.querySelector('#cover').hidden=true");views=[]
    for i in (26,27,28,29,30,31,32,33,34,35):
     v=page.evaluate('(i)=>AkiSliceQA.inspection(i)',i);s=v['stats']
-    assert s['westTriangles']==32342 and s['westSupportTriangles']==760 and s['yardTriangles']==(4120 if mode else 0) and s['yardPlants']==(6 if mode else 0) and not s['glError'] and not s['contextLost']
+    assert s['westTriangles']==32374 and s['westSupportTriangles']==760 and s['yardTriangles']==(3400 if mode else 0) and s['yardPlants']==(6 if mode else 0) and not s['glError'] and not s['contextLost']
     page.locator('#world').screenshot(path=str(out/f'yard-{mode}-view-{i}.png'),timeout=90000);views.append(v)
    page.evaluate("document.querySelector('#cover').hidden=false");page.get_by_role('button',name='Начать прогулку').click();page.wait_for_function('AkiSliceQA.state().frames>0',timeout=90000)
    before=page.evaluate('AkiSliceQA.state()');start=time.monotonic();page.keyboard.down('w')

@@ -18,7 +18,7 @@ class Yard(District):
 def cook(site,out,cache,road):
  raw=(site/'manifest.sha256.json').read_bytes();assert H(raw)==ROOT
  manifest=json.loads(raw);place=json.loads((site/'imports/placements.json').read_bytes());world=json.loads((site/'world.json').read_bytes());terrain=Terrain(site,manifest,place)
- r=json.loads(road.read_text());assert r['glbSHA256']=='de986f371d4e73d6586ec7d75a0096d4264fa2216cefb303ed876ea33f00c06f'
+ r=json.loads(road.read_text());assert r['glbSHA256']=='91d3d19bcbb53019888443b0547e968b5aab46b5d967e2c250c9cb301411aafa'
  route=np.array(r['centerRoute'])[:,[0,2]];delta=np.diff(route,axis=0);den=np.sum(delta*delta,axis=1)
  def distance(x,z):
   v=np.array([x,z])-route[:-1];t=np.clip(np.sum(v*delta,axis=1)/den,0,1)

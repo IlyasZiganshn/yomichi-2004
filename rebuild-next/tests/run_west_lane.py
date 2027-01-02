@@ -19,7 +19,7 @@ with sync_playwright() as p:
   assert not page.locator('#start').is_disabled(),page.locator('#status').inner_text()
   page.get_by_role('button',name='Начать прогулку').click();page.wait_for_function('AkiSliceQA.state().frames>0',timeout=90000)
   state=lambda:page.evaluate('AkiSliceQA.state()')
-  before=state();receipt['before']=before;assert before['stats']['westTriangles']==32342 and before['stats']['westSupportTriangles']==760 and before['stats']['contextExtraPlacements']==793 and not before['stats']['candidateMode']
+  before=state();receipt['before']=before;assert before['stats']['westTriangles']==32374 and before['stats']['westSupportTriangles']==760 and before['stats']['contextExtraPlacements']==793 and not before['stats']['candidateMode']
   src=json.loads(Path('generated/aki-slice/art/west-lane.json').read_text())
   center=src['centerRoute'];route=[(0,-17.7),(0,-18.5),(-3.0,-18.5),(-9.6,-18.5),(-10.4,-20.2),(-12.5,-20.6)]
   # Only ordinary input; targets follow actual filleted source centerline,

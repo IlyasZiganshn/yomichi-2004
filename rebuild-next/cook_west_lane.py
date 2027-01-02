@@ -7,6 +7,7 @@ import argparse,collections,gzip,hashlib,json,math,struct,urllib.request
 from pathlib import Path
 import numpy as np
 from cook_terrain import read_model
+from compile_world import compile_catalog
 from cook_livedin_rooms import Mesh
 H=lambda b:hashlib.sha256(b).hexdigest()
 ROOT='a80905955b67e06cb09215d7ffd49212c84e74895acc2d1af920d8c88b3db266'
@@ -20,8 +21,8 @@ CENTER=[[-11.55,-20.6],[-28,-20.6],[-34,-20.4],[-37,-18.7],[-41,-17.0],[-46,-17.
 # Real 2004-era stylistic diversity, individually defined footprints and facade apertures.
 LOTS=[
  {'id':'W6 cedar family home','box':[-35.5,-30.5,-30,-23.3],'side':1,'height':2.62,'roof':'tile','front':[(.08,.32,.18,2.13,'door'),(.45,.87,.87,2.02,'window')],'wall':2},
- {'id':'W7 mortar two-story home','box':[-47,-42.9,-31,-26.8],'side':1,'height':4.9,'roof':'tile','front':[(.05,.30,.18,2.12,'door'),(.43,.89,.86,2.08,'window'),(.10,.45,3.02,4.35,'window'),(.57,.90,3.12,4.35,'window')],'wall':3},
- {'id':'W8 low metal-roof workshop','box':[-61,-56,-29.8,-22.6],'side':1,'height':2.85,'roof':'metal','front':[(.09,.41,.18,2.28,'door'),(.48,.91,.64,2.29,'window')],'wall':3},
+ {'id':'W7 mortar two-story home','box':[-52.8,-48.7,-25.2,-22.1],'side':1,'height':4.9,'roof':'tile','front':[(.05,.30,.18,2.12,'door'),(.43,.89,.86,2.08,'window'),(.10,.45,3.02,4.35,'window'),(.57,.90,3.12,4.35,'window')],'wall':3},
+ {'id':'W8 low metal-roof workshop','box':[-61,-56,-26.7,-22.6],'side':1,'height':2.85,'roof':'metal','front':[(.09,.41,.18,2.28,'door'),(.48,.91,.64,2.29,'window')],'wall':3},
  {'id':'W9 postwar cedar terrace','box':[-40,-34.6,-13.5,-9.2],'side':-1,'height':4.6,'roof':'metal','front':[(.64,.86,.18,2.12,'door'),(.09,.51,.81,2.15,'window'),(.18,.79,3.02,4.14,'window')],'wall':2},
  {'id':'W10 compact concrete residence','box':[-53,-47,-13.2,-9.2],'side':-1,'height':4.75,'roof':'flat','front':[(.07,.29,.18,2.25,'door'),(.44,.90,.67,2.25,'window'),(.09,.44,3.11,4.28,'window'),(.57,.89,3.11,4.28,'window')],'wall':1},
  {'id':'W11 small plaster house','box':[-64,-58,-12.8,-9.2],'side':-1,'height':2.72,'roof':'tile','front':[(.08,.30,.18,2.14,'door'),(.42,.88,.73,2.00,'window')],'wall':3}]
@@ -114,13 +115,26 @@ def house(dst,lot,terrain,solids):
    if kind=='door':
     Q(2,(x+.02,y+.025,z),(xx-.02,y+.025,z),(xx-.02,yy-.025,z),(x+.02,yy-.025,z),(0,0,1))
     for xj in (x+.11,(x+xx)/2,xx-.11):Q(6,(xj-.014,y+.04,z+.018),(xj+.014,y+.04,z+.018),(xj+.014,yy-.04,z+.018),(xj-.014,yy-.04,z+.018),(0,0,1))
+    # Real inset jamb faces and a physical nickel pull, not printed lines.
+    for xa,xb,ya,yb in ((x,x+.055,y,yy),(xx-.055,xx,y,yy),(x+.055,xx-.055,yy-.065,yy)):
+     Q(6,(xa,ya,z+.032),(xb,ya,z+.032),(xb,yb,z+.032),(xa,yb,z+.032),(0,0,1))
+    hx=xx-.13;hy=min(y+.92,yy-.2)
+    a=transform((hx,hy-.075,z+.048));b=transform((hx,hy+.075,z+.048))
+    local.pipe(7,a,b,.012,12)
+    for dy in (-.075,.075):local.pipe(7,transform((hx,hy+dy,z+.012)),transform((hx,hy+dy,z+.048)),.012,12)
+
    else:
     Q(8,(x+w,y+w,z),(xx-w,y+w,z),(xx-w,yy-w,z),(x+w,yy-w,z),(0,0,1))
     for xa,xb,ya,yb in [(x,x+w,y,yy),(xx-w,xx,y,yy),(x+w,xx-w,y,y+w),(x+w,xx-w,yy-w,yy),((x+xx)/2-.022,(x+xx)/2+.022,y+w,yy-w)]:
      Q(7,(xa,ya,z+.018),(xb,ya,z+.018),(xb,yb,z+.018),(xa,yb,z+.018),(0,0,1))
+    # Solid exterior sill with projecting drip edge and top flashing.
+    for sy,mat in ((y-.018,7),(yy+.018,6)):
+     Q(mat,(x-.025,sy,.035),(xx+.025,sy,.035),(xx+.025,sy,-.13),(x-.025,sy,-.13),(0,1,0))
+     Q(mat,(x-.025,sy-.024,.035),(xx+.025,sy-.024,.035),(xx+.025,sy,.035),(x-.025,sy,.035),(0,0,1))
     # Inset curtain covers a different part of every window, not a fake painted pane.
     for i in range(14):
-     aa=x+w+(xx-x-2*w)*(.47+i*.53/14);bb=x+w+(xx-x-2*w)*(.47+(i+1)*.53/14);za=-.27+.025*math.sin(i*math.pi/2);zb=-.27+.025*math.sin((i+1)*math.pi/2)
+     start=.38 if lot['roof']=='tile' else (.57 if lot['roof']=='metal' else .48);span=1-start
+     aa=x+w+(xx-x-2*w)*(start+i*span/14);bb=x+w+(xx-x-2*w)*(start+(i+1)*span/14);za=-.27+.025*math.sin(i*math.pi/2);zb=-.27+.025*math.sin((i+1)*math.pi/2)
      Q(9,(aa,y+w,za),(bb,y+w,zb),(bb,yy-w,zb),(aa,yy-w,za),(0,0,1))
  # Transform 4 distinct source facade planes (front/back/left/right).
  front=lambda q,n=False:tuple(q)
@@ -132,6 +146,24 @@ def house(dst,lot,terrain,solids):
  panel(W,H0,lot['front'],front,lot['wall']);panel(W,H0,rear,back,lot['wall']);panel(D,H0,side,left,lot['wall']);panel(D,H0,side,right,lot['wall'])
  if H0>3:local.box(2,.17,W-.17,2.53,2.62,-D+.17,-.17)
  local.box(10,.17,W-.17,H0-.06,H0,-D+.17,-.17)
+ # Real interior division and restrained household/workshop furnishings.
+ # Split back room blocks unnatural straight-through sightlines, leaves
+ # doorway around the partition. Different use by original house type.
+ local.box(3,.20,W*.64,.16,min(H0-.10,2.42),-D*.59-.055,-D*.59+.055)
+ local.box(6,W*.64,W*.66,.16,min(H0-.10,2.42),-D*.59-.075,-D*.59+.075)
+ local.box(2,.26,min(W*.43,1.8),.16,.84,-D*.53,-D*.53+.35)
+ local.box(2,.25,min(W*.43,1.8),.855,.89,-D*.53-.018,-D*.53+.37)
+ # A table or workshop bench, separate legs, top and shelves.
+ tx0,tx1=W*.52,W*.84;tz0,tz1=-D*.47,-D*.25
+ if lot['roof']=='metal':tz0,tz1=-D*.55,-D*.30
+ ht=.84 if 'workshop' in lot['id'] else .66
+ local.box(2,tx0,tx1,ht,ht+.045,tz0,tz1)
+ for xx in (tx0+.045,tx1-.075):
+  for zz in (tz0+.045,tz1-.075):local.box(6,xx,xx+.035,.16,ht,zz,zz+.035)
+ if H0>3:
+  local.box(3,.20,W*.64,2.64,H0-.10,-D*.60-.055,-D*.60+.055)
+  local.box(2,W*.65,W-.28,2.64,3.20,-D*.45,-D*.45+.32)
+
  # Structural eaves, individually shaped roofs; no generic repeated cube.
  if lot['roof']=='flat':
   local.box(1,-.15,W+.15,H0,H0+.19,-D-.15,.15)
@@ -151,13 +183,26 @@ def house(dst,lot,terrain,solids):
      # Exposed ceramic row lip face to create real shadows.
      if lot['roof']=='tile':
       ya=H0+rise*j/rows;local.quad(5,(xa,ya+.034,za),(xb,ya+.034,za),(xb,ya+.046,za),(xa,ya+.046,za),[0,0,sign])
-   local.pipe(11,(-.27,H0-.04,zE),(W+.27,H0-.04,zE),.052,20)
-   xx=.06 if sign==1 else W-.06;local.pipe(11,(xx,H0-.04,zE),(xx,.27,zE),.032,16)
+   # Model continuous eave soffit/fascia behind the separate gutter.
+   local.box(10,-E,W+E,H0-.065,H0+.018,min(0 if sign==1 else -D,zE),max(0 if sign==1 else -D,zE))
+   local.box(6,-E,W+E,H0-.075,H0+.048,zE-.024,zE+.024)
+   local.pipe(11,(-.27,H0-.04,zE+sign*.055),(W+.27,H0-.04,zE+sign*.055),.042,20)
+   xx=.06 if sign==1 else W-.06;local.pipe(11,(xx,H0-.04,zE+sign*.055),(xx,.27,zE+sign*.055),.032,16)
   local.pipe(5 if lot['roof']=='tile'else 4,(-E,H0+rise+.04,mid),(W+E,H0+rise+.04,mid),.072,20)
   for xx in (0,W):
    local.tri(lot['wall'],[(xx,H0,0),(xx,H0+rise,mid),(xx,H0,-D)],want=[-1 if xx==0 else 1,0,0])
  # Original mailbox, entry landing, A/C fan grilles as real components.
- local.box(1,.06,W*.31,.02,.12,.015,.28)
+ door=next(q for q in lot['front']if q[-1]=='door');da,db=door[0]*W,door[1]*W
+ local.box(1,max(.02,da-.08),min(W-.02,db+.08),.02,.12,.015,.28)
+ if lot['height']>3 or lot['roof']=='metal':
+  # Shallow sloped projecting entry awning over actual doorway.
+  y=door[3]+.16;zz=.53 if lot['height']>3 else .36
+  a,b=max(.02,da-.12),min(W-.02,db+.12)
+  local.quad(4,(a,y+.075,.01),(b,y+.075,.01),(b,y,zz),(a,y,zz),[0,1,0])
+  local.quad(10,(a,y+.035,.01),(a,y-.04,zz),(b,y-.04,zz),(b,y+.035,.01),[0,-1,0])
+  local.box(6,a,b,y-.045,y+.005,zz-.02,zz+.015)
+  for x in (a+.04,b-.04):local.pipe(7,(x,y-.28,.025),(x,y-.045,zz-.05),.012,12)
+
  local.box(4,W*.35,W*.35+.31,.96,1.17,.007,.10)
  local.box(12,W*.36,W*.35+.3,1.12,1.142,.101,.107)
  if W>4:
@@ -171,6 +216,18 @@ def house(dst,lot,terrain,solids):
  return {'id':lot['id'],'bounds':[[x0,low,z0],[x1,base+H0+1.1,z1]],'sourceGroundMinMax':[min(ground),max(ground)],'base':base,'solid':[(x0+x1)/2,(z0+z1)/2,W,D,H0+1.0,base]}
 def cook(site,out,cache):
  manifestRaw=(site/'manifest.sha256.json').read_bytes();assert H(manifestRaw)==ROOT;manifest=json.loads(manifestRaw);place=json.loads((site/'imports/placements.json').read_bytes());world=json.loads((site/'world.json').read_bytes());terrain=Terrain(site,manifest,place)
+ # Exact source static native AABBs; the original legacy collision list alone
+ # missed railway retaining walls. Conservative .30m eave clearance.
+ native=gzip.decompress((site/'scene.bin.gz').read_bytes());assert H(native)=='82896e06a00b4c04fbf699acbfcdc110d3df520a1e7d1689a1327e684639e343'
+ T=np.frombuffer(native,dtype='<f4').reshape(-1,3,7)[:,:,:3];lo=T.min(1);hi=T.max(1)
+ active=np.ones(len(T),bool);active[json.loads((site/'kosen-static-mask.json').read_text())['ids']]=False
+ nativeClear=[];catalog=compile_catalog(site,manifest,place)
+ for lot in LOTS:
+  x0,x1,z0,z1=lot['box'];pad=.30
+  top=max(terrain.h(x,z)for x in (x0,x1)for z in(z0,z1))+.12+lot['height']+(.40 if lot['roof']=='flat' else (.34 if lot['roof']=='tile' else .23)*(z1-z0)/2)+.20
+  hits=active&(hi[:,0]>=x0-pad)&(lo[:,0]<=x1+pad)&(hi[:,2]>=z0-pad)&(lo[:,2]<=z1+pad)&(hi[:,1]>.18)&(lo[:,1]<top)
+  imported=[i['legacyInstanceIndex'] for i in catalog['instances'] if i['model'] not in ('r23-dem-transport-near','r24-native-soil-replacement') and i['bounds'][1][0]>x0-pad and i['bounds'][0][0]<x1+pad and i['bounds'][1][2]>z0-pad and i['bounds'][0][2]<z1+pad and i['bounds'][1][1]>.18 and i['bounds'][0][1]<top]
+  nativeClear.append({'id':lot['id'],'obstructingNativeAABBs':int(hits.sum()),'obstructingImportedBounds':imported,'topClearanceY':top});assert not hits.any() and not imported,nativeClear[-1]
  mesh=District();route,length,support=lane(mesh,terrain,world['solids']);plots=[house(mesh,q,terrain,world['solids'])for q in LOTS]
  assert all(clear([q['solid']for q in plots],a,c,.25)for a,b,c in route),'new house blocks road center'
  # Source major tree trunks remain: road samples never cut their actual root centers.
@@ -212,7 +269,7 @@ def cook(site,out,cache):
   a=a.reshape(-1,3,8)[keep].reshape(-1,8);p=a[:,:3];d['meshes'][0]['primitives'].append({'attributes':{'POSITION':acc(p,'VEC3'),'NORMAL':acc(a[:,3:6],'VEC3'),'TEXCOORD_0':acc(a[:,6:],'VEC2')},'material':k,'mode':4});counts[MATS[k][0]]=len(a)//3
  buf.extend(b'\0'*(-len(buf)%4));d['buffers']=[{'byteLength':len(buf)}];j=json.dumps(d,separators=(',',':')).encode();j+=b' '*(-len(j)%4);raw=struct.pack('<4sII',b'glTF',2,12+8+len(j)+8+len(buf))+struct.pack('<I4s',len(j),b'JSON')+j+struct.pack('<I4s',len(buf),b'BIN\0')+buf
  z=gzip.compress(raw,6,mtime=0);out.mkdir(parents=True,exist_ok=True);(out/'west-lane.glb.gz').write_bytes(z)
- report={'schema':'yomichi/west-lane-original/1','sourceManifestSHA256':ROOT,'sourceCollisionSHA256':H((site/'world.json').read_bytes()),'sourceTerrainSHA256':next(q['sourceSha256']for q in place['models']if q['id']=='r24-native-soil-replacement'),'glbSHA256':H(raw),'packedSHA256':H(z),'packedBytes':len(z),'triangles':sum(counts.values()),'materialTriangles':counts,'centerRoute':route,'supportRows':support,'routeLengthM':length,'roadWidthM':3.46,'drainAndShoulderWidthM':.8,'plots':plots,'scope':'Original candidate six houses and source-supported asphalt lane. Direct-only, actual route and fresh physical bake required.'}
+ report={'schema':'yomichi/west-lane-original/1','sourceManifestSHA256':ROOT,'sourceCollisionSHA256':H((site/'world.json').read_bytes()),'sourceTerrainSHA256':next(q['sourceSha256']for q in place['models']if q['id']=='r24-native-soil-replacement'),'glbSHA256':H(raw),'packedSHA256':H(z),'packedBytes':len(z),'triangles':sum(counts.values()),'materialTriangles':counts,'centerRoute':route,'supportRows':support,'routeLengthM':length,'roadWidthM':3.46,'drainAndShoulderWidthM':.8,'plots':plots,'nativeClearance':nativeClear,'scope':'Original candidate six houses and source-supported asphalt lane. Direct-only, actual route and fresh physical bake required.'}
  (out/'west-lane.json').write_text(json.dumps(report,indent=2)+'\n');print('west',length,report['triangles'],H(raw),len(z))
 if __name__=='__main__':
  q=argparse.ArgumentParser();q.add_argument('site',type=Path);q.add_argument('--out',type=Path,required=True);q.add_argument('--cache',type=Path,required=True);a=q.parse_args();cook(a.site,a.out,a.cache)
