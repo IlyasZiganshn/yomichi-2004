@@ -1,0 +1,10 @@
+{
+  "sourceRef": "caa3eb654e07a2d3481119a26f0d4d0d9b9b9fb3",
+  "scope": "Exact locally packed static direct sunlight triangles, day source and evening edge profile same as remote recipe; full direct solar tracing pending.",
+  "actualFaces": 5588294,
+  "inputDigest": "ebc419a4c168538d178f64c225a07167ba07bb6250898a8663df417e15fda67a",
+  "canonicalGeometry": "68365262f0ff976f06983393675e40c8753cf7cd01cb99ac6797cd675f4a2b83",
+  "mixedGeometrySHA256": "5dc973ef344a15066106f54065b8b1da888a6cd6f9bd896f4149e0df59799b09",
+  "opticalFileSHA256": "6582c008739f6cab01aa23b100362690ea91da0335a4e87f196a5308ae4390cf",
+  "opticalBytes": 10499032
+}
