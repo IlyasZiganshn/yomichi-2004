@@ -24,6 +24,15 @@ export async function openSlice(canvas,notify){
  const sh=cat.skyIrradianceSH.flat();req(sh.length===27&&sh.every(Number.isFinite),'Invalid source sky coefficients');
  const geo=await unzip(await exact('scene.bin.gz'));req(geo.byteLength===world.tris*84,'Native source ABI mismatch');
  const maskRaw=await exact('kosen-static-mask.json'),mask=json(maskRaw),opaqueRaw=await exact('opaque-rects.json'),field=json(opaqueRaw);req(mask.sceneUncompressedSHA256===await sha(geo)&&mask.occluderFieldSHA256===await sha(opaqueRaw)&&mask.sourceSha===world.sourceSha,'Native replacement mask stale');const exclude=new Set(mask.ids);req(exclude.size===5013,'Native exclusions mismatch');
+ const query=new URLSearchParams(location.search),expectArt=query.get('art')==='1';let art=null;
+ if(expectArt){
+  req(query.get('qa')==='1'&&query.get('pilot')!=='1','Art candidate is diagnostic direct-only; stale GI forbidden');
+  art=json(await wire(new URL('art/hinata-replacement.json',gen)));
+  req(art.schema==='yomichi/hinata-art-candidate/1'&&art.authoringSourceSHA256==='ee645dba5891f301edf5784333a710a27c46da75970ce8b68b36881441294277'&&art.nativeRawSHA256===mask.sceneUncompressedSHA256&&art.sourceCollisionSHA256===manifest.files['world.json'].sha256&&art.sourceFaces===3780&&art.sourceFaceIDs.length===3780&&art.units===9,'Invalid source art proof');
+  req(art.sourceFaceIDs.every((id,i)=>id===29496+i&&!exclude.has(id)),'Replacement IDs drift');
+  const artWire=await wire(new URL('art/hinata-machines.glb.gz',gen));req(artWire.length===art.packedBytes&&await sha(artWire)===art.packedSHA256,'Art transfer mismatch');
+  art.sourceFaceIDs.forEach(id=>exclude.add(id));
+ }
  const remove=new Set(mask.occluderIds);field.rectangles=field.rectangles.filter((_,i)=>!remove.has(i));field.count=field.rectangles.length;
  const prog=(vs,fs)=>{function compile(t,s){const sh=gl.createShader(t);gl.shaderSource(sh,s);gl.compileShader(sh);req(gl.getShaderParameter(sh,gl.COMPILE_STATUS),gl.getShaderInfoLog(sh));return sh;}const p=gl.createProgram();gl.attachShader(p,compile(gl.VERTEX_SHADER,vs));gl.attachShader(p,compile(gl.FRAGMENT_SHADER,fs));gl.linkProgram(p);req(gl.getProgramParameter(p,gl.LINK_STATUS),gl.getProgramInfoLog(p));return p};
  const meshP=prog(meshVertex,meshFragment),terrainP=prog(terrainVertex,meshFragment),nativeP=prog(nativeVertex,nativeFragment),skyP=prog(skyVertex,skyFragment);
@@ -76,6 +85,12 @@ export async function openSlice(canvas,notify){
   const ob=placements.instances[entry.ordinal];req(ob.model===entry.model,'Source placement mismatch');
   const y=ob.yaw||0,sc=ob.scale??1,model=ob.matrix||trs(ob.position||[0,0,0],ob.quaternion||[0,Math.sin(y/2),0,Math.cos(y/2)],Array.isArray(sc)?sc:[sc,sc,sc]);
   for(const node of table.get(ob.model).nodes){const g=node.geom,m=mul(model,node.matrix),box=corners(g.box,m),nm=nmatrix(m);rows.push({g,model:m,box,normal:nm.n,sign:nm.sign,vao:vao(g),center:box[0].map((v,i)=>(v+box[1][i])*.5)});sourceTriangles+=g.tri;}
+ }
+ if(art){
+  notify('Оригинальные модели прачечной: точная замена исходных граней…');
+  const model=await loadGLTF(gl,new URL('art/hinata-machines.glb.gz',gen).href,surface,null,art.glbSHA256,'hinata-art-candidate',[],null);
+  let count=0;for(const node of model.nodes){const g=node.geom,m=node.matrix,box=corners(g.box,m),nm=nmatrix(m);rows.push({g,model:m,box,normal:nm.n,sign:nm.sign,vao:vao(g),center:box[0].map((v,i)=>(v+box[1][i])*.5)});count+=g.tri}
+  req(count===art.triangles,'Art triangle count mismatch');sourceTriangles+=count;
  }
  // Terrain draws exact new YGT1 packets. The temporary legacy loader above
  // supplies material objects only; do not draw the full terrain GLBs.
@@ -133,5 +148,5 @@ export async function openSlice(canvas,notify){
   gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(0,0,canvas.width,canvas.height);gl.depthMask(true);gl.clear(gl.DEPTH_BUFFER_BIT|gl.COLOR_BUFFER_BIT);gl.disable(gl.DEPTH_TEST);gl.disable(gl.CULL_FACE);gl.useProgram(skyP);gl.bindVertexArray(empty);bind(0,gl.TEXTURE_2D,sky);gl.uniform1i(U(skyP,'skyTex'),0);gl.uniform3fv(U(skyP,'fw'),f);gl.uniform3fv(U(skyP,'rightDir'),r);gl.uniform3fv(U(skyP,'upDir'),u);gl.uniform1f(U(skyP,'tanHalf'),Math.tan(33*Math.PI/180));gl.uniform1f(U(skyP,'aspect'),aspect);gl.uniform1f(U(skyP,'exposure'),exposure);gl.drawArrays(gl.TRIANGLES,0,3);gl.enable(gl.DEPTH_TEST);last=drawScene(vp,eye,0);return last;
  }
  const debug=gl.getExtension('WEBGL_debug_renderer_info');
- return {world,catalog:cat,draw,setShadowMode:m=>{req(Number.isInteger(m)&&m>=0&&m<=2,'Invalid diagnostic shadow mode');shadowMode=m},setPilot:v=>{req(!v||pilotMeta,'Pilot not loaded');pilotEnabled=v?1:0},stats:()=>({sourceTriangles,sourceModels:cat.models?Object.keys(cat.models).length:0,placements:cat.instances.length,shadowMode,pilotEnabled,pilotRawSHA256:pilotMeta?.rawSHA256||null,terrainCells:terrain.length,shadowDraw,last,renderer:debug?gl.getParameter(debug.UNMASKED_RENDERER_WEBGL):null,glError:gl.getError(),contextLost:gl.isContextLost(),sourceManifest:sourceIdentity,lighting:pilotEnabled?'direct solar shadow + fresh source probe range-gated pilot (not receiver acceptance)':'direct solar shadow + unoccluded sky SH; no bounced GI'}),};
+ return {world,catalog:cat,draw,setShadowMode:m=>{req(Number.isInteger(m)&&m>=0&&m<=2,'Invalid diagnostic shadow mode');shadowMode=m},setPilot:v=>{req(!v||pilotMeta,'Pilot not loaded');pilotEnabled=v?1:0},stats:()=>({artCandidate:art?.glbSHA256||null,artTriangles:art?.triangles||0,removedLegacyFaces:art?.sourceFaces||0,sourceTriangles,sourceModels:cat.models?Object.keys(cat.models).length:0,placements:cat.instances.length,shadowMode,pilotEnabled,pilotRawSHA256:pilotMeta?.rawSHA256||null,terrainCells:terrain.length,shadowDraw,last,renderer:debug?gl.getParameter(debug.UNMASKED_RENDERER_WEBGL):null,glError:gl.getError(),contextLost:gl.isContextLost(),sourceManifest:sourceIdentity,lighting:pilotEnabled?'direct solar shadow + fresh source probe range-gated pilot (not receiver acceptance)':'direct solar shadow + unoccluded sky SH; no bounced GI'}),};
 }

@@ -26,7 +26,7 @@ canvas.addEventListener('click',()=>{if(playing&&!qa&&!document.pointerLockEleme
 document.addEventListener('mousemove',e=>{if(playing&&document.pointerLockElement===canvas){c.yaw+=e.movementX*.0022;c.pitch=Math.max(-1.2,Math.min(1.2,c.pitch-e.movementY*.0022))}});
 canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();pause();start.disabled=true;status.textContent='Потерян графический контекст'});
 // Ordinary inputs, state observability only; no teleport or synthetic frames.
-if(qa)window.AkiSliceQA={state:()=>({...c,playing,walking,frames,ready:!!renderer,stats:renderer?.stats()}),blocked,shadow:m=>{if(!renderer)throw Error("Not ready");renderer.setShadowMode(m);renderer.draw(c);return renderer.stats();},pilot:v=>{if(!renderer)throw Error('Not ready');renderer.setPilot(!!v);renderer.draw(c);return renderer.stats();}};
+if(qa)window.AkiSliceQA={inspection:()=>{if(!renderer||playing)throw Error('Pause actual walk before fixed art inspection');const view={x:3.25,y:1.605,z:-6.88,yaw:Math.PI/2,pitch:-.10};if(blocked(view.x,view.z))throw Error('Inspection camera is blocked');renderer.draw(view);return {view,stats:renderer.stats(),player:{...c}}},state:()=>({...c,playing,walking,frames,ready:!!renderer,stats:renderer?.stats()}),blocked,shadow:m=>{if(!renderer)throw Error("Not ready");renderer.setShadowMode(m);renderer.draw(c);return renderer.stats();},pilot:v=>{if(!renderer)throw Error('Not ready');renderer.setPilot(!!v);renderer.draw(c);return renderer.stats();}};
 try{
  renderer=await openSlice(canvas,s=>status.textContent=s);index=makeLegacyColliderIndex(renderer.world.solids);renderer.draw(c);
  const q=renderer.stats();if(q.glError||q.contextLost)throw Error('WebGL error at startup '+q.glError);

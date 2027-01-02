@@ -1,0 +1,46 @@
+name: P0 actual Hinata source art A-B (Windows WARP)
+on:
+  push:
+    branches: [next/rebuild-work-20270102]
+    paths:
+      - 'rebuild-next/cook_hinata_appliances.py'
+      - 'rebuild-next/tests/run_hinata_art.py'
+      - '.github/workflows/rebuild-p0-hinata-art.yml'
+permissions:
+  contents: read
+jobs:
+  hinata-art:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - name: Preserve exact source bytes
+        shell: pwsh
+        run: git config --global core.autocrlf false
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - shell: pwsh
+        env:
+          PYTHONUTF8: '1'
+        run: |
+          python -m pip install numpy playwright==1.66.1
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python -m playwright install chromium
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          Invoke-WebRequest 'https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/939e361ec06dde574b36f107e0d0918a613e9c15/sources/street.json.gz' -OutFile street-authoring.json.gz
+          python rebuild-next/compile_slice.py . --out generated/aki-slice
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python rebuild-next/cook_hinata_appliances.py . --street street-authoring.json.gz --out generated/aki-slice/art
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python -u rebuild-next/tests/run_hinata_art.py
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rebuild-p0-hinata-art
+          path: |
+            hinata-art-receipt
+            generated/aki-slice/art/hinata-replacement.json
