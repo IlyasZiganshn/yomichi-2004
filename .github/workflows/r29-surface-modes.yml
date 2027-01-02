@@ -44,9 +44,9 @@ jobs:
           echo '022d9909be6e7e9385090597a706540fb8f507a2d4e1d8cf060ddc6fb30a8e1e  r56-patch.tar.gz' | sha256sum -c -
           tar xzf r56-patch.tar.gz -C r56-patch
           cp r56-patch/pack_mixed_full.py r56-patch/pack_mixed_direct.py r56-patch/mixed_bsdf.inc r56-patch/mixed_bsdf_nee.inc r28-bake-tools/src/authoring/kitahashi/native/
-          base=https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/ccd061dda3f5f5effee70859324d338dd14d2284/authoring/kitahashi/lighting-v6/r18-visual-work/recovered/surface-r56
-          curl -fLsS "$base/R56-chart-jobs-and-adaptive-tools.tar.gz" -o jobs.tar.gz
-          echo '98dbbb34faf794df4cab27e577df8798bea61cf20dd2914022c27dc7de8d6ea2  jobs.tar.gz' | sha256sum -c -
+          base=https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/7a5d219ae4f67bf5049f0e2f5e05e860dcad723c/authoring/kitahashi/lighting-v6/r18-visual-work/recovered/surface-r56
+          curl -fLsS "$base/R56-chart-jobs-and-adaptive-tools-v2.tar.gz" -o jobs.tar.gz
+          echo '4ce5d0b66d4293dced3e7a01bff92ddba5c5610192d37010421bcba5fbc134c0  jobs.tar.gz' | sha256sum -c -
           tar xzf jobs.tar.gz -C surface-r56
           python -m pip install numpy scipy pillow
           g++ -O3 -std=c++17 -pthread r28-bake-tools/src/authoring/kitahashi/contact-atlas/chart_samples.cpp -o r28-bake-tools/chart-samples
