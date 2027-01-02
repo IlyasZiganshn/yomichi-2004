@@ -1,0 +1,42 @@
+name: P0 exact expanded physical lightfield compile
+on:
+  push:
+    branches: [next/rebuild-work-20270102]
+    paths:
+      - 'rebuild-next/build_west_neighborhood_lightfield.py'
+      - '.github/workflows/rebuild-p0-west-lightfield.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  field:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+      - uses: actions/download-artifact@v4
+        with:
+          name: rebuild-p0-west-physical
+          run-id: 53328886224
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: actual-west-capture
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Exact physical lightfield compilation
+        run: |
+          set -euo pipefail
+          python -m pip install numpy scipy
+          echo '8ea102705cca482ddbf69767e86d71d8c6d14a3eac92e4713f4677cb0a29eb90  actual-west-capture/west-neighborhood-radiance.bin.gz' | sha256sum -c -
+          python -u rebuild-next/build_west_neighborhood_lightfield.py actual-west-capture --out west-expanded-field
+          sha256sum west-expanded-field/west-neighborhood-lightfield.json
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rebuild-p0-west-expanded-field
+          path: west-expanded-field/
