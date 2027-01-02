@@ -1,4 +1,4 @@
-import {constEdgeSky} from './edge-light-coeff.mjs';
+import {constEdgeSky} from '../edge-light-coeff.mjs';
 import {createFacadeSurfaces} from './facade-surfaces.mjs?v=r16';
 import {graphicsBudget,assertGraphics,drainGpu} from './gpu-budget.mjs?v=r11';
 import {PROFILE} from './lighting-profile.mjs';
@@ -11,7 +11,7 @@ import {mixedSunGLSL} from './mixed-sun.mjs?v=r22south';
 import {prepareGpuSurfaces} from './gpu-surfaces.mjs?v=r14';
 import {townGLSL,createTownField} from './town-field.mjs?v=r28phys';
 import {worldPolygons,preparedBounds,createVisibility,spans} from './visibility.mjs';
-import {loadGLTF,trs,nmatrix,corners,transform,I} from './imports-gltf.mjs?v=r25phys';
+import {loadGLTF,trs,nmatrix,corners,transform,I} from './imports-gltf.mjs?v=r28phys';
 import {mul,look,ortho,normalize} from './math.js';
 const head='#version 300 es\nprecision highp float;precision highp int;\n';
 import {cascadeShadowGLSL,shadowAtlasLayout,PLAYABLE_SHADOW_RECEIVERS} from './cascade-shadow.mjs?v=r22south';
@@ -60,7 +60,7 @@ vec3 normalAt(vec3 ng){if(hasNormal==0)return ng;
  return normalize(mat3(T,B,ng)*tn);}
 void main(){if(dot(clip,vec4(wp,1.))<0.)discard;
  vec4 C=baseColour();if(alphaThreshold>=0.&&C.a<alphaThreshold)discard;
- if(unlit!=0){outColour=vec4(C.rgb*1.000000000000,alphaBlend==0?1.:C.a);return;}
+ if(unlit!=0){outColour=vec4(C.rgb*256.000000000000,alphaBlend==0?1.:C.a);return;}
  vec3 V=normalize(eye-wp),Ng=normalize(wn);if(!gl_FrontFacing)Ng=-Ng;vec3 N=normalAt(Ng);
  float nv=max(.0005,dot(N,V)),nl=max(dot(N,sunDir),0.);vec4 mr=texture(ormTex,tx(1,uvSet.y));
  float metal=clamp(material.y*(iMetalRG?mr.g:mr.b),0.,1.),r=clamp(material.x*(iMetalRG?mr.r:mr.g),.045,1.);

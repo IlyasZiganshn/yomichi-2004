@@ -691,8 +691,8 @@
       "sha256": "021afa49a67490daa7f0cee262bd35562b4a9f59c7933b1637389def2e3b4208"
     },
     "evening/imports-render.mjs": {
-      "bytes": 36485,
-      "sha256": "2eca7dfea4c73111ffb4352ae8e5df9d414d002e28e74dacfd4af03d7ba21d81"
+      "bytes": 36554,
+      "sha256": "5f3280097394effb5b2bcea1ec312b7cf3654c404c60ed7bc2dc30b4d9686351"
     },
     "evening/imports/architecture/aki-arakawa.glb.gz": {
       "bytes": 1492501,
@@ -1656,7 +1656,7 @@
     },
     "evening/manifest.sha256.json": {
       "bytes": 119813,
-      "sha256": "35e0229b79ce9911144b13ef09a7b58fb5c70fa4fd758e9ffb9a9f2ffddcf815"
+      "sha256": "c53eff5b777decab47eb456ea2c9a302fae0a343ae233902b3b023811d7c8bea"
     },
     "evening/maps/0-c.webp": {
       "bytes": 528,
@@ -4703,8 +4703,8 @@
       "sha256": "530ddc878c6aea4cd2e6fa8e3b7df838083b061b4d3eaaae0ac60eeef3bb9233"
     },
     "night/imports-render.mjs": {
-      "bytes": 36485,
-      "sha256": "2eca7dfea4c73111ffb4352ae8e5df9d414d002e28e74dacfd4af03d7ba21d81"
+      "bytes": 36488,
+      "sha256": "156f4e164840b1dd85e5e2f7ebc0647a28c0aef957f3ae20d3bd4f926a152dde"
     },
     "night/imports/architecture/aki-arakawa.glb.gz": {
       "bytes": 1492501,
@@ -5668,7 +5668,7 @@
     },
     "night/manifest.sha256.json": {
       "bytes": 120091,
-      "sha256": "70eae2ee5f5fa00cf9866ca217a093730915c8cba22b776e56f771530753310f"
+      "sha256": "5c680433c69e9f457f010afc63e5c690c0920f2facbc5b1ad6e4d99cdb5756c3"
     },
     "night/maps/0-c.webp": {
       "bytes": 528,
@@ -6273,13 +6273,13 @@
     {
       "entry": "night/index.html",
       "id": "night",
-      "localManifestSHA256": "70eae2ee5f5fa00cf9866ca217a093730915c8cba22b776e56f771530753310f",
+      "localManifestSHA256": "5c680433c69e9f457f010afc63e5c690c0920f2facbc5b1ad6e4d99cdb5756c3",
       "profileSHA256": "1a655d354044a934429a0019b04a0c1f78650a5a9c0abde89c76006a2e7d8f7e"
     },
     {
       "entry": "evening/index.html",
       "id": "evening",
-      "localManifestSHA256": "35e0229b79ce9911144b13ef09a7b58fb5c70fa4fd758e9ffb9a9f2ffddcf815",
+      "localManifestSHA256": "c53eff5b777decab47eb456ea2c9a302fae0a343ae233902b3b023811d7c8bea",
       "profileSHA256": "42f4b040aab6ffb125fbcafba2f50e54dd32bcad717988eb2f908294c0b0fae0"
     }
   ],

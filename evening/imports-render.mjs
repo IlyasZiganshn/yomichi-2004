@@ -1,6 +1,7 @@
-import {constEdgeSky} from './edge-light-coeff.mjs';
+import {constEdgeSky} from '../edge-light-coeff.mjs';
 import {createFacadeSurfaces} from './facade-surfaces.mjs?v=r16';
 import {graphicsBudget,assertGraphics,drainGpu} from './gpu-budget.mjs?v=r11';
+import {aerialPerspectiveGLSL} from './aerial-perspective.mjs?v=r12';
 import {PROFILE} from './lighting-profile.mjs';
 import {loadContactAtlas} from './contact-atlas.mjs?v=r29production';
 import {thinRT,dielectricGLSL} from './thin-dielectric.mjs';
@@ -11,7 +12,7 @@ import {mixedSunGLSL} from './mixed-sun.mjs?v=r22south';
 import {prepareGpuSurfaces} from './gpu-surfaces.mjs?v=r14';
 import {townGLSL,createTownField} from './town-field.mjs?v=r28phys';
 import {worldPolygons,preparedBounds,createVisibility,spans} from './visibility.mjs';
-import {loadGLTF,trs,nmatrix,corners,transform,I} from './imports-gltf.mjs?v=r25phys';
+import {loadGLTF,trs,nmatrix,corners,transform,I} from './imports-gltf.mjs?v=r28phys';
 import {mul,look,ortho,normalize} from './math.js';
 const head='#version 300 es\nprecision highp float;precision highp int;\n';
 import {cascadeShadowGLSL,shadowAtlasLayout,PLAYABLE_SHADOW_RECEIVERS} from './cascade-shadow.mjs?v=r22south';
@@ -42,7 +43,7 @@ vec2 tx(int i,int u){return (uvX[i]*vec3(u==0?uv0:uv1,1.)).xy;}
 vec4 baseColour(){return texture(baseTex,tx(0,uvSet.x))*baseFactor*col;}
 `;
 const shadow=head+sampling+dielectricGLSL+`uniform float thinLevel,iThinIOR,iThinTau;uniform vec3 sunDir;void main(){float a=baseColour().a;if(iThinIOR>1.)a=1.-iThinRT(dot(normalize(wn),sunDir),iThinIOR,iThinTau).y;if((alphaThreshold>=0.||thinLevel>0.)&&a<max(alphaThreshold,thinLevel))discard;}`;
-function makeFS(probeGLSL,skyGLSL,roughGLSL,dyn){return head+sampling+probeGLSL+skyGLSL+roughGLSL+dyn+importedShadowGLSL+townGLSL+mixedSunGLSL('mixedSunAtlas',true)+dielectricGLSL+`
+function makeFS(probeGLSL,skyGLSL,roughGLSL,dyn){return head+sampling+probeGLSL+skyGLSL+roughGLSL+dyn+importedShadowGLSL+aerialPerspectiveGLSL+townGLSL+mixedSunGLSL('mixedSunAtlas',true)+dielectricGLSL+`
 in vec2 iChartUV;flat in float iChartEnabled;uniform highp sampler2DArray iContactAtlas;uniform vec2 iChartLegacyScale,iChartLegacyClamp;uniform float iThinIOR,iThinTau;uniform int iThinPass,iContactOn,iClosedClear;uniform mat4 oldLM;uniform highp sampler2D oldShadow;uniform highp sampler2DArray diffuseSH;
 uniform vec4 clip;uniform vec3 eye,sunDir,sunRGB,emFactor;
 uniform vec4 material; // roughness factor, metalness factor, normal scale, occlusion strength
@@ -86,7 +87,7 @@ void main(){if(dot(clip,vec4(wp,1.))<0.)discard;
    vec3 rd=reflect(-V,N);vec3 env=rd.y>=0.?ySky(rd):outerDiffuse(rd)*.24;
    float ao=mix(1.,texture(aoTex,tx(3,uvSet.w)).r,material.w);
    vec3 L=direct+(ambient+env*f0*.65)*ao+emFactor*texture(emTex,tx(4,uvEm)).rgb;
-   outColour=vec4(mix(max(vec3(0.),L),ySky(normalize(wp-eye)),1.-exp(-length(wp-eye)*.00085)),alphaBlend==0?1.:C.a);
+   outColour=vec4(yLocalAir(max(vec3(0.),L),wp,eye,sunDir,sunRGB,oldShadow,oldLM),alphaBlend==0?1.:C.a);
    return;
   }
  }
@@ -126,7 +127,7 @@ void main(){if(dot(clip,vec4(wp,1.))<0.)discard;
  }
  vec3 measuredDiffuse=C.rgb*(1.-f0)*(1.-metal)*baked.rgb;vec3 indirect=(ambient-measuredDiffuse+sp)*ao+measuredDiffuse;
  vec3 L=direct+indirect+emFactor*texture(emTex,tx(4,uvEm)).rgb;
- outColour=vec4(mix(max(vec3(0.),L),ySky(normalize(wp-eye)),1.-exp(-length(wp-eye)*.00085)),alphaBlend==0?1.:C.a);
+ outColour=vec4(yLocalAir(max(vec3(0.),L),wp,eye,sunDir,sunRGB,oldShadow,oldLM),alphaBlend==0?1.:C.a);
 }`;}
 const slots=[0,1,4,8,9],mat3Identity=[1,0,0,0,1,0,0,0,1];
 function shadowProjection(bounds,sun,fit=bounds){
