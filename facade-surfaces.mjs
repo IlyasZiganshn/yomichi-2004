@@ -5,7 +5,7 @@ import {assertGraphics,drainGpu} from './gpu-budget.mjs?v=r11';
 const ident=[1,0,0,0,1,0,0,0,1],sam={minFilter:9987,magFilter:9729,wrapS:10497,wrapT:10497};
 const sha=async a=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',a)),v=>v.toString(16).padStart(2,'0')).join('');
 export async function createFacadeSurfaces(g,gpu,doc,base){
- const url=new URL('../facade-surfaces/materials.json?v=r16',new URL(doc.textureStorage,base));
+ const url=new URL('../facade-surfaces/materials.json?v=r59source',new URL(doc.textureStorage,base));
  if(url.origin!==location.origin)throw Error('Facade sources must be local');
  const response=await fetch(url);if(!response.ok)throw Error('Facade material registry missing');
  const d=await response.json();if(d.schema!==1||!Array.isArray(d.rules)||d.license!=='CC0-1.0')throw Error('Facade material registry invalid');

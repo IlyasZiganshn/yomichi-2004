@@ -1,5 +1,5 @@
 {
-  "build": "Yomichi 2004 R58 exact all-mode source draft, actual juvenile cabbage leaf sheets; physical fields deliberately stale",
+  "build": "Yomichi 2004 R59 exact all-mode source draft, six historic machiya scanned board claddings; physical fields deliberately stale",
   "entry": "index.html",
   "files": {
     ".nojekyll": {
@@ -7,8 +7,8 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "CREDITS.txt": {
-      "bytes": 19005,
-      "sha256": "c140645db0aeb7c4cfecb46743c87fbe07ce4fccbc002c04d01c2c27e5f5db0b"
+      "bytes": 19400,
+      "sha256": "1fb9764ca766c7e92ed154b9572eed2bb219772d0a12fc842df85181136c39bc"
     },
     "SKY-SOURCES.md": {
       "bytes": 5679,
@@ -279,8 +279,8 @@
       "sha256": "6d67b39a07fcf06d51e83ae2fa3488bdae85c923c2c39cd29733aa4faf5011bb"
     },
     "facade-surfaces.mjs": {
-      "bytes": 7624,
-      "sha256": "c068ac08d717a56aee76ccc0455b604b5461e6864c5b0e9ee708abce9f5ed881"
+      "bytes": 7630,
+      "sha256": "0b2970f6ad85b1094f04c7829dc1ead388dab4fc9262ddc16929faded5e14820"
     },
     "frame-timing.mjs": {
       "bytes": 1593,
@@ -307,8 +307,8 @@
       "sha256": "1d31ae90c744390e5dad898a3a113aff1f1d774953efbea9466f3782c119d7aa"
     },
     "imports-render.mjs": {
-      "bytes": 36495,
-      "sha256": "cb8a386242a94f7abe5b9ee0e565b1829093b3311c54777d0ee739fad682b885"
+      "bytes": 36501,
+      "sha256": "13f77076931a48e802e45276251d126928f540864b44ae2505b1e8f111afdf87"
     },
     "imports/architecture/aki-arakawa.glb.gz": {
       "bytes": 1492501,
@@ -1191,8 +1191,8 @@
       "sha256": "7e1cd7c3254bd2d40c89db37c2e923089ff272879f6d3ceffabf4bfaf1eb3490"
     },
     "imports/placements.json": {
-      "bytes": 391967,
-      "sha256": "098918a2c5cf12baf86cc6e65a3e7f45801629c4e5a084912a59e445885a05e6"
+      "bytes": 391965,
+      "sha256": "241d5c795f7f78f7256e84401ab7a913e97dbcc1e66e9df0d1994bfdb41ef594"
     },
     "imports/texture-fallback/03579cbecf3f11b1b2050d109301e64345d5dc3c71caebe22e71698ea152cc05.bin": {
       "bytes": 4181085,
@@ -1846,6 +1846,10 @@
         "bytes": 4961468,
         "sha256": "dc36d2859dc8e00d9688e9cbb0ea1990992513720fd6c4d38f528108f27e2a31"
       },
+      "imports/architecture/horizon-north-r59-historic-cladding.glb.gz": {
+        "bytes": 5009097,
+        "sha256": "0b5be3edaf1de8329ba8a4f5ac0059a458c61a03ffc5d1f8f4c8cc80541675e9"
+      },
       "imports/architecture/horizon-southeast-r16.glb.gz": {
         "bytes": 1154848,
         "sha256": "117f3ea98a25352d3c2856b54de20e3b223b92e113dff0824e924bc27aff47b7"
@@ -2443,8 +2447,8 @@
         "sha256": "1d1cd0e32590ee3437047f9a14fa36356f7fda5f8b71f836f3edb2aebb59beea"
       },
       "imports/facade-surfaces/materials.json": {
-        "bytes": 24532,
-        "sha256": "1f62367bb4b499d03bcc0438630afd1ffceb0c72f1ee0435c714e704673ee431"
+        "bytes": 26684,
+        "sha256": "421aa0d8a661210ef6ae8cfd72a187cf6409fdbb7dbf66941cb584d9c095f2d4"
       },
       "imports/facade-surfaces/paintedMetal-base.webp": {
         "bytes": 112058,
