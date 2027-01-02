@@ -41,6 +41,15 @@ export async function openSlice(canvas,notify){
   }
   gl.generateMipmap(gl.TEXTURE_2D_ARRAY);gl.texParameteri(gl.TEXTURE_2D_ARRAY,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);gl.texParameteri(gl.TEXTURE_2D_ARRAY,gl.TEXTURE_MAG_FILTER,gl.LINEAR);nativeArrays.push(t);
  }
+ // Preserve the physical 3m/4m licensed source asphalt, utility-field mask,
+ // and photographic Japanese signage at their original metric resolution.
+ const roadArrays=[];
+ for(const [j,list] of [['surface0-color.webp','surface1-color.webp','sign-originals-r16.webp'],['surface0-nrough.webp','surface1-nrough.webp','civil-field.webp']].entries()){
+  const t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D_ARRAY,t);gl.texStorage3D(gl.TEXTURE_2D_ARRAY,11,j===0?gl.SRGB8_ALPHA8:gl.RGBA8,1024,1024,3);
+  for(let k=0;k<list.length;k++){const b=await exact('materials/road/'+list[k]);const im=await createImageBitmap(new Blob([b],{type:'image/webp'}),{colorSpaceConversion:'none',premultiplyAlpha:'none',imageOrientation:'none'});req(im.width===1024&&im.height===1024,'Invalid source road map size');gl.bindTexture(gl.TEXTURE_2D_ARRAY,t);gl.texSubImage3D(gl.TEXTURE_2D_ARRAY,0,0,0,k,1024,1024,1,gl.RGBA,gl.UNSIGNED_BYTE,im);im.close();}
+  gl.generateMipmap(gl.TEXTURE_2D_ARRAY);gl.texParameteri(gl.TEXTURE_2D_ARRAY,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);gl.texParameteri(gl.TEXTURE_2D_ARRAY,gl.TEXTURE_MAG_FILTER,gl.LINEAR);roadArrays.push(t);
+ }
+ function roadBind(p){bind(10,gl.TEXTURE_2D_ARRAY,roadArrays[0]);bind(11,gl.TEXTURE_2D_ARRAY,roadArrays[1]);gl.uniform1i(U(p,'dayRoadColor'),10);gl.uniform1i(U(p,'dayRoadSurface'),11);}
  const nativeVA=gl.createVertexArray(),nb=gl.createBuffer();gl.bindVertexArray(nativeVA);gl.bindBuffer(gl.ARRAY_BUFFER,nb);gl.bufferData(gl.ARRAY_BUFFER,geo,gl.STATIC_DRAW);
  for(const [i,n,t,norm,o] of [[0,3,gl.FLOAT,false,0],[1,4,gl.BYTE,true,12],[2,2,gl.FLOAT,false,16],[3,4,gl.UNSIGNED_BYTE,true,24]]){gl.enableVertexAttribArray(i);gl.vertexAttribPointer(i,n,t,norm,28,o)}gl.bindVertexArray(null);
  const nativeWire=geo.byteOffset===0&&geo.byteLength===geo.buffer.byteLength?geo.buffer:geo.buffer.slice(geo.byteOffset,geo.byteOffset+geo.byteLength);
@@ -81,9 +90,21 @@ export async function openSlice(canvas,notify){
  }
  const sRes=Math.min(2048,gl.getParameter(gl.MAX_TEXTURE_SIZE)),shadow=gl.createTexture(),sfb=gl.createFramebuffer();gl.bindTexture(gl.TEXTURE_2D,shadow);gl.texStorage2D(gl.TEXTURE_2D,1,gl.DEPTH_COMPONENT24,sRes,sRes);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.NEAREST);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.NEAREST);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
  gl.bindFramebuffer(gl.FRAMEBUFFER,sfb);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.DEPTH_ATTACHMENT,gl.TEXTURE_2D,shadow,0);gl.drawBuffers([gl.NONE]);gl.readBuffer(gl.NONE);req(gl.checkFramebufferStatus(gl.FRAMEBUFFER)===gl.FRAMEBUFFER_COMPLETE,'Direct shadow framebuffer incomplete');gl.bindFramebuffer(gl.FRAMEBUFFER,null);
- const center=[0,2,-12],light=center.map((x,i)=>x+sun[i]*130),lm=mul(ortho(78,86,12,260),look(light,sun.map(x=>-x)));const exposure=.23;
+ const center=[0,2,-12],light=center.map((x,i)=>x+sun[i]*130),lm=mul(ortho(78,86,12,260),look(light,sun.map(x=>-x)));const exposure=.23;let shadowMode=1,pilotEnabled=0,pilotMeta=null;
+ const pilotTexture=gl.createTexture();gl.bindTexture(gl.TEXTURE_3D,pilotTexture);
+ const expectPilot=new URLSearchParams(location.search).get('pilot')==='1';
+ if(expectPilot){
+  notify('Проверяем свежие физические пробы…');
+  const pm=json(await wire(new URL('lighting/aki-probe-grid.json',gen)));
+  req(pm.schema==='yomichi/aki-probe-grid-pilot/1'&&pm.sourceManifestSHA256===sourceIdentity&&pm.inputDigest==='2ac33226abef7c22abd0383a1b4466b0a71ce5efec1e8cefd609208bdd52fc04'&&pm.canonicalGeometry==='a3197b3d5d7a47a7ded09277cb3488e883da7c6345be5a393bc018353e61fee9'&&pm.pilotJSONSHA256==='508f1c207879531b8c3d277f66828f6be534e636593a1fe63790ae66b7041d3c'&&pm.runtimeApproval===false,'Pilot source binding invalid');
+  const [nx,ny,nz]=pm.dim,limit=gl.getParameter(gl.MAX_3D_TEXTURE_SIZE);req([nx,ny,nz].every(Number.isSafeInteger)&&Math.max(nx,ny,nz*7)<=limit&&Math.min(nx,ny,nz)>1&&pm.stepM===1&&pm.origin.length===3&&pm.origin.every(Number.isFinite),'Unsupported pilot volume');
+  const b=await wire(new URL('lighting/aki-probe-grid.bin.gz',gen));req(b.byteLength===pm.packedBytes&&await sha(b)===pm.packedSHA256,'Pilot transfer hash mismatch');
+  const raw=await unzip(b);req(raw.byteLength===nx*ny*nz*7*8&&raw.byteLength===pm.rawBytes&&await sha(raw)===pm.rawSHA256,'Pilot decoded hash mismatch');
+  gl.texImage3D(gl.TEXTURE_3D,0,gl.RGBA16F,nx,ny,nz*7,0,gl.RGBA,gl.HALF_FLOAT,new Uint16Array(raw.buffer,raw.byteOffset,raw.byteLength/2));pilotMeta=pm;
+ }else gl.texImage3D(gl.TEXTURE_3D,0,gl.RGBA16F,1,1,1,0,gl.RGBA,gl.HALF_FLOAT,new Uint16Array(4));
+ for(const [k,v]of [[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR],[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_R,gl.CLAMP_TO_EDGE]])gl.texParameteri(gl.TEXTURE_3D,k,v);req(gl.getError()===0,'Pilot texture allocation failed');
  function common(p,vp,eye,depth){
-  gl.useProgram(p);gl.uniformMatrix4fv(U(p,'vp'),false,vp);gl.uniformMatrix4fv(U(p,'lightVP'),false,lm);gl.uniform3fv(U(p,'eye'),eye);gl.uniform3fv(U(p,'sunDir'),sun);gl.uniform3fv(U(p,'sunE'),sunE);gl.uniform3fv(U(p,'skySH[0]'),sh);gl.uniform1f(U(p,'exposure'),exposure);gl.uniform1f(U(p,'shadowRes'),sRes);gl.uniform1i(U(p,'depthPass'),depth);bind(7,gl.TEXTURE_2D,depth?fallback[0]:shadow);gl.uniform1i(U(p,'shadowMap'),7);
+  gl.useProgram(p);gl.uniformMatrix4fv(U(p,'vp'),false,vp);gl.uniformMatrix4fv(U(p,'lightVP'),false,lm);gl.uniform3fv(U(p,'eye'),eye);gl.uniform3fv(U(p,'sunDir'),sun);gl.uniform3fv(U(p,'sunE'),sunE);gl.uniform3fv(U(p,'skySH[0]'),sh);gl.uniform1f(U(p,'exposure'),exposure);gl.uniform1f(U(p,'shadowRes'),sRes);gl.uniform1i(U(p,'depthPass'),depth);gl.uniform1i(U(p,'shadowMode'),shadowMode);gl.uniform1i(U(p,'pilotEnabled'),pilotEnabled);gl.uniform3fv(U(p,'pilotOrigin'),pilotMeta?.origin||[0,0,0]);gl.uniform3fv(U(p,'pilotDim'),pilotMeta?.dim||[1,1,1]);gl.uniform1f(U(p,'pilotStep'),pilotMeta?.stepM||1);bind(8,gl.TEXTURE_3D,pilotTexture);gl.uniform1i(U(p,'pilotVolume'),8);bind(7,gl.TEXTURE_2D,depth?fallback[0]:shadow);gl.uniform1i(U(p,'shadowMap'),7);
  }
  function material(p,m){gl.uniform4fv(U(p,'baseFactor'),m.base);gl.uniform4f(U(p,'material'),m.rough,m.metal,m.normal,m.ao);gl.uniform3fv(U(p,'emission'),m.em);gl.uniform1f(U(p,'f0'),((1-m.ior)/(1+m.ior))**2);gl.uniform1f(U(p,'specWeight'),m.specWeight??1);gl.uniform1f(U(p,'alphaCut'),m.cut??.5);gl.uniform1i(U(p,'alphaMode'),m.mode==='MASK'?1:m.mode==='BLEND'?2:0);gl.uniform1i(U(p,'hasNormal'),m.maps[2]?1:0);gl.uniform1i(U(p,'unlit'),m.unlit?1:0);
   const uv=[],mats=[];for(let i=0;i<5;i++){const map=m.maps[i];uv.push(map?.uv||0);mats.push(...(map?.mat||mat3));bind(i,gl.TEXTURE_2D,map?.tex||fallback[i]);gl.uniform1i(U(p,['baseTex','mrTex','normalTex','aoTex','emTex'][i]),i)}gl.uniformMatrix3fv(U(p,'uvTx[0]'),false,mats);gl.uniform1iv(U(p,'uvSet[0]'),uv);
@@ -93,7 +114,7 @@ export async function openSlice(canvas,notify){
  }
  function drawScene(vp,eye,depth){
   let tri=0,calls=0;
-  gl.disable(gl.CULL_FACE);gl.frontFace(gl.CCW);common(nativeP,vp,eye,depth);bind(0,gl.TEXTURE_2D_ARRAY,nativeArrays[0]);bind(1,gl.TEXTURE_2D_ARRAY,nativeArrays[1]);gl.uniform1i(U(nativeP,'colorTex'),0);gl.uniform1i(U(nativeP,'surfaceTex'),1);gl.uniform3fv(U(nativeP,'averageColor[0]'),world.averages.flat());gl.uniform1i(U(nativeP,'transparentPass'),0);gl.bindVertexArray(nativeVA);tri+=native.draw(0,vp,eye,false);
+  gl.disable(gl.CULL_FACE);gl.frontFace(gl.CCW);common(nativeP,vp,eye,depth);roadBind(nativeP);bind(0,gl.TEXTURE_2D_ARRAY,nativeArrays[0]);bind(1,gl.TEXTURE_2D_ARRAY,nativeArrays[1]);gl.uniform1i(U(nativeP,'colorTex'),0);gl.uniform1i(U(nativeP,'surfaceTex'),1);gl.uniform3fv(U(nativeP,'averageColor[0]'),world.averages.flat());gl.uniform1i(U(nativeP,'transparentPass'),0);gl.bindVertexArray(nativeVA);tri+=native.draw(0,vp,eye,false);
   common(meshP,vp,eye,depth);for(const r of rows)if(r.g.mat.mode!=='BLEND'&&boxVisible(r.box,vp)){drawMesh(r,meshP);tri+=r.g.tri;calls++}
   common(terrainP,vp,eye,depth);gl.disable(gl.CULL_FACE);gl.frontFace(gl.CCW);
   for(const t of terrain)if(boxVisible(t.box,vp)){t.gpu.draw((m,pi)=>{const mat=t.prims.get(pi);req(mat,'Terrain primitive source material missing '+pi);material(terrainP,mat);calls++});tri+=t.triangles}
@@ -101,7 +122,7 @@ export async function openSlice(canvas,notify){
    gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);gl.depthMask(false);
    common(meshP,vp,eye,0);const transparent=rows.filter(r=>r.g.mat.mode==='BLEND'&&boxVisible(r.box,vp)).sort((a,b)=>sum(b.center.map((x,i)=>(x-eye[i])**2))-sum(a.center.map((x,i)=>(x-eye[i])**2)));
    for(const r of transparent){drawMesh(r,meshP);tri+=r.g.tri;calls++}
-   common(nativeP,vp,eye,0);gl.disable(gl.CULL_FACE);bind(0,gl.TEXTURE_2D_ARRAY,nativeArrays[0]);bind(1,gl.TEXTURE_2D_ARRAY,nativeArrays[1]);gl.uniform1i(U(nativeP,'transparentPass'),1);gl.bindVertexArray(nativeVA);tri+=native.draw(1,vp,eye,false);gl.depthMask(true);gl.disable(gl.BLEND);
+   common(nativeP,vp,eye,0);roadBind(nativeP);gl.disable(gl.CULL_FACE);bind(0,gl.TEXTURE_2D_ARRAY,nativeArrays[0]);bind(1,gl.TEXTURE_2D_ARRAY,nativeArrays[1]);gl.uniform1i(U(nativeP,'transparentPass'),1);gl.bindVertexArray(nativeVA);tri+=native.draw(1,vp,eye,false);gl.depthMask(true);gl.disable(gl.BLEND);
   }
   gl.bindVertexArray(null);return {triangles:tri,drawCalls:calls};
  }
@@ -112,5 +133,5 @@ export async function openSlice(canvas,notify){
   gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(0,0,canvas.width,canvas.height);gl.depthMask(true);gl.clear(gl.DEPTH_BUFFER_BIT|gl.COLOR_BUFFER_BIT);gl.disable(gl.DEPTH_TEST);gl.disable(gl.CULL_FACE);gl.useProgram(skyP);gl.bindVertexArray(empty);bind(0,gl.TEXTURE_2D,sky);gl.uniform1i(U(skyP,'skyTex'),0);gl.uniform3fv(U(skyP,'fw'),f);gl.uniform3fv(U(skyP,'rightDir'),r);gl.uniform3fv(U(skyP,'upDir'),u);gl.uniform1f(U(skyP,'tanHalf'),Math.tan(33*Math.PI/180));gl.uniform1f(U(skyP,'aspect'),aspect);gl.uniform1f(U(skyP,'exposure'),exposure);gl.drawArrays(gl.TRIANGLES,0,3);gl.enable(gl.DEPTH_TEST);last=drawScene(vp,eye,0);return last;
  }
  const debug=gl.getExtension('WEBGL_debug_renderer_info');
- return {world,catalog:cat,draw,stats:()=>({sourceTriangles,sourceModels:cat.models?Object.keys(cat.models).length:0,placements:cat.instances.length,terrainCells:terrain.length,shadowDraw,last,renderer:debug?gl.getParameter(debug.UNMASKED_RENDERER_WEBGL):null,glError:gl.getError(),contextLost:gl.isContextLost(),sourceManifest:sourceIdentity,lighting:'direct solar shadow + unoccluded sky SH; no bounced GI'}),};
+ return {world,catalog:cat,draw,setShadowMode:m=>{req(Number.isInteger(m)&&m>=0&&m<=2,'Invalid diagnostic shadow mode');shadowMode=m},setPilot:v=>{req(!v||pilotMeta,'Pilot not loaded');pilotEnabled=v?1:0},stats:()=>({sourceTriangles,sourceModels:cat.models?Object.keys(cat.models).length:0,placements:cat.instances.length,shadowMode,pilotEnabled,pilotRawSHA256:pilotMeta?.rawSHA256||null,terrainCells:terrain.length,shadowDraw,last,renderer:debug?gl.getParameter(debug.UNMASKED_RENDERER_WEBGL):null,glError:gl.getError(),contextLost:gl.isContextLost(),sourceManifest:sourceIdentity,lighting:pilotEnabled?'direct solar shadow + fresh source probe range-gated pilot (not receiver acceptance)':'direct solar shadow + unoccluded sky SH; no bounced GI'}),};
 }

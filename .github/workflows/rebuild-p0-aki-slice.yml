@@ -1,14 +1,16 @@
-name: P0 actual Aki first-person direct-sky slice (Windows WARP)
+name: P0 actual Aki matched shadow and GI pilot (Windows WARP)
 on:
   push:
     branches: [next/rebuild-work-20270102]
     paths:
       - 'rebuild-next/slice/**'
       - 'rebuild-next/compile_slice.py'
+      - 'rebuild-next/build_aki_probe_grid.py'
       - 'rebuild-next/tests/run_aki_slice.py'
       - '.github/workflows/rebuild-p0-aki-slice.yml'
 permissions:
   contents: read
+  actions: read
 jobs:
   aki-walk:
     runs-on: windows-latest
@@ -21,6 +23,12 @@ jobs:
         with:
           persist-credentials: false
           fetch-depth: 1
+      - uses: actions/download-artifact@v4
+        with:
+          name: rebuild-p0-aki-probes
+          run-id: 53299478202
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: aki-pilot-input
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -33,6 +41,8 @@ jobs:
           python -m playwright install chromium
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           python rebuild-next/compile_slice.py . --out generated/aki-slice
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python rebuild-next/build_aki_probe_grid.py aki-pilot-input --out generated/aki-slice/lighting
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           python -u rebuild-next/tests/run_aki_slice.py
       - if: always()

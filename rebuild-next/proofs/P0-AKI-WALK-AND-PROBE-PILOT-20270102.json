@@ -1,0 +1,725 @@
+{
+  "sourceCommit": "90dcd94d2617097b9fcf00cbc18938c7c8596170",
+  "scope": "Actual internal direct-only walk and new source-bound physical probe pilot; no release approval",
+  "walk": {
+    "workflow": 53299478143,
+    "artifact": 18465219929,
+    "reportSHA256": "865ad0be6a634db1da037ab77804d9edc8d6290eb277a7bb7e07f91b5c04af13",
+    "report": {
+      "scope": "Actual first-person internal direct/sky-only slice, WARP, not final; no physical hardware FPS claim",
+      "bootSeconds": 6.609000000000037,
+      "bootStatus": "\u0423\u043b\u0438\u0446\u0430 \u0437\u0430\u0433\u0440\u0443\u0436\u0435\u043d\u0430. \u0412\u043d\u0443\u0442\u0440\u0435\u043d\u043d\u044f\u044f \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0430 \u043f\u0440\u044f\u043c\u043e\u0433\u043e \u0441\u0432\u0435\u0442\u0430.",
+      "before": {
+        "x": -0.28,
+        "y": 1.605,
+        "z": 14.15,
+        "yaw": 0.035,
+        "pitch": 0.051,
+        "playing": true,
+        "walking": 0,
+        "frames": 2,
+        "ready": true,
+        "stats": {
+          "sourceTriangles": 2574443,
+          "sourceModels": 121,
+          "placements": 344,
+          "terrainCells": 217,
+          "shadowDraw": {
+            "triangles": 2677818,
+            "drawCalls": 1378
+          },
+          "last": {
+            "triangles": 1499943,
+            "drawCalls": 780
+          },
+          "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "glError": 0,
+          "contextLost": false,
+          "sourceManifest": "a80905955b67e06cb09215d7ffd49212c84e74895acc2d1af920d8c88b3db266",
+          "lighting": "direct solar shadow + unoccluded sky SH; no bounced GI"
+        }
+      },
+      "after": {
+        "x": 0.4729104588094513,
+        "y": 1.605,
+        "z": -7.35294272176284,
+        "yaw": 0.035,
+        "pitch": 0.051,
+        "playing": true,
+        "walking": 21.516119999999972,
+        "frames": 133,
+        "ready": true,
+        "stats": {
+          "sourceTriangles": 2574443,
+          "sourceModels": 121,
+          "placements": 344,
+          "terrainCells": 217,
+          "shadowDraw": {
+            "triangles": 2677818,
+            "drawCalls": 1378
+          },
+          "last": {
+            "triangles": 755824,
+            "drawCalls": 448
+          },
+          "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "glError": 0,
+          "contextLost": false,
+          "sourceManifest": "a80905955b67e06cb09215d7ffd49212c84e74895acc2d1af920d8c88b3db266",
+          "lighting": "direct solar shadow + unoccluded sky SH; no bounced GI"
+        }
+      },
+      "movementM": 21.516119999999958,
+      "turn": {
+        "x": 0.4729104588094513,
+        "y": 1.605,
+        "z": -7.35294272176284,
+        "yaw": 2.214949999999999,
+        "pitch": 0.051,
+        "playing": true,
+        "walking": 21.516119999999972,
+        "frames": 177,
+        "ready": true,
+        "stats": {
+          "sourceTriangles": 2574443,
+          "sourceModels": 121,
+          "placements": 344,
+          "terrainCells": 217,
+          "shadowDraw": {
+            "triangles": 2677818,
+            "drawCalls": 1378
+          },
+          "last": {
+            "triangles": 1283451,
+            "drawCalls": 728
+          },
+          "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "glError": 0,
+          "contextLost": false,
+          "sourceManifest": "a80905955b67e06cb09215d7ffd49212c84e74895acc2d1af920d8c88b3db266",
+          "lighting": "direct solar shadow + unoccluded sky SH; no bounced GI"
+        }
+      },
+      "status": "PASS",
+      "pageErrors": [],
+      "httpErrors": [],
+      "console": [],
+      "screenshots": {
+        "after-w.png": "8b7be112aa23648c5141164f57d4388e95100b0ed639f6b9c5ea2983b467dfa4",
+        "start.png": "0da13abee46ab51056f57c83e9503eff18a3386a4cf7256881c7f7f437e4ec0d",
+        "turn.png": "1161b96511a8e092746fb713f21274866b7a3d929c8e476c91083393ecaf6051"
+      }
+    }
+  },
+  "bake": {
+    "workflow": 53299478202,
+    "artifact": 18466701821,
+    "probeJSONSHA256": "508f1c207879531b8c3d277f66828f6be534e636593a1fe63790ae66b7041d3c",
+    "captureInputSHA256": "649aa3013f3918524555ea317710e0dcbc3f8c2d9a721d4d931215daaa9ed027",
+    "opticalLockSHA256": "b610a3c49816d3d4e9d9a667122b170520d8e4ceb665f0fbe86036c53a3a1917",
+    "report": {
+      "schema": "yomichi/fresh-aki-probe-pilot/1",
+      "sourceManifestSHA256": "a80905955b67e06cb09215d7ffd49212c84e74895acc2d1af920d8c88b3db266",
+      "inputDigest": "2ac33226abef7c22abd0383a1b4466b0a71ce5efec1e8cefd609208bdd52fc04",
+      "canonicalGeometry": "a3197b3d5d7a47a7ded09277cb3488e883da7c6345be5a393bc018353e61fee9",
+      "mixedGeometrySHA256": "9bbbde1f4c74459586d9db8137361613880bb055ef9a98caa18d32c728ffc971",
+      "solverSHA256": "c3e177cd43b122399caaa81abeb206ef62f288114385193958a9191cf9f1ab01",
+      "sourceTriangles": 5950181,
+      "positions": [
+        [
+          -5,
+          1.48,
+          21.25
+        ],
+        [
+          3,
+          1.48,
+          21.25
+        ],
+        [
+          10,
+          1.48,
+          21.25
+        ],
+        [
+          13,
+          1.48,
+          21.25
+        ],
+        [
+          4.5,
+          1.58,
+          8.3
+        ],
+        [
+          6.6,
+          1.58,
+          6.8
+        ],
+        [
+          -4.3,
+          1.58,
+          -1.6
+        ],
+        [
+          -7.7,
+          1.58,
+          -2.6
+        ],
+        [
+          4.7,
+          1.58,
+          -6.7
+        ],
+        [
+          7.6,
+          1.58,
+          -7.2
+        ],
+        [
+          7.4,
+          1.58,
+          -34.1
+        ],
+        [
+          -6,
+          1.58,
+          -39.4
+        ],
+        [
+          -1.7,
+          1.45,
+          18
+        ],
+        [
+          1.5,
+          1.45,
+          18
+        ],
+        [
+          -1.7,
+          1.45,
+          14.1
+        ],
+        [
+          1.5,
+          1.45,
+          14.1
+        ],
+        [
+          0,
+          4.5,
+          14.1
+        ],
+        [
+          -1.7,
+          1.45,
+          10
+        ],
+        [
+          1.5,
+          1.45,
+          10
+        ],
+        [
+          -1.7,
+          1.45,
+          5.2
+        ],
+        [
+          1.5,
+          1.45,
+          5.2
+        ],
+        [
+          -1.7,
+          1.45,
+          1.4
+        ],
+        [
+          0.84,
+          1.45,
+          1.4
+        ],
+        [
+          -1.7,
+          1.45,
+          -3
+        ],
+        [
+          1.5,
+          1.45,
+          -3
+        ],
+        [
+          -1.7,
+          1.45,
+          -7.2
+        ],
+        [
+          1.5,
+          1.45,
+          -7.2
+        ],
+        [
+          0,
+          4.5,
+          -7.2
+        ],
+        [
+          -1.7,
+          1.45,
+          -13
+        ],
+        [
+          1.5,
+          1.45,
+          -13
+        ],
+        [
+          -1.7,
+          1.45,
+          -18.5
+        ],
+        [
+          1.5,
+          1.45,
+          -18.5
+        ],
+        [
+          -1.7,
+          1.45,
+          -24
+        ],
+        [
+          1.5,
+          1.45,
+          -24
+        ],
+        [
+          -1.7,
+          1.45,
+          -31.9
+        ],
+        [
+          1.5,
+          1.45,
+          -31.9
+        ],
+        [
+          0,
+          4.5,
+          -31.9
+        ],
+        [
+          -1.7,
+          1.45,
+          -39.6
+        ],
+        [
+          1.5,
+          1.45,
+          -39.6
+        ],
+        [
+          -1.7,
+          1.45,
+          -44.0
+        ],
+        [
+          1.5,
+          1.45,
+          -45
+        ],
+        [
+          2.0,
+          1.57,
+          -20.42
+        ],
+        [
+          -2.1,
+          1.57,
+          6.69
+        ],
+        [
+          4.34,
+          1.57,
+          5.04
+        ],
+        [
+          -4.16,
+          1.57,
+          -2.035
+        ],
+        [
+          -3.03,
+          1.57,
+          10.915
+        ],
+        [
+          3.9,
+          1.57,
+          -8.525
+        ],
+        [
+          3.19,
+          1.57,
+          -3.462
+        ],
+        [
+          7.09,
+          1.57,
+          -32.72
+        ],
+        [
+          12.023,
+          1.57,
+          21.54
+        ],
+        [
+          13.18,
+          1.53,
+          17.74
+        ],
+        [
+          12.66,
+          1.53,
+          11.31
+        ],
+        [
+          6.15,
+          1.4,
+          4.96
+        ]
+      ],
+      "spp": 128,
+      "bounces": 4,
+      "traceSeconds": 346.93815395599995,
+      "units": "scene-linear diffuse irradiance E (not E/pi); SH9 convolved with cosine hemisphere, separate direct sunlight; full original surroundings transport, not final slice-specific geometry or visual acceptance",
+      "radianceShape": [
+        53,
+        32,
+        64,
+        4
+      ],
+      "radianceSHA256": "c00652f8190339b757aef9523dce6e93ad6e74f1c38cc8db31e13efeb5788b59",
+      "radianceRawSHA256": "4b52df926e0c022d3dc219c5092e7857c09f31f1192f2059894cbcca1182cf66",
+      "scout": [
+        [
+          10.505,
+          0.0,
+          0.911892
+        ],
+        [
+          9.69375,
+          0.0,
+          0.802951
+        ],
+        [
+          4.04122,
+          0.0,
+          0.538628
+        ],
+        [
+          2.67341,
+          0.0,
+          0.358507
+        ],
+        [
+          2.2458,
+          0.0,
+          0.0258848
+        ],
+        [
+          2.0032,
+          0.0,
+          0.0
+        ],
+        [
+          1.82943,
+          0.0,
+          0.0154933
+        ],
+        [
+          1.44898,
+          0.0,
+          0.0
+        ],
+        [
+          2.19927,
+          0.0,
+          0.0
+        ],
+        [
+          1.50451,
+          0.0,
+          0.0
+        ],
+        [
+          1.75775,
+          0.0,
+          0.012349
+        ],
+        [
+          4.12047,
+          0.0,
+          0.604167
+        ],
+        [
+          9.30046,
+          0.0,
+          0.828125
+        ],
+        [
+          10.9558,
+          0.0,
+          0.886719
+        ],
+        [
+          1.6818,
+          0.0,
+          0.047309
+        ],
+        [
+          7.02293,
+          0.0,
+          0.822048
+        ],
+        [
+          15.0571,
+          0.0,
+          0.94401
+        ],
+        [
+          5.4548,
+          0.0,
+          0.656684
+        ],
+        [
+          5.31416,
+          0.0,
+          0.698785
+        ],
+        [
+          5.54153,
+          0.0,
+          0.771267
+        ],
+        [
+          5.17678,
+          0.0,
+          0.685764
+        ],
+        [
+          5.47459,
+          0.0,
+          0.749566
+        ],
+        [
+          3.67544,
+          0.0,
+          0.703993
+        ],
+        [
+          4.11477,
+          0.0,
+          0.628038
+        ],
+        [
+          3.0233,
+          0.0,
+          0.52474
+        ],
+        [
+          3.43643,
+          0.0,
+          0.605469
+        ],
+        [
+          4.63439,
+          0.0,
+          0.555556
+        ],
+        [
+          9.31101,
+          0.0,
+          0.906684
+        ],
+        [
+          1.8121,
+          0.104167,
+          0.288628
+        ],
+        [
+          3.70994,
+          0.0,
+          0.459635
+        ],
+        [
+          3.75454,
+          0.0,
+          0.439236
+        ],
+        [
+          3.94184,
+          0.0,
+          0.390625
+        ],
+        [
+          3.58869,
+          0.0,
+          0.539931
+        ],
+        [
+          5.24465,
+          0.0,
+          0.755208
+        ],
+        [
+          6.0392,
+          0.0,
+          0.686198
+        ],
+        [
+          6.6148,
+          0.0,
+          0.845052
+        ],
+        [
+          15.2889,
+          0.0,
+          0.954861
+        ],
+        [
+          5.06172,
+          0.0,
+          0.642795
+        ],
+        [
+          5.39278,
+          0.0,
+          0.787326
+        ],
+        [
+          1.82557,
+          0.0,
+          0.0518892
+        ],
+        [
+          2.0928,
+          0.0,
+          0.375
+        ],
+        [
+          5.03331,
+          0.0,
+          0.674913
+        ],
+        [
+          6.21572,
+          0.0,
+          0.733073
+        ],
+        [
+          2.14144,
+          0.0,
+          0.07372
+        ],
+        [
+          1.65966,
+          0.0,
+          0.0561893
+        ],
+        [
+          1.84915,
+          0.0729167,
+          0.172743
+        ],
+        [
+          2.00441,
+          0.0,
+          0.0592466
+        ],
+        [
+          1.89613,
+          0.0,
+          0.224392
+        ],
+        [
+          1.93477,
+          0.0,
+          0.175347
+        ],
+        [
+          4.40058,
+          0.0,
+          0.578125
+        ],
+        [
+          1.47028,
+          0.0,
+          0.162944
+        ],
+        [
+          3.66864,
+          0.0,
+          0.554688
+        ],
+        [
+          1.97082,
+          0.0,
+          0.0
+        ]
+      ],
+      "independentReplicateIndices": [
+        48,
+        41,
+        34,
+        28,
+        21,
+        16,
+        12,
+        7
+      ],
+      "replicateSPP": 256,
+      "replicateRelativeL2Median": 0.0058904734923532435,
+      "replicateRelativeL2P90": 0.02061881016671113,
+      "replicateRelativeL2Max": 0.21998327488947683,
+      "SHProjectionAbsP95": 0.06637962619559692,
+      "runtimeApproval": false,
+      "scope": "Fresh original-source Aki probe pilot; visual integration and interpolation/occluded interiors still require independent actual tests"
+    }
+  },
+  "pilotGridLocal": {
+    "schema": "yomichi/aki-probe-grid-pilot/1",
+    "sourceManifestSHA256": "a80905955b67e06cb09215d7ffd49212c84e74895acc2d1af920d8c88b3db266",
+    "inputDigest": "2ac33226abef7c22abd0383a1b4466b0a71ce5efec1e8cefd609208bdd52fc04",
+    "canonicalGeometry": "a3197b3d5d7a47a7ded09277cb3488e883da7c6345be5a393bc018353e61fee9",
+    "pilotJSONSHA256": "508f1c207879531b8c3d277f66828f6be534e636593a1fe63790ae66b7041d3c",
+    "units": "E cosine-convolved SH9, premultiplied by confidence; no direct sun; use instead of matching portion of unoccluded sky, not in addition",
+    "origin": [
+      -18,
+      0.1,
+      -46
+    ],
+    "dim": [
+      37,
+      9,
+      73
+    ],
+    "stepM": 1.0,
+    "layout": "RGBA16F little-endian seven contiguous Z bands; final component confidence",
+    "packedSHA256": "aef90bfb9b0e650ce11aba1bef4a89810c8baca2cbcf6d368812cc6970194961",
+    "rawSHA256": "59f06e216a66e95e5fb2ce3fe53d0a747065306b881a170f2d7c8def62ab105f",
+    "rawBytes": 1361304,
+    "packedBytes": 640300,
+    "confidenceNonzero": 13549,
+    "totalVoxels": 24309,
+    "fullConfidence": 8340,
+    "maximumHalfQuantizationSHError": 0.00026091773553815756,
+    "replicateRelativeL2P90": 0.02061881016671113,
+    "runtimeApproval": false,
+    "scope": "Internal range-gated nearest four pilot only. Opaque ranges coarse, not guaranteed receiver visibility. Unknown cells blend to analytic sky baseline. Actual charts/geometry and visual comparison required."
+  },
+  "visualObservation": "First-person actual geometry and movement confirmed. Images show severe diagonal shadow/self-shadow striping on road and dotted facade shadow artifacts; flat dark material appearance and hard foliage aliasing. Not visual acceptance; shadow-off diagnostic and corrected receiver-plane comparison plus source asphalt/sign atlas and fresh GI pilot now prepared."
+}
