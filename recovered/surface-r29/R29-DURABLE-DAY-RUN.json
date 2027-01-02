@@ -1,0 +1,8 @@
+{
+  "source": "cd5950a95268c269bfa25776fed371cac3ecbacd",
+  "qaCommit": "b86aecbd84896e09ab3e56fd8fdf70c7ba28e837",
+  "qaBranch": "qa/r29-surface-day",
+  "run": 53220292939,
+  "outputBranch": "recovery/r29-day-surface-53220292939",
+  "scope": "New separate day front irradiance atlas 31 charts, 256/512 spp adaptive, 1024 rescue for failed chart sides; no installed runtime, no publish. Existing R28 source unchanged. 136239 receivers, 31 verified source wall planes."
+}
