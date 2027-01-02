@@ -1,0 +1,41 @@
+{
+  "mode": "day",
+  "currentGeometrySourceConfirmed": true,
+  "canonicalGeometry": "56251e7930cdc89c12bc1d8071aaa3311bd9a6bea9f79edbdff76c0c21c4ac91",
+  "newPhysicalInputDigest": "ec8a9dd3827fbe2be45ad08801979f98af2fd7c5db67f5f6653722aaf66d19ce",
+  "files": {
+    "imports/irradiance.json": {
+      "source": "r28-bake/day/cooked/imports/irradiance.json",
+      "sha256": "4c3200f47e84db9aeed24f8f26e24d4f4c8ec2a1519620c7baea35ae2b73660e",
+      "bytes": 69783
+    },
+    "imports/district-specular.bin.gz": {
+      "source": "r28-bake/day/cooked/imports/district-specular.bin.gz",
+      "sha256": "7c416c4ac6ee7e73bf8e9b24e2190309ca6427873089b71547129380f922007a",
+      "bytes": 4465979
+    },
+    "imports/contact-atlas.json": {
+      "source": "r28-bake/contact-day/contact-atlas.json",
+      "sha256": "7d440b928909d6758660a2a56fd6a7e3fc3d4f636a62ff8bd55962c3abceaf27",
+      "bytes": 11792
+    },
+    "imports/contact-atlas.bin.gz": {
+      "source": "r28-bake/contact-day/contact-atlas.bin.gz",
+      "sha256": "e71abb9980ea6e67a668a3d23f96e988dfb67f3614b8273200bb4fc8d16ac7d8",
+      "bytes": 8931
+    }
+  },
+  "placementContactAtlasReference": {
+    "url": "contact-atlas.json",
+    "sha256": "7d440b928909d6758660a2a56fd6a7e3fc3d4f636a62ff8bd55962c3abceaf27"
+  },
+  "sourceRowEntriesUnchanged": 20,
+  "validContactTexels": 2262,
+  "physicalProbeCount": 252,
+  "probePrimaryPaths": 66060288,
+  "probeTraceSeconds": 971.44,
+  "contactSeconds": 67.46,
+  "directSunReceiverMapsUnaffected": true,
+  "nativeLegacyOtherGIFieldsUnchanged": true,
+  "instructions": "copy only exact files, patch only placements.contactAtlas.sha256 (a derived output pointer, not source geometry); regenerate manifests; no runtime hash bypass. Require ordinary fixed/adaptive exposure camera QA."
+}
