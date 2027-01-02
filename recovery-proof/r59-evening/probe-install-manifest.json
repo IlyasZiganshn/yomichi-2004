@@ -1,0 +1,18 @@
+{
+  "phase": "physically recomputed probe/GGX field (contact separate)",
+  "mode": "evening",
+  "inputDigest": "06f79ba7a1f1bede00bb73ca4665e28fd7e14c318cd60d1b0c9f6981f980f47b",
+  "canonicalGeometry": "ea743a6bf4767c5a56c6abddbd4cb36a459610515041cf8cde7918636d2e3659",
+  "files": {
+    "irradiance.json": {
+      "sha256": "b7eb055652a87923e178789e8f1914e7e78eaed42fad7242a3aa35ecb050a68c",
+      "bytes": 68691
+    },
+    "district-specular.bin.gz": {
+      "sha256": "bdac66f73331f90fa3bd1b79b852fd2671aa432c2d0badd7f12a31938409c6a1",
+      "bytes": 4266293
+    }
+  },
+  "legacyGeometryFieldsUnchanged": true,
+  "contactAtlasMustBeRebakedOrExplicitSeparateProvenance": true
+}
