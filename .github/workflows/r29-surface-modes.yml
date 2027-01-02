@@ -1,7 +1,7 @@
-name: R59 exact cultivated field and historic facade adaptive irradiance
+name: R64b exact new frontage atlas - fresh physical adaptive irradiance
 on:
   push:
-    branches: [qa/r29-surface-modes]
+    branches: [qa/r64b-surface-modes]
   workflow_dispatch:
 permissions:
   contents: write
@@ -19,8 +19,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: caa3eb654e07a2d3481119a26f0d4d0d9b9b9fb3
-          path: r59-diagnostic
+          ref: 8b2898ee7659d31497679c3feab503ab7478169e
+          path: r64b-diagnostic
           fetch-depth: 1
       - uses: actions/setup-python@v5
         with:
@@ -31,7 +31,7 @@ jobs:
           curl -fLsS https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/7ae528de4eafa95537f8b8fc007102d706e15cdb/recovered/frontage-r28/R28-reproducible-bake-tools-v2.tar.gz -o tools.tar.gz
           echo 'bce549c76d5b20fa857d2c4f6532e9c2f49921d9369a578158c1e9ca684e6b27  tools.tar.gz' | sha256sum -c -
           tar xzf tools.tar.gz
-          mkdir -p r39-patch surface-r59
+          mkdir -p r39-patch surface-r64b
           base=https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/d3b4c5bef464d0c529778456a6f9b480a0176490/authoring/kitahashi/lighting-v6/r18-visual-work/recovered/native-r50
           curl -fLsS "$base/R50-physical-source-tools-and-probes.tar.gz" -o patch.tar.gz
           echo 'ce67c94af936ccaa73e0259ad715790c768821bffff50a73b3265047045100d6  patch.tar.gz' | sha256sum -c -
@@ -39,44 +39,49 @@ jobs:
           cp r39-patch/transport.cpp r28-bake-tools/src/native/transport.cpp
           cp r39-patch/mixed_bsdf.inc r28-bake-tools/src/authoring/kitahashi/native/mixed_bsdf.inc
           cp r39-patch/production-r50.py r28-bake-tools/production.py
-          mkdir -p r56-patch
-          curl -fLsS https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/ccd061dda3f5f5effee70859324d338dd14d2284/authoring/kitahashi/lighting-v6/r18-visual-work/recovered/ground-r56/R56-native-patch.tar.gz -o r56-patch.tar.gz
-          echo '022d9909be6e7e9385090597a706540fb8f507a2d4e1d8cf060ddc6fb30a8e1e  r56-patch.tar.gz' | sha256sum -c -
-          tar xzf r56-patch.tar.gz -C r56-patch
-          cp r56-patch/pack_mixed_full.py r56-patch/pack_mixed_direct.py r56-patch/mixed_bsdf.inc r56-patch/mixed_bsdf_nee.inc r28-bake-tools/src/authoring/kitahashi/native/
-          base=https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/3779f3d0dd602092c13800478311493283eb4266/authoring/kitahashi/lighting-v6/r18-visual-work/recovered/surface-r59
-          curl -fLsS "$base/R59-chart-jobs-and-adaptive-tools.tar.gz" -o jobs.tar.gz
-          echo 'c3901ea2990c8ae0538c7f772286f590d0648cf34e38ddb3ae04486280785dee  jobs.tar.gz' | sha256sum -c -
-          tar xzf jobs.tar.gz -C surface-r59
+          echo 'a80905955b67e06cb09215d7ffd49212c84e74895acc2d1af920d8c88b3db266  r64b-diagnostic/manifest.sha256.json' | sha256sum -c -
+          mkdir -p r63-patch
+          curl -fLsS https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/939e361ec06dde574b36f107e0d0918a613e9c15/authoring/kitahashi/lighting-v6/r18-visual-work/recovered/r63-bake/R63-native-patch.tar.gz -o r63-patch.tar.gz
+          echo '72e1890f17731bfdad521703fd65677951a60b67fbbb48b5fb65bb9585f8d41e  r63-patch.tar.gz' | sha256sum -c -
+          tar xzf r63-patch.tar.gz -C r63-patch
+          cp r63-patch/pack_mixed_full.py r63-patch/pack_mixed_direct.py r63-patch/mixed_bsdf.inc r63-patch/mixed_bsdf_nee.inc r28-bake-tools/src/authoring/kitahashi/native/
+          cp r63-patch/production-r61.py r28-bake-tools/production.py
+          base=https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/939e361ec06dde574b36f107e0d0918a613e9c15/authoring/kitahashi/lighting-v6/r18-visual-work/recovered/surface-r64b
+          curl -fLsS "$base/R64B-chart-jobs-and-adaptive-tools.tar.gz" -o jobs.tar.gz
+          echo '1fd5c0e26b2c709c35cba896196884caa6efa166a6173f0b5c1b3864c8fba211  jobs.tar.gz' | sha256sum -c -
+          tar xzf jobs.tar.gz -C surface-r64b
           python -m pip install numpy scipy pillow
           g++ -O3 -std=c++17 -pthread r28-bake-tools/src/authoring/kitahashi/contact-atlas/chart_samples.cpp -o r28-bake-tools/chart-samples
-          python -u r28-bake-tools/production.py r59-diagnostic "$MODE" "r59-bake/$MODE" --threads 4 --spp 64 --pack-only
+          python -u r28-bake-tools/production.py r64b-diagnostic "$MODE" "r64b-bake/$MODE" --threads 4 --spp 64 --pack-only
+          echo "9bbbde1f4c74459586d9db8137361613880bb055ef9a98caa18d32c728ffc971  r64b-bake/$MODE/mixed.f32" | sha256sum -c -
+          python -c "import json,os; q=json.load(open('r64b-bake/'+os.environ['MODE']+'/capture-input.json')); assert q['triangles']==5950181 and q['models']==169 and q['instances']==1139 and q['maps']==811 and q['lightingProfile']['kind']==os.environ['MODE']"
       - name: Initial high-sample source physical facade atlas
-        run: python -u surface-r59/render-production.py 4 "$MODE"
+        run: python -u surface-r64b/render-production.py 4 "$MODE"
       - name: Independent targeted physically bright and high variance witnesses
-        run: python -u surface-r59/outlier-witness.py "$MODE"
+        run: python -u surface-r64b/outlier-witness.py "$MODE"
       - name: Day and sunset physical adaptive re-trace (not a spatial filter)
         if: matrix.mode != 'night'
-        run: python -u surface-r59/refine-targeted.py "$MODE"
+        run: python -u surface-r64b/refine-targeted.py "$MODE"
       - name: Preserve physical outputs and independent proof only
         if: always()
         run: |
           set -euo pipefail
-          p="surface-r59/production-$MODE"
+          p="surface-r64b/production-$MODE"
           if [[ ! -f "$p/new-front-atlas.json" ]]; then exit 0; fi
-          o="r59-diagnostic/recovery-proof/r59-chart-$MODE";mkdir -p "$o"
+          o="r64b-diagnostic/recovery-proof/r64b-chart-$MODE";mkdir -p "$o"
           cp "$p/"new-front-atlas* "$o/"
-          if [[ -f "surface-r59/R59-${MODE^^}-OUTLIER-WITNESSES.json" ]]; then cp "surface-r59/R59-${MODE^^}-OUTLIER-WITNESSES.json" "$o/"; fi
-          if [[ -f "surface-r59/production-$MODE-refined/new-front-atlas.json" ]]; then mkdir -p "$o/refined";cp "surface-r59/production-$MODE-refined/"new-front-atlas* "surface-r59/production-$MODE-refined/R59-ADAPTIVE-PROOF.json" "$o/refined/";fi
-          cp "r59-bake/$MODE/capture-input.json" "$o/"
-          git -C r59-diagnostic config user.name 'Yomichi physical QA'
-          git -C r59-diagnostic config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git -C r59-diagnostic add -- "recovery-proof/r59-chart-$MODE"
-          git -C r59-diagnostic commit -m "R59 actual $MODE new facade source irradiance and adaptive evidence, not deployed"
-          git -C r59-diagnostic push origin "HEAD:refs/heads/recovery/r59-chart-$MODE-$GITHUB_RUN_ID"
+          if [[ -f "surface-r64b/R64B-${MODE^^}-OUTLIER-WITNESSES.json" ]]; then cp "surface-r64b/R64B-${MODE^^}-OUTLIER-WITNESSES.json" "$o/"; fi
+          if [[ -f "surface-r64b/production-$MODE-refined/new-front-atlas.json" ]]; then mkdir -p "$o/refined";cp "surface-r64b/production-$MODE-refined/"new-front-atlas* "surface-r64b/production-$MODE-refined/R64B-ADAPTIVE-PROOF.json" "$o/refined/";fi
+          cp "r64b-bake/$MODE/capture-input.json" "$o/"
+          git -C r64b-diagnostic config user.name 'Yomichi physical QA'
+          git -C r64b-diagnostic config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git -C r64b-diagnostic add -- "recovery-proof/r64b-chart-$MODE"
+          git -C r64b-diagnostic commit -m "R64b actual $MODE new facade source irradiance and adaptive evidence, not deployed"
+          git -C r64b-diagnostic push origin "HEAD:refs/heads/recovery/r64b-chart-$MODE-$GITHUB_RUN_ID"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: r59-chart-${{ matrix.mode }}
-          path: r59-diagnostic/recovery-proof/r59-chart-${{ matrix.mode }}/
+          name: r64b-chart-${{ matrix.mode }}
+          path: r64b-diagnostic/recovery-proof/r64b-chart-${{ matrix.mode }}/
           if-no-files-found: warn
+
