@@ -1,0 +1,41 @@
+name: P0 exact physical source west return loop prototype
+on:
+  push:
+    branches: [next/rebuild-work-20270102]
+    paths:
+      - 'rebuild-next/cook_west_loop.py'
+      - 'rebuild-next/audit_west_loop_clearance.py'
+      - '.github/workflows/rebuild-p0-west-loop-source.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  exact-loop-source:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: rebuild-p0-west-lane
+          run-id: 53324773560
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: exact-west-source
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Cook exact source geometry and conservative obstruction audit
+        run: |
+          set -euo pipefail
+          python -m pip install numpy scipy pillow shapely==2.1.2
+          echo 'b4fe8f45e65bd4d7b48c3b78ddda537927de27e2ec0e15a5248115643ccbba6e  exact-west-source/generated/aki-slice/art/west-lane.glb.gz' | sha256sum -c -
+          python -u rebuild-next/cook_west_loop.py . --source exact-west-source/generated/aki-slice/art --out west-loop
+          python -u rebuild-next/audit_west_loop_clearance.py . --road exact-west-source/generated/aki-slice/art/west-lane.json --loop west-loop/west-loop.json --out west-loop/clearance
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rebuild-p0-west-loop-source
+          path: west-loop/
