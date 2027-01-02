@@ -1,6 +1,6 @@
 {
-  "geometryDigest": "5228cb083c81dcbc2c900a0804a3e3c89dec065f889b2dde4e192a79b65625f8",
-  "canonicalGeometry": "dbeb9142fe3d98363fe888961e89535079f1ccdb1b51d0623b2b5fcbe74eee13",
+  "geometryDigest": "939b4e7ac4ebfeedf23b8d8c6040636d7c948977dd763768e2f541f0867834f7",
+  "canonicalGeometry": "11e4112a64746a96907d46d10bc17b86a8ecc97febbf7a82557a77ede7b0504a",
   "lightingProfile": {
     "sourceSHA256": "4658d2ea090c6d2261b825e6b79baa2d95c9cedf8bbd3a176a1d487d90655a2e",
     "kind": "day",
@@ -5219,21 +5219,21 @@
     ],
     "projection": "Conservative AABB over every direction in continuous physical solar disk and receiver y[-.30,.8]; only exact original opaque prefix caster geometry, tile1 and tile7 upward discarded per depth shader; static time zero alpha-cutout source layer tiles 8,10,23; no glass suffix. Margin 15mm includes ray bias."
   },
-  "sourceTriangles": 5233706,
-  "models": 164,
-  "instances": 986,
+  "sourceTriangles": 5451183,
+  "models": 165,
+  "instances": 1100,
   "alphaMapCount": 42,
-  "sourceGeometryBudgetMiB": 1240.821,
-  "rawHash": "b7298edfb79f7aa1c157ea05f128edca41692f3835e850e38fd8d84cedbe9194",
-  "sha256": "2f226b98ae3be3c2c45dc59844a2711b27e1a12aed74749ad3760aa15fbd8d8c",
-  "bytes": 387589,
-  "installedAtlasSHA256": "622111d1228ed8573c5135070d41c679f69dfcaf41e6bdaecc9f4be26d1546a3",
-  "installedAtlasRawSHA256": "6afef20103523470adac51522db3541f9eae71f2b6801cc62af13f719d1ef503",
-  "installedAtlasBytes": 619709,
+  "sourceGeometryBudgetMiB": 1286.657,
+  "rawHash": "5c2f670f8dd91064e2e6774505f7433dbd7ec9061b764abf8af3256f9b7b0a27",
+  "sha256": "18c9361072cfb60514bf38389b3f4939857b42753ec828093fd5198875446ef2",
+  "bytes": 387588,
+  "installedAtlasSHA256": "af498b172a30d7100ece4519ba9797aa7179fc0d0140f155b8f93ec1a0bcbb0f",
+  "installedAtlasRawSHA256": "11f2416a279d4a4a500bee6f0622504641488e7e4f5f9f1a516be5480523f999",
+  "installedAtlasBytes": 619702,
   "installedAtlasABI": "SUN8, 12-byte header then eight RG8 layers; four legacy retained, three fresh core and one fresh exact north source-bound receiver layer",
   "preservedLegacyLayersRawSHA256": "5e63439b496fc7a1f8b25ace8c7f81ded40c0f01fd391824e30b88b1330c1c84",
   "preservedLegacyLayersBytes": 7864320,
-  "seconds": 75.0,
+  "seconds": 112.0,
   "threads": 4,
   "counters": {
     "validReceivers": 2929530,
@@ -5265,7 +5265,7 @@
         -0.14409448818897636,
         0.8
       ],
-      "meanVisibility": 0.4487721307567274
+      "meanVisibility": 0.44877219496040455
     },
     {
       "valid": 978735,
@@ -5284,9 +5284,9 @@
   "previousReferenceMapSHA256": "5a29e5d9a680d9011289bb808fbad5c44972bb48bd3a7848c665d0c6ca4eae11",
   "receiverMapDeltaVsReference": [
     {
-      "changedTexels": 20,
+      "changedTexels": 3,
       "changedVisibilityAmongCommonReceivers": 3,
-      "changedReceiverHeight": 20,
+      "changedReceiverHeight": 3,
       "newValid": 0,
       "lostValid": 0,
       "meanAbsoluteVisibilityChangeCommon": 3.0816229469971127e-06,
@@ -5314,9 +5314,9 @@
       "newFullySunlitCommon": 0
     }
   ],
-  "sourceLockSHA256": "260a28bf0b1d0dcbbc72a2ef37f18cb3be139c6186e78c3ada6f2491fd1739f0",
-  "captureInputSHA256": "27bf7c3902aee60df04c552e3fb0a0d380f4b2e7910207618589752e58d63985",
-  "cxxExecutableSHA256": "74369ea93b170172c29f76b9774aef0780fc4b5d71194051c2098ec48fef048c",
+  "sourceLockSHA256": "8a22ac5ac6cee2829a7e6a8ceea7cef9074020a28d4439cfe39e6c6907e77655",
+  "captureInputSHA256": "a4bcb0f0f73a89cc72701e8158324da623a577bb7b86404ddba20b05ca08037f",
+  "cxxExecutableSHA256": "bfdec75c223eda1a6780675217365beaf91317b89f44eeff524b041e6ae2bf3b",
   "physicalScope": "Full native+placed static source, exact legacy exclusions, conservative edge depth caster selection. Recomputed all three full grids; no stale pixel retention. Separate GI/contact/native other shadow proofs not modified or claimed updated.",
   "northReceiver": {
     "scope": "Actual source-bound R38 north physical paving wire, exact source receiver ray and finite solar disk; no sky or global fill; unknown ground uses existing cascade shadow.",

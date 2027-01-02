@@ -1,5 +1,5 @@
-import {PROFILE} from './lighting-profile.mjs?v=r46physical';
-import {loadNightSkyCube,nightSkyDisplayGLSL} from './night-sky-cube.mjs?v=r46physical';
+import {PROFILE} from './lighting-profile.mjs?v=r50physical';
+import {loadNightSkyCube,nightSkyDisplayGLSL} from './night-sky-cube.mjs?v=r50physical';
 export {nightSkyDisplayGLSL};
 // Two explicit optical passes. (1) Real angular HDR radiance and range from local BVH probes.
 // (2) GPU photographic metering, no CPU readback or framebuffer-dependent JS clock.
@@ -84,7 +84,7 @@ export async function loadOptics(g,bytes,program,II,full,displayManifest=null){
  const skyTex=g.createTexture();g.bindTexture(g.TEXTURE_2D,skyTex);g.texImage2D(g.TEXTURE_2D,0,g.RGBA16F,96,48,0,g.RGBA,g.HALF_FLOAT,new Uint16Array(skyBytes));
  for(let[k,v]of [[g.TEXTURE_MIN_FILTER,g.LINEAR],[g.TEXTURE_MAG_FILTER,g.LINEAR],[g.TEXTURE_WRAP_S,g.REPEAT],[g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE]])g.texParameteri(g.TEXTURE_2D,k,v);
  let displaySky=skyTex;
- const nightDisplay=PROFILE.kind==='night'?await loadNightSkyCube(g,PROFILE,'78f14042e1bb7722b390f2ccc7b34bd735787f93e36ede3e76692967b2686cc3'):null;
+ const nightDisplay=PROFILE.kind==='night'?await loadNightSkyCube(g,PROFILE,'438e9817f5d838169e6f88df46975551d7e62731c7498f7ce5a3332726022e00'):null;
  if(displayManifest&&!nightDisplay){
   if(displayManifest!=='sky-display.json')throw Error('Invalid display sky path');
   const r=await fetch(displayManifest);if(!r.ok)throw Error('Missing measured HDR daylight');
