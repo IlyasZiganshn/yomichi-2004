@@ -104,3 +104,5 @@ R44 source: 27 irregular rooted ground-cover garden beds, reusing existing licen
 R45 source: existing ten northern pole luminaire lenses split into a physical opaque emitting material; exact source geometry, no added point fill. Period 20W fluorescent 1070lm nominal (Toshiba FL20SF-A), conservative 70% diffuser estimate; night only. Full physical recomputation pending.
 
 R46 source: rejected R44 hard rings replaced by 27 softly blended real source PBR local beds using previously credited ambientCG Grass004/Ground003 and Poly Haven sparse_grass, blended linear albedo and renormalized physical normals in two compact atlas pages. Fresh transport pending.
+
+R47 source: two west-north private cultivated plots with low physical contour rows, source mesh leafy crop starts/late summer sunflower edges, small supply boxes and sparse seedgrass; original credited CC0 Ground003 soil and old_planks_02 timber. No new raster assets. Actual public walk mask untouched; lighting source draft stale.

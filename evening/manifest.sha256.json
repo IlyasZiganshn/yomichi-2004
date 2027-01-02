@@ -1,5 +1,5 @@
 {
-  "build": "Yomichi 2004 R46 exact all-mode source draft, smoothly blended source root-bed PBR and night luminaires; physical fields deliberately stale",
+  "build": "Yomichi 2004 R47 exact all-mode source draft, two cultivated private allotment plots; physical fields deliberately stale",
   "entry": "index.html",
   "files": {
     ".nojekyll": {
@@ -7,8 +7,8 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "CREDITS.txt": {
-      "bytes": 14233,
-      "sha256": "32371ac1077a9fd48d06c5cbf7b6ef882cc42178559783cafb3d40f7c59e8024"
+      "bytes": 14567,
+      "sha256": "8c53824ccf00f0d6cb38a70cc0c400889601c16d2b4c5360493a4443a1634891"
     },
     "SKY-SOURCES.md": {
       "bytes": 5679,
@@ -1191,8 +1191,8 @@
       "sha256": "7e1cd7c3254bd2d40c89db37c2e923089ff272879f6d3ceffabf4bfaf1eb3490"
     },
     "imports/placements.json": {
-      "bytes": 232353,
-      "sha256": "ef8345869e77a168968034e09a9754655c5debd1384e9f9e379caf6de5fc9287"
+      "bytes": 245577,
+      "sha256": "d5c14ded437c424deb70782bb348b4a3ae77a3940cecf7f0c1319eb05baab407"
     },
     "imports/texture-fallback/03579cbecf3f11b1b2050d109301e64345d5dc3c71caebe22e71698ea152cc05.bin": {
       "bytes": 4181085,
@@ -2038,6 +2038,10 @@
         "bytes": 883338,
         "sha256": "2c3c5c934b17e5ed03a4dcca05b7ac920b79c4220ead3b23e8b9a018f1225507"
       },
+      "imports/district/r47-native-soil-cultivated-allotments.glb.gz": {
+        "bytes": 1088385,
+        "sha256": "d54b0d30571a733bbbd017fa1fe9a2f8c2b4d2801c023295a5766fa41e867a36"
+      },
       "imports/district/vending.glb.gz": {
         "bytes": 1635353,
         "sha256": "60e3e792d18d5ec151e059e19f22f3c84ae21ec3f82d811247ac7087f3f842a5"
@@ -2457,6 +2461,10 @@
       "imports/infra/r40-north-utility-wires.glb.gz": {
         "bytes": 83697,
         "sha256": "32d227732a619860fbe60d0587b7c8a90bda3dcf8ea2c637100c41d09195a261"
+      },
+      "imports/infra/r47-allotment-stakes-and-cord.glb.gz": {
+        "bytes": 240041,
+        "sha256": "c4b6cb6c413151dfb204e50d98ebb5e9516841cb87d1bee15f1a86a09c96571d"
       },
       "imports/infra/south-r22-street-links.glb.gz": {
         "bytes": 792812,
