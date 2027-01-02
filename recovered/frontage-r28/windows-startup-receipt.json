@@ -1,0 +1,55 @@
+{
+  "candidate": "cebd4ae24a0d24343a5768915f26d430b4d7d028",
+  "run": 53220685031,
+  "attempt1NightFailure": {
+    "job": 164810323275,
+    "reason": "six loopback ERR_CONNECTION_REFUSED during startup, exactly same candidate retry succeeded"
+  },
+  "results": [
+    {
+      "job": 164813430410,
+      "mode": "night/",
+      "metres": 6.7585559999999845,
+      "errors": [],
+      "httpErrors": [],
+      "contextEvents": [],
+      "renderer": {
+        "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "lost": false,
+        "error": 0
+      },
+      "bootAndWalkSeconds": 88.89
+    },
+    {
+      "job": 164813431940,
+      "mode": "evening/",
+      "metres": 7.7161949999999875,
+      "errors": [],
+      "httpErrors": [],
+      "contextEvents": [],
+      "renderer": {
+        "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "lost": false,
+        "error": 0
+      },
+      "bootAndWalkSeconds": 94.53
+    },
+    {
+      "job": 164813491978,
+      "mode": "day",
+      "metres": 7.801473000000035,
+      "errors": [],
+      "httpErrors": [],
+      "contextEvents": [],
+      "renderer": {
+        "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "lost": false,
+        "error": 0
+      },
+      "bootAndWalkSeconds": 83.82
+    }
+  ]
+}

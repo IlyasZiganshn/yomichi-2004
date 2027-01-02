@@ -1,0 +1,29 @@
+{
+  "status": "published and ordinary HTTPS exact",
+  "candidateCommit": "cebd4ae24a0d24343a5768915f26d430b4d7d028",
+  "previousRollback": "c9b91696458b7a91a01a6283a5f51f06c8e575a3",
+  "canonicalURL": "https://ilyasziganshn.github.io/yomichi-2004/",
+  "rootManifestSHA256": "c68311722f52071e17f7c0166302d2252428b943228376ab318fa36c790809b8",
+  "exactChangedPublicPaths": 50,
+  "publicAttempt": 4,
+  "windowsStartupRun": 53220685031,
+  "windowsEnduranceRun": 53220685030,
+  "windowsEndurance": {
+    "candidate": "cebd4ae24a0d24343a5768915f26d430b4d7d028",
+    "run": 53220685030,
+    "job": 164810322988,
+    "goalCount": 349,
+    "glError": 0,
+    "seconds": 600.296,
+    "distanceMetres": 760.9925464179711,
+    "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "playing": true,
+    "contextLoss": [],
+    "pageErrors": [],
+    "httpErrors": [],
+    "simulationWalkSeconds": 397.99990000005346,
+    "audioReady": 47,
+    "audioExpected": 47
+  },
+  "scope": "R28 reconstruction of six roofs, drains, working eaves and bamboo screens; exact physical transport day/evening/night. Software Windows D3D11 WARP, not user hardware. Not Afterlight parity. Private 1.4 and T\u014cGE untouched."
+}
