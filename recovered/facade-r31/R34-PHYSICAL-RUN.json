@@ -1,0 +1,8 @@
+{
+  "run": 53227497459,
+  "qaCommit": "1bf3297ea2b8e66df88496dae59552b69c8f0327",
+  "source": "4ea28b9c38a76ccc3008835aa05220f56a45d4b0",
+  "mode": "all three plus direct day evening",
+  "status": "in_progress",
+  "scope": "full source physical probes 128 spp, existing approved contact charts 256 spp; R29 new chart UV rebind and retrace needed after source bake. Actual 20 source-only matched views PASS; physical lighting still stale in diagnostics."
+}
