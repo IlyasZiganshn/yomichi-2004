@@ -1,5 +1,5 @@
 {
-  "build": "Yomichi 2004 R39 six connected northern lanes, gardens, worn verges and exact three-mode physical transport",
+  "build": "Yomichi 2004 R39b corrected logical foliage bounds; six connected northern lanes, gardens, worn verges and exact three-mode physical transport",
   "entry": "index.html",
   "files": {
     ".nojekyll": {
@@ -304,7 +304,7 @@
     },
     "imports-render.mjs": {
       "bytes": 36320,
-      "sha256": "65e2024acb1349c6a5dc100a007d8471c25ab7b12c32834b70d72a48e755fc15"
+      "sha256": "04aa2a049bb6ad187e9278cb9c8c98a10091ee6f23f933ffe8e116e8431ed20f"
     },
     "imports/architecture/aki-arakawa.glb.gz": {
       "bytes": 1492501,
@@ -1227,8 +1227,8 @@
       "sha256": "c342deda5bccd10cc9e5f69e7a1dddb9963b82a92f0a6ef74009e875ba92992c"
     },
     "index.html": {
-      "bytes": 14523,
-      "sha256": "3e76ef650750c1844d43af8f6d48d3ecfd4b69b898f311070f5d467717967203"
+      "bytes": 14524,
+      "sha256": "f5a7a9e3910b7dbc3f1a355f44b2a455970abf62037447c4c049438a45b94d4c"
     },
     "kitahashi.css": {
       "bytes": 2714,
@@ -1263,8 +1263,8 @@
       "sha256": "3384f0f140ccdb761a067c4911dfbe992f946adb5a2a71ddc75eb2a60779b10d"
     },
     "main.js": {
-      "bytes": 21449,
-      "sha256": "834f6dcc754c37fd604a705f157f3e9928c391f990a22ffc04d30b83464bbd06"
+      "bytes": 21450,
+      "sha256": "0b665714fe0d98628e2f2d2231e820e065dffe0f9fb60f85bf6e4d3964092d7a"
     },
     "maps/0-c.webp": {
       "bytes": 528,
@@ -1559,8 +1559,8 @@
       "sha256": "061ed4ae7f8682ee7ff4fcf593f24da50f99afa6e665c7bef26a41cda6031d60"
     },
     "render.js": {
-      "bytes": 30328,
-      "sha256": "7b6d31e390804912468f1b5b1014dc651e357ec0f0db75fd4d5613dc2f02c980"
+      "bytes": 30329,
+      "sha256": "c1482797f4f35646837176ba8882148151589644a7a522952769861c717deb9a"
     },
     "rolling/rail-field.bin.gz": {
       "bytes": 638385,

@@ -79,7 +79,7 @@ void main(){if(dot(clip,vec4(wp,1.))<0.)discard;
  // radiance convolution only for non-chart terrain/foliage at that distance.
  if((outerGround||isFoliage!=0)&&iTownActive&&iChartEnabled<.5){
   ivec3 z=textureSize(iCandidates,0);
-  vec3 hi=iGridLo+vec3(ivec3(z.x/iGridBlocks,z.y,z.z))/iGridScale;
+  vec3 hi=iGridLo+vec3(ivec3(z.x,z.y/iGridBlocks,z.z))/iGridScale;
   if(length(wp-clamp(wp,iGridLo,hi))>14.25){
    vec3 ambient=C.rgb*(1.-f0)*(1.-metal)*outerDiffuse(N);
    if(isFoliage!=0)ambient+=.08*C.rgb*(outerDiffuse(-N)+sunRGB*max(dot(-N,sunDir),0.)*sh);
