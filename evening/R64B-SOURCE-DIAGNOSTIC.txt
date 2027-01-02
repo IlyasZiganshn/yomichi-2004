@@ -1,0 +1,1 @@
+R64B source correction: six actual photographed gravel source maps repacked from exact original decoded JPEG RGB into loader-required SHA-named PNG, no source material/geometry alteration. R64 runtime source visual gate correctly rejected old JPEG path; re-test required.

@@ -1,5 +1,5 @@
 {
-  "build": "Yomichi 2004 R64 exact all-mode source draft, source physical foundation gravel and calibrated fern albedo; physical fields deliberately stale",
+  "build": "Yomichi 2004 R64B exact all-mode source draft, source physical foundation gravel and calibrated fern albedo; physical fields deliberately stale",
   "entry": "index.html",
   "files": {
     ".nojekyll": {
@@ -25,6 +25,10 @@
     "R64-SOURCE-DIAGNOSTIC.txt": {
       "bytes": 256,
       "sha256": "eb1a55c480503c92d74f6ef4348adcc77e4eee6a9109d8a1f41ebbbdccdeb48a"
+    },
+    "R64B-SOURCE-DIAGNOSTIC.txt": {
+      "bytes": 272,
+      "sha256": "89b34a99c5c333156532fc30384bac883f849944b8a5847228cdc1c45ba93e7a"
     },
     "SKY-SOURCES.md": {
       "bytes": 5679,
@@ -1203,8 +1207,8 @@
       "sha256": "7e1cd7c3254bd2d40c89db37c2e923089ff272879f6d3ceffabf4bfaf1eb3490"
     },
     "imports/placements.json": {
-      "bytes": 408811,
-      "sha256": "dc0fec5e47977c9c727e92ba1343fe97d32882abf3a3c93c8154cdec2587f336"
+      "bytes": 408813,
+      "sha256": "7b8754a57a301763a9a4adf1ca749820b23f80ed039e2cca6f5b41231a389066"
     },
     "imports/texture-fallback/03579cbecf3f11b1b2050d109301e64345d5dc3c71caebe22e71698ea152cc05.bin": {
       "bytes": 4181085,
@@ -2118,6 +2122,10 @@
         "bytes": 1778777,
         "sha256": "b2f709789a50ad8f479643f61b28c9b4dcf3b1f253ba106f022b1182fda385ce"
       },
+      "imports/district/r64b-native-soil-foundation-gravel.glb.gz": {
+        "bytes": 1778732,
+        "sha256": "2e29d8fe5e066c87c8382dc3bd4c0ce4fa2bd558fefdbcf048758ff95c5f52e5"
+      },
       "imports/district/vending.glb.gz": {
         "bytes": 1635353,
         "sha256": "60e3e792d18d5ec151e059e19f22f3c84ae21ec3f82d811247ac7087f3f842a5"
@@ -2662,6 +2670,10 @@
         "bytes": 2893281,
         "sha256": "e90179c195db3dbf9e26ab13cd4c8eb67796447605cf9014f07ecb4f5c1107ec"
       },
+      "imports/r24-ground-maps/038bd85867319831ef7b5eb998476d1435f1a2f4de3e66e479afa0fa06075c66.png": {
+        "bytes": 1595838,
+        "sha256": "038bd85867319831ef7b5eb998476d1435f1a2f4de3e66e479afa0fa06075c66"
+      },
       "imports/r24-ground-maps/186f1fc11441e70f498073697d57480ad1dabc13f8bddf924bf25dc636daead6.png": {
         "bytes": 1339397,
         "sha256": "186f1fc11441e70f498073697d57480ad1dabc13f8bddf924bf25dc636daead6"
@@ -2710,6 +2722,14 @@
         "bytes": 2261292,
         "sha256": "7799b935d201abab09c1d47107a0d63a460ff5912dc1e3898fc63df8bcbf91d8"
       },
+      "imports/r24-ground-maps/8c462dcacf27f6ce018a59ee04b69e14f7d302e54e5d38534dd51b5d6e714709.png": {
+        "bytes": 2386060,
+        "sha256": "8c462dcacf27f6ce018a59ee04b69e14f7d302e54e5d38534dd51b5d6e714709"
+      },
+      "imports/r24-ground-maps/8d5cb08dc3f670f80af6f5b472d73ab6be033c89f4fcacbf8dab373483cdbd2a.png": {
+        "bytes": 1797769,
+        "sha256": "8d5cb08dc3f670f80af6f5b472d73ab6be033c89f4fcacbf8dab373483cdbd2a"
+      },
       "imports/r24-ground-maps/902b115c4c0ace069862368b751e4799f338164cee62b53b61df3b6994165d95.jpg": {
         "bytes": 820570,
         "sha256": "902b115c4c0ace069862368b751e4799f338164cee62b53b61df3b6994165d95"
@@ -2734,6 +2754,14 @@
         "bytes": 1013831,
         "sha256": "ce59186d2f690ee8b61cf42e4c135abdf7a5169abf707bfc1e4385b76718ae63"
       },
+      "imports/r24-ground-maps/ceea2d0583f6229da1b5f6a9bbe737f49cf3aeb6dbb7c9c1df824239176c5736.png": {
+        "bytes": 2355446,
+        "sha256": "ceea2d0583f6229da1b5f6a9bbe737f49cf3aeb6dbb7c9c1df824239176c5736"
+      },
+      "imports/r24-ground-maps/dcd1ff1acfe42911ae186fbb7cac76ef5a2af6042c931717f205eb685fb7e99f.png": {
+        "bytes": 2320387,
+        "sha256": "dcd1ff1acfe42911ae186fbb7cac76ef5a2af6042c931717f205eb685fb7e99f"
+      },
       "imports/r24-ground-maps/ea7ce72311940a47602fc80f057ddfa359271381b399236adc2b047646251594.png": {
         "bytes": 1933979,
         "sha256": "ea7ce72311940a47602fc80f057ddfa359271381b399236adc2b047646251594"
@@ -2749,6 +2777,10 @@
       "imports/r24-ground-maps/eef0e4718da415a902371b08a786716d8199a40b4e9eeb3ed453102c654dcf04.png": {
         "bytes": 501828,
         "sha256": "eef0e4718da415a902371b08a786716d8199a40b4e9eeb3ed453102c654dcf04"
+      },
+      "imports/r24-ground-maps/ef40d2e457cf9d2ab0ad24858dd6a9e4d445c409102e8203fa28204d0e1ac230.png": {
+        "bytes": 1769244,
+        "sha256": "ef40d2e457cf9d2ab0ad24858dd6a9e4d445c409102e8203fa28204d0e1ac230"
       },
       "imports/r24-ground-maps/fe9bb65de956bd3c2143e93be23ebe3e4849e2055dbed7fc2bc766e77eabec67.png": {
         "bytes": 2213076,

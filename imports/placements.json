@@ -17107,12 +17107,12 @@
       "url": "district/r23-dem-transport-near.glb.gz?v=r24native"
     },
     {
-      "adaptedSourceSha256": "9c531ad59b4012b4262a6adec38fc882f19ce1f9ca9fca276a1c99281a7f6170",
-      "decodedBytes": 9492660,
+      "adaptedSourceSha256": "71d7e25a847468377ef3c57c79437ed63123120867f76284a91ab6b9783079b1",
+      "decodedBytes": 9492656,
       "id": "r24-native-soil-replacement",
-      "sourceSha256": "9c531ad59b4012b4262a6adec38fc882f19ce1f9ca9fca276a1c99281a7f6170",
-      "transferBytes": 1778777,
-      "url": "district/r64-native-soil-foundation-gravel.glb.gz?v=r64source"
+      "sourceSha256": "71d7e25a847468377ef3c57c79437ed63123120867f76284a91ab6b9783079b1",
+      "transferBytes": 1778732,
+      "url": "district/r64b-native-soil-foundation-gravel.glb.gz?v=r64bsource"
     },
     {
       "adaptedSourceSha256": "92160def1ae013c68cd6c5f1e52c8e5f0f706fbd05b9a56505633380280b2dea",
