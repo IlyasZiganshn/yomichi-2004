@@ -19,11 +19,39 @@ vec3 display(vec3 c){c=max(c*exposure,vec3(0.));c=c/(1.+c);return mix(12.92*c,1.
 vec3 irradianceSky(vec3 n){float x=n.x,y=n.y,z=n.z;return max(vec3(0.),.2820947918*skySH[0]+.4886025119*(y*skySH[1]+z*skySH[2]+x*skySH[3])+1.0925484306*(x*y*skySH[4]+y*z*skySH[5]+x*z*skySH[7])+.3153915653*(3.*z*z-1.)*skySH[6]+.5462742153*(x*x-y*y)*skySH[8]);}
 vec4 pilotBand(vec3 local,float band){return texture(pilotVolume,vec3((local.xy+.5)/pilotDim.xy,(local.z+.5+band*pilotDim.z)/(pilotDim.z*7.)));}
 #ifdef CANDIDATE_LIGHT
-bool roomSide(vec3 p){return all(greaterThanEqual(p,vec3(3.58,.145,-9.935)))&&all(lessThanEqual(p,vec3(7.87,2.84,-4.175)));}
-vec3 fieldCoord(vec3 p,bool inside){return inside?clamp((p-vec3(3.605,.17,-9.91))/.25,vec3(0.),vec3(17.,11.,23.)):(p-vec3(-18.,.1,-46.));}
-vec4 candidateBand(vec3 q,bool inside,float band){
- if(inside)return texture(roomVolume,vec3((q.xy+.5)/vec2(18.,12.),(q.z+.5+band*24.)/168.));
+bool insideBox(vec3 p,vec3 lo,vec3 hi){return all(greaterThanEqual(p,lo))&&all(lessThanEqual(p,hi));}
+int roomIndex(vec3 p){
+ if(insideBox(p,vec3(3.58,.145,-9.935),vec3(7.87,2.84,-4.175)))return 1;
+#ifdef NEIGHBORHOOD_LIGHT
+ if(insideBox(p,vec3(-10.88,.253,-17.78),vec3(-4.77,2.573,-13.16)))return 2;
+ if(insideBox(p,vec3(5.8975,.27,-23.389),vec3(11.77,2.57,-18.521)))return 3;
+#endif
+ return 0;
+}
+vec3 fieldCoord(vec3 p,int rid){
+ if(rid==1)return clamp((p-vec3(3.605,.17,-9.91))/.25,vec3(0.),vec3(17.,11.,23.));
+#ifdef NEIGHBORHOOD_LIGHT
+ if(rid==2)return clamp((p-vec3(-10.855,.278,-17.755))/.25,vec3(0.),vec3(25.,10.,19.));
+ if(rid==3)return clamp((p-vec3(5.9225,.295,-23.364))/.25,vec3(0.),vec3(24.,10.,20.));
+#endif
+ return p-vec3(-18.,.1,-46.);
+}
+vec4 candidateBand(vec3 q,int rid,float band){
+#ifdef NEIGHBORHOOD_LIGHT
+ if(rid>0){float count=rid==1?24.:rid==2?20.:21.,off=rid==1?0.:rid==2?168.:308.;return texture(roomVolume,vec3((q.xy+.5)/vec2(26.,12.),(q.z+.5+off+band*count)/455.));}
+#else
+ if(rid==1)return texture(roomVolume,vec3((q.xy+.5)/vec2(18.,12.),(q.z+.5+band*24.)/168.));
+#endif
  return texture(pilotVolume,vec3((q.xy+.5)/vec2(37.,9.),(q.z+.5+band*73.)/511.));
+}
+uvec4 selectedProbeIDs(vec3 q,int rid){
+ ivec3 c=ivec3(floor(q+.5));
+#ifdef NEIGHBORHOOD_LIGHT
+ if(rid>0){c.z+=rid==1?0:rid==2?24:44;return texelFetch(roomSelection,c,0);}
+#else
+ if(rid==1)return texelFetch(roomSelection,c,0);
+#endif
+ return texelFetch(outerSelection,c,0);
 }
 vec2 probeUV(vec3 d){return vec2(atan(d.z,d.x)/(2.*PI)+.5,asin(clamp(d.y,-1.,1.))/PI+.5);}
 float probeRange(vec3 dir,int id){
@@ -35,9 +63,9 @@ float probeRange(vec3 dir,int id){
 }
 vec3 candidateReflection(vec3 p,vec3 gn,vec3 R,float rough){
  if(candidateMode<2)return vec3(0.);
- vec3 pos=p+gn*.04;bool inside=roomSide(pos);vec3 q=fieldCoord(pos,inside);
+ vec3 pos=p+gn*.04;int rid=roomIndex(pos);bool inside=rid>0;vec3 q=fieldCoord(pos,rid);
  if(!inside&&(any(lessThan(q,vec3(0.)))||any(greaterThan(q,vec3(36.,8.,72.)))))return vec3(0.);
- ivec3 cell=ivec3(floor(q+.5));uvec4 ids=inside?texelFetch(roomSelection,cell,0):texelFetch(outerSelection,cell,0);
+ uvec4 ids=selectedProbeIDs(q,rid);
  vec3 rad=vec3(0.);float sumW=0.,nearest=100.;float nearDist=inside?2.5:7.,farDist=inside?5.:14.;
  for(int k=0;k<4;k++){
   int id=int(ids[k])-1;if(id<0)continue;
@@ -54,10 +82,31 @@ vec3 envSpecular(vec3 p,vec3 gn,vec3 n,vec3 v,float rough,vec3 F0,float nv){
  vec2 lut=texture(brdfLUT,vec2(clamp(nv,0.,1.),rough)).rg;
  return candidateReflection(p,gn,reflect(-v,n),rough)*(F0*lut.x+lut.y);
 }
+#ifdef NEIGHBORHOOD_LIGHT
+vec3 exactProbeIrradiance(int id,vec3 n){
+ vec4 a=texelFetch(probePositions,ivec2(id,1),0),b=texelFetch(probePositions,ivec2(id,2),0),c=texelFetch(probePositions,ivec2(id,3),0),d=texelFetch(probePositions,ivec2(id,4),0),e=texelFetch(probePositions,ivec2(id,5),0),f=texelFetch(probePositions,ivec2(id,6),0),g=texelFetch(probePositions,ivec2(id,7),0);
+ float x=n.x,y=n.y,z=n.z;
+ return .2820947918*a.xyz+.4886025119*(y*vec3(a.w,b.xy)+z*vec3(b.zw,c.x)+x*c.yzw)+1.0925484306*(x*y*d.xyz+y*z*vec3(d.w,e.xy)+x*z*f.yzw)+.3153915653*(3.*z*z-1.)*vec3(e.zw,f.x)+.5462742153*(x*x-y*y)*g.xyz;
+}
+vec3 rangeCheckedIndoor(vec3 pos,vec3 n,vec3 q,int rid){
+ uvec4 ids=selectedProbeIDs(q,rid);vec3 E=vec3(0.);float sumW=0.,nearest=100.;
+ for(int k=0;k<4;k++){
+  int id=int(ids[k])-1;if(id<0)continue;
+  vec3 probe=texelFetch(probePositions,ivec2(id,0),0).xyz,delta=pos-probe;float dist=length(delta);
+  if(dist>5.|| (dist>1e-5&&dist>probeRange(delta/dist,id)+.12))continue;
+  float w=1./pow(max(dist,.15),2.);nearest=min(nearest,dist);E+=exactProbeIrradiance(id,n)*w;sumW+=w;
+ }
+ if(sumW<=0.)return vec3(0.);
+ return max(E/sumW,vec3(0.))*clamp((5.-nearest)/2.5,0.,1.);
+}
+#endif
 vec3 measuredDiffuse(vec3 p,vec3 n,vec3 geometricN,vec3 sky){
- vec3 pos=p+geometricN*.04;bool inside=roomSide(pos);vec3 q=fieldCoord(pos,inside);
+ vec3 pos=p+geometricN*.04;int rid=roomIndex(pos);bool inside=rid>0;vec3 q=fieldCoord(pos,rid);
  if(!inside&&(any(lessThan(q,vec3(0.)))||any(greaterThan(q,vec3(36.,8.,72.)))))return sky;
- vec4 a=candidateBand(q,inside,0.),b=candidateBand(q,inside,1.),c=candidateBand(q,inside,2.),d=candidateBand(q,inside,3.),e=candidateBand(q,inside,4.),f=candidateBand(q,inside,5.),g=candidateBand(q,inside,6.);
+#ifdef NEIGHBORHOOD_LIGHT
+ if(inside)return rangeCheckedIndoor(pos,n,q,rid);
+#endif
+ vec4 a=candidateBand(q,rid,0.),b=candidateBand(q,rid,1.),c=candidateBand(q,rid,2.),d=candidateBand(q,rid,3.),e=candidateBand(q,rid,4.),f=candidateBand(q,rid,5.),g=candidateBand(q,rid,6.);
  float x=n.x,y=n.y,z=n.z,weight=clamp(g.w,0.,1.);
  vec3 m=.2820947918*a.xyz+.4886025119*(y*vec3(a.w,b.xy)+z*vec3(b.zw,c.x)+x*c.yzw)+1.0925484306*(x*y*d.xyz+y*z*vec3(d.w,e.xy)+x*z*f.yzw)+.3153915653*(3.*z*z-1.)*vec3(e.zw,f.x)+.5462742153*(x*x-y*y)*g.xyz;
  return max(vec3(0.),m)+(inside?vec3(0.):(1.-weight)*sky);

@@ -9,6 +9,8 @@ import {readTerrainCell} from '../terrain-cell.mjs';
 import {uploadTerrainCell} from '../terrain-gl.mjs';
 import {meshVertex,terrainVertex,meshFragment,nativeVertex,nativeFragment,skyVertex,skyFragment,toneFragment} from './shaders.mjs';
 import {loadCandidateLightfield} from './candidate-lightfield.mjs';
+import {loadNeighborhoodLightfield} from './neighborhood-lightfield.mjs';
+import {neighborhoodBinding} from './neighborhood-binding.mjs';
 const root=new URL('../../',import.meta.url),gen=new URL('generated/aki-slice/',root),sourceIdentity='a80905955b67e06cb09215d7ffd49212c84e74895acc2d1af920d8c88b3db266';
 const req=(v,m='Invariant failure')=>{if(!v)throw Error(m)},sum=x=>x.reduce((a,b)=>a+b,0);
 const sha=async a=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',a)),v=>v.toString(16).padStart(2,'0')).join('');
@@ -28,7 +30,8 @@ export async function openSlice(canvas,notify){
  const sh=cat.skyIrradianceSH.flat();req(sh.length===27&&sh.every(Number.isFinite),'Invalid source sky coefficients');
  const geo=await unzip(await exact('scene.bin.gz'));req(geo.byteLength===world.tris*84,'Native source ABI mismatch');
  const maskRaw=await exact('kosen-static-mask.json'),mask=json(maskRaw),opaqueRaw=await exact('opaque-rects.json'),field=json(opaqueRaw);req(mask.sceneUncompressedSHA256===await sha(geo)&&mask.occluderFieldSHA256===await sha(opaqueRaw)&&mask.sourceSha===world.sourceSha,'Native replacement mask stale');const exclude=new Set(mask.ids);req(exclude.size===5013,'Native exclusions mismatch');
- const query=new URLSearchParams(location.search),expectArt=query.get('art')==='1',expectRoom=query.get('room')==='1',expectCandidate=query.get('candidateLight')==='1',expectHDR=query.get('hdr')==='1',expectRoof=query.get('roof')==='1',expectLived=query.get('lived')==='1';let art=null,room=null,roof=null,lived=[];
+ const query=new URLSearchParams(location.search),expectArt=query.get('art')==='1',expectRoom=query.get('room')==='1',expectCandidate=query.get('candidateLight')==='1',expectHDR=query.get('hdr')==='1',expectRoof=query.get('roof')==='1',expectLived=query.get('lived')==='1',expectNeighborhood=query.get('neighborhoodLight')==='1';let art=null,room=null,roof=null,lived=[];
+ req(!expectNeighborhood||(neighborhoodBinding&&query.get('qa')==='1'&&expectArt&&expectRoom&&expectRoof&&expectLived&&!expectCandidate&&query.get('pilot')!=='1'),'Fresh neighborhood physical receipt not bound or exact geometry flags missing');
  if(expectArt){
   req(query.get('qa')==='1'&&query.get('pilot')!=='1','Art candidate is diagnostic direct-only; stale GI forbidden');
   art=json(await wire(new URL('art/hinata-replacement.json',gen)));
@@ -45,13 +48,13 @@ export async function openSlice(canvas,notify){
   const roomWire=await wire(new URL('art/hinata-room.glb.gz',gen));req(roomWire.length===room.packedBytes&&await sha(roomWire)===room.packedSHA256,'Room transfer mismatch');room.sourceFaceIDs.forEach(id=>exclude.add(id));
  }
  if(expectRoof){
-  req(query.get('qa')==='1'&&!expectArt&&!expectRoom&&!expectCandidate&&query.get('pilot')!=='1','Roof geometry must not reuse old physical light');
+  req(query.get('qa')==='1'&&!expectCandidate&&query.get('pilot')!=='1'&&(expectNeighborhood||(!expectArt&&!expectRoom)),'Roof geometry must not reuse old physical light');
   roof=json(await wire(new URL('art/house2-kawara.json',gen)));
   req(roof.schema==='yomichi/arch-house2-kawara/1'&&roof.sourceGLBSHA256==='58ce7deef947d3323ba664fdcdc60b2fcb4e0267bad6d0893bbaf72f60b180f4'&&roof.originalRoofTriangles===214&&roof.realTilePatches===796&&roof.newTileTriangles>29000&&Math.abs(roof.coveredAreaM2-roof.expectedAreaM2)<.001,'Roof geometry proof mismatch');
   const z=await wire(new URL('art/house2-kawara.glb.gz',gen));req(z.length===roof.packedBytes&&await sha(z)===roof.packedSHA256,'Roof candidate transfer mismatch');
  }
  if(expectLived){
-  req(query.get('qa')==='1'&&!expectArt&&!expectRoom&&!expectCandidate&&query.get('pilot')!=='1','New room furnishings require new physical light; stale GI forbidden');
+  req(query.get('qa')==='1'&&!expectCandidate&&query.get('pilot')!=='1'&&(expectNeighborhood||(!expectArt&&!expectRoom)),'New room furnishings require new physical light; stale GI forbidden');
   for(const [name,ordinal,model,hash,count] of [['w4',522,'arch-house2','58ce7deef947d3323ba664fdcdc60b2fcb4e0267bad6d0893bbaf72f60b180f4',7352],['e5',525,'arch-house3','2f4aa26670b81bf17ef7170dcc1e02777eebd53153e4386652f7d099e9931b7e',10336]]){
    const a=json(await wire(new URL('art/'+name+'-interior.json',gen)));
    req(a.schema==='yomichi/livedin-original-room/1'&&a.ordinal===ordinal&&a.sourceModel===model&&a.sourceGLBSHA256===hash&&a.triangles===count&&a.collisionSHA256===manifest.files['world.json'].sha256&&JSON.stringify(a.placement)===JSON.stringify(placements.instances[ordinal]),'Exact visible room proof mismatch '+name);
@@ -60,9 +63,9 @@ export async function openSlice(canvas,notify){
    lived.push({a,url});
   }
  }
- req(!expectHDR||(expectCandidate&&!quality),'HDR candidate requires separate single-sample QA');
+ req(!expectHDR||((expectCandidate||expectNeighborhood)&&!quality),'HDR candidate requires separate single-sample QA');
  req(!expectCandidate||(expectArt&&expectRoom&&query.get('qa')==='1'&&query.get('pilot')!=='1'),'Candidate light requires exact isolated room and appliances');
- const candidateShader=fs=>expectCandidate?fs.replace('#version 300 es\n','#version 300 es\n#define CANDIDATE_LIGHT 1\n'):fs;
+ const candidateShader=fs=>expectCandidate||expectNeighborhood?fs.replace('#version 300 es\n','#version 300 es\n#define CANDIDATE_LIGHT 1\n'+(expectNeighborhood?'#define NEIGHBORHOOD_LIGHT 1\n':'')):fs;
  const remove=new Set(mask.occluderIds);field.rectangles=field.rectangles.filter((_,i)=>!remove.has(i));field.count=field.rectangles.length;
  const prog=(vs,fs)=>{function compile(t,s){const sh=gl.createShader(t);gl.shaderSource(sh,s);gl.compileShader(sh);req(gl.getShaderParameter(sh,gl.COMPILE_STATUS),gl.getShaderInfoLog(sh));return sh;}const p=gl.createProgram();gl.attachShader(p,compile(gl.VERTEX_SHADER,vs));gl.attachShader(p,compile(gl.FRAGMENT_SHADER,fs));gl.linkProgram(p);req(gl.getProgramParameter(p,gl.LINK_STATUS),gl.getProgramInfoLog(p));return p};
  const meshP=prog(meshVertex,candidateShader(meshFragment)),terrainP=prog(terrainVertex,candidateShader(meshFragment)),nativeP=prog(nativeVertex,candidateShader(nativeFragment)),skyP=prog(skyVertex,skyFragment),toneP=expectHDR?prog(skyVertex,toneFragment):null;
@@ -95,6 +98,13 @@ export async function openSlice(canvas,notify){
  const native=packets(gl,nativeWire,world.tris,nativeVA,field,exclude);
  const skyMeta=json(await exact('sky-display.json')),skyData=await unzip(await exact(skyMeta.bin));req(skyData.byteLength===skyMeta.width*skyMeta.height*8,'Sky display ABI mismatch');const sky=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,sky);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA16F,skyMeta.width,skyMeta.height,0,gl.RGBA,gl.HALF_FLOAT,new Uint16Array(skyData.buffer,skyData.byteOffset,skyData.byteLength/2));gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.REPEAT);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
  const registry=json(await exact('imports/glass-registry.json'));req(await sha(await exact('imports/glass-registry.json'))===placements.glassRegistry.sha256,'Glass source mismatch');
+ let roofRegistry=null;
+ if(roof&&expectNeighborhood){
+  const proof=await wire(new URL('../proofs/roof-optical-rebind.json',import.meta.url));
+  req(await sha(proof)==='38170f52564233757b4cea976fef2e135d7b56ca2f55c3a382596d5b287f76ea','Roof optical proof hash mismatch');
+  const r=json(proof);req(r.originalGLB===registry.models['arch-house2'].sourceSha256&&r.replacementGLB===roof.glbSHA256&&r.sourceRegistrySHA256===placements.glassRegistry.sha256&&r.reboundSHA256==='b4ea05053d89f3b9bb7643166f135cae0b912749956ee1f4616698465d04014a','Roof optical rebind source changed');
+  roofRegistry={...registry.models['arch-house2'],sourceSha256:roof.glbSHA256};
+ }
  let paneAudit=null;
  if(expectHDR){
   const raw=await wire(new URL('../proofs/closed-panes.json',import.meta.url));
@@ -124,7 +134,7 @@ export async function openSlice(canvas,notify){
   const r=placements.models.find(m=>m.id===id);req(r,'Missing source GLB '+id);
   if(cat.models[id])req(cat.models[id].sourceSha256===r.sourceSha256,'Slice model changed '+id);
   notify('Исходные модели '+(++loaded)+' / '+models.length+' · '+id);
-  surface.edgeCap=capFor(id);surface.fallback=cacheFor(surface.edgeCap);const p=precalc?.[id],m=roof&&id==='arch-house2'?await loadGLTF(gl,new URL('art/house2-kawara.glb.gz',gen).href,surface,null,roof.glbSHA256,'arch-house2-kawara-candidate',[],null):await loadGLTF(gl,new URL(r.url,new URL('imports/placements.json',root)).href,surface,p?.sha256===r.sourceSha256?p:null,r.sourceSha256,id,[],registry.models[id]||null);table.set(id,m);
+  surface.edgeCap=capFor(id);surface.fallback=cacheFor(surface.edgeCap);const p=precalc?.[id],m=roof&&id==='arch-house2'?await loadGLTF(gl,new URL('art/house2-kawara.glb.gz',gen).href,surface,null,roof.glbSHA256,expectNeighborhood?'arch-house2':'arch-house2-kawara-candidate',[],roofRegistry):await loadGLTF(gl,new URL(r.url,new URL('imports/placements.json',root)).href,surface,p?.sha256===r.sourceSha256?p:null,r.sourceSha256,id,[],registry.models[id]||null);table.set(id,m);
  }
  surface.edgeCap=384;surface.fallback=cacheFor(384);
  function vao(g){if(meshes.has(g))return meshes.get(g);const v=gl.createVertexArray();gl.bindVertexArray(v);for(let i=0;i<6;i++){let a=g.attrs[i];if(a){gl.bindBuffer(gl.ARRAY_BUFFER,a.buf);gl.enableVertexAttribArray(i);gl.vertexAttribPointer(i,a.size,a.type,a.norm,a.stride,a.off)}}if(g.ind)gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,g.ind.buf);gl.bindVertexArray(null);meshes.set(g,v);return v}
@@ -202,6 +212,11 @@ export async function openSlice(canvas,notify){
    artSHA256:[art.glbSHA256,room.glbSHA256]});
   candidateMode=2;
  }
+ if(expectNeighborhood){
+  notify('Проверяем свежий свет всего нового квартала…');
+  candidate=await loadNeighborhoodLightfield(gl,new URL('neighborhood-lightfield/',gen),{...neighborhoodBinding,artSHA256:[art.glbSHA256,room.glbSHA256,roof.glbSHA256,...lived.map(q=>q.a.glbSHA256)]});
+  candidateMode=2;
+ }
  function common(p,vp,eye,depth){
   gl.useProgram(p);gl.uniformMatrix4fv(U(p,'vp'),false,vp);gl.uniformMatrix4fv(U(p,'lightVP'),false,lm);gl.uniform3fv(U(p,'eye'),eye);gl.uniform3fv(U(p,'sunDir'),sun);gl.uniform3fv(U(p,'sunE'),sunE);gl.uniform3fv(U(p,'skySH[0]'),sh);gl.uniform1f(U(p,'exposure'),exposure);gl.uniform1f(U(p,'shadowRes'),sRes);gl.uniform1i(U(p,'depthPass'),depth);gl.uniform1i(U(p,'leafOptics'),leafOptics);gl.uniform1i(U(p,'coverageAA'),coverageAA);gl.uniform1i(U(p,'shadowMode'),shadowMode);gl.uniform1i(U(p,'pilotEnabled'),pilotEnabled);gl.uniform3fv(U(p,'pilotOrigin'),pilotMeta?.origin||[0,0,0]);gl.uniform3fv(U(p,'pilotDim'),pilotMeta?.dim||[1,1,1]);gl.uniform1f(U(p,'pilotStep'),pilotMeta?.stepM||1);bind(8,gl.TEXTURE_3D,candidate?.domains.outdoor.irr||pilotTexture);gl.uniform1i(U(p,'pilotVolume'),8);bind(7,gl.TEXTURE_2D,depth?fallback[0]:shadow);gl.uniform1i(U(p,'shadowMap'),7);
   if(candidate){
@@ -258,5 +273,5 @@ export async function openSlice(canvas,notify){
   return last;
  }
  const debug=gl.getExtension('WEBGL_debug_renderer_info');
- return {world,catalog:cat,draw,setShadowMode:m=>{req(Number.isInteger(m)&&m>=0&&m<=2,'Invalid diagnostic shadow mode');shadowMode=m},setPilot:v=>{req(!v||pilotMeta,'Pilot not loaded');pilotEnabled=v?1:0},setCandidate:m=>{req(candidate&&Number.isInteger(m)&&m>=0&&m<=2,'Candidate comparison unavailable');candidateMode=m},hdrProbe:()=>{req(hdr&&hdrMode,'Linear framebuffer unavailable');gl.bindFramebuffer(gl.FRAMEBUFFER,hdr.fb);const a=new Float32Array(hdr.w*hdr.h*4);gl.readPixels(0,0,hdr.w,hdr.h,gl.RGBA,gl.FLOAT,a);gl.bindFramebuffer(gl.FRAMEBUFFER,null);req(gl.getError()===0,'Linear framebuffer readback failed');let peak=0,over=0,bad=0;for(let i=0;i<a.length;i+=4){let m=Math.max(a[i],a[i+1],a[i+2]);if(!Number.isFinite(m)||Math.min(a[i],a[i+1],a[i+2])<0)bad++;else{peak=Math.max(peak,m);if(m>1)over++;}}return {peak,over,bad,pixels:hdr.w*hdr.h}},setHDR:m=>{req(expectHDR&&Number.isInteger(m)&&m>=0&&m<=3,'HDR comparison unavailable');hdrMode=m},stats:()=>({livedRooms:lived.length,livedTriangles:sum(lived.map(q=>q.a.triangles)),roofCandidate:roof?.glbSHA256||null,roofTiles:roof?.realTilePatches||0,roofTileTriangles:roof?.newTileTriangles||0,detail:detail?1:0,importedTextureBytes:textureBytes,importedTextureCount:allocated.size,contentCacheHits:surface.contentHits,importedTextureLarge:[...allocated.values()].filter(q=>Math.max(q.w,q.h)>512).length,hdrMode,hdrFormat:hdr?'RGBA16F':null,measuredThinSheets:rows.filter(r=>r.measuredThin).length,closedPaneTriangles:sum(rows.filter(r=>r.exactGlass?.[0]===5).map(r=>r.g.tri)),taggedSheetRanges:sum(rows.filter(r=>r.exactGlass?.[0]===4&&r.glassRanges).map(r=>r.glassRanges.length)),candidateMode,candidateFieldSHA256:candidate?.metadataSHA256||null,leafOptics,samples,coverageAA,sourceLeafDrawRows:rows.filter(r=>r.sourceLeaf).length,roomCandidate:room?.glbSHA256||null,roomTriangles:room?.triangles||0,roomReplacedFaces:room?.sourceFaces||0,artCandidate:art?.glbSHA256||null,artTriangles:art?.triangles||0,removedLegacyFaces:art?.sourceFaces||0,sourceTriangles,sourceModels:cat.models?Object.keys(cat.models).length:0,placements:cat.instances.length,shadowMode,pilotEnabled,pilotRawSHA256:pilotMeta?.rawSHA256||null,terrainCells:terrain.length,shadowDraw,last,renderer:debug?gl.getParameter(debug.UNMASKED_RENDERER_WEBGL):null,glError:gl.getError(),contextLost:gl.isContextLost(),sourceManifest:sourceIdentity,lighting:candidateMode===2?'direct solar + fresh candidate E and GGX (probe approximation)':candidateMode===1?'direct solar + fresh candidate E':' '+(pilotEnabled?'direct solar shadow + fresh source probe range-gated pilot (not receiver acceptance)':'direct solar shadow + unoccluded sky SH; no bounced GI')}),};
+ return {world,catalog:cat,draw,setShadowMode:m=>{req(Number.isInteger(m)&&m>=0&&m<=2,'Invalid diagnostic shadow mode');shadowMode=m},setPilot:v=>{req(!v||pilotMeta,'Pilot not loaded');pilotEnabled=v?1:0},setCandidate:m=>{req(candidate&&Number.isInteger(m)&&m>=0&&m<=2,'Candidate comparison unavailable');candidateMode=m},hdrProbe:()=>{req(hdr&&hdrMode,'Linear framebuffer unavailable');gl.bindFramebuffer(gl.FRAMEBUFFER,hdr.fb);const a=new Float32Array(hdr.w*hdr.h*4);gl.readPixels(0,0,hdr.w,hdr.h,gl.RGBA,gl.FLOAT,a);gl.bindFramebuffer(gl.FRAMEBUFFER,null);req(gl.getError()===0,'Linear framebuffer readback failed');let peak=0,over=0,bad=0;for(let i=0;i<a.length;i+=4){let m=Math.max(a[i],a[i+1],a[i+2]);if(!Number.isFinite(m)||Math.min(a[i],a[i+1],a[i+2])<0)bad++;else{peak=Math.max(peak,m);if(m>1)over++;}}return {peak,over,bad,pixels:hdr.w*hdr.h}},setHDR:m=>{req(expectHDR&&Number.isInteger(m)&&m>=0&&m<=3,'HDR comparison unavailable');hdrMode=m},stats:()=>({livedRooms:lived.length,livedTriangles:sum(lived.map(q=>q.a.triangles)),roofCandidate:roof?.glbSHA256||null,roofTiles:roof?.realTilePatches||0,roofTileTriangles:roof?.newTileTriangles||0,detail:detail?1:0,importedTextureBytes:textureBytes,importedTextureCount:allocated.size,contentCacheHits:surface.contentHits,importedTextureLarge:[...allocated.values()].filter(q=>Math.max(q.w,q.h)>512).length,hdrMode,hdrFormat:hdr?'RGBA16F':null,measuredThinSheets:rows.filter(r=>r.measuredThin).length,closedPaneTriangles:sum(rows.filter(r=>r.exactGlass?.[0]===5).map(r=>r.g.tri)),taggedSheetRanges:sum(rows.filter(r=>r.exactGlass?.[0]===4&&r.glassRanges).map(r=>r.glassRanges.length)),candidateMode,neighborhoodLight:expectNeighborhood?1:0,candidateFieldSHA256:candidate?.metadataSHA256||null,leafOptics,samples,coverageAA,sourceLeafDrawRows:rows.filter(r=>r.sourceLeaf).length,roomCandidate:room?.glbSHA256||null,roomTriangles:room?.triangles||0,roomReplacedFaces:room?.sourceFaces||0,artCandidate:art?.glbSHA256||null,artTriangles:art?.triangles||0,removedLegacyFaces:art?.sourceFaces||0,sourceTriangles,sourceModels:cat.models?Object.keys(cat.models).length:0,placements:cat.instances.length,shadowMode,pilotEnabled,pilotRawSHA256:pilotMeta?.rawSHA256||null,terrainCells:terrain.length,shadowDraw,last,renderer:debug?gl.getParameter(debug.UNMASKED_RENDERER_WEBGL):null,glError:gl.getError(),contextLost:gl.isContextLost(),sourceManifest:sourceIdentity,lighting:candidateMode===2?'direct solar + fresh candidate E and GGX (probe approximation)':candidateMode===1?'direct solar + fresh candidate E':' '+(pilotEnabled?'direct solar shadow + fresh source probe range-gated pilot (not receiver acceptance)':'direct solar shadow + unoccluded sky SH; no bounced GI')}),};
 }
