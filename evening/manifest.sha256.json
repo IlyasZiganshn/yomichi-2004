@@ -1,5 +1,5 @@
 {
-  "build": "Yomichi 2004 R59 exact all-mode source draft, six historic machiya scanned board claddings; physical fields deliberately stale",
+  "build": "Yomichi 2004 R60 exact all-mode source draft, continuous source bed specular weights; physical fields deliberately stale",
   "entry": "index.html",
   "files": {
     ".nojekyll": {
@@ -7,8 +7,8 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "CREDITS.txt": {
-      "bytes": 19400,
-      "sha256": "1fb9764ca766c7e92ed154b9572eed2bb219772d0a12fc842df85181136c39bc"
+      "bytes": 19815,
+      "sha256": "218d7f91d93c64da878cd13762f552be1837da93e61df097d0870675c15c32d4"
     },
     "SKY-SOURCES.md": {
       "bytes": 5679,
@@ -303,12 +303,12 @@
       "sha256": "6f98f8717a64eba31a4626c05b0798b77ca23dfe005640b73fadb3c1f4a5795d"
     },
     "imports-gltf.mjs": {
-      "bytes": 21675,
-      "sha256": "1d31ae90c744390e5dad898a3a113aff1f1d774953efbea9466f3782c119d7aa"
+      "bytes": 22121,
+      "sha256": "0b03e79edfe8e7e14e037e9e96684e752263e96ae529d884aa791edb7226b237"
     },
     "imports-render.mjs": {
-      "bytes": 36501,
-      "sha256": "13f77076931a48e802e45276251d126928f540864b44ae2505b1e8f111afdf87"
+      "bytes": 36611,
+      "sha256": "c69d92cbddc99c94ee4319730de2fcc5b14d00bca01e4a35fbbde3222d14d36c"
     },
     "imports/architecture/aki-arakawa.glb.gz": {
       "bytes": 1492501,
@@ -1191,8 +1191,8 @@
       "sha256": "7e1cd7c3254bd2d40c89db37c2e923089ff272879f6d3ceffabf4bfaf1eb3490"
     },
     "imports/placements.json": {
-      "bytes": 391965,
-      "sha256": "241d5c795f7f78f7256e84401ab7a913e97dbcc1e66e9df0d1994bfdb41ef594"
+      "bytes": 391964,
+      "sha256": "ac272e53b862bdc6ad275fbe6b678ad8cf07f6a99177a8a318ce7a484482a519"
     },
     "imports/texture-fallback/03579cbecf3f11b1b2050d109301e64345d5dc3c71caebe22e71698ea152cc05.bin": {
       "bytes": 4181085,
@@ -2078,6 +2078,10 @@
         "bytes": 1571096,
         "sha256": "afe172c946dcd4f49c4693113e0679c747c0c64b38cd6b0877ebc9e0774aa36e"
       },
+      "imports/district/r60-native-soil-blended-specular.glb.gz": {
+        "bytes": 1571405,
+        "sha256": "8376e9a509611bd8f21540f339ff373d446b2512227c2386bc95384f64c2c40d"
+      },
       "imports/district/vending.glb.gz": {
         "bytes": 1635353,
         "sha256": "60e3e792d18d5ec151e059e19f22f3c84ae21ec3f82d811247ac7087f3f842a5"
@@ -2630,6 +2634,10 @@
         "bytes": 2110363,
         "sha256": "5de32ee2bd0b9c808946b7fa653912f94ad02bdc12f995a773d17976cf4fc167"
       },
+      "imports/r24-ground-maps/6c7d7b86b57033022baac4f89ae9c5d97185cb3197e3f6f4a971f7c779525afd.png": {
+        "bytes": 1541277,
+        "sha256": "6c7d7b86b57033022baac4f89ae9c5d97185cb3197e3f6f4a971f7c779525afd"
+      },
       "imports/r24-ground-maps/7207141cdc2c26d63a691d103507e7183a0f924f9f7f1aa6bfbf224ec974c53e.png": {
         "bytes": 268415,
         "sha256": "7207141cdc2c26d63a691d103507e7183a0f924f9f7f1aa6bfbf224ec974c53e"
@@ -2669,6 +2677,10 @@
       "imports/r24-ground-maps/eef0e4718da415a902371b08a786716d8199a40b4e9eeb3ed453102c654dcf04.png": {
         "bytes": 501828,
         "sha256": "eef0e4718da415a902371b08a786716d8199a40b4e9eeb3ed453102c654dcf04"
+      },
+      "imports/r24-ground-maps/fe9bb65de956bd3c2143e93be23ebe3e4849e2055dbed7fc2bc766e77eabec67.png": {
+        "bytes": 2213076,
+        "sha256": "fe9bb65de956bd3c2143e93be23ebe3e4849e2055dbed7fc2bc766e77eabec67"
       },
       "imports/texture-pages/facade-priority-r14.bin.gz": {
         "bytes": 4492874,

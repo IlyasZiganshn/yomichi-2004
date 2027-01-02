@@ -11,7 +11,7 @@ import {mixedSunGLSL} from './mixed-sun.mjs?v=r22south';
 import {prepareGpuSurfaces} from './gpu-surfaces.mjs?v=r14';
 import {townGLSL,createTownField} from './town-field.mjs?v=r28phys';
 import {worldPolygons,preparedBounds,createVisibility,spans} from './visibility.mjs';
-import {loadGLTF,trs,nmatrix,corners,transform,I} from './imports-gltf.mjs?v=r28phys';
+import {loadGLTF,trs,nmatrix,corners,transform,I} from './imports-gltf.mjs?v=r60source';
 import {mul,look,ortho,normalize} from './math.js';
 const head='#version 300 es\nprecision highp float;precision highp int;\n';
 import {cascadeShadowGLSL,shadowAtlasLayout,PLAYABLE_SHADOW_RECEIVERS} from './cascade-shadow.mjs?v=r22south';
@@ -63,13 +63,13 @@ void main(){if(dot(clip,vec4(wp,1.))<0.)discard;
  if(unlit!=0){outColour=vec4(C.rgb*1.000000000000,alphaBlend==0?1.:C.a);return;}
  vec3 V=normalize(eye-wp),Ng=normalize(wn);if(!gl_FrontFacing)Ng=-Ng;vec3 N=normalAt(Ng);
  float nv=max(.0005,dot(N,V)),nl=max(dot(N,sunDir),0.);vec4 mr=texture(ormTex,tx(1,uvSet.y));
- float metal=clamp(material.y*(iMetalRG?mr.g:mr.b),0.,1.),r=clamp(material.x*(iMetalRG?mr.r:mr.g),.045,1.);
+ float metal=clamp(material.y*(iMetalRG?mr.g:mr.b),0.,1.),r=clamp(material.x*(iMetalRG?mr.r:mr.g),.045,1.);float surfaceSpecWeight=specWeight<0.?-specWeight*mr.a:specWeight;
  // Variance of the final pixel footprint widens narrow specular lobes (shimmer).
  float sigma=min(.16,.18*(dot(dFdx(N),dFdx(N))+dot(dFdy(N),dFdy(N))));r=clamp(sqrt(r*r+sigma),.045,1.);
  vec3 f0=mix(vec3(specF0),C.rgb,metal),h=normalize(sunDir+V);float nh=max(dot(N,h),0.),vh=max(dot(V,h),0.);
  float a=r*r,a2=a*a,d=nh*nh*(a2-1.)+1.,D=a2/max(3.141593*d*d,.0000001);
  float Vis=.5/max(.00001,nl*sqrt(nv*nv*(1.-a2)+a2)+nv*sqrt(nl*nl*(1.-a2)+a2));
- vec3 F=(f0+(1.-f0)*pow(1.-vh,5.))*specWeight;
+ vec3 F=(f0+(1.-f0)*pow(1.-vh,5.))*surfaceSpecWeight;
  vec2 disk=(alphaBlend!=0||isFoliage!=0)?vec2(1.,0.):yMixedSun(wp,Ng);
  float sunFraction=disk.y>.999?disk.x:mix(oldVisible(wp,Ng)*importedVisibility(wp,Ng),disk.x,disk.y);
  float sh=sunFraction*crossingVisibility(wp,Ng);
@@ -81,11 +81,11 @@ void main(){if(dot(clip,vec4(wp,1.))<0.)discard;
   ivec3 z=textureSize(iCandidates,0);
   vec3 hi=iGridLo+vec3(ivec3(z.x/iGridBlocks,z.y,z.z))/iGridScale;
   if(length(wp-clamp(wp,iGridLo,hi))>14.25){
-   vec3 ambient=C.rgb*(1.-f0*specWeight)*(1.-metal)*outerDiffuse(N);
+   vec3 ambient=C.rgb*(1.-f0*surfaceSpecWeight)*(1.-metal)*outerDiffuse(N);
    if(isFoliage!=0)ambient+=.08*C.rgb*(outerDiffuse(-N)+sunRGB*max(dot(-N,sunDir),0.)*sh);
    vec3 rd=reflect(-V,N);vec3 env=rd.y>=0.?ySky(rd):outerDiffuse(rd)*.24;
    float ao=mix(1.,texture(aoTex,tx(3,uvSet.w)).r,material.w);
-   vec3 L=direct+(ambient+env*f0*.65*specWeight)*ao+emFactor*texture(emTex,tx(4,uvEm)).rgb;
+   vec3 L=direct+(ambient+env*f0*.65*surfaceSpecWeight)*ao+emFactor*texture(emTex,tx(4,uvEm)).rgb;
    outColour=vec4(mix(max(vec3(0.),L),ySky(normalize(wp-eye)),1.-exp(-length(wp-eye)*.00085)),alphaBlend==0?1.:C.a);
    return;
   }
@@ -103,7 +103,7 @@ void main(){if(dot(clip,vec4(wp,1.))<0.)discard;
  vec4 baked=vec4(0.);if(iContactOn!=0&&iChartEnabled>.5&&all(greaterThanEqual(iChartUV,vec2(0.))))baked=textureLod(iContactAtlas,vec3(iChartUV,gl_FrontFacing?0.:1.),0.);
  // The measured field uses the actual authored smooth normal; reject extreme mapped normal deviation.
  baked*=smoothstep(.5,.8660254,dot(N,Ng));float measured=clamp(baked.a,0.,1.);E=E*(1.-measured)+baked.rgb;
- float ao=mix(1.,texture(aoTex,tx(3,uvSet.w)).r,material.w);vec3 ambient=C.rgb*(1.-f0*specWeight)*(1.-metal)*E;
+ float ao=mix(1.,texture(aoTex,tx(3,uvSet.w)).r,material.w);vec3 ambient=C.rgb*(1.-f0*surfaceSpecWeight)*(1.-metal)*E;
  if(isFoliage!=0){vec2 bUV=yLatlong(-N);vec3 back=iTownActive?iDiffuse(diffuseSH,townField,-N):mix(textureLod(diffuseSH,vec3(bUV,field.x),0.).rgb,textureLod(diffuseSH,vec3(bUV,field.y),0.).rgb,field.z);
   // Modest thin-leaf transmission; pigment determines absorption, no emission.
   back=mix(back,outerDiffuse(-N),outerMix);ambient+=.08*C.rgb*(back+sunRGB*max(dot(-N,sunDir),0.)*sh);}
@@ -124,7 +124,7 @@ void main(){if(dot(clip,vec4(wp,1.))<0.)discard;
   vec3 specDirect=sunRGB*nl*sh*(3.141593*D*Vis*F);
   outColour=vec4(max(vec3(0.),(sp+specDirect)/opacity),opacity);return;
  }
- vec3 measuredDiffuse=C.rgb*(1.-f0*specWeight)*(1.-metal)*baked.rgb;vec3 indirect=(ambient-measuredDiffuse+sp*specWeight)*ao+measuredDiffuse;
+ vec3 measuredDiffuse=C.rgb*(1.-f0*surfaceSpecWeight)*(1.-metal)*baked.rgb;vec3 indirect=(ambient-measuredDiffuse+sp*surfaceSpecWeight)*ao+measuredDiffuse;
  vec3 L=direct+indirect+emFactor*texture(emTex,tx(4,uvEm)).rgb;
  outColour=vec4(mix(max(vec3(0.),L),ySky(normalize(wp-eye)),1.-exp(-length(wp-eye)*.00085)),alphaBlend==0?1.:C.a);
 }`;}
