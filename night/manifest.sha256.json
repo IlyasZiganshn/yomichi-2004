@@ -1,5 +1,5 @@
 {
-  "build": "Yomichi 2004 R61 exact all-mode source draft, source surveyed roadside garden frontages; physical fields deliberately stale",
+  "build": "Yomichi 2004 R62 exact all-mode source draft, source rooted foliage and coherent garden frontages; physical fields deliberately stale",
   "entry": "index.html",
   "files": {
     ".nojekyll": {
@@ -7,12 +7,16 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "CREDITS.txt": {
-      "bytes": 20106,
-      "sha256": "17586ccfc1cbff73b639163e4ce7ea206a9a833907bdae1d4d4cb4df75308916"
+      "bytes": 20486,
+      "sha256": "ba6f4d9074234ebda2b755f55997eed83495f01d869422922ea15a15ec286638"
     },
     "R61-SOURCE-DIAGNOSTIC.txt": {
       "bytes": 249,
       "sha256": "b365d86f053709f056bf1c2e3775aa9ee6aab638c180093af939a27952b31c35"
+    },
+    "R62-SOURCE-DIAGNOSTIC.txt": {
+      "bytes": 278,
+      "sha256": "39d6b5fa23ce472232de2560b49b18c32485f1272079d68ce36d9b86b5a61a21"
     },
     "SKY-SOURCES.md": {
       "bytes": 5679,
@@ -1191,8 +1195,8 @@
       "sha256": "7e1cd7c3254bd2d40c89db37c2e923089ff272879f6d3ceffabf4bfaf1eb3490"
     },
     "imports/placements.json": {
-      "bytes": 392598,
-      "sha256": "add7a01c19dd60c2eb3923fc5a28ca18529b3cff06a844898513342915d24e1c"
+      "bytes": 393282,
+      "sha256": "b461067bf929fe5b5331a921de9bd879f33aa73e196194fb0202352960ea2c77"
     },
     "imports/texture-fallback/03579cbecf3f11b1b2050d109301e64345d5dc3c71caebe22e71698ea152cc05.bin": {
       "bytes": 4181085,
@@ -2018,6 +2022,10 @@
         "bytes": 116909,
         "sha256": "7aefaf081618d190e80d7775445aa183453bc8589331fb2d6abd7c443b0940ff"
       },
+      "imports/architecture/r62-coherent-roadside-frontage.glb.gz": {
+        "bytes": 37585,
+        "sha256": "0afa799d6d2046971b1c8e9fa5468948abe4b646ca3a1899af867adcb0f27b48"
+      },
       "imports/architecture/residential-parcel-edges.glb.gz": {
         "bytes": 451908,
         "sha256": "52b3fc18fdf365dd1c37c1e715ed848b62663caca1035b105b9363ad649bac94"
@@ -2629,6 +2637,10 @@
       "imports/nature/r58-juvenile-cabbages.glb.gz": {
         "bytes": 367186,
         "sha256": "d5456eae2000140534f40b42807bddf0f55c15e88b0bf18d1a6ee8f2932fce63"
+      },
+      "imports/nature/r62-authentic-frontage-shrubs.glb.gz": {
+        "bytes": 5377459,
+        "sha256": "bacbbae0b34974547d7e860fb5c474c9c20faf0ff6688ac50e411e23e572bcce"
       },
       "imports/r24-ground-maps/186f1fc11441e70f498073697d57480ad1dabc13f8bddf924bf25dc636daead6.png": {
         "bytes": 1339397,

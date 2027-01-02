@@ -15028,6 +15028,20 @@
         1,
         1
       ]
+    },
+    {
+      "landmark": "Actual individually rooted source-based green garden shrubs around residential frontages",
+      "model": "nature-r62-frontage-shrubs",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
     }
   ],
   "models": [
@@ -16467,12 +16481,20 @@
       "url": "nature/r58-juvenile-cabbages.glb.gz?v=r58source"
     },
     {
-      "adaptedSourceSha256": "c7c3223c799f73ea0b746d7c29b938dffc28f6fb7f9316481d5ac148be2c6192",
-      "decodedBytes": 819524,
+      "adaptedSourceSha256": "de07ccafe4dfe52d0b3dbdf0ad4971053955a4d2e56b866b7b83b691e04c42e2",
+      "decodedBytes": 274264,
       "id": "r61-roadside-frontage",
-      "sourceSha256": "c7c3223c799f73ea0b746d7c29b938dffc28f6fb7f9316481d5ac148be2c6192",
-      "transferBytes": 116909,
-      "url": "architecture/r61-roadside-frontage.glb.gz?v=r61source"
+      "sourceSha256": "de07ccafe4dfe52d0b3dbdf0ad4971053955a4d2e56b866b7b83b691e04c42e2",
+      "transferBytes": 37585,
+      "url": "architecture/r62-coherent-roadside-frontage.glb.gz?v=r62source"
+    },
+    {
+      "adaptedSourceSha256": "40275a26f47b4f556cea5fd0900adb621b20c894362634af240ff70bbc801115",
+      "decodedBytes": 8482504,
+      "id": "nature-r62-frontage-shrubs",
+      "sourceSha256": "40275a26f47b4f556cea5fd0900adb621b20c894362634af240ff70bbc801115",
+      "transferBytes": 5377459,
+      "url": "nature/r62-authentic-frontage-shrubs.glb.gz?v=r62source"
     }
   ],
   "replacedShadowAreas": [
