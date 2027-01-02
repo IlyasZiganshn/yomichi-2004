@@ -15014,6 +15014,20 @@
         1
       ],
       "yaw": 0
+    },
+    {
+      "landmark": "Surveyed low roadside frontages of seven residential gardens",
+      "model": "r61-roadside-frontage",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
     }
   ],
   "models": [
@@ -16451,6 +16465,14 @@
       "sourceSha256": "97f4c072f581dcf45090d36a4861f76e5ae628f3cf13be1e3631fcdaf36c1ad7",
       "transferBytes": 367186,
       "url": "../../imports/nature/r58-juvenile-cabbages.glb.gz?v=r58source"
+    },
+    {
+      "adaptedSourceSha256": "c7c3223c799f73ea0b746d7c29b938dffc28f6fb7f9316481d5ac148be2c6192",
+      "decodedBytes": 819524,
+      "id": "r61-roadside-frontage",
+      "sourceSha256": "c7c3223c799f73ea0b746d7c29b938dffc28f6fb7f9316481d5ac148be2c6192",
+      "transferBytes": 116909,
+      "url": "../../imports/architecture/r61-roadside-frontage.glb.gz?v=r61source"
     }
   ],
   "replacedShadowAreas": [

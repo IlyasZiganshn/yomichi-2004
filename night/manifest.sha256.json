@@ -1,5 +1,5 @@
 {
-  "build": "Yomichi 2004 R60 exact all-mode source draft, continuous source bed specular weights; physical fields deliberately stale",
+  "build": "Yomichi 2004 R61 exact all-mode source draft, source surveyed roadside garden frontages; physical fields deliberately stale",
   "entry": "index.html",
   "files": {
     ".nojekyll": {
@@ -7,8 +7,12 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "CREDITS.txt": {
-      "bytes": 19820,
-      "sha256": "d2f0b7de0c549f623471e5bfb1633bdfe99d567ca4c80bbac3d4ec0e6eb9c085"
+      "bytes": 20106,
+      "sha256": "17586ccfc1cbff73b639163e4ce7ea206a9a833907bdae1d4d4cb4df75308916"
+    },
+    "R61-SOURCE-DIAGNOSTIC.txt": {
+      "bytes": 249,
+      "sha256": "b365d86f053709f056bf1c2e3775aa9ee6aab638c180093af939a27952b31c35"
     },
     "SKY-SOURCES.md": {
       "bytes": 5679,
@@ -1187,8 +1191,8 @@
       "sha256": "7e1cd7c3254bd2d40c89db37c2e923089ff272879f6d3ceffabf4bfaf1eb3490"
     },
     "imports/placements.json": {
-      "bytes": 391964,
-      "sha256": "e1ff8206fdad195f94846b8077d3910853a11b222d188abf45f56e5db8bddfad"
+      "bytes": 392598,
+      "sha256": "add7a01c19dd60c2eb3923fc5a28ca18529b3cff06a844898513342915d24e1c"
     },
     "imports/texture-fallback/03579cbecf3f11b1b2050d109301e64345d5dc3c71caebe22e71698ea152cc05.bin": {
       "bytes": 4181085,
@@ -2009,6 +2013,10 @@
       "imports/architecture/r36-north-parcel-boundaries.glb.gz": {
         "bytes": 311433,
         "sha256": "b84b2034eece3a27ea82cab40b12fe636c84b8f8c8871ed3809c3699bf76825f"
+      },
+      "imports/architecture/r61-roadside-frontage.glb.gz": {
+        "bytes": 116909,
+        "sha256": "7aefaf081618d190e80d7775445aa183453bc8589331fb2d6abd7c443b0940ff"
       },
       "imports/architecture/residential-parcel-edges.glb.gz": {
         "bytes": 451908,
