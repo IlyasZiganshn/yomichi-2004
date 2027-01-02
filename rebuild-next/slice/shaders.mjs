@@ -212,7 +212,7 @@ void main(){vec4 bc=texture(baseTex,uvAt(0))*baseFactor*C;float coverage=1.;
  if(hasNormal==1){vec2 tc=uvAt(2);vec3 q=texture(normalTex,tc).rgb*2.-1.;q.xy*=material.z;n=bump(n,P,tc,normalize(q));}
  float rough=clamp(material.x*mr.g,.045,1.),metal=clamp(material.y*mr.b,0.,1.),ao=mix(1.,texture(aoTex,uvAt(3)).r,material.w),sw=specWeight<0.?mr.a:specWeight;
 #ifdef CANDIDATE_LIGHT
-  if(hdrMode==3&&candidateMode==2&&alphaMode==2&&exactGlass.x>0.){outColor=sourceGlassRadiance(P,gn,n,rough,exactGlass);return;}
+  if(hdrMode==3&&alphaMode==2&&exactGlass.x>0.){outColor=sourceGlassRadiance(P,gn,n,rough,exactGlass);return;}
   if(hdrMode==2&&candidateMode==2&&alphaMode==2&&measuredThin.x>1.){outColor=thinRadiance(P,gn,n,rough,measuredThin.x,measuredThin.y);return;}
 #endif
  vec3 E=emission*texture(emTex,uvAt(4)).rgb;vec3 L=unlit==1?bc.rgb+E:materialLight(bc.rgb,rough,metal,f0,sw,n,gn,P,ao)+E;
