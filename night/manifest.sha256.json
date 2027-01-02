@@ -1,5 +1,5 @@
 {
-  "build": "Yomichi 2004 R51 exact all-mode source draft, 54 physical north facade canopies; physical fields deliberately stale",
+  "build": "Yomichi 2004 R52 exact all-mode source draft, scanned late-century horizontal cladding on five north buildings; physical fields deliberately stale",
   "entry": "index.html",
   "files": {
     ".nojekyll": {
@@ -7,8 +7,8 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "CREDITS.txt": {
-      "bytes": 16110,
-      "sha256": "0a48b1e9d024d4e759d344b05f92bcea9f30f047c2517105c34b39cdb1e2d440"
+      "bytes": 16582,
+      "sha256": "61f3a03e9d6a442810bbb451e273b750de22a70c5f61c4240dcae8bdc92526eb"
     },
     "SKY-SOURCES.md": {
       "bytes": 5679,
@@ -1187,8 +1187,8 @@
       "sha256": "7e1cd7c3254bd2d40c89db37c2e923089ff272879f6d3ceffabf4bfaf1eb3490"
     },
     "imports/placements.json": {
-      "bytes": 390596,
-      "sha256": "51cf65420d5d7306b76f6e125ce355eb65f82d452f0337f4cd08448d562b5365"
+      "bytes": 390594,
+      "sha256": "e412de26513fd1ed59e558a015701858c5a5fde8c1747b62ef033f0f8e5db239"
     },
     "imports/texture-fallback/03579cbecf3f11b1b2050d109301e64345d5dc3c71caebe22e71698ea152cc05.bin": {
       "bytes": 4181085,
@@ -1846,6 +1846,10 @@
         "bytes": 4159547,
         "sha256": "db63805df4693a435ba168417d3102faed04289d6f75bb66cb50940575cd337a"
       },
+      "imports/architecture/horizon-north-r52-siding.glb.gz": {
+        "bytes": 4242416,
+        "sha256": "2e6b10e982dddc30f5f50a41a358d70701f43a90989404c2a87519ffa1a9c1bb"
+      },
       "imports/architecture/horizon-southeast-r16.glb.gz": {
         "bytes": 1154848,
         "sha256": "117f3ea98a25352d3c2856b54de20e3b223b92e113dff0824e924bc27aff47b7"
@@ -2130,6 +2134,10 @@
         "bytes": 750939,
         "sha256": "2c435c341707709fbbf8a4dbbaa5ed32a7f3a50c48ed0a5ef33d9121a51f62ed"
       },
+      "imports/facade-model-maps/3451115ccaf3283f472ac98d661cec5026bab1f1c5a34ba6cec9a09270fdaad6.jpg": {
+        "bytes": 454352,
+        "sha256": "3451115ccaf3283f472ac98d661cec5026bab1f1c5a34ba6cec9a09270fdaad6"
+      },
       "imports/facade-model-maps/34f222768e255adcc3edf0baabdeba98a42a22c31a553f6ef48cabf0523f5c09.jpg": {
         "bytes": 596010,
         "sha256": "34f222768e255adcc3edf0baabdeba98a42a22c31a553f6ef48cabf0523f5c09"
@@ -2286,9 +2294,17 @@
         "bytes": 1933295,
         "sha256": "afca647993053684697e9390291d8f1244aaa193e34e5fd714532fb475ef28b5"
       },
+      "imports/facade-model-maps/b284af8fb0d4997c85f172902fcf0a0fa337249f63af1dd9c8f71cb5838df89e.jpg": {
+        "bytes": 454374,
+        "sha256": "b284af8fb0d4997c85f172902fcf0a0fa337249f63af1dd9c8f71cb5838df89e"
+      },
       "imports/facade-model-maps/b49f5e914e063aae9f552c9ea5580a88e5008820d1e6ca7e1f3f7e99296122c7.jpg": {
         "bytes": 386185,
         "sha256": "b49f5e914e063aae9f552c9ea5580a88e5008820d1e6ca7e1f3f7e99296122c7"
+      },
+      "imports/facade-model-maps/bdab42092ee8c68c07ed526a047e577e4697d80b3927fdb034db287bbe1d5723.jpg": {
+        "bytes": 835495,
+        "sha256": "bdab42092ee8c68c07ed526a047e577e4697d80b3927fdb034db287bbe1d5723"
       },
       "imports/facade-model-maps/bdd284d48b12c1a35ae18e1964a3761c9bdbeb85b79c8641cb5251bd0c17e862.jpg": {
         "bytes": 724060,
