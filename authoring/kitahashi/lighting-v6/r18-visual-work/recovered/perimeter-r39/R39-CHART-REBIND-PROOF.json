@@ -1,0 +1,8 @@
+{
+  "scope": "All 136239 source R34 exact facade receivers retained positions and both normals in expanded R39 source; packed face IDs rebound to actual new geometry. Transport must be remeasured.",
+  "oldSHA256": "5d3d53e8d992fc284a5501989be2735b179c17bd73ebf8cf6045f5f142856218",
+  "newSHA256": "07c19f137e80ddde80b509097515c24bcd6875346289019ce5d34aa23ff7a204",
+  "samePositionsAndNormals": true,
+  "changedFaceIds": 136239,
+  "sourceInputDigest": "0fa6225eb62222f1d5f3706e81aaa51edf4973c5eef4f526e3f6aa9c3307b655"
+}
