@@ -1,0 +1,107 @@
+{
+  "results": [
+    {
+      "mode": "day",
+      "bootSeconds": 29.86152083900015,
+      "walkMetres": 3.1108169999999604,
+      "options": [
+        {
+          "value": "day",
+          "label": "\u0414\u0435\u043d\u044c \u00b7 14:30"
+        },
+        {
+          "value": "evening",
+          "label": "\u0417\u0430\u043a\u0430\u0442 \u00b7 18:20"
+        },
+        {
+          "value": "night",
+          "label": "\u041d\u043e\u0447\u044c \u00b7 22:00"
+        }
+      ],
+      "GL": {
+        "error": 0,
+        "lost": false
+      },
+      "audio": 47,
+      "url": "http://127.0.0.1:42425/"
+    },
+    {
+      "mode": "evening",
+      "bootSeconds": 37.720514671000274,
+      "walkMetres": 2.995160999999969,
+      "options": [
+        {
+          "value": "day",
+          "label": "\u0414\u0435\u043d\u044c \u00b7 14:30"
+        },
+        {
+          "value": "evening",
+          "label": "\u0417\u0430\u043a\u0430\u0442 \u00b7 18:20"
+        },
+        {
+          "value": "night",
+          "label": "\u041d\u043e\u0447\u044c \u00b7 22:00"
+        }
+      ],
+      "GL": {
+        "error": 0,
+        "lost": false
+      },
+      "audio": 47,
+      "url": "http://127.0.0.1:42425/evening/"
+    },
+    {
+      "mode": "night",
+      "bootSeconds": 34.85704260999955,
+      "walkMetres": 3.3549390000000616,
+      "options": [
+        {
+          "value": "day",
+          "label": "\u0414\u0435\u043d\u044c \u00b7 14:30"
+        },
+        {
+          "value": "evening",
+          "label": "\u0417\u0430\u043a\u0430\u0442 \u00b7 18:20"
+        },
+        {
+          "value": "night",
+          "label": "\u041d\u043e\u0447\u044c \u00b7 22:00"
+        }
+      ],
+      "GL": {
+        "error": 0,
+        "lost": false
+      },
+      "audio": 47,
+      "url": "http://127.0.0.1:42425/night/"
+    },
+    {
+      "mode": "day",
+      "bootSeconds": 33.805984292001085,
+      "walkMetres": 2.8668780000000798,
+      "options": [
+        {
+          "value": "day",
+          "label": "\u0414\u0435\u043d\u044c \u00b7 14:30"
+        },
+        {
+          "value": "evening",
+          "label": "\u0417\u0430\u043a\u0430\u0442 \u00b7 18:20"
+        },
+        {
+          "value": "night",
+          "label": "\u041d\u043e\u0447\u044c \u00b7 22:00"
+        }
+      ],
+      "GL": {
+        "error": 0,
+        "lost": false
+      },
+      "audio": 47,
+      "url": "http://127.0.0.1:42425/"
+    }
+  ],
+  "errors": [],
+  "httpErrors": [],
+  "scope": "Exact candidate ordinary UI with normal Start, W, Escape, settings and lighting select/apply. No diagnostic pose, no forced page changes."
+}

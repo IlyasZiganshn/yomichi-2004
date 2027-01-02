@@ -1,0 +1,157 @@
+{
+  "canonicalURL": "https://ilyasziganshn.github.io/yomichi-2004/",
+  "candidateCommit": "a37e41b6e3523c599aa6370b32ae1c649ed1c7c6",
+  "expectedRootManifestSHA256": "109a40b1a0cdbfd1142d7c60e847cca7e8a2fadccc662d649109d94a6917c20d",
+  "actualChecked": 21,
+  "exact": 21,
+  "mismatches": [],
+  "all": [
+    {
+      "path": "available-lighting-profiles.json",
+      "status": 200,
+      "bytes": 9366,
+      "sha256": "9e9460878921c90c5abf2ab893f24cce3f7e0fdf5d45cd88d671da77f97d430a",
+      "exact": true
+    },
+    {
+      "path": "contact-atlas.mjs",
+      "status": 200,
+      "bytes": 4931,
+      "sha256": "fe70ae4a2124094146bdd262fa83f91ae7b1e73d427a880dece03a8519185f50",
+      "exact": true
+    },
+    {
+      "path": "evening/contact-atlas.mjs",
+      "status": 200,
+      "bytes": 4931,
+      "sha256": "fe70ae4a2124094146bdd262fa83f91ae7b1e73d427a880dece03a8519185f50",
+      "exact": true
+    },
+    {
+      "path": "evening/imports/contact-atlas.bin.gz",
+      "status": 200,
+      "bytes": 913530,
+      "sha256": "2d2700bb9c2e35d14f71a71065ba64729071fd416626d376d56d05993a72c1d9",
+      "exact": true
+    },
+    {
+      "path": "evening/imports/contact-atlas.json",
+      "status": 200,
+      "bytes": 20665,
+      "sha256": "86e64f7db945ecaf6240f1c13fb8bc905f426c821c811339429c98e23238af74",
+      "exact": true
+    },
+    {
+      "path": "evening/imports/placements.json",
+      "status": 200,
+      "bytes": 156597,
+      "sha256": "0d5edc0649d1e10ec8198aa488c788eadec3182b6074d9bcee3aa49ee72dc7a9",
+      "exact": true
+    },
+    {
+      "path": "evening/imports-render.mjs",
+      "status": 200,
+      "bytes": 36550,
+      "sha256": "8e3048662e3ad2c39058fd6e3ed21621b33405f93b0c4e3636e2e5654d0da03a",
+      "exact": true
+    },
+    {
+      "path": "evening/index.html",
+      "status": 200,
+      "bytes": 14523,
+      "sha256": "9fd385cf72355e41655beabd0ca34614a85243a025c288310974a6408444fcc1",
+      "exact": true
+    },
+    {
+      "path": "evening/main.js",
+      "status": 200,
+      "bytes": 20894,
+      "sha256": "9357617a9a7883e3f3beb5b09dfd90597d775ada771c7cb4ecb6a7ea951912da",
+      "exact": true
+    },
+    {
+      "path": "evening/manifest.sha256.json",
+      "status": 200,
+      "bytes": 119849,
+      "sha256": "ee4d3fd92b074697541ed513401d211debea3459c0401f81ed72d492d4838dbe",
+      "exact": true
+    },
+    {
+      "path": "evening/render.js",
+      "status": 200,
+      "bytes": 28127,
+      "sha256": "7bb39165bbe7ad6a63c6527cd6b798e1dad23eaf8ad3749028a74d7639de7982",
+      "exact": true
+    },
+    {
+      "path": "imports/architecture/horizon-southwest-r29-chart.glb.gz",
+      "status": 200,
+      "bytes": 1925890,
+      "sha256": "db4b5d848098e628d89c5329f7a76ca8c179aa2888a155fb78bab4f7669a2430",
+      "exact": true
+    },
+    {
+      "path": "imports/architecture/horizon-west-r29-chart.glb.gz",
+      "status": 200,
+      "bytes": 3699067,
+      "sha256": "48853f63403ad487b4b89ead1fedf4bbde0ead6dc22627524faac20ecbcff01a",
+      "exact": true
+    },
+    {
+      "path": "imports/contact-atlas.bin.gz",
+      "status": 200,
+      "bytes": 829726,
+      "sha256": "7d033ff4d1b3450915a60d50ed01a9b43e15c7a05b8782831d13ff92410b0c06",
+      "exact": true
+    },
+    {
+      "path": "imports/contact-atlas.json",
+      "status": 200,
+      "bytes": 20663,
+      "sha256": "c708f89adac367454d4f95fd7402a7a607016a650b1cbe6549e2fb80c1d27024",
+      "exact": true
+    },
+    {
+      "path": "imports/placements.json",
+      "status": 200,
+      "bytes": 155631,
+      "sha256": "d8831b5405ec2fa0fc88b977354e2e1b0540a5ee3cbcf99ddf64829fce910aeb",
+      "exact": true
+    },
+    {
+      "path": "imports-render.mjs",
+      "status": 200,
+      "bytes": 36481,
+      "sha256": "d01cf0d0c746307de3d048d929fa02d9f2f8a8873bad4e66fce275a3ad862191",
+      "exact": true
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "bytes": 14522,
+      "sha256": "97c5215509192c0379ee1fd361e150977db9cb67d9508ce6b5c22b86216ffb59",
+      "exact": true
+    },
+    {
+      "path": "main.js",
+      "status": 200,
+      "bytes": 20893,
+      "sha256": "032df29e21b93d9c220a28866c7106e1952882757a4d9499e71d2a21dd37938f",
+      "exact": true
+    },
+    {
+      "path": "manifest.sha256.json",
+      "status": 200,
+      "bytes": 251347,
+      "sha256": "109a40b1a0cdbfd1142d7c60e847cca7e8a2fadccc662d649109d94a6917c20d",
+      "exact": true
+    },
+    {
+      "path": "render.js",
+      "status": 200,
+      "bytes": 30322,
+      "sha256": "03aa14c76d99c6ce3fb687c84148649d5547e432953c5a185edbaab89dff776c",
+      "exact": true
+    }
+  ]
+}

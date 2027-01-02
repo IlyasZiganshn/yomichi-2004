@@ -1,0 +1,40 @@
+{
+  "scope": "Public R29 stable scoped day/evening surface physical sampling, night R28 byte-exact",
+  "canonicalURL": "https://ilyasziganshn.github.io/yomichi-2004/",
+  "releaseCommit": "a37e41b6e3523c599aa6370b32ae1c649ed1c7c6",
+  "rootManifestSHA256": "109a40b1a0cdbfd1142d7c60e847cca7e8a2fadccc662d649109d94a6917c20d",
+  "checkedHTTPS": 21,
+  "candidate": {
+    "scope": "R29 stable partial improvement candidate. Day/evening 31 geometrically exact facade charts, adaptive additional rays after targeted outlier validation; 5/105 physically unverified texels preserve previous SH fallback. Night retains all exact R28 bytes, including legacy original models. Night new chart experimental rejected due actual visible checkerboard and mode-specific variance gates. Not final; no release until actual visual and corrected ordinary QA.",
+    "nightFilesByteExact": 419,
+    "nightManifestSHA256": "4ede04bfa66cebde6330ca5aeca247740c4b321e14b22240b2770a75792ee613",
+    "rootManifestSHA256": "109a40b1a0cdbfd1142d7c60e847cca7e8a2fadccc662d649109d94a6917c20d",
+    "changedPaths": 21,
+    "dayMeasuredTexels": 136234,
+    "eveningMeasuredTexels": 136134
+  },
+  "windowsEndurance": {
+    "glError": 0,
+    "seconds": 600.078,
+    "distanceMetres": 780.511994171341,
+    "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "playing": true,
+    "contextLoss": [],
+    "pageErrors": [],
+    "httpErrors": [],
+    "simulationWalkSeconds": 399.27780000005674,
+    "audioReady": 47,
+    "audioExpected": 47
+  },
+  "goalCount": 358,
+  "selectorModeSequence": [
+    "day",
+    "evening",
+    "night",
+    "day"
+  ],
+  "selectorErrors": [],
+  "windowsStartupRun": 53228332680,
+  "windowsEnduranceRun": 53228332731,
+  "notVerified": "User Acer / physical iPhone; afterlight parity not achieved"
+}
