@@ -608,6 +608,63 @@
       "effectiveLuminanceCdM2": 1601.2809245608687,
       "operating": true,
       "reason": "Three actual globes, each 3400lm-class 80W mercury fluorescent lamp at 65% globe transmission"
+    },
+    {
+      "modelId": "municipal-pole-r45-fluorescent",
+      "materialName": "R45 20W fluorescent source diffuser",
+      "sourceMaterialSHA256": "f2f23fd37b54c42449b7077c8ded685d72209d04c4aff2ad98ee3ba4aa03a9b1",
+      "originalEmissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "originalEmissiveStrength": 1,
+      "emissionRGB": [
+        0.18535303035984868,
+        0.12678210780712715,
+        0.07912362327450534
+      ],
+      "sourceAreaM2PerInstance": [
+        0.1938035718735162,
+        0.1938035718735162,
+        0.1938035718735162,
+        0.1938035718735162,
+        0.1938035718735162,
+        0.1938035718735162,
+        0.1938035718735162,
+        0.1938035718735162,
+        0.1938035718735162,
+        0.1938035718735162
+      ],
+      "sourceEmitterComponentsPerInstance": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "sourceEmitterTrianglesPerInstance": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "estimatedFluxLmPerInstance": 749.0,
+      "temperatureK": 4200,
+      "effectiveLuminanceCdM2": 1230.1842656814272,
+      "operating": true,
+      "reason": "Existing source half-cylinder lens of each of ten R40 northern poles only. Period 20W fluorescent 1070lm nominal with conservative 70% diffuser output. Operates after dusk; no added point source."
     }
   ],
   "emissiveCalibration": "Approximate specified luminous flux on exact visible source diffuser/lamps only. Lambertian radiance Φ/(π*A), CCT chromaticity approximated; no local site measurement, no added point fill. Override RGB is in original day radiance units; apply profile radianceScale exactly once."

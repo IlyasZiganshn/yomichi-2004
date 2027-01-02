@@ -100,3 +100,5 @@ R40 source overhead utility poles and line spans; R41 physical roof tile profile
 R43 source replacement of closed eave cylinders with 36 open thin-shell gutter sections, using previously credited material images; six MASK leaf cards trimmed only where physically crossing gutters. Physical lighting is deliberately stale in this source draft.
 
 R44 source: 27 irregular rooted ground-cover garden beds, reusing existing licensed CC0 Ground003 and sparse_grass textures at measured 2m UV scale. No new raster assets. Lighting source draft deliberately stale.
+
+R45 source: existing ten northern pole luminaire lenses split into a physical opaque emitting material; exact source geometry, no added point fill. Period 20W fluorescent 1070lm nominal (Toshiba FL20SF-A), conservative 70% diffuser estimate; night only. Full physical recomputation pending.

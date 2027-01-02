@@ -1,5 +1,5 @@
 {
-  "build": "Yomichi 2004 R44 exact all-mode source draft, root soil and sparse vegetation transitions; physical fields deliberately stale",
+  "build": "Yomichi 2004 R45 exact all-mode source draft, ten exact north luminaire diffusers and night emission source; physical fields deliberately stale",
   "entry": "index.html",
   "files": {
     ".nojekyll": {
@@ -7,8 +7,8 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "CREDITS.txt": {
-      "bytes": 13654,
-      "sha256": "d36956b659a90a50e0a0a37701ddadd080d114d6f1ee562d6317f1f87f43a8e5"
+      "bytes": 13946,
+      "sha256": "4344e640708eaf4f3fba1a54e7615d22dce549855208e113b8e7120a3a1a8c28"
     },
     "SKY-SOURCES.md": {
       "bytes": 5679,
@@ -1191,8 +1191,8 @@
       "sha256": "7e1cd7c3254bd2d40c89db37c2e923089ff272879f6d3ceffabf4bfaf1eb3490"
     },
     "imports/placements.json": {
-      "bytes": 231853,
-      "sha256": "cfd766a51e914d2707a7c90d46ef178fc862176ed9a3b9e5aed274114191c3ca"
+      "bytes": 232346,
+      "sha256": "0b59479ecebc4e35c7b815ccee186e983c0fe52f5a43532ab3444891a3a9f7c0"
     },
     "imports/texture-fallback/03579cbecf3f11b1b2050d109301e64345d5dc3c71caebe22e71698ea152cc05.bin": {
       "bytes": 4181085,
@@ -2421,6 +2421,10 @@
       "imports/infra/kosen-concrete-curb-returns.glb.gz": {
         "bytes": 1060472,
         "sha256": "85b3eb8d7a0dd6ef670db4fe86fe6c5f89274b2f198a44916e95686a0ffeffa8"
+      },
+      "imports/infra/municipal-pole-r45-fluorescent.glb.gz": {
+        "bytes": 36930,
+        "sha256": "cae4361497da490b4b90934927c180bdc774ebc1060b41d4469f15fd0dacc85a"
       },
       "imports/infra/r40-north-utility-wires.glb.gz": {
         "bytes": 83697,

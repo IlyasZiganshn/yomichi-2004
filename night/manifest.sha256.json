@@ -1,5 +1,5 @@
 {
-  "build": "Yomichi 2004 R44 exact all-mode source draft, root soil and sparse vegetation transitions; physical fields deliberately stale",
+  "build": "Yomichi 2004 R45 exact all-mode source draft, ten exact north luminaire diffusers and night emission source; physical fields deliberately stale",
   "entry": "index.html",
   "files": {
     ".nojekyll": {
@@ -7,8 +7,8 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "CREDITS.txt": {
-      "bytes": 13659,
-      "sha256": "e2770f579a1cb3d86fd04d555dc3ab58f8cd99eda355f76dec10668ced3606f9"
+      "bytes": 13951,
+      "sha256": "418da974aceab8e6fa126b520fc316235e75b79bb732d032eee08c4604827797"
     },
     "SKY-SOURCES.md": {
       "bytes": 5679,
@@ -1187,8 +1187,8 @@
       "sha256": "7e1cd7c3254bd2d40c89db37c2e923089ff272879f6d3ceffabf4bfaf1eb3490"
     },
     "imports/placements.json": {
-      "bytes": 231853,
-      "sha256": "59a05ca6d0c60161a5524a4546b6cd9ce7233add9e632d83ff2684091407e667"
+      "bytes": 232346,
+      "sha256": "b655855f4d3d7dc02e5e540f80b39fef1e6bba69262a4fe5aeb11e4e461b10a8"
     },
     "imports/texture-fallback/03579cbecf3f11b1b2050d109301e64345d5dc3c71caebe22e71698ea152cc05.bin": {
       "bytes": 4181085,
@@ -1247,8 +1247,8 @@
       "sha256": "15bdaffcd9380ae358a644619b61406b7be20b2dd5a3871a624d679dc94cdfbf"
     },
     "lighting-profile.json": {
-      "bytes": 17678,
-      "sha256": "1a655d354044a934429a0019b04a0c1f78650a5a9c0abde89c76006a2e7d8f7e"
+      "bytes": 19153,
+      "sha256": "4cdbf6cbf0219c5d8f3dd9595631ddec26aef8c14873edb22e5361e23ec56dd6"
     },
     "lighting-profile.mjs": {
       "bytes": 13099,
@@ -2429,6 +2429,10 @@
       "imports/infra/kosen-concrete-curb-returns.glb.gz": {
         "bytes": 1060472,
         "sha256": "85b3eb8d7a0dd6ef670db4fe86fe6c5f89274b2f198a44916e95686a0ffeffa8"
+      },
+      "imports/infra/municipal-pole-r45-fluorescent.glb.gz": {
+        "bytes": 36930,
+        "sha256": "cae4361497da490b4b90934927c180bdc774ebc1060b41d4469f15fd0dacc85a"
       },
       "imports/infra/r40-north-utility-wires.glb.gz": {
         "bytes": 83697,
