@@ -1,4 +1,4 @@
-name: R34 combined measured source physical daylight evening night and sunlight
+name: R39 expanded northern physical daylight evening night and finite sunlight
 on:
   push:
     branches: [qa/r28-physical-linux]
@@ -7,7 +7,7 @@ permissions:
   contents: write
 env:
   OPENBLAS_NUM_THREADS: '1'
-  SOURCE: 4ea28b9c38a76ccc3008835aa05220f56a45d4b0
+  SOURCE: f9f78dc7e425dbc2f39d18fd8b75f06f5cc2d70a
 jobs:
   physical:
     name: Physical ${{ matrix.mode }}
@@ -22,7 +22,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 4ea28b9c38a76ccc3008835aa05220f56a45d4b0
+          ref: f9f78dc7e425dbc2f39d18fd8b75f06f5cc2d70a
           path: r28-architecture
           fetch-depth: 1
       - uses: actions/setup-python@v5
@@ -35,14 +35,23 @@ jobs:
           curl -fLsS https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/c4bd0e7e814d07d99a4d8fca732432550f42b264/recovered/frontage-r28/R28-reproducible-bake-tools-v2.tar.gz -o tools.tar.gz
           echo 'bce549c76d5b20fa857d2c4f6532e9c2f49921d9369a578158c1e9ca684e6b27  tools.tar.gz' | sha256sum -c -
           tar xzf tools.tar.gz
+          mkdir -p r39-patch
+          curl -fLsS https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/61b55d46e21c52064fecfe7e0cc4d011dbed0ea0/authoring/kitahashi/lighting-v6/r18-visual-work/recovered/perimeter-r39/R39-physical-source-tools-and-probes.tar.gz -o patch.tar.gz
+          echo '270eb0cd6fbf92e83fe8c11755f35419411b47d50a71310627b905f52b5298f7  patch.tar.gz' | sha256sum -c -
+          tar xzf patch.tar.gz -C r39-patch
+          cp r39-patch/mixed_bsdf.inc r28-bake-tools/src/authoring/kitahashi/native/mixed_bsdf.inc
+          cp r39-patch/production-r39.py r28-bake-tools/production.py
+          cp r39-patch/install_manifest-r39.py r28-bake-tools/install_manifest.py
+          cp r39-patch/finish_direct-r39.py r28-bake-tools/finish_direct.py
+          cp r39-patch/mixed_north_ground.cpp r28-bake-tools/src/authoring/kitahashi/native/mixed_north_ground.cpp
           python -m pip install numpy scipy pillow
           g++ -O3 -std=c++17 -pthread r28-bake-tools/src/authoring/kitahashi/native/district_probes.cpp -o r28-bake-tools/district-probes
           g++ -O3 -std=c++17 -pthread r28-bake-tools/src/authoring/kitahashi/contact-atlas/chart_samples.cpp -o r28-bake-tools/chart-samples
-      - name: Source-exact 236 site four-bounce transport and contact charts
+      - name: Source-exact 252 site four-bounce transport and contact charts
         shell: bash
         run: |
           set -euo pipefail
-          python -u r28-bake-tools/production.py r28-architecture "$MODE" "r28-bake/$MODE" --threads 4 --spp 128 --points-reference r25-bake/day/points-receipt.json | tee "r28-bake/$MODE-trace.log"
+          python -u r28-bake-tools/production.py r28-architecture "$MODE" "r28-bake/$MODE" --threads 4 --spp 128 --points-reference r39-patch/R39-PHYSICAL-SOURCE-POINTS.json | tee "r28-bake/$MODE-trace.log"
           python -u r28-bake-tools/contact_rebake.py r28-architecture "$MODE" "r28-bake/$MODE" "r28-bake/contact-$MODE" --threads 4 --spp 256 | tee "r28-bake/$MODE-contact.log"
           python r28-bake-tools/install_manifest.py r28-architecture "$MODE" "r28-bake/$MODE" "r28-bake/contact-$MODE" "r28-bake/$MODE-install.json"
           python frontage-r28/install-gi.py "$MODE"
@@ -55,12 +64,12 @@ jobs:
           from pathlib import Path
           m=os.environ['MODE'];r=Path('r28-architecture');d=Path('r28-bake');root=r/(''if m=='day'else m)
           installed=json.load(open(d/(m+'-installed.json')));p=json.load(open(d/m/'capture-input.json'));q=json.load(open(d/m/'points-receipt.json'));c=json.load(open(root/'imports/contact-atlas.json'));i=json.load(open(root/'imports/irradiance.json'))
-          assert p['triangles']==4475223 and len(q['positions'])==236 and not q['relocations']
+          assert p['triangles']==5096982 and len(q['positions'])==252 and not q['relocations']
           assert p['inputDigest']==installed['newPhysicalInputDigest']==i['inputDigest']==c['inputDigest']
-          if m=='day':assert p['canonicalGeometry']=='1ff7f3d8c359adaedbe7c7366fda34ef1ef92193374566fd7065b116af09a0aa'
+          if m=='day':assert p['canonicalGeometry']=='31466217824fee83c9644d301bee4905c0a7e04651bcee81144f2b132cc61ca1'
           assert c['validTexels']>(1000 if m=='day' else 10000)
           names=['imports/irradiance.json','imports/district-specular.bin.gz','imports/contact-atlas.json','imports/contact-atlas.bin.gz','imports/placements.json','render.js','imports-render.mjs','contact-atlas.mjs','town-field.mjs']
-          out=r/'recovery-proof'/('r34-'+m);out.mkdir(parents=True,exist_ok=True)
+          out=r/'recovery-proof'/('r39-'+m);out.mkdir(parents=True,exist_ok=True)
           for f in [d/(m+'-installed.json'),d/(m+'-install.json'),d/m/'capture-input.json',d/m/'capture-report.json',d/m/'points-receipt.json',d/m/'probe-install-manifest.json',d/('contact-'+m)/'chart-reconstruction-receipt.json',d/('contact-'+m)/'independent-evidence.json',d/('contact-'+m)/'seam-receipt.json']:
             shutil.copyfile(f,out/f.name)
           files=[]
@@ -75,12 +84,12 @@ jobs:
           PY
           git -C r28-architecture config user.name 'Yomichi physical QA'
           git -C r28-architecture config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git -C r28-architecture commit -m "R34 actual $MODE source transport and contact witnesses, not deployed"
-          git -C r28-architecture push origin "HEAD:refs/heads/recovery/r34-physical-$MODE-$GITHUB_RUN_ID"
+          git -C r28-architecture commit -m "R39 actual $MODE source transport and contact witnesses, not deployed"
+          git -C r28-architecture push origin "HEAD:refs/heads/recovery/r39-physical-$MODE-$GITHUB_RUN_ID"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: r34-physical-${{ matrix.mode }}
+          name: r39-physical-${{ matrix.mode }}
           path: r28-output/
           if-no-files-found: warn
   direct:
@@ -90,7 +99,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 4ea28b9c38a76ccc3008835aa05220f56a45d4b0
+          ref: f9f78dc7e425dbc2f39d18fd8b75f06f5cc2d70a
           path: r28-architecture
           fetch-depth: 1
       - uses: actions/setup-python@v5
@@ -103,8 +112,18 @@ jobs:
           curl -fLsS https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/c4bd0e7e814d07d99a4d8fca732432550f42b264/recovered/frontage-r28/R28-reproducible-bake-tools-v2.tar.gz -o tools.tar.gz
           echo 'bce549c76d5b20fa857d2c4f6532e9c2f49921d9369a578158c1e9ca684e6b27  tools.tar.gz' | sha256sum -c -
           tar xzf tools.tar.gz
+          mkdir -p r39-patch
+          curl -fLsS https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/61b55d46e21c52064fecfe7e0cc4d011dbed0ea0/authoring/kitahashi/lighting-v6/r18-visual-work/recovered/perimeter-r39/R39-physical-source-tools-and-probes.tar.gz -o patch.tar.gz
+          echo '270eb0cd6fbf92e83fe8c11755f35419411b47d50a71310627b905f52b5298f7  patch.tar.gz' | sha256sum -c -
+          tar xzf patch.tar.gz -C r39-patch
+          cp r39-patch/mixed_bsdf.inc r28-bake-tools/src/authoring/kitahashi/native/mixed_bsdf.inc
+          cp r39-patch/production-r39.py r28-bake-tools/production.py
+          cp r39-patch/install_manifest-r39.py r28-bake-tools/install_manifest.py
+          cp r39-patch/finish_direct-r39.py r28-bake-tools/finish_direct.py
+          cp r39-patch/mixed_north_ground.cpp r28-bake-tools/src/authoring/kitahashi/native/mixed_north_ground.cpp
           python -m pip install numpy scipy pillow
           g++ -O3 -std=c++17 -pthread r28-bake-tools/src/authoring/kitahashi/native/mixed_ground.cpp -o r28-bake-tools/mixed-ground
+          g++ -O3 -std=c++17 -pthread r28-bake-tools/src/authoring/kitahashi/native/mixed_north_ground.cpp -o r28-bake-tools/mixed-north-ground
       - name: Actual full native and placed direct solar capture
         shell: bash
         run: |
@@ -117,6 +136,9 @@ jobs:
             "$P/mixed-ground" "$cap" "$cap/mixed-ground.raw" 640 1536 32 4 "$cap/moving-native-triangles.txt" > "$cap/counters.log"
             elapsed=$(($(date +%s)-start));base=r28-architecture; [[ "$m" = evening ]] && base="$base/evening"
             python "$P/finish_direct.py" "$cap" "$base" --seconds "$elapsed" --threads 4
+            echo "5eb1f96280d393d2c757e5d3e42a50e1567e480b09668e3a16121c2d7882cf4c  r28-architecture/walk-support-r38-north.bin" | sha256sum -c -
+            "$P/mixed-north-ground" "$cap" "$cap/north-ground.raw" 640 1536 32 4 "$cap/moving-native-triangles.txt" r28-architecture/walk-support-r38-north.bin > "$cap/north-counters.log"
+            python r39-patch/append-north-sun.py "$cap"
           done
       - name: Save exact solar output unique recovery branch only
         shell: bash
@@ -125,10 +147,10 @@ jobs:
           python - <<'PY'
           import os,json,hashlib,shutil,subprocess
           from pathlib import Path
-          r=Path('r28-architecture');out=r/'recovery-proof'/'r34-direct';out.mkdir(parents=True,exist_ok=True);files=[]
+          r=Path('r28-architecture');out=r/'recovery-proof'/'r39-direct';out.mkdir(parents=True,exist_ok=True);files=[]
           for m in ['day','evening']:
             p=Path('r28-bake/direct-'+m);root=r/(''if m=='day'else m)/'imports';d=json.load(open(p/'mixed-ground-report.json'))
-            assert d['productionABI'] and d['lightingProfile']['kind']==m and hashlib.sha256((p/'ground-receivers.bin.gz').read_bytes()).hexdigest()==d['installedAtlasSHA256']
+            assert d['productionABI'] and d['layers']==4 and d['northReceiver']['validReceivers']>50000 and d['lightingProfile']['kind']==m and hashlib.sha256((p/'ground-receivers.bin.gz').read_bytes()).hexdigest()==d['installedAtlasSHA256']
             for f in ['ground-receivers.bin.gz','mixed-ground-report.json']:
               dst=root/f;shutil.copyfile(p/f,dst);b=dst.read_bytes();files.append({'path':str(dst.relative_to(r)),'sha256':hashlib.sha256(b).hexdigest(),'bytes':len(b)})
             shutil.copyfile(p/'capture-input.json',out/(m+'-capture-input.json'));shutil.copyfile(p/'optical-lock.json',out/(m+'-optical-lock.json'))
@@ -141,11 +163,11 @@ jobs:
           PY
           git -C r28-architecture config user.name 'Yomichi physical QA'
           git -C r28-architecture config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git -C r28-architecture commit -m "R34 actual source finite solar day and evening, not deployed"
-          git -C r28-architecture push origin "HEAD:refs/heads/recovery/r34-direct-$GITHUB_RUN_ID"
+          git -C r28-architecture commit -m "R39 actual source finite solar day and evening, not deployed"
+          git -C r28-architecture push origin "HEAD:refs/heads/recovery/r39-direct-$GITHUB_RUN_ID"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: r34-direct
+          name: r39-direct
           path: r28-output/
           if-no-files-found: warn
