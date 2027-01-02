@@ -1,4 +1,4 @@
-name: R29 stable scope adaptive atlas ordinary ten-minute walk
+name: R34 WARP ten-minute actual walk
 on:
   push:
     branches: ['qa/r16-d3d11']
@@ -14,7 +14,7 @@ jobs:
         run: git config --global core.autocrlf false
       - uses: actions/checkout@v4
         with:
-          ref: a37e41b6e3523c599aa6370b32ae1c649ed1c7c6
+          ref: 56ef2e7cd0cddc31b1c6d67b81bd64c1eb0b7b26
           fetch-depth: 1
           persist-credentials: false
       - uses: actions/setup-python@v5
