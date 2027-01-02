@@ -24,7 +24,7 @@ with sync_playwright() as p:
   t0=time.monotonic();visited=[];failure=None
   def pulse(key,frames):
    s=state();page.keyboard.down(key)
-   try:page.wait_for_function('(n)=>AkiSliceQA.state().frames>=n || !AkiSliceQA.state().playing',s['frames']+frames,timeout=60000)
+   try:page.wait_for_function('(n)=>AkiSliceQA.state().frames>=n || !AkiSliceQA.state().playing',arg=s['frames']+frames,timeout=60000)
    finally:page.keyboard.up(key)
   for i,(x,z) in enumerate(route):
    # feedback drives only ordinary key presses; no camera state writes.
