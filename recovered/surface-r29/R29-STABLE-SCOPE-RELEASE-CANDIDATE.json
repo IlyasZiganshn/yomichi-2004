@@ -1,0 +1,14 @@
+{
+  "candidate": "a37e41b6e3523c599aa6370b32ae1c649ed1c7c6",
+  "rootManifestSHA256": "109a40b1a0cdbfd1142d7c60e847cca7e8a2fadccc662d649109d94a6917c20d",
+  "previousLive": "cebd4ae24a0d24343a5768915f26d430b4d7d028",
+  "changedPaths": 21,
+  "nightFilesByteExact": 419,
+  "nightManifestSHA256": "4ede04bfa66cebde6330ca5aeca247740c4b321e14b22240b2770a75792ee613",
+  "dayMeasuredTexels": 136234,
+  "eveningMeasuredTexels": 136134,
+  "qaCommit": "5d41d0021b85e0531dad394805121c1f54d7917c",
+  "startupRun": 53228332680,
+  "enduranceRun": 53228332731,
+  "scope": "Stable candidate only. Actual refined day/evening 5 matched views each; evening visible orange fireflies removed, control exact. Night new field rejected; exact original R28 nighttime files remain. Full QA pending."
+}
