@@ -1,4 +1,4 @@
-name: R54 WARP ten-minute actual walk
+name: R56 WARP ten-minute actual walk
 on:
   push:
     branches: ['qa/r16-d3d11']
@@ -14,7 +14,7 @@ jobs:
         run: git config --global core.autocrlf false
       - uses: actions/checkout@v4
         with:
-          ref: 7581ac7caaccda34023e0852010505ef4378ce31
+          ref: ef33c78e67232d61d227fb3ca066268659e9f43a
           fetch-depth: 1
           persist-credentials: false
       - uses: actions/setup-python@v5
