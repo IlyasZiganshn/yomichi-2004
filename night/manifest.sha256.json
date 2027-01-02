@@ -1,5 +1,5 @@
 {
-  "build": "Yomichi 2004 R43 exact all-mode source draft, open sectional eave gutters; physical fields deliberately stale",
+  "build": "Yomichi 2004 R44 exact all-mode source draft, root soil and sparse vegetation transitions; physical fields deliberately stale",
   "entry": "index.html",
   "files": {
     ".nojekyll": {
@@ -7,8 +7,8 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "CREDITS.txt": {
-      "bytes": 13445,
-      "sha256": "047bd0468e54dd4925aee41289e2fcfbe4864609dfa7bca82d438344cef9b2ca"
+      "bytes": 13659,
+      "sha256": "e2770f579a1cb3d86fd04d555dc3ab58f8cd99eda355f76dec10668ced3606f9"
     },
     "SKY-SOURCES.md": {
       "bytes": 5679,
@@ -1187,8 +1187,8 @@
       "sha256": "7e1cd7c3254bd2d40c89db37c2e923089ff272879f6d3ceffabf4bfaf1eb3490"
     },
     "imports/placements.json": {
-      "bytes": 231857,
-      "sha256": "ad58520749d44276d74b0613f091f2e6f73d8a160420b9c5f21df253f52b3f62"
+      "bytes": 231853,
+      "sha256": "59a05ca6d0c60161a5524a4546b6cd9ce7233add9e632d83ff2684091407e667"
     },
     "imports/texture-fallback/03579cbecf3f11b1b2050d109301e64345d5dc3c71caebe22e71698ea152cc05.bin": {
       "bytes": 4181085,
@@ -2037,6 +2037,10 @@
       "imports/district/r39-native-soil-natural-verges.glb.gz": {
         "bytes": 738235,
         "sha256": "d5cae6aa9d2f7b3e8acaf06e6230a0cd8013db396581ce29ddc368c0c24d6649"
+      },
+      "imports/district/r44-native-soil-plant-beds.glb.gz": {
+        "bytes": 983878,
+        "sha256": "c1660532ee8b008a89b942d5a517c7387dcc0c41b51e215177e2ba37292fed18"
       },
       "imports/district/vending.glb.gz": {
         "bytes": 1635353,
