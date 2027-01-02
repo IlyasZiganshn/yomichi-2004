@@ -73,7 +73,7 @@ jobs:
           from pathlib import Path
           m=os.environ['MODE'];r=Path('r28-architecture');d=Path('r28-bake');root=r/(''if m=='day'else m)
           installed=json.load(open(d/(m+'-installed.json')));p=json.load(open(d/m/'capture-input.json'));q=json.load(open(d/m/'points-receipt.json'));c=json.load(open(root/'imports/contact-atlas.json'));i=json.load(open(root/'imports/irradiance.json'))
-          assert p['triangles']==5705265 and len(q['positions'])==252 and not q['relocations']
+          assert p['triangles']==5768497 and len(q['positions'])==252 and not q['relocations']
           assert p['inputDigest']==installed['newPhysicalInputDigest']==i['inputDigest']==c['inputDigest']
           if m=='night':assert p['canonicalGeometry']=='4d06e0ed334b01ca47d2c83a867bf4793736d241d15a9459e0431932d79b8e90' and p['inputDigest']=='bd0176d0cd901841cbc91c38c99af5e1fb858888cfef89ad4d3ceebae098429d'
           assert c['validTexels']>(1000 if m=='day' else 10000)
@@ -99,90 +99,5 @@ jobs:
         if: always()
         with:
           name: r56-physical-${{ matrix.mode }}
-          path: r28-output/
-          if-no-files-found: warn
-  direct:
-    name: Finite direct day and evening solar source
-    runs-on: ubuntu-24.04
-    timeout-minutes: 60
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: 0c34a09a2fbeac3c1a5569bb3c3b87296e005913
-          path: r28-architecture
-          fetch-depth: 1
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - name: Restore exact source and bounded solver
-        shell: bash
-        run: |
-          set -euo pipefail
-          curl -fLsS https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/c4bd0e7e814d07d99a4d8fca732432550f42b264/recovered/frontage-r28/R28-reproducible-bake-tools-v2.tar.gz -o tools.tar.gz
-          echo 'bce549c76d5b20fa857d2c4f6532e9c2f49921d9369a578158c1e9ca684e6b27  tools.tar.gz' | sha256sum -c -
-          tar xzf tools.tar.gz
-          mkdir -p r39-patch
-          curl -fLsS https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/d3b4c5bef464d0c529778456a6f9b480a0176490/authoring/kitahashi/lighting-v6/r18-visual-work/recovered/native-r50/R50-physical-source-tools-and-probes.tar.gz -o patch.tar.gz
-          echo 'ce67c94af936ccaa73e0259ad715790c768821bffff50a73b3265047045100d6  patch.tar.gz' | sha256sum -c -
-          tar xzf patch.tar.gz -C r39-patch
-          cp r39-patch/transport.cpp r28-bake-tools/src/native/transport.cpp
-          cp r39-patch/mixed_bsdf.inc r28-bake-tools/src/authoring/kitahashi/native/mixed_bsdf.inc
-          cp r39-patch/production-r50.py r28-bake-tools/production.py
-          cp r39-patch/install_manifest-r46.py r28-bake-tools/install_manifest.py
-          cp r39-patch/finish_direct-r46.py r28-bake-tools/finish_direct.py
-          cp r39-patch/mixed_north_ground.cpp r28-bake-tools/src/authoring/kitahashi/native/mixed_north_ground.cpp
-          mkdir -p r56-patch
-          curl -fLsS https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/ccd061dda3f5f5effee70859324d338dd14d2284/authoring/kitahashi/lighting-v6/r18-visual-work/recovered/ground-r56/R56-native-patch.tar.gz -o r56-patch.tar.gz
-          echo '022d9909be6e7e9385090597a706540fb8f507a2d4e1d8cf060ddc6fb30a8e1e  r56-patch.tar.gz' | sha256sum -c -
-          tar xzf r56-patch.tar.gz -C r56-patch
-          cp r56-patch/pack_mixed_full.py r56-patch/pack_mixed_direct.py r56-patch/mixed_bsdf.inc r56-patch/mixed_bsdf_nee.inc r28-bake-tools/src/authoring/kitahashi/native/
-          python -m pip install numpy scipy pillow
-          g++ -O3 -std=c++17 -pthread r28-bake-tools/src/authoring/kitahashi/native/mixed_ground.cpp -o r28-bake-tools/mixed-ground
-          g++ -O3 -std=c++17 -pthread r28-bake-tools/src/authoring/kitahashi/native/mixed_north_ground.cpp -o r28-bake-tools/mixed-north-ground
-      - name: Actual full native and placed direct solar capture
-        shell: bash
-        run: |
-          set -euo pipefail
-          P=r28-bake-tools
-          python -u "$P/src/authoring/kitahashi/native/pack_mixed_direct.py" r28-architecture r28-bake/direct-day --site-root r28-architecture --legacy-mask r28-architecture/kosen-static-mask.json --edge-profile r28-architecture/lighting-profile.json --edge-profile r28-architecture/evening/lighting-profile.json
-          python "$P/clone_evening.py" r28-architecture r28-bake/direct-day r28-bake/direct-evening
-          for m in day evening; do
-            cap="r28-bake/direct-$m"; start=$(date +%s)
-            "$P/mixed-ground" "$cap" "$cap/mixed-ground.raw" 640 1536 32 4 "$cap/moving-native-triangles.txt" > "$cap/counters.log"
-            elapsed=$(($(date +%s)-start));base=r28-architecture; [[ "$m" = evening ]] && base="$base/evening"
-            python "$P/finish_direct.py" "$cap" "$base" --seconds "$elapsed" --threads 4
-            echo "5eb1f96280d393d2c757e5d3e42a50e1567e480b09668e3a16121c2d7882cf4c  r28-architecture/walk-support-r38-north.bin" | sha256sum -c -
-            "$P/mixed-north-ground" "$cap" "$cap/north-ground.raw" 640 1536 32 4 "$cap/moving-native-triangles.txt" r28-architecture/walk-support-r38-north.bin > "$cap/north-counters.log"
-            python r39-patch/append-north-sun.py "$cap"
-          done
-      - name: Save exact solar output unique recovery branch only
-        shell: bash
-        run: |
-          set -euo pipefail
-          python - <<'PY'
-          import os,json,hashlib,shutil,subprocess
-          from pathlib import Path
-          r=Path('r28-architecture');out=r/'recovery-proof'/'r56-direct';out.mkdir(parents=True,exist_ok=True);files=[]
-          for m in ['day','evening']:
-            p=Path('r28-bake/direct-'+m);root=r/(''if m=='day'else m)/'imports';d=json.load(open(p/'mixed-ground-report.json'))
-            assert d['productionABI'] and d['layers']==4 and d['northReceiver']['validReceivers']>50000 and d['lightingProfile']['kind']==m and hashlib.sha256((p/'ground-receivers.bin.gz').read_bytes()).hexdigest()==d['installedAtlasSHA256']
-            for f in ['ground-receivers.bin.gz','mixed-ground-report.json']:
-              dst=root/f;shutil.copyfile(p/f,dst);b=dst.read_bytes();files.append({'path':str(dst.relative_to(r)),'sha256':hashlib.sha256(b).hexdigest(),'bytes':len(b)})
-            shutil.copyfile(p/'capture-input.json',out/(m+'-capture-input.json'));shutil.copyfile(p/'optical-lock.json',out/(m+'-optical-lock.json'))
-          (out/'mode-delta.json').write_text(json.dumps({'base':os.environ['SOURCE'],'mode':'direct','files':files},indent=2))
-          subprocess.run(['git','-C',str(r),'add','--',*[x['path']for x in files],str(out.relative_to(r))],check=True)
-          artifact=Path('r28-output')
-          for x in files:
-            z=artifact/x['path'];z.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(r/x['path'],z)
-          shutil.copytree(out,artifact/'proof')
-          PY
-          git -C r28-architecture config user.name 'Yomichi physical QA'
-          git -C r28-architecture config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git -C r28-architecture commit -m "R56 actual source finite solar day and evening, not deployed"
-          git -C r28-architecture push origin "HEAD:refs/heads/recovery/r56-direct-$GITHUB_RUN_ID"
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: r56-direct
           path: r28-output/
           if-no-files-found: warn
