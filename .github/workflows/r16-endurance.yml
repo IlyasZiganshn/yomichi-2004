@@ -14,7 +14,7 @@ jobs:
         run: git config --global core.autocrlf false
       - uses: actions/checkout@v4
         with:
-          ref: cebd4ae24a0d24343a5768915f26d430b4d7d028
+          ref: b1dcec6830050b4bfd18e1dd1d90ef2a6eaf2c54
           fetch-depth: 1
           persist-credentials: false
       - uses: actions/setup-python@v5
