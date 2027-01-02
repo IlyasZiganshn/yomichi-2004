@@ -1,4 +1,4 @@
-name: R39 WARP ten-minute actual walk
+name: R39b WARP ten-minute actual walk
 on:
   push:
     branches: ['qa/r16-d3d11']
@@ -14,7 +14,7 @@ jobs:
         run: git config --global core.autocrlf false
       - uses: actions/checkout@v4
         with:
-          ref: 9c6e7f943b2d3504f2878fc5152c1e12ae7b8e4d
+          ref: c30423ea32887bc2cc7f7e92bab73effa0e3544e
           fetch-depth: 1
           persist-credentials: false
       - uses: actions/setup-python@v5

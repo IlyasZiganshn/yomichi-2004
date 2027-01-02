@@ -1,4 +1,4 @@
-name: R34-R39 WARP natural night core control
+name: R34-R39b WARP natural night core control
 on:
   push:
     branches: ['qa/r16-d3d11']
@@ -13,8 +13,8 @@ jobs:
         include:
           - label: R34-live
             ref: 56ef2e7cd0cddc31b1c6d67b81bd64c1eb0b7b26
-          - label: R39-physical
-            ref: 9c6e7f943b2d3504f2878fc5152c1e12ae7b8e4d
+          - label: R39b-physical
+            ref: c30423ea32887bc2cc7f7e92bab73effa0e3544e
     runs-on: windows-latest
     timeout-minutes: 18
     steps:
