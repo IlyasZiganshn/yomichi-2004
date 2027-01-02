@@ -1,0 +1,56 @@
+{
+  "evening": {
+    "control-market": {
+      "meanAbsRGB": 0.0,
+      "pixelsGt5": 0,
+      "max": 0.0
+    },
+    "kyoh_data_data75__71": {
+      "meanAbsRGB": 4.225169166666666,
+      "pixelsGt5": 97892,
+      "max": 101.0
+    },
+    "kyoh_data_data80__43": {
+      "meanAbsRGB": 3.7885175,
+      "pixelsGt5": 90001,
+      "max": 200.0
+    },
+    "kyoh_data_data80__68": {
+      "meanAbsRGB": 3.6407966666666667,
+      "pixelsGt5": 82225,
+      "max": 57.0
+    },
+    "west-lane": {
+      "meanAbsRGB": 1.3345883333333333,
+      "pixelsGt5": 47395,
+      "max": 119.0
+    }
+  },
+  "night": {
+    "control-market": {
+      "meanAbsRGB": 0.0,
+      "pixelsGt5": 0,
+      "max": 0.0
+    },
+    "kyoh_data_data75__71": {
+      "meanAbsRGB": 3.618995,
+      "pixelsGt5": 113717,
+      "max": 108.0
+    },
+    "kyoh_data_data80__43": {
+      "meanAbsRGB": 2.816479166666667,
+      "pixelsGt5": 86122,
+      "max": 88.0
+    },
+    "kyoh_data_data80__68": {
+      "meanAbsRGB": 2.3069158333333335,
+      "pixelsGt5": 94871,
+      "max": 76.0
+    },
+    "west-lane": {
+      "meanAbsRGB": 0.569695,
+      "pixelsGt5": 35803,
+      "max": 68.0
+    }
+  }
+}
