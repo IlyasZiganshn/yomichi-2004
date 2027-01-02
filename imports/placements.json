@@ -15874,12 +15874,12 @@
       "url": "architecture/horizon-west-r34-material.glb.gz?v=r34source"
     },
     {
-      "adaptedSourceSha256": "3137f488ff3a7ad864bb0959a075fa42f5d16c75e732025210f92880b4282590",
-      "decodedBytes": 32182604,
+      "adaptedSourceSha256": "bf0d03f3ce8e1c804e2d6b67f72a3851d4758931bca19d567383b2bf8fa4ac8b",
+      "decodedBytes": 33889492,
       "id": "horizon-north",
-      "sourceSha256": "3137f488ff3a7ad864bb0959a075fa42f5d16c75e732025210f92880b4282590",
-      "transferBytes": 3942142,
-      "url": "architecture/horizon-north-r43-open-gutters.glb.gz?v=r43source"
+      "sourceSha256": "bf0d03f3ce8e1c804e2d6b67f72a3851d4758931bca19d567383b2bf8fa4ac8b",
+      "transferBytes": 4159547,
+      "url": "architecture/horizon-north-r51-canopies.glb.gz?v=r51source"
     },
     {
       "adaptedSourceSha256": "84c4d4753174bf3d4b31820e3b497c1a5e9dde608387ff10a37802ae4a74cbd4",

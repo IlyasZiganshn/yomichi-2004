@@ -1,5 +1,5 @@
 {
-  "build": "Yomichi 2004 R50 exact all-mode source draft, two source-supported Japanese woodland groups; physical fields deliberately stale",
+  "build": "Yomichi 2004 R51 exact all-mode source draft, 54 physical north facade canopies; physical fields deliberately stale",
   "entry": "index.html",
   "files": {
     ".nojekyll": {
@@ -7,8 +7,8 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "CREDITS.txt": {
-      "bytes": 15649,
-      "sha256": "a5e7d930e5272ed8faf9768acd4bac92ea14ebde961a5af34a729749555e5c12"
+      "bytes": 16105,
+      "sha256": "c3c1aa7eed9b90a53190b304f3dc2ae8494fac3b3971326722271a33d7274707"
     },
     "SKY-SOURCES.md": {
       "bytes": 5679,
@@ -1191,8 +1191,8 @@
       "sha256": "7e1cd7c3254bd2d40c89db37c2e923089ff272879f6d3ceffabf4bfaf1eb3490"
     },
     "imports/placements.json": {
-      "bytes": 390600,
-      "sha256": "dc60bf1484ce9f7c8b1740ea5f7899c7aa066ad8a8e2b7be70b4dadb723fa080"
+      "bytes": 390596,
+      "sha256": "40a5b0fc4cec997f47fcd9c828066acd0934005f667c0a47d3e20576373adfea"
     },
     "imports/texture-fallback/03579cbecf3f11b1b2050d109301e64345d5dc3c71caebe22e71698ea152cc05.bin": {
       "bytes": 4181085,
@@ -1833,6 +1833,10 @@
       "imports/architecture/horizon-north-r43-open-gutters.glb.gz": {
         "bytes": 3942142,
         "sha256": "b0df8af53d262312d57cf269e9f463f00aa896073c291a91e16ded1ade05c749"
+      },
+      "imports/architecture/horizon-north-r51-canopies.glb.gz": {
+        "bytes": 4159547,
+        "sha256": "db63805df4693a435ba168417d3102faed04289d6f75bb66cb50940575cd337a"
       },
       "imports/architecture/horizon-southeast-r16.glb.gz": {
         "bytes": 1154848,
