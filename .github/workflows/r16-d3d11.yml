@@ -1,4 +1,4 @@
-name: R56 WARP ordinary all-mode startup
+name: R59 WARP ordinary all-mode startup
 on:
   push:
     branches: ['qa/r16-d3d11']
@@ -14,13 +14,13 @@ jobs:
       matrix:
         include:
           - label: day
-            ref: ef33c78e67232d61d227fb3ca066268659e9f43a
+            ref: 09775c0f192399f7793d1f1b0f2258c3ad7b0aad
             mode: ''
           - label: evening
-            ref: ef33c78e67232d61d227fb3ca066268659e9f43a
+            ref: 09775c0f192399f7793d1f1b0f2258c3ad7b0aad
             mode: evening/
           - label: night
-            ref: ef33c78e67232d61d227fb3ca066268659e9f43a
+            ref: 09775c0f192399f7793d1f1b0f2258c3ad7b0aad
             mode: night/
     steps:
       - name: Preserve exact published bytes on Windows
