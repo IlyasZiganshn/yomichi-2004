@@ -9,6 +9,10 @@ permissions:
   contents: read
 jobs:
   material-contract:
+    strategy:
+      fail-fast: false
+      matrix:
+        api: [webgl2, webgpu]
     runs-on: windows-latest
     timeout-minutes: 12
     steps:
@@ -21,6 +25,9 @@ jobs:
         with:
           python-version: '3.12'
       - shell: pwsh
+        env:
+          YOMI_GPU_API: ${{ matrix.api }}
+          PYTHONUTF8: '1'
         run: |
           python -m pip install playwright
           python -m playwright install chromium
@@ -28,5 +35,5 @@ jobs:
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: rebuild-p0-gpu-contract
+          name: rebuild-p0-gpu-contract-${{ matrix.api }}
           path: gpu-contract-receipt

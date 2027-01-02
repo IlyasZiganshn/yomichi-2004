@@ -80,9 +80,19 @@ async function webgl(){
  return {...q,status:q.passed&&!err?'PASS':'FAIL',renderer,glError:err};
 }
 async function run(){
- const report=document.querySelector('#report'),button=document.querySelector('#run');button.disabled=true;report.textContent='Выполняется…';
- const safe=async fn=>{try{return await fn()}catch(e){return {status:'FAIL',reason:String(e)}}};
- const g=await safe(webgpu),l=await safe(webgl);const result={scope:'real GPU contract comparison only, not playable renderer',webgpu:g,webgl2:l};
+ const report=document.querySelector('#report'),button=document.querySelector('#run');
+ button.disabled=true;report.textContent='Выполняется…';
+ const api=new URLSearchParams(location.search).get('api');
+ const safe=async (name,fn)=>{
+  let timer;
+  try {return await Promise.race([fn(),new Promise(resolve=>{timer=setTimeout(()=>resolve({status:'BLOCKED',reason:name+' did not respond within 25 s'}),25000)})]);}
+  catch(e){return {status:'FAIL',reason:String(e)}}finally{clearTimeout(timer);}
+ };
+ const result={scope:'real GPU contract comparison only, not playable renderer',requested:api||'both'};
+ // Do not block GLSL evidence behind an unavailable or stalled WebGPU adapter.
+ if(api!=='webgpu'){result.webgl2=await safe('WebGL2',webgl);report.textContent=JSON.stringify(result,null,2);}
+ if(api!=='webgl2'){result.webgpu=await safe('WebGPU',webgpu);report.textContent=JSON.stringify(result,null,2);}
  window.yomichiGpuContract=result;report.textContent=JSON.stringify(result,null,2);button.disabled=false;
 }
 document.querySelector('#run').addEventListener('click',run);
+window.yomichiDiagnosticReady=true;
