@@ -49,6 +49,11 @@ def stage(site,art,packer,solver_src,out):
      from thin_glass import calibrate
      a=4;ior=1.5;tau=calibrate(base['baseColorFactor'][3],ior)
 """%meta[0]['glbSHA256']
+ # The pinned packer reused the material-name list for road texture filenames.
+ # This did not change transport data, but destroyed the material identity audit.
+ road_decl=";names=['surface0-color.webp','surface1-color.webp','surface0-nrough.webp','surface1-nrough.webp','civil-field.webp']"
+ require(s.count(road_decl)==1 and s.count('  for nm in names:')==1,'pinned material name shadowing changed')
+ s=s.replace(road_decl,road_decl.replace(';names=',';road_names=')).replace('  for nm in names:','  for nm in road_names:')
  packer.write_text(s.replace(old,inject+old))
  s=solver_src.read_text();require(s.count('kMixedFaceLimit=6000000')==1 and s.count('budget>1536*MiB')==1,'pinned native allocation guard changed')
  solver_src.write_text(s.replace('kMixedFaceLimit=6000000','kMixedFaceLimit=6100000').replace('explicit 6.0M','explicit 6.1M').replace('budget>1536*MiB','budget>1664*MiB').replace('bounded 1536 MiB','bounded 1664 MiB'))
@@ -62,14 +67,16 @@ def capture(cap,solver,reference,out):
  require(info['explicitLegacyMask']['sha256']==source['capturedMaskSHA256'],'physical mask hash mismatch')
  # Verify optical sidecar actual candidate curved material classified as thin glass,
  # and the exact new fixture emission, not legacy opaque/BLEND or invented ambient.
- mat=(cap/'optical-materials.bin').read_bytes();names=info['materialNames'];i=names.index('hinata-art-candidate:curved glass');j=names.index('hinata-room-candidate:daylight fluorescent glass')
+ mat=(cap/'optical-materials.bin').read_bytes();names=info['materialNames'];require(len(names)==info['materials']==struct.unpack_from('<I',mat,4)[0],'material name table ABI mismatch');i=names.index('hinata-art-candidate:curved glass');j=names.index('hinata-room-candidate:daylight fluorescent glass')
  g=struct.unpack_from('<6i16f',mat,16+248*i);l=struct.unpack_from('<6i16f',mat,16+248*j);require(g[0]==4 and g[1]==1 and abs(g[17]-1.5)<1e-6 and g[-1]>0,'optical curved sheet material mismatch')
  require(np.allclose(l[10:13],[1.8,1.728,1.494],atol=1e-5),'actual fixture emission missing')
+ write(out/'optical-material-audit.json',{'materialCount':len(names),'curvedSheetIndex':i,'curvedSheetABI':list(g),'fixtureIndex':j,'fixtureABI':list(l),'captureInputSHA256':sha((cap/'capture-input.json').read_bytes()),'opticalLockSHA256':sha((cap/'optical-lock.json').read_bytes())})
+ shutil.copyfile(cap/'capture-input.json',out/'capture-input.json');shutil.copyfile(cap/'optical-lock.json',out/'optical-lock.json')
  pts=[q for q in load(reference)['positions'] if -14<=q[0]<=14 and -45<=q[2]<=23];require(len(pts)==53,'source external probes changed')
  interior=[[x,y,z] for x in (4.25,5.0,7.05) for y in (.45,1.35,2.1) for z in (-9.,-7.05,-5.)]
  pts+=interior;pt=cap/'hinata-points.txt';pt.write_text(''.join(' '.join(map(str,q))+'\n'for q in pts));scout=cap/'hinata.scout'
  run([solver,'--scout',cap/'mixed.f32',cap,cap/'capture-sky.bin',pt,scout,cap/'moving-native-triangles.txt'])
- s=np.loadtxt(scout).reshape(-1,3);require(len(s)==len(pts),'scout count mismatch')
+ s=np.loadtxt(scout).reshape(-1,3);write(out/'scout-receipt.json',{'positions':pts,'scout':s.tolist()});require(len(s)==len(pts),'scout count mismatch')
  # Allow enclosed rooms; reject near-solid positions. External sites retain old gate.
  require(np.all((s[:53,0]>.40)&(s[:53,1]<.28)) and np.all((s[53:,0]>.26)&(s[53:,1]<.26)),'source or indoor scout found a blocked probe')
  raw=cap/'hinata-radiance.f32';start=time.monotonic();run([solver,cap/'mixed.f32',cap,cap/'capture-sky.bin',pt,raw,64,32,128,4,cap/'moving-native-triangles.txt']);seconds=time.monotonic()-start
