@@ -10,7 +10,7 @@ deliberately not split, and cannot receive baked terrain data.
 """
 from __future__ import annotations
 import argparse,collections,gzip,json,math,struct
-from pathlib import Path
+from pathlib import Path,PurePosixPath
 import numpy as np
 from compile_world import require,digest,canonical,glb_document,matrix,IDENTITY,safe_path
 
@@ -26,8 +26,11 @@ def accessor(doc,blob,idx,ctype,dim):
     require(isinstance(n,int) and n>0 and stride>=size and start>=0 and start+(n-1)*stride+size<=v.get('byteOffset',0)+v['byteLength']<=len(blob),'Invalid terrain accessor extent')
     return np.ndarray((n,size),dtype=np.uint8,buffer=blob,offset=start,strides=(stride,1)).copy()
 
+def source_model_path(url):
+    return str(PurePosixPath('imports')/safe_path(url.split('?')[0]))
+
 def read_model(root,manifest,row,instance):
-    p=str(Path('imports')/safe_path(row['url'].split('?')[0]))
+    p=source_model_path(row['url'])
     require(p in manifest['files'],'Unmanifested source terrain')
     packed=(root/p).read_bytes();rec=manifest['files'][p]
     require(len(packed)==row['transferBytes']==rec['bytes'] and digest(packed)==rec['sha256'],'Source terrain transfer mismatch')

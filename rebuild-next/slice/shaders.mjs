@@ -1,0 +1,40 @@
+const H='#version 300 es\nprecision highp float;precision highp int;\n';
+export const meshVertex=H+`layout(location=0)in vec3 pos;layout(location=1)in vec3 norm;layout(location=2)in vec2 u0;layout(location=3)in vec2 u1;layout(location=4)in vec4 color;uniform mat4 model,vp;uniform mat3 normalM;out vec3 P,N;out vec2 U0,U1;out vec4 C;void main(){vec4 p=model*vec4(pos,1.);P=p.xyz;N=normalize(normalM*norm);U0=u0;U1=u1;C=color;gl_Position=vp*p;}`;
+export const terrainVertex=H+`layout(location=0)in vec3 pos;layout(location=1)in vec3 norm;layout(location=2)in vec2 u0;uniform mat4 vp;out vec3 P,N;out vec2 U0,U1;out vec4 C;void main(){P=pos;N=norm;U0=u0;U1=u0;C=vec4(1.);gl_Position=vp*vec4(pos,1.);}`;
+const pbr=`
+uniform mat4 lightVP;uniform vec3 eye,sunDir,sunE,skySH[9];uniform sampler2D shadowMap;uniform float shadowRes,exposure;uniform int depthPass;
+const float PI=3.141592653589793;
+vec3 lin(vec3 c){return mix(c/12.92,pow(max((c+.055)/1.055,vec3(0.)),vec3(2.4)),step(vec3(.04045),c));}
+vec3 display(vec3 c){c=max(c*exposure,vec3(0.));c=c/(1.+c);return mix(12.92*c,1.055*pow(c,vec3(1./2.4))-.055,step(vec3(.0031308),c));}
+vec3 irradianceSky(vec3 n){float x=n.x,y=n.y,z=n.z;return max(vec3(0.),.2820947918*skySH[0]+.4886025119*(y*skySH[1]+z*skySH[2]+x*skySH[3])+1.0925484306*(x*y*skySH[4]+y*z*skySH[5]+x*z*skySH[7])+.3153915653*(3.*z*z-1.)*skySH[6]+.5462742153*(x*x-y*y)*skySH[8]);}
+float solarVisibility(vec3 p,vec3 n){vec4 l=lightVP*vec4(p+n*.012,1.);vec3 q=l.xyz/l.w*.5+.5;if(any(lessThan(q,vec3(0.)))||any(greaterThan(q,vec3(1.))))return 1.;float b=.00013+.0004*(1.-max(dot(n,sunDir),0.)),s=0.;for(int y=-1;y<=1;y++)for(int x=-1;x<=1;x++){float d=texture(shadowMap,q.xy+vec2(x,y)/shadowRes).r;s+=float(q.z-b<=d);}return s/9.;}
+vec3 materialLight(vec3 c,float rough,float metal,float f0,float specWeight,vec3 n,vec3 p,float ao){
+ vec3 v=normalize(eye-p),l=sunDir;if(dot(n,v)<0.)n=-n;float nv=max(dot(n,v),.0001),nl=max(dot(n,l),0.);vec3 hh=v+l;vec3 h=length(hh)>.0001?normalize(hh):n;
+ float nh=clamp(dot(n,h),0.,1.),vh=clamp(dot(v,h),0.,1.);float r=clamp(rough,.045,1.),a=r*r,a2=a*a,d=(1.-nh*nh)+a2*nh*nh;
+ float D=a2/(PI*d*d),vis=.5/max(1e-10,nl*sqrt(nv*nv*(1.-a2)+a2)+nv*sqrt(nl*nl*(1.-a2)+a2));
+ vec3 F0=mix(vec3(f0),c,metal)*specWeight,F=F0+(vec3(1.)-F0)*pow(1.-vh,5.);
+ vec3 direct=((1.-F)*(1.-metal)*c/PI+D*vis*F)*sunE*nl*solarVisibility(p,n);
+ // Unoccluded directional sky convolution only; AO is source material, not fabricated GI.
+ return direct+irradianceSky(n)*(1.-F0)*(1.-metal)*c/PI*ao;
+}
+vec3 bump(vec3 n,vec3 p,vec2 uv,vec3 nm){vec3 dx=dFdx(p),dy=dFdy(p);vec2 du=dFdx(uv),dv=dFdy(uv);float det=du.x*dv.y-du.y*dv.x;vec3 T=dx*dv.y-dy*du.y;T-=n*dot(n,T);if(abs(det)<1e-8||dot(T,T)<1e-10)return n;T=normalize(T)*sign(det);vec3 B=normalize(cross(n,T))*sign(det);return normalize(T*nm.x+B*nm.y+n*nm.z);}
+`;
+export const meshFragment=H+`in vec3 P,N;in vec2 U0,U1;in vec4 C;out vec4 outColor;
+uniform sampler2D baseTex,mrTex,normalTex,aoTex,emTex;uniform vec4 baseFactor;uniform vec4 material;uniform vec3 emission;uniform float f0,specWeight,alphaCut;uniform int alphaMode,hasNormal,unlit;uniform mat3 uvTx[5];uniform int uvSet[5];
+`+pbr+`
+vec2 uvAt(int i){return (uvTx[i]*vec3(uvSet[i]==0?U0:U1,1.)).xy;}
+void main(){vec4 bc=texture(baseTex,uvAt(0))*baseFactor*C;if(alphaMode==1&&bc.a<alphaCut)discard;if(depthPass==1){if(alphaMode==2)discard;outColor=vec4(1.);return;}
+ vec4 mr=texture(mrTex,uvAt(1));vec3 n=normalize(N);if(dot(n,eye-P)<0.)n=-n;
+ if(hasNormal==1){vec2 tc=uvAt(2);vec3 q=texture(normalTex,tc).rgb*2.-1.;q.xy*=material.z;n=bump(n,P,tc,normalize(q));}
+ float rough=clamp(material.x*mr.g,.045,1.),metal=clamp(material.y*mr.b,0.,1.),ao=mix(1.,texture(aoTex,uvAt(3)).r,material.w),sw=specWeight<0.?mr.a:specWeight;
+ vec3 E=emission*texture(emTex,uvAt(4)).rgb;vec3 L=unlit==1?bc.rgb+E:materialLight(bc.rgb,rough,metal,f0,sw,n,P,ao)+E;
+ outColor=vec4(display(L),alphaMode==2?bc.a:1.);
+}`;
+export const nativeVertex=H+`layout(location=0)in vec3 pos;layout(location=1)in vec4 normFlag;layout(location=2)in vec2 u0;layout(location=3)in vec4 rgbTile;uniform mat4 vp;out vec3 P,N,C;out vec2 U;flat out int kind,tile;void main(){P=pos;N=normalize(normFlag.xyz);C=rgbTile.rgb;U=u0;kind=int(round(normFlag.w*127.));tile=int(round(rgbTile.a*255.));gl_Position=vp*vec4(pos,1.);}`;
+export const nativeFragment=H+`in vec3 P,N,C;in vec2 U;flat in int kind,tile;out vec4 outColor;uniform highp sampler2DArray colorTex,surfaceTex;uniform vec3 averageColor[24];uniform int transparentPass;`+pbr+`void main(){vec4 tx=texture(colorTex,vec3(U,float(tile)));if(kind==2&&tile>=8&&tx.a<.5)discard;if((transparentPass==0&&kind==1)||(transparentPass==1&&kind!=1))discard;if(depthPass==1){if(kind==1)discard;outColor=vec4(1.);return;}
+vec3 q=texture(surfaceTex,vec3(U,float(tile))).rgb;vec3 c=lin(clamp(tile>=14&&tile<=19?tx.rgb:C*(tile==0?vec3(1.):tx.rgb/max(averageColor[tile],vec3(.1))),.008,1.));vec3 n=normalize(N);if(dot(n,eye-P)<0.)n=-n;
+if(tile!=0){vec2 xy=(q.rg*2.-1.)*.64;n=bump(n,P,U,vec3(xy,sqrt(max(.02,1.-dot(xy,xy)))));}
+vec3 L=materialLight(c,kind==1?.10:(kind==4?.37:clamp(q.b,.32,.98)),kind==4?.8:0.,.038,1.,n,P,1.);
+outColor=vec4(display(L),kind==1?.15:1.);}`;
+export const skyVertex=H+`out vec2 uv;void main(){vec2 p=vec2(float((gl_VertexID<<1)&2),float(gl_VertexID&2));uv=p;gl_Position=vec4(p*2.-1.,0.,1.);}`;
+export const skyFragment=H+`in vec2 uv;uniform sampler2D skyTex;uniform vec3 fw,rightDir,upDir;uniform float tanHalf,aspect,exposure;out vec4 c;void main(){vec2 k=uv*2.-1.;vec3 d=normalize(fw+rightDir*k.x*tanHalf*aspect+upDir*k.y*tanHalf);vec2 t=vec2(fract(atan(d.z,d.x)*.1591549431+1.),clamp(d.y,0.,1.));vec3 a=max(textureLod(skyTex,t,0.).rgb*exposure,vec3(0.));a=a/(1.+a);c=vec4(mix(12.92*a,1.055*pow(a,vec3(1./2.4))-.055,step(vec3(.0031308),a)),1.);}`;

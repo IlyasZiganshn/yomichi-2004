@@ -1,0 +1,34 @@
+import {openSlice} from './renderer.mjs';
+import {makeLegacyColliderIndex} from '../collision-cell.mjs';
+const canvas=document.querySelector('#world'),cover=document.querySelector('#cover'),start=document.querySelector('#start'),status=document.querySelector('#status'),hud=document.querySelector('#hud');
+const c={x:-.28,y:1.605,z:14.15,yaw:.035,pitch:.051};let renderer=null,index=null,playing=false,previous=0,walking=0,frames=0,request=0,dirty=false;const keys=new Set(),qa=new URLSearchParams(location.search).get('qa')==='1';
+const resize=()=>{const q=new URLSearchParams(location.search);const w=Math.min(innerWidth,Number(q.get('width'))||1280),h=Math.round(w*innerHeight/innerWidth);if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h;dirty=true;}};
+resize();addEventListener('resize',()=>{resize();if(renderer&&!playing)renderer.draw(c)});
+const blocked=(x,z)=>!renderer||x<renderer.catalog.walkBoundsXZ[0]||z<renderer.catalog.walkBoundsXZ[1]||x>renderer.catalog.walkBoundsXZ[2]||z>renderer.catalog.walkBoundsXZ[3]||index.blocked(x,z);
+function step(dt){
+ const f=(keys.has('KeyW')?1:0)-(keys.has('KeyS')?1:0),s=(keys.has('KeyD')?1:0)-(keys.has('KeyA')?1:0);
+ c.yaw+=((keys.has('ArrowRight')?1:0)-(keys.has('ArrowLeft')?1:0))*dt*1.5;c.pitch=Math.max(-1.2,Math.min(1.2,c.pitch+((keys.has('ArrowUp')?1:0)-(keys.has('ArrowDown')?1:0))*dt));
+ let dx=(f*Math.sin(c.yaw)+s*Math.cos(c.yaw)),dz=(-f*Math.cos(c.yaw)+s*Math.sin(c.yaw)),len=Math.hypot(dx,dz);
+ if(len){let v=(keys.has('ShiftLeft')?3.3:1.8)*dt/len;dx*=v;dz*=v;const x=c.x,z=c.z;const steps=Math.max(1,Math.ceil(Math.hypot(dx,dz)/.08));for(let i=0;i<steps;i++){if(!blocked(c.x+dx/steps,c.z))c.x+=dx/steps;if(!blocked(c.x,c.z+dz/steps))c.z+=dz/steps;}walking+=Math.hypot(c.x-x,c.z-z);}
+}
+function frame(t){
+ if(!playing)return;
+ // This baseline is not a frame-rate benchmark. Clamp motion time so a
+ // software-raster stall cannot tunnel through source boxes.
+ let dt=previous?Math.min(.12,(t-previous)/1000):0;previous=t;
+ try{step(dt);renderer.draw(c);frames++;request=requestAnimationFrame(frame)}catch(e){pause();status.textContent='Ошибка отрисовки: '+e.message;console.error(e)}
+}
+function pause(){playing=false;keys.clear();cancelAnimationFrame(request);cover.hidden=false;hud.hidden=true;start.textContent='Продолжить прогулку';if(document.pointerLockElement===canvas)document.exitPointerLock()}
+start.onclick=()=>{if(!renderer||playing)return;playing=true;previous=0;cover.hidden=true;hud.hidden=false;keys.clear();canvas.focus();if(!qa)try{canvas.requestPointerLock()?.catch(()=>{});}catch{}request=requestAnimationFrame(frame)};
+addEventListener('keydown',e=>{if(e.code==='Escape'&&playing){pause();return}if(playing){keys.add(e.code);if(/^(Key[WASD]|Arrow|Space)/.test(e.code))e.preventDefault()}});
+addEventListener('keyup',e=>keys.delete(e.code));addEventListener('blur',()=>{keys.clear()});
+canvas.addEventListener('click',()=>{if(playing&&!qa&&!document.pointerLockElement)canvas.requestPointerLock()?.catch(()=>{})});
+document.addEventListener('mousemove',e=>{if(playing&&document.pointerLockElement===canvas){c.yaw+=e.movementX*.0022;c.pitch=Math.max(-1.2,Math.min(1.2,c.pitch-e.movementY*.0022))}});
+canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();pause();start.disabled=true;status.textContent='Потерян графический контекст'});
+// Ordinary inputs, state observability only; no teleport or synthetic frames.
+if(qa)window.AkiSliceQA={state:()=>({...c,playing,walking,frames,ready:!!renderer,stats:renderer?.stats()}),blocked};
+try{
+ renderer=await openSlice(canvas,s=>status.textContent=s);index=makeLegacyColliderIndex(renderer.world.solids);renderer.draw(c);
+ const q=renderer.stats();if(q.glError||q.contextLost)throw Error('WebGL error at startup '+q.glError);
+ status.textContent='Улица загружена. Внутренняя проверка прямого света.';start.disabled=false;
+}catch(e){renderer=null;status.textContent='Не удалось открыть срез: '+e.message;console.error(e)}
