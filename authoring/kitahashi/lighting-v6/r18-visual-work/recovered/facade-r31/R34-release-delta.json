@@ -1,0 +1,386 @@
+[
+  {
+    "bytes": 11808,
+    "gitBlobSHA1": "8f28594f53806137bd17813252c064ff28098d7f",
+    "path": "CREDITS.txt",
+    "sha256": "6d6292088914b8c02ba6b046ca22771947d1f3f1c7e826b45afe1795ef70d9bc"
+  },
+  {
+    "bytes": 9104,
+    "gitBlobSHA1": "c89996d0f7f99ee8ec8ccfe461547eab4773e859",
+    "path": "available-lighting-profiles.json",
+    "sha256": "421fcd42ea6e783e1d4c022e672dd5bc9cc326a6c8059ccda83399d82088cf2c"
+  },
+  {
+    "bytes": 4931,
+    "gitBlobSHA1": "c4c778004e3b051d328a294045866f37eafc37d6",
+    "path": "contact-atlas.mjs",
+    "sha256": "584e30249728a88365606ae65a7823b38911944a507e34414ba24a34fea75601"
+  },
+  {
+    "bytes": 12202,
+    "gitBlobSHA1": "3943b2979aa772a9e9cfb341f18fe0a144d9c12a",
+    "path": "evening/CREDITS.txt",
+    "sha256": "18e5fe3cd5a5a07049cba027972bda46e87891215a8f0f14b3c12fce94a2cd70"
+  },
+  {
+    "bytes": 4931,
+    "gitBlobSHA1": "c4c778004e3b051d328a294045866f37eafc37d6",
+    "path": "evening/contact-atlas.mjs",
+    "sha256": "584e30249728a88365606ae65a7823b38911944a507e34414ba24a34fea75601"
+  },
+  {
+    "bytes": 914385,
+    "gitBlobSHA1": "06e4d3f92b41847ccec806c299f58eac5bc7ff7d",
+    "path": "evening/imports/contact-atlas.bin.gz",
+    "sha256": "00c3081d52bb740b9df6b7342f9d4940f0a1837464e2e2be4c2bfc86f492f6f3"
+  },
+  {
+    "bytes": 20665,
+    "gitBlobSHA1": "b51461e2822cdc4216f4c0719b863cf2b2399f05",
+    "path": "evening/imports/contact-atlas.json",
+    "sha256": "504e6fd677587393a3beffe0a61c3e08bdb8ae21a2d1ed25a05cc01b972812ab"
+  },
+  {
+    "bytes": 3987612,
+    "gitBlobSHA1": "bbbc98e8688af4c4aae402e5a8de2a490ef53489",
+    "path": "evening/imports/district-specular.bin.gz",
+    "sha256": "7725591f821a2c86819be78c83b30c53c972d68f20d15db5d95e82e1670b3ab7"
+  },
+  {
+    "bytes": 357739,
+    "gitBlobSHA1": "6020b6e8c918831bc314ab376d392f649224af32",
+    "path": "evening/imports/ground-receivers.bin.gz",
+    "sha256": "04cf7cabbf24660fb3eca7d62da929db56d4539b11f97190f53dff61a18a0b85"
+  },
+  {
+    "bytes": 64428,
+    "gitBlobSHA1": "7b999b1325c82f010d6b91c099f9cf7e36fb0ce5",
+    "path": "evening/imports/irradiance.json",
+    "sha256": "baee76cee7f4a2cefac3727b22cb49dca4e85d2c72a28cd96133ac90d6840d01"
+  },
+  {
+    "bytes": 78280,
+    "gitBlobSHA1": "d410930e83023c0c819a4dc5631128cf3dd9536d",
+    "path": "evening/imports/mixed-ground-report.json",
+    "sha256": "809c06d678c239947c375ca52fc1932ed0e9fd2a705043f0766b063bcec2893e"
+  },
+  {
+    "bytes": 161868,
+    "gitBlobSHA1": "23f97f34efd92f3ede5bb30fb9af13aaf14cab8e",
+    "path": "evening/imports/placements.json",
+    "sha256": "7ef1fee8b0d0570a4b8abb8740dec02faf6a10bb6729d3419d38d250864bab8c"
+  },
+  {
+    "bytes": 36558,
+    "gitBlobSHA1": "600db082e8499e696adab619170413d5eed47e08",
+    "path": "evening/imports-render.mjs",
+    "sha256": "2c19d489d8e5858ec298913de195ff81bd596269c5c55d04fa2155d5e9ac6604"
+  },
+  {
+    "bytes": 14523,
+    "gitBlobSHA1": "f22a3336ff76eb28eb5a8f6e814e12a2de20bebb",
+    "path": "evening/index.html",
+    "sha256": "69f8fbc2ac5f58664af65ec61b460f7ddfd41ce71db66290bc38cc18793dfa18"
+  },
+  {
+    "bytes": 20894,
+    "gitBlobSHA1": "7d9f209366b84a145e9e54db35acdd0831b92174",
+    "path": "evening/main.js",
+    "sha256": "c66e067ac87d44f50f4dfceb84d8c69a4ec06d1c3f237be83edb5aa5cb71199f"
+  },
+  {
+    "bytes": 122441,
+    "gitBlobSHA1": "90cfef54b00457afa1b346fd2b2908fa530c2ce4",
+    "path": "evening/manifest.sha256.json",
+    "sha256": "44507c08bcec6ae30a92ae870da468a482ad908144b1e0e3359af43b2abe3dcd"
+  },
+  {
+    "bytes": 28131,
+    "gitBlobSHA1": "eadb048807aa5f3d44c92230f38f1b38fff1d544",
+    "path": "evening/render.js",
+    "sha256": "4445802eb0538790275cd3163f2f5a5b0fdb0cdeba6b990c0d0127c7724faea4"
+  },
+  {
+    "bytes": 9869,
+    "gitBlobSHA1": "9848131d9bbdabab8bfdd40dea12c8b310442587",
+    "path": "evening/town-field.mjs",
+    "sha256": "782040d061f97265b78ccba6885988fe02488f74f57f7934c954b2826dfbe00a"
+  },
+  {
+    "bytes": 1228669,
+    "gitBlobSHA1": "8e3258c611eeb59cd38fd25e714af7db6968ee24",
+    "path": "imports/architecture/horizon-north-r34-material.glb.gz",
+    "sha256": "06dbf81958cb462a05692f8891e8cf1f69960a22ea7b1f69442c3ce1eddb5a1f"
+  },
+  {
+    "bytes": 1177449,
+    "gitBlobSHA1": "06b87ed79eef5674af22ecb44a5059ee8b83d659",
+    "path": "imports/architecture/horizon-southeast-r34-material.glb.gz",
+    "sha256": "5fa0ed14a3e9853564eb9b51eb605a56163399214dc233ffa7d713eaa64f7851"
+  },
+  {
+    "bytes": 1927012,
+    "gitBlobSHA1": "806e070a513d700eb4611f41f43755ab9e61c03d",
+    "path": "imports/architecture/horizon-southwest-r34-chart.glb.gz",
+    "sha256": "a2567c35b6303edb38a1105282f33881fd49064098e83e7dd7370039733f7eb1"
+  },
+  {
+    "bytes": 1927517,
+    "gitBlobSHA1": "005982e4caa5b6a6d120333fa8ecd310316e8276",
+    "path": "imports/architecture/horizon-southwest-r34-material.glb.gz",
+    "sha256": "4a6aa3179e856e1b80b9133959378ba8b4d29445ca41c338c312b400530013cf"
+  },
+  {
+    "bytes": 3718850,
+    "gitBlobSHA1": "ffda99f06ca8386c36d58f4269c83de27e293204",
+    "path": "imports/architecture/horizon-west-r34-chart.glb.gz",
+    "sha256": "a22a9c79082d4f35a717f349ffb537a1cb5000c703b515c6063ed699135feabb"
+  },
+  {
+    "bytes": 3706558,
+    "gitBlobSHA1": "8265285cab0b975ebfb887c04cb26aba7dd1bc5d",
+    "path": "imports/architecture/horizon-west-r34-material.glb.gz",
+    "sha256": "bcf2fdb8eabfdc9ac37f10392acf37842d845f2e520db1742d649f09fb0ac8b2"
+  },
+  {
+    "bytes": 832674,
+    "gitBlobSHA1": "2e681b9c41fde6494cea8a75d66c606dc1155592",
+    "path": "imports/contact-atlas.bin.gz",
+    "sha256": "f35736a399243dd5af252a09bcc4d0961d89b4d1f900413d4150a43527a315d3"
+  },
+  {
+    "bytes": 20663,
+    "gitBlobSHA1": "14d1c47af4e2a5b2fc84aaa5712c584dc2b84d03",
+    "path": "imports/contact-atlas.json",
+    "sha256": "4256dd9c11f7abd5f11461725b3f537568be9573404aebba40a7156173526643"
+  },
+  {
+    "bytes": 25526,
+    "gitBlobSHA1": "db5122737baa6f3596dd6131c4dbf5db8a05e269",
+    "path": "imports/credits/R34-SOURCE-PROVENANCE.json",
+    "sha256": "1d0df492aada7d647a53167131bb6754dddef58f87e162c6e18939d14af24069"
+  },
+  {
+    "bytes": 415700,
+    "gitBlobSHA1": "97fc8f54c9fc2d32bee5f493ef9689af88c0c4d3",
+    "path": "imports/district/r32-native-soil-entrances.glb.gz",
+    "sha256": "6d14cfe643f9b3712a94a9c6f0b4a4c2a03cebd535eb3628e3a15c98d7f3d3e5"
+  },
+  {
+    "bytes": 4177020,
+    "gitBlobSHA1": "64aa1e8e11626653b7dfd0b1e293d211e550cf9d",
+    "path": "imports/district-specular.bin.gz",
+    "sha256": "a8d34e8b8742815a67b8b75497fc463851937c51db07c2314c846af3c33196cf"
+  },
+  {
+    "bytes": 155198,
+    "gitBlobSHA1": "1dc28b9066ac9dbffb88a4ac93a3ee74bb5829cd",
+    "path": "imports/facade-model-maps/0464853147811dd6dcf9f286ca3753fb63fa654d081ae708070fbf0fd4614d97.jpg",
+    "sha256": "0464853147811dd6dcf9f286ca3753fb63fa654d081ae708070fbf0fd4614d97"
+  },
+  {
+    "bytes": 365311,
+    "gitBlobSHA1": "5cd4e039d210701f9775f24b716c545728f7641d",
+    "path": "imports/facade-model-maps/397efc771fe5a53e1e59fd108ca2b1a0e416db4f58e7d3cccfb176ff88163d6c.jpg",
+    "sha256": "397efc771fe5a53e1e59fd108ca2b1a0e416db4f58e7d3cccfb176ff88163d6c"
+  },
+  {
+    "bytes": 415128,
+    "gitBlobSHA1": "f14da99d88480f638971d89369aabb141a07b7ee",
+    "path": "imports/facade-model-maps/5835a5b18c602a303c496712ed1838ab89de981c494f3f41e0ce5c33768ac926.jpg",
+    "sha256": "5835a5b18c602a303c496712ed1838ab89de981c494f3f41e0ce5c33768ac926"
+  },
+  {
+    "bytes": 393105,
+    "gitBlobSHA1": "124f5695ac7ab030b97d1c0eec09ee95522a50b0",
+    "path": "imports/facade-model-maps/5c02615cfb2d9aa9ae08078fd115dada94813ed966859c0a9247ce4b54277a7c.jpg",
+    "sha256": "5c02615cfb2d9aa9ae08078fd115dada94813ed966859c0a9247ce4b54277a7c"
+  },
+  {
+    "bytes": 157419,
+    "gitBlobSHA1": "e85f944681853a4db3ad7a42feb7bc723ed671c7",
+    "path": "imports/facade-model-maps/5e570e57d688b016b217b9e8e0592f9a8b3364406e22bf6cd775da990452bdb6.jpg",
+    "sha256": "5e570e57d688b016b217b9e8e0592f9a8b3364406e22bf6cd775da990452bdb6"
+  },
+  {
+    "bytes": 445444,
+    "gitBlobSHA1": "1d08034b52e25f876ba59b75541d04c5136bf608",
+    "path": "imports/facade-model-maps/6526af03421975c7012b789b3e2fde88200f624ed15583fceeab075a44af61ca.jpg",
+    "sha256": "6526af03421975c7012b789b3e2fde88200f624ed15583fceeab075a44af61ca"
+  },
+  {
+    "bytes": 455225,
+    "gitBlobSHA1": "ac30cb01d14a3be3054e592f1642dbd7fe66ef78",
+    "path": "imports/facade-model-maps/be8062bb32cde0b99d931e4b3379ef79e210cc6252adba8ce0bfb65ca46ccde1.jpg",
+    "sha256": "be8062bb32cde0b99d931e4b3379ef79e210cc6252adba8ce0bfb65ca46ccde1"
+  },
+  {
+    "bytes": 228279,
+    "gitBlobSHA1": "b99aaa2779674f6d9c24f1f977344705a64bbbb4",
+    "path": "imports/facade-model-maps/d758be23e8fe7bfbd73bc4ab257cfd59406e1835f6557c12a67cd4fdb15de0d8.jpg",
+    "sha256": "d758be23e8fe7bfbd73bc4ab257cfd59406e1835f6557c12a67cd4fdb15de0d8"
+  },
+  {
+    "bytes": 547609,
+    "gitBlobSHA1": "8e48fad9e6266174b541c726bb9e8f4afa29fd62",
+    "path": "imports/facade-model-maps/e3343e71220ddd0935b0ea2602df8522173160f10243ff9787c4d7ffafad8cb2.jpg",
+    "sha256": "e3343e71220ddd0935b0ea2602df8522173160f10243ff9787c4d7ffafad8cb2"
+  },
+  {
+    "bytes": 582386,
+    "gitBlobSHA1": "70d0cbd5d212c704f720189c6d781ed819921fca",
+    "path": "imports/ground-receivers.bin.gz",
+    "sha256": "0a8d5f2b5a414c08d8f83b2a1d8d9eba31cbe52f0284b14efb30a394df0db536"
+  },
+  {
+    "bytes": 65401,
+    "gitBlobSHA1": "5c92b6ff880822dc04b34cd74cf30500b98dc48c",
+    "path": "imports/irradiance.json",
+    "sha256": "6506b9bfcbb4a0d74e0351d166064123ca33aa217842f8b3487b2960776f5460"
+  },
+  {
+    "bytes": 78180,
+    "gitBlobSHA1": "48c2ed0b6db02baa09639b2fc762e62a5d187923",
+    "path": "imports/mixed-ground-report.json",
+    "sha256": "97625310e2bdb076d01333507429373f0511dc8b7655380daa4cf0bb849ecf97"
+  },
+  {
+    "bytes": 160902,
+    "gitBlobSHA1": "d0e40f8cf216ac0473e2b30940602826799af467",
+    "path": "imports/placements.json",
+    "sha256": "19849c5e8b3a688e4f5d697a424c950886591d19d7be0fd517c214f7bf0e2a0a"
+  },
+  {
+    "bytes": 36489,
+    "gitBlobSHA1": "f8235737f8dd1af1f8de66f72fa472d21b42fe2a",
+    "path": "imports-render.mjs",
+    "sha256": "db32b4fc500e7336e2c2ae861d56a00eda6ddf33b652c0c429f2fb236a12521c"
+  },
+  {
+    "bytes": 14522,
+    "gitBlobSHA1": "b22e70c873e04251f8018fcead723bb4423627c3",
+    "path": "index.html",
+    "sha256": "20bcfb594e48fb6ebad5d22d5f1531103489d7f35c138f6c2c0eeb1c487fb42f"
+  },
+  {
+    "bytes": 20893,
+    "gitBlobSHA1": "edb7cb9156e048c2befdb9bbe9620b2157845cb8",
+    "path": "main.js",
+    "sha256": "4b04f0e2fce954bf470f6aebdb3b4f0d62c8d82037038d916b90cd498067aa79"
+  },
+  {
+    "bytes": 254719,
+    "gitBlobSHA1": "e8b93f72566ab4cc4026db7e2ad610826a4c2529",
+    "path": "manifest.sha256.json",
+    "sha256": "c469cf113959c117c3a19c687487df469bed16d1e63609c2f30da3c2428c835c"
+  },
+  {
+    "bytes": 12207,
+    "gitBlobSHA1": "ad4ca3fab1f268f0cec2ba53a757419d8f15bfef",
+    "path": "night/CREDITS.txt",
+    "sha256": "939c538e524b09e410b679dc8337c939c8a84f697eac9b211db097fe832bf546"
+  },
+  {
+    "bytes": 4435,
+    "gitBlobSHA1": "5bcb12a6f2da9120f6c55a4d1f7223b5b383585f",
+    "path": "night/contact-atlas.mjs",
+    "sha256": "c1e6b0f6a354a63d9bd5540b275106a04f8efb3ea1ce3c6bcca99477a379cf8c"
+  },
+  {
+    "bytes": 39419,
+    "gitBlobSHA1": "74bc452e1c63d66b7904f8a8f685eb39683273d6",
+    "path": "night/imports/contact-atlas.bin.gz",
+    "sha256": "c039f32abe49bceec211ef9ef664602627bf48a805af9b7273751ade8bcf7947"
+  },
+  {
+    "bytes": 11793,
+    "gitBlobSHA1": "048b2cd88c3e6da6a5f40bbd0e3ad10c4aa85b80",
+    "path": "night/imports/contact-atlas.json",
+    "sha256": "0ae5ac069151c652021ac9abb514069f61aff7b7f1c5e7a437ec19262ec21a28"
+  },
+  {
+    "bytes": 3374805,
+    "gitBlobSHA1": "72b68a81062f5ecaf6267abb40a2fe85ea22e316",
+    "path": "night/imports/district-specular.bin.gz",
+    "sha256": "439d9f2349579c4d6be68a529dc0b060c0d782dcf1c41daa9607da352deeff2a"
+  },
+  {
+    "bytes": 60057,
+    "gitBlobSHA1": "e21993dcdf4970bfb835d7281bcba01d18512cc9",
+    "path": "night/imports/irradiance.json",
+    "sha256": "9267e7101cc5da4b511d8b4bd034778e23a989a84a5cdee98e959bf27e86c921"
+  },
+  {
+    "bytes": 161874,
+    "gitBlobSHA1": "0efebabd08a4b3a019cdc0b164fa9f410c7ada37",
+    "path": "night/imports/placements.json",
+    "sha256": "28371733b93caeba90903b30497a45f8f0f66bd93164befb1cfad125978ccac5"
+  },
+  {
+    "bytes": 36317,
+    "gitBlobSHA1": "2a682712be9a66573ce82b0ae90a68222febab06",
+    "path": "night/imports-render.mjs",
+    "sha256": "05c8c178d3dd0fc38c2709c4e8d95208a24f1bef5f33208849c77eeb4ce25a48"
+  },
+  {
+    "bytes": 14523,
+    "gitBlobSHA1": "9a086bf9b3596bfbc16b2b06408f4608679bda1f",
+    "path": "night/index.html",
+    "sha256": "16a182043248a62806ba9e68299ac32221fabc9d11af7ea6cf59cf1b505f90b2"
+  },
+  {
+    "bytes": 20894,
+    "gitBlobSHA1": "7d9f209366b84a145e9e54db35acdd0831b92174",
+    "path": "night/main.js",
+    "sha256": "c66e067ac87d44f50f4dfceb84d8c69a4ec06d1c3f237be83edb5aa5cb71199f"
+  },
+  {
+    "bytes": 122724,
+    "gitBlobSHA1": "4c31107f68e2c02d145cac37c7b9f8aca71d2962",
+    "path": "night/manifest.sha256.json",
+    "sha256": "b05898f05092847215b790e4f9c189dd6d96b99243e9c97626d0e9ef7c9eb701"
+  },
+  {
+    "bytes": 1321,
+    "gitBlobSHA1": "69d580bfef7ed3176f2660d420dfff02864ac753",
+    "path": "night/night-sky-cube.json",
+    "sha256": "812e36dfcef7ced5a31339f02df3b7e2f0e155bb06be631cee85361be4b8a881"
+  },
+  {
+    "bytes": 3564,
+    "gitBlobSHA1": "a64bf13524dfaf7faea2400243fff5a34cf1e03b",
+    "path": "night/night-sky-cube.mjs",
+    "sha256": "229dd8fc48013574ef69f6911ed1183eb2f758a13472171e3d4cdce6038e91ea"
+  },
+  {
+    "bytes": 10933,
+    "gitBlobSHA1": "773ab98d210f802e6879bd2f4448893ad6d34b05",
+    "path": "night/optical-module.js",
+    "sha256": "02c20f2ef8e2f0ae11a5c83df60a939fc25d0a7e7d6dbbe7beb86b784fc36ed0"
+  },
+  {
+    "bytes": 30268,
+    "gitBlobSHA1": "97695f86fc2d8b82efb1a8bd82efa6db0515f47d",
+    "path": "night/render.js",
+    "sha256": "eb6a5435ec3b05887fed799a2755c6e476957312f6e21dfb2255ed1335692e8b"
+  },
+  {
+    "bytes": 9869,
+    "gitBlobSHA1": "9848131d9bbdabab8bfdd40dea12c8b310442587",
+    "path": "night/town-field.mjs",
+    "sha256": "782040d061f97265b78ccba6885988fe02488f74f57f7934c954b2826dfbe00a"
+  },
+  {
+    "bytes": 30326,
+    "gitBlobSHA1": "5c77b0af7fc3d173299f9832c0512d7ca34244de",
+    "path": "render.js",
+    "sha256": "8c85ee3dda80a2c56fe6535a23a5f969de60c305f8fbd08f284301f0a1de865f"
+  },
+  {
+    "bytes": 9869,
+    "gitBlobSHA1": "9848131d9bbdabab8bfdd40dea12c8b310442587",
+    "path": "town-field.mjs",
+    "sha256": "782040d061f97265b78ccba6885988fe02488f74f57f7934c954b2826dfbe00a"
+  }
+]
