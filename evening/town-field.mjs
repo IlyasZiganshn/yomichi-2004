@@ -10,7 +10,7 @@ const I_SLOTS=24, I_BLOCKS=6;
 const slots=Array.from({length:I_SLOTS},(_,j)=>j);
 const candidateCode=Array.from({length:I_BLOCKS},(_,b)=>`
  if(iGridBlocks>${b}){
-  uvec4 rawIDs=texelFetch(iCandidates,ivec3(cell.x*iGridBlocks+${b},cell.y,cell.z),0);
+  uvec4 rawIDs=texelFetch(iCandidates,ivec3(cell.x,cell.y*iGridBlocks+${b},cell.z),0);
   ${['x','y','z','w'].map((c,i)=>{const j=b*4+i;return `if(rawIDs.${c}!=255u){
    int id=int(rawIDs.${c});vec3 C=iCenter(id);float d2=dot(S-C,S-C);nearestActual=min(nearestActual,dot(P-C,P-C));
    result.ids[${j}]=id;centers[${j}]=C;dist[${j}]=sqrt(max(0.,d2));result.count++;
@@ -51,7 +51,7 @@ float iRawWeight(vec3 P,vec3 N,vec3 C,float dist,float radius,float span,int id,
  return hemi*shape/(.7+r2);
 }
 TownBlend iWeights(vec3 P,vec3 N){
- ivec3 sz=textureSize(iCandidates,0);ivec3 cells=ivec3(sz.x/iGridBlocks,sz.y,sz.z);
+ ivec3 sz=textureSize(iCandidates,0);ivec3 cells=ivec3(sz.x,sz.y/iGridBlocks,sz.z);
  vec3 S=clamp(P,iGridLo,iGridLo+vec3(cells)/iGridScale);
  ivec3 cell=clamp(ivec3(floor((S-iGridLo)*iGridScale)),ivec3(0),cells-1);
  TownBlend result;result.count=0;float dist[I_MAX],op[I_MAX];vec3 centers[I_MAX];
@@ -93,7 +93,7 @@ export async function createTownField(g,base,irr){
  let atlas=g.createTexture(),grid=g.createTexture(),gridLo=[-48,-2,-82],cell=[2.,2.,2.],dims=[61,10,72],levels=d?.levels||[[1,1]],np=active?p.length:1;
  assert(np>=1&&np<=252&&np<=g.getParameter(g.MAX_ARRAY_TEXTURE_LAYERS),'invalid site count');g.bindTexture(g.TEXTURE_2D_ARRAY,atlas);g.texStorage3D(g.TEXTURE_2D_ARRAY,levels.length,g.RGBA16F,...levels[0],np);
  if(active){
-  const u=new URL(d.bin,base);u.searchParams.set('v','r34physical');assert(u.origin===location.origin,'expected local radiance data');const r=await fetch(u);assert(r.ok,'capture unavailable');let a=await r.arrayBuffer();
+  const u=new URL(d.bin,base);u.searchParams.set('v','r39physical');assert(u.origin===location.origin,'expected local radiance data');const r=await fetch(u);assert(r.ok,'capture unavailable');let a=await r.arrayBuffer();
   const hash=async b=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',b)),v=>v.toString(16).padStart(2,'0')).join('');
   if(new Uint8Array(a)[0]===31){assert(await hash(a)===d.sha256,'radiance compressed SHA mismatch');a=await new Response(new Blob([a]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();}
   if(d.rawHash)assert(await hash(a)===d.rawHash,'radiance decoded SHA mismatch');
@@ -102,38 +102,20 @@ export async function createTownField(g,base,irr){
   for(let i=0;i<levels.length;i++){let [w,h]=levels[i],len=w*h*np*4;assert(w===Math.max(1,levels[0][0]>>i)&&h===Math.max(1,levels[0][1]>>i)&&off+len*2<=a.byteLength,'invalid GGX pyramid');g.texSubImage3D(g.TEXTURE_2D_ARRAY,i,0,0,0,w,h,np,g.RGBA,g.HALF_FLOAT,new Uint16Array(a,off,len));off+=len*2;}assert(off===a.byteLength,'extra radiance bytes');
  }else{g.texSubImage3D(g.TEXTURE_2D_ARRAY,0,0,0,0,1,1,1,g.RGBA,g.HALF_FLOAT,new Uint16Array(4));dims=[1,1,1];}
  for(let[k,v]of [[g.TEXTURE_MIN_FILTER,active?g.LINEAR_MIPMAP_LINEAR:g.LINEAR],[g.TEXTURE_MAG_FILTER,g.LINEAR],[g.TEXTURE_WRAP_S,g.REPEAT],[g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE]])g.texParameteri(g.TEXTURE_2D_ARRAY,k,v);
- // Bound nearest five for every point in each source cell, not only its centre.
- // Distance is 1-Lipschitz; pairwise squared distance difference is affine,
- // so AABB dominance is exact and conservatively expanded at float rounding.
- const margin=.25,eps=1e-5,delta=Math.hypot(...cell.map(v=>v*.5)),maxSlots=24;
- let blocks=1,lists=[],maxCandidates=1;
- if(active){
-  if(np<5)throw Error('Continuous district transport requires five actual sites');
-  const pair=new Float64Array(np*np);
-  for(let i=0;i<np;i++)for(let j=0;j<np;j++)pair[i*np+j]=p[i].reduce((s,v,k)=>s+Math.abs(v-p[j][k])*cell[k],0);
-  const d2=new Float64Array(np),dist=new Float64Array(np);
-  for(let z=0;z<dims[2];z++)for(let y=0;y<dims[1];y++)for(let x=0;x<dims[0];x++){
-   const P=[gridLo[0]+(x+.5)*cell[0],gridLo[1]+(y+.5)*cell[1],gridLo[2]+(z+.5)*cell[2]];
-   let q=[Infinity,Infinity,Infinity,Infinity,Infinity];
-   for(let i=0;i<np;i++){
-    let a=p[i],d=(a[0]-P[0])**2+(a[1]-P[1])**2+(a[2]-P[2])**2;d2[i]=d;dist[i]=Math.sqrt(d);
-    if(d<q[4]){let j=4;while(j>0&&d<q[j-1]){q[j]=q[j-1];j--;}q[j]=d;}
-   }
-   let near=[],keep=[],bound=Math.sqrt(q[4])+2*delta+margin+eps;
-   for(let i=0;i<np;i++)if(dist[i]<=bound)near.push(i);
-   for(let i of near){let dominated=0;
-    for(let j of near){if(d2[i]-d2[j]-pair[i*np+j]>margin*(dist[i]+dist[j]+2*delta)+eps){dominated++;if(dominated>=5)break;}}
-    if(dominated<5)keep.push(i);
-   }
-   keep.sort((i,j)=>d2[i]-d2[j]||i-j);
-   if(keep.length<5||keep.length>maxSlots)throw Error('Exact continuous district candidate budget: '+keep.length);
-   maxCandidates=Math.max(maxCandidates,keep.length);lists.push(keep);
-  }
-  blocks=Math.ceil(maxCandidates/4);
- }
- const raw=new Uint8Array(dims[0]*blocks*dims[1]*dims[2]*4);raw.fill(255);
- if(active)for(let i=0;i<lists.length;i++)raw.set(lists[i],i*blocks*4);else raw[0]=0;
- g.bindTexture(g.TEXTURE_3D,grid);g.texStorage3D(g.TEXTURE_3D,1,g.RGBA8UI,dims[0]*blocks,dims[1],dims[2]);g.texSubImage3D(g.TEXTURE_3D,0,0,0,0,dims[0]*blocks,dims[1],dims[2],g.RGBA_INTEGER,g.UNSIGNED_BYTE,raw);
+ // Actual source-bound offline continuous nearest-five grid. Exact old runtime algorithm verified across every cell.
+ const pre=irr.grid;
+ assert(active&&pre&&pre.version===1&&pre.probeCount===np&&np===252&&pre.inputDigest===irr.inputDigest&&pre.packing==='y-blocks','missing verified district candidate grid');
+ assert(JSON.stringify(pre.dims)===JSON.stringify([67,10,105])&&pre.blocks>=1&&pre.blocks<=6&&pre.maxCandidates<=24,'invalid grid dimensions');
+ const hash=async b=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',b)),v=>v.toString(16).padStart(2,'0')).join('');
+ const pb=new ArrayBuffer(np*3*8),pv=new DataView(pb);for(let i=0;i<np;i++)for(let j=0;j<3;j++)pv.setFloat64((i*3+j)*8,p[i][j],true);
+ assert(await hash(pb)===pre.positionsSHA256,'stale district probe layout');
+ const u=new URL(pre.url,base);assert(u.origin===location.origin&&['town-field-grid-r39.bin.gz','../../imports/town-field-grid-r39.bin.gz'].includes(pre.url),'invalid grid path');u.searchParams.set('v','r39physical');const rr=await fetch(u);assert(rr.ok,'candidate grid missing');let a=await rr.arrayBuffer();if(new Uint8Array(a)[0]===31){assert(await hash(a)===pre.sha256,'candidate grid packed identity');a=await new Response(new Blob([a]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();}
+ assert(a.byteLength===pre.rawBytes&&await hash(a)===pre.rawSHA256,'candidate grid raw identity');
+ const v=new DataView(a);assert(v.getUint32(0,true)===0x39334759,'candidate grid ABI');dims=[v.getUint32(4,true),v.getUint32(8,true),v.getUint32(12,true)];let blocks=v.getUint32(16,true),maxCandidates=v.getUint32(24,true);
+ assert(JSON.stringify(dims)===JSON.stringify(pre.dims)&&blocks===pre.blocks&&v.getUint32(20,true)===np&&maxCandidates===pre.maxCandidates&&v.getUint32(28,true)===dims[0]*dims[1]*dims[2]&&a.byteLength===56+dims[0]*dims[1]*dims[2]*blocks*4,'candidate grid header mismatch');
+ gridLo=[v.getFloat32(32,true),v.getFloat32(36,true),v.getFloat32(40,true)];cell=[v.getFloat32(44,true),v.getFloat32(48,true),v.getFloat32(52,true)];assert(JSON.stringify(gridLo)===JSON.stringify([-60,-2,-148])&&JSON.stringify(cell)===JSON.stringify([2,2,2]),'candidate grid bounds mismatch');
+ assert(Math.max(dims[0],dims[1]*blocks,dims[2])<=g.getParameter(g.MAX_3D_TEXTURE_SIZE),'candidate grid GPU dimensions');const raw=new Uint8Array(a,56);for(let z=0;z<dims[2];z++)for(let y=0;y<dims[1];y++)for(let x=0;x<dims[0];x++){let count=0,ended=false;for(let k=0;k<blocks*4;k++){const t=raw[(((z*dims[1]+y)*blocks+Math.floor(k/4))*dims[0]+x)*4+k%4];if(t===255){ended=true;continue;}assert(!ended&&t<np,'candidate grid id');count++;}assert(count>=5&&count<=maxCandidates,'candidate grid count');}
+ g.bindTexture(g.TEXTURE_3D,grid);g.texStorage3D(g.TEXTURE_3D,1,g.RGBA8UI,dims[0],dims[1]*blocks,dims[2]);g.texSubImage3D(g.TEXTURE_3D,0,0,0,0,dims[0],dims[1]*blocks,dims[2],g.RGBA_INTEGER,g.UNSIGNED_BYTE,raw);
  for(let[k,v]of [[g.TEXTURE_MIN_FILTER,g.NEAREST],[g.TEXTURE_MAG_FILTER,g.NEAREST],[g.TEXTURE_WRAP_S,g.CLAMP_TO_EDGE],[g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE],[g.TEXTURE_WRAP_R,g.CLAMP_TO_EDGE]])g.texParameteri(g.TEXTURE_3D,k,v);
  let flat=new Float32Array(np*4),scale=cell.map(v=>1/v);if(active)p.forEach((q,i)=>flat.set([...q,1],i*4));let centers=g.createTexture();g.bindTexture(g.TEXTURE_2D,centers);g.texImage2D(g.TEXTURE_2D,0,g.RGBA32F,np,1,0,g.RGBA,g.FLOAT,flat);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_MIN_FILTER,g.NEAREST);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_MAG_FILTER,g.NEAREST);
  return {active,sites:np,continuousCandidateMax:maxCandidates,continuousGridBlocks:blocks,bind(U){g.activeTexture(g.TEXTURE3);g.bindTexture(g.TEXTURE_3D,grid);g.uniform1i(U('iCandidates'),3);g.uniform1i(U('iGridBlocks'),blocks);g.activeTexture(g.TEXTURE10);g.bindTexture(g.TEXTURE_2D_ARRAY,atlas);g.uniform1i(U('iCaptured'),10);g.uniform1i(U('iTownActive'),active?1:0);g.uniform1f(U('iMaxLod'),levels.length-1);g.uniform3fv(U('iGridScale'),scale);g.uniform3fv(U('iGridLo'),gridLo);g.activeTexture(g.TEXTURE14);g.bindTexture(g.TEXTURE_2D,centers);g.uniform1i(U('iCenters'),14);}};
