@@ -1,0 +1,75 @@
+{
+  "twoIndependentSpp": 512,
+  "sampleCount": 176,
+  "rows": [
+    {
+      "chart": 1,
+      "median": 0.11315606264131396,
+      "p90": 0.3613732688181977,
+      "pass512": true
+    },
+    {
+      "chart": 2,
+      "median": 0.13835951982360317,
+      "p90": 0.19068373410989206,
+      "pass512": true
+    },
+    {
+      "chart": 3,
+      "median": 0.04948384807935933,
+      "p90": 0.20405572570017616,
+      "pass512": true
+    },
+    {
+      "chart": 5,
+      "median": 0.06370324073172123,
+      "p90": 0.41345325009668144,
+      "pass512": true
+    },
+    {
+      "chart": 6,
+      "median": 0.1084248815568974,
+      "p90": 0.15516294398948294,
+      "pass512": true
+    },
+    {
+      "chart": 10,
+      "median": 0.1366174294045806,
+      "p90": 0.20297056667087726,
+      "pass512": true
+    },
+    {
+      "chart": 12,
+      "median": 0.08737544674156783,
+      "p90": 0.19186269677299422,
+      "pass512": true
+    },
+    {
+      "chart": 14,
+      "median": 0.058152293928810814,
+      "p90": 0.18922052421932561,
+      "pass512": true
+    },
+    {
+      "chart": 19,
+      "median": 0.09805715721857072,
+      "p90": 0.23120515547405707,
+      "pass512": true
+    },
+    {
+      "chart": 23,
+      "median": 0.10537503147697933,
+      "p90": 0.20202832833328124,
+      "pass512": true
+    },
+    {
+      "chart": 26,
+      "median": 0.09623548083205173,
+      "p90": 0.28857049678310487,
+      "pass512": true
+    }
+  ],
+  "passCharts": 11,
+  "total": 11,
+  "scope": "Separate 512-spp independent ray witnesses for 11 charts failing 64/192 comparison. These are source proof, not full texel production maps."
+}

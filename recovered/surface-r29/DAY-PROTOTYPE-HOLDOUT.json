@@ -1,0 +1,264 @@
+{
+  "mode": "day",
+  "sourceInputDigest": "89532d199b430cf33df8d3a9f5f57e217627da6946e35f97add97441fe77797c",
+  "primarySpp": 64,
+  "holdoutSpp": 192,
+  "primaryRays": 8719296,
+  "visibleObserverSightlines": 1061,
+  "observerSightlines": 1942,
+  "median": 0.1411442213500262,
+  "p90": 0.49893786997294726,
+  "passedCharts": 20,
+  "totalCharts": 31,
+  "rows": [
+    {
+      "chart": 0,
+      "holdouts": 16,
+      "visibleSamples": 16,
+      "median": 0.17706153911036598,
+      "p90": 0.31513477831305303,
+      "pass64": true
+    },
+    {
+      "chart": 1,
+      "holdouts": 16,
+      "visibleSamples": 15,
+      "median": 0.2296956045223661,
+      "p90": 0.4407595516533159,
+      "pass64": false
+    },
+    {
+      "chart": 2,
+      "holdouts": 16,
+      "visibleSamples": 16,
+      "median": 0.5686699019722683,
+      "p90": 0.6071371474610361,
+      "pass64": false
+    },
+    {
+      "chart": 3,
+      "holdouts": 16,
+      "visibleSamples": 16,
+      "median": 0.32280608912799413,
+      "p90": 0.5042717155171574,
+      "pass64": false
+    },
+    {
+      "chart": 4,
+      "holdouts": 16,
+      "visibleSamples": 15,
+      "median": 0.08561483223005306,
+      "p90": 0.18958766064905258,
+      "pass64": true
+    },
+    {
+      "chart": 5,
+      "holdouts": 16,
+      "visibleSamples": 12,
+      "median": 0.14550174934246365,
+      "p90": 0.49705145751214064,
+      "pass64": false
+    },
+    {
+      "chart": 6,
+      "holdouts": 16,
+      "visibleSamples": 16,
+      "median": 0.4894902169970155,
+      "p90": 0.5594610716460668,
+      "pass64": false
+    },
+    {
+      "chart": 7,
+      "holdouts": 16,
+      "visibleSamples": 16,
+      "median": 0.0715491853453111,
+      "p90": 0.17065085151507686,
+      "pass64": true
+    },
+    {
+      "chart": 8,
+      "holdouts": 16,
+      "visibleSamples": 15,
+      "median": 0.1347100765696854,
+      "p90": 0.3132952207921356,
+      "pass64": true
+    },
+    {
+      "chart": 9,
+      "holdouts": 16,
+      "visibleSamples": 16,
+      "median": 0.060444648484025074,
+      "p90": 0.18512301075867035,
+      "pass64": true
+    },
+    {
+      "chart": 10,
+      "holdouts": 16,
+      "visibleSamples": 16,
+      "median": 0.581477329517558,
+      "p90": 0.644557379255694,
+      "pass64": false
+    },
+    {
+      "chart": 11,
+      "holdouts": 16,
+      "visibleSamples": 10,
+      "median": 0.16961757013598922,
+      "p90": 0.41340416382689726,
+      "pass64": true
+    },
+    {
+      "chart": 12,
+      "holdouts": 16,
+      "visibleSamples": 3,
+      "median": 0.22445352559832576,
+      "p90": 0.3358542394726012,
+      "pass64": false
+    },
+    {
+      "chart": 13,
+      "holdouts": 16,
+      "visibleSamples": 14,
+      "median": 0.09781556924981216,
+      "p90": 0.24590919976688796,
+      "pass64": true
+    },
+    {
+      "chart": 14,
+      "holdouts": 16,
+      "visibleSamples": 14,
+      "median": 0.11314804401484221,
+      "p90": 0.48999609611440575,
+      "pass64": false
+    },
+    {
+      "chart": 15,
+      "holdouts": 16,
+      "visibleSamples": 15,
+      "median": 0.13355242968205813,
+      "p90": 0.21346723471694545,
+      "pass64": true
+    },
+    {
+      "chart": 16,
+      "holdouts": 16,
+      "visibleSamples": 14,
+      "median": 0.07277093905314182,
+      "p90": 0.1397785992590273,
+      "pass64": true
+    },
+    {
+      "chart": 17,
+      "holdouts": 16,
+      "visibleSamples": 3,
+      "median": 0.17645101945139474,
+      "p90": 0.4250302750979529,
+      "pass64": true
+    },
+    {
+      "chart": 18,
+      "holdouts": 16,
+      "visibleSamples": 14,
+      "median": 0.061515043215250476,
+      "p90": 0.19077282334645468,
+      "pass64": true
+    },
+    {
+      "chart": 19,
+      "holdouts": 16,
+      "visibleSamples": 4,
+      "median": 0.15893852740278572,
+      "p90": 0.5086936020976025,
+      "pass64": false
+    },
+    {
+      "chart": 20,
+      "holdouts": 16,
+      "visibleSamples": 14,
+      "median": 0.13432635219110622,
+      "p90": 0.2078979126170061,
+      "pass64": true
+    },
+    {
+      "chart": 21,
+      "holdouts": 16,
+      "visibleSamples": 6,
+      "median": 0.13868187431698115,
+      "p90": 0.21921681653372532,
+      "pass64": true
+    },
+    {
+      "chart": 22,
+      "holdouts": 16,
+      "visibleSamples": 14,
+      "median": 0.11479054499521624,
+      "p90": 0.26819605928632795,
+      "pass64": true
+    },
+    {
+      "chart": 23,
+      "holdouts": 16,
+      "visibleSamples": 4,
+      "median": 0.2843058060332816,
+      "p90": 0.5380910372228495,
+      "pass64": false
+    },
+    {
+      "chart": 24,
+      "holdouts": 16,
+      "visibleSamples": 15,
+      "median": 0.09511680138738066,
+      "p90": 0.2184306819333052,
+      "pass64": true
+    },
+    {
+      "chart": 25,
+      "holdouts": 16,
+      "visibleSamples": 14,
+      "median": 0.09608083375024626,
+      "p90": 0.219919727079087,
+      "pass64": true
+    },
+    {
+      "chart": 26,
+      "holdouts": 16,
+      "visibleSamples": 8,
+      "median": 0.3674506901937312,
+      "p90": 0.6336255337138628,
+      "pass64": false
+    },
+    {
+      "chart": 27,
+      "holdouts": 16,
+      "visibleSamples": 4,
+      "median": 0.159285987449043,
+      "p90": 0.39329538252736823,
+      "pass64": true
+    },
+    {
+      "chart": 28,
+      "holdouts": 16,
+      "visibleSamples": 13,
+      "median": 0.17007288407117,
+      "p90": 0.2591031184510311,
+      "pass64": true
+    },
+    {
+      "chart": 29,
+      "holdouts": 16,
+      "visibleSamples": 16,
+      "median": 0.17565897001996472,
+      "p90": 0.32502901505208903,
+      "pass64": true
+    },
+    {
+      "chart": 30,
+      "holdouts": 16,
+      "visibleSamples": 16,
+      "median": 0.036646349239477266,
+      "p90": 0.14937047595756203,
+      "pass64": true
+    }
+  ],
+  "scope": "Diagnostic chart source. Existing strict median .18/p90 .45 with .035 luma floor. Do not integrate failed chart sides; 128\u2013256 spp production and visual/renderer gates required."
+}
