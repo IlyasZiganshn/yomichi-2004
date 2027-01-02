@@ -1,11 +1,13 @@
 import {roadGLSL} from '../../day-road.mjs';
+import {dielectricGLSL} from '../../thin-dielectric.mjs';
 const H='#version 300 es\nprecision highp float;precision highp int;\n';
 export const meshVertex=H+`layout(location=0)in vec3 pos;layout(location=1)in vec3 norm;layout(location=2)in vec2 u0;layout(location=3)in vec2 u1;layout(location=4)in vec4 color;uniform mat4 model,vp;uniform mat3 normalM;out vec3 P,N;out vec2 U0,U1;out vec4 C;void main(){vec4 p=model*vec4(pos,1.);P=p.xyz;N=normalize(normalM*norm);U0=u0;U1=u1;C=color;gl_Position=vp*p;}`;
 export const terrainVertex=H+`layout(location=0)in vec3 pos;layout(location=1)in vec3 norm;layout(location=2)in vec2 u0;uniform mat4 vp;out vec3 P,N;out vec2 U0,U1;out vec4 C;void main(){P=pos;N=norm;U0=u0;U1=u0;C=vec4(1.);gl_Position=vp*vec4(pos,1.);}`;
-const pbr=`
+const pbr=dielectricGLSL+`
 uniform mat4 lightVP;uniform vec3 eye,sunDir,sunE,skySH[9];uniform sampler2D shadowMap;uniform float shadowRes,exposure;uniform int depthPass,shadowMode,pilotEnabled,leafOptics,coverageAA;uniform highp sampler3D pilotVolume;uniform vec3 pilotOrigin,pilotDim;uniform float pilotStep;
 #ifdef CANDIDATE_LIGHT
-uniform int candidateMode;
+uniform int candidateMode,hdrMode;
+uniform vec2 measuredThin;
 uniform highp sampler3D roomVolume;
 uniform highp usampler3D outerSelection,roomSelection;
 uniform highp sampler2DArray candidateSpec;
@@ -31,12 +33,12 @@ float probeRange(vec3 dir,int id){
  float c0=texelFetch(candidateSpec,ivec3(x,y1,id),0).a,d=texelFetch(candidateSpec,ivec3(x1,y1,id),0).a;
  return min(min(a,b),min(c0,d));
 }
-vec3 envSpecular(vec3 p,vec3 gn,vec3 n,vec3 v,float rough,vec3 F0,float nv){
+vec3 candidateReflection(vec3 p,vec3 gn,vec3 R,float rough){
  if(candidateMode<2)return vec3(0.);
  vec3 pos=p+gn*.04;bool inside=roomSide(pos);vec3 q=fieldCoord(pos,inside);
  if(!inside&&(any(lessThan(q,vec3(0.)))||any(greaterThan(q,vec3(36.,8.,72.)))))return vec3(0.);
  ivec3 cell=ivec3(floor(q+.5));uvec4 ids=inside?texelFetch(roomSelection,cell,0):texelFetch(outerSelection,cell,0);
- vec3 rad=vec3(0.),R=reflect(-v,n);float sumW=0.,nearest=100.;float nearDist=inside?2.5:7.,farDist=inside?5.:14.;
+ vec3 rad=vec3(0.);float sumW=0.,nearest=100.;float nearDist=inside?2.5:7.,farDist=inside?5.:14.;
  for(int k=0;k<4;k++){
   int id=int(ids[k])-1;if(id<0)continue;
   vec3 probe=texelFetch(probePositions,ivec2(id,0),0).xyz,delta=pos-probe;float dist=length(delta);
@@ -46,8 +48,11 @@ vec3 envSpecular(vec3 p,vec3 gn,vec3 n,vec3 v,float rough,vec3 F0,float nv){
   rad+=textureLod(candidateSpec,vec3(probeUV(R),float(id)),rough*5.).rgb*w;sumW+=w;
  }
  if(sumW<=0.)return vec3(0.);
+ return max(rad/sumW,vec3(0.))*clamp((farDist-nearest)/(farDist-nearDist),0.,1.);
+}
+vec3 envSpecular(vec3 p,vec3 gn,vec3 n,vec3 v,float rough,vec3 F0,float nv){
  vec2 lut=texture(brdfLUT,vec2(clamp(nv,0.,1.),rough)).rg;
- return max(rad/sumW,vec3(0.))*(F0*lut.x+lut.y)*clamp((farDist-nearest)/(farDist-nearDist),0.,1.);
+ return candidateReflection(p,gn,reflect(-v,n),rough)*(F0*lut.x+lut.y);
 }
 vec3 measuredDiffuse(vec3 p,vec3 n,vec3 geometricN,vec3 sky){
  vec3 pos=p+geometricN*.04;bool inside=roomSide(pos);vec3 q=fieldCoord(pos,inside);
@@ -101,6 +106,20 @@ vec3 materialLight(vec3 c,float rough,float metal,float f0,float specWeight,vec3
 #endif
  return result;
 }
+#ifdef CANDIDATE_LIGHT
+vec4 thinRadiance(vec3 p,vec3 gn,vec3 n,float rough,float ior,float tau){
+ vec3 v=normalize(eye-p),l=sunDir;float nv=clamp(dot(n,v),.0001,1.),nl=max(dot(n,l),0.);
+ vec2 rt=iThinRT(nv,ior,tau);
+ vec3 h=length(v+l)>1e-5?normalize(v+l):n;
+ float nh=clamp(dot(n,h),0.,1.),vh=clamp(dot(v,h),0.,1.),a=rough*rough,a2=a*a,d=(1.-nh*nh)+a2*nh*nh;
+ float D=a2/(PI*d*d),vis=.5/max(1e-10,nl*sqrt(nv*nv*(1.-a2)+a2)+nv*sqrt(nl*nl*(1.-a2)+a2));
+ vec3 solar=D*vis*iThinRT(vh,ior,tau).x*sunE*nl*solarVisibility(p,n,gn);
+ vec3 reflected=candidateReflection(p,gn,reflect(-v,n),rough)*rt.x+solar;
+ // Premultiplied neutral transmission. Alpha is 1-T, not R: absorption
+ // is retained, and no diffuse glass tint or background double counting.
+ return vec4(max(reflected,vec3(0.)),1.-rt.y);
+}
+#endif
 // Source-matched thin leaf transport: back hemisphere irradiance plus
 // direct sun on the opposite physical side; no extra ambient/tint.
 vec3 leafTransmission(vec3 tr,vec3 n,vec3 gn,vec3 p,float ao){
@@ -123,8 +142,16 @@ void main(){vec4 bc=texture(baseTex,uvAt(0))*baseFactor*C;float coverage=1.;
  vec4 mr=texture(mrTex,uvAt(1));vec3 n=normalize(N);if(dot(n,eye-P)<0.)n=-n;vec3 gn=n;
  if(hasNormal==1){vec2 tc=uvAt(2);vec3 q=texture(normalTex,tc).rgb*2.-1.;q.xy*=material.z;n=bump(n,P,tc,normalize(q));}
  float rough=clamp(material.x*mr.g,.045,1.),metal=clamp(material.y*mr.b,0.,1.),ao=mix(1.,texture(aoTex,uvAt(3)).r,material.w),sw=specWeight<0.?mr.a:specWeight;
+#ifdef CANDIDATE_LIGHT
+  if(hdrMode==2&&candidateMode==2&&alphaMode==2&&measuredThin.x>1.){outColor=thinRadiance(P,gn,n,rough,measuredThin.x,measuredThin.y);return;}
+#endif
  vec3 E=emission*texture(emTex,uvAt(4)).rgb;vec3 L=unlit==1?bc.rgb+E:materialLight(bc.rgb,rough,metal,f0,sw,n,gn,P,ao)+E;
  if(sourceLeaf==1&&unlit==0)L+=leafTransmission(bc.rgb*.08,n,gn,P,ao);
+#ifdef CANDIDATE_LIGHT
+ if(hdrMode>0){
+  outColor=vec4(max(L,vec3(0.))*(alphaMode==2?bc.a:1.),alphaMode==2?bc.a:coverage);return;
+ }
+#endif
  outColor=vec4(display(L),alphaMode==2?bc.a:coverage);
 }`;
 export const nativeVertex=H+`layout(location=0)in vec3 pos;layout(location=1)in vec4 normFlag;layout(location=2)in vec2 u0;layout(location=3)in vec4 rgbTile;uniform mat4 vp;out vec3 P,N,C;out vec2 U;flat out int kind,tile;void main(){P=pos;N=normalize(normFlag.xyz);C=rgbTile.rgb;U=u0;kind=int(round(normFlag.w*127.));tile=int(round(rgbTile.a*255.));gl_Position=vp*vec4(pos,1.);}`;
@@ -137,6 +164,11 @@ if(tile==1&&gn.y>.78&&P.y<.6){vec3 oldC=c,oldN=n;measurePavement(P,gn,C,oldC,old
 
 vec3 L=materialLight(c,kind==1?.10:(kind==4?.37:clamp(q.b,.32,.98)),kind==4?.8:0.,.038,1.,n,gn,P,1.);
 if(kind==2)L+=leafTransmission(min(vec3(.024,.084,.010),max(vec3(0.),1.-c)),n,gn,P,1.);
+#ifdef CANDIDATE_LIGHT
+if(hdrMode>0){outColor=vec4(max(L,vec3(0.))*(kind==1?.15:1.),kind==1?.15:coverage);return;}
+#endif
 outColor=vec4(display(L),kind==1?.15:coverage);}`;
 export const skyVertex=H+`out vec2 uv;void main(){vec2 p=vec2(float((gl_VertexID<<1)&2),float(gl_VertexID&2));uv=p;gl_Position=vec4(p*2.-1.,0.,1.);}`;
-export const skyFragment=H+`in vec2 uv;uniform sampler2D skyTex;uniform vec3 fw,rightDir,upDir;uniform float tanHalf,aspect,exposure;out vec4 c;void main(){vec2 k=uv*2.-1.;vec3 d=normalize(fw+rightDir*k.x*tanHalf*aspect+upDir*k.y*tanHalf);vec2 t=vec2(fract(atan(d.z,d.x)*.1591549431+1.),clamp(d.y,0.,1.));vec3 a=max(textureLod(skyTex,t,0.).rgb*exposure,vec3(0.));a=a/(1.+a);c=vec4(mix(12.92*a,1.055*pow(a,vec3(1./2.4))-.055,step(vec3(.0031308),a)),1.);}`;
+export const skyFragment=H+`in vec2 uv;uniform sampler2D skyTex;uniform vec3 fw,rightDir,upDir;uniform float tanHalf,aspect,exposure;uniform int hdrMode;out vec4 c;void main(){vec2 k=uv*2.-1.;vec3 d=normalize(fw+rightDir*k.x*tanHalf*aspect+upDir*k.y*tanHalf);vec2 t=vec2(fract(atan(d.z,d.x)*.1591549431+1.),clamp(d.y,0.,1.));vec3 a=max(textureLod(skyTex,t,0.).rgb,vec3(0.));if(hdrMode>0){c=vec4(a,1.);return;}a*=exposure;a=a/(1.+a);c=vec4(mix(12.92*a,1.055*pow(a,vec3(1./2.4))-.055,step(vec3(.0031308),a)),1.);}`;
+
+export const toneFragment=H+`in vec2 uv;uniform sampler2D hdrTex;uniform float exposure;out vec4 c;void main(){vec3 a=max(texture(hdrTex,uv).rgb*exposure,vec3(0.));a=a/(1.+a);c=vec4(mix(12.92*a,1.055*pow(a,vec3(1./2.4))-.055,step(vec3(.0031308),a)),1.);}`;
