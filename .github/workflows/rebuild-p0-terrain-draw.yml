@@ -16,6 +16,9 @@ jobs:
     runs-on: windows-latest
     timeout-minutes: 16
     steps:
+      - name: Keep source bytes exact on Windows
+        shell: pwsh
+        run: git config --global core.autocrlf false
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
@@ -30,6 +33,7 @@ jobs:
           python -m pip install numpy playwright==1.66.1
           python -m playwright install chromium
           python rebuild-next/cook_terrain.py . --out generated/terrain
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           python -u rebuild-next/tests/run_terrain_render.py
       - if: always()
         uses: actions/upload-artifact@v4
