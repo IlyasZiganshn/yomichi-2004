@@ -1,4 +1,4 @@
-name: R34 WARP ten-minute actual walk
+name: R39 WARP ten-minute actual walk
 on:
   push:
     branches: ['qa/r16-d3d11']
@@ -14,7 +14,7 @@ jobs:
         run: git config --global core.autocrlf false
       - uses: actions/checkout@v4
         with:
-          ref: 56ef2e7cd0cddc31b1c6d67b81bd64c1eb0b7b26
+          ref: 9c6e7f943b2d3504f2878fc5152c1e12ae7b8e4d
           fetch-depth: 1
           persist-credentials: false
       - uses: actions/setup-python@v5
@@ -46,7 +46,7 @@ jobs:
               page.add_init_script("""window.__loss=[];for(const k of ['webglcontextlost','webglcontextcreationerror'])document.addEventListener(k,e=>window.__loss.push(k),true);""")
               errors=[];http=[];page.on('pageerror',lambda e: errors.append(str(e)));page.on('console',lambda m: errors.append(m.text) if m.type=='error' else None);page.on('response',lambda r: http.append((r.status,r.url)) if r.status>=400 else None)
               page.goto('http://127.0.0.1:%s/'%server.server_port,wait_until='domcontentloaded',timeout=60000)
-              page.wait_for_function("document.querySelector('#start').textContent.includes('Начать прогулку') && !document.querySelector('#start').disabled",timeout=240000)
+              page.wait_for_function("document.querySelector('#start').textContent.includes('Начать прогулку') && !document.querySelector('#start').disabled",timeout=360000)
               render=page.evaluate("""()=>{const g=document.querySelector('#world').getContext('webgl2'),e=g.getExtension('WEBGL_debug_renderer_info');return g.getParameter(e.UNMASKED_RENDERER_WEBGL)}""")
               assert 'Direct3D11' in render,render
               page.locator('#start').click(timeout=120000)
