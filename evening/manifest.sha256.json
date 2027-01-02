@@ -1,5 +1,5 @@
 {
-  "build": "Yomichi 2004 R42 exact all-mode source draft, overhead utility, roof tile profiles, summer understory; physical fields deliberately stale",
+  "build": "Yomichi 2004 R43 exact all-mode source draft, open sectional eave gutters; physical fields deliberately stale",
   "entry": "index.html",
   "files": {
     ".nojekyll": {
@@ -7,8 +7,8 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "CREDITS.txt": {
-      "bytes": 13177,
-      "sha256": "e65ded20e21b7d8586026eb02b2f727222ed9930e2c1f14b7662b6673af83676"
+      "bytes": 13440,
+      "sha256": "553987c4fe29ffe31161f40226d2892a0aed4580b611e37704891e7ac99dbcf8"
     },
     "SKY-SOURCES.md": {
       "bytes": 5679,
@@ -1191,8 +1191,8 @@
       "sha256": "7e1cd7c3254bd2d40c89db37c2e923089ff272879f6d3ceffabf4bfaf1eb3490"
     },
     "imports/placements.json": {
-      "bytes": 231829,
-      "sha256": "e373997bd794e3b9bd09fc730e1dd5f218646d5fa6679520f81964700c1e346a"
+      "bytes": 231857,
+      "sha256": "c78ddbb4db511a46b2aa8d3bc8908471071ecf860b28af8d46d53bd94c531281"
     },
     "imports/texture-fallback/03579cbecf3f11b1b2050d109301e64345d5dc3c71caebe22e71698ea152cc05.bin": {
       "bytes": 4181085,
@@ -1830,6 +1830,10 @@
         "bytes": 2544705,
         "sha256": "0b8453cfb7df895a34662d98bd7133a05411eb0fd961087cd7fa774db3b5926a"
       },
+      "imports/architecture/horizon-north-r43-open-gutters.glb.gz": {
+        "bytes": 3942142,
+        "sha256": "b0df8af53d262312d57cf269e9f463f00aa896073c291a91e16ded1ade05c749"
+      },
       "imports/architecture/horizon-southeast-r16.glb.gz": {
         "bytes": 1154848,
         "sha256": "117f3ea98a25352d3c2856b54de20e3b223b92e113dff0824e924bc27aff47b7"
@@ -2465,6 +2469,10 @@
       "imports/nature/nature-yamazakura-r41-pruned-i827.glb.gz": {
         "bytes": 374022,
         "sha256": "acbc2cd0038334c165503daf8a4b0f799ee4f195fc7a47a9481490eabcd8d150"
+      },
+      "imports/nature/nature-yamazakura-r43-gutter-pruned-i827.glb.gz": {
+        "bytes": 390561,
+        "sha256": "76732adcc7c2d10508176653a2085dd9fcb49329d57ef7f14490db1adaa1347b"
       },
       "imports/nature/nature-yanagi-pruned-i282.glb.gz": {
         "bytes": 262975,

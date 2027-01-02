@@ -96,3 +96,5 @@ R35–R39: exact source terrain partitions using Poly Haven CC0 asphalt_04, brus
 R35–R39: exact source terrain partitions using Poly Haven CC0 asphalt_04, brushed_concrete_2, gravel_concrete_04, grass_path_2 and sparse_grass. Source supported Japanese north parcel plinths and timber slats from old_planks_02, physical source private garden and hillside plantings with previously credited licensed vegetation models. No people or added music.
 
 R40 source overhead utility poles and line spans; R41 physical roof tile profiles and trimmed source cherry; R42 source low understory from already credited meshes. No new raster assets; lighting remains deliberately stale in source diagnostic.
+
+R43 source replacement of closed eave cylinders with 36 open thin-shell gutter sections, using previously credited material images; six MASK leaf cards trimmed only where physically crossing gutters. Physical lighting is deliberately stale in this source draft.

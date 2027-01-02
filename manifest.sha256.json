@@ -1,5 +1,5 @@
 {
-  "build": "Yomichi 2004 R42 exact all-mode source draft, overhead utility, roof tile profiles, summer understory; physical fields deliberately stale",
+  "build": "Yomichi 2004 R43 exact all-mode source draft, open sectional eave gutters; physical fields deliberately stale",
   "entry": "index.html",
   "files": {
     ".nojekyll": {
@@ -7,8 +7,8 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "CREDITS.txt": {
-      "bytes": 12842,
-      "sha256": "abdb1417d5d92c93f6bcbc50be0fe13a198163238eb80f6827470c7a9906861f"
+      "bytes": 13105,
+      "sha256": "2d3c9785e2b3b8ee7600d11c3853254382b9a696afd7ac143135b6d4575cd9ec"
     },
     "R34-SOURCE-DIAGNOSTIC.txt": {
       "bytes": 183,
@@ -21,6 +21,10 @@
     "R42-SOURCE-DIAGNOSTIC.txt": {
       "bytes": 164,
       "sha256": "50eb14b5daa6d764ac8a932b460471d7aed036aa731a4aecaebeaf760a254983"
+    },
+    "R43-SOURCE-DIAGNOSTIC.txt": {
+      "bytes": 192,
+      "sha256": "6879a1e02ef155b1592dfc949218535a382ed0da4e2c9fc72e77d37ea07141f0"
     },
     "SKY-SOURCES.md": {
       "bytes": 5679,
@@ -403,8 +407,8 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "evening/CREDITS.txt": {
-      "bytes": 13177,
-      "sha256": "e65ded20e21b7d8586026eb02b2f727222ed9930e2c1f14b7662b6673af83676"
+      "bytes": 13440,
+      "sha256": "553987c4fe29ffe31161f40226d2892a0aed4580b611e37704891e7ac99dbcf8"
     },
     "evening/SKY-SOURCES.md": {
       "bytes": 5679,
@@ -1587,8 +1591,8 @@
       "sha256": "7e1cd7c3254bd2d40c89db37c2e923089ff272879f6d3ceffabf4bfaf1eb3490"
     },
     "evening/imports/placements.json": {
-      "bytes": 231829,
-      "sha256": "e373997bd794e3b9bd09fc730e1dd5f218646d5fa6679520f81964700c1e346a"
+      "bytes": 231857,
+      "sha256": "c78ddbb4db511a46b2aa8d3bc8908471071ecf860b28af8d46d53bd94c531281"
     },
     "evening/imports/texture-fallback/03579cbecf3f11b1b2050d109301e64345d5dc3c71caebe22e71698ea152cc05.bin": {
       "bytes": 4181085,
@@ -1667,8 +1671,8 @@
       "sha256": "c8f81f9d36bd249823deed663688759b8b11e99bb3417870a7d1a5aabf0463c6"
     },
     "evening/manifest.sha256.json": {
-      "bytes": 125035,
-      "sha256": "37805a9fddde3f75e36359e5416793a64abcf54e901860ee3bf6c72d6c919109"
+      "bytes": 125390,
+      "sha256": "08abcba494d17f8093a1d8e9e4081dd585c8d846e337e5b46ad7414bdc24750a"
     },
     "evening/maps/0-c.webp": {
       "bytes": 528,
@@ -2245,6 +2249,10 @@
     "imports/architecture/horizon-north-r41-roofs.glb.gz": {
       "bytes": 2544705,
       "sha256": "0b8453cfb7df895a34662d98bd7133a05411eb0fd961087cd7fa774db3b5926a"
+    },
+    "imports/architecture/horizon-north-r43-open-gutters.glb.gz": {
+      "bytes": 3942142,
+      "sha256": "b0df8af53d262312d57cf269e9f463f00aa896073c291a91e16ded1ade05c749"
     },
     "imports/architecture/horizon-southeast-r16.glb.gz": {
       "bytes": 1154848,
@@ -3582,6 +3590,10 @@
       "bytes": 374022,
       "sha256": "acbc2cd0038334c165503daf8a4b0f799ee4f195fc7a47a9481490eabcd8d150"
     },
+    "imports/nature/nature-yamazakura-r43-gutter-pruned-i827.glb.gz": {
+      "bytes": 390561,
+      "sha256": "76732adcc7c2d10508176653a2085dd9fcb49329d57ef7f14490db1adaa1347b"
+    },
     "imports/nature/nature-yanagi-pruned-i282.glb.gz": {
       "bytes": 262975,
       "sha256": "f08c85e72a6b714295cd799b503c5fa89db141482b68db645030402807d62a41"
@@ -3683,8 +3695,8 @@
       "sha256": "7e1cd7c3254bd2d40c89db37c2e923089ff272879f6d3ceffabf4bfaf1eb3490"
     },
     "imports/placements.json": {
-      "bytes": 230821,
-      "sha256": "f037c46cdbf4391dc3c48f147e9116959de4d799068bdc1d6c7b3b62d8b31fa0"
+      "bytes": 230849,
+      "sha256": "226312ab64a59b4c3801f3bf31265dfc321641c74955a1294e1bef9a7ed6b913"
     },
     "imports/r24-ground-maps/28c9b9c881ee7aecf84b6d4ad70ac1b1e53d45fc54a9864b3114817353fc8831.png": {
       "bytes": 2679139,
@@ -4519,8 +4531,8 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "night/CREDITS.txt": {
-      "bytes": 13182,
-      "sha256": "0d16f16fa0c31710dc6ad366d6e07ed219876e2172cdbe2ca332395d6936a8ed"
+      "bytes": 13445,
+      "sha256": "047bd0468e54dd4925aee41289e2fcfbe4864609dfa7bca82d438344cef9b2ca"
     },
     "night/SKY-SOURCES.md": {
       "bytes": 5679,
@@ -5699,8 +5711,8 @@
       "sha256": "7e1cd7c3254bd2d40c89db37c2e923089ff272879f6d3ceffabf4bfaf1eb3490"
     },
     "night/imports/placements.json": {
-      "bytes": 231829,
-      "sha256": "5f0364d81d3623a8bd740613c6ebdceabab8b21e3ecc8d71025076a4583a3fee"
+      "bytes": 231857,
+      "sha256": "ad58520749d44276d74b0613f091f2e6f73d8a160420b9c5f21df253f52b3f62"
     },
     "night/imports/texture-fallback/03579cbecf3f11b1b2050d109301e64345d5dc3c71caebe22e71698ea152cc05.bin": {
       "bytes": 4181085,
@@ -5779,8 +5791,8 @@
       "sha256": "c8f81f9d36bd249823deed663688759b8b11e99bb3417870a7d1a5aabf0463c6"
     },
     "night/manifest.sha256.json": {
-      "bytes": 125313,
-      "sha256": "76a2e7edf8bc83902ebaf317b6256929e11a8b10bb7a6700debf50eaf79abdfb"
+      "bytes": 125668,
+      "sha256": "4aec7626cd6073589ea87aefc7610bc65d4d2cedf6634431976ecdff0222e669"
     },
     "night/maps/0-c.webp": {
       "bytes": 528,
@@ -6393,13 +6405,13 @@
     {
       "entry": "night/index.html",
       "id": "night",
-      "localManifestSHA256": "76a2e7edf8bc83902ebaf317b6256929e11a8b10bb7a6700debf50eaf79abdfb",
+      "localManifestSHA256": "4aec7626cd6073589ea87aefc7610bc65d4d2cedf6634431976ecdff0222e669",
       "profileSHA256": "1a655d354044a934429a0019b04a0c1f78650a5a9c0abde89c76006a2e7d8f7e"
     },
     {
       "entry": "evening/index.html",
       "id": "evening",
-      "localManifestSHA256": "37805a9fddde3f75e36359e5416793a64abcf54e901860ee3bf6c72d6c919109",
+      "localManifestSHA256": "08abcba494d17f8093a1d8e9e4081dd585c8d846e337e5b46ad7414bdc24750a",
       "profileSHA256": "42f4b040aab6ffb125fbcafba2f50e54dd32bcad717988eb2f908294c0b0fae0"
     }
   ],
