@@ -14999,6 +14999,21 @@
         1
       ],
       "yaw": 0
+    },
+    {
+      "landmark": "R58 late-summer actual source cabbage seedling leaf sheets, three cultivated field groups",
+      "model": "nature-r58-juvenile-cabbages",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "yaw": 0
     }
   ],
   "models": [
@@ -16428,6 +16443,14 @@
       "sourceSha256": "eb167ec701d760c2a3009db2de507827c0ba951d2a15e254171433f202083a86",
       "transferBytes": 2528592,
       "url": "nature/r55-real-grass-beds.glb.gz?v=r55source"
+    },
+    {
+      "adaptedSourceSha256": "97f4c072f581dcf45090d36a4861f76e5ae628f3cf13be1e3631fcdaf36c1ad7",
+      "decodedBytes": 669208,
+      "id": "nature-r58-juvenile-cabbages",
+      "sourceSha256": "97f4c072f581dcf45090d36a4861f76e5ae628f3cf13be1e3631fcdaf36c1ad7",
+      "transferBytes": 367186,
+      "url": "nature/r58-juvenile-cabbages.glb.gz?v=r58source"
     }
   ],
   "replacedShadowAreas": [

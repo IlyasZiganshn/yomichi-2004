@@ -1,5 +1,5 @@
 {
-  "build": "Yomichi 2004 R57 exact all-mode source draft, actual three agricultural edge fields; physical fields deliberately stale",
+  "build": "Yomichi 2004 R58 exact all-mode source draft, actual juvenile cabbage leaf sheets; physical fields deliberately stale",
   "entry": "index.html",
   "files": {
     ".nojekyll": {
@@ -7,8 +7,8 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "CREDITS.txt": {
-      "bytes": 18605,
-      "sha256": "34c6882c40b3373508c714728cb47d150bc6a56cd1bc83338ca2baa6267c2981"
+      "bytes": 19010,
+      "sha256": "0c46216a97b805e6548ca690af3fd26c42cc0c45e8ebd2004c111aa0aadf4293"
     },
     "SKY-SOURCES.md": {
       "bytes": 5679,
@@ -1187,8 +1187,8 @@
       "sha256": "7e1cd7c3254bd2d40c89db37c2e923089ff272879f6d3ceffabf4bfaf1eb3490"
     },
     "imports/placements.json": {
-      "bytes": 391280,
-      "sha256": "804132455114f3bfdb823ce29a33b05fc0292e05dd7d6a5e901ed2209bd386c0"
+      "bytes": 391967,
+      "sha256": "f67a2b99b490b832cc891922fc486c337d88e5fdbbc6189fe71a7c6ee3dfb0ca"
     },
     "imports/texture-fallback/03579cbecf3f11b1b2050d109301e64345d5dc3c71caebe22e71698ea152cc05.bin": {
       "bytes": 4181085,
@@ -2609,6 +2609,10 @@
       "imports/nature/r55-real-grass-beds.glb.gz": {
         "bytes": 2528592,
         "sha256": "887bdd6abf631dbd96184ff3b4293b94b81ec8d260d3aea8b035b22312735eff"
+      },
+      "imports/nature/r58-juvenile-cabbages.glb.gz": {
+        "bytes": 367186,
+        "sha256": "d5456eae2000140534f40b42807bddf0f55c15e88b0bf18d1a6ee8f2932fce63"
       },
       "imports/r24-ground-maps/186f1fc11441e70f498073697d57480ad1dabc13f8bddf924bf25dc636daead6.png": {
         "bytes": 1339397,
