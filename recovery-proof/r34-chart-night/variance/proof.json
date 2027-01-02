@@ -1,0 +1,21 @@
+{
+  "sourceInputDigest": "63fc612750ce99777626d83c96c0c14091796857037e9cb784557554bdccb443",
+  "canonicalGeometry": "fe32c2d31be9b8be396c090a62c7941e912e15263f2ad7c589ffdf7c6613a1e5",
+  "rows": [
+    {
+      "salt": 771233,
+      "spp": 128,
+      "receivers": 136239,
+      "rawHash": "68fd4df9a19b62b9ae02fc42f90eecc44bdcabc2b38eabb49d122f580dad0a3b",
+      "sha256": "3ab95b20df5aac5d63f471391689ee789470dd825fbb7020aa2c60e51479ba44"
+    },
+    {
+      "salt": 771241,
+      "spp": 128,
+      "receivers": 136239,
+      "rawHash": "ea6577bc35963635525fdb81814a84fc11708e64be6e2987e2f57e4ee5648d6d",
+      "sha256": "b36b23f421de30a289adf10438b4f8c582fc354e1281aa3773ad0abf6c8620ca"
+    }
+  ],
+  "scope": "Independent actual source estimators; no nighttime release acceptance yet."
+}

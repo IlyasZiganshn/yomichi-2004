@@ -1,0 +1,326 @@
+{
+  "sourceInputDigest": "63fc612750ce99777626d83c96c0c14091796857037e9cb784557554bdccb443",
+  "sourceCanonicalGeometry": "fe32c2d31be9b8be396c090a62c7941e912e15263f2ad7c589ffdf7c6613a1e5",
+  "mode": "night",
+  "receiverSHA256": "5d3d53e8d992fc284a5501989be2735b179c17bd73ebf8cf6045f5f142856218",
+  "width": 1024,
+  "height": 1024,
+  "layers": 2,
+  "encoding": "rgba16f-linear-irradiance-valid",
+  "rawHash": "28fbba29b3b8a2d65b07ecf791cf7b55652abe5605facb298d5ce62f307da03f",
+  "sha256": "4fa59fd1606a3672512bb83e921ca41132e4d1f7e19ea8404e0a41e238b8b12b",
+  "validTexels": 136239,
+  "acceptedCharts": 31,
+  "totalCharts": 31,
+  "allReceivers": 136239,
+  "visibility": 1035,
+  "visibilityTotal": 1942,
+  "rows": [
+    {
+      "chart": 0,
+      "samples": 16,
+      "visibleSamples": 16,
+      "median": 0.023731602304586496,
+      "p90": 0.05217173931861388,
+      "accepted": true,
+      "primarySpp": 256
+    },
+    {
+      "chart": 1,
+      "samples": 16,
+      "visibleSamples": 15,
+      "median": 0.0007442358002156521,
+      "p90": 0.008232676187617471,
+      "accepted": true,
+      "primarySpp": 512
+    },
+    {
+      "chart": 2,
+      "samples": 16,
+      "visibleSamples": 16,
+      "median": 0.006508352859444652,
+      "p90": 0.022168624395438066,
+      "accepted": true,
+      "primarySpp": 512
+    },
+    {
+      "chart": 3,
+      "samples": 16,
+      "visibleSamples": 16,
+      "median": 0.0006285141640156713,
+      "p90": 0.010463166993010546,
+      "accepted": true,
+      "primarySpp": 512
+    },
+    {
+      "chart": 4,
+      "samples": 16,
+      "visibleSamples": 15,
+      "median": 0.026239474645543458,
+      "p90": 0.04977866302020629,
+      "accepted": true,
+      "primarySpp": 256
+    },
+    {
+      "chart": 5,
+      "samples": 16,
+      "visibleSamples": 12,
+      "median": 0.0010459722463136648,
+      "p90": 0.004479068776833756,
+      "accepted": true,
+      "primarySpp": 512
+    },
+    {
+      "chart": 6,
+      "samples": 16,
+      "visibleSamples": 16,
+      "median": 0.005553269855944181,
+      "p90": 0.033806699092965575,
+      "accepted": true,
+      "primarySpp": 512
+    },
+    {
+      "chart": 7,
+      "samples": 16,
+      "visibleSamples": 16,
+      "median": 0.003133154269474158,
+      "p90": 0.05992882357710705,
+      "accepted": true,
+      "primarySpp": 256
+    },
+    {
+      "chart": 8,
+      "samples": 16,
+      "visibleSamples": 14,
+      "median": 0.011059547928161918,
+      "p90": 0.021016694687360928,
+      "accepted": true,
+      "primarySpp": 256
+    },
+    {
+      "chart": 9,
+      "samples": 16,
+      "visibleSamples": 16,
+      "median": 0.001224580060136629,
+      "p90": 0.0065312077357417096,
+      "accepted": true,
+      "primarySpp": 256
+    },
+    {
+      "chart": 10,
+      "samples": 16,
+      "visibleSamples": 16,
+      "median": 0.012807228050992991,
+      "p90": 0.05532769071969335,
+      "accepted": true,
+      "primarySpp": 512
+    },
+    {
+      "chart": 11,
+      "samples": 16,
+      "visibleSamples": 10,
+      "median": 0.00155226068709583,
+      "p90": 0.012756972524137898,
+      "accepted": true,
+      "primarySpp": 256
+    },
+    {
+      "chart": 12,
+      "samples": 16,
+      "visibleSamples": 3,
+      "median": 0.0003224603575275913,
+      "p90": 0.0006601718454402315,
+      "accepted": true,
+      "primarySpp": 512
+    },
+    {
+      "chart": 13,
+      "samples": 16,
+      "visibleSamples": 14,
+      "median": 0.005357419320124401,
+      "p90": 0.019147423841391828,
+      "accepted": true,
+      "primarySpp": 256
+    },
+    {
+      "chart": 14,
+      "samples": 16,
+      "visibleSamples": 14,
+      "median": 0.0022973829072706,
+      "p90": 0.023171241496456784,
+      "accepted": true,
+      "primarySpp": 512
+    },
+    {
+      "chart": 15,
+      "samples": 16,
+      "visibleSamples": 15,
+      "median": 0.001048057972310354,
+      "p90": 0.026429077210795442,
+      "accepted": true,
+      "primarySpp": 256
+    },
+    {
+      "chart": 16,
+      "samples": 16,
+      "visibleSamples": 14,
+      "median": 0.009412551388876242,
+      "p90": 0.04057097206324603,
+      "accepted": true,
+      "primarySpp": 256
+    },
+    {
+      "chart": 17,
+      "samples": 16,
+      "visibleSamples": 3,
+      "median": 2.6681604992830892e-05,
+      "p90": 0.001278619822327138,
+      "accepted": true,
+      "primarySpp": 256
+    },
+    {
+      "chart": 18,
+      "samples": 16,
+      "visibleSamples": 12,
+      "median": 0.003032013356693953,
+      "p90": 0.02200881902045304,
+      "accepted": true,
+      "primarySpp": 256
+    },
+    {
+      "chart": 19,
+      "samples": 16,
+      "visibleSamples": 4,
+      "median": 1.750467157957506e-05,
+      "p90": 0.0010403981110321831,
+      "accepted": true,
+      "primarySpp": 512
+    },
+    {
+      "chart": 20,
+      "samples": 16,
+      "visibleSamples": 13,
+      "median": 0.0062623777060902466,
+      "p90": 0.01750389227643607,
+      "accepted": true,
+      "primarySpp": 256
+    },
+    {
+      "chart": 21,
+      "samples": 16,
+      "visibleSamples": 6,
+      "median": 5.2575462239994e-05,
+      "p90": 0.00040723332598905255,
+      "accepted": true,
+      "primarySpp": 256
+    },
+    {
+      "chart": 22,
+      "samples": 16,
+      "visibleSamples": 14,
+      "median": 0.0024645079865565217,
+      "p90": 0.035010638549574646,
+      "accepted": true,
+      "primarySpp": 256
+    },
+    {
+      "chart": 23,
+      "samples": 16,
+      "visibleSamples": 4,
+      "median": 4.9348944204439254e-05,
+      "p90": 0.0015357675191314355,
+      "accepted": true,
+      "primarySpp": 512
+    },
+    {
+      "chart": 24,
+      "samples": 16,
+      "visibleSamples": 15,
+      "median": 0.01624690317681858,
+      "p90": 0.03589279060052441,
+      "accepted": true,
+      "primarySpp": 256
+    },
+    {
+      "chart": 25,
+      "samples": 16,
+      "visibleSamples": 14,
+      "median": 0.004324648925435867,
+      "p90": 0.03879668812454577,
+      "accepted": true,
+      "primarySpp": 256
+    },
+    {
+      "chart": 26,
+      "samples": 16,
+      "visibleSamples": 8,
+      "median": 3.603790382036159e-05,
+      "p90": 0.0017391241456165764,
+      "accepted": true,
+      "primarySpp": 512
+    },
+    {
+      "chart": 27,
+      "samples": 16,
+      "visibleSamples": 4,
+      "median": 5.15289586162128e-05,
+      "p90": 0.0021614352411852772,
+      "accepted": true,
+      "primarySpp": 256
+    },
+    {
+      "chart": 28,
+      "samples": 16,
+      "visibleSamples": 13,
+      "median": 0.002655332126981062,
+      "p90": 0.011700614083175815,
+      "accepted": true,
+      "primarySpp": 256
+    },
+    {
+      "chart": 29,
+      "samples": 16,
+      "visibleSamples": 16,
+      "median": 0.0017668328033460055,
+      "p90": 0.007282457220254789,
+      "accepted": true,
+      "primarySpp": 256
+    },
+    {
+      "chart": 30,
+      "samples": 16,
+      "visibleSamples": 14,
+      "median": 0.019258328515238014,
+      "p90": 0.047466511401746944,
+      "accepted": true,
+      "primarySpp": 256
+    }
+  ],
+  "evidence": [
+    {
+      "name": "ordinary-256",
+      "receivers": 75347,
+      "spp": 256,
+      "salt": 72013,
+      "rays": 19288832,
+      "outputSHA256": "e2e4edcdf0868bde9ffc93cc83266385c863ec2d1093745695a2e1683357d2c0"
+    },
+    {
+      "name": "hard-512",
+      "receivers": 60892,
+      "spp": 512,
+      "salt": 91019,
+      "rays": 31176704,
+      "outputSHA256": "3410b4d8cb67f6de32f8c434fffe35b67b251bd026fd4babae5b33ad0a43efd0"
+    },
+    {
+      "name": "independent-512",
+      "receivers": 496,
+      "spp": 512,
+      "salt": 128171,
+      "rays": 253952,
+      "outputSHA256": "a5260817a19a533a88fc29258d43e09634e8e357a684ec05750a7addc54cc443"
+    }
+  ],
+  "scope": "Separate R34 new front-side diffuse atlas physically traced on exact updated R34 source for the selected mode. No prior atlas data included, no runtime installation. Night initial raw estimator preserves all measured samples for independent variance assessment only; no nighttime chart accepted for release by this floor alone. Invalid chart sides in day/evening remain RGBA zero. Later combine with R28 physically accepted existing atlas after source-lock proof, and actual renderer visual validation, plus targeted high-variance independent outlier validation before publication."
+}
