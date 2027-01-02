@@ -107,10 +107,10 @@ export async function openSlice(canvas,notify){
  // Actual source map residency: in detail QA, highest fidelity models load first
  // and reuse the same source raster across all models. No duplicated low/high textures.
  const allocated=new Map(),cohorts=new Map();let textureBytes=0;
- const capFor=id=>!detail?384:/^(arch-house2|arch-machiya)$/.test(id)?640:/^aki-(hoshino|kikuya)$/.test(id)?512:384;
+ const capFor=id=>!detail?384:id==='arch-house2'?640:384;
  const cacheFor=cap=>{const k=detail?0:cap;if(!cohorts.has(k))cohorts.set(k,new Map());return cohorts.get(k)};
  const textureCost=(w,h)=>{let bytes=0;while(true){bytes+=w*h*4;if(w===1&&h===1)return bytes;w=Math.max(1,w>>1);h=Math.max(1,h>>1)}};
- const surface={contentCache:detail?new Map():null,contentHits:0,edgeCap:detail?640:384,fallback:cacheFor(384),get:()=>null,registerFallback:(tex,blob,sw,sh,srgb,sam,edge)=>{
+ const surface={contentCache:detail?new Map():null,contentHits:0,edgeCap:384,fallback:cacheFor(384),get:()=>null,registerFallback:(tex,blob,sw,sh,srgb,sam,edge)=>{
   if(allocated.has(tex))return;const scale=Math.min(1,edge/Math.max(sw,sh)),w=Math.max(1,Math.round(sw*scale)),h=Math.max(1,Math.round(sh*scale)),bytes=textureCost(w,h);
   allocated.set(tex,{w,h,bytes,sourceW:sw,sourceH:sh,srgb});textureBytes+=bytes;
   if(detail)req(textureBytes<=480*1024**2,'Bounded imported texture allocation exceeded: '+textureBytes+' bytes');

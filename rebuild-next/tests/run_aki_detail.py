@@ -7,7 +7,7 @@ class H(http.server.SimpleHTTPRequestHandler):
  def log_message(self,*args):pass
 server=http.server.ThreadingHTTPServer(('127.0.0.1',0),H);threading.Thread(target=server.serve_forever,daemon=True).start()
 out=Path('aki-detail-receipt');out.mkdir(exist_ok=True)
-receipt={'scope':'Source texture residency comparison only; no geometry/lighting change; fixed legal close building views and ordinary walk separately. Actual WARP not user GPU.','variants':[]}
+receipt={'scope':'Narrow W4 source texture residency comparison (other source maps shared only if identical); no geometry/lighting change; fixed legal close building views and ordinary walk separately. Actual WARP not user GPU.','variants':[]}
 with sync_playwright() as p:
  b=p.chromium.launch(headless=True,args=['--use-gl=angle','--use-angle=d3d11-warp','--ignore-gpu-blocklist'])
  try:
