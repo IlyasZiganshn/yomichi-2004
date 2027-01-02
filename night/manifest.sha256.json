@@ -1,5 +1,5 @@
 {
-  "build": "Yomichi 2004 R55 exact all-mode source draft, actual CC0 grass meshes across 27 planted beds; physical fields deliberately stale",
+  "build": "Yomichi 2004 R56 exact all-mode source draft, fitted effective macro-grass BRDF; physical fields deliberately stale",
   "entry": "index.html",
   "files": {
     ".nojekyll": {
@@ -7,8 +7,8 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "CREDITS.txt": {
-      "bytes": 17623,
-      "sha256": "6ce6cfd3097fe2cddfc8b42ad8023b99d3f950fbabb609cb5878dc96139f2448"
+      "bytes": 18087,
+      "sha256": "64d760d16ff87c76a689332c5bffdd4e42bf8eda213602ad2efeffea63e256cc"
     },
     "SKY-SOURCES.md": {
       "bytes": 5679,
@@ -299,12 +299,12 @@
       "sha256": "6f98f8717a64eba31a4626c05b0798b77ca23dfe005640b73fadb3c1f4a5795d"
     },
     "imports-gltf.mjs": {
-      "bytes": 21211,
-      "sha256": "530ddc878c6aea4cd2e6fa8e3b7df838083b061b4d3eaaae0ac60eeef3bb9233"
+      "bytes": 21677,
+      "sha256": "018eacbba616d7c19557f2595c3d79d7cafbd6175262078915a03e1de05b82e6"
     },
     "imports-render.mjs": {
-      "bytes": 36305,
-      "sha256": "f6833ff512cef6939df8587d0cd5e206ce9a3db104afdbd8d4d22fa4f21575f3"
+      "bytes": 36429,
+      "sha256": "42a8cc14cca66a41d2bf71d72cd301c6519f91ccbed2de7df2377c7820c83be7"
     },
     "imports/architecture/aki-arakawa.glb.gz": {
       "bytes": 1492501,
@@ -1187,8 +1187,8 @@
       "sha256": "7e1cd7c3254bd2d40c89db37c2e923089ff272879f6d3ceffabf4bfaf1eb3490"
     },
     "imports/placements.json": {
-      "bytes": 391274,
-      "sha256": "b0a8076e1969e062716867305e479e7c50103854d426e0ec2836289ac219fbf9"
+      "bytes": 391279,
+      "sha256": "3cb46171d0638a7da0923f488e786c6ca787688ca87bf1218ba5e3f41c86714f"
     },
     "imports/texture-fallback/03579cbecf3f11b1b2050d109301e64345d5dc3c71caebe22e71698ea152cc05.bin": {
       "bytes": 4181085,
@@ -2073,6 +2073,10 @@
       "imports/district/r49b-native-soil-dry-grass.glb.gz": {
         "bytes": 1135060,
         "sha256": "a2fac2e4642d68c53eb98693a84ef188b9548fc4e0f61408ea00c2a775cb08b6"
+      },
+      "imports/district/r56-native-soil-effective-canopy.glb.gz": {
+        "bytes": 1135153,
+        "sha256": "0b7c8a2a9f1718ac8a7a578598d53ae3a41f46a246e2577ed4accad2b4b5814d"
       },
       "imports/district/vending.glb.gz": {
         "bytes": 1635353,

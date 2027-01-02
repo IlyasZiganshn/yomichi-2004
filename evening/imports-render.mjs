@@ -49,7 +49,7 @@ uniform vec4 clip;uniform vec3 eye,sunDir,sunRGB,emFactor;
 uniform vec4 material; // roughness factor, metalness factor, normal scale, occlusion strength
 uniform vec3 outerSky[9];uniform bool outerGround;
 vec3 outerDiffuse(vec3 N){return max(vec3(0.),outerSky[0]+outerSky[1]*N.x+outerSky[2]*N.y+outerSky[3]*N.z+outerSky[4]*N.x*N.y+outerSky[5]*N.y*N.z+outerSky[6]*(3.*N.y*N.y-1.)+outerSky[7]*N.x*N.z+outerSky[8]*(N.x*N.x-N.z*N.z));}
-uniform bool iNormalRG,iMetalRG;uniform float specF0;uniform int hasNormal,hasTangent,unlit,alphaBlend,isFoliage;out vec4 outColour;
+uniform bool iNormalRG,iMetalRG;uniform float specF0,specWeight;uniform int hasNormal,hasTangent,unlit,alphaBlend,isFoliage;out vec4 outColour;
 float oldVisible(vec3 P,vec3 N){vec3 q=(oldLM*vec4(P+N*.016,1.)).xyz*.5+.5;if(min(min(q.x,q.y),q.z)<0.||max(max(q.x,q.y),q.z)>1.)return 1.;
  float z=q.z-.00022-.00029*(1.-max(dot(N,sunDir),0.));return yDepthCompare(oldShadow,vec3(q.xy,z));}
 vec3 normalAt(vec3 ng){if(hasNormal==0)return ng;
@@ -70,7 +70,7 @@ void main(){if(dot(clip,vec4(wp,1.))<0.)discard;
  vec3 f0=mix(vec3(specF0),C.rgb,metal),h=normalize(sunDir+V);float nh=max(dot(N,h),0.),vh=max(dot(V,h),0.);
  float a=r*r,a2=a*a,d=nh*nh*(a2-1.)+1.,D=a2/max(3.141593*d*d,.0000001);
  float Vis=.5/max(.00001,nl*sqrt(nv*nv*(1.-a2)+a2)+nv*sqrt(nl*nl*(1.-a2)+a2));
- vec3 F=f0+(1.-f0)*pow(1.-vh,5.);
+ vec3 F=(f0+(1.-f0)*pow(1.-vh,5.))*specWeight;
  vec2 disk=(alphaBlend!=0||isFoliage!=0)?vec2(1.,0.):yMixedSun(wp,Ng);
  float sunFraction=disk.y>.999?disk.x:mix(oldVisible(wp,Ng)*importedVisibility(wp,Ng),disk.x,disk.y);
  float sh=sunFraction*crossingVisibility(wp,Ng);
@@ -82,11 +82,11 @@ void main(){if(dot(clip,vec4(wp,1.))<0.)discard;
   ivec3 z=textureSize(iCandidates,0);
   vec3 hi=iGridLo+vec3(ivec3(z.x/iGridBlocks,z.y,z.z))/iGridScale;
   if(length(wp-clamp(wp,iGridLo,hi))>14.25){
-   vec3 ambient=C.rgb*(1.-f0)*(1.-metal)*outerDiffuse(N);
+   vec3 ambient=C.rgb*(1.-f0*specWeight)*(1.-metal)*outerDiffuse(N);
    if(isFoliage!=0)ambient+=.08*C.rgb*(outerDiffuse(-N)+sunRGB*max(dot(-N,sunDir),0.)*sh);
    vec3 rd=reflect(-V,N);vec3 env=rd.y>=0.?ySky(rd):outerDiffuse(rd)*.24;
    float ao=mix(1.,texture(aoTex,tx(3,uvSet.w)).r,material.w);
-   vec3 L=direct+(ambient+env*f0*.65)*ao+emFactor*texture(emTex,tx(4,uvEm)).rgb;
+   vec3 L=direct+(ambient+env*f0*.65*specWeight)*ao+emFactor*texture(emTex,tx(4,uvEm)).rgb;
    outColour=vec4(yLocalAir(max(vec3(0.),L),wp,eye,sunDir,sunRGB,oldShadow,oldLM),alphaBlend==0?1.:C.a);
    return;
   }
@@ -104,7 +104,7 @@ void main(){if(dot(clip,vec4(wp,1.))<0.)discard;
  vec4 baked=vec4(0.);if(iContactOn!=0&&iChartEnabled>.5&&all(greaterThanEqual(iChartUV,vec2(0.))))baked=textureLod(iContactAtlas,vec3(iChartUV,gl_FrontFacing?0.:1.),0.);
  // The measured field uses the actual authored smooth normal; reject extreme mapped normal deviation.
  baked*=smoothstep(.5,.8660254,dot(N,Ng));float measured=clamp(baked.a,0.,1.);E=E*(1.-measured)+baked.rgb;
- float ao=mix(1.,texture(aoTex,tx(3,uvSet.w)).r,material.w);vec3 ambient=C.rgb*(1.-f0)*(1.-metal)*E;
+ float ao=mix(1.,texture(aoTex,tx(3,uvSet.w)).r,material.w);vec3 ambient=C.rgb*(1.-f0*specWeight)*(1.-metal)*E;
  if(isFoliage!=0){vec2 bUV=yLatlong(-N);vec3 back=iTownActive?iDiffuse(diffuseSH,townField,-N):mix(textureLod(diffuseSH,vec3(bUV,field.x),0.).rgb,textureLod(diffuseSH,vec3(bUV,field.y),0.).rgb,field.z);
   // Modest thin-leaf transmission; pigment determines absorption, no emission.
   back=mix(back,outerDiffuse(-N),outerMix);ambient+=.08*C.rgb*(back+sunRGB*max(dot(-N,sunDir),0.)*sh);}
@@ -125,7 +125,7 @@ void main(){if(dot(clip,vec4(wp,1.))<0.)discard;
   vec3 specDirect=sunRGB*nl*sh*(3.141593*D*Vis*F);
   outColour=vec4(max(vec3(0.),(sp+specDirect)/opacity),opacity);return;
  }
- vec3 measuredDiffuse=C.rgb*(1.-f0)*(1.-metal)*baked.rgb;vec3 indirect=(ambient-measuredDiffuse+sp)*ao+measuredDiffuse;
+ vec3 measuredDiffuse=C.rgb*(1.-f0*specWeight)*(1.-metal)*baked.rgb;vec3 indirect=(ambient-measuredDiffuse+sp*specWeight)*ao+measuredDiffuse;
  vec3 L=direct+indirect+emFactor*texture(emTex,tx(4,uvEm)).rgb;
  outColour=vec4(yLocalAir(max(vec3(0.),L),wp,eye,sunDir,sunRGB,oldShadow,oldLM),alphaBlend==0?1.:C.a);
 }`;}
@@ -230,7 +230,7 @@ const emKeys=new Set();for(const e of PROFILE.emissiveOverrides||[]){let k=e.mod
   for(let i=0;i<(isDepth?1:5);i++){let map=m.maps[i];all.push(...(map?.mat||mat3Identity));uv.push(map?.uv||0);bind(slots[i],g.TEXTURE_2D,(isDepth?map?.tex:gpu.resolve(map?.tex))||fallback[i]);}
   g.uniformMatrix3fv(U('uvX[0]'),false,all);g.uniform4i(U('uvSet'),uv[0],uv[1]||0,uv[2]||0,uv[3]||0);g.uniform1i(U('baseTex'),0);
   if(isDepth)return;g.uniform1i(U('uvEm'),uv[4]);for(let [i,n]of [[1,'ormTex'],[2,'normTex'],[3,'aoTex'],[4,'emTex']])g.uniform1i(U(n),slots[i]);
-  g.uniform4f(U('material'),m.rough,m.metal,m.normal,m.ao);g.uniform3fv(U('emFactor'),m.em);g.uniform1f(U('specF0'),((1-m.ior)/(1+m.ior))**2);
+  g.uniform4f(U('material'),m.rough,m.metal,m.normal,m.ao);g.uniform3fv(U('emFactor'),m.em);g.uniform1f(U('specF0'),((1-m.ior)/(1+m.ior))**2);g.uniform1f(U('specWeight'),m.specWeight??1);
   g.uniform1i(U('iNormalRG'),m.maps[2]?.gpuRole==='n'?1:0);g.uniform1i(U('iMetalRG'),m.maps[1]?.gpuRole==='m'?1:0);g.uniform1i(U('unlit'),m.unlit?1:0);g.uniform1i(U('hasNormal'),m.maps[2]?1:0);
   const tm=m.maps[2];g.uniform1i(U('hasTangent'),hasTan&&(!tm||(tm.uv===0&&tm.mat[1]===0&&tm.mat[3]===0&&tm.mat[0]>0&&tm.mat[4]>0))?1:0);
   g.uniform1i(U('alphaBlend'),m.mode==='BLEND'?1:0);g.uniform1i(U('iClosedClear'),m.closedClear?1:0);g.uniform1i(U('isFoliage'),m.mode==='MASK'&&m.double&&m.metal<.25?1:0);g.uniform1i(U('outerGround'),m.label.startsWith('ambientCG Grass004')||m.label.startsWith('ambientCG Ground003')||m.label.startsWith('Native retained exact source soil')?1:0);
