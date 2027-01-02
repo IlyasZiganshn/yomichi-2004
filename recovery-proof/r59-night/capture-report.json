@@ -1,0 +1,495 @@
+{
+  "geometryDigest": "fa5fc96e61319c8d1f22050cdf977c1bda2f39cf096a593203c32689a647dc17",
+  "canonicalGeometry": "a4ccae74cdae492cd76b2486491e9389ef13bbddf67cd955a54bb197f4853dcd",
+  "lightingProfile": {
+    "sourceSHA256": "4cdbf6cbf0219c5d8f3dd9595631ddec26aef8c14873edb22e5361e23ec56dd6",
+    "kind": "night",
+    "solarDirection": [
+      -0.49099382042267586,
+      -0.5486151598677634,
+      -0.676717426013261
+    ],
+    "solarEoverPi": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "solarDiskRadiusRad": 0.00464257581,
+    "radianceScale": 256,
+    "skyAngularSHA256": "a42e6982c99f9e82e631df53433707a6a12164cc2e7cce0aad07f12099c76cd8",
+    "skyDisplaySHA256": "b37d6e18949edc9c42a63e7511a19a64254c4b3e92bedfac34179fd39c561e57",
+    "emissiveOverrideCount": 21,
+    "emissiveOverridesSHA256": "7b048f2c33132d1bc385725ecbf33edde45d890519ded24b0808f60314aefeeb",
+    "nativeWireSHA256": "7acbc3f3b28b379bd243657558c352f2312baa93d1fb7e97d47df0d31cf00722"
+  },
+  "triangles": 5799132,
+  "models": 167,
+  "instances": 1102,
+  "materials": 1658,
+  "imageMaps": 802,
+  "positions": 252,
+  "resolution": [
+    64,
+    32
+  ],
+  "samples": 128,
+  "primaryPaths": 66060288,
+  "traceSeconds": 802.0,
+  "threads": 4,
+  "memoryBudget": {
+    "faces": 5799132,
+    "bvhNodeUpperReservation": 2097151,
+    "estimatedNativeMiB": 1460.5735359191895,
+    "availableMemoryMiB": 14597.03515625
+  },
+  "directVsSH_absP95": 0.007834221267299341,
+  "maxRawRadiance": 258.3387756347656,
+  "sourceLockSHA256": "7a080a2c7187b739195a5a229deb169f10b9a7c15829b57011bf3a19dbb1ad76",
+  "captureInputSHA256": "34fadd2d0dd2536356f3fcdd7679255e59b19cc0ac36d8a64ee3304c395b68d7",
+  "solverSHA256": "93662aa323cfee666febc7727cdd41663a482a4c8a9bde4da0168e6c14aa60d3",
+  "profileEmitterAudit": [
+    {
+      "modelId": "aki-arakawa",
+      "materialName": "MAT_HSA_Lamp",
+      "sourceMaterialSHA256": "43ee0eabdf85dd9075ac2b9c5559f76d986632bcc51813c88affb692215f0fea",
+      "actualAreaM2PerInstance": [
+        0.3839215117588346
+      ],
+      "actualTrianglesPerInstance": [
+        828
+      ],
+      "instanceIndices": [
+        559
+      ],
+      "emissionRGB": [
+        0.28297670138403425,
+        0.13541152063344664,
+        0.043667965238176225
+      ]
+    },
+    {
+      "modelId": "aki-hinata",
+      "materialName": "MAT_CLS_Lamp",
+      "sourceMaterialSHA256": "dcfa8fd8fc2eefdae44333b06228bb468cd5d946a6861c3a4fb06ea6aab76f20",
+      "actualAreaM2PerInstance": [
+        0.06733345599837524
+      ],
+      "actualTrianglesPerInstance": [
+        192
+      ],
+      "instanceIndices": [
+        554
+      ],
+      "emissionRGB": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "modelId": "aki-hoshino",
+      "materialName": "MAT_KK_Lamp",
+      "sourceMaterialSHA256": "683b96e418e42a8fc10d984d5c8a51bc7ef8d4984fab9966bd8c610774ff7069",
+      "actualAreaM2PerInstance": [
+        0.1245052814977102
+      ],
+      "actualTrianglesPerInstance": [
+        786
+      ],
+      "instanceIndices": [
+        555
+      ],
+      "emissionRGB": [
+        0.5235481178678422,
+        0.25053103813324534,
+        0.08079209666289308
+      ]
+    },
+    {
+      "modelId": "aki-imai",
+      "materialName": "MAT_HSR_Lamp",
+      "sourceMaterialSHA256": "897b2616884ae0b691ec8b9840eb23fb9f5d9b8a5a199b8f1e643fef06ef1e52",
+      "actualAreaM2PerInstance": [
+        1.3128902438908336
+      ],
+      "actualTrianglesPerInstance": [
+        512
+      ],
+      "instanceIndices": [
+        557
+      ],
+      "emissionRGB": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "modelId": "aki-imai",
+      "materialName": "MAT_KB_Lamp",
+      "sourceMaterialSHA256": "06867f14840637a47015f710ab954a0eadce23e3a13cb36d7376d49113a08676",
+      "actualAreaM2PerInstance": [
+        0.2345419554145764
+      ],
+      "actualTrianglesPerInstance": [
+        104
+      ],
+      "instanceIndices": [
+        557
+      ],
+      "emissionRGB": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "modelId": "aki-kikuya",
+      "materialName": "MAT_DN_Lamp",
+      "sourceMaterialSHA256": "590e00d566d5baca68af2cd2347492b70f387bba2173bd0fe7bd4b069078dc68",
+      "actualAreaM2PerInstance": [
+        0.09664350440751357
+      ],
+      "actualTrianglesPerInstance": [
+        320
+      ],
+      "instanceIndices": [
+        556
+      ],
+      "emissionRGB": [
+        1.28473159345694,
+        0.6147766152653675,
+        0.19825524253082452
+      ]
+    },
+    {
+      "modelId": "aki-komatsu",
+      "materialName": "MAT_PF_Lamp",
+      "sourceMaterialSHA256": "98e9b500ad7e4d9d7fca12f8835562dc5b0aa9ad5df7f1d6e8c329e8f25de9c3",
+      "actualAreaM2PerInstance": [
+        3.6567532896747545
+      ],
+      "actualTrianglesPerInstance": [
+        402
+      ],
+      "instanceIndices": [
+        560
+      ],
+      "emissionRGB": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "modelId": "aki-nakatani",
+      "materialName": "MAT_HTB_Lamp",
+      "sourceMaterialSHA256": "900644ecc463ca94c45ffbc17c17fe44f2d7fb41b0f443137e7831a95c353014",
+      "actualAreaM2PerInstance": [
+        0.06467089709643598
+      ],
+      "actualTrianglesPerInstance": [
+        108
+      ],
+      "instanceIndices": [
+        558
+      ],
+      "emissionRGB": [
+        0.2620904242392222,
+        0.10936130613573966,
+        0.026211222771328615
+      ]
+    },
+    {
+      "modelId": "aki-tada",
+      "materialName": "MAT_HTB_Lamp",
+      "sourceMaterialSHA256": "900644ecc463ca94c45ffbc17c17fe44f2d7fb41b0f443137e7831a95c353014",
+      "actualAreaM2PerInstance": [
+        0.5706482703635789
+      ],
+      "actualTrianglesPerInstance": [
+        620
+      ],
+      "instanceIndices": [
+        562
+      ],
+      "emissionRGB": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "modelId": "arcade-entry",
+      "materialName": "MAT_ARC_Lamp",
+      "sourceMaterialSHA256": "ba8b8ae43ef8b96f758e5871ca47d899849715b2a4ff6661f600be89b20a91c0",
+      "actualAreaM2PerInstance": [
+        0.38568143987892467
+      ],
+      "actualTrianglesPerInstance": [
+        694
+      ],
+      "instanceIndices": [
+        509
+      ],
+      "emissionRGB": [
+        0.29637491922845,
+        0.1935828386037929,
+        0.11185192933661289
+      ]
+    },
+    {
+      "modelId": "arcade-span",
+      "materialName": "MAT_ARC_Lamp",
+      "sourceMaterialSHA256": "ba8b8ae43ef8b96f758e5871ca47d899849715b2a4ff6661f600be89b20a91c0",
+      "actualAreaM2PerInstance": [
+        0.7713628059802556
+      ],
+      "actualTrianglesPerInstance": [
+        1388
+      ],
+      "instanceIndices": [
+        510
+      ],
+      "emissionRGB": [
+        0.296374947575459,
+        0.19358285711917364,
+        0.11185194003477741
+      ]
+    },
+    {
+      "modelId": "arch-machiya",
+      "materialName": "WindowLight_Mat",
+      "sourceMaterialSHA256": "09c4cd16c81aef45bd7e38303848943451b444448731041bc307f3e7eb8cf399",
+      "actualAreaM2PerInstance": [
+        0.0
+      ],
+      "actualTrianglesPerInstance": [
+        0
+      ],
+      "instanceIndices": [
+        524
+      ],
+      "emissionRGB": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "modelId": "arch-timber",
+      "materialName": "Windows",
+      "sourceMaterialSHA256": "3bcd86a4a3d58d3c77a37c5860f7cc5321b681519a77a447255052c0fa4829bb",
+      "actualAreaM2PerInstance": [
+        0.32115995882670545
+      ],
+      "actualTrianglesPerInstance": [
+        10
+      ],
+      "instanceIndices": [
+        535
+      ],
+      "emissionRGB": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "modelId": "banner-light",
+      "materialName": "MAT_SG_Light_banner-lantern",
+      "sourceMaterialSHA256": "e6fc5572b6e4c0efb11e6c754c0e59623e7a03c913c188d43f91cb222c103e71",
+      "actualAreaM2PerInstance": [
+        1.1251155702585562,
+        1.1251155702585562
+      ],
+      "actualTrianglesPerInstance": [
+        256,
+        256
+      ],
+      "instanceIndices": [
+        512,
+        514
+      ],
+      "emissionRGB": [
+        0.030129567671063152,
+        0.012572030753802409,
+        0.003013207416953283
+      ]
+    },
+    {
+      "modelId": "green-booth",
+      "materialName": "MAT_PhoneBooth_phone-booth-green_CeilingLight",
+      "sourceMaterialSHA256": "4514233e8064437a1d9d1179bc62ce6de7bac2d54f6ab6f46c0f2485184666c7",
+      "actualAreaM2PerInstance": [
+        0.09804011718094596
+      ],
+      "actualTrianglesPerInstance": [
+        12
+      ],
+      "instanceIndices": [
+        516
+      ],
+      "emissionRGB": [
+        0.35484326840162556,
+        0.23177253775541581,
+        0.13391789118376052
+      ]
+    },
+    {
+      "modelId": "hoshino-twin-fluorescent",
+      "materialName": "Light",
+      "sourceMaterialSHA256": "68bdc2efc6afc54c9c3c8d3a4779798d01a6f8673cf51237a5625466f5cee7bd",
+      "actualAreaM2PerInstance": [
+        0.25284161285350504,
+        0.25284161285350504,
+        0.25284161285350504
+      ],
+      "actualTrianglesPerInstance": [
+        192,
+        192,
+        192
+      ],
+      "instanceIndices": [
+        504,
+        505,
+        506
+      ],
+      "emissionRGB": [
+        1.3169479274832787,
+        0.8601892452953647,
+        0.49701630255465395
+      ]
+    },
+    {
+      "modelId": "kitahashi-gate",
+      "materialName": "MAT_ARC_Lamp",
+      "sourceMaterialSHA256": "ba8b8ae43ef8b96f758e5871ca47d899849715b2a4ff6661f600be89b20a91c0",
+      "actualAreaM2PerInstance": [
+        0.038943020724007425
+      ],
+      "actualTrianglesPerInstance": [
+        192
+      ],
+      "instanceIndices": [
+        508
+      ],
+      "emissionRGB": [
+        1.2186764948966446,
+        0.5085117231035303,
+        0.1218777877392499
+      ]
+    },
+    {
+      "modelId": "mamachari-carrier",
+      "materialName": "MAT_Bike_Lamp",
+      "sourceMaterialSHA256": "dcd5e46e5295dac362f092a8ce2a7932c6b32352329f7658c7762ab99f99ef11",
+      "actualAreaM2PerInstance": [
+        0.00027464110949255803
+      ],
+      "actualTrianglesPerInstance": [
+        84
+      ],
+      "instanceIndices": [
+        452
+      ],
+      "emissionRGB": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "modelId": "mamachari-child",
+      "materialName": "MAT_Bike_Lamp",
+      "sourceMaterialSHA256": "dcd5e46e5295dac362f092a8ce2a7932c6b32352329f7658c7762ab99f99ef11",
+      "actualAreaM2PerInstance": [
+        0.00027464110949255803
+      ],
+      "actualTrianglesPerInstance": [
+        84
+      ],
+      "instanceIndices": [
+        451
+      ],
+      "emissionRGB": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "modelId": "suzuran-light",
+      "materialName": "MAT_SG_Light_suzuran-three",
+      "sourceMaterialSHA256": "b6b6bd872b2af16c7371b943e93907d980a7ccaab36ad0bbcd117ea818e5c593",
+      "actualAreaM2PerInstance": [
+        1.3179414761199881,
+        1.3179414761199904
+      ],
+      "actualTrianglesPerInstance": [
+        4224,
+        4224
+      ],
+      "instanceIndices": [
+        511,
+        513
+      ],
+      "emissionRGB": [
+        0.2547664429420478,
+        0.16234428850466062,
+        0.08981581981989545
+      ]
+    },
+    {
+      "modelId": "municipal-pole-r45-fluorescent",
+      "materialName": "R45 20W fluorescent source diffuser",
+      "sourceMaterialSHA256": "f2f23fd37b54c42449b7077c8ded685d72209d04c4aff2ad98ee3ba4aa03a9b1",
+      "actualAreaM2PerInstance": [
+        0.19380357187351552,
+        0.1938035718735162,
+        0.1938035718735162,
+        0.19380357187351602,
+        0.1938035718735162,
+        0.19380357187351677,
+        0.1938035718735172,
+        0.1938035718735167,
+        0.19380357187351688,
+        0.193803571873516
+      ],
+      "actualTrianglesPerInstance": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "instanceIndices": [
+        844,
+        845,
+        846,
+        847,
+        848,
+        849,
+        850,
+        851,
+        852,
+        853
+      ],
+      "emissionRGB": [
+        0.18535303035984868,
+        0.12678210780712715,
+        0.07912362327450534
+      ]
+    }
+  ],
+  "sha256": {
+    "irradiance.json": "155d636fbd88c96af7097938b296540babaa3d5c7996a648dbe96b0c0fddb0cc",
+    "reflections.json": "232c56a9b0cbcac90feeeb7f4c5d0cef0b9fa69e4118e5a647eb857738788e95",
+    "reflections.bin.gz": "f33ed840ff50ec0fcca0a0045714187a78f40dac854ee7931e508814c23d90aa"
+  }
+}

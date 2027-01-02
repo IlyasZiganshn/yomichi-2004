@@ -2,7 +2,7 @@ import {constEdgeSky} from '../edge-light-coeff.mjs';
 import {createFacadeSurfaces} from './facade-surfaces.mjs?v=r59source';
 import {graphicsBudget,assertGraphics,drainGpu} from './gpu-budget.mjs?v=r11';
 import {PROFILE} from './lighting-profile.mjs';
-import {loadContactAtlas} from './contact-atlas.mjs?v=r34source';
+import {loadContactAtlas} from './contact-atlas.mjs?v=r28phys';
 import {thinRT,dielectricGLSL} from './thin-dielectric.mjs';
 import {mixedSunGLSL} from './mixed-sun.mjs?v=r22south';
 // Integrated licensed-model forward pass. One WebGL2 context, camera and linear
@@ -148,7 +148,7 @@ function shTexture(g,doc){
  for(let [name,v]of [[g.TEXTURE_MIN_FILTER,g.LINEAR],[g.TEXTURE_MAG_FILTER,g.LINEAR],[g.TEXTURE_WRAP_S,g.REPEAT],[g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE]])g.texParameteri(g.TEXTURE_2D_ARRAY,name,v);return t;
 }
 export async function createImportsRenderer(g,{program,measuredSun,blockerField,probeGLSL,skyGLSL,roughGLSL,dynamicShadowGLSL,optics,dielectric,moving,SUN,WHITE,lm,sm,sRes}){
- const base=new URL('./imports/placements.json?v=r34source',location.href);
+ const base=new URL('./imports/placements.json?v=r28phys',location.href);
  const json=async url=>{let r=await fetch(url);if(!r.ok)throw Error('Missing imported-model metadata '+url);return r.json();};
  const [doc,irr]=await Promise.all([json(base),json(new URL('./irradiance.json?v=r28phys',base))]);
  const glassRef=doc.glassRegistry,glassExpected='75ead80b8a9d3ad25780f4f91f767be2166fedeb438cca4c90fe879f7ad8fce0';
