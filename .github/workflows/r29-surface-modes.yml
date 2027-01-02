@@ -1,4 +1,4 @@
-name: R50 exact accepted combined source daylight evening facade adaptive irradiance
+name: R54 actual repaired balcony source daylight evening facade adaptive irradiance
 on:
   push:
     branches: [qa/r29-surface-modes]
@@ -19,8 +19,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: a9c2c730c71ac39e4f8dacac81e4220bd505f1a4
-          path: r50-diagnostic
+          ref: 4a939be71ee0cb7067b5159738178b47791154e3
+          path: r54-diagnostic
           fetch-depth: 1
       - uses: actions/setup-python@v5
         with:
@@ -31,7 +31,7 @@ jobs:
           curl -fLsS https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/7ae528de4eafa95537f8b8fc007102d706e15cdb/recovered/frontage-r28/R28-reproducible-bake-tools-v2.tar.gz -o tools.tar.gz
           echo 'bce549c76d5b20fa857d2c4f6532e9c2f49921d9369a578158c1e9ca684e6b27  tools.tar.gz' | sha256sum -c -
           tar xzf tools.tar.gz
-          mkdir -p r39-patch surface-r50
+          mkdir -p r39-patch surface-r54
           base=https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/d3b4c5bef464d0c529778456a6f9b480a0176490/authoring/kitahashi/lighting-v6/r18-visual-work/recovered/native-r50
           curl -fLsS "$base/R50-physical-source-tools-and-probes.tar.gz" -o patch.tar.gz
           echo 'ce67c94af936ccaa73e0259ad715790c768821bffff50a73b3265047045100d6  patch.tar.gz' | sha256sum -c -
@@ -39,39 +39,39 @@ jobs:
           cp r39-patch/transport.cpp r28-bake-tools/src/native/transport.cpp
           cp r39-patch/mixed_bsdf.inc r28-bake-tools/src/authoring/kitahashi/native/mixed_bsdf.inc
           cp r39-patch/production-r50.py r28-bake-tools/production.py
-          base=https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/a7e597be750bba7f80ad4a521ea5cce8e001b4fe/authoring/kitahashi/lighting-v6/r18-visual-work/recovered/surface-r50
-          curl -fLsS "$base/R50-chart-jobs-and-adaptive-tools.tar.gz" -o jobs.tar.gz
-          echo 'ac484429b447a796f3ce9dc6ad7311690f0cc54ce3b40e6765ff4273e1cb17cf  jobs.tar.gz' | sha256sum -c -
-          tar xzf jobs.tar.gz -C surface-r50
+          base=https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/21cc25627fede5f31ee549d87a34fbc90556ef48/authoring/kitahashi/lighting-v6/r18-visual-work/recovered/surface-r54
+          curl -fLsS "$base/R54-chart-jobs-and-adaptive-tools.tar.gz" -o jobs.tar.gz
+          echo 'f803bbbee75baae2031b4fe2c10ebc8dfd1ce6ca2314ad22c183bd286a24eb9f  jobs.tar.gz' | sha256sum -c -
+          tar xzf jobs.tar.gz -C surface-r54
           python -m pip install numpy scipy pillow
           g++ -O3 -std=c++17 -pthread r28-bake-tools/src/authoring/kitahashi/contact-atlas/chart_samples.cpp -o r28-bake-tools/chart-samples
-          python -u r28-bake-tools/production.py r50-diagnostic "$MODE" "r50-bake/$MODE" --threads 4 --spp 64 --pack-only
+          python -u r28-bake-tools/production.py r54-diagnostic "$MODE" "r54-bake/$MODE" --threads 4 --spp 64 --pack-only
       - name: Initial high-sample source physical facade atlas
-        run: python -u surface-r50/render-production.py 4 "$MODE"
+        run: python -u surface-r54/render-production.py 4 "$MODE"
       - name: Independent targeted physically bright and high variance witnesses
-        run: python -u surface-r50/outlier-witness.py "$MODE"
+        run: python -u surface-r54/outlier-witness.py "$MODE"
       - name: Day and sunset physical adaptive re-trace (not a spatial filter)
         if: matrix.mode != 'night'
-        run: python -u surface-r50/refine-targeted.py "$MODE"
+        run: python -u surface-r54/refine-targeted.py "$MODE"
       - name: Preserve physical outputs and independent proof only
         if: always()
         run: |
           set -euo pipefail
-          p="surface-r50/production-$MODE"
+          p="surface-r54/production-$MODE"
           if [[ ! -f "$p/new-front-atlas.json" ]]; then exit 0; fi
-          o="r50-diagnostic/recovery-proof/r50-chart-$MODE";mkdir -p "$o"
+          o="r54-diagnostic/recovery-proof/r54-chart-$MODE";mkdir -p "$o"
           cp "$p/"new-front-atlas* "$o/"
-          if [[ -f "surface-r50/R50-${MODE^^}-OUTLIER-WITNESSES.json" ]]; then cp "surface-r50/R50-${MODE^^}-OUTLIER-WITNESSES.json" "$o/"; fi
-          if [[ -f "surface-r50/production-$MODE-refined/new-front-atlas.json" ]]; then mkdir -p "$o/refined";cp "surface-r50/production-$MODE-refined/"new-front-atlas* "surface-r50/production-$MODE-refined/R50-ADAPTIVE-PROOF.json" "$o/refined/";fi
-          cp "r50-bake/$MODE/capture-input.json" "$o/"
-          git -C r50-diagnostic config user.name 'Yomichi physical QA'
-          git -C r50-diagnostic config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git -C r50-diagnostic add -- "recovery-proof/r50-chart-$MODE"
-          git -C r50-diagnostic commit -m "R50 actual $MODE new facade source irradiance and adaptive evidence, not deployed"
-          git -C r50-diagnostic push origin "HEAD:refs/heads/recovery/r50-chart-$MODE-$GITHUB_RUN_ID"
+          if [[ -f "surface-r54/R54-${MODE^^}-OUTLIER-WITNESSES.json" ]]; then cp "surface-r54/R54-${MODE^^}-OUTLIER-WITNESSES.json" "$o/"; fi
+          if [[ -f "surface-r54/production-$MODE-refined/new-front-atlas.json" ]]; then mkdir -p "$o/refined";cp "surface-r54/production-$MODE-refined/"new-front-atlas* "surface-r54/production-$MODE-refined/R54-ADAPTIVE-PROOF.json" "$o/refined/";fi
+          cp "r54-bake/$MODE/capture-input.json" "$o/"
+          git -C r54-diagnostic config user.name 'Yomichi physical QA'
+          git -C r54-diagnostic config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git -C r54-diagnostic add -- "recovery-proof/r54-chart-$MODE"
+          git -C r54-diagnostic commit -m "R54 actual $MODE new facade source irradiance and adaptive evidence, not deployed"
+          git -C r54-diagnostic push origin "HEAD:refs/heads/recovery/r54-chart-$MODE-$GITHUB_RUN_ID"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: r50-chart-${{ matrix.mode }}
-          path: r50-diagnostic/recovery-proof/r50-chart-${{ matrix.mode }}/
+          name: r54-chart-${{ matrix.mode }}
+          path: r54-diagnostic/recovery-proof/r54-chart-${{ matrix.mode }}/
           if-no-files-found: warn
