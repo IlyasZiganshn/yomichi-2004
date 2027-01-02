@@ -1,0 +1,443 @@
+{
+  "sourceInputDigest": "ec8a9dd3827fbe2be45ad08801979f98af2fd7c5db67f5f6653722aaf66d19ce",
+  "sourceCanonicalGeometry": "56251e7930cdc89c12bc1d8071aaa3311bd9a6bea9f79edbdff76c0c21c4ac91",
+  "mode": "day",
+  "receiverSHA256": "604ccbfe596532285f340902367d03ae0058a9a654a261ed1e4f19361bc7aa1a",
+  "width": 1024,
+  "height": 1024,
+  "layers": 2,
+  "encoding": "rgba16f-linear-irradiance-valid",
+  "rawHash": "8d92d7dfcbe35bee08fa3c7f4ae46a6abf0b71309ffd721b9a09b2571a18a6df",
+  "sha256": "0caa159d581ee13ad107d4b732b9829dee57acec00346571095264e976d9e220",
+  "validTexels": 136236,
+  "acceptedCharts": 31,
+  "totalCharts": 31,
+  "allReceivers": 136239,
+  "visibility": 1035,
+  "visibilityTotal": 1942,
+  "rows": [
+    {
+      "chart": 0,
+      "samples": 16,
+      "visibleSamples": 16,
+      "median": 0.09937161323891887,
+      "p90": 0.2511869767827098,
+      "accepted": true,
+      "primarySpp": 256
+    },
+    {
+      "chart": 1,
+      "samples": 16,
+      "visibleSamples": 15,
+      "median": 0.10708254082918842,
+      "p90": 0.1709483166943852,
+      "accepted": true,
+      "primarySpp": 512
+    },
+    {
+      "chart": 2,
+      "samples": 16,
+      "visibleSamples": 16,
+      "median": 0.04003928873061419,
+      "p90": 0.09517925016501176,
+      "accepted": true,
+      "primarySpp": 512
+    },
+    {
+      "chart": 3,
+      "samples": 16,
+      "visibleSamples": 16,
+      "median": 0.12439559949540563,
+      "p90": 0.2769707655060444,
+      "accepted": true,
+      "primarySpp": 512
+    },
+    {
+      "chart": 4,
+      "samples": 16,
+      "visibleSamples": 15,
+      "median": 0.038509125161556856,
+      "p90": 0.10652415481576433,
+      "accepted": true,
+      "primarySpp": 256
+    },
+    {
+      "chart": 5,
+      "samples": 16,
+      "visibleSamples": 12,
+      "median": 0.0689761483291036,
+      "p90": 0.186338322881077,
+      "accepted": true,
+      "primarySpp": 512
+    },
+    {
+      "chart": 6,
+      "samples": 16,
+      "visibleSamples": 16,
+      "median": 0.055834216544316126,
+      "p90": 0.08374392449287486,
+      "accepted": true,
+      "primarySpp": 512
+    },
+    {
+      "chart": 7,
+      "samples": 16,
+      "visibleSamples": 16,
+      "median": 0.12704426099371363,
+      "p90": 0.20293496488696494,
+      "accepted": true,
+      "primarySpp": 256
+    },
+    {
+      "chart": 8,
+      "samples": 16,
+      "visibleSamples": 14,
+      "median": 0.0690785479006569,
+      "p90": 0.13450847145310418,
+      "accepted": true,
+      "primarySpp": 256
+    },
+    {
+      "chart": 9,
+      "samples": 16,
+      "visibleSamples": 16,
+      "median": 0.044490942178121926,
+      "p90": 0.21066563714184036,
+      "accepted": true,
+      "primarySpp": 256
+    },
+    {
+      "chart": 10,
+      "samples": 16,
+      "visibleSamples": 16,
+      "median": 0.05264006435417051,
+      "p90": 0.10902815364296288,
+      "accepted": true,
+      "primarySpp": 512
+    },
+    {
+      "chart": 11,
+      "samples": 16,
+      "visibleSamples": 10,
+      "median": 0.17987719666508492,
+      "p90": 0.44898139046104646,
+      "accepted": true,
+      "primarySpp": 256
+    },
+    {
+      "chart": 12,
+      "samples": 16,
+      "visibleSamples": 3,
+      "median": 0.06428310838430641,
+      "p90": 0.3103835113404171,
+      "accepted": true,
+      "primarySpp": 512
+    },
+    {
+      "chart": 13,
+      "samples": 16,
+      "visibleSamples": 14,
+      "median": 0.11286499014396369,
+      "p90": 0.2764779616585892,
+      "accepted": true,
+      "primarySpp": 256
+    },
+    {
+      "chart": 14,
+      "samples": 16,
+      "visibleSamples": 14,
+      "median": 0.02545034854836665,
+      "p90": 0.0869659513654529,
+      "accepted": true,
+      "primarySpp": 512
+    },
+    {
+      "chart": 15,
+      "samples": 16,
+      "visibleSamples": 15,
+      "median": 0.07622771173595125,
+      "p90": 0.21285098163150856,
+      "accepted": true,
+      "primarySpp": 256
+    },
+    {
+      "chart": 16,
+      "samples": 16,
+      "visibleSamples": 14,
+      "median": 0.08596362718718467,
+      "p90": 0.12794619762011356,
+      "accepted": true,
+      "primarySpp": 256
+    },
+    {
+      "chart": 17,
+      "samples": 16,
+      "visibleSamples": 3,
+      "median": 0.1187508652512588,
+      "p90": 0.23586066010554613,
+      "accepted": true,
+      "primarySpp": 256
+    },
+    {
+      "chart": 18,
+      "samples": 16,
+      "visibleSamples": 12,
+      "median": 0.11986947009806989,
+      "p90": 0.21047991921326847,
+      "accepted": true,
+      "primarySpp": 256
+    },
+    {
+      "chart": 19,
+      "samples": 16,
+      "visibleSamples": 4,
+      "median": 0.04379563612318191,
+      "p90": 0.18671863933921637,
+      "accepted": true,
+      "primarySpp": 512
+    },
+    {
+      "chart": 20,
+      "samples": 16,
+      "visibleSamples": 13,
+      "median": 0.08608475239771471,
+      "p90": 0.15658722090259458,
+      "accepted": true,
+      "primarySpp": 256
+    },
+    {
+      "chart": 21,
+      "samples": 16,
+      "visibleSamples": 6,
+      "median": 0.11903551487098624,
+      "p90": 0.20881157719663207,
+      "accepted": true,
+      "primarySpp": 256
+    },
+    {
+      "chart": 22,
+      "samples": 16,
+      "visibleSamples": 14,
+      "median": 0.057329906263704516,
+      "p90": 0.11271545455948881,
+      "accepted": true,
+      "primarySpp": 256
+    },
+    {
+      "chart": 23,
+      "samples": 16,
+      "visibleSamples": 4,
+      "median": 0.11530759140517277,
+      "p90": 0.2279663045329759,
+      "accepted": true,
+      "primarySpp": 512
+    },
+    {
+      "chart": 24,
+      "samples": 16,
+      "visibleSamples": 15,
+      "median": 0.09815706613823796,
+      "p90": 0.23321495052927704,
+      "accepted": true,
+      "primarySpp": 256
+    },
+    {
+      "chart": 25,
+      "samples": 16,
+      "visibleSamples": 14,
+      "median": 0.07233245168589864,
+      "p90": 0.19032289978783679,
+      "accepted": true,
+      "primarySpp": 256
+    },
+    {
+      "chart": 26,
+      "samples": 16,
+      "visibleSamples": 8,
+      "median": 0.08120593987998381,
+      "p90": 0.2666096300966021,
+      "accepted": true,
+      "primarySpp": 512
+    },
+    {
+      "chart": 27,
+      "samples": 16,
+      "visibleSamples": 4,
+      "median": 0.10594889430516682,
+      "p90": 0.25185188882318993,
+      "accepted": true,
+      "primarySpp": 256
+    },
+    {
+      "chart": 28,
+      "samples": 16,
+      "visibleSamples": 13,
+      "median": 0.057089651049177945,
+      "p90": 0.13151566556667482,
+      "accepted": true,
+      "primarySpp": 256
+    },
+    {
+      "chart": 29,
+      "samples": 16,
+      "visibleSamples": 16,
+      "median": 0.05279149122743857,
+      "p90": 0.07543318067866076,
+      "accepted": true,
+      "primarySpp": 256
+    },
+    {
+      "chart": 30,
+      "samples": 16,
+      "visibleSamples": 14,
+      "median": 0.09176856255619693,
+      "p90": 0.14706730813153776,
+      "accepted": true,
+      "primarySpp": 256
+    }
+  ],
+  "evidence": [
+    {
+      "name": "ordinary-256",
+      "receivers": 75347,
+      "spp": 256,
+      "salt": 72013,
+      "rays": 19288832,
+      "outputSHA256": "e2c8f3b6a30b827299a542a6301d5fbb0018839fae8da7a611ecc329df681075"
+    },
+    {
+      "name": "hard-512",
+      "receivers": 60892,
+      "spp": 512,
+      "salt": 91019,
+      "rays": 31176704,
+      "outputSHA256": "45226fec2f6f9fdd738594d07b8f279b565a4c0f8e3f7153521b885a8a3c5c33"
+    },
+    {
+      "name": "independent-512",
+      "receivers": 496,
+      "spp": 512,
+      "salt": 128171,
+      "rays": 253952,
+      "outputSHA256": "8470155440c6c954ce0f04363767f82d012c2d252ce300a5dd444753856e56e0"
+    }
+  ],
+  "scope": "Separate R50 new front-side diffuse atlas physically traced on exact updated R50 source for the selected mode. No prior atlas data included, no runtime installation. Night initial raw estimator preserves all measured samples for independent variance assessment only; no nighttime chart accepted for release by this floor alone. Invalid chart sides in day/evening remain RGBA zero. Later combine with R28 physically accepted existing atlas after source-lock proof, and actual renderer visual validation, plus targeted high-variance independent outlier validation before publication.",
+  "adaptiveTargetedRefinement": {
+    "mode": "day",
+    "scope": "Physically adaptive re-trace of suspected high variance actual texels (robust local peak selection plus adjacent exact source receivers). Original legacy atlas unchanged. No filtering/tint/clamp, independently measured replacement; unresolved highly unstable individual texels use explicit existing SH fallback with alpha=0.",
+    "initialSourceSHA256": "95ee03d3288e69f79ef0c64c0ce968629f0fee04e2c8613008c012ef70aa2351",
+    "targetedReceivers": 6384,
+    "originalFailingWitnessesCovered": true,
+    "passes": [
+      {
+        "label": "pass-a",
+        "receivers": 6384,
+        "spp": 1024,
+        "salt": 581201,
+        "rays": 6537216,
+        "sha256": "e7488fd41a0197b189ea8f6163f63e8f05b2ca5892b001fca971e46c2216299e"
+      },
+      {
+        "label": "pass-b",
+        "receivers": 6384,
+        "spp": 1024,
+        "salt": 581203,
+        "rays": 6537216,
+        "sha256": "a5ad2815e5f23b0ecd796e3fef6c9d9f2a7423f4d741d05c1b93a17d530afee7"
+      },
+      {
+        "label": "refine-0-a",
+        "receivers": 158,
+        "spp": 1024,
+        "salt": 581207,
+        "rays": 161792,
+        "sha256": "b7a27babb27bc84929eac9a0bd8b5a6d07d75f7243bc42d00edaa45e799c6324"
+      },
+      {
+        "label": "refine-0-b",
+        "receivers": 158,
+        "spp": 1024,
+        "salt": 581209,
+        "rays": 161792,
+        "sha256": "03355d4a455b9d26b45d1beb304627539c3609ad1587287176da1e99091dc758"
+      },
+      {
+        "label": "refine-1-a",
+        "receivers": 20,
+        "spp": 1024,
+        "salt": 581213,
+        "rays": 20480,
+        "sha256": "e67222688f5e173511d3c6fd3151a22cc2a0de9a9e3a79b234e71936b5016db9"
+      },
+      {
+        "label": "refine-1-b",
+        "receivers": 20,
+        "spp": 1024,
+        "salt": 581219,
+        "rays": 20480,
+        "sha256": "489f984962aecc9613381444da1f3fc8b830aefb17524556d78c76abd20d700d"
+      },
+      {
+        "label": "refine-2-a",
+        "receivers": 4,
+        "spp": 1024,
+        "salt": 581221,
+        "rays": 4096,
+        "sha256": "307f0d9a1dce7bb1cf33b80ec886b54b4a19f338e90c466c7accdc0acb48c65d"
+      },
+      {
+        "label": "refine-2-b",
+        "receivers": 4,
+        "spp": 1024,
+        "salt": 581227,
+        "rays": 4096,
+        "sha256": "e0025b2217552f84bd0e2fe489324cf2b8fd31e917325a47430aecb37d71f675"
+      },
+      {
+        "label": "post-independent",
+        "receivers": 264,
+        "spp": 1024,
+        "salt": 581231,
+        "rays": 270336,
+        "sha256": "4440bf18414d69df7f559a7c8fecdd6534f73a004fc64d34fbd9717eccb05205"
+      },
+      {
+        "label": "last-independent-a",
+        "receivers": 1,
+        "spp": 1024,
+        "salt": 581237,
+        "rays": 1024,
+        "sha256": "dc7f8d43e0bf7dd4702c1ba795eb7ac98ce84f48be8d2cdc7e3b5eb58f84fc30"
+      },
+      {
+        "label": "last-independent-b",
+        "receivers": 1,
+        "spp": 1024,
+        "salt": 581239,
+        "rays": 1024,
+        "sha256": "fea720e58eb7a0d19780a00e565c3c3f48280fe88d25fcbda2a2f91bd279e77b"
+      }
+    ],
+    "unresolvedTexels": 3,
+    "lastIndependentWitnessRecheck": [
+      {
+        "receiver": 48851,
+        "independentRelativeErr": 0.3475563193303551,
+        "primaryRelativeErr": 0.20342162641020264,
+        "fallback": true
+      }
+    ],
+    "independentPostWitnesses": 264,
+    "postMedianRelative": 0.02714685732235744,
+    "postP90Relative": 0.09354929664832738,
+    "postMaxRelative": 0.35586925535181446,
+    "postAbove35pct": 1,
+    "sppPerRefinedReceiver": {
+      "2048": 6226,
+      "4096": 138,
+      "6144": 16,
+      "8192": 4
+    }
+  }
+}
