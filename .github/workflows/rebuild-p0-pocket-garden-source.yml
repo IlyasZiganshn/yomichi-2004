@@ -1,0 +1,50 @@
+name: P0 exact loop pocket garden source prototype
+on:
+  push:
+    branches: [next/rebuild-work-20270102]
+    paths:
+      - 'rebuild-next/cook_loop_pocket_garden.py'
+      - '.github/workflows/rebuild-p0-pocket-garden-source.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  garden-source:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+      - uses: actions/download-artifact@v4
+        with:
+          name: rebuild-p0-west-lane
+          run-id: 53324773560
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: exact-west-source
+      - uses: actions/download-artifact@v4
+        with:
+          name: rebuild-p0-west-loop-source
+          run-id: 53327132443
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: exact-loop-source
+      - uses: actions/download-artifact@v4
+        with:
+          name: rebuild-p0-west-yards
+          run-id: 53326579490
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: exact-yard-source
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Source-ground garden cook
+        run: |
+          set -euo pipefail
+          python -m pip install numpy shapely==2.1.2
+          python -u rebuild-next/cook_loop_pocket_garden.py . --west exact-west-source/generated/aki-slice/art --loop exact-loop-source --yard exact-yard-source/generated/aki-slice/art --out pocket-garden
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rebuild-p0-pocket-garden-source
+          path: pocket-garden/
