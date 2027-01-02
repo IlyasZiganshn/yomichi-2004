@@ -14129,6 +14129,861 @@
         0.7483134941091949
       ],
       "yaw": 4.17664082167337
+    },
+    {
+      "landmark": "R50 source supported woodlot canopy | west orchard woodland",
+      "model": "nature-buna-far",
+      "position": [
+        -87.10924797967006,
+        3.869524934527562,
+        -119.60438661486258
+      ],
+      "scale": [
+        0.6642237780243612,
+        0.6642237780243612,
+        0.6642237780243612
+      ],
+      "yaw": 4.004783503325453
+    },
+    {
+      "landmark": "R50 source supported woodlot canopy | west orchard woodland",
+      "model": "nature-yamazakura-far",
+      "position": [
+        -71.76384743643729,
+        4.021644155572847,
+        -126.00990924755179
+      ],
+      "scale": [
+        0.5718625349665297,
+        0.5718625349665297,
+        0.5718625349665297
+      ],
+      "yaw": 2.7457527863598576
+    },
+    {
+      "landmark": "R50 source supported woodlot canopy | west orchard woodland",
+      "model": "nature-temple-oak",
+      "position": [
+        -98.69632377692854,
+        3.4108747282782703,
+        -113.54679499806407
+      ],
+      "scale": [
+        0.6703399375293903,
+        0.6703399375293903,
+        0.6703399375293903
+      ],
+      "yaw": 1.1711679743430505
+    },
+    {
+      "landmark": "R50 source supported woodlot canopy | west orchard woodland",
+      "model": "nature-ginkgo-far",
+      "position": [
+        -75.07669333273006,
+        2.9081911881535207,
+        -112.24172813160837
+      ],
+      "scale": [
+        1.197610334660338,
+        1.197610334660338,
+        1.197610334660338
+      ],
+      "yaw": 3.9053349834795394
+    },
+    {
+      "landmark": "R50 source supported woodlot canopy | west orchard woodland",
+      "model": "nature-dogwood-far",
+      "position": [
+        -68.6875110918854,
+        3.1882233807294833,
+        -116.9596654855271
+      ],
+      "scale": [
+        1.2063527040292676,
+        1.2063527040292676,
+        1.2063527040292676
+      ],
+      "yaw": 5.9897144298780445
+    },
+    {
+      "landmark": "R50 source supported woodlot canopy | west orchard woodland",
+      "model": "nature-yamazakura-far",
+      "position": [
+        -83.24848434924313,
+        2.1465819601181417,
+        -102.77122174337708
+      ],
+      "scale": [
+        0.6830724431879247,
+        0.6830724431879247,
+        0.6830724431879247
+      ],
+      "yaw": 2.2669971422566375
+    },
+    {
+      "landmark": "R50 source supported woodlot canopy | west orchard woodland",
+      "model": "nature-buna-far",
+      "position": [
+        -99.06776025174283,
+        1.7542089237283685,
+        -95.72093521726808
+      ],
+      "scale": [
+        0.6912837429318635,
+        0.6912837429318635,
+        0.6912837429318635
+      ],
+      "yaw": 4.7381840208049795
+    },
+    {
+      "landmark": "R50 source supported woodlot canopy | west orchard woodland",
+      "model": "nature-temple-oak",
+      "position": [
+        -104.40029332938208,
+        5.182047705542275,
+        -129.77559455006556
+      ],
+      "scale": [
+        0.5820360461717322,
+        0.5820360461717322,
+        0.5820360461717322
+      ],
+      "yaw": 4.969350683458526
+    },
+    {
+      "landmark": "R50 source supported woodlot canopy | west orchard woodland",
+      "model": "nature-ginkgo-far",
+      "position": [
+        -88.01960632442189,
+        4.792445471782075,
+        -129.90250631699175
+      ],
+      "scale": [
+        1.38,
+        1.38,
+        1.38
+      ],
+      "yaw": 2.277953375896079
+    },
+    {
+      "landmark": "R50 source supported woodlot canopy | west orchard woodland",
+      "model": "nature-ginkgo-far",
+      "position": [
+        -71.28890797791354,
+        1.6568408249629065,
+        -98.98042361924693
+      ],
+      "scale": [
+        1.1078311044513243,
+        1.1078311044513243,
+        1.1078311044513243
+      ],
+      "yaw": 1.2796626694503446
+    },
+    {
+      "landmark": "R50 source supported woodlot canopy | west orchard woodland",
+      "model": "nature-dogwood-far",
+      "position": [
+        -68.31558357974328,
+        4.375790228014772,
+        -133.4769256969528
+      ],
+      "scale": [
+        1.1278996116076692,
+        1.1278996116076692,
+        1.1278996116076692
+      ],
+      "yaw": 2.966507055702443
+    },
+    {
+      "landmark": "R50 source supported woodlot canopy | west orchard woodland",
+      "model": "nature-dogwood-far",
+      "position": [
+        -64.48701216753744,
+        0.9684395405586785,
+        -91.94613338152472
+      ],
+      "scale": [
+        0.9044065860477918,
+        0.9044065860477918,
+        0.9044065860477918
+      ],
+      "yaw": 0.5094962061785533
+    },
+    {
+      "landmark": "R50 source supported woodlot canopy | north hillside grove",
+      "model": "nature-buna-far",
+      "position": [
+        -6.045850487975864,
+        5.9070295246088875,
+        -160.4421666348266
+      ],
+      "scale": [
+        0.6876261988952604,
+        0.6876261988952604,
+        0.6876261988952604
+      ],
+      "yaw": 3.903211068566511
+    },
+    {
+      "landmark": "R50 source supported woodlot canopy | north hillside grove",
+      "model": "nature-yamazakura-far",
+      "position": [
+        6.544752393654392,
+        6.728878175018102,
+        -159.9591890618181
+      ],
+      "scale": [
+        0.8549908809666503,
+        0.8549908809666503,
+        0.8549908809666503
+      ],
+      "yaw": 0.286271543707145
+    },
+    {
+      "landmark": "R50 source supported woodlot canopy | north hillside grove",
+      "model": "nature-temple-oak",
+      "position": [
+        19.43545400259137,
+        8.046982002858035,
+        -165.5448795997683
+      ],
+      "scale": [
+        0.6601224846114843,
+        0.6601224846114843,
+        0.6601224846114843
+      ],
+      "yaw": 0.7797405731103344
+    },
+    {
+      "landmark": "R50 source supported woodlot canopy | north hillside grove",
+      "model": "nature-dogwood-far",
+      "position": [
+        30.64166024345028,
+        8.4864791699634,
+        -158.0682873626443
+      ],
+      "scale": [
+        1.309994219493707,
+        1.309994219493707,
+        1.309994219493707
+      ],
+      "yaw": 5.688010379080172
+    },
+    {
+      "landmark": "R50 source supported woodlot canopy | north hillside grove",
+      "model": "nature-buna-far",
+      "position": [
+        38.801211930571704,
+        9.617293772454987,
+        -168.12131927164128
+      ],
+      "scale": [
+        0.6954872584616408,
+        0.6954872584616408,
+        0.6954872584616408
+      ],
+      "yaw": 1.5319531651624667
+    },
+    {
+      "landmark": "R50 source supported woodlot canopy | north hillside grove",
+      "model": "nature-yamazakura-far",
+      "position": [
+        47.602369399358366,
+        9.815512670591845,
+        -161.6348084179274
+      ],
+      "scale": [
+        0.6746846319193815,
+        0.6746846319193815,
+        0.6746846319193815
+      ],
+      "yaw": 1.6740818469192515
+    },
+    {
+      "landmark": "R50 source supported woodlot canopy | north hillside grove",
+      "model": "nature-ginkgo-far",
+      "position": [
+        61.599259073074016,
+        9.200625283725262,
+        -155.09480862777718
+      ],
+      "scale": [
+        0.9341242006773635,
+        0.9341242006773635,
+        0.9341242006773635
+      ],
+      "yaw": 6.042423141432657
+    },
+    {
+      "landmark": "R50 source supported woodlot canopy | north hillside grove",
+      "model": "nature-dogwood-far",
+      "position": [
+        -12.381464428481808,
+        4.994508860896799,
+        -153.7385408641062
+      ],
+      "scale": [
+        1.1481563939430566,
+        1.1481563939430566,
+        1.1481563939430566
+      ],
+      "yaw": 3.365451516444604
+    },
+    {
+      "landmark": "R50 source supported woodlot canopy | north hillside grove",
+      "model": "nature-ginkgo-far",
+      "position": [
+        20.20648398664618,
+        7.426051354955349,
+        -156.2327316069193
+      ],
+      "scale": [
+        1.0657417857466356,
+        1.0657417857466356,
+        1.0657417857466356
+      ],
+      "yaw": 3.830098272334346
+    },
+    {
+      "landmark": "R50 source supported woodlot fringe | west orchard woodland",
+      "model": "nature-shrub",
+      "position": [
+        -63.41683533432411,
+        3.4795925903309906,
+        -122.67097148801346
+      ],
+      "scale": [
+        1.6012209982371552,
+        1.6012209982371552,
+        1.6012209982371552
+      ],
+      "yaw": 5.562492609445996
+    },
+    {
+      "landmark": "R50 source supported woodlot fringe | west orchard woodland",
+      "model": "nature-foxtail",
+      "position": [
+        -60.6790764976655,
+        3.3914750428477847,
+        -122.85898668560846
+      ],
+      "scale": [
+        1.1312592575018217,
+        1.1312592575018217,
+        1.1312592575018217
+      ],
+      "yaw": 4.796402061367067
+    },
+    {
+      "landmark": "R50 source supported woodlot fringe | west orchard woodland",
+      "model": "nature-shrub",
+      "position": [
+        -63.1517785710042,
+        3.3012174667492564,
+        -120.55586392764995
+      ],
+      "scale": [
+        1.469447502593114,
+        1.469447502593114,
+        1.469447502593114
+      ],
+      "yaw": 1.9765676526485092
+    },
+    {
+      "landmark": "R50 source supported woodlot fringe | west orchard woodland",
+      "model": "nature-seedgrass",
+      "position": [
+        -63.55883660720495,
+        3.0532730931226153,
+        -117.24906513659252
+      ],
+      "scale": [
+        1.2433345657058377,
+        1.2433345657058377,
+        1.2433345657058377
+      ],
+      "yaw": 4.761999453059847
+    },
+    {
+      "landmark": "R50 source supported woodlot fringe | west orchard woodland",
+      "model": "nature-shrub",
+      "position": [
+        -66.4035190108646,
+        2.5464611349584017,
+        -110.28059032866464
+      ],
+      "scale": [
+        2.335069743498538,
+        2.335069743498538,
+        2.335069743498538
+      ],
+      "yaw": 2.11324790013098
+    },
+    {
+      "landmark": "R50 source supported woodlot fringe | west orchard woodland",
+      "model": "nature-foxtail",
+      "position": [
+        -65.33592687468374,
+        2.805242805871278,
+        -113.82328182330717
+      ],
+      "scale": [
+        1.269594114959482,
+        1.269594114959482,
+        1.269594114959482
+      ],
+      "yaw": 5.374391853843549
+    },
+    {
+      "landmark": "R50 source supported woodlot fringe | west orchard woodland",
+      "model": "nature-shrub",
+      "position": [
+        -66.1386016430304,
+        2.6908259794831073,
+        -112.11568572542895
+      ],
+      "scale": [
+        2.2045830926109993,
+        2.2045830926109993,
+        2.2045830926109993
+      ],
+      "yaw": 4.914820828977859
+    },
+    {
+      "landmark": "R50 source supported woodlot fringe | west orchard woodland",
+      "model": "nature-seedgrass",
+      "position": [
+        -68.88186562161329,
+        2.7273339200462914,
+        -111.64894659436023
+      ],
+      "scale": [
+        1.402663698984881,
+        1.402663698984881,
+        1.402663698984881
+      ],
+      "yaw": 2.595084899346005
+    },
+    {
+      "landmark": "R50 source supported woodlot fringe | west orchard woodland",
+      "model": "nature-shrub",
+      "position": [
+        -65.43021795901096,
+        1.7543184695142322,
+        -101.24795242322826
+      ],
+      "scale": [
+        1.878151602557296,
+        1.878151602557296,
+        1.878151602557296
+      ],
+      "yaw": 3.2548080451521244
+    },
+    {
+      "landmark": "R50 source supported woodlot fringe | west orchard woodland",
+      "model": "nature-foxtail",
+      "position": [
+        -63.5727794679165,
+        1.553726417869515,
+        -99.21912770562508
+      ],
+      "scale": [
+        1.1104228744217504,
+        1.1104228744217504,
+        1.1104228744217504
+      ],
+      "yaw": 6.016777410302555
+    },
+    {
+      "landmark": "R50 source supported woodlot fringe | west orchard woodland",
+      "model": "nature-shrub",
+      "position": [
+        -66.93365388896427,
+        1.394556439156412,
+        -96.70707683265668
+      ],
+      "scale": [
+        1.6560787549134488,
+        1.6560787549134488,
+        1.6560787549134488
+      ],
+      "yaw": 0.5107596934662109
+    },
+    {
+      "landmark": "R50 source supported woodlot fringe | west orchard woodland",
+      "model": "nature-seedgrass",
+      "position": [
+        -63.72573973446444,
+        1.4866088572510339,
+        -98.3992828485065
+      ],
+      "scale": [
+        1.111422898388704,
+        1.111422898388704,
+        1.111422898388704
+      ],
+      "yaw": 3.6775213163863016
+    },
+    {
+      "landmark": "R50 source supported woodlot fringe | west orchard woodland",
+      "model": "nature-shrub",
+      "position": [
+        -72.11770154180317,
+        2.3525641313607286,
+        -106.47620685669507
+      ],
+      "scale": [
+        2.278516307207247,
+        2.278516307207247,
+        2.278516307207247
+      ],
+      "yaw": 4.724453043235622
+    },
+    {
+      "landmark": "R50 source supported woodlot fringe | west orchard woodland",
+      "model": "nature-foxtail",
+      "position": [
+        -76.03440217730552,
+        2.348728100912278,
+        -105.84256480713101
+      ],
+      "scale": [
+        1.1610330681741727,
+        1.1610330681741727,
+        1.1610330681741727
+      ],
+      "yaw": 5.039943101562063
+    },
+    {
+      "landmark": "R50 source supported woodlot fringe | west orchard woodland",
+      "model": "nature-shrub",
+      "position": [
+        -70.99330011659846,
+        2.302031831145256,
+        -106.32097817456598
+      ],
+      "scale": [
+        1.5699386580351555,
+        1.5699386580351555,
+        1.5699386580351555
+      ],
+      "yaw": 1.0668229264001083
+    },
+    {
+      "landmark": "R50 source supported woodlot fringe | west orchard woodland",
+      "model": "nature-seedgrass",
+      "position": [
+        -75.62324891075421,
+        2.5986377317458276,
+        -108.69560571849917
+      ],
+      "scale": [
+        1.1952201616512574,
+        1.1952201616512574,
+        1.1952201616512574
+      ],
+      "yaw": 4.2844216105234665
+    },
+    {
+      "landmark": "R50 source supported woodlot fringe | west orchard woodland",
+      "model": "nature-shrub",
+      "position": [
+        -76.46981197699283,
+        4.489964611479092,
+        -130.9675941504385
+      ],
+      "scale": [
+        2.439304287160997,
+        2.439304287160997,
+        2.439304287160997
+      ],
+      "yaw": 3.931084000490502
+    },
+    {
+      "landmark": "R50 source supported woodlot fringe | west orchard woodland",
+      "model": "nature-foxtail",
+      "position": [
+        -77.44591636272521,
+        4.551681024932769,
+        -131.4236776945442
+      ],
+      "scale": [
+        1.187865254753589,
+        1.187865254753589,
+        1.187865254753589
+      ],
+      "yaw": 1.7939894980433357
+    },
+    {
+      "landmark": "R50 source supported woodlot fringe | west orchard woodland",
+      "model": "nature-shrub",
+      "position": [
+        -77.47251808357782,
+        4.479478790834223,
+        -130.21763135520513
+      ],
+      "scale": [
+        1.3516641223233796,
+        1.3516641223233796,
+        1.3516641223233796
+      ],
+      "yaw": 3.675678476103194
+    },
+    {
+      "landmark": "R50 source supported woodlot fringe | west orchard woodland",
+      "model": "nature-seedgrass",
+      "position": [
+        -77.23026140463514,
+        4.415694310824794,
+        -129.3051297852232
+      ],
+      "scale": [
+        1.2112160114884978,
+        1.2112160114884978,
+        1.2112160114884978
+      ],
+      "yaw": 5.521469291618008
+    },
+    {
+      "landmark": "R50 source supported woodlot fringe | north hillside grove",
+      "model": "nature-shrub",
+      "position": [
+        -5.95682682167148,
+        5.275372003014214,
+        -152.9316264905773
+      ],
+      "scale": [
+        2.541172368291986,
+        2.541172368291986,
+        2.541172368291986
+      ],
+      "yaw": 4.174361526908464
+    },
+    {
+      "landmark": "R50 source supported woodlot fringe | north hillside grove",
+      "model": "nature-foxtail",
+      "position": [
+        -7.032158086170958,
+        5.0995392867075555,
+        -151.54659921570448
+      ],
+      "scale": [
+        1.1107812505524601,
+        1.1107812505524601,
+        1.1107812505524601
+      ],
+      "yaw": 4.164513659643407
+    },
+    {
+      "landmark": "R50 source supported woodlot fringe | north hillside grove",
+      "model": "nature-shrub",
+      "position": [
+        -6.191906328563731,
+        5.147523890577077,
+        -151.57383384516098
+      ],
+      "scale": [
+        1.9139441923797347,
+        1.9139441923797347,
+        1.9139441923797347
+      ],
+      "yaw": 1.3032843817232853
+    },
+    {
+      "landmark": "R50 source supported woodlot fringe | north hillside grove",
+      "model": "nature-seedgrass",
+      "position": [
+        -7.570202253487726,
+        5.155611296850211,
+        -152.55336325391366
+      ],
+      "scale": [
+        1.143614439112025,
+        1.143614439112025,
+        1.143614439112025
+      ],
+      "yaw": 3.311601902256144
+    },
+    {
+      "landmark": "R50 source supported woodlot fringe | north hillside grove",
+      "model": "nature-shrub",
+      "position": [
+        12.634139686971414,
+        6.7343964705973205,
+        -155.04147467629724
+      ],
+      "scale": [
+        2.164982537551809,
+        2.164982537551809,
+        2.164982537551809
+      ],
+      "yaw": 4.297035234090021
+    },
+    {
+      "landmark": "R50 source supported woodlot fringe | north hillside grove",
+      "model": "nature-foxtail",
+      "position": [
+        12.027602173709301,
+        6.5791061801743025,
+        -154.0384905225702
+      ],
+      "scale": [
+        1.2852373991208503,
+        1.2852373991208503,
+        1.2852373991208503
+      ],
+      "yaw": 2.2520802204916737
+    },
+    {
+      "landmark": "R50 source supported woodlot fringe | north hillside grove",
+      "model": "nature-shrub",
+      "position": [
+        11.690593017047325,
+        6.740621776855689,
+        -155.8717793521761
+      ],
+      "scale": [
+        1.1088003494869294,
+        1.1088003494869294,
+        1.1088003494869294
+      ],
+      "yaw": 3.1295933105704843
+    },
+    {
+      "landmark": "R50 source supported woodlot fringe | north hillside grove",
+      "model": "nature-seedgrass",
+      "position": [
+        13.9308943422893,
+        6.619456130487852,
+        -152.87403898737836
+      ],
+      "scale": [
+        1.141026809111985,
+        1.141026809111985,
+        1.141026809111985
+      ],
+      "yaw": 4.22535205196264
+    },
+    {
+      "landmark": "R50 source supported woodlot fringe | north hillside grove",
+      "model": "nature-shrub",
+      "position": [
+        29.390790476851187,
+        7.8079672078781845,
+        -152.99803860797482
+      ],
+      "scale": [
+        1.875358990424618,
+        1.875358990424618,
+        1.875358990424618
+      ],
+      "yaw": 1.4557383003789617
+    },
+    {
+      "landmark": "R50 source supported woodlot fringe | north hillside grove",
+      "model": "nature-foxtail",
+      "position": [
+        31.595937937792552,
+        8.009661335989316,
+        -153.6422863266409
+      ],
+      "scale": [
+        1.2963947350102147,
+        1.2963947350102147,
+        1.2963947350102147
+      ],
+      "yaw": 5.8758148442196925
+    },
+    {
+      "landmark": "R50 source supported woodlot fringe | north hillside grove",
+      "model": "nature-shrub",
+      "position": [
+        30.635378668316744,
+        7.971644265204026,
+        -153.7798487270433
+      ],
+      "scale": [
+        1.6879287133626375,
+        1.6879287133626375,
+        1.6879287133626375
+      ],
+      "yaw": 2.4558663900863054
+    },
+    {
+      "landmark": "R50 source supported woodlot fringe | north hillside grove",
+      "model": "nature-seedgrass",
+      "position": [
+        28.52842445383229,
+        7.589285382363088,
+        -151.75054096134744
+      ],
+      "scale": [
+        1.2588696745942758,
+        1.2588696745942758,
+        1.2588696745942758
+      ],
+      "yaw": 1.5398054368304275
+    },
+    {
+      "landmark": "R50 source supported woodlot fringe | north hillside grove",
+      "model": "nature-shrub",
+      "position": [
+        48.387276226815764,
+        9.127930763899698,
+        -155.3236502003284
+      ],
+      "scale": [
+        1.957778924556401,
+        1.957778924556401,
+        1.957778924556401
+      ],
+      "yaw": 3.8811453883205393
+    },
+    {
+      "landmark": "R50 source supported woodlot fringe | north hillside grove",
+      "model": "nature-foxtail",
+      "position": [
+        48.156545571311874,
+        8.887798951001809,
+        -153.45866565460992
+      ],
+      "scale": [
+        1.1889495556283791,
+        1.1889495556283791,
+        1.1889495556283791
+      ],
+      "yaw": 2.342720799996063
+    },
+    {
+      "landmark": "R50 source supported woodlot fringe | north hillside grove",
+      "model": "nature-shrub",
+      "position": [
+        46.77967199465389,
+        8.989874869842701,
+        -154.63981501720968
+      ],
+      "scale": [
+        1.610225345510728,
+        1.610225345510728,
+        1.610225345510728
+      ],
+      "yaw": 0.08069617223916181
+    },
+    {
+      "landmark": "R50 source supported woodlot fringe | north hillside grove",
+      "model": "nature-seedgrass",
+      "position": [
+        49.560246509898455,
+        8.980588526914174,
+        -153.83317235477926
+      ],
+      "scale": [
+        1.4314789503457506,
+        1.4314789503457506,
+        1.4314789503457506
+      ],
+      "yaw": 0.814824900950264
     }
   ],
   "models": [

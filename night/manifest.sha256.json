@@ -1,5 +1,5 @@
 {
-  "build": "Yomichi 2004 R49b exact all-mode source draft, dry grass calibrated roughness and matching root beds; physical fields deliberately stale",
+  "build": "Yomichi 2004 R50 exact all-mode source draft, two source-supported Japanese woodland groups; physical fields deliberately stale",
   "entry": "index.html",
   "files": {
     ".nojekyll": {
@@ -7,8 +7,8 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "CREDITS.txt": {
-      "bytes": 15193,
-      "sha256": "51b9ee8e2e2a45c5f2920f81c1843b479cb23f05039dd0f34089300a0710eac2"
+      "bytes": 15654,
+      "sha256": "6125f2a82b7dd2a65b7d252c45dd258743d315e13f0f5e228f9ff438652aa5df"
     },
     "SKY-SOURCES.md": {
       "bytes": 5679,
@@ -1187,8 +1187,8 @@
       "sha256": "7e1cd7c3254bd2d40c89db37c2e923089ff272879f6d3ceffabf4bfaf1eb3490"
     },
     "imports/placements.json": {
-      "bytes": 369051,
-      "sha256": "042e4bc12d9cfa545f91fc6c05b8e13f52ffab46a26a6e8030937c9091474888"
+      "bytes": 390600,
+      "sha256": "ed600bc7a2650633d751fbeb43ecd9ae1a822a69d8e9ed9397ec5438ab040276"
     },
     "imports/texture-fallback/03579cbecf3f11b1b2050d109301e64345d5dc3c71caebe22e71698ea152cc05.bin": {
       "bytes": 4181085,
