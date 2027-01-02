@@ -1,4 +1,4 @@
-name: R39 exact expanded source daylight and evening facade adaptive irradiance
+name: R46 exact accepted combined source daylight evening facade adaptive irradiance
 on:
   push:
     branches: [qa/r29-surface-modes]
@@ -19,8 +19,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: f9f78dc7e425dbc2f39d18fd8b75f06f5cc2d70a
-          path: r39-diagnostic
+          ref: 6228e3bab4c2af6d4ec34423380d1340125344a9
+          path: r46-diagnostic
           fetch-depth: 1
       - uses: actions/setup-python@v5
         with:
@@ -31,46 +31,46 @@ jobs:
           curl -fLsS https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/7ae528de4eafa95537f8b8fc007102d706e15cdb/recovered/frontage-r28/R28-reproducible-bake-tools-v2.tar.gz -o tools.tar.gz
           echo 'bce549c76d5b20fa857d2c4f6532e9c2f49921d9369a578158c1e9ca684e6b27  tools.tar.gz' | sha256sum -c -
           tar xzf tools.tar.gz
-          mkdir -p r39-patch surface-r39
-          base=https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/61b55d46e21c52064fecfe7e0cc4d011dbed0ea0/authoring/kitahashi/lighting-v6/r18-visual-work/recovered/perimeter-r39
-          curl -fLsS "$base/R39-physical-source-tools-and-probes.tar.gz" -o patch.tar.gz
-          echo '270eb0cd6fbf92e83fe8c11755f35419411b47d50a71310627b905f52b5298f7  patch.tar.gz' | sha256sum -c -
+          mkdir -p r39-patch surface-r46
+          base=https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/eb4158b2fe239f9bba22e83de8a1220b58b3ced5/authoring/kitahashi/lighting-v6/r18-visual-work/recovered/ground-r46
+          curl -fLsS "$base/R46-physical-source-tools-and-probes.tar.gz" -o patch.tar.gz
+          echo '1dc6c5c5f2eba36a318a400d4e3770d1f7dc5b7648585717c4d8225df47141c2  patch.tar.gz' | sha256sum -c -
           tar xzf patch.tar.gz -C r39-patch
           cp r39-patch/mixed_bsdf.inc r28-bake-tools/src/authoring/kitahashi/native/mixed_bsdf.inc
-          cp r39-patch/production-r39.py r28-bake-tools/production.py
-          base=https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/efdd0b61ad7fe9ce9a962c6acbcc78c2e46601d3/authoring/kitahashi/lighting-v6/r18-visual-work/recovered/perimeter-r39
-          curl -fLsS "$base/R39-chart-jobs-and-adaptive-tools.tar.gz" -o jobs.tar.gz
-          echo '876cf0aefd178de471692aa38e2c82b4c93565ccc23fbf1397f36f5832ad6524  jobs.tar.gz' | sha256sum -c -
-          tar xzf jobs.tar.gz -C surface-r39
+          cp r39-patch/production-r46.py r28-bake-tools/production.py
+          base=https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/eb4158b2fe239f9bba22e83de8a1220b58b3ced5/authoring/kitahashi/lighting-v6/r18-visual-work/recovered/ground-r46
+          curl -fLsS "$base/R46-chart-jobs-and-adaptive-tools.tar.gz" -o jobs.tar.gz
+          echo '15be72bc989f73db8cf63aaf7ce334050f28ce87ebe603f1880d3cc093819883  jobs.tar.gz' | sha256sum -c -
+          tar xzf jobs.tar.gz -C surface-r46
           python -m pip install numpy scipy pillow
           g++ -O3 -std=c++17 -pthread r28-bake-tools/src/authoring/kitahashi/contact-atlas/chart_samples.cpp -o r28-bake-tools/chart-samples
-          python -u r28-bake-tools/production.py r39-diagnostic "$MODE" "r39-bake/$MODE" --threads 4 --spp 64 --pack-only
+          python -u r28-bake-tools/production.py r46-diagnostic "$MODE" "r46-bake/$MODE" --threads 4 --spp 64 --pack-only
       - name: Initial high-sample source physical facade atlas
-        run: python -u surface-r39/render-production.py 4 "$MODE"
+        run: python -u surface-r46/render-production.py 4 "$MODE"
       - name: Independent targeted physically bright and high variance witnesses
-        run: python -u surface-r39/outlier-witness.py "$MODE"
+        run: python -u surface-r46/outlier-witness.py "$MODE"
       - name: Day and sunset physical adaptive re-trace (not a spatial filter)
         if: matrix.mode != 'night'
-        run: python -u surface-r39/refine-targeted.py "$MODE"
+        run: python -u surface-r46/refine-targeted.py "$MODE"
       - name: Preserve physical outputs and independent proof only
         if: always()
         run: |
           set -euo pipefail
-          p="surface-r39/production-$MODE"
+          p="surface-r46/production-$MODE"
           if [[ ! -f "$p/new-front-atlas.json" ]]; then exit 0; fi
-          o="r39-diagnostic/recovery-proof/r39-chart-$MODE";mkdir -p "$o"
+          o="r46-diagnostic/recovery-proof/r46-chart-$MODE";mkdir -p "$o"
           cp "$p/"new-front-atlas* "$o/"
-          if [[ -f "surface-r39/R39-${MODE^^}-OUTLIER-WITNESSES.json" ]]; then cp "surface-r39/R39-${MODE^^}-OUTLIER-WITNESSES.json" "$o/"; fi
-          if [[ -f "surface-r39/production-$MODE-refined/new-front-atlas.json" ]]; then mkdir -p "$o/refined";cp "surface-r39/production-$MODE-refined/"new-front-atlas* "surface-r39/production-$MODE-refined/R39-ADAPTIVE-PROOF.json" "$o/refined/";fi
-          cp "r39-bake/$MODE/capture-input.json" "$o/"
-          git -C r39-diagnostic config user.name 'Yomichi physical QA'
-          git -C r39-diagnostic config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git -C r39-diagnostic add -- "recovery-proof/r39-chart-$MODE"
-          git -C r39-diagnostic commit -m "R39 actual $MODE new facade source irradiance and adaptive evidence, not deployed"
-          git -C r39-diagnostic push origin "HEAD:refs/heads/recovery/r39-chart-$MODE-$GITHUB_RUN_ID"
+          if [[ -f "surface-r46/R46-${MODE^^}-OUTLIER-WITNESSES.json" ]]; then cp "surface-r46/R46-${MODE^^}-OUTLIER-WITNESSES.json" "$o/"; fi
+          if [[ -f "surface-r46/production-$MODE-refined/new-front-atlas.json" ]]; then mkdir -p "$o/refined";cp "surface-r46/production-$MODE-refined/"new-front-atlas* "surface-r46/production-$MODE-refined/R46-ADAPTIVE-PROOF.json" "$o/refined/";fi
+          cp "r46-bake/$MODE/capture-input.json" "$o/"
+          git -C r46-diagnostic config user.name 'Yomichi physical QA'
+          git -C r46-diagnostic config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git -C r46-diagnostic add -- "recovery-proof/r46-chart-$MODE"
+          git -C r46-diagnostic commit -m "R46 actual $MODE new facade source irradiance and adaptive evidence, not deployed"
+          git -C r46-diagnostic push origin "HEAD:refs/heads/recovery/r46-chart-$MODE-$GITHUB_RUN_ID"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: r39-chart-${{ matrix.mode }}
-          path: r39-diagnostic/recovery-proof/r39-chart-${{ matrix.mode }}/
+          name: r46-chart-${{ matrix.mode }}
+          path: r46-diagnostic/recovery-proof/r46-chart-${{ matrix.mode }}/
           if-no-files-found: warn
