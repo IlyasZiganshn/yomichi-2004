@@ -1,0 +1,48 @@
+name: P0 actual Hinata exact candidate lighting A-B-C (Windows WARP)
+on:
+  push:
+    branches: [next/rebuild-work-20270102]
+    paths:
+      - 'rebuild-next/tests/run_hinata_lightfield.py'
+      - '.github/workflows/rebuild-p0-hinata-lightfield.yml'
+      - 'generated/aki-slice/candidate-lightfield/**'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  candidate-lightfield:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - shell: pwsh
+        run: git config --global core.autocrlf false
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+      - uses: actions/download-artifact@v4
+        with:
+          name: rebuild-p0-hinata-room
+          run-id: 53303386186
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: rendered-art
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - shell: pwsh
+        env:
+          PYTHONUTF8: '1'
+        run: |
+          python -m pip install numpy playwright==1.66.1
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python -m playwright install chromium
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python rebuild-next/compile_slice.py . --out generated/aki-slice
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          Copy-Item rendered-art/generated/aki-slice/art generated/aki-slice/art -Recurse -Force
+          python -u rebuild-next/tests/run_hinata_lightfield.py
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rebuild-p0-hinata-lightfield
+          path: hinata-lightfield-receipt

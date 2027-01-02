@@ -1,0 +1,179 @@
+{
+  "schema": "yomichi/hinata-candidate-lightfield/1",
+  "sourceManifestSHA256": "a80905955b67e06cb09215d7ffd49212c84e74895acc2d1af920d8c88b3db266",
+  "sourceArtSHA256": [
+    "6fa179b5ae1c9eddd82223603bf45f702a6d8e6cc9d2616543d813a42c2c1ac1",
+    "9fca3e975b840e0c25207783fa7b0254296bb38a58d441f86d005e720ee24207"
+  ],
+  "inputDigest": "785487d722428663cb60051b2de19ad08fd2421bf003866cec41b01bf7b7bf30",
+  "canonicalGeometry": "33fd692035a61a0e0466acfa4a7c2b64c2e75ba2adc8132ba9ac0d38e7e83b45",
+  "sourceProbeJSONSHA256": "7a3c2234e8ba6ca9246ea4be638b42edc0b5f4658e5f53cee92500faa65c2219",
+  "sourceRadianceSHA256": "5261dd8403783a0f731aaff38d86cc1a1a743d935b755459c9c394ed9a79b085",
+  "probeCount": 80,
+  "sourceProbeCount": 53,
+  "roomProbeCount": 30,
+  "outdoorProbeCount": 50,
+  "domains": {
+    "outdoor": {
+      "origin": [
+        -18,
+        0.1,
+        -46
+      ],
+      "dim": [
+        37,
+        9,
+        73
+      ],
+      "stepM": 1.0,
+      "irradiance": {
+        "path": "outdoor-irr.bin.gz",
+        "packedSHA256": "ff9d2fcc2e1d87747a73a45f2c87f1e953796719e1de151e251620a8c983ad0d",
+        "rawSHA256": "111768454a026fa066b119c4d1fe2dd1caa8ebca61c8b289f347ac57a1198f7c",
+        "packedBytes": 638296,
+        "rawBytes": 1361304
+      },
+      "selection": {
+        "path": "outdoor-select.bin.gz",
+        "packedSHA256": "b93e4ef388832fb1d65c00819a0639189d4636fc1dad17cf0dfc10eef535a682",
+        "rawSHA256": "cf3d7734996544bc61bf8eccdc4a48d459452913c3c732969f6fabdf1c06594d",
+        "packedBytes": 13467,
+        "rawBytes": 97236
+      },
+      "totalVoxels": 24309,
+      "nonzeroConfidence": 13524,
+      "fullConfidence": 8319
+    },
+    "indoor": {
+      "origin": [
+        3.605,
+        0.17,
+        -9.91
+      ],
+      "dim": [
+        18,
+        12,
+        24
+      ],
+      "stepM": 0.25,
+      "irradiance": {
+        "path": "indoor-irr.bin.gz",
+        "packedSHA256": "12ecca7a547330b17acbc83e5454e6f6eea0ec0f6318aec4b7188dc7917fdd5c",
+        "rawSHA256": "79144862aa428794dd3e7ce353e8948632931f9ab8a7a590db7fd536684ecf31",
+        "packedBytes": 248321,
+        "rawBytes": 290304
+      },
+      "selection": {
+        "path": "indoor-select.bin.gz",
+        "packedSHA256": "7c62e95fd47280893fde2c7f85008c566ab6c5c823eadbe303ace502e9d65c33",
+        "rawSHA256": "256f3a84e7291c691618913dea85b30a27db3e8f7b311cab0ed4f77676088756",
+        "packedBytes": 5105,
+        "rawBytes": 20736
+      },
+      "totalVoxels": 5184,
+      "nonzeroConfidence": 4910,
+      "fullConfidence": 4867
+    }
+  },
+  "specularMips": [
+    {
+      "path": "specular-0.bin.gz",
+      "packedSHA256": "5261dd8403783a0f731aaff38d86cc1a1a743d935b755459c9c394ed9a79b085",
+      "rawSHA256": "c1d687e2b36c3c5940663385c644fe73e3239c03b45034ee868edf76ac47c864",
+      "packedBytes": 1110030,
+      "rawBytes": 1310720,
+      "width": 64,
+      "height": 32,
+      "layers": 80,
+      "roughness": 0.0
+    },
+    {
+      "path": "specular-1.bin.gz",
+      "packedSHA256": "e76db0342c71e2fb1b474170d83bd9f2827bdcb456f51026f1481b9fa295b40b",
+      "rawSHA256": "67120f0d144fc576c79b4248f8a7df8f1966be899ad24ab76c689a33fb0136d3",
+      "packedBytes": 245688,
+      "rawBytes": 327680,
+      "width": 32,
+      "height": 16,
+      "layers": 80,
+      "roughness": 0.2
+    },
+    {
+      "path": "specular-2.bin.gz",
+      "packedSHA256": "0ec9b95ead7cdecfa43e4ccabca04aa47fba3965b910a8f531b2ea10dda22011",
+      "rawSHA256": "50999a0a90df89eb5d7f445ceb417f2b9515400747e744ce3da943304b11591c",
+      "packedBytes": 62394,
+      "rawBytes": 81920,
+      "width": 16,
+      "height": 8,
+      "layers": 80,
+      "roughness": 0.4
+    },
+    {
+      "path": "specular-3.bin.gz",
+      "packedSHA256": "30e7fc2e0087c4f6b796b8dfaa3d419be8873f5e32f46dcefb6ed096d8d2fa7e",
+      "rawSHA256": "226c94b47d60f107a3d12be3e80c53921d3cf04a206613c0c9a1ed6bba26835a",
+      "packedBytes": 15978,
+      "rawBytes": 20480,
+      "width": 8,
+      "height": 4,
+      "layers": 80,
+      "roughness": 0.6
+    },
+    {
+      "path": "specular-4.bin.gz",
+      "packedSHA256": "7e6870e549b8200fde5dd3253ee619cad5364a992ec1e6181cfdfbcea8110b4e",
+      "rawSHA256": "e633ccc4bdccee72f32afea538addbdb7bd09c4edf95504fc313e308abd87273",
+      "packedBytes": 4098,
+      "rawBytes": 5120,
+      "width": 4,
+      "height": 2,
+      "layers": 80,
+      "roughness": 0.8
+    },
+    {
+      "path": "specular-5.bin.gz",
+      "packedSHA256": "bea449742e6f4bbb32b4cf27500c18ee1014ca296c02435d19ef4a723bae81c3",
+      "rawSHA256": "1475171e3d61f57e54164653f49759f92f0e0bdc18cd0b9d41411dc77a85cbe8",
+      "packedBytes": 1089,
+      "rawBytes": 1280,
+      "width": 2,
+      "height": 1,
+      "layers": 80,
+      "roughness": 1.0
+    }
+  ],
+  "brdf": {
+    "path": "ggx-brdf.bin.gz",
+    "packedSHA256": "31b1e9ccfcf5f137fc17f326841325a2273dff6ee1704af0725ccc14dc47a65a",
+    "rawSHA256": "9126c9939284a4bdffe45fb1a021c41c2d1fdbec60da2831bb929aff979e58d9",
+    "packedBytes": 29687,
+    "rawBytes": 36864,
+    "width": 96,
+    "height": 96
+  },
+  "positions": {
+    "path": "probe-positions.bin.gz",
+    "packedSHA256": "ccd6f1f0af09ed88df84d8de1c4761d7d85e0d43e0176dadef2fd353211abf8f",
+    "rawSHA256": "8b6f062664dffdab672dae04daaef6fbc439461a89d13273d952e5a96bac543e",
+    "packedBytes": 453,
+    "rawBytes": 1280,
+    "count": 80
+  },
+  "roomBounds": [
+    [
+      3.58,
+      0.145,
+      -9.935
+    ],
+    [
+      7.87,
+      2.84,
+      -4.175
+    ]
+  ],
+  "maxSHQuantizationError": 0.00026377550334544253,
+  "replicateRelativeL2P90": 0.05421575577364236,
+  "runtimeApproval": false,
+  "scope": "Separate range-gated indoor/outdoor probe domains. Diffuse E cosine SH9 and split-sum GGX directional field; direct solar separate, no exact receiver or specular-parallax acceptance."
+}

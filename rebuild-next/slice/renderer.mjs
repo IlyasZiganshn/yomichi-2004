@@ -7,6 +7,7 @@ import {createFacadeSurfaces} from '../../facade-surfaces.mjs';
 import {readTerrainCell} from '../terrain-cell.mjs';
 import {uploadTerrainCell} from '../terrain-gl.mjs';
 import {meshVertex,terrainVertex,meshFragment,nativeVertex,nativeFragment,skyVertex,skyFragment} from './shaders.mjs';
+import {loadCandidateLightfield} from './candidate-lightfield.mjs';
 const root=new URL('../../',import.meta.url),gen=new URL('generated/aki-slice/',root),sourceIdentity='a80905955b67e06cb09215d7ffd49212c84e74895acc2d1af920d8c88b3db266';
 const req=(v,m='Invariant failure')=>{if(!v)throw Error(m)},sum=x=>x.reduce((a,b)=>a+b,0);
 const sha=async a=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',a)),v=>v.toString(16).padStart(2,'0')).join('');
@@ -25,7 +26,7 @@ export async function openSlice(canvas,notify){
  const sh=cat.skyIrradianceSH.flat();req(sh.length===27&&sh.every(Number.isFinite),'Invalid source sky coefficients');
  const geo=await unzip(await exact('scene.bin.gz'));req(geo.byteLength===world.tris*84,'Native source ABI mismatch');
  const maskRaw=await exact('kosen-static-mask.json'),mask=json(maskRaw),opaqueRaw=await exact('opaque-rects.json'),field=json(opaqueRaw);req(mask.sceneUncompressedSHA256===await sha(geo)&&mask.occluderFieldSHA256===await sha(opaqueRaw)&&mask.sourceSha===world.sourceSha,'Native replacement mask stale');const exclude=new Set(mask.ids);req(exclude.size===5013,'Native exclusions mismatch');
- const query=new URLSearchParams(location.search),expectArt=query.get('art')==='1',expectRoom=query.get('room')==='1';let art=null,room=null;
+ const query=new URLSearchParams(location.search),expectArt=query.get('art')==='1',expectRoom=query.get('room')==='1',expectCandidate=query.get('candidateLight')==='1';let art=null,room=null;
  if(expectArt){
   req(query.get('qa')==='1'&&query.get('pilot')!=='1','Art candidate is diagnostic direct-only; stale GI forbidden');
   art=json(await wire(new URL('art/hinata-replacement.json',gen)));
@@ -41,9 +42,11 @@ export async function openSlice(canvas,notify){
   req(room.schema==='yomichi/hinata-room-candidate/1'&&room.authoringSourceSHA256===art.authoringSourceSHA256&&room.nativeRawSHA256===mask.sceneUncompressedSHA256&&room.sourceCollisionSHA256===manifest.files['world.json'].sha256&&room.sourceFaceIDs.length===34&&room.sourceFaces===34&&room.sourceFaceIDs.every((id,i)=>id===expected[i]&&!exclude.has(id)),'Exact room source identities changed');
   const roomWire=await wire(new URL('art/hinata-room.glb.gz',gen));req(roomWire.length===room.packedBytes&&await sha(roomWire)===room.packedSHA256,'Room transfer mismatch');room.sourceFaceIDs.forEach(id=>exclude.add(id));
  }
+ req(!expectCandidate||(expectArt&&expectRoom&&query.get('qa')==='1'&&query.get('pilot')!=='1'),'Candidate light requires exact isolated room and appliances');
+ const candidateShader=fs=>expectCandidate?fs.replace('#version 300 es\n','#version 300 es\n#define CANDIDATE_LIGHT 1\n'):fs;
  const remove=new Set(mask.occluderIds);field.rectangles=field.rectangles.filter((_,i)=>!remove.has(i));field.count=field.rectangles.length;
  const prog=(vs,fs)=>{function compile(t,s){const sh=gl.createShader(t);gl.shaderSource(sh,s);gl.compileShader(sh);req(gl.getShaderParameter(sh,gl.COMPILE_STATUS),gl.getShaderInfoLog(sh));return sh;}const p=gl.createProgram();gl.attachShader(p,compile(gl.VERTEX_SHADER,vs));gl.attachShader(p,compile(gl.FRAGMENT_SHADER,fs));gl.linkProgram(p);req(gl.getProgramParameter(p,gl.LINK_STATUS),gl.getProgramInfoLog(p));return p};
- const meshP=prog(meshVertex,meshFragment),terrainP=prog(terrainVertex,meshFragment),nativeP=prog(nativeVertex,nativeFragment),skyP=prog(skyVertex,skyFragment);
+ const meshP=prog(meshVertex,candidateShader(meshFragment)),terrainP=prog(terrainVertex,candidateShader(meshFragment)),nativeP=prog(nativeVertex,candidateShader(nativeFragment)),skyP=prog(skyVertex,skyFragment);
  const loc=new WeakMap(),U=(p,k)=>{let m=loc.get(p);if(!m){m=new Map;loc.set(p,m);}if(!m.has(k))m.set(k,gl.getUniformLocation(p,k));return m.get(k)};
  function tex2(rgba){let t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,1,1,0,gl.RGBA,gl.UNSIGNED_BYTE,new Uint8Array(rgba));gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.NEAREST);return t}
  const fallback=[tex2([255,255,255,255]),tex2([255,255,255,255]),tex2([128,128,255,255]),tex2([255,255,255,255]),tex2([255,255,255,255])];
@@ -131,8 +134,22 @@ export async function openSlice(canvas,notify){
   gl.texImage3D(gl.TEXTURE_3D,0,gl.RGBA16F,nx,ny,nz*7,0,gl.RGBA,gl.HALF_FLOAT,new Uint16Array(raw.buffer,raw.byteOffset,raw.byteLength/2));pilotMeta=pm;
  }else gl.texImage3D(gl.TEXTURE_3D,0,gl.RGBA16F,1,1,1,0,gl.RGBA,gl.HALF_FLOAT,new Uint16Array(4));
  for(const [k,v]of [[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR],[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_R,gl.CLAMP_TO_EDGE]])gl.texParameteri(gl.TEXTURE_3D,k,v);req(gl.getError()===0,'Pilot texture allocation failed');
+ let candidate=null,candidateMode=0;
+ if(expectCandidate){
+  notify('Проверяем точное новое световое поле…');
+  candidate=await loadCandidateLightfield(gl,new URL('candidate-lightfield/',gen),{
+   metadataSHA256:'0bde68db01a8303e3f250e82f00268c768209ada42f23a622587fd83180cfa24',
+   inputDigest:'785487d722428663cb60051b2de19ad08fd2421bf003866cec41b01bf7b7bf30',
+   canonicalGeometry:'33fd692035a61a0e0466acfa4a7c2b64c2e75ba2adc8132ba9ac0d38e7e83b45',
+   artSHA256:[art.glbSHA256,room.glbSHA256]});
+  candidateMode=2;
+ }
  function common(p,vp,eye,depth){
-  gl.useProgram(p);gl.uniformMatrix4fv(U(p,'vp'),false,vp);gl.uniformMatrix4fv(U(p,'lightVP'),false,lm);gl.uniform3fv(U(p,'eye'),eye);gl.uniform3fv(U(p,'sunDir'),sun);gl.uniform3fv(U(p,'sunE'),sunE);gl.uniform3fv(U(p,'skySH[0]'),sh);gl.uniform1f(U(p,'exposure'),exposure);gl.uniform1f(U(p,'shadowRes'),sRes);gl.uniform1i(U(p,'depthPass'),depth);gl.uniform1i(U(p,'leafOptics'),leafOptics);gl.uniform1i(U(p,'coverageAA'),coverageAA);gl.uniform1i(U(p,'shadowMode'),shadowMode);gl.uniform1i(U(p,'pilotEnabled'),pilotEnabled);gl.uniform3fv(U(p,'pilotOrigin'),pilotMeta?.origin||[0,0,0]);gl.uniform3fv(U(p,'pilotDim'),pilotMeta?.dim||[1,1,1]);gl.uniform1f(U(p,'pilotStep'),pilotMeta?.stepM||1);bind(8,gl.TEXTURE_3D,pilotTexture);gl.uniform1i(U(p,'pilotVolume'),8);bind(7,gl.TEXTURE_2D,depth?fallback[0]:shadow);gl.uniform1i(U(p,'shadowMap'),7);
+  gl.useProgram(p);gl.uniformMatrix4fv(U(p,'vp'),false,vp);gl.uniformMatrix4fv(U(p,'lightVP'),false,lm);gl.uniform3fv(U(p,'eye'),eye);gl.uniform3fv(U(p,'sunDir'),sun);gl.uniform3fv(U(p,'sunE'),sunE);gl.uniform3fv(U(p,'skySH[0]'),sh);gl.uniform1f(U(p,'exposure'),exposure);gl.uniform1f(U(p,'shadowRes'),sRes);gl.uniform1i(U(p,'depthPass'),depth);gl.uniform1i(U(p,'leafOptics'),leafOptics);gl.uniform1i(U(p,'coverageAA'),coverageAA);gl.uniform1i(U(p,'shadowMode'),shadowMode);gl.uniform1i(U(p,'pilotEnabled'),pilotEnabled);gl.uniform3fv(U(p,'pilotOrigin'),pilotMeta?.origin||[0,0,0]);gl.uniform3fv(U(p,'pilotDim'),pilotMeta?.dim||[1,1,1]);gl.uniform1f(U(p,'pilotStep'),pilotMeta?.stepM||1);bind(8,gl.TEXTURE_3D,candidate?.domains.outdoor.irr||pilotTexture);gl.uniform1i(U(p,'pilotVolume'),8);bind(7,gl.TEXTURE_2D,depth?fallback[0]:shadow);gl.uniform1i(U(p,'shadowMap'),7);
+  if(candidate){
+   gl.uniform1i(U(p,'candidateMode'),candidateMode);
+   for(const [unit,target,tex,name] of [[15,gl.TEXTURE_3D,candidate.domains.indoor.irr,'roomVolume'],[13,gl.TEXTURE_3D,candidate.domains.outdoor.selection,'outerSelection'],[14,gl.TEXTURE_3D,candidate.domains.indoor.selection,'roomSelection'],[9,gl.TEXTURE_2D_ARRAY,candidate.spec,'candidateSpec'],[12,gl.TEXTURE_2D,candidate.lut,'brdfLUT'],[6,gl.TEXTURE_2D,candidate.positions,'probePositions']]){bind(unit,target,tex);gl.uniform1i(U(p,name),unit);}
+  }
  }
  function material(p,m,sourceLeaf=false){gl.uniform1i(U(p,'sourceLeaf'),sourceLeaf?1:0);gl.uniform4fv(U(p,'baseFactor'),m.base);gl.uniform4f(U(p,'material'),m.rough,m.metal,m.normal,m.ao);gl.uniform3fv(U(p,'emission'),m.em);gl.uniform1f(U(p,'f0'),((1-m.ior)/(1+m.ior))**2);gl.uniform1f(U(p,'specWeight'),m.specWeight??1);gl.uniform1f(U(p,'alphaCut'),m.cut??.5);gl.uniform1i(U(p,'alphaMode'),m.mode==='MASK'?1:m.mode==='BLEND'?2:0);gl.uniform1i(U(p,'hasNormal'),m.maps[2]?1:0);gl.uniform1i(U(p,'unlit'),m.unlit?1:0);
   const uv=[],mats=[];for(let i=0;i<5;i++){const map=m.maps[i];uv.push(map?.uv||0);mats.push(...(map?.mat||mat3));bind(i,gl.TEXTURE_2D,map?.tex||fallback[i]);gl.uniform1i(U(p,['baseTex','mrTex','normalTex','aoTex','emTex'][i]),i)}gl.uniformMatrix3fv(U(p,'uvTx[0]'),false,mats);gl.uniform1iv(U(p,'uvSet[0]'),uv);
@@ -162,5 +179,5 @@ export async function openSlice(canvas,notify){
   gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(0,0,canvas.width,canvas.height);gl.depthMask(true);gl.clear(gl.DEPTH_BUFFER_BIT|gl.COLOR_BUFFER_BIT);gl.disable(gl.DEPTH_TEST);gl.disable(gl.CULL_FACE);gl.useProgram(skyP);gl.bindVertexArray(empty);bind(0,gl.TEXTURE_2D,sky);gl.uniform1i(U(skyP,'skyTex'),0);gl.uniform3fv(U(skyP,'fw'),f);gl.uniform3fv(U(skyP,'rightDir'),r);gl.uniform3fv(U(skyP,'upDir'),u);gl.uniform1f(U(skyP,'tanHalf'),Math.tan(33*Math.PI/180));gl.uniform1f(U(skyP,'aspect'),aspect);gl.uniform1f(U(skyP,'exposure'),exposure);gl.drawArrays(gl.TRIANGLES,0,3);gl.enable(gl.DEPTH_TEST);last=drawScene(vp,eye,0);return last;
  }
  const debug=gl.getExtension('WEBGL_debug_renderer_info');
- return {world,catalog:cat,draw,setShadowMode:m=>{req(Number.isInteger(m)&&m>=0&&m<=2,'Invalid diagnostic shadow mode');shadowMode=m},setPilot:v=>{req(!v||pilotMeta,'Pilot not loaded');pilotEnabled=v?1:0},stats:()=>({leafOptics,samples,coverageAA,sourceLeafDrawRows:rows.filter(r=>r.sourceLeaf).length,roomCandidate:room?.glbSHA256||null,roomTriangles:room?.triangles||0,roomReplacedFaces:room?.sourceFaces||0,artCandidate:art?.glbSHA256||null,artTriangles:art?.triangles||0,removedLegacyFaces:art?.sourceFaces||0,sourceTriangles,sourceModels:cat.models?Object.keys(cat.models).length:0,placements:cat.instances.length,shadowMode,pilotEnabled,pilotRawSHA256:pilotMeta?.rawSHA256||null,terrainCells:terrain.length,shadowDraw,last,renderer:debug?gl.getParameter(debug.UNMASKED_RENDERER_WEBGL):null,glError:gl.getError(),contextLost:gl.isContextLost(),sourceManifest:sourceIdentity,lighting:pilotEnabled?'direct solar shadow + fresh source probe range-gated pilot (not receiver acceptance)':'direct solar shadow + unoccluded sky SH; no bounced GI'}),};
+ return {world,catalog:cat,draw,setShadowMode:m=>{req(Number.isInteger(m)&&m>=0&&m<=2,'Invalid diagnostic shadow mode');shadowMode=m},setPilot:v=>{req(!v||pilotMeta,'Pilot not loaded');pilotEnabled=v?1:0},setCandidate:m=>{req(candidate&&Number.isInteger(m)&&m>=0&&m<=2,'Candidate comparison unavailable');candidateMode=m},stats:()=>({candidateMode,candidateFieldSHA256:candidate?.metadataSHA256||null,leafOptics,samples,coverageAA,sourceLeafDrawRows:rows.filter(r=>r.sourceLeaf).length,roomCandidate:room?.glbSHA256||null,roomTriangles:room?.triangles||0,roomReplacedFaces:room?.sourceFaces||0,artCandidate:art?.glbSHA256||null,artTriangles:art?.triangles||0,removedLegacyFaces:art?.sourceFaces||0,sourceTriangles,sourceModels:cat.models?Object.keys(cat.models).length:0,placements:cat.instances.length,shadowMode,pilotEnabled,pilotRawSHA256:pilotMeta?.rawSHA256||null,terrainCells:terrain.length,shadowDraw,last,renderer:debug?gl.getParameter(debug.UNMASKED_RENDERER_WEBGL):null,glError:gl.getError(),contextLost:gl.isContextLost(),sourceManifest:sourceIdentity,lighting:candidateMode===2?'direct solar + fresh candidate E and GGX (probe approximation)':candidateMode===1?'direct solar + fresh candidate E':' '+(pilotEnabled?'direct solar shadow + fresh source probe range-gated pilot (not receiver acceptance)':'direct solar shadow + unoccluded sky SH; no bounced GI')}),};
 }

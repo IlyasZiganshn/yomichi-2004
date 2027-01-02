@@ -4,13 +4,65 @@ export const meshVertex=H+`layout(location=0)in vec3 pos;layout(location=1)in ve
 export const terrainVertex=H+`layout(location=0)in vec3 pos;layout(location=1)in vec3 norm;layout(location=2)in vec2 u0;uniform mat4 vp;out vec3 P,N;out vec2 U0,U1;out vec4 C;void main(){P=pos;N=norm;U0=u0;U1=u0;C=vec4(1.);gl_Position=vp*vec4(pos,1.);}`;
 const pbr=`
 uniform mat4 lightVP;uniform vec3 eye,sunDir,sunE,skySH[9];uniform sampler2D shadowMap;uniform float shadowRes,exposure;uniform int depthPass,shadowMode,pilotEnabled,leafOptics,coverageAA;uniform highp sampler3D pilotVolume;uniform vec3 pilotOrigin,pilotDim;uniform float pilotStep;
+#ifdef CANDIDATE_LIGHT
+uniform int candidateMode;
+uniform highp sampler3D roomVolume;
+uniform highp usampler3D outerSelection,roomSelection;
+uniform highp sampler2DArray candidateSpec;
+uniform highp sampler2D probePositions,brdfLUT;
+#endif
 const float PI=3.141592653589793;
 vec3 lin(vec3 c){return mix(c/12.92,pow(max((c+.055)/1.055,vec3(0.)),vec3(2.4)),step(vec3(.04045),c));}
 vec3 display(vec3 c){c=max(c*exposure,vec3(0.));c=c/(1.+c);return mix(12.92*c,1.055*pow(c,vec3(1./2.4))-.055,step(vec3(.0031308),c));}
 vec3 irradianceSky(vec3 n){float x=n.x,y=n.y,z=n.z;return max(vec3(0.),.2820947918*skySH[0]+.4886025119*(y*skySH[1]+z*skySH[2]+x*skySH[3])+1.0925484306*(x*y*skySH[4]+y*z*skySH[5]+x*z*skySH[7])+.3153915653*(3.*z*z-1.)*skySH[6]+.5462742153*(x*x-y*y)*skySH[8]);}
 vec4 pilotBand(vec3 local,float band){return texture(pilotVolume,vec3((local.xy+.5)/pilotDim.xy,(local.z+.5+band*pilotDim.z)/(pilotDim.z*7.)));}
+#ifdef CANDIDATE_LIGHT
+bool roomSide(vec3 p){return all(greaterThanEqual(p,vec3(3.58,.145,-9.935)))&&all(lessThanEqual(p,vec3(7.87,2.84,-4.175)));}
+vec3 fieldCoord(vec3 p,bool inside){return inside?clamp((p-vec3(3.605,.17,-9.91))/.25,vec3(0.),vec3(17.,11.,23.)):(p-vec3(-18.,.1,-46.));}
+vec4 candidateBand(vec3 q,bool inside,float band){
+ if(inside)return texture(roomVolume,vec3((q.xy+.5)/vec2(18.,12.),(q.z+.5+band*24.)/168.));
+ return texture(pilotVolume,vec3((q.xy+.5)/vec2(37.,9.),(q.z+.5+band*73.)/511.));
+}
+vec2 probeUV(vec3 d){return vec2(atan(d.z,d.x)/(2.*PI)+.5,asin(clamp(d.y,-1.,1.))/PI+.5);}
+float probeRange(vec3 dir,int id){
+ vec2 c=probeUV(dir)*vec2(64.,32.)-.5;c.y=clamp(c.y,0.,31.);
+ ivec2 ij=ivec2(floor(c));int x=(ij.x+64)%64,y=ij.y,x1=(x+1)%64,y1=min(y+1,31);
+ float a=texelFetch(candidateSpec,ivec3(x,y,id),0).a,b=texelFetch(candidateSpec,ivec3(x1,y,id),0).a;
+ float c0=texelFetch(candidateSpec,ivec3(x,y1,id),0).a,d=texelFetch(candidateSpec,ivec3(x1,y1,id),0).a;
+ return min(min(a,b),min(c0,d));
+}
+vec3 envSpecular(vec3 p,vec3 gn,vec3 n,vec3 v,float rough,vec3 F0,float nv){
+ if(candidateMode<2)return vec3(0.);
+ vec3 pos=p+gn*.04;bool inside=roomSide(pos);vec3 q=fieldCoord(pos,inside);
+ if(!inside&&(any(lessThan(q,vec3(0.)))||any(greaterThan(q,vec3(36.,8.,72.)))))return vec3(0.);
+ ivec3 cell=ivec3(floor(q+.5));uvec4 ids=inside?texelFetch(roomSelection,cell,0):texelFetch(outerSelection,cell,0);
+ vec3 rad=vec3(0.),R=reflect(-v,n);float sumW=0.,nearest=100.;float nearDist=inside?2.5:7.,farDist=inside?5.:14.;
+ for(int k=0;k<4;k++){
+  int id=int(ids[k])-1;if(id<0)continue;
+  vec3 probe=texelFetch(probePositions,ivec2(id,0),0).xyz,delta=pos-probe;float dist=length(delta);
+  if(dist>farDist)continue;
+  if(dist>1e-5&&dist>probeRange(delta/dist,id)+.12)continue;
+  float w=1./pow(max(dist,.15),2.);nearest=min(nearest,dist);
+  rad+=textureLod(candidateSpec,vec3(probeUV(R),float(id)),rough*5.).rgb*w;sumW+=w;
+ }
+ if(sumW<=0.)return vec3(0.);
+ vec2 lut=texture(brdfLUT,vec2(clamp(nv,0.,1.),rough)).rg;
+ return max(rad/sumW,vec3(0.))*(F0*lut.x+lut.y)*clamp((farDist-nearest)/(farDist-nearDist),0.,1.);
+}
+vec3 measuredDiffuse(vec3 p,vec3 n,vec3 geometricN,vec3 sky){
+ vec3 pos=p+geometricN*.04;bool inside=roomSide(pos);vec3 q=fieldCoord(pos,inside);
+ if(!inside&&(any(lessThan(q,vec3(0.)))||any(greaterThan(q,vec3(36.,8.,72.)))))return sky;
+ vec4 a=candidateBand(q,inside,0.),b=candidateBand(q,inside,1.),c=candidateBand(q,inside,2.),d=candidateBand(q,inside,3.),e=candidateBand(q,inside,4.),f=candidateBand(q,inside,5.),g=candidateBand(q,inside,6.);
+ float x=n.x,y=n.y,z=n.z,weight=clamp(g.w,0.,1.);
+ vec3 m=.2820947918*a.xyz+.4886025119*(y*vec3(a.w,b.xy)+z*vec3(b.zw,c.x)+x*c.yzw)+1.0925484306*(x*y*d.xyz+y*z*vec3(d.w,e.xy)+x*z*f.yzw)+.3153915653*(3.*z*z-1.)*vec3(e.zw,f.x)+.5462742153*(x*x-y*y)*g.xyz;
+ return max(vec3(0.),m)+(inside?vec3(0.):(1.-weight)*sky);
+}
+#endif
 vec3 surfaceIrradiance(vec3 p,vec3 n,vec3 geometricN,float ao){
  vec3 sky=irradianceSky(n)*ao;
+#ifdef CANDIDATE_LIGHT
+ if(candidateMode>0)return measuredDiffuse(p,n,geometricN,sky);
+#endif
  if(pilotEnabled==0)return sky;
  vec3 q=(p+geometricN*.04-pilotOrigin)/pilotStep;
  if(any(lessThan(q,vec3(0.)))||any(greaterThan(q,pilotDim-1.)))return sky;
@@ -43,7 +95,11 @@ vec3 materialLight(vec3 c,float rough,float metal,float f0,float specWeight,vec3
  vec3 F0=mix(vec3(f0),c,metal)*specWeight,F=F0+(vec3(1.)-F0)*pow(1.-vh,5.);
  vec3 direct=((1.-F)*(1.-metal)*c/PI+D*vis*F)*sunE*nl*solarVisibility(p,n,geometricN);
  // Unoccluded directional sky convolution only; AO is source material, not fabricated GI.
- return direct+surfaceIrradiance(p,n,geometricN,ao)*(1.-F0)*(1.-metal)*c/PI;
+ vec3 result=direct+surfaceIrradiance(p,n,geometricN,ao)*(1.-F0)*(1.-metal)*c/PI;
+#ifdef CANDIDATE_LIGHT
+ result+=envSpecular(p,geometricN,n,v,r,F0,nv);
+#endif
+ return result;
 }
 // Source-matched thin leaf transport: back hemisphere irradiance plus
 // direct sun on the opposite physical side; no extra ambient/tint.
