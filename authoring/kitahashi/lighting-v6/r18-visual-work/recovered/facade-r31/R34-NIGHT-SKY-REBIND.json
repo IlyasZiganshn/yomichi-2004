@@ -1,0 +1,9 @@
+{
+  "scope": "Display cube optical metadata rebind to exact freshly computed R34 night physical input. Angular/display/profile/stars and entire cube payload byte-exact; no validation bypass or new artificial sky.",
+  "oldMetadataSHA256": "d817487afbeb4cde1c092b4b8a58be8c8de1d0ebd13a17702f063627d996d12d",
+  "newMetadataSHA256": "812e36dfcef7ced5a31339f02df3b7e2f0e155bb06be631cee85361be4b8a881",
+  "newInputDigest": "63fc612750ce99777626d83c96c0c14091796857037e9cb784557554bdccb443",
+  "newCanonicalGeometry": "fe32c2d31be9b8be396c090a62c7941e912e15263f2ad7c589ffdf7c6613a1e5",
+  "unchangedSkyCubeSHA256": "830c069724ca0b89f136409f9b508c1f4d8d56c27aa883eaf9dd390a088f9cb0",
+  "unchangedProfileSHA256": "1a655d354044a934429a0019b04a0c1f78650a5a9c0abde89c76006a2e7d8f7e"
+}
