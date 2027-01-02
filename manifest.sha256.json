@@ -1,5 +1,5 @@
 {
-  "build": "Yomichi 2004 R59 physically measured cultivated fields and varied historical timber façades",
+  "build": "Yomichi 2004 R59b immutable loader graph cache consistency fix",
   "entry": "index.html",
   "files": {
     ".nojekyll": {
@@ -1578,6 +1578,14 @@
       "bytes": 263127,
       "sha256": "2bba5a55ba6f06bb7a5bdfd96f20483ebeae09ce22af5bfbe4f50236ad4b66a9"
     },
+    "evening/imports/r59b-9f03-irradiance.json": {
+      "bytes": 69291,
+      "sha256": "7b02b5bd8222f3e46b342d1b824d5a12dca75c6e410c29a2508c0b32bb9647b2"
+    },
+    "evening/imports/r59b-9f03-placements.json": {
+      "bytes": 263127,
+      "sha256": "2bba5a55ba6f06bb7a5bdfd96f20483ebeae09ce22af5bfbe4f50236ad4b66a9"
+    },
     "evening/imports/texture-fallback/03579cbecf3f11b1b2050d109301e64345d5dc3c71caebe22e71698ea152cc05.bin": {
       "bytes": 4181085,
       "sha256": "03579cbecf3f11b1b2050d109301e64345d5dc3c71caebe22e71698ea152cc05"
@@ -1615,8 +1623,8 @@
       "sha256": "c342deda5bccd10cc9e5f69e7a1dddb9963b82a92f0a6ef74009e875ba92992c"
     },
     "evening/index.html": {
-      "bytes": 14523,
-      "sha256": "e06d5a25e652cf27ba3c64049d4f431e589acf019d5195c86385381d4d0495b5"
+      "bytes": 14519,
+      "sha256": "ad8dbaba5ac9dd72d9b232ab3d67afceb982562a82cefecb1568a9605d411fb4"
     },
     "evening/kitahashi.css": {
       "bytes": 2714,
@@ -1655,8 +1663,8 @@
       "sha256": "46177488ab8fb7bc62625c59195b6cd6b7020586ed9909ef7db0b01c6869a869"
     },
     "evening/manifest.sha256.json": {
-      "bytes": 132582,
-      "sha256": "cbe5d8f7d83de7f07ec8958dfc65a930bcffda5d84732a7fbef356611c2872ae"
+      "bytes": 134321,
+      "sha256": "67b9227e76e11e23781b8a7333de9459c1eb78797df0ce14cd788c18885a3927"
     },
     "evening/maps/0-c.webp": {
       "bytes": 528,
@@ -1929,6 +1937,46 @@
     "evening/pump-repair.mjs": {
       "bytes": 2924,
       "sha256": "7afce12f409cee24bf2d525511941063b7d994759ac24fb49ae2b0c90dd74743"
+    },
+    "evening/r59b-9f03-contact-atlas.mjs": {
+      "bytes": 4927,
+      "sha256": "33ce460ed389c5f938df7a7367fe0e4d514098e09122c0b5845b1efefc9248ae"
+    },
+    "evening/r59b-9f03-facade-surfaces.mjs": {
+      "bytes": 7630,
+      "sha256": "324885e0f23744f5b0d7a0401e4f12d27593692ce28427263465168aad1100e1"
+    },
+    "evening/r59b-9f03-imports-gltf.mjs": {
+      "bytes": 21679,
+      "sha256": "57df3e9663bf9d02df772d4fb598db2ee36c5da4c662fa4dc22325e5c4a88c5e"
+    },
+    "evening/r59b-9f03-imports-render.mjs": {
+      "bytes": 36681,
+      "sha256": "fce2d8a20c282831bcec34e31709b81d482416aa14c756c2352f72cd96fe919a"
+    },
+    "evening/r59b-9f03-lighting-profile.mjs": {
+      "bytes": 13072,
+      "sha256": "4ddc36564222ad6ef80d118c48a1bc728d80cfafe75da3e4c790753693166a87"
+    },
+    "evening/r59b-9f03-main.js": {
+      "bytes": 21577,
+      "sha256": "d8330011e33a74f6f53d8b13c1926c3aaa86c8b679f5845ec760fda2ca20d052"
+    },
+    "evening/r59b-9f03-optical-module.js": {
+      "bytes": 9467,
+      "sha256": "4d00281370904942da5b8a9d15d46f21c420f865ce0b9d2b8ab5216d8d331697"
+    },
+    "evening/r59b-9f03-render.js": {
+      "bytes": 28195,
+      "sha256": "06fe9ac699dfe6693ead9b16edeeb8ade62194dc8ca1bdefd044f183a553ddea"
+    },
+    "evening/r59b-9f03-town-field.mjs": {
+      "bytes": 10738,
+      "sha256": "25b5f6226ad48f9140b853f8501448953c3c8243b61d0dbb1c5a6f86944f1926"
+    },
+    "evening/r59b-9f03.html": {
+      "bytes": 14519,
+      "sha256": "ad8dbaba5ac9dd72d9b232ab3d67afceb982562a82cefecb1568a9605d411fb4"
     },
     "evening/rail-light.mjs": {
       "bytes": 3544,
@@ -3922,6 +3970,14 @@
       "bytes": 501828,
       "sha256": "eef0e4718da415a902371b08a786716d8199a40b4e9eeb3ed453102c654dcf04"
     },
+    "imports/r59b-9f03-irradiance.json": {
+      "bytes": 70366,
+      "sha256": "aa3ef5eae38e21aaf819dba563e7ada81bb50ec65670bed09c2143b3261138a2"
+    },
+    "imports/r59b-9f03-placements.json": {
+      "bytes": 262063,
+      "sha256": "50dfde35abe262cde7aee883afd87c142a7112fa94a866a228ac0d13d5ef3af6"
+    },
     "imports/texture-fallback/03579cbecf3f11b1b2050d109301e64345d5dc3c71caebe22e71698ea152cc05.bin": {
       "bytes": 4181085,
       "sha256": "03579cbecf3f11b1b2050d109301e64345d5dc3c71caebe22e71698ea152cc05"
@@ -4419,8 +4475,8 @@
       "sha256": "c342deda5bccd10cc9e5f69e7a1dddb9963b82a92f0a6ef74009e875ba92992c"
     },
     "index.html": {
-      "bytes": 14522,
-      "sha256": "4b6cf9aa3368424da500df01c206b18b0f34e09b4e611300ba0b5d079f092525"
+      "bytes": 14518,
+      "sha256": "90dd177117e9810e497022e6184d76747bee358069f473ba4029ae183bdbf5e0"
     },
     "kitahashi.css": {
       "bytes": 2714,
@@ -5894,6 +5950,14 @@
       "bytes": 263133,
       "sha256": "df4ecfed4dd5e9c974d105c4291022486466b880ff4c8959b7972f0d51d2ec6d"
     },
+    "night/imports/r59b-9f03-irradiance.json": {
+      "bytes": 66332,
+      "sha256": "454835945ad97bc9c2cdf4c57e64e293eb08a96f3d931f36f16a775156d313ac"
+    },
+    "night/imports/r59b-9f03-placements.json": {
+      "bytes": 263133,
+      "sha256": "df4ecfed4dd5e9c974d105c4291022486466b880ff4c8959b7972f0d51d2ec6d"
+    },
     "night/imports/texture-fallback/03579cbecf3f11b1b2050d109301e64345d5dc3c71caebe22e71698ea152cc05.bin": {
       "bytes": 4181085,
       "sha256": "03579cbecf3f11b1b2050d109301e64345d5dc3c71caebe22e71698ea152cc05"
@@ -5931,8 +5995,8 @@
       "sha256": "c342deda5bccd10cc9e5f69e7a1dddb9963b82a92f0a6ef74009e875ba92992c"
     },
     "night/index.html": {
-      "bytes": 14523,
-      "sha256": "2bb7f8a03a6fa7b98a9ee0fcf16684d3fcbafc83081e614b6330097ef358b5a9"
+      "bytes": 14519,
+      "sha256": "df08dcad9dfea66b61778b4635d42ef18437827bd1d0797f8375e0ad84f75021"
     },
     "night/kitahashi.css": {
       "bytes": 2714,
@@ -5971,8 +6035,8 @@
       "sha256": "46177488ab8fb7bc62625c59195b6cd6b7020586ed9909ef7db0b01c6869a869"
     },
     "night/manifest.sha256.json": {
-      "bytes": 132490,
-      "sha256": "920e71361a94e88da23693f30854df0332517e68350c4eed33ed693f68aa7f85"
+      "bytes": 134379,
+      "sha256": "bb91e5a5ad2c4f05bfe4f9399e5d5ed8b178f056b6d6c22198c5100c68b74a70"
     },
     "night/maps/0-c.webp": {
       "bytes": 528,
@@ -6258,6 +6322,50 @@
       "bytes": 2924,
       "sha256": "7afce12f409cee24bf2d525511941063b7d994759ac24fb49ae2b0c90dd74743"
     },
+    "night/r59b-9f03-contact-atlas.mjs": {
+      "bytes": 4431,
+      "sha256": "83f95a83a532bb673db9f92cbe0b84b854bcdf85aea94f77a491b8532864d23f"
+    },
+    "night/r59b-9f03-facade-surfaces.mjs": {
+      "bytes": 7630,
+      "sha256": "324885e0f23744f5b0d7a0401e4f12d27593692ce28427263465168aad1100e1"
+    },
+    "night/r59b-9f03-imports-gltf.mjs": {
+      "bytes": 21681,
+      "sha256": "a46f6581b43501b1f2bab4980fa7da2e3b63eb9473d98cd012d819043644a8e7"
+    },
+    "night/r59b-9f03-imports-render.mjs": {
+      "bytes": 36440,
+      "sha256": "8647026b3fe7c5cfc8761b8b706e8295cc89b059ed31e8f14d7077ae2527c4c1"
+    },
+    "night/r59b-9f03-lighting-profile.mjs": {
+      "bytes": 14327,
+      "sha256": "9f347ac0e7a6e7b9b04fbed7b80699a886b1da09275f978aefe4b37a3bc2c6f1"
+    },
+    "night/r59b-9f03-main.js": {
+      "bytes": 21577,
+      "sha256": "d8330011e33a74f6f53d8b13c1926c3aaa86c8b679f5845ec760fda2ca20d052"
+    },
+    "night/r59b-9f03-night-sky-cube.mjs": {
+      "bytes": 3558,
+      "sha256": "44bfc2fad0d598d505554af1a8285a04a2cd5f47aba8525e14515707d503d2e1"
+    },
+    "night/r59b-9f03-optical-module.js": {
+      "bytes": 10939,
+      "sha256": "bc017f543db566617347be4434e67b605ffa2df1d53c0099f3a38865f26cc1f4"
+    },
+    "night/r59b-9f03-render.js": {
+      "bytes": 30326,
+      "sha256": "ffff6345997d0975c5f50c8b27ff8b73662951e450d885869b03c9e95a1dea36"
+    },
+    "night/r59b-9f03-town-field.mjs": {
+      "bytes": 10738,
+      "sha256": "25b5f6226ad48f9140b853f8501448953c3c8243b61d0dbb1c5a6f86944f1926"
+    },
+    "night/r59b-9f03.html": {
+      "bytes": 14519,
+      "sha256": "df08dcad9dfea66b61778b4635d42ef18437827bd1d0797f8375e0ad84f75021"
+    },
     "night/rail-light.mjs": {
       "bytes": 3544,
       "sha256": "5cc48127f609333487b2876d68f415bdf8782e1699fcd420aad61bfb65b7b1aa"
@@ -6417,6 +6525,46 @@
     "pump-repair.mjs": {
       "bytes": 2924,
       "sha256": "7afce12f409cee24bf2d525511941063b7d994759ac24fb49ae2b0c90dd74743"
+    },
+    "r59b-9f03-contact-atlas.mjs": {
+      "bytes": 4927,
+      "sha256": "33ce460ed389c5f938df7a7367fe0e4d514098e09122c0b5845b1efefc9248ae"
+    },
+    "r59b-9f03-facade-surfaces.mjs": {
+      "bytes": 7630,
+      "sha256": "324885e0f23744f5b0d7a0401e4f12d27593692ce28427263465168aad1100e1"
+    },
+    "r59b-9f03-imports-gltf.mjs": {
+      "bytes": 21679,
+      "sha256": "57df3e9663bf9d02df772d4fb598db2ee36c5da4c662fa4dc22325e5c4a88c5e"
+    },
+    "r59b-9f03-imports-render.mjs": {
+      "bytes": 36612,
+      "sha256": "cc335c753a34ae6a0ed5a921bcb37452077bf6faa0a6ebc509ef147d3715bfd6"
+    },
+    "r59b-9f03-lighting-profile.mjs": {
+      "bytes": 1118,
+      "sha256": "6d6eac154225d14b905baf9c115be59f6f8c22d870333769b807d97299cfa614"
+    },
+    "r59b-9f03-main.js": {
+      "bytes": 21575,
+      "sha256": "7b866351fcee62d0da1499135dfb7ac65c00f729fbe203a1c43d71ad4390cfc8"
+    },
+    "r59b-9f03-optical-module.js": {
+      "bytes": 9463,
+      "sha256": "7d64924b94ea2a25fcb91b67515e0877af7d080144dfaf6a2836528fd30e5241"
+    },
+    "r59b-9f03-render.js": {
+      "bytes": 30390,
+      "sha256": "65075a94d21b72c9c23db69ce29d35abeebb612d33ceeffee402f34272e953c5"
+    },
+    "r59b-9f03-town-field.mjs": {
+      "bytes": 10738,
+      "sha256": "25b5f6226ad48f9140b853f8501448953c3c8243b61d0dbb1c5a6f86944f1926"
+    },
+    "r59b-9f03.html": {
+      "bytes": 14518,
+      "sha256": "90dd177117e9810e497022e6184d76747bee358069f473ba4029ae183bdbf5e0"
     },
     "rail-light.mjs": {
       "bytes": 3544,
@@ -6585,13 +6733,13 @@
     {
       "entry": "night/index.html",
       "id": "night",
-      "localManifestSHA256": "920e71361a94e88da23693f30854df0332517e68350c4eed33ed693f68aa7f85",
+      "localManifestSHA256": "bb91e5a5ad2c4f05bfe4f9399e5d5ed8b178f056b6d6c22198c5100c68b74a70",
       "profileSHA256": "1a655d354044a934429a0019b04a0c1f78650a5a9c0abde89c76006a2e7d8f7e"
     },
     {
       "entry": "evening/index.html",
       "id": "evening",
-      "localManifestSHA256": "cbe5d8f7d83de7f07ec8958dfc65a930bcffda5d84732a7fbef356611c2872ae",
+      "localManifestSHA256": "67b9227e76e11e23781b8a7333de9459c1eb78797df0ce14cd788c18885a3927",
       "profileSHA256": "42f4b040aab6ffb125fbcafba2f50e54dd32bcad717988eb2f908294c0b0fae0"
     }
   ],

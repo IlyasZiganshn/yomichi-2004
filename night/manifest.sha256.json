@@ -1,5 +1,5 @@
 {
-  "build": "Yomichi 2004 R59 physically measured cultivated fields and varied historical timber façades",
+  "build": "Yomichi 2004 R59b immutable loader graph cache consistency fix",
   "entry": "index.html",
   "files": {
     ".nojekyll": {
@@ -1190,6 +1190,14 @@
       "bytes": 263133,
       "sha256": "df4ecfed4dd5e9c974d105c4291022486466b880ff4c8959b7972f0d51d2ec6d"
     },
+    "imports/r59b-9f03-irradiance.json": {
+      "bytes": 66332,
+      "sha256": "454835945ad97bc9c2cdf4c57e64e293eb08a96f3d931f36f16a775156d313ac"
+    },
+    "imports/r59b-9f03-placements.json": {
+      "bytes": 263133,
+      "sha256": "df4ecfed4dd5e9c974d105c4291022486466b880ff4c8959b7972f0d51d2ec6d"
+    },
     "imports/texture-fallback/03579cbecf3f11b1b2050d109301e64345d5dc3c71caebe22e71698ea152cc05.bin": {
       "bytes": 4181085,
       "sha256": "03579cbecf3f11b1b2050d109301e64345d5dc3c71caebe22e71698ea152cc05"
@@ -1227,8 +1235,8 @@
       "sha256": "c342deda5bccd10cc9e5f69e7a1dddb9963b82a92f0a6ef74009e875ba92992c"
     },
     "index.html": {
-      "bytes": 14523,
-      "sha256": "2bb7f8a03a6fa7b98a9ee0fcf16684d3fcbafc83081e614b6330097ef358b5a9"
+      "bytes": 14519,
+      "sha256": "df08dcad9dfea66b61778b4635d42ef18437827bd1d0797f8375e0ad84f75021"
     },
     "kitahashi.css": {
       "bytes": 2714,
@@ -1549,6 +1557,50 @@
     "pump-repair.mjs": {
       "bytes": 2924,
       "sha256": "7afce12f409cee24bf2d525511941063b7d994759ac24fb49ae2b0c90dd74743"
+    },
+    "r59b-9f03-contact-atlas.mjs": {
+      "bytes": 4431,
+      "sha256": "83f95a83a532bb673db9f92cbe0b84b854bcdf85aea94f77a491b8532864d23f"
+    },
+    "r59b-9f03-facade-surfaces.mjs": {
+      "bytes": 7630,
+      "sha256": "324885e0f23744f5b0d7a0401e4f12d27593692ce28427263465168aad1100e1"
+    },
+    "r59b-9f03-imports-gltf.mjs": {
+      "bytes": 21681,
+      "sha256": "a46f6581b43501b1f2bab4980fa7da2e3b63eb9473d98cd012d819043644a8e7"
+    },
+    "r59b-9f03-imports-render.mjs": {
+      "bytes": 36440,
+      "sha256": "8647026b3fe7c5cfc8761b8b706e8295cc89b059ed31e8f14d7077ae2527c4c1"
+    },
+    "r59b-9f03-lighting-profile.mjs": {
+      "bytes": 14327,
+      "sha256": "9f347ac0e7a6e7b9b04fbed7b80699a886b1da09275f978aefe4b37a3bc2c6f1"
+    },
+    "r59b-9f03-main.js": {
+      "bytes": 21577,
+      "sha256": "d8330011e33a74f6f53d8b13c1926c3aaa86c8b679f5845ec760fda2ca20d052"
+    },
+    "r59b-9f03-night-sky-cube.mjs": {
+      "bytes": 3558,
+      "sha256": "44bfc2fad0d598d505554af1a8285a04a2cd5f47aba8525e14515707d503d2e1"
+    },
+    "r59b-9f03-optical-module.js": {
+      "bytes": 10939,
+      "sha256": "bc017f543db566617347be4434e67b605ffa2df1d53c0099f3a38865f26cc1f4"
+    },
+    "r59b-9f03-render.js": {
+      "bytes": 30326,
+      "sha256": "ffff6345997d0975c5f50c8b27ff8b73662951e450d885869b03c9e95a1dea36"
+    },
+    "r59b-9f03-town-field.mjs": {
+      "bytes": 10738,
+      "sha256": "25b5f6226ad48f9140b853f8501448953c3c8243b61d0dbb1c5a6f86944f1926"
+    },
+    "r59b-9f03.html": {
+      "bytes": 14519,
+      "sha256": "df08dcad9dfea66b61778b4635d42ef18437827bd1d0797f8375e0ad84f75021"
     },
     "rail-light.mjs": {
       "bytes": 3544,
