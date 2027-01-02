@@ -20,3 +20,12 @@ test('Premultiplied linear source replaces only 1-T; absorption retained',()=>{
  assert.ok(radiance<5&&radiance>4);
  assert.ok(Math.abs(radiance-(3*r+(1-(1-t))*5))<1e-12);
 });
+test('Source alpha5 closed pane uses each real interface, not second slab',()=>{
+ const slab=thinRT(1,1.5,0)[0],r=slab/(2-slab),op=Math.max(.001,Math.min(1,r+.002*(1-r)));
+ assert.ok(Math.abs(r-.04)<1e-12);
+ assert.ok(Math.abs((1-op)-.95808)<1e-12);
+ for(let i=0;i<=1000;i++){
+  const s=thinRT(i/1000,1.5,0)[0],r=s/Math.max(.0001,2-s),op=Math.max(.001,Math.min(1,r+.002*(1-r)));
+  assert.ok(r>=0&&r<=op&&op<=1);
+ }
+});

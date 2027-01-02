@@ -1,6 +1,6 @@
 // Independent direct/sky WebGL2 renderer for a source-bound Aki corridor.
 // No legacy baked illumination, probes, contact charts or old render.js.
-import {loadGLTF,trs,nmatrix,corners,I} from '../../imports-gltf.mjs';
+import {loadGLTF,trs,nmatrix,corners,I,transform} from '../../imports-gltf.mjs';
 import {look,mul,ortho,persp,normalize,cross} from '../../math.js';
 import {packets} from '../../chunks.js';
 import {createFacadeSurfaces} from '../../facade-surfaces.mjs';
@@ -77,6 +77,12 @@ export async function openSlice(canvas,notify){
  const native=packets(gl,nativeWire,world.tris,nativeVA,field,exclude);
  const skyMeta=json(await exact('sky-display.json')),skyData=await unzip(await exact(skyMeta.bin));req(skyData.byteLength===skyMeta.width*skyMeta.height*8,'Sky display ABI mismatch');const sky=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,sky);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA16F,skyMeta.width,skyMeta.height,0,gl.RGBA,gl.HALF_FLOAT,new Uint16Array(skyData.buffer,skyData.byteOffset,skyData.byteLength/2));gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.REPEAT);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
  const registry=json(await exact('imports/glass-registry.json'));req(await sha(await exact('imports/glass-registry.json'))===placements.glassRegistry.sha256,'Glass source mismatch');
+ let paneAudit=null;
+ if(expectHDR){
+  const raw=await wire(new URL('../proofs/closed-panes.json',import.meta.url));
+  req(await sha(raw)==='35752dc089ad3e150b7ec54319bb338f4f471cddce56c8310198d8ca5eddccbc','Closed pane audit identity changed');
+  paneAudit=json(raw);req(paneAudit.schema==='yomichi/closed-pane-draw-audit/1'&&paneAudit.inputDigest==='785487d722428663cb60051b2de19ad08fd2421bf003866cec41b01bf7b7bf30','Closed pane optical identity');
+ }
  const precalc=json(await unzip(await exact('imports/visibility-index-r16.json.gz'))).models;
  // Reuse audited source loader and metric facade maps, not legacy lighting.
  // The fallback image path avoids eager all-district material page upload.
@@ -96,12 +102,25 @@ export async function openSlice(canvas,notify){
  for(const entry of cat.instances){
   const ob=placements.instances[entry.ordinal];req(ob.model===entry.model,'Source placement mismatch');
   const y=ob.yaw||0,sc=ob.scale??1,model=ob.matrix||trs(ob.position||[0,0,0],ob.quaternion||[0,Math.sin(y/2),0,Math.cos(y/2)],Array.isArray(sc)?sc:[sc,sc,sc]);
-  for(const node of table.get(ob.model).nodes){const g=node.geom,m=mul(model,node.matrix),box=corners(g.box,m),nm=nmatrix(m);rows.push({g,model:m,box,normal:nm.n,sign:nm.sign,vao:vao(g),center:box[0].map((v,i)=>(v+box[1][i])*.5),sourceLeaf:ob.model.startsWith('nature-')&&g.mat.mode==='MASK'});sourceTriangles+=g.tri;}
+  for(const node of table.get(ob.model).nodes){const g=node.geom,m=mul(model,node.matrix),box=corners(g.box,m),nm=nmatrix(m);rows.push({g,model:m,box,normal:nm.n,sign:nm.sign,vao:vao(g),center:box[0].map((v,i)=>(v+box[1][i])*.5),sourceLeaf:ob.model.startsWith('nature-')&&g.mat.mode==='MASK'});sourceTriangles+=g.tri;
+   if(paneAudit){
+    const r=rows.at(-1),a=paneAudit.models[ob.model],tag=g.mat.thinDielectric;
+    if(a&&g.mat.label===a.label){
+     req(a.sha256===cat.models[ob.model].sourceSha256&&g.mat.closedClear&&g.mat.mode==='BLEND'&&g.count===a.indexCount&&g.ind&&a.triangleCenters.length*3===g.count,'Closed pane runtime range identity '+ob.model);
+     r.exactGlass=[5,a.ior,a.absorption];
+     r.glassRanges=a.triangleCenters.map((c,i)=>({first:3*i,count:3,center:transform(m,c)}));
+    }else if(tag){
+     req(g.thinSheets?.length===tag.sheetCount&&g.thinSheets.every((q,i)=>q.firstIndex===6*i&&q.indexCount===6),'Exact source single-sheet ranges');
+     r.exactGlass=[4,tag.ior,tag.opticalDepth[0]];
+     r.glassRanges=g.thinSheets.map(q=>({first:q.firstIndex,count:q.indexCount,center:transform(m,q.center)}));
+    }
+   }
+  }
  }
  if(art){
   notify('Оригинальные модели прачечной: точная замена исходных граней…');
   const model=await loadGLTF(gl,new URL('art/hinata-machines.glb.gz',gen).href,surface,null,art.glbSHA256,'hinata-art-candidate',[],null);
-  let count=0;for(const node of model.nodes){const g=node.geom,m=node.matrix,box=corners(g.box,m),nm=nmatrix(m);rows.push({g,model:m,box,normal:nm.n,sign:nm.sign,vao:vao(g),center:box[0].map((v,i)=>(v+box[1][i])*.5)});count+=g.tri;if(g.mat.label==='curved glass'){req(art.glbSHA256==='6fa179b5ae1c9eddd82223603bf45f702a6d8e6cc9d2616543d813a42c2c1ac1'&&g.tri===672&&g.mat.double&&g.mat.mode==='BLEND'&&Math.abs(g.mat.base[3]-.14)<1e-6,'Exact curved sheet identity');rows.at(-1).measuredThin=[1.5,.07056925445795059];}}
+  let count=0;for(const node of model.nodes){const g=node.geom,m=node.matrix,box=corners(g.box,m),nm=nmatrix(m);rows.push({g,model:m,box,normal:nm.n,sign:nm.sign,vao:vao(g),center:box[0].map((v,i)=>(v+box[1][i])*.5)});count+=g.tri;if(g.mat.label==='curved glass'){req(art.glbSHA256==='6fa179b5ae1c9eddd82223603bf45f702a6d8e6cc9d2616543d813a42c2c1ac1'&&g.tri===672&&g.mat.double&&g.mat.mode==='BLEND'&&Math.abs(g.mat.base[3]-.14)<1e-6,'Exact curved sheet identity');rows.at(-1).measuredThin=[1.5,.07056925445795059];rows.at(-1).exactGlass=[4,1.5,.07056925445795059];}}
   req(rows.filter(r=>r.measuredThin).length===9,'Nine measured sheets required');
   req(count===art.triangles,'Art triangle count mismatch');sourceTriangles+=count;
  }
@@ -136,7 +155,7 @@ export async function openSlice(canvas,notify){
   gl.texImage3D(gl.TEXTURE_3D,0,gl.RGBA16F,nx,ny,nz*7,0,gl.RGBA,gl.HALF_FLOAT,new Uint16Array(raw.buffer,raw.byteOffset,raw.byteLength/2));pilotMeta=pm;
  }else gl.texImage3D(gl.TEXTURE_3D,0,gl.RGBA16F,1,1,1,0,gl.RGBA,gl.HALF_FLOAT,new Uint16Array(4));
  for(const [k,v]of [[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR],[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_R,gl.CLAMP_TO_EDGE]])gl.texParameteri(gl.TEXTURE_3D,k,v);req(gl.getError()===0,'Pilot texture allocation failed');
- let candidate=null,candidateMode=0,hdrMode=expectHDR?2:0;
+ let candidate=null,candidateMode=0,hdrMode=expectHDR?3:0;
  if(expectCandidate){
   notify('Проверяем точное новое световое поле…');
   candidate=await loadCandidateLightfield(gl,new URL('candidate-lightfield/',gen),{
@@ -153,13 +172,16 @@ export async function openSlice(canvas,notify){
    for(const [unit,target,tex,name] of [[15,gl.TEXTURE_3D,candidate.domains.indoor.irr,'roomVolume'],[13,gl.TEXTURE_3D,candidate.domains.outdoor.selection,'outerSelection'],[14,gl.TEXTURE_3D,candidate.domains.indoor.selection,'roomSelection'],[9,gl.TEXTURE_2D_ARRAY,candidate.spec,'candidateSpec'],[12,gl.TEXTURE_2D,candidate.lut,'brdfLUT'],[6,gl.TEXTURE_2D,candidate.positions,'probePositions']]){bind(unit,target,tex);gl.uniform1i(U(p,name),unit);}
   }
  }
- function material(p,m,sourceLeaf=false,thin=[0,0]){gl.uniform2fv(U(p,'measuredThin'),thin);gl.uniform1i(U(p,'sourceLeaf'),sourceLeaf?1:0);gl.uniform4fv(U(p,'baseFactor'),m.base);gl.uniform4f(U(p,'material'),m.rough,m.metal,m.normal,m.ao);gl.uniform3fv(U(p,'emission'),m.em);gl.uniform1f(U(p,'f0'),((1-m.ior)/(1+m.ior))**2);gl.uniform1f(U(p,'specWeight'),m.specWeight??1);gl.uniform1f(U(p,'alphaCut'),m.cut??.5);gl.uniform1i(U(p,'alphaMode'),m.mode==='MASK'?1:m.mode==='BLEND'?2:0);gl.uniform1i(U(p,'hasNormal'),m.maps[2]?1:0);gl.uniform1i(U(p,'unlit'),m.unlit?1:0);
+ function material(p,m,sourceLeaf=false,thin=[0,0],exact=[0,0,0]){gl.uniform2fv(U(p,'measuredThin'),thin);gl.uniform3fv(U(p,'exactGlass'),exact);gl.uniform1i(U(p,'sourceLeaf'),sourceLeaf?1:0);gl.uniform4fv(U(p,'baseFactor'),m.base);gl.uniform4f(U(p,'material'),m.rough,m.metal,m.normal,m.ao);gl.uniform3fv(U(p,'emission'),m.em);gl.uniform1f(U(p,'f0'),((1-m.ior)/(1+m.ior))**2);gl.uniform1f(U(p,'specWeight'),m.specWeight??1);gl.uniform1f(U(p,'alphaCut'),m.cut??.5);gl.uniform1i(U(p,'alphaMode'),m.mode==='MASK'?1:m.mode==='BLEND'?2:0);gl.uniform1i(U(p,'hasNormal'),m.maps[2]?1:0);gl.uniform1i(U(p,'unlit'),m.unlit?1:0);
   const uv=[],mats=[];for(let i=0;i<5;i++){const map=m.maps[i];uv.push(map?.uv||0);mats.push(...(map?.mat||mat3));bind(i,gl.TEXTURE_2D,map?.tex||fallback[i]);gl.uniform1i(U(p,['baseTex','mrTex','normalTex','aoTex','emTex'][i]),i)}gl.uniformMatrix3fv(U(p,'uvTx[0]'),false,mats);gl.uniform1iv(U(p,'uvSet[0]'),uv);
  }
- function drawMesh(r,p){const g=r.g,m=g.mat;gl.uniformMatrix4fv(U(p,'model'),false,r.model);gl.uniformMatrix3fv(U(p,'normalM'),false,r.normal);material(p,m,r.sourceLeaf,r.measuredThin);gl.bindVertexArray(r.vao);if(!g.attrs[2])gl.vertexAttrib2f(2,0,0);if(!g.attrs[3])gl.vertexAttrib2f(3,0,0);if(!g.attrs[4])gl.vertexAttrib4f(4,1,1,1,1);gl.frontFace(r.sign<0?gl.CW:gl.CCW);if(m.double||m.mode==='BLEND')gl.disable(gl.CULL_FACE);else gl.enable(gl.CULL_FACE);
-  if(g.ind)gl.drawElements(g.mode,g.count,g.ind.type,g.ind.off||0);else gl.drawArrays(g.mode,0,g.count);
+ function drawMesh(r,p,range){const g=r.g,m=g.mat;gl.uniformMatrix4fv(U(p,'model'),false,r.model);gl.uniformMatrix3fv(U(p,'normalM'),false,r.normal);material(p,m,r.sourceLeaf,r.measuredThin,r.exactGlass);gl.bindVertexArray(r.vao);if(!g.attrs[2])gl.vertexAttrib2f(2,0,0);if(!g.attrs[3])gl.vertexAttrib2f(3,0,0);if(!g.attrs[4])gl.vertexAttrib4f(4,1,1,1,1);gl.frontFace(r.sign<0?gl.CW:gl.CCW);if(m.double||m.mode==='BLEND')gl.disable(gl.CULL_FACE);else gl.enable(gl.CULL_FACE);
+  if(range){
+   req(range.first>=0&&range.count>0&&range.first+range.count<=g.count,'Invalid sorted glass range');
+   if(g.ind){const bytes=g.ind.type===gl.UNSIGNED_INT?4:g.ind.type===gl.UNSIGNED_SHORT?2:1;gl.drawElements(g.mode,range.count,g.ind.type,(g.ind.off||0)+range.first*bytes);}else gl.drawArrays(g.mode,range.first,range.count);
+  }else if(g.ind)gl.drawElements(g.mode,g.count,g.ind.type,g.ind.off||0);else gl.drawArrays(g.mode,0,g.count);
  }
- function drawScene(vp,eye,depth){
+ function drawScene(vp,eye,depth,forward){
   let tri=0,calls=0;
   if(!depth&&coverageAA)gl.enable(gl.SAMPLE_ALPHA_TO_COVERAGE);else gl.disable(gl.SAMPLE_ALPHA_TO_COVERAGE);
   gl.disable(gl.CULL_FACE);gl.frontFace(gl.CCW);common(nativeP,vp,eye,depth);roadBind(nativeP);bind(0,gl.TEXTURE_2D_ARRAY,nativeArrays[0]);bind(1,gl.TEXTURE_2D_ARRAY,nativeArrays[1]);gl.uniform1i(U(nativeP,'colorTex'),0);gl.uniform1i(U(nativeP,'surfaceTex'),1);gl.uniform3fv(U(nativeP,'averageColor[0]'),world.averages.flat());gl.uniform1i(U(nativeP,'transparentPass'),0);gl.bindVertexArray(nativeVA);tri+=native.draw(0,vp,eye,false);
@@ -168,8 +190,11 @@ export async function openSlice(canvas,notify){
   for(const t of terrain)if(boxVisible(t.box,vp)){t.gpu.draw((m,pi)=>{const mat=t.prims.get(pi);req(mat,'Terrain primitive source material missing '+pi);material(terrainP,mat);calls++});tri+=t.triangles}
   if(!depth){
    gl.disable(gl.SAMPLE_ALPHA_TO_COVERAGE);gl.enable(gl.BLEND);if(hdrMode)gl.blendFuncSeparate(gl.ONE,gl.ONE_MINUS_SRC_ALPHA,gl.ZERO,gl.ONE);else gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);gl.depthMask(false);
-   common(meshP,vp,eye,0);const transparent=rows.filter(r=>r.g.mat.mode==='BLEND'&&boxVisible(r.box,vp)).sort((a,b)=>sum(b.center.map((x,i)=>(x-eye[i])**2))-sum(a.center.map((x,i)=>(x-eye[i])**2)));
-   for(const r of transparent){drawMesh(r,meshP);tri+=r.g.tri;calls++}
+   common(meshP,vp,eye,0);const visibleGlass=rows.filter(r=>r.g.mat.mode==='BLEND'&&boxVisible(r.box,vp));
+   const ordered=visibleGlass.flatMap(r=>hdrMode===3&&r.glassRanges?r.glassRanges.map(q=>({r,range:q,center:q.center})):[{r,range:null,center:r.center}]);
+   const sortKey=c=>hdrMode===3?sum(c.map((x,i)=>(x-eye[i])*forward[i])):sum(c.map((x,i)=>(x-eye[i])**2));
+   ordered.sort((a,b)=>sortKey(b.center)-sortKey(a.center));
+   for(const {r,range} of ordered){drawMesh(r,meshP,range);tri+=range?range.count/3:r.g.tri;calls++}
    common(nativeP,vp,eye,0);roadBind(nativeP);gl.disable(gl.CULL_FACE);bind(0,gl.TEXTURE_2D_ARRAY,nativeArrays[0]);bind(1,gl.TEXTURE_2D_ARRAY,nativeArrays[1]);gl.uniform1i(U(nativeP,'transparentPass'),1);gl.bindVertexArray(nativeVA);tri+=native.draw(1,vp,eye,false);gl.depthMask(true);gl.disable(gl.BLEND);
   }
   gl.bindVertexArray(null);return {triangles:tri,drawCalls:calls};
@@ -191,10 +216,10 @@ export async function openSlice(canvas,notify){
  }
  function draw(c){
   const f=[Math.sin(c.yaw)*Math.cos(c.pitch),Math.sin(c.pitch),-Math.cos(c.yaw)*Math.cos(c.pitch)],r=normalize(cross(f,[0,1,0])),u=cross(r,f),eye=[c.x,c.y,c.z],aspect=canvas.width/canvas.height,vp=mul(persp(66*Math.PI/180,aspect,.07,180),look(eye,f));
-  gl.bindFramebuffer(gl.FRAMEBUFFER,hdrMode?ensureHDR().fb:null);gl.viewport(0,0,canvas.width,canvas.height);gl.depthMask(true);gl.clear(gl.DEPTH_BUFFER_BIT|gl.COLOR_BUFFER_BIT);gl.disable(gl.DEPTH_TEST);gl.disable(gl.CULL_FACE);gl.useProgram(skyP);gl.bindVertexArray(empty);bind(0,gl.TEXTURE_2D,sky);gl.uniform1i(U(skyP,'skyTex'),0);gl.uniform3fv(U(skyP,'fw'),f);gl.uniform3fv(U(skyP,'rightDir'),r);gl.uniform3fv(U(skyP,'upDir'),u);gl.uniform1f(U(skyP,'tanHalf'),Math.tan(33*Math.PI/180));gl.uniform1f(U(skyP,'aspect'),aspect);gl.uniform1f(U(skyP,'exposure'),exposure);gl.uniform1i(U(skyP,'hdrMode'),hdrMode);gl.drawArrays(gl.TRIANGLES,0,3);gl.enable(gl.DEPTH_TEST);last=drawScene(vp,eye,0);
+  gl.bindFramebuffer(gl.FRAMEBUFFER,hdrMode?ensureHDR().fb:null);gl.viewport(0,0,canvas.width,canvas.height);gl.depthMask(true);gl.clear(gl.DEPTH_BUFFER_BIT|gl.COLOR_BUFFER_BIT);gl.disable(gl.DEPTH_TEST);gl.disable(gl.CULL_FACE);gl.useProgram(skyP);gl.bindVertexArray(empty);bind(0,gl.TEXTURE_2D,sky);gl.uniform1i(U(skyP,'skyTex'),0);gl.uniform3fv(U(skyP,'fw'),f);gl.uniform3fv(U(skyP,'rightDir'),r);gl.uniform3fv(U(skyP,'upDir'),u);gl.uniform1f(U(skyP,'tanHalf'),Math.tan(33*Math.PI/180));gl.uniform1f(U(skyP,'aspect'),aspect);gl.uniform1f(U(skyP,'exposure'),exposure);gl.uniform1i(U(skyP,'hdrMode'),hdrMode);gl.drawArrays(gl.TRIANGLES,0,3);gl.enable(gl.DEPTH_TEST);last=drawScene(vp,eye,0,f);
   if(hdrMode){gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.disable(gl.DEPTH_TEST);gl.disable(gl.BLEND);gl.useProgram(toneP);gl.bindVertexArray(empty);bind(0,gl.TEXTURE_2D,hdr.color);gl.uniform1i(U(toneP,'hdrTex'),0);gl.uniform1f(U(toneP,'exposure'),exposure);gl.drawArrays(gl.TRIANGLES,0,3);gl.bindVertexArray(null);}
   return last;
  }
  const debug=gl.getExtension('WEBGL_debug_renderer_info');
- return {world,catalog:cat,draw,setShadowMode:m=>{req(Number.isInteger(m)&&m>=0&&m<=2,'Invalid diagnostic shadow mode');shadowMode=m},setPilot:v=>{req(!v||pilotMeta,'Pilot not loaded');pilotEnabled=v?1:0},setCandidate:m=>{req(candidate&&Number.isInteger(m)&&m>=0&&m<=2,'Candidate comparison unavailable');candidateMode=m},hdrProbe:()=>{req(hdr&&hdrMode,'Linear framebuffer unavailable');gl.bindFramebuffer(gl.FRAMEBUFFER,hdr.fb);const a=new Float32Array(hdr.w*hdr.h*4);gl.readPixels(0,0,hdr.w,hdr.h,gl.RGBA,gl.FLOAT,a);gl.bindFramebuffer(gl.FRAMEBUFFER,null);req(gl.getError()===0,'Linear framebuffer readback failed');let peak=0,over=0,bad=0;for(let i=0;i<a.length;i+=4){let m=Math.max(a[i],a[i+1],a[i+2]);if(!Number.isFinite(m)||Math.min(a[i],a[i+1],a[i+2])<0)bad++;else{peak=Math.max(peak,m);if(m>1)over++;}}return {peak,over,bad,pixels:hdr.w*hdr.h}},setHDR:m=>{req(expectHDR&&Number.isInteger(m)&&m>=0&&m<=2,'HDR comparison unavailable');hdrMode=m},stats:()=>({hdrMode,hdrFormat:hdr?'RGBA16F':null,measuredThinSheets:rows.filter(r=>r.measuredThin).length,candidateMode,candidateFieldSHA256:candidate?.metadataSHA256||null,leafOptics,samples,coverageAA,sourceLeafDrawRows:rows.filter(r=>r.sourceLeaf).length,roomCandidate:room?.glbSHA256||null,roomTriangles:room?.triangles||0,roomReplacedFaces:room?.sourceFaces||0,artCandidate:art?.glbSHA256||null,artTriangles:art?.triangles||0,removedLegacyFaces:art?.sourceFaces||0,sourceTriangles,sourceModels:cat.models?Object.keys(cat.models).length:0,placements:cat.instances.length,shadowMode,pilotEnabled,pilotRawSHA256:pilotMeta?.rawSHA256||null,terrainCells:terrain.length,shadowDraw,last,renderer:debug?gl.getParameter(debug.UNMASKED_RENDERER_WEBGL):null,glError:gl.getError(),contextLost:gl.isContextLost(),sourceManifest:sourceIdentity,lighting:candidateMode===2?'direct solar + fresh candidate E and GGX (probe approximation)':candidateMode===1?'direct solar + fresh candidate E':' '+(pilotEnabled?'direct solar shadow + fresh source probe range-gated pilot (not receiver acceptance)':'direct solar shadow + unoccluded sky SH; no bounced GI')}),};
+ return {world,catalog:cat,draw,setShadowMode:m=>{req(Number.isInteger(m)&&m>=0&&m<=2,'Invalid diagnostic shadow mode');shadowMode=m},setPilot:v=>{req(!v||pilotMeta,'Pilot not loaded');pilotEnabled=v?1:0},setCandidate:m=>{req(candidate&&Number.isInteger(m)&&m>=0&&m<=2,'Candidate comparison unavailable');candidateMode=m},hdrProbe:()=>{req(hdr&&hdrMode,'Linear framebuffer unavailable');gl.bindFramebuffer(gl.FRAMEBUFFER,hdr.fb);const a=new Float32Array(hdr.w*hdr.h*4);gl.readPixels(0,0,hdr.w,hdr.h,gl.RGBA,gl.FLOAT,a);gl.bindFramebuffer(gl.FRAMEBUFFER,null);req(gl.getError()===0,'Linear framebuffer readback failed');let peak=0,over=0,bad=0;for(let i=0;i<a.length;i+=4){let m=Math.max(a[i],a[i+1],a[i+2]);if(!Number.isFinite(m)||Math.min(a[i],a[i+1],a[i+2])<0)bad++;else{peak=Math.max(peak,m);if(m>1)over++;}}return {peak,over,bad,pixels:hdr.w*hdr.h}},setHDR:m=>{req(expectHDR&&Number.isInteger(m)&&m>=0&&m<=3,'HDR comparison unavailable');hdrMode=m},stats:()=>({hdrMode,hdrFormat:hdr?'RGBA16F':null,measuredThinSheets:rows.filter(r=>r.measuredThin).length,closedPaneTriangles:sum(rows.filter(r=>r.exactGlass?.[0]===5).map(r=>r.g.tri)),taggedSheetRanges:sum(rows.filter(r=>r.exactGlass?.[0]===4&&r.glassRanges).map(r=>r.glassRanges.length)),candidateMode,candidateFieldSHA256:candidate?.metadataSHA256||null,leafOptics,samples,coverageAA,sourceLeafDrawRows:rows.filter(r=>r.sourceLeaf).length,roomCandidate:room?.glbSHA256||null,roomTriangles:room?.triangles||0,roomReplacedFaces:room?.sourceFaces||0,artCandidate:art?.glbSHA256||null,artTriangles:art?.triangles||0,removedLegacyFaces:art?.sourceFaces||0,sourceTriangles,sourceModels:cat.models?Object.keys(cat.models).length:0,placements:cat.instances.length,shadowMode,pilotEnabled,pilotRawSHA256:pilotMeta?.rawSHA256||null,terrainCells:terrain.length,shadowDraw,last,renderer:debug?gl.getParameter(debug.UNMASKED_RENDERER_WEBGL):null,glError:gl.getError(),contextLost:gl.isContextLost(),sourceManifest:sourceIdentity,lighting:candidateMode===2?'direct solar + fresh candidate E and GGX (probe approximation)':candidateMode===1?'direct solar + fresh candidate E':' '+(pilotEnabled?'direct solar shadow + fresh source probe range-gated pilot (not receiver acceptance)':'direct solar shadow + unoccluded sky SH; no bounced GI')}),};
 }

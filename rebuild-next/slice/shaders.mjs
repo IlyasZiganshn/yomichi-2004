@@ -7,7 +7,7 @@ const pbr=dielectricGLSL+`
 uniform mat4 lightVP;uniform vec3 eye,sunDir,sunE,skySH[9];uniform sampler2D shadowMap;uniform float shadowRes,exposure;uniform int depthPass,shadowMode,pilotEnabled,leafOptics,coverageAA;uniform highp sampler3D pilotVolume;uniform vec3 pilotOrigin,pilotDim;uniform float pilotStep;
 #ifdef CANDIDATE_LIGHT
 uniform int candidateMode,hdrMode;
-uniform vec2 measuredThin;
+uniform vec2 measuredThin;uniform vec3 exactGlass;
 uniform highp sampler3D roomVolume;
 uniform highp usampler3D outerSelection,roomSelection;
 uniform highp sampler2DArray candidateSpec;
@@ -107,6 +107,26 @@ vec3 materialLight(vec3 c,float rough,float metal,float f0,float specWeight,vec3
  return result;
 }
 #ifdef CANDIDATE_LIGHT
+vec2 sourceGlassRT(float nv,vec3 optics){
+ if(optics.x==5.){
+  float slab=iThinRT(nv,optics.y,0.).x;
+  float r=slab/max(.0001,2.-slab),op=clamp(r+optics.z*(1.-r),.001,1.);
+  return vec2(min(r,op),1.-op);
+ }
+ return iThinRT(nv,optics.y,optics.z);
+}
+vec4 sourceGlassRadiance(vec3 p,vec3 gn,vec3 n,float rough,vec3 optics){
+ vec3 v=normalize(eye-p),l=sunDir;float nv=clamp(dot(n,v),.0001,1.),nl=max(dot(n,l),0.);
+ vec2 rt=sourceGlassRT(nv,optics);
+ vec3 h=length(v+l)>1e-5?normalize(v+l):n;
+ float nh=clamp(dot(n,h),0.,1.),a=rough*rough,a2=a*a,d=(1.-nh*nh)+a2*nh*nh;
+ float D=a2/(PI*d*d),vis=.5/max(1e-10,nl*sqrt(nv*nv*(1.-a2)+a2)+nv*sqrt(nl*nl*(1.-a2)+a2));
+ // Same macro reflectance as source transport; do not reapply Fresnel at the half vector.
+ vec2 lut=texture(brdfLUT,vec2(nv,rough)).rg;
+ vec3 reflected=candidateReflection(p,gn,reflect(-v,n),rough)*rt.x*(lut.x+lut.y);
+ vec3 solar=D*vis*rt.x*sunE*nl*solarVisibility(p,n,gn);
+ return vec4(max(reflected+solar,vec3(0.)),1.-rt.y);
+}
 vec4 thinRadiance(vec3 p,vec3 gn,vec3 n,float rough,float ior,float tau){
  vec3 v=normalize(eye-p),l=sunDir;float nv=clamp(dot(n,v),.0001,1.),nl=max(dot(n,l),0.);
  vec2 rt=iThinRT(nv,ior,tau);
@@ -143,6 +163,7 @@ void main(){vec4 bc=texture(baseTex,uvAt(0))*baseFactor*C;float coverage=1.;
  if(hasNormal==1){vec2 tc=uvAt(2);vec3 q=texture(normalTex,tc).rgb*2.-1.;q.xy*=material.z;n=bump(n,P,tc,normalize(q));}
  float rough=clamp(material.x*mr.g,.045,1.),metal=clamp(material.y*mr.b,0.,1.),ao=mix(1.,texture(aoTex,uvAt(3)).r,material.w),sw=specWeight<0.?mr.a:specWeight;
 #ifdef CANDIDATE_LIGHT
+  if(hdrMode==3&&candidateMode==2&&alphaMode==2&&exactGlass.x>0.){outColor=sourceGlassRadiance(P,gn,n,rough,exactGlass);return;}
   if(hdrMode==2&&candidateMode==2&&alphaMode==2&&measuredThin.x>1.){outColor=thinRadiance(P,gn,n,rough,measuredThin.x,measuredThin.y);return;}
 #endif
  vec3 E=emission*texture(emTex,uvAt(4)).rgb;vec3 L=unlit==1?bc.rgb+E:materialLight(bc.rgb,rough,metal,f0,sw,n,gn,P,ao)+E;
