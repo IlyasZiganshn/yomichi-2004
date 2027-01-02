@@ -1,4 +1,4 @@
-name: R29 corrected all-mode physical atlas D3D11 startup
+name: R29 stable scope daylight evening and retained night D3D11 startup
 on:
   push:
     branches: ['qa/r16-d3d11']
@@ -14,13 +14,13 @@ jobs:
       matrix:
         include:
           - label: day
-            ref: 124a4941d14341ab8924cf977ef1945f537c7f53
+            ref: a37e41b6e3523c599aa6370b32ae1c649ed1c7c6
             mode: ''
           - label: evening
-            ref: 124a4941d14341ab8924cf977ef1945f537c7f53
+            ref: a37e41b6e3523c599aa6370b32ae1c649ed1c7c6
             mode: evening/
           - label: night
-            ref: 124a4941d14341ab8924cf977ef1945f537c7f53
+            ref: a37e41b6e3523c599aa6370b32ae1c649ed1c7c6
             mode: night/
     steps:
       - name: Preserve exact published bytes on Windows
