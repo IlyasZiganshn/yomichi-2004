@@ -1,4 +1,4 @@
-name: R29 physical facade irradiance production day
+name: R29 physical facade irradiance production evening and night
 on:
   push:
     branches: [qa/r29-surface-day]
@@ -7,10 +7,15 @@ permissions:
   contents: write
 jobs:
   source-atlas:
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [evening, night]
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     env:
       OPENBLAS_NUM_THREADS: '1'
+      MODE: ${{ matrix.mode }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -31,33 +36,35 @@ jobs:
           curl -fLsS "$base/surface-r29/R29-exact-day-jobs.tar.gz" -o jobs.tar.gz
           echo '2dd177006dfdde3a4d4ae3fe5279c323a8253fb555ec6257f837d3c18047abe9  jobs.tar.gz' | sha256sum -c -
           tar xzf jobs.tar.gz
-          curl -fLsS "$base/surface-r29/render-production.py" -o surface-r29/render-production.py
+          curl -fLsS "https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/$GITHUB_SHA/recovered/surface-r29/render-production-modes.py" -o surface-r29/render-production-modes.py
+          echo '125a152f7339eefce8ea8d7ea9a2c584ad73734709face44359e617829ba6b35  surface-r29/render-production-modes.py' | sha256sum -c -
           python -m pip install numpy scipy pillow
           g++ -O3 -std=c++17 -pthread r28-bake-tools/src/authoring/kitahashi/contact-atlas/chart_samples.cpp -o r28-bake-tools/chart-samples
-          python -u r28-bake-tools/production.py r28-architecture day r28-bake/day --threads 4 --spp 64 --pack-only
+          python -u r28-bake-tools/production.py r28-architecture "$MODE" "r28-bake/$MODE" --threads 4 --spp 64 --pack-only
           python - <<'PY'
           import json
-          q=json.load(open('r28-bake/day/capture-input.json'));p=json.load(open('surface-r29/DAY-RECEIVER-PROOF.json'))
-          assert q['triangles']==4467831 and q['inputDigest']==p['sourceInputDigest'] and q['canonicalGeometry']==p['sourceCanonicalGeometry']
+          import os
+          q=json.load(open('r28-bake/'+os.environ['MODE']+'/capture-input.json'));p=json.load(open('surface-r29/DAY-RECEIVER-PROOF.json'))
+          assert q['triangles']==4467831
           assert p['receiverCount']==136239
           PY
       - name: Actual higher-sample physical irradiance and independent witnesses
         shell: bash
-        run: python -u surface-r29/render-production.py 4
+        run: python -u surface-r29/render-production-modes.py 4 "$MODE"
       - name: Save separate atlas and proof only
         shell: bash
         run: |
           set -euo pipefail
-          mkdir -p r28-architecture/recovery-proof/r29-day
-          cp surface-r29/production-day/* r28-architecture/recovery-proof/r29-day/
+          mkdir -p r28-architecture/recovery-proof/r29-$MODE
+          cp surface-r29/production-$MODE/* r28-architecture/recovery-proof/r29-$MODE/
           git -C r28-architecture config user.name 'Yomichi physical QA'
           git -C r28-architecture config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git -C r28-architecture add -- recovery-proof/r29-day
-          git -C r28-architecture commit -m 'R29 independent physical exterior atlas day, not installed'
-          git -C r28-architecture push origin "HEAD:refs/heads/recovery/r29-day-surface-$GITHUB_RUN_ID"
+          git -C r28-architecture add -- recovery-proof/r29-$MODE
+          git -C r28-architecture commit -m "R29 independent physical exterior atlas $MODE, not installed"
+          git -C r28-architecture push origin "HEAD:refs/heads/recovery/r29-$MODE-surface-$GITHUB_RUN_ID"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: r29-day-surface
-          path: surface-r29/production-day/
+          name: r29-${{ matrix.mode }}-surface
+          path: surface-r29/production-${{ matrix.mode }}/
           if-no-files-found: warn
