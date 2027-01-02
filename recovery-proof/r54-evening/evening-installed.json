@@ -1,0 +1,11 @@
+{
+  "mode": "evening",
+  "newPhysicalInputDigest": "f97a8a9a7ec64f17ca88755043b067d64a9af90a5072433d435e4e114babbbc5",
+  "installedIrradianceSha": "0ac18fec253a5ed9c47ed5156b27bd246f8949d625c6d5b63933a4d8daac229e",
+  "rawRadianceSha": "f4872b9a9010ef02d34dc18a08b5c8a1d0c4641de798bf7c91e1892ef07f2b59",
+  "contactAtlasSha": "cf336659e2bbda1943cfdecb5155661dac7e2dba1ba513ba9af1f409b6f371c3",
+  "validTexels": 14951,
+  "originalInstallManifestSha": "e41a4109ccf07d923e6ccc70cb3a1c507cbe3a87ea7a7186de0d4fd8166ab106",
+  "directSunMapInstalled": false,
+  "notes": "Exact physical data; derived decoded-byte identity field only, geometry unchanged. Existing native legacy non-contact fields retained."
+}
