@@ -93,4 +93,14 @@ R35–R39: exact source terrain partitions using Poly Haven CC0 asphalt_04, brus
 
 R35–R39: exact source terrain partitions using Poly Haven CC0 asphalt_04, brushed_concrete_2, gravel_concrete_04, grass_path_2 and sparse_grass. Source supported Japanese north parcel plinths and timber slats from old_planks_02, physical source private garden and hillside plantings with previously credited licensed vegetation models. No people or added music.
 
-R39 physical transport: exact new geometry and scanned materials recomputed in all three modes. Six connected northern lanes, planted private frontages, worn path surfaces, 252 physical probe sites and measured north direct sunlight. Day/evening adaptive facade charts; independent fresh night transport.
+R42 source vegetative understory: reused previously credited project meshes for ferns, broadleaf ground cover, foxtail and plantain, without new assets or textures. Source placement only; exact lighting is not recomputed.
+
+R43 source replacement of closed eave cylinders with 36 open thin-shell gutter sections, using previously credited material images; six MASK leaf cards trimmed only where physically crossing gutters. Physical lighting is deliberately stale in this source draft.
+
+R44 source: 27 irregular rooted ground-cover garden beds, reusing existing licensed CC0 Ground003 and sparse_grass textures at measured 2m UV scale. No new raster assets. Lighting source draft deliberately stale.
+
+R45 source: existing ten northern pole luminaire lenses split into a physical opaque emitting material; exact source geometry, no added point fill. Period 20W fluorescent 1070lm nominal (Toshiba FL20SF-A), conservative 70% diffuser estimate; night only. Full physical recomputation pending.
+
+R46 source: rejected R44 hard rings replaced by 27 softly blended real source PBR local beds using previously credited ambientCG Grass004/Ground003 and Poly Haven sparse_grass, blended linear albedo and renormalized physical normals in two compact atlas pages. Fresh transport pending.
+
+R46 physical transport: exact new geometry and scanned materials recomputed in all three modes. Real northern overhead utility, detailed tile roofs and sectional gutters, varied low plants and smooth scanned ground blends, ten existing 20W-type pole lenses physically emitting at night. 252 physical probe sites with exact source transport and measured north sunlight. Day/evening adaptive facade charts; independent fresh night transport.

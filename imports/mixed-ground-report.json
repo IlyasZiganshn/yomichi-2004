@@ -1,6 +1,6 @@
 {
-  "geometryDigest": "76ea05c88ec8eeffea9dc92f2eee276a4ad821bd9fb5ab83768233233b304a84",
-  "canonicalGeometry": "325521fc4a667764475db41e4719f0dbb9fe7e758e944c9652fe37e708b8ae43",
+  "geometryDigest": "5228cb083c81dcbc2c900a0804a3e3c89dec065f889b2dde4e192a79b65625f8",
+  "canonicalGeometry": "dbeb9142fe3d98363fe888961e89535079f1ccdb1b51d0623b2b5fcbe74eee13",
   "lightingProfile": {
     "sourceSHA256": "4658d2ea090c6d2261b825e6b79baa2d95c9cedf8bbd3a176a1d487d90655a2e",
     "kind": "day",
@@ -5219,53 +5219,53 @@
     ],
     "projection": "Conservative AABB over every direction in continuous physical solar disk and receiver y[-.30,.8]; only exact original opaque prefix caster geometry, tile1 and tile7 upward discarded per depth shader; static time zero alpha-cutout source layer tiles 8,10,23; no glass suffix. Margin 15mm includes ray bias."
   },
-  "sourceTriangles": 4886144,
-  "models": 161,
-  "instances": 843,
+  "sourceTriangles": 5233706,
+  "models": 164,
+  "instances": 986,
   "alphaMapCount": 42,
-  "sourceGeometryBudgetMiB": 1167.565,
-  "rawHash": "b004854371ffc0c54e3f805f1ca47bd34b72903943ad754c06cef2cdb653fb54",
-  "sha256": "9f986f06ffc2be749dc198487c6f727d08c0158f8e9d62268672d773d214caa7",
-  "bytes": 383458,
-  "installedAtlasSHA256": "1a6258f64a98c1b4435e99f9fc36750becc9bcce264e75fe40b55f39acdd81c9",
-  "installedAtlasRawSHA256": "f1ef4d4e7691be45dc881cbaa2ae223b997e9881fecb1fd90d86744f9a07222b",
-  "installedAtlasBytes": 613651,
+  "sourceGeometryBudgetMiB": 1240.821,
+  "rawHash": "b7298edfb79f7aa1c157ea05f128edca41692f3835e850e38fd8d84cedbe9194",
+  "sha256": "2f226b98ae3be3c2c45dc59844a2711b27e1a12aed74749ad3760aa15fbd8d8c",
+  "bytes": 387589,
+  "installedAtlasSHA256": "622111d1228ed8573c5135070d41c679f69dfcaf41e6bdaecc9f4be26d1546a3",
+  "installedAtlasRawSHA256": "6afef20103523470adac51522db3541f9eae71f2b6801cc62af13f719d1ef503",
+  "installedAtlasBytes": 619709,
   "installedAtlasABI": "SUN8, 12-byte header then eight RG8 layers; four legacy retained, three fresh core and one fresh exact north source-bound receiver layer",
   "preservedLegacyLayersRawSHA256": "5e63439b496fc7a1f8b25ace8c7f81ded40c0f01fd391824e30b88b1330c1c84",
   "preservedLegacyLayersBytes": 7864320,
-  "seconds": 71.0,
+  "seconds": 75.0,
   "threads": 4,
   "counters": {
-    "validReceivers": 2929535,
-    "partialTransmission": 162848,
-    "nonHorizontalRejected": 11147,
+    "validReceivers": 2929530,
+    "partialTransmission": 165879,
+    "nonHorizontalRejected": 11152,
     "outsideYRejected": 8438,
-    "solarRays": 93745120
+    "solarRays": 93744960
   },
   "regionStats": [
     {
       "valid": 973513,
       "total": 983040,
-      "fullSun": 257777,
-      "umbra": 656975,
-      "partial": 58761,
+      "fullSun": 257780,
+      "umbra": 656973,
+      "partial": 58760,
       "heightRange": [
         -0.17874015748031494,
         0.8
       ],
-      "meanVisibility": 0.29385461342016983
+      "meanVisibility": 0.29385730832964896
     },
     {
-      "valid": 977287,
+      "valid": 977282,
       "total": 983040,
-      "fullSun": 411909,
-      "umbra": 499492,
-      "partial": 65886,
+      "fullSun": 406398,
+      "umbra": 501966,
+      "partial": 68918,
       "heightRange": [
         -0.14409448818897636,
         0.8
       ],
-      "meanVisibility": 0.45249216834511274
+      "meanVisibility": 0.4487721307567274
     },
     {
       "valid": 978735,
@@ -5284,23 +5284,23 @@
   "previousReferenceMapSHA256": "5a29e5d9a680d9011289bb808fbad5c44972bb48bd3a7848c665d0c6ca4eae11",
   "receiverMapDeltaVsReference": [
     {
-      "changedTexels": 3,
-      "changedVisibilityAmongCommonReceivers": 1,
-      "changedReceiverHeight": 3,
+      "changedTexels": 20,
+      "changedVisibilityAmongCommonReceivers": 3,
+      "changedReceiverHeight": 20,
       "newValid": 0,
       "lostValid": 0,
-      "meanAbsoluteVisibilityChangeCommon": 3.867134678584612e-07,
+      "meanAbsoluteVisibilityChangeCommon": 3.0816229469971127e-06,
       "newFullyShadowedCommon": 0,
-      "newFullySunlitCommon": 0
+      "newFullySunlitCommon": 3
     },
     {
-      "changedTexels": 7,
-      "changedVisibilityAmongCommonReceivers": 3,
-      "changedReceiverHeight": 4,
+      "changedTexels": 5549,
+      "changedVisibilityAmongCommonReceivers": 5540,
+      "changedReceiverHeight": 9,
       "newValid": 0,
-      "lostValid": 0,
-      "meanAbsoluteVisibilityChangeCommon": 9.630502304729678e-08,
-      "newFullyShadowedCommon": 0,
+      "lostValid": 5,
+      "meanAbsoluteVisibilityChangeCommon": 0.003717525328651601,
+      "newFullyShadowedCommon": 2474,
       "newFullySunlitCommon": 0
     },
     {
@@ -5314,9 +5314,9 @@
       "newFullySunlitCommon": 0
     }
   ],
-  "sourceLockSHA256": "440ac832e7f16da2c9a287ece4de9479a29f316d48901518fe6c5bc1c7048bf3",
-  "captureInputSHA256": "5929e80f8c0e565c8734b16f6440ecaa78eb71635bdd7ce1ed0125e900dd111c",
-  "cxxExecutableSHA256": "7130967f77aedd4638f3cbe598ef8e494fbd7d9c3dc062f85a11f028293345d1",
+  "sourceLockSHA256": "260a28bf0b1d0dcbbc72a2ef37f18cb3be139c6186e78c3ada6f2491fd1739f0",
+  "captureInputSHA256": "27bf7c3902aee60df04c552e3fb0a0d380f4b2e7910207618589752e58d63985",
+  "cxxExecutableSHA256": "74369ea93b170172c29f76b9774aef0780fc4b5d71194051c2098ec48fef048c",
   "physicalScope": "Full native+placed static source, exact legacy exclusions, conservative edge depth caster selection. Recomputed all three full grids; no stale pixel retention. Separate GI/contact/native other shadow proofs not modified or claimed updated.",
   "northReceiver": {
     "scope": "Actual source-bound R38 north physical paving wire, exact source receiver ray and finite solar disk; no sky or global fill; unknown ground uses existing cascade shadow.",
@@ -5332,10 +5332,10 @@
     ],
     "sourceWireSHA256": "5eb1f96280d393d2c757e5d3e42a50e1567e480b09668e3a16121c2d7882cf4c",
     "layer": 7,
-    "physicalRawHash": "fb93c7cd2a1bc861862eb678bc73f9a3ef9b37e8387d24689f322c0e4cd58bf5",
+    "physicalRawHash": "67aca3775f9405331904385bffdb4a3c08674bcdce4028793403c5358dbabedd",
     "counters": {
       "validReceivers": 80692,
-      "partialTransmission": 4379,
+      "partialTransmission": 4936,
       "sourceMismatchRejected": 4,
       "outsideMappedPaving": 902344,
       "solarRays": 2582144

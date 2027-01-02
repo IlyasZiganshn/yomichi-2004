@@ -6,7 +6,7 @@
 // Each candidate now keeps its original fixed slot; zero-weight slots are
 // skipped by consumers. Generated constant indices avoid local-array dynamic
 // writes and shader loop unrolling, without changing the sampled probe set.
-const I_SLOTS=24, I_BLOCKS=6;
+const I_SLOTS=16, I_BLOCKS=4;
 const slots=Array.from({length:I_SLOTS},(_,j)=>j);
 const candidateCode=Array.from({length:I_BLOCKS},(_,b)=>`
  if(iGridBlocks>${b}){
@@ -30,7 +30,7 @@ uniform sampler2D iCenters;
 vec3 iCenter(int id){return texelFetch(iCenters,ivec2(id,0),0).xyz;}uniform vec3 iGridLo;uniform vec3 iGridScale;
 uniform float iMaxLod;uniform bool iTownActive;
 uniform int iGridBlocks;
-const int I_MAX=24;
+const int I_MAX=16;
 const float I_MARGIN=.25;
 struct TownBlend{int count;int ids[I_MAX];float w[I_MAX];float nearest;};
 void iInsertNearest(float d,inout float n0,inout float n1,inout float n2,inout float n3,inout float n4){
@@ -93,7 +93,7 @@ export async function createTownField(g,base,irr){
  let atlas=g.createTexture(),grid=g.createTexture(),gridLo=[-48,-2,-82],cell=[2.,2.,2.],dims=[61,10,72],levels=d?.levels||[[1,1]],np=active?p.length:1;
  assert(np>=1&&np<=252&&np<=g.getParameter(g.MAX_ARRAY_TEXTURE_LAYERS),'invalid site count');g.bindTexture(g.TEXTURE_2D_ARRAY,atlas);g.texStorage3D(g.TEXTURE_2D_ARRAY,levels.length,g.RGBA16F,...levels[0],np);
  if(active){
-  const u=new URL(d.bin,base);u.searchParams.set('v','r39physical');assert(u.origin===location.origin,'expected local radiance data');const r=await fetch(u);assert(r.ok,'capture unavailable');let a=await r.arrayBuffer();
+  const u=new URL(d.bin,base);u.searchParams.set('v','r46physical');assert(u.origin===location.origin,'expected local radiance data');const r=await fetch(u);assert(r.ok,'capture unavailable');let a=await r.arrayBuffer();
   const hash=async b=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',b)),v=>v.toString(16).padStart(2,'0')).join('');
   if(new Uint8Array(a)[0]===31){assert(await hash(a)===d.sha256,'radiance compressed SHA mismatch');a=await new Response(new Blob([a]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();}
   if(d.rawHash)assert(await hash(a)===d.rawHash,'radiance decoded SHA mismatch');
@@ -105,11 +105,11 @@ export async function createTownField(g,base,irr){
  // Actual source-bound offline continuous nearest-five grid. Exact old runtime algorithm verified across every cell.
  const pre=irr.grid;
  assert(active&&pre&&pre.version===1&&pre.probeCount===np&&np===252&&pre.inputDigest===irr.inputDigest&&pre.packing==='y-blocks','missing verified district candidate grid');
- assert(JSON.stringify(pre.dims)===JSON.stringify([67,10,105])&&pre.blocks>=1&&pre.blocks<=6&&pre.maxCandidates<=24,'invalid grid dimensions');
+ assert(JSON.stringify(pre.dims)===JSON.stringify([67,10,105])&&pre.blocks>=1&&pre.blocks<=4&&pre.maxCandidates<=16,'invalid grid dimensions');
  const hash=async b=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',b)),v=>v.toString(16).padStart(2,'0')).join('');
  const pb=new ArrayBuffer(np*3*8),pv=new DataView(pb);for(let i=0;i<np;i++)for(let j=0;j<3;j++)pv.setFloat64((i*3+j)*8,p[i][j],true);
  assert(await hash(pb)===pre.positionsSHA256,'stale district probe layout');
- const u=new URL(pre.url,base);assert(u.origin===location.origin&&['town-field-grid-r39.bin.gz','../../imports/town-field-grid-r39.bin.gz'].includes(pre.url),'invalid grid path');u.searchParams.set('v','r39physical');const rr=await fetch(u);assert(rr.ok,'candidate grid missing');let a=await rr.arrayBuffer();if(new Uint8Array(a)[0]===31){assert(await hash(a)===pre.sha256,'candidate grid packed identity');a=await new Response(new Blob([a]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();}
+ const u=new URL(pre.url,base);assert(u.origin===location.origin&&['town-field-grid-r39.bin.gz','../../imports/town-field-grid-r39.bin.gz'].includes(pre.url),'invalid grid path');u.searchParams.set('v','r46physical');const rr=await fetch(u);assert(rr.ok,'candidate grid missing');let a=await rr.arrayBuffer();if(new Uint8Array(a)[0]===31){assert(await hash(a)===pre.sha256,'candidate grid packed identity');a=await new Response(new Blob([a]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();}
  assert(a.byteLength===pre.rawBytes&&await hash(a)===pre.rawSHA256,'candidate grid raw identity');
  const v=new DataView(a);assert(v.getUint32(0,true)===0x39334759,'candidate grid ABI');dims=[v.getUint32(4,true),v.getUint32(8,true),v.getUint32(12,true)];let blocks=v.getUint32(16,true),maxCandidates=v.getUint32(24,true);
  assert(JSON.stringify(dims)===JSON.stringify(pre.dims)&&blocks===pre.blocks&&v.getUint32(20,true)===np&&maxCandidates===pre.maxCandidates&&v.getUint32(28,true)===dims[0]*dims[1]*dims[2]&&a.byteLength===56+dims[0]*dims[1]*dims[2]*blocks*4,'candidate grid header mismatch');
