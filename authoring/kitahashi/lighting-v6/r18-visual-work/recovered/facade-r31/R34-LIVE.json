@@ -1,0 +1,106 @@
+{
+  "releaseCommit": "56ef2e7cd0cddc31b1c6d67b81bd64c1eb0b7b26",
+  "canonicalURL": "https://ilyasziganshn.github.io/yomichi-2004/",
+  "rootManifestSHA256": "c469cf113959c117c3a19c687487df469bed16d1e63609c2f30da3c2428c835c",
+  "httpsExact": 64,
+  "candidate": {
+    "scope": "R34 stable-scope candidate exact source, all three modes freshly recomputed physical transport; adaptive 31 exterior facade charts day/eve, night new atlas rejected (140/220 >35% witnesses) and retains current R34 fresh standard SH/contact. New R34 source roof architecture retained, four shutter mechanisms and two approaches/34 understory plants. Not deployed; WARP and matched visual QA pending.",
+    "candidateCommit": "56ef2e7cd0cddc31b1c6d67b81bd64c1eb0b7b26",
+    "parentR29": "a37e41b6e3523c599aa6370b32ae1c649ed1c7c6",
+    "rootManifestSHA256": "c469cf113959c117c3a19c687487df469bed16d1e63609c2f30da3c2428c835c",
+    "changedPaths": 64,
+    "dayMeasuredTexels": 136236,
+    "eveningMeasuredTexels": 136128,
+    "physicalRun": 53227497459,
+    "sourceChartRun": 53228024533,
+    "windowsQACommit": "93c88bc4a847a393dac16aa874be28e1b3223772",
+    "windowsStartupRun": 53232087238,
+    "windowsEnduranceRun": 53232087235,
+    "ordinaryModes": [
+      {
+        "mode": "day",
+        "bootSeconds": 30.230723414999375,
+        "walkMetres": 6.465755999999928,
+        "contextLoss": [],
+        "errors": [],
+        "httpErrors": [],
+        "gl": {
+          "error": 0,
+          "lost": false,
+          "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+        },
+        "audio": {
+          "ready": 47,
+          "expected": 47,
+          "state": "running"
+        }
+      },
+      {
+        "mode": "evening",
+        "bootSeconds": 31.640519827999015,
+        "walkMetres": 8.759111999999993,
+        "contextLoss": [],
+        "errors": [],
+        "httpErrors": [],
+        "gl": {
+          "error": 0,
+          "lost": false,
+          "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+        },
+        "audio": {
+          "ready": 47,
+          "expected": 47,
+          "state": "running"
+        }
+      },
+      {
+        "mode": "night",
+        "bootSeconds": 33.75200381600007,
+        "walkMetres": 8.131238999999908,
+        "contextLoss": [],
+        "errors": [],
+        "httpErrors": [],
+        "gl": {
+          "error": 0,
+          "lost": false,
+          "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+        },
+        "audio": {
+          "ready": 47,
+          "expected": 47,
+          "state": "running"
+        }
+      }
+    ],
+    "nightSkyRebind": {
+      "scope": "Display cube optical metadata rebind to exact freshly computed R34 night physical input. Angular/display/profile/stars and entire cube payload byte-exact; no validation bypass or new artificial sky.",
+      "oldMetadataSHA256": "d817487afbeb4cde1c092b4b8a58be8c8de1d0ebd13a17702f063627d996d12d",
+      "newMetadataSHA256": "812e36dfcef7ced5a31339f02df3b7e2f0e155bb06be631cee85361be4b8a881",
+      "newInputDigest": "63fc612750ce99777626d83c96c0c14091796857037e9cb784557554bdccb443",
+      "newCanonicalGeometry": "fe32c2d31be9b8be396c090a62c7941e912e15263f2ad7c589ffdf7c6613a1e5",
+      "unchangedSkyCubeSHA256": "830c069724ca0b89f136409f9b508c1f4d8d56c27aa883eaf9dd390a088f9cb0",
+      "unchangedProfileSHA256": "1a655d354044a934429a0019b04a0c1f78650a5a9c0abde89c76006a2e7d8f7e"
+    }
+  },
+  "WARPFirstAttempt": {
+    "job": 164847280399,
+    "status": "failure",
+    "issue": "ordinary startup wait_for_function timeout 240000ms; no actual gameplay result from attempt one, separate all-mode startup passed"
+  },
+  "WARPVerifiedRetryJob": 164850375601,
+  "actualEndurance": {
+    "glError": 0,
+    "seconds": 600.8910000000001,
+    "distanceMetres": 723.5805663076696,
+    "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "playing": true,
+    "contextLoss": [],
+    "pageErrors": [],
+    "httpErrors": [],
+    "simulationWalkSeconds": 386.2817000000528,
+    "audioReady": 47,
+    "audioExpected": 47
+  },
+  "goals": 330,
+  "scope": "R34 incremental visual and source physical release, no afterlight parity claim. Windows software WARP not physical Acer or iPhone."
+}
