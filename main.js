@@ -11,7 +11,7 @@ import {gardenGround} from './garden-ground.mjs';
 import {mountKitahashi} from './kitahashi.mjs';
 import {createRepair} from './pump-repair.mjs';
 import {createCrossing} from './crossing.js';
-import {openScene}from './render.js?v=r54physical';
+import {openScene}from './render.js?v=r56physical';
 const $=id=>document.getElementById(id),cv=$('world'),cover=$('cover'),btn=$('start'),hud=$('hud'),st=$('status'),keys=new Set(),joystick=[0,0],pref=()=>{try{return JSON.parse(localStorage.getItem('yomichi.aki.prefs')||'{}')}catch{return{}}};let saved=pref(),qa=new URLSearchParams(location.search).get('qa')==='1';
 const entrances={market:{x:10.60,z:23.95,yaw:1.5685,pitch:.100},aki:{x:-.28,z:14.15,yaw:.035,pitch:.051}};
 let graphicsUnavailable=false,recoveryQueued=false,bootReady=false,recoveryTimer=0,restoring=false,initPromise=null,idleScheduled=false,previewPending=false,lastIdle=0;

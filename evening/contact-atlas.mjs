@@ -10,13 +10,13 @@ export async function loadContactAtlas(g,doc,irr,base){
  if(active){
   check(globalThis.crypto?.subtle,'secure context required');const ref=doc.contactAtlas;
   check(ref.url==='contact-atlas.json'&&typeof ref.sha256==='string','unexpected metadata reference');
-  const r=await fetch(new URL(ref.url+'?v=r54physical',base));check(r.ok,'metadata unavailable');const jraw=await r.arrayBuffer();check(await sha(jraw)===ref.sha256,'metadata hash mismatch');
+  const r=await fetch(new URL(ref.url+'?v=r56physical',base));check(r.ok,'metadata unavailable');const jraw=await r.arrayBuffer();check(await sha(jraw)===ref.sha256,'metadata hash mismatch');
   const j=JSON.parse(new TextDecoder().decode(jraw));
   check(j.version===1&&j.encoding==='rgba16f-linear-irradiance-valid'&&j.layers===2,'unsupported atlas format');
   check(j.inputDigest===irr.inputDigest&&typeof j.canonicalGeometry==='string'&&/^[0-9a-f]{64}$/.test(j.chartReceiptSHA256),'stale geometry or physical chart receipt');chartReceiptSHA256=j.chartReceiptSHA256;
   W=j.width;H=j.height;const max=g.getParameter(g.MAX_TEXTURE_SIZE);const old=j.legacyAtlasSize||[W,H];check(Array.isArray(old)&&old.length===2&&old.every(Number.isSafeInteger)&&old[0]>0&&old[1]>0&&old[0]<=W&&old[1]<=H,'invalid legacy atlas bounds');legacyScale=[old[0]/W,old[1]/H];legacyClamp=[.5/old[0],.5/old[1]];
   check(Number.isInteger(W)&&Number.isInteger(H)&&W>0&&H>0&&W<=max&&H<=max&&W*H*16<=32*1024*1024&&j.bin==='contact-atlas.bin.gz','invalid atlas dimensions/path');
-  const br=await fetch(new URL(j.bin+'?v=r54physical',base));check(br.ok,'missing atlas');raw=await br.arrayBuffer();if(new Uint8Array(raw)[0]===31){check(await sha(raw)===j.sha256,'compressed hash mismatch');raw=await new Response(new Blob([raw]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();}
+  const br=await fetch(new URL(j.bin+'?v=r56physical',base));check(br.ok,'missing atlas');raw=await br.arrayBuffer();if(new Uint8Array(raw)[0]===31){check(await sha(raw)===j.sha256,'compressed hash mismatch');raw=await new Response(new Blob([raw]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();}
   check(raw.byteLength===W*H*16&&await sha(raw)===j.rawHash,'decoded atlas mismatch');
   let v=new Uint16Array(raw);for(let i=0;i<v.length;i+=4){check(v[i+3]===0||v[i+3]===0x3c00,'nonphysical validity');for(let c=0;c<3;c++)check((v[i+c]&0xfc00)!==0x7c00&&(!(v[i+c]&0x8000)||v[i+c]===0x8000)&&(v[i+3]!==0||v[i+c]===0||v[i+c]===0x8000),'invalid or nonpremultiplied irradiance');}
   check(Array.isArray(j.entries)&&j.entries.length>0,'no measured rows');const models=new Map(doc.models.map(m=>[m.id,m]));

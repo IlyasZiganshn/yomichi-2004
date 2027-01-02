@@ -52,7 +52,7 @@ export async function loadGLTF(g,modelURL,surfaces,precalc=null,expectedSourceSh
  }
 
  if(String(d.asset?.version)!=='2.0')throw Error('Expected glTF 2.0: '+modelURL);
- const requiredOK=new Set(['KHR_mesh_quantization','KHR_texture_transform','EXT_texture_webp','KHR_materials_emissive_strength','KHR_materials_ior','KHR_materials_unlit']);
+ const requiredOK=new Set(['KHR_mesh_quantization','KHR_texture_transform','EXT_texture_webp','KHR_materials_emissive_strength','KHR_materials_ior','KHR_materials_unlit','KHR_materials_specular']);
  for(const ext of d.extensionsRequired||[])if(!requiredOK.has(ext))throw Error('Unsupported required glTF extension '+ext+'; convert during packaging: '+modelURL);
  const buffers=await Promise.all((d.buffers||[]).map(async(b,i)=>b.uri?(await get(local(b.uri,modelURL))).arrayBuffer():i===0&&bin?bin:Promise.reject(Error('Missing glTF buffer '+i))));
  const bviews=d.bufferViews||[],gpu=new Map(),repacked=new Map(),textureCache=new Map();
@@ -110,10 +110,10 @@ export async function loadGLTF(g,modelURL,surfaces,precalc=null,expectedSourceSh
  // Preserve geometry, depth behavior, and prior measured single-sheet path.
  const actualClosedClear=new Set(['aki-hinata|MAT_CLS_Glass','aki-arakawa|MAT_HSA_Glass','aki-kikuya|MAT_DN_Glass','aki-hoshino|MAT_KK_Glass','aki-komatsu|MAT_PF_Glass','arch-takeout|lambert3']);
 
- const makeMaterial=async m=>{let p=m.pbrMetallicRoughness||{};let rawEmission=m.emissiveFactor||[0,0,0],oldStrength=m.extensions?.KHR_materials_emissive_strength?.emissiveStrength??1,emit=rawEmission.map(x=>x*oldStrength);let e=localEmissive.find(x=>x.materialName===m.name);
+ const makeMaterial=async m=>{let p=m.pbrMetallicRoughness||{},spec=m.extensions?.KHR_materials_specular;if(spec&&!(expectedModelId==='r24-native-soil-replacement'&&m.name.startsWith('ambientCG Grass004')&&(m.alphaMode||'OPAQUE')==='OPAQUE'&&p.metallicFactor===0&&Object.keys(spec).length===1&&Number.isFinite(spec.specularFactor)&&spec.specularFactor>=0&&spec.specularFactor<=1))throw Error('Unsupported effective canopy specular source: '+expectedModelId+'/'+m.name);let rawEmission=m.emissiveFactor||[0,0,0],oldStrength=m.extensions?.KHR_materials_emissive_strength?.emissiveStrength??1,emit=rawEmission.map(x=>x*oldStrength);let e=localEmissive.find(x=>x.materialName===m.name);
   if(e){if(usedEmissive.has(e.materialName)||e.originalEmissiveStrength!==oldStrength||!rawEmission.every((x,i)=>x===e.originalEmissiveFactor[i])||!Array.isArray(e.emissionRGB)||e.emissionRGB.length!==3||!e.emissionRGB.every(x=>Number.isFinite(x)&&x>=0))throw Error('Actual luminaire source material mismatch: '+expectedModelId+'/'+m.name);usedEmissive.add(e.materialName);emit=e.emissionRGB;}
   return {label:m.name||'material',closedClear:actualClosedClear.has(expectedModelId+'|'+m.name)&&m.alphaMode==='BLEND'&&!m.extras?.yomichiDielectric,thinDielectric:m.extras?.yomichiDielectric||null,mode:m.alphaMode||'OPAQUE',cut:m.alphaCutoff??.5,double:!!m.doubleSided,base:p.baseColorFactor||[1,1,1,1],metal:p.metallicFactor??1,rough:p.roughnessFactor??1,normal:m.normalTexture?.scale??1,ao:m.occlusionTexture?.strength??1,
-   em:emit.map(x=>x*256.000000000000),ior:m.extensions?.KHR_materials_ior?.ior??1.5,unlit:!!m.extensions?.KHR_materials_unlit,
+   em:emit.map(x=>x*256.000000000000),specWeight:spec?.specularFactor??1,ior:m.extensions?.KHR_materials_ior?.ior??1.5,unlit:!!m.extensions?.KHR_materials_unlit,
    maps:await Promise.all([texture(p.baseColorTexture,'s'),texture(p.metallicRoughnessTexture,'m'),texture(m.normalTexture,'n'),texture(m.occlusionTexture,'a'),texture(m.emissiveTexture,'s')])};};
  const mats=await Promise.all([...(d.materials||[]),{}].map(makeMaterial));if(surfaces?.facade)for(let i=0;i<mats.length;i++)mats[i]=surfaces.facade.material(expectedModelId,mats[i]);if(usedEmissive.size!==localEmissive.length)throw Error('Unmatched actual luminaire source: '+expectedModelId);g.bindVertexArray(null);
  const cache=new Map(),nodes=[];
