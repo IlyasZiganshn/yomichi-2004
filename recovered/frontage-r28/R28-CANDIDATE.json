@@ -1,0 +1,66 @@
+{
+  "candidateCommit": "cebd4ae24a0d24343a5768915f26d430b4d7d028",
+  "candidateBranch": "recovery/r28-physical-candidate",
+  "publicStill": "c9b91696458b7a91a01a6283a5f51f06c8e575a3",
+  "rootManifestSHA256": "c68311722f52071e17f7c0166302d2252428b943228376ab318fa36c790809b8",
+  "changedPaths": 50,
+  "sourceFaces": 4467831,
+  "sourceCommit": "cd5950a95268c269bfa25776fed371cac3ecbacd",
+  "physicalModes": {
+    "day": {
+      "mode": "day",
+      "newPhysicalInputDigest": "89532d199b430cf33df8d3a9f5f57e217627da6946e35f97add97441fe77797c",
+      "installedIrradianceSha": "07a0428a4425d1c13d00b493f7733acb01c0b98d356eb6d98661e12662b815df",
+      "rawRadianceSha": "f64b1e917b9a7a5126e58ea4609b17cb57e474232af180c9cfaf7d76409daf68",
+      "contactAtlasSha": "f7bfe482bba6d92b360000440ccebde336d4b1c89e8efab237a26b7f251ab18f",
+      "validTexels": 2360,
+      "originalInstallManifestSha": "3ccb894698ce3d09d7948f356d030f926a75ba9781dad2685080d226d498ff7d",
+      "directSunMapInstalled": true,
+      "notes": "Exact physical data; derived decoded-byte identity field only, geometry unchanged. Existing native legacy non-contact fields retained.",
+      "directSunMapSHA256": "5a29e5d9a680d9011289bb808fbad5c44972bb48bd3a7848c665d0c6ca4eae11"
+    },
+    "evening": {
+      "mode": "evening",
+      "newPhysicalInputDigest": "31d607806142f15d8b0ae99dc80bf47879c982251f0104faf9ab2f11a2350ebb",
+      "installedIrradianceSha": "690f82fa97eeeda635126d57fd08f900ec48ecfb42781131f88fe1c9135a998f",
+      "rawRadianceSha": "41e6d93acf413264cc6649fe14e3470733c74194346f4ae4cb625bba6d1de505",
+      "contactAtlasSha": "c802368709e396303d0f15447eda1804f9edd7f9cd01649bdd0433893053370c",
+      "validTexels": 14959,
+      "originalInstallManifestSha": "dfd3e4605d5687afd90e395e818bdc5d0ad2f1eb80d4c78ab4ed3ba2953f4e1a",
+      "directSunMapInstalled": true,
+      "notes": "Exact physical data; derived decoded-byte identity field only, geometry unchanged. Existing native legacy non-contact fields retained.",
+      "directSunMapSHA256": "76a5476d10ce5f95622696f0df865c8852cbb351f46a9f40be0aa76c487d092f"
+    },
+    "night": {
+      "mode": "night",
+      "newPhysicalInputDigest": "12537a1266db03166acf92b89eec1145cd22cff73ed0bf59c0a0f12d46916462",
+      "installedIrradianceSha": "2b65f9d4e35d90b4436f325ff8a5315729bc2c01b88185ff347541c90468e0fd",
+      "rawRadianceSha": "5e8787b951e7725d68e60c4623c8351b6e862a005aab61eb543a9069277e96c4",
+      "contactAtlasSha": "d3f97991445ad6fe4d7733339ef1badeb1348a47107972f46270838496f65b7a",
+      "validTexels": 18101,
+      "originalInstallManifestSha": "cc92c5d8f66eac356415fca306bdcc7f92d935d8c98825b347033d24b4c4093b",
+      "directSunMapInstalled": false,
+      "notes": "Exact physical data; derived decoded-byte identity field only, geometry unchanged. Existing native legacy non-contact fields retained."
+    }
+  },
+  "durableRefs": {
+    "day": "367a735b62663224bef0e9eae120fea75c1bc235",
+    "evening": "261cbeb8d0c2c9df60a04615cae6a2aeb646e3c8",
+    "night": "0d0d8b7c3dab1f2a69071275e76b3ed43e6e4edb"
+  },
+  "directRef": "6a30176c94801757a8398904863ab8f065480f80",
+  "sourceDiagnosticRoute": {
+    "goals": 116,
+    "seconds": 212.79498461599997,
+    "metres": 280.61431454306535,
+    "audioReady": 47,
+    "gl": {
+      "error": 0,
+      "lost": false
+    },
+    "errors": [],
+    "httpErrors": []
+  },
+  "windowsQACommit": "ad4266a0b6af6e5619a59448d5fa422cd0cee8a4",
+  "scope": "All R28 modes physically recomputed, direct sun; integrated candidate. Source ordinary route 116/116; final visual and three-mode startup/Windows WARP pending. Not public."
+}
