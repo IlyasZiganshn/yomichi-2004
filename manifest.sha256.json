@@ -1,5 +1,5 @@
 {
-  "build": "Yomichi 2004 R45 exact all-mode source draft, ten exact north luminaire diffusers and night emission source; physical fields deliberately stale",
+  "build": "Yomichi 2004 R46 exact all-mode source draft, smoothly blended source root-bed PBR and night luminaires; physical fields deliberately stale",
   "entry": "index.html",
   "files": {
     ".nojekyll": {
@@ -7,8 +7,8 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "CREDITS.txt": {
-      "bytes": 13611,
-      "sha256": "84f29bc573b4fb26f57c98565139689a072c0e20fdf61742497b4084cdb3d31e"
+      "bytes": 13898,
+      "sha256": "a05fcaff2b2306abba418fc38773376544fbe07d7e8976ad3c72ad226d5e62a6"
     },
     "R34-SOURCE-DIAGNOSTIC.txt": {
       "bytes": 183,
@@ -33,6 +33,10 @@
     "R45-SOURCE-DIAGNOSTIC.txt": {
       "bytes": 244,
       "sha256": "a0dc1aa2b56bbe0e2fb48c09b19f3835cd66474113e071974d7abf3344aad3d6"
+    },
+    "R46-SOURCE-DIAGNOSTIC.txt": {
+      "bytes": 245,
+      "sha256": "64a0fd0406eb106ec8f27c3c28b5df17413e02323860c6107af2ef2832809faf"
     },
     "SKY-SOURCES.md": {
       "bytes": 5679,
@@ -415,8 +419,8 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "evening/CREDITS.txt": {
-      "bytes": 13946,
-      "sha256": "4344e640708eaf4f3fba1a54e7615d22dce549855208e113b8e7120a3a1a8c28"
+      "bytes": 14233,
+      "sha256": "32371ac1077a9fd48d06c5cbf7b6ef882cc42178559783cafb3d40f7c59e8024"
     },
     "evening/SKY-SOURCES.md": {
       "bytes": 5679,
@@ -1599,8 +1603,8 @@
       "sha256": "7e1cd7c3254bd2d40c89db37c2e923089ff272879f6d3ceffabf4bfaf1eb3490"
     },
     "evening/imports/placements.json": {
-      "bytes": 232346,
-      "sha256": "0b59479ecebc4e35c7b815ccee186e983c0fe52f5a43532ab3444891a3a9f7c0"
+      "bytes": 232353,
+      "sha256": "ef8345869e77a168968034e09a9754655c5debd1384e9f9e379caf6de5fc9287"
     },
     "evening/imports/texture-fallback/03579cbecf3f11b1b2050d109301e64345d5dc3c71caebe22e71698ea152cc05.bin": {
       "bytes": 4181085,
@@ -1679,8 +1683,8 @@
       "sha256": "c8f81f9d36bd249823deed663688759b8b11e99bb3417870a7d1a5aabf0463c6"
     },
     "evening/manifest.sha256.json": {
-      "bytes": 125786,
-      "sha256": "1cdecb6fb97deb1150672f9bf02524c8a5ab8214152f8f648620dfe8c79352e2"
+      "bytes": 127321,
+      "sha256": "d8715adbb974097f22c7b64e29d8871181dda9efdb396f990b7412efa2b3c41a"
     },
     "evening/maps/0-c.webp": {
       "bytes": 528,
@@ -3006,6 +3010,10 @@
       "bytes": 983878,
       "sha256": "c1660532ee8b008a89b942d5a517c7387dcc0c41b51e215177e2ba37292fed18"
     },
+    "imports/district/r46-native-soil-blended-root-beds.glb.gz": {
+      "bytes": 883338,
+      "sha256": "2c3c5c934b17e5ed03a4dcca05b7ac920b79c4220ead3b23e8b9a018f1225507"
+    },
     "imports/district/rail-gearbox.glb.gz": {
       "bytes": 50851,
       "sha256": "5ffc196f56d714f5b02db321b56642cffc12be59615d77c1d74007e60b705023"
@@ -3029,6 +3037,10 @@
     "imports/facade-model-maps/0464853147811dd6dcf9f286ca3753fb63fa654d081ae708070fbf0fd4614d97.jpg": {
       "bytes": 155198,
       "sha256": "0464853147811dd6dcf9f286ca3753fb63fa654d081ae708070fbf0fd4614d97"
+    },
+    "imports/facade-model-maps/11e4594087decbf55c0fc05a113211397dd92ca26b7e58745ae9032e78866a9d.jpg": {
+      "bytes": 778424,
+      "sha256": "11e4594087decbf55c0fc05a113211397dd92ca26b7e58745ae9032e78866a9d"
     },
     "imports/facade-model-maps/154ce2551d48e50df2fe7cf4cd6eb7503e895885510ea6053d59acda6c626669.jpg": {
       "bytes": 131531,
@@ -3085,6 +3097,10 @@
     "imports/facade-model-maps/3b65de91d65be6680b9ee4e626aa581d4676212f525f88f7f6f2cc07fc2edabf.jpg": {
       "bytes": 423639,
       "sha256": "3b65de91d65be6680b9ee4e626aa581d4676212f525f88f7f6f2cc07fc2edabf"
+    },
+    "imports/facade-model-maps/43cd611e81e1f04282f76855e6f615fb6714a195a53fb1af8d2cba770e54d21a.jpg": {
+      "bytes": 610738,
+      "sha256": "43cd611e81e1f04282f76855e6f615fb6714a195a53fb1af8d2cba770e54d21a"
     },
     "imports/facade-model-maps/451e6b2d1eb62649db5d5df0fb004a04d0515b5613114c18b513c13cafef7cd6.jpg": {
       "bytes": 876091,
@@ -3182,9 +3198,17 @@
       "bytes": 738398,
       "sha256": "915c0dce02fa83c406f83b0d9b061b7da0e65b795c6f6baa4f9db0bc8db0fb2f"
     },
+    "imports/facade-model-maps/934d998236d6bf98a41f214222a8cf18488625a3689a5b6be5d25a229e21ac1e.jpg": {
+      "bytes": 858449,
+      "sha256": "934d998236d6bf98a41f214222a8cf18488625a3689a5b6be5d25a229e21ac1e"
+    },
     "imports/facade-model-maps/9438a50ef02a2fc57da76c165233b39bff19dab397f6fca7b36739771866988a.jpg": {
       "bytes": 291173,
       "sha256": "9438a50ef02a2fc57da76c165233b39bff19dab397f6fca7b36739771866988a"
+    },
+    "imports/facade-model-maps/944bbde9b1aecc42280126095e2754620fb9cac14bd84e5ae7d6993d4a291bb4.jpg": {
+      "bytes": 1016990,
+      "sha256": "944bbde9b1aecc42280126095e2754620fb9cac14bd84e5ae7d6993d4a291bb4"
     },
     "imports/facade-model-maps/95b36523345e56a32e95cb82e138a10b5a243dcae0acca38f29982ccfbb53ef8.jpg": {
       "bytes": 797995,
@@ -3222,6 +3246,10 @@
       "bytes": 152051,
       "sha256": "c75e564241ae8b6fb22fe2ae53c65615f941ccc35ac03d43c4f1050d2c1e3994"
     },
+    "imports/facade-model-maps/c87fdf6bc6d1c6fae654b2482c1e7738a8094e366160ecbf920dbfafcba0e17d.jpg": {
+      "bytes": 552585,
+      "sha256": "c87fdf6bc6d1c6fae654b2482c1e7738a8094e366160ecbf920dbfafcba0e17d"
+    },
     "imports/facade-model-maps/cafe93261fc8a49a80a6cee97970b502f969ecb4c754db0fb9ff795f34ab2dd0.jpg": {
       "bytes": 754011,
       "sha256": "cafe93261fc8a49a80a6cee97970b502f969ecb4c754db0fb9ff795f34ab2dd0"
@@ -3237,6 +3265,10 @@
     "imports/facade-model-maps/d758be23e8fe7bfbd73bc4ab257cfd59406e1835f6557c12a67cd4fdb15de0d8.jpg": {
       "bytes": 228279,
       "sha256": "d758be23e8fe7bfbd73bc4ab257cfd59406e1835f6557c12a67cd4fdb15de0d8"
+    },
+    "imports/facade-model-maps/e25592da9871c67b163d881f4ea4980dfae5a40568f3f890c8db5a31ec573f06.jpg": {
+      "bytes": 716083,
+      "sha256": "e25592da9871c67b163d881f4ea4980dfae5a40568f3f890c8db5a31ec573f06"
     },
     "imports/facade-model-maps/e3343e71220ddd0935b0ea2602df8522173160f10243ff9787c4d7ffafad8cb2.jpg": {
       "bytes": 547609,
@@ -3711,8 +3743,8 @@
       "sha256": "7e1cd7c3254bd2d40c89db37c2e923089ff272879f6d3ceffabf4bfaf1eb3490"
     },
     "imports/placements.json": {
-      "bytes": 231324,
-      "sha256": "d8d1a6a1f40354db2124ea5bb181521f8a74772567242c306c9c213a2ea0259a"
+      "bytes": 231331,
+      "sha256": "919e9980032b4ec2269ac0880429117bc6526e6770dce2d0c6f02d764d4a0e5c"
     },
     "imports/r24-ground-maps/28c9b9c881ee7aecf84b6d4ad70ac1b1e53d45fc54a9864b3114817353fc8831.png": {
       "bytes": 2679139,
@@ -4547,8 +4579,8 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "night/CREDITS.txt": {
-      "bytes": 13951,
-      "sha256": "418da974aceab8e6fa126b520fc316235e75b79bb732d032eee08c4604827797"
+      "bytes": 14238,
+      "sha256": "a2185a83d9908ed844630d7cd8e70f29467b2306ff3a9f11cd8d3054d90de928"
     },
     "night/SKY-SOURCES.md": {
       "bytes": 5679,
@@ -5727,8 +5759,8 @@
       "sha256": "7e1cd7c3254bd2d40c89db37c2e923089ff272879f6d3ceffabf4bfaf1eb3490"
     },
     "night/imports/placements.json": {
-      "bytes": 232346,
-      "sha256": "b655855f4d3d7dc02e5e540f80b39fef1e6bba69262a4fe5aeb11e4e461b10a8"
+      "bytes": 232353,
+      "sha256": "7c9f88d402b92bf8388971250d866bc5260eba07e0575b382e96029de3bc4f92"
     },
     "night/imports/texture-fallback/03579cbecf3f11b1b2050d109301e64345d5dc3c71caebe22e71698ea152cc05.bin": {
       "bytes": 4181085,
@@ -5807,8 +5839,8 @@
       "sha256": "c8f81f9d36bd249823deed663688759b8b11e99bb3417870a7d1a5aabf0463c6"
     },
     "night/manifest.sha256.json": {
-      "bytes": 126064,
-      "sha256": "3ea241c5e91997e0ea2b806858596442cbfcbee3701181c1fed5f1f09f759e52"
+      "bytes": 127599,
+      "sha256": "9850ae53e5200d27eecc6e72b962ed5aea23565794a625994c700de980f030e2"
     },
     "night/maps/0-c.webp": {
       "bytes": 528,
@@ -6421,13 +6453,13 @@
     {
       "entry": "night/index.html",
       "id": "night",
-      "localManifestSHA256": "3ea241c5e91997e0ea2b806858596442cbfcbee3701181c1fed5f1f09f759e52",
+      "localManifestSHA256": "9850ae53e5200d27eecc6e72b962ed5aea23565794a625994c700de980f030e2",
       "profileSHA256": "1a655d354044a934429a0019b04a0c1f78650a5a9c0abde89c76006a2e7d8f7e"
     },
     {
       "entry": "evening/index.html",
       "id": "evening",
-      "localManifestSHA256": "1cdecb6fb97deb1150672f9bf02524c8a5ab8214152f8f648620dfe8c79352e2",
+      "localManifestSHA256": "d8715adbb974097f22c7b64e29d8871181dda9efdb396f990b7412efa2b3c41a",
       "profileSHA256": "42f4b040aab6ffb125fbcafba2f50e54dd32bcad717988eb2f908294c0b0fae0"
     }
   ],

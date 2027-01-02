@@ -100,3 +100,5 @@ R43 source replacement of closed eave cylinders with 36 open thin-shell gutter s
 R44 source: 27 irregular rooted ground-cover garden beds, reusing existing licensed CC0 Ground003 and sparse_grass textures at measured 2m UV scale. No new raster assets. Lighting source draft deliberately stale.
 
 R45 source: existing ten northern pole luminaire lenses split into a physical opaque emitting material; exact source geometry, no added point fill. Period 20W fluorescent 1070lm nominal (Toshiba FL20SF-A), conservative 70% diffuser estimate; night only. Full physical recomputation pending.
+
+R46 source: rejected R44 hard rings replaced by 27 softly blended real source PBR local beds using previously credited ambientCG Grass004/Ground003 and Poly Haven sparse_grass, blended linear albedo and renormalized physical normals in two compact atlas pages. Fresh transport pending.
