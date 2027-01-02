@@ -7,7 +7,7 @@ mimetypes.add_type('text/javascript','.mjs');mimetypes.add_type('text/javascript
 class H(http.server.SimpleHTTPRequestHandler):
  def log_message(self,*args):pass
 server=http.server.ThreadingHTTPServer(('127.0.0.1',0),H);threading.Thread(target=server.serve_forever,daemon=True).start()
-out=Path('pocket-garden-view-receipt');out.mkdir(exist_ok=True);receipt={'scope':'Actual exact original street, yards, loop geometry and union support. Ordinary initial start/W separate from seven fixed loop inspections.'}
+out=Path('pocket-garden-view-receipt');out.mkdir(exist_ok=True);receipt={'raisedStaticViewIndices':[48],'scope':'Actual exact original street, yards, loop geometry and union support. Ordinary initial start/W separate from seven fixed loop inspections.'}
 with sync_playwright() as p:
  b=p.chromium.launch(headless=True,args=['--use-gl=angle','--use-angle=d3d11-warp','--ignore-gpu-blocklist'])
  try:
@@ -17,7 +17,7 @@ with sync_playwright() as p:
   page.wait_for_function("document.querySelector('#start')?.disabled===false || document.querySelector('#status')?.textContent.includes('Не удалось')",timeout=420000)
   assert not page.locator('#start').is_disabled(),page.locator('#status').inner_text()
   page.evaluate("document.querySelector('#cover').hidden=true");views=[]
-  for i in (38,39,43,44,45,46,47):
+  for i in (38,39,43,44,45,46,47,48):
    v=page.evaluate('(i)=>AkiSliceQA.inspection(i)',i);s=v['stats']
    assert s['westTriangles']==32374 and s['westSupportTriangles']==2396 and s['gardenTriangles']==1716 and s['gardenSupportTriangles']==1016 and s['gardenPlantTriangles']==27710 and s['loopSupportTriangles']==620 and s['loopTriangles']==1704 and s['yardTriangles']==3400 and s['yardPlants']==6 and not s['glError'] and not s['contextLost']
    page.locator('#world').screenshot(path=str(out/f'loop-view-{i}.png'),timeout=90000);views.append(v)

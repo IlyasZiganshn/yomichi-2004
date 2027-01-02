@@ -12,7 +12,7 @@ from bake_aki_probes import projection
 from build_neighborhood_lightfield import probe_info
 REG='b4ea05053d89f3b9bb7643166f135cae0b912749956ee1f4616698465d04014a'
 def dims_for(bounds):
- d={'outdoor':([-82,.1,-46],[101,9,73],1.)}
+ d={'outdoor':([-82,-.15,-46],[101,35,73],1.)}
  for n,b in bounds.items():
   a,c=np.array(b,float);origin=a+.025;dim=np.ceil((c-.025-origin)/.25).astype(int)+1
   assert np.all(dim>=2)
@@ -26,7 +26,7 @@ def grid(n,p,ranges,sh,labels,origin,dim,step,bounds):
  for k in range(nz):
   for j in range(ny):
    for i in range(nx):
-    P=np.array(origin)+step*np.array([i,j,k])
+    P=np.array(origin)+np.array([step,.25,step] if n=='outdoor' else [step]*3)*np.array([i,j,k])
     if inside:P=np.clip(P,np.array(bounds[n][0])+.025,np.array(bounds[n][1])-.025)
     q,w,c=select(P,p,ranges,allowed,2.5 if inside else 7.,5. if inside else 14.)
     if not len(q):continue
@@ -48,6 +48,7 @@ def compile_field(c,out):
  for n,(o,d,s)in dims.items():
   v,q=grid(n,p,A[:,:,:,3],sh,labels,o,d,s,bounds);grids[n]=(v,q)
   meta[n]=dict(origin=o,dim=d,stepM=s,probeCount=counts['outdoor']+counts['outdoor-west']if n=='outdoor'else counts[n],totalVoxels=int(v[...,27].size),nonzeroConfidence=int(np.count_nonzero(v[...,27])),fullConfidence=int(np.count_nonzero(v[...,27]==1)))
+  if n=='outdoor':meta[n]['stepXYZ']=[1.,.25,1.]
   print(n,meta[n],flush=True)
  v,q=grids['outdoor'];meta['outdoor'].update(irradiance=payload(out,'outdoor-irr.bin.gz',pack_volume(v)),selection=payload(out,'outdoor-select.bin.gz',q.tobytes()))
  nx=max(grids[n][0].shape[2]for n in rooms);ny=max(grids[n][0].shape[1]for n in rooms);nz=sum(grids[n][0].shape[0]for n in rooms)

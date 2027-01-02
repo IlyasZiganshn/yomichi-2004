@@ -12,7 +12,7 @@ export function verifyWestMeta(m,b){
  req(hash(b?.metadataSHA256)&&hash(b?.inputDigest)&&hash(b?.canonicalGeometry)&&Array.isArray(b?.artSHA256)&&b.artSHA256.length===8&&b.artSHA256.every(hash),'No exact expanded physical binding');
  req(m.schema==='yomichi/west-neighborhood-candidate-lightfield/1'&&m.sourceManifestSHA256===SOURCE&&m.sourceRegistrySHA256===REG&&same(m.sourceArtSHA256,b.artSHA256)&&m.sourceTriangles===6327907&&m.probeCount===234&&m.inputDigest===b.inputDigest&&m.canonicalGeometry===b.canonicalGeometry&&m.runtimeApproval===false,'Expanded field source identity');
  req(same(m.roomOrder,ROOMS)&&Object.keys(m.domains).length===13&&Object.keys(m.roomBounds).length===12,'Expanded domain coverage');
- const o=m.domains.outdoor;req(same(o.origin,[-82,.1,-46])&&same(o.dim,[101,9,73])&&o.stepM===1&&o.probeCount===96,'Expanded outdoor domain identity');
+ const o=m.domains.outdoor;req(same(o.origin,[-82,-.15,-46])&&same(o.dim,[101,35,73])&&o.stepM===1&&same(o.stepXYZ,[1,.25,1])&&o.probeCount===96,'Expanded outdoor domain identity');
  let z=0,nx=0,ny=0;
  for(const [i,name]of ROOMS.entries()){
   const q=m.domains[name],a=m.roomBounds[name];req(finite3(q.origin)&&dim3(q.dim)&&q.stepM===.25&&q.probeCount===COUNTS[i]&&Array.isArray(a)&&a.length===2&&finite3(a[0])&&finite3(a[1])&&a[0].every((v,j)=>v<a[1][j]),'Expanded room identity '+name);
@@ -52,7 +52,7 @@ export function expandedShader(source,m,b){
  for(const [i,n]of ROOMS.entries()){let q=m.roomBounds[n];code+='if(insideBox(p,'+v(q[0])+','+v(q[1])+'))return '+(i+1)+';\n';}
  code+='return 0;}\nvec3 fieldCoord(vec3 p,int rid){\n';
  for(const [i,n]of ROOMS.entries()){let q=m.domains[n];code+='if(rid=='+(i+1)+')return clamp((p-'+v(q.origin)+')/.25,vec3(0.),'+v(q.dim.map(x=>x-1))+');\n';}
- code+='return (p-'+v(o.origin)+')/'+f(o.stepM)+';}\nvec4 candidateBand(vec3 q,int rid,float band){\n';
+ code+='return (p-'+v(o.origin)+')/'+v(o.stepXYZ)+';}\nvec4 candidateBand(vec3 q,int rid,float band){\n';
  for(const [i,n]of ROOMS.entries()){let q=m.domains[n];code+='if(rid=='+(i+1)+')return texture(roomVolume,vec3((q.xy+.5)/'+v([nx,ny])+',(q.z+.5+'+f(q.irrZ)+'+band*'+f(q.dim[2])+')/'+f(nz)+'));\n';}
  code+='return texture(pilotVolume,vec3((q.xy+.5)/'+v(o.dim.slice(0,2))+',(q.z+.5+band*'+f(o.dim[2])+')/'+f(o.dim[2]*7)+'));}\nuvec4 selectedProbeIDs(vec3 q,int rid){ivec3 c=ivec3(floor(q+.5));\n';
  for(const [i,n]of ROOMS.entries()){let q=m.domains[n];code+='if(rid=='+(i+1)+'){c.z+='+q.selZ+';return texelFetch(roomSelection,c,0);}\n';}
