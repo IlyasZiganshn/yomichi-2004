@@ -1,0 +1,26 @@
+{
+  "base": "a9c2c730c71ac39e4f8dacac81e4220bd505f1a4",
+  "mode": "direct",
+  "files": [
+    {
+      "path": "imports/ground-receivers.bin.gz",
+      "sha256": "af498b172a30d7100ece4519ba9797aa7179fc0d0140f155b8f93ec1a0bcbb0f",
+      "bytes": 619702
+    },
+    {
+      "path": "imports/mixed-ground-report.json",
+      "sha256": "24506aa2870d7444c10a3c45872fc8da0a03a4e4d3825974f96d00467db890b2",
+      "bytes": 79351
+    },
+    {
+      "path": "evening/imports/ground-receivers.bin.gz",
+      "sha256": "28b3f4f4b750a2c3505f924658f1e7b5c2ee1a1f4b7d50d51ff4c66cc3da23c1",
+      "bytes": 387543
+    },
+    {
+      "path": "evening/imports/mixed-ground-report.json",
+      "sha256": "cde99e8060c20411d8f7ae010017fe1587c6ad6be803a68d05f115cf2f2e1abc",
+      "bytes": 79461
+    }
+  ]
+}
