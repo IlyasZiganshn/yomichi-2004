@@ -1,5 +1,5 @@
 {
-  "build": "Yomichi 2004 R56 exact all-mode source draft, fitted effective macro-grass BRDF; physical fields deliberately stale",
+  "build": "Yomichi 2004 R57 exact all-mode source draft, actual three agricultural edge fields; physical fields deliberately stale",
   "entry": "index.html",
   "files": {
     ".nojekyll": {
@@ -7,8 +7,8 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "CREDITS.txt": {
-      "bytes": 18087,
-      "sha256": "64d760d16ff87c76a689332c5bffdd4e42bf8eda213602ad2efeffea63e256cc"
+      "bytes": 18605,
+      "sha256": "34c6882c40b3373508c714728cb47d150bc6a56cd1bc83338ca2baa6267c2981"
     },
     "SKY-SOURCES.md": {
       "bytes": 5679,
@@ -1187,8 +1187,8 @@
       "sha256": "7e1cd7c3254bd2d40c89db37c2e923089ff272879f6d3ceffabf4bfaf1eb3490"
     },
     "imports/placements.json": {
-      "bytes": 391279,
-      "sha256": "3cb46171d0638a7da0923f488e786c6ca787688ca87bf1218ba5e3f41c86714f"
+      "bytes": 391280,
+      "sha256": "804132455114f3bfdb823ce29a33b05fc0292e05dd7d6a5e901ed2209bd386c0"
     },
     "imports/texture-fallback/03579cbecf3f11b1b2050d109301e64345d5dc3c71caebe22e71698ea152cc05.bin": {
       "bytes": 4181085,
@@ -2077,6 +2077,10 @@
       "imports/district/r56-native-soil-effective-canopy.glb.gz": {
         "bytes": 1135153,
         "sha256": "0b7c8a2a9f1718ac8a7a578598d53ae3a41f46a246e2577ed4accad2b4b5814d"
+      },
+      "imports/district/r57-native-soil-agricultural-edge.glb.gz": {
+        "bytes": 1571096,
+        "sha256": "afe172c946dcd4f49c4693113e0679c747c0c64b38cd6b0877ebc9e0774aa36e"
       },
       "imports/district/vending.glb.gz": {
         "bytes": 1635353,

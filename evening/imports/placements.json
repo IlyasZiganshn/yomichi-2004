@@ -16358,12 +16358,12 @@
       "url": "../../imports/district/r23-dem-transport-near.glb.gz?v=r24native"
     },
     {
-      "adaptedSourceSha256": "59eff157542b9536d70797dd801753b8263e58708e67fe14b146c79e4d49dbbd",
-      "decodedBytes": 5721040,
+      "adaptedSourceSha256": "4091d387731dc201387860c509361e4d4e2560b366a6ef027d011089ed0adfb6",
+      "decodedBytes": 8484280,
       "id": "r24-native-soil-replacement",
-      "sourceSha256": "59eff157542b9536d70797dd801753b8263e58708e67fe14b146c79e4d49dbbd",
-      "transferBytes": 1135153,
-      "url": "../../imports/district/r56-native-soil-effective-canopy.glb.gz?v=r56source"
+      "sourceSha256": "4091d387731dc201387860c509361e4d4e2560b366a6ef027d011089ed0adfb6",
+      "transferBytes": 1571096,
+      "url": "../../imports/district/r57-native-soil-agricultural-edge.glb.gz?v=r57source"
     },
     {
       "adaptedSourceSha256": "92160def1ae013c68cd6c5f1e52c8e5f0f706fbd05b9a56505633380280b2dea",
