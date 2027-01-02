@@ -21,7 +21,7 @@ with sync_playwright() as p:
   state=lambda:page.evaluate('AkiSliceQA.state()')
   before=state();receipt['before']=before;assert before['stats']['westTriangles']==32374 and before['stats']['westSupportTriangles']==1380 and before['stats']['loopTriangles']==1704 and before['stats']['loopSupportTriangles']==620 and before['stats']['contextExtraPlacements']==793 and not before['stats']['candidateMode']
   src=json.loads(Path('generated/aki-slice/art/west-lane.json').read_text())
-  center=src['centerRoute'];route=[(0,-17.7),(0,-18.5),(-3.0,-18.5),(-9.6,-18.5),(-10.4,-20.2),(-12.5,-20.6)]
+  center=src['centerRoute'];route=[(0,-17.7),(0,-18.5),(-3.0,-18.5),(-9.6,-18.5),(-10.30,-18.50),(-10.30,-19.95),(-10.4,-20.2),(-12.5,-20.6)]
   # Only ordinary input; targets follow actual filleted source centerline,
   # not control polygon shortcuts through shoulder/collider. Last center
   # sample is inset to keep the capsule inside the road cap.
@@ -45,7 +45,7 @@ with sync_playwright() as p:
    best=1e9;lastGood=time.monotonic()
    while True:
     s=state();dx=x-s['x'];dz=z-s['z'];dist=math.hypot(dx,dz)
-    tol=.22 if 1<=i<=5 else .60
+    tol=.20 if 1<=i<=7 else .60
     if dist<tol:break
     if dist<best-.06:best=dist;lastGood=time.monotonic()
     if not s['playing'] or time.monotonic()-t0>2700 or time.monotonic()-lastGood>100:
@@ -54,12 +54,28 @@ with sync_playwright() as p:
     # Never rotate 180 deg for a small correction. A press may land across
     # zero frames on software raster, so grow duration only after a no-op.
     f=dx*math.sin(s['yaw'])-dz*math.cos(s['yaw']);a=dx*math.cos(s['yaw'])+dz*math.sin(s['yaw'])
-    key=('w'if f>0 else 's')if abs(f)>=abs(a)else('d'if a>0 else 'a')
-    major=max(abs(f),abs(a))
+    # Read-only collision lookahead exactly matches axis-separated
+    # movement for each potential 0.216m/0.432m press. It cannot
+    # write player state or substitute for actual browser input.
+    advice=page.evaluate('''(goal)=>{
+     const s=AkiSliceQA.state(),sn=Math.sin(s.yaw),cs=Math.cos(s.yaw),v={w:[sn,-cs],s:[-sn,cs],d:[cs,sn],a:[-cs,-sn]};
+     const d0=Math.hypot(goal[0]-s.x,goal[1]-s.z);
+     return Object.entries(v).map(([key,[dx,dz]])=>{
+      let x=s.x,z=s.z;
+      for(let k=0;k<6;k++){let xx=x+dx*.072,zz=z+dz*.072;
+       if(!AkiSliceQA.blocked(xx,z))x=xx;
+       if(!AkiSliceQA.blocked(x,zz))z=zz;
+      }
+      return {key,progress:d0-Math.hypot(goal[0]-x,goal[1]-z),movement:Math.hypot(x-s.x,z-s.z)}
+     }).sort((a,b)=>b.progress-a.progress);
+    }''',[x,z])
+    key=advice[0]['key']
+    major=abs(f)if key in ('w','s')else abs(a)
     duration=700 if major>4 else 420 if major>2 else 220 if major>.85 else 90
     if commands and commands[-1]['key']==key and math.hypot(*commands[-1]['deltaXZ'])<.015:
      duration=min(550,max(duration,commands[-1]['durationMs']+90))
     pulse(key,duration)
+    commands[-1]['lookahead']=advice
    visited.append({'index':i,'goal':[x,z],'state':state(),'reached':failure is None})
    if i in [5,8,11,15,len(route)-1]:page.locator('#world').screenshot(path=str(out/f'walk-{i}.png'),timeout=90000)
    if failure:break
