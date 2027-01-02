@@ -1,0 +1,105 @@
+name: R52 actual siding material matched public eye views
+on:
+  push:
+    branches: ['qa/r16-d3d11']
+    paths: ['.github/workflows/r52-siding-visual.yml']
+permissions:
+  contents: read
+jobs:
+  night:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - label: r51-day
+            folder: ""
+            ref: ac59e530790c70cc3293c1094ac9d4a71a5e0fea
+          - label: r51-evening
+            folder: evening/
+            ref: ac59e530790c70cc3293c1094ac9d4a71a5e0fea
+          - label: r52-day
+            folder: ""
+            ref: 8c9c204ecf4771b8d6594f7149ee893e7c30fd94
+          - label: r52-evening
+            folder: evening/
+            ref: 8c9c204ecf4771b8d6594f7149ee893e7c30fd94
+    runs-on: windows-latest
+    timeout-minutes: 18
+    steps:
+      - name: Keep exact bytes
+        run: git config --global core.autocrlf false
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ matrix.ref }}
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - shell: pwsh
+        run: |
+          python -m pip install playwright pillow
+          python -m playwright install chromium
+      - name: Render same exact source ground locations with fixed day/evening exposure
+        shell: pwsh
+        env:
+          PYTHONUTF8: '1'
+          LABEL: ${{ matrix.label }}
+          FOLDER: ${{ matrix.folder }}
+        run: |
+          @'
+          import json,os,sys,math,time,http.server,threading,mimetypes,base64,io,hashlib
+          from pathlib import Path
+          from PIL import Image,ImageDraw
+          from playwright.sync_api import sync_playwright
+          sys.stdout.reconfigure(encoding='utf-8',errors='replace')
+          mimetypes.add_type('text/javascript','.mjs');mimetypes.add_type('text/javascript','.js')
+          class Q(http.server.SimpleHTTPRequestHandler):
+              def log_message(self,*args): pass
+          srv=http.server.ThreadingHTTPServer(('127.0.0.1',0),Q);threading.Thread(target=srv.serve_forever,daemon=True).start()
+          D=Path('mode-visual');D.mkdir()
+          poses=[('kyoh_data_data71__177-side-3', 18.350001137703657, -109.34999943897128, 1.6044136062918801, 0.2649616175841965), ('kyoh_data_data71__177-side-2', 37.35000142082572, -128.24999972060323, 2.7384527469029982, 0.10457449718966622), ('kyoh_data_data72__29-side-3', -37.34999969229102, -123.54999965056777, 1.3347629800374028, 0.3009835873797686), ('kyoh_data_data72__29-side-0', -23.849999491125345, -118.1499995701015, 0.9042488287882936, 0.4724703923388686), ('kyoh_data_data71__112-side-3', 36.71000141128898, -127.60999971106648, -2.730148406284422, 0.6799143773707703), ('kyoh_data_data72__48-side-0', -25.224999511614442, -116.7749995496124, 0.5127960717625016, 1.0790211884516838), ('kyoh_data_data72__113-side-2', -37.34999969229102, -98.5617639840964, -2.0495703710250774, 1.01673730985112), ('kyoh_data_data72__113-side-1', -37.34999969229102, -88.04999912157655, -0.47671171387097794, 1.003055119834021)]
+          errors=[];http=[];res=[]
+          with sync_playwright() as p:
+              b=p.chromium.launch(headless=True,args=['--use-gl=angle','--use-angle=d3d11-warp','--ignore-gpu-blocklist'])
+              page=b.new_page(viewport={'width':800,'height':500})
+              page.add_init_script("window.__loss=[];document.addEventListener('webglcontextlost',e=>window.__loss.push('lost'),true);")
+              page.on('pageerror',lambda e:errors.append(str(e)))
+              page.on('console',lambda m:errors.append(m.text) if m.type=='error' else None)
+              page.on('response',lambda r:http.append((r.status,r.url)) if r.status>=400 else None)
+              page.goto(f'http://127.0.0.1:{srv.server_port}/'+os.environ['FOLDER']+'?qa=1',wait_until='domcontentloaded',timeout=60000)
+              begin=time.monotonic()
+              while time.monotonic()-begin<260:
+                  ready=page.evaluate("""()=>({body:document.body.innerText.slice(0,1600),button:document.querySelector('#start')?.textContent,disabled:document.querySelector('#start')?.disabled,ready:!!window.YomichiQA})""")
+                  print('BOOT_STATUS',json.dumps(ready,ensure_ascii=False), 'errors',json.dumps(errors[-5:],ensure_ascii=False),'http',json.dumps(http[-6:]),flush=True)
+                  if ready['ready'] and not ready['disabled'] and 'Начать прогулку' in ready['button']:break
+                  if ready['button'] and ('Повторить' in ready['button'] or 'Не удалось' in ready['body']):raise AssertionError(ready)
+                  if errors or http:raise AssertionError((ready,errors,http))
+                  page.wait_for_timeout(5000)
+              else:raise AssertionError(('boot timeout',ready,errors,http))
+              page.locator('#start').click(timeout=120000);page.wait_for_timeout(2000)
+              a=page.evaluate('YomichiQA.state()');page.keyboard.down('w');page.wait_for_timeout(3000);page.keyboard.up('w');c=page.evaluate('YomichiQA.state()')
+              assert c['playing'] and math.hypot(c['x']-a['x'],c['z']-a['z'])>.05
+              page.keyboard.press('Escape');page.wait_for_timeout(300)
+              sheet=Image.new('RGB',(1200,270*math.ceil(len(poses)/3)));draw=ImageDraw.Draw(sheet)
+              for i,(name,x,z,yaw,pitch) in enumerate(poses):
+                  # naturalPose uses exact physical ground, no lockExposure, normal exposure metering.
+                  q=page.evaluate("([x,z,y,p,night])=>{if(night)YomichiQA.naturalPose(x,z,y,p);else YomichiQA.pose(x,z,y,p);return {png:YomichiQA.capture(),state:YomichiQA.state(),eye:YomichiQA.eye()}}",[x,z,yaw,pitch,os.environ['LABEL']=='night'])
+                  data=base64.b64decode(q['png'].split(',')[1]);(D/(name+'.png')).write_bytes(data)
+                  im=Image.open(io.BytesIO(data)).convert('RGB');im.thumbnail((400,250));xx=(i%3)*400;yy=(i//3)*270;sheet.paste(im,(xx,yy));draw.text((xx+4,yy+251),name,fill=(255,255,255));res.append({'pose':name,'state':q['state'],'eye':q['eye'],'sha256':hashlib.sha256(data).hexdigest()})
+                  print('NIGHT_POSE',name,flush=True)
+              g=page.evaluate("()=>{const g=document.querySelector('#world').getContext('webgl2'),e=g.getExtension('WEBGL_debug_renderer_info');return {error:g.getError(),lost:g.isContextLost(),renderer:g.getParameter(e.UNMASKED_RENDERER_WEBGL)}}")
+              assert not errors and not http and not page.evaluate('window.__loss') and g['error']==0 and not g['lost'] and 'Direct3D11' in g['renderer']
+              report={'label':os.environ['LABEL'],'views':res,'errors':errors,'httpErrors':http,'contextLoss':page.evaluate('window.__loss'),'gl':g}
+              (D/'report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2,default=str),encoding='utf8');sheet.save(D/'sheet.jpg',quality=82)
+              raw=base64.b64encode((D/'sheet.jpg').read_bytes()).decode()
+              for k in range(0,len(raw),8000):print('NIGHT_SHEET_PART',k//8000,raw[k:k+8000],flush=True)
+              print('NIGHT_RESULT',json.dumps({'label':report['label'],'views':len(res),'gl':g,'sheetSHA256':hashlib.sha256((D/'sheet.jpg').read_bytes()).hexdigest()}),flush=True)
+              b.close()
+          srv.shutdown()
+          '@ | Set-Content -Encoding UTF8 night_visual.py
+          python -u night_visual.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r46-mode-${{ matrix.label }}
+          path: mode-visual
