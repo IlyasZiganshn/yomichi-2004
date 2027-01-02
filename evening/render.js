@@ -3,11 +3,11 @@ import {createDistrictEdge} from '../district-edge.mjs?v=r24latedepth';
 import {compatible,graphicsBudget,assertGraphics,drainGpu} from './gpu-budget.mjs?v=r11';
 import {aerialPerspectiveGLSL} from './aerial-perspective.mjs?v=r12';
 import {PROFILE} from './lighting-profile.mjs';
-import {mixedSunGLSL} from './mixed-sun.mjs?v=r50physical';
+import {mixedSunGLSL} from './mixed-sun.mjs?v=r54physical';
 import {frameTiming} from './frame-timing.mjs';
 import {createDayRoad,roadGLSL} from './day-road.mjs?v=r16';
-import {createImportsRenderer, importedShadowGLSL} from './imports-render.mjs?v=r50physical';
-import {createCrossingRenderer,dynamicShadowGLSL} from './crossing-render.js?v=r50physical';
+import {createImportsRenderer, importedShadowGLSL} from './imports-render.mjs?v=r54physical';
+import {createCrossingRenderer,dynamicShadowGLSL} from './crossing-render.js?v=r54physical';
 import {packets}from './chunks.js?v=kosen16';
 import {loadKosenMask} from '../kosen-static.mjs?v=r39source';
 import {planarGLSL,makePlanars} from './planars.mjs?v=r12';
@@ -94,7 +94,7 @@ o=vec4(reconstructEdge(uv*viewUV,scale),1.);}`;
 function program(g,v,f){let p=g.createProgram();for(const [type,src]of [[g.VERTEX_SHADER,v],[g.FRAGMENT_SHADER,f]]){let s=g.createShader(type);g.shaderSource(s,src);g.compileShader(s);if(!g.getShaderParameter(s,g.COMPILE_STATUS))throw Error(g.getShaderInfoLog(s));g.attachShader(p,s);}g.linkProgram(p);if(!g.getProgramParameter(p,g.LINK_STATUS))throw Error(g.getProgramInfoLog(p));return p}
 async function bytes(url){let r=await fetch(url);if(!r.ok)throw Error(r.status+' '+url);let b=await r.arrayBuffer();if(new URL(url,location.href).pathname.endsWith('.gz')&&new Uint8Array(b)[0]===31&&new Uint8Array(b)[1]===139)b=await new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();return b}
 export async function openScene(canvas,notify){const g=canvas.getContext('webgl2',{alpha:false,antialias:false,depth:true,powerPreference:'default',preserveDrawingBuffer:false});if(!g)throw Error('Для этой версии нужен WebGL 2. Включите аппаратное ускорение браузера.');const budget=graphicsBudget(g);let hdr=!!g.getExtension('EXT_color_buffer_float');if(PROFILE.kind==='night'&&!hdr)throw Error('Ночной режим требует HDR WebGL2');
-const gsBytes=await bytes('imports/ground-receivers.bin.gz?v=r50physical'),hSun=new DataView(gsBytes);const sw=hSun.getUint32(4,true),shh=hSun.getUint32(8,true);
+const gsBytes=await bytes('imports/ground-receivers.bin.gz?v=r54physical'),hSun=new DataView(gsBytes);const sw=hSun.getUint32(4,true),shh=hSun.getUint32(8,true);
 const gm=hSun.getUint32(0,true),glayers=gm===0x384e5553?8:gm===0x374e5553?7:gm===0x364e5553?6:(gm===0x344e5553||gm===0x354e5553)?4:gm===0x324e5553?2:1;
 if((gm!==0x314e5553&&gm!==0x324e5553&&gm!==0x344e5553&&gm!==0x354e5553&&gm!==0x364e5553&&gm!==0x374e5553&&gm!==0x384e5553)||gsBytes.byteLength!==12+sw*shh*2*glayers)throw Error('Неверная карта солнечного диска');
 const gsTex=g.createTexture();g.bindTexture(g.TEXTURE_2D_ARRAY,gsTex);g.texImage3D(g.TEXTURE_2D_ARRAY,0,g.RG8,sw,shh,glayers,0,g.RG,g.UNSIGNED_BYTE,new Uint8Array(gsBytes,12));g.generateMipmap(g.TEXTURE_2D_ARRAY);
