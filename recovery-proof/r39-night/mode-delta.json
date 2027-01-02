@@ -1,0 +1,53 @@
+{
+  "base": "f9f78dc7e425dbc2f39d18fd8b75f06f5cc2d70a",
+  "mode": "night",
+  "inputDigest": "7f3df178de273398573c8c82c13ccb05066adae9c0cbe4eb322bec3d38ba3b62",
+  "canonicalGeometry": "3d60c67ff3d474b63bcab95a9adf7886a44f3df5a072f36063d1a4c1b13634aa",
+  "files": [
+    {
+      "path": "night/imports/irradiance.json",
+      "sha256": "6f446eb148c70e99a3c0c3aa853a2b37eefeadf76e4982facebcb0db8de1e633",
+      "bytes": 63669
+    },
+    {
+      "path": "night/imports/district-specular.bin.gz",
+      "sha256": "852fafb7851716e65071ba054d26e20e50fd9baf73367bead25057b776b5e340",
+      "bytes": 3548706
+    },
+    {
+      "path": "night/imports/contact-atlas.json",
+      "sha256": "ad1fa7ba8bfedc08ef97c9e8191d54f496ffc076ee8056c7469ce0dac8a429ca",
+      "bytes": 11793
+    },
+    {
+      "path": "night/imports/contact-atlas.bin.gz",
+      "sha256": "9b0890fdbe6999407473c6348b9e7e0a8bd65609b78a1c1656aee8c733aea796",
+      "bytes": 39350
+    },
+    {
+      "path": "night/imports/placements.json",
+      "sha256": "9c84858c64807ec6a3c34c9dec4a371f3787ffebbce7397f4cf86e2fab712482",
+      "bytes": 196089
+    },
+    {
+      "path": "night/render.js",
+      "sha256": "c7a7d6d3f57f4cdc38854791cbfc73d25cb7a5af46b92a8e62bb0438216270ab",
+      "bytes": 30265
+    },
+    {
+      "path": "night/imports-render.mjs",
+      "sha256": "f2f248a0d27ac207b032099ca1f8f539d626c0f1f3f081ff12d5f301a2c9839a",
+      "bytes": 36301
+    },
+    {
+      "path": "night/contact-atlas.mjs",
+      "sha256": "0f867df1261b888d7be217c60cd6a168b79701dc1b6c83ee8e741bed652cf5d2",
+      "bytes": 4427
+    },
+    {
+      "path": "night/town-field.mjs",
+      "sha256": "61cea4c1714ead424ad8a17000868512396d96f61f9c545a67fa6f83f0772d34",
+      "bytes": 9865
+    }
+  ]
+}
