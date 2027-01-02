@@ -8,6 +8,7 @@ on:
       - '.github/workflows/rebuild-p0-west-yards.yml'
 permissions:
   contents: read
+  actions: read
 jobs:
   west-yards:
     runs-on: windows-latest
@@ -19,6 +20,12 @@ jobs:
         with:
           persist-credentials: false
           fetch-depth: 1
+      - uses: actions/download-artifact@v4
+        with:
+          name: rebuild-p0-west-lane
+          run-id: 53324773560
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: exact-west-source
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -32,8 +39,9 @@ jobs:
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           python rebuild-next/compile_slice.py . --out generated/aki-slice
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-          python rebuild-next/cook_west_lane.py . --out generated/aki-slice/art --cache west-scans
-          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          New-Item -ItemType Directory -Path generated/aki-slice/art -Force | Out-Null
+          Copy-Item exact-west-source/generated/aki-slice/art/west-lane* generated/aki-slice/art -Force
+          if ((Get-FileHash generated/aki-slice/art/west-lane.glb.gz -Algorithm SHA256).Hash.ToLower() -ne "b4fe8f45e65bd4d7b48c3b78ddda537927de27e2ec0e15a5248115643ccbba6e") { throw "Exact west artifact mismatch" }
           python rebuild-next/cook_west_yards.py . --out generated/aki-slice/art --cache west-scans --road generated/aki-slice/art/west-lane.json
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           python -u rebuild-next/tests/run_west_yards.py

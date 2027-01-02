@@ -29,12 +29,13 @@ with sync_playwright() as p:
   route.append((center[-3][0],center[-3][2]))
   receipt['routeTargetCount']=len(route)
   t0=time.monotonic();visited=[];failure=None;commands=[]
-  def pulse(key,frames):
-   s=state();page.keyboard.down(key)
-   try:page.wait_for_function('(n)=>AkiSliceQA.state().frames>=n || !AkiSliceQA.state().playing',arg=s['frames']+frames,timeout=60000)
-   finally:page.keyboard.up(key)
-   q=state();commands.append({'key':key,'requestedFrames':frames,'actualFrames':q['frames']-s['frames'],'deltaXZ':[q['x']-s['x'],q['z']-s['z']],'deltaYaw':q['yaw']-s['yaw']})
-
+  def pulse(key,duration):
+   # Send down/up as a single real Playwright keyboard operation; previous
+   # separate wait_for_function calls held keys through several WARP frames.
+   s=state();page.keyboard.press(key,delay=duration)
+   page.wait_for_function('(n)=>AkiSliceQA.state().frames>n || !AkiSliceQA.state().playing',arg=s['frames'],timeout=60000)
+   q=state();commands.append({'key':key,'durationMs':duration,'actualFrames':q['frames']-s['frames'],'deltaXZ':[q['x']-s['x'],q['z']-s['z']],'deltaYaw':q['yaw']-s['yaw']})
+   return math.hypot(q['x']-s['x'],q['z']-s['z'])
   for i,(x,z) in enumerate(route):
    # feedback drives only ordinary key presses; no camera state writes.
    best=1e9;lastGood=time.monotonic()
@@ -45,21 +46,16 @@ with sync_playwright() as p:
     if dist<best-.06:best=dist;lastGood=time.monotonic()
     if not s['playing'] or time.monotonic()-t0>1650 or time.monotonic()-lastGood>100:
      failure={'waypoint':i,'goal':[x,z],'state':s,'distance':dist};break
-    angle=math.atan2(dx,-dz);err=(angle-s['yaw']+math.pi)%(2*math.pi)-math.pi
-    if i<=5:
-     if abs(err)>.20:pulse('ArrowRight'if err>0 else 'ArrowLeft',max(1,min(3,int(abs(err)/.18))))
-     else:pulse('w',1 if dist<1.1 or 1<=i<=5 else min(4,max(2,int(dist/0.7))))
-    else:
-     # Near each real support center, use ordinary strafe/back input
-     # instead of 180-degree turn oscillation after overshoot. Small
-     # pulses with displacement receipts make control stalls diagnosable.
-     f=dx*math.sin(s['yaw'])-dz*math.cos(s['yaw']);a=dx*math.cos(s['yaw'])+dz*math.sin(s['yaw'])
-     if dist>2.0 and abs(err)>.50:
-      pulse('ArrowRight'if err>0 else 'ArrowLeft',1 if abs(err)<1 else 2)
-     else:
-      key=('w'if f>0 else 's')if abs(f)>=abs(a)else('d'if a>0 else 'a')
-      pulse(key,max(1,min(3,int(dist/.75))))
-
+    # Keep ordinary spawn yaw; choose normal WASD input in camera axes.
+    # Never rotate 180 deg for a small correction. A press may land across
+    # zero frames on software raster, so grow duration only after a no-op.
+    f=dx*math.sin(s['yaw'])-dz*math.cos(s['yaw']);a=dx*math.cos(s['yaw'])+dz*math.sin(s['yaw'])
+    key=('w'if f>0 else 's')if abs(f)>=abs(a)else('d'if a>0 else 'a')
+    major=max(abs(f),abs(a))
+    duration=700 if major>4 else 420 if major>2 else 220 if major>.85 else 90
+    if commands and commands[-1]['key']==key and math.hypot(*commands[-1]['deltaXZ'])<.015:
+     duration=min(550,max(duration,commands[-1]['durationMs']+90))
+    pulse(key,duration)
    visited.append({'index':i,'goal':[x,z],'state':state(),'reached':failure is None})
    if i in [5,8,11,15,len(route)-1]:page.locator('#world').screenshot(path=str(out/f'walk-{i}.png'),timeout=90000)
    if failure:break

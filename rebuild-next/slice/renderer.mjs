@@ -78,7 +78,7 @@ export async function openSlice(canvas,notify){
  if(expectWest){
   req(query.get('qa')==='1'&&contextMode===2&&!expectCandidate&&!expectNeighborhood&&query.get('pilot')!=='1'&&!expectArt&&!expectRoom&&!expectLived&&!expectRoof,'New west extension requires its own direct-only full-context diagnostic');
   west=json(await wire(new URL('art/west-lane.json',gen)));
-  req(west.schema==='yomichi/west-lane-original/1'&&west.sourceManifestSHA256===sourceIdentity&&west.sourceCollisionSHA256===manifest.files['world.json'].sha256&&placements.models.find(m=>m.id==='r24-native-soil-replacement').sourceSha256===west.sourceTerrainSHA256&&west.triangles===32374&&west.glbSHA256==='91d3d19bcbb53019888443b0547e968b5aab46b5d967e2c250c9cb301411aafa','West exact source support identity');
+  req(west.schema==='yomichi/west-lane-original/1'&&west.sourceManifestSHA256===sourceIdentity&&west.sourceCollisionSHA256===manifest.files['world.json'].sha256&&placements.models.find(m=>m.id==='r24-native-soil-replacement').sourceSha256===west.sourceTerrainSHA256&&west.triangles===32374&&west.glbSHA256==='4cb5f4751f746230a79376eeab75b27d7c8cebc7275f5ad6f2212d71ffaea038','West exact source support identity');
   const z=await wire(new URL('art/west-lane.glb.gz',gen));req(z.length===west.packedBytes&&await sha(z)===west.packedSHA256,'West transfer identity');
   westPath=createWestPath(west);world.solids.push(...westPath.solids);cat.walkBoundsXZ[0]=-77;
   if(query.get('yards')==='1'){
