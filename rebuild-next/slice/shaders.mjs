@@ -7,6 +7,9 @@ const pbr=dielectricGLSL+`
 uniform mat4 lightVP;uniform vec3 eye,sunDir,sunE,skySH[9];uniform sampler2D shadowMap;uniform float shadowRes,exposure;uniform int depthPass,shadowMode,pilotEnabled,leafOptics,coverageAA;uniform highp sampler3D pilotVolume;uniform vec3 pilotOrigin,pilotDim;uniform float pilotStep;
 #ifdef CANDIDATE_LIGHT
 uniform int candidateMode,hdrMode;
+#ifdef NEIGHBORHOOD_LIGHT
+uniform int indoorRangeDiagnostic;
+#endif
 uniform vec2 measuredThin;uniform vec3 exactGlass;
 uniform highp sampler3D roomVolume;
 uniform highp usampler3D outerSelection,roomSelection;
@@ -104,7 +107,7 @@ vec3 measuredDiffuse(vec3 p,vec3 n,vec3 geometricN,vec3 sky){
  vec3 pos=p+geometricN*.04;int rid=roomIndex(pos);bool inside=rid>0;vec3 q=fieldCoord(pos,rid);
  if(!inside&&(any(lessThan(q,vec3(0.)))||any(greaterThan(q,vec3(36.,8.,72.)))))return sky;
 #ifdef NEIGHBORHOOD_LIGHT
- if(inside)return rangeCheckedIndoor(pos,n,q,rid);
+ if(inside&&indoorRangeDiagnostic==1)return rangeCheckedIndoor(pos,n,q,rid);
 #endif
  vec4 a=candidateBand(q,rid,0.),b=candidateBand(q,rid,1.),c=candidateBand(q,rid,2.),d=candidateBand(q,rid,3.),e=candidateBand(q,rid,4.),f=candidateBand(q,rid,5.),g=candidateBand(q,rid,6.);
  float x=n.x,y=n.y,z=n.z,weight=clamp(g.w,0.,1.);
