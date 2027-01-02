@@ -1,0 +1,18 @@
+[
+  {
+    "asset": "raw_plank_wall",
+    "rotatedNormalSHA256": "be8062bb32cde0b99d931e4b3379ef79e210cc6252adba8ce0bfb65ca46ccde1",
+    "meanAbsoluteChannelError": 1.8809127807617188,
+    "p95ChannelError": 5.0,
+    "maxChannelError": 23,
+    "orientation": "new(+U,+V)=(old +V,old -U), unflipped texture runtime"
+  },
+  {
+    "asset": "weathered_brown_planks",
+    "rotatedNormalSHA256": "e3343e71220ddd0935b0ea2602df8522173160f10243ff9787c4d7ffafad8cb2",
+    "meanAbsoluteChannelError": 1.3252086639404297,
+    "p95ChannelError": 4.0,
+    "maxChannelError": 15,
+    "orientation": "new(+U,+V)=(old +V,old -U), unflipped texture runtime"
+  }
+]
