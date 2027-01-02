@@ -1,0 +1,12 @@
+{
+  "candidate": "cebd4ae24a0d24343a5768915f26d430b4d7d028",
+  "startupRun": 53220685031,
+  "startupJobs": [
+    164810323172,
+    164810322934,
+    164810323275
+  ],
+  "enduranceRun": 53220685030,
+  "enduranceJob": 164810322988,
+  "status": "pending, local final matched physical day 9 views PASS, final ordinary three-mode still running"
+}
