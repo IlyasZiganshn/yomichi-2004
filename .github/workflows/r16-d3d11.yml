@@ -1,4 +1,4 @@
-name: R28 Japanese residential roofs and eaves D3D11 startup
+name: R29 corrected all-mode physical atlas D3D11 startup
 on:
   push:
     branches: ['qa/r16-d3d11']
@@ -14,13 +14,13 @@ jobs:
       matrix:
         include:
           - label: day
-            ref: b1dcec6830050b4bfd18e1dd1d90ef2a6eaf2c54
+            ref: 124a4941d14341ab8924cf977ef1945f537c7f53
             mode: ''
           - label: evening
-            ref: b1dcec6830050b4bfd18e1dd1d90ef2a6eaf2c54
+            ref: 124a4941d14341ab8924cf977ef1945f537c7f53
             mode: evening/
           - label: night
-            ref: b1dcec6830050b4bfd18e1dd1d90ef2a6eaf2c54
+            ref: 124a4941d14341ab8924cf977ef1945f537c7f53
             mode: night/
     steps:
       - name: Preserve exact published bytes on Windows
