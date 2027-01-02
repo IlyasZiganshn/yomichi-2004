@@ -1,4 +1,4 @@
-name: R29 physical facade irradiance production evening and night
+name: R34 exact new source facade irradiance and adaptive outlier validation
 on:
   push:
     branches: [qa/r29-surface-modes]
@@ -10,61 +10,81 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        mode: [evening, night]
+        mode: [day, evening, night]
     runs-on: ubuntu-24.04
-    timeout-minutes: 60
+    timeout-minutes: 120
     env:
       OPENBLAS_NUM_THREADS: '1'
       MODE: ${{ matrix.mode }}
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: cd5950a95268c269bfa25776fed371cac3ecbacd
-          path: r28-architecture
+          ref: 4ea28b9c38a76ccc3008835aa05220f56a45d4b0
+          path: r34-diagnostic
           fetch-depth: 1
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Exact source and receiver proof
-        shell: bash
+      - name: Restore source-exact tracing and R34 receiver jobs
         run: |
           set -euo pipefail
-          base=https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/7ae528de4eafa95537f8b8fc007102d706e15cdb/recovered
-          curl -fLsS "$base/frontage-r28/R28-reproducible-bake-tools-v2.tar.gz" -o tools.tar.gz
+          curl -fLsS https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/7ae528de4eafa95537f8b8fc007102d706e15cdb/recovered/frontage-r28/R28-reproducible-bake-tools-v2.tar.gz -o tools.tar.gz
           echo 'bce549c76d5b20fa857d2c4f6532e9c2f49921d9369a578158c1e9ca684e6b27  tools.tar.gz' | sha256sum -c -
           tar xzf tools.tar.gz
-          curl -fLsS "$base/surface-r29/R29-exact-day-jobs.tar.gz" -o jobs.tar.gz
-          echo '2dd177006dfdde3a4d4ae3fe5279c323a8253fb555ec6257f837d3c18047abe9  jobs.tar.gz' | sha256sum -c -
+          base=https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/b197ca9aa91c031dd640a473453b410120574645/recovered/surface-r34
+          curl -fLsS "$base/R34-chart-exact-jobs-and-uv-source.tar.gz" -o jobs.tar.gz
+          echo '5daba4b14d2e8576c06d9e0d2f35914bf81401fdd3807ea0bb4f29f27360a7ba  jobs.tar.gz' | sha256sum -c -
           tar xzf jobs.tar.gz
-          curl -fLsS "https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/$GITHUB_SHA/recovered/surface-r29/render-production-modes.py" -o surface-r29/render-production-modes.py
-          echo '125a152f7339eefce8ea8d7ea9a2c584ad73734709face44359e617829ba6b35  surface-r29/render-production-modes.py' | sha256sum -c -
+          curl -fLsS "$base/R34-chart-production-and-targeted-refinement.tar.gz" -o adaptive.tar.gz
+          echo 'ba9d31648cf5efcba0f06caa784eb31957a9a5b4a6a323256c41fdea1b58cd0c  adaptive.tar.gz' | sha256sum -c -
+          tar xzf adaptive.tar.gz
           python -m pip install numpy scipy pillow
           g++ -O3 -std=c++17 -pthread r28-bake-tools/src/authoring/kitahashi/contact-atlas/chart_samples.cpp -o r28-bake-tools/chart-samples
-          python -u r28-bake-tools/production.py r28-architecture "$MODE" "r28-bake/$MODE" --threads 4 --spp 64 --pack-only
-          python - <<'PY'
-          import json
-          import os
-          q=json.load(open('r28-bake/'+os.environ['MODE']+'/capture-input.json'));p=json.load(open('surface-r29/DAY-RECEIVER-PROOF.json'))
-          assert q['triangles']==4467831
-          assert p['receiverCount']==136239
-          PY
-      - name: Actual higher-sample physical irradiance and independent witnesses
-        shell: bash
-        run: python -u surface-r29/render-production-modes.py 4 "$MODE"
-      - name: Save separate atlas and proof only
-        shell: bash
+          python -u r28-bake-tools/production.py r34-diagnostic "$MODE" "r34-bake/$MODE" --threads 4 --spp 64 --pack-only
+      - name: Initial high-sample source physical facade atlas
+        run: python -u surface-r34/render-production.py 4 "$MODE"
+      - name: Independent targeted physically bright and high variance witnesses
+        run: python -u surface-r34/outlier-witness.py "$MODE"
+      - name: Day and sunset physical adaptive re-trace (not a spatial filter)
+        if: matrix.mode != 'night'
+        run: python -u surface-r34/refine-targeted.py "$MODE"
+      - name: Night independent variance measurements on every source receiver plus heldout
+        if: matrix.mode == 'night'
         run: |
           set -euo pipefail
-          mkdir -p r28-architecture/recovery-proof/r29-$MODE
-          cp surface-r29/production-$MODE/* r28-architecture/recovery-proof/r29-$MODE/
-          git -C r28-architecture config user.name 'Yomichi physical QA'
-          git -C r28-architecture config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git -C r28-architecture add -- recovery-proof/r29-$MODE
-          git -C r28-architecture commit -m "R29 independent physical exterior atlas $MODE, not installed"
-          git -C r28-architecture push origin "HEAD:refs/heads/recovery/r29-$MODE-surface-$GITHUB_RUN_ID"
+          mkdir -p surface-r34/night-variance
+          cap=r34-bake/night;exe=r28-bake-tools/chart-samples
+          for salt in 771233 771241; do "$exe" ray "$cap" surface-r34/day-front.jobs "surface-r34/night-variance/$salt.raw" 128 4 "$salt" "$cap/moving-native-triangles.txt"; done
+          for salt in 993173 993181; do "$exe" ray "$cap" surface-r34/day-holdout-ray.jobs "surface-r34/night-variance/independent496-$salt.raw" 1024 4 "$salt" "$cap/moving-native-triangles.txt"; done
+          python - <<'PY'
+          from pathlib import Path
+          import json,gzip,hashlib,numpy as np
+          p=Path('surface-r34/night-variance');rows=[]
+          for s in [771233,771241]:
+           f=p/(str(s)+'.raw');b=f.read_bytes();a=np.frombuffer(b,'<f4').reshape(-1,4);assert len(a)==136239 and np.isfinite(a).all() and np.all(a>=0) and np.all(a[:,3]==1)
+           z=gzip.compress(b,6,mtime=0);(p/(str(s)+'.raw.gz')).write_bytes(z);f.unlink();rows.append({'salt':s,'spp':128,'receivers':len(a),'rawHash':hashlib.sha256(b).hexdigest(),'sha256':hashlib.sha256(z).hexdigest()})
+          q=json.load(open('r34-bake/night/capture-input.json'));(p/'proof.json').write_text(json.dumps({'sourceInputDigest':q['inputDigest'],'canonicalGeometry':q['canonicalGeometry'],'rows':rows,'scope':'Independent actual source estimators; no nighttime release acceptance yet.'},indent=2))
+          PY
+      - name: Preserve physical outputs and independent proof only
+        if: always()
+        run: |
+          set -euo pipefail
+          p="surface-r34/production-$MODE"
+          if [[ ! -f "$p/new-front-atlas.json" ]]; then exit 0; fi
+          o="r34-diagnostic/recovery-proof/r34-chart-$MODE";mkdir -p "$o"
+          cp "$p/"new-front-atlas* "$o/"
+          if [[ -f "surface-r34/R34-${MODE^^}-OUTLIER-WITNESSES.json" ]]; then cp "surface-r34/R34-${MODE^^}-OUTLIER-WITNESSES.json" "$o/"; fi
+          if [[ -f "surface-r34/production-$MODE-refined/new-front-atlas.json" ]]; then mkdir -p "$o/refined";cp "surface-r34/production-$MODE-refined/"new-front-atlas* "surface-r34/production-$MODE-refined/R34-ADAPTIVE-PROOF.json" "$o/refined/";fi
+          if [[ "$MODE" = night ]] && [[ -f surface-r34/night-variance/proof.json ]];then cp -r surface-r34/night-variance "$o/variance";fi
+          cp "r34-bake/$MODE/capture-input.json" "$o/"
+          git -C r34-diagnostic config user.name 'Yomichi physical QA'
+          git -C r34-diagnostic config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git -C r34-diagnostic add -- "recovery-proof/r34-chart-$MODE"
+          git -C r34-diagnostic commit -m "R34 actual $MODE new facade source irradiance and adaptive evidence, not deployed"
+          git -C r34-diagnostic push origin "HEAD:refs/heads/recovery/r34-chart-$MODE-$GITHUB_RUN_ID"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: r29-${{ matrix.mode }}-surface
-          path: surface-r29/production-${{ matrix.mode }}/
+          name: r34-chart-${{ matrix.mode }}
+          path: r34-diagnostic/recovery-proof/r34-chart-${{ matrix.mode }}/
           if-no-files-found: warn
