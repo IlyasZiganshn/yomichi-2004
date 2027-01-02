@@ -1,0 +1,32 @@
+name: P0 GPU material ABI diagnostic (software runner, not game QA)
+on:
+  push:
+    branches: [next/rebuild-work-20270102]
+    paths:
+      - 'rebuild-next/**'
+      - '.github/workflows/rebuild-p0-shader-contract.yml'
+permissions:
+  contents: read
+jobs:
+  material-contract:
+    runs-on: windows-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: rebuild-next
+          filter: blob:none
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - shell: pwsh
+        run: |
+          python -m pip install playwright
+          python -m playwright install chromium
+          python -u rebuild-next/tests/run_gpu_contract.py
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rebuild-p0-gpu-contract
+          path: gpu-contract-receipt

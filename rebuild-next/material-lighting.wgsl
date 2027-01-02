@@ -18,7 +18,7 @@ fn pbr_brdf(base_color: vec3f, metallic: f32, roughness: f32, n: vec3f, v: vec3f
     let r = clamp(roughness, 0.045, 1.0);
     let a = r * r;
     let a2 = a * a;
-    let d = 1.0 + (a2 - 1.0) * nh * nh;
+    let d = (1.0 - nh * nh) + a2 * nh * nh;
     let D = a2 / (PI * d * d);
     let vis = 0.5 / max(1e-10, nl * sqrt(nv * nv * (1.0 - a2) + a2) + nv * sqrt(nl * nl * (1.0 - a2) + a2));
     let f0 = mix(vec3f(clamp(dielectric_f0, 0.0, 1.0)), clamp(base_color, vec3f(0.0), vec3f(1.0)), metal);
