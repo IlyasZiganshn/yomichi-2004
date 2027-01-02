@@ -1,0 +1,20 @@
+{
+  "mode": "evening",
+  "localSourceInputDigest": "3b28550b6a9a7f23ee41fc6debb7d594bcb706c259b0fba4b58d0b83f49bc7fd",
+  "independentOriginalSourceInputDigest": "31d607806142f15d8b0ae99dc80bf47879c982251f0104faf9ab2f11a2350ebb",
+  "canonicalGeometryExact": true,
+  "validityMaskExact": true,
+  "localAcceptedCharts": 31,
+  "remoteAcceptedCharts": 31,
+  "channelsTotal": 408717,
+  "channelsExact": 408713,
+  "channelsDifferent": 4,
+  "maxAbsLinearIrradiance": 6.103515625e-05,
+  "maxRelativeLuminanceAgainstFloor035": 0.0007043340970184765,
+  "localSHA256": "a869282fc3a3bf831a582fbadb805ab93f21ed799baecc7c117175494a6d53b3",
+  "remoteSHA256": "20d7b59f703071b778d0bcf4d025c829b38b9ce5f9dc91c11500dbd8ea886cb2",
+  "remoteBranch": "e8ea32e745de2e0dbcc51957879e85373221f9d7",
+  "repeatRemoteBranch": "5b75e7eafb3444d03fe382a9df86f87d4ea8abd7",
+  "nightRemoteExact": true,
+  "interpretation": "Independent exact original source versus public-repacked input differed in four of 408717 float16 color components, at most 6.11e-5 irradiance and 0.071% luminance relative to holdout floor. Physical result independently corroborated, not incorrectly called byte exact."
+}

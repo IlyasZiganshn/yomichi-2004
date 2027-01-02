@@ -1,0 +1,18 @@
+{
+  "candidate": "124a4941d14341ab8924cf977ef1945f537c7f53",
+  "supersededInitialCandidate": "b1dcec6830050b4bfd18e1dd1d90ef2a6eaf2c54",
+  "rootManifestSHA256": "44fbcc49b50d28a408c52214322d520ca8d8e75b0fa02deaaac323ee9d2c8f43",
+  "changedPaths": 30,
+  "parentLive": "cebd4ae24a0d24343a5768915f26d430b4d7d028",
+  "initialStartupFailure": {
+    "run": 53223809833,
+    "jobs": [
+      164820520166,
+      164820520411
+    ],
+    "reason": "Day renderer copied into nested modes; incorrect ./edge-light-coeff.mjs path returned 404; also would lose evening aerial perspective and night unlit scale. Fixed by source-mode-specific patch, no physical ray changes."
+  },
+  "correctedQACommit": "fac9ea39958558fe06d2db9b0a3bf4ea0e70a995",
+  "status": "unpublished pending corrected QA",
+  "physicalProof": "All mode 31/31; daylight 7 matched actual frames, 3 controls byte exact; evening 4 of 408717 independent channels difference max 6.1e-5; night independently exact."
+}

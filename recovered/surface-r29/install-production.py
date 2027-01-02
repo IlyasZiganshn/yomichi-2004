@@ -17,7 +17,15 @@ raw=A.tobytes();z=gzip.compress(raw,6,mtime=0);(rd/'imports/contact-atlas.bin.gz
 out={'mode':mode,'parentLegacyPhysicsInputDigest':old['inputDigest'],'physicalCanonicalGeometry':old['canonicalGeometry'],'modeReceiverPhysicalInputDigest':new['sourceInputDigest'],'publicParentRepackInputDigest':parentPack,'metadataAdaptedInputDigest':adaptPack,'sourcePhysicalArraysExact':True,'legacyAtlasRawSHA256':old['rawHash'],'legacyAtlasSize':[512,214],'legacyBytesRetainedExact':True,'physicalNewReceivers':136239,'newSourceAtlasSHA256':new['sha256'],'newSourceAtlasRawSHA256':new['rawHash'],'acceptedCharts':new['acceptedCharts'],'independentChartWitnesses':sum(q['samples']for q in new['rows']),'totalNewPhysicalRays':sum(q['rays']for q in new['evidence']),'combinedSHA256':h(z),'combinedRawHash':h(raw),'combinedValidTexels':int(np.count_nonzero(A[...,3])),'scope':'Exact mode-specific physical irradiance on unchanged packed triangles/materials, then UV-only adaptation. Existing legacy atlas coordinates/bytes exactly preserved. New exterior front-side only; unmeasured sides remain invalid and use existing physical SH. No global exposure change.'}
 p=D/('R29-'+mode.upper()+'-INSTALL-PROOF.json');p.write_text(json.dumps(out,indent=2));old.update(width=1024,height=1024,legacyAtlasSize=[512,214],entries=old['entries']+uv['entries'],sha256=h(z),rawHash=h(raw),validTexels=int(np.count_nonzero(A[...,3])),chartReceiptSHA256=h(p.read_bytes()),physicalParentInputDigest=i['inputDigest'],physicalNewReceiverInputDigest=new['sourceInputDigest'],physicalNewReceiverAtlasSHA256=new['sha256'])
 (rd/'imports/contact-atlas.json').write_text(json.dumps(old,separators=(',',':'))+'\n');doc['contactAtlas']['sha256']=h((rd/'imports/contact-atlas.json').read_bytes());(rd/'imports/placements.json').write_text(json.dumps(doc,separators=(',',':'),ensure_ascii=False)+'\n')
-for f in ['contact-atlas.mjs','imports-render.mjs']:shutil.copyfile(D/'runtime-draft'/f,rd/f)
+shutil.copyfile(D/'runtime-draft/contact-atlas.mjs',rd/'contact-atlas.mjs')
+# Preserve the original mode-specific renderer import path, sunset aerial perspective, and night unlit luminance.
+f=Path('r28-architecture')/(''if mode=='day' else mode)/'imports-render.mjs';s=f.read_text()
+needle='uniform highp sampler2DArray iContactAtlas;';assert s.count(needle)==1;s=s.replace(needle,needle+'uniform vec2 iChartLegacyScale,iChartLegacyClamp;')
+needle='baked=textureLod(iContactAtlas,vec3(iChartUV,gl_FrontFacing?0.:1.),0.);';assert s.count(needle)==1;s=s.replace(needle,'{vec2 chartCoord=iChartEnabled>1.5?iChartUV:clamp(iChartUV,iChartLegacyClamp,vec2(1.)-iChartLegacyClamp)*iChartLegacyScale;baked=textureLod(iContactAtlas,vec3(chartCoord,gl_FrontFacing?0.:1.),0.);}')
+if mode=='evening':assert 'aerialPerspectiveGLSL' in s and 'yLocalAir' in s
+if mode=='night':assert 'C.rgb*256.000000000000' in s
+if mode!='day':assert "from '../edge-light-coeff.mjs'" in s
+(rd/'imports-render.mjs').write_text(s)
 for f in ['index.html','main.js','render.js','imports-render.mjs','contact-atlas.mjs']:
  p=rd/f;s=p.read_text()
  for name in ['main.js','render.js','imports-render.mjs','contact-atlas.mjs','placements.json']:s=re.sub(re.escape(name)+r'\?v=[\w-]+',name+'?v=r29production',s)
