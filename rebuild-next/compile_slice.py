@@ -30,6 +30,15 @@ def main():
     placements=json.loads(exact('imports/placements.json'));catalog=compile_catalog(a.root,manifest,placements)
     items=[i for i in catalog['instances'] if overlaps(i['bounds'],BOUND) and i['model'] not in MODEL_IDS]
     mids={i['model'] for i in items};pfields={k:catalog['models'][k] for k in sorted(mids)}
+    # Real source context, never invented skyline or fog mask. Source runtime
+    # opts into reused models first, and separately into full distant context.
+    outer=[i for i in catalog['instances']if not overlaps(i['bounds'],BOUND)and i['model'] not in MODEL_IDS]
+    reused=[i for i in outer if i['model'] in mids];fresh=[i for i in outer if i['model'] not in mids]
+    outerids={i['model'] for i in fresh}
+    pack=lambda rows:[{'ordinal':i['legacyInstanceIndex'],'model':i['model'],'bounds':i['bounds'],'id':i['id']}for i in rows]
+    require(len(reused)==557 and len(fresh)==236 and len(outerids)==44,'Frozen source context identity drift')
+    context={'schema':'yomichi/aki-source-context/1','reusedInstances':pack(reused),'freshInstances':pack(fresh),'freshModels':{k:catalog['models'][k]for k in sorted(outerids)},'reusedTriangles':sum(catalog['models'][i['model']]['triangles']for i in reused),'freshTriangles':sum(catalog['models'][i['model']]['triangles']for i in fresh)}
+
     sky=gzip.decompress(exact('sky-angular.bin.gz'));require(len(sky)==48*96*8,'Unexpected sky grid')
     a.out.mkdir(parents=True,exist_ok=True)
     # Cook exact terrain here; far DEM uses coarse 96m cells, soil 24m.
@@ -46,7 +55,7 @@ def main():
        'scope':'Development corridor, direct solar shadow and unoccluded source sky SH, no GI, not release',
        'boundsXZ':BOUND,'walkBoundsXZ':[-12,-39.5,12,18],'initialEye':[-.28,1.605,14.15],
        'models':pfields,'instances':[{'ordinal':i['legacyInstanceIndex'],'model':i['model'],'bounds':i['bounds'],'id':i['id']}for i in items],
-       'terrain':terra,'skyIrradianceSH':sky_irradiance_sh(sky),'skyAngularRawSHA256':digest(sky),'profileSHA256':digest(exact('lighting-profile.json'))}
+       'context':context,'terrain':terra,'skyIrradianceSH':sky_irradiance_sh(sky),'skyAngularRawSHA256':digest(sky),'profileSHA256':digest(exact('lighting-profile.json'))}
     (a.out/'slice.json').write_bytes(canonical(d)+b'\n')
     print(json.dumps({'models':len(mids),'instances':len(items),'triangles':sum(catalog['models'][i['model']]['triangles']for i in items),'catalogSHA256':digest((a.out/'slice.json').read_bytes()),'scope':d['scope']},indent=2))
 if __name__=='__main__':main()
