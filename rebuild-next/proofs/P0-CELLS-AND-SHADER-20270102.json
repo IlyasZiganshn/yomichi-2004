@@ -108,7 +108,16 @@
   },
   "testCount": {
     "python": 18,
-    "node": 19
+    "node": 20
   },
-  "runtimeApproved": false
+  "runtimeApproved": false,
+  "collision": {
+    "sourceSHA256": "6baae85a127603a0cccb40ec5b521676adfdd0c4df4466a228fbdd577b255928",
+    "sourceBoxes": 762,
+    "activeBoxes": 737,
+    "cells": 137,
+    "queries": 40574,
+    "equivalent": true,
+    "scope": "static legacy AABB only, not support, fences, crossing or gameplay"
+  }
 }
