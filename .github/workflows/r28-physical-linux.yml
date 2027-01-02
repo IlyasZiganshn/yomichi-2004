@@ -1,4 +1,4 @@
-name: R28 measured architecture physical daylight evening night and sunlight
+name: R34 combined measured source physical daylight evening night and sunlight
 on:
   push:
     branches: [qa/r28-physical-linux]
@@ -7,7 +7,7 @@ permissions:
   contents: write
 env:
   OPENBLAS_NUM_THREADS: '1'
-  SOURCE: cd5950a95268c269bfa25776fed371cac3ecbacd
+  SOURCE: 4ea28b9c38a76ccc3008835aa05220f56a45d4b0
 jobs:
   physical:
     name: Physical ${{ matrix.mode }}
@@ -16,13 +16,13 @@ jobs:
       matrix:
         mode: [day, evening, night]
     runs-on: ubuntu-24.04
-    timeout-minutes: 45
+    timeout-minutes: 90
     env:
       MODE: ${{ matrix.mode }}
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: cd5950a95268c269bfa25776fed371cac3ecbacd
+          ref: 4ea28b9c38a76ccc3008835aa05220f56a45d4b0
           path: r28-architecture
           fetch-depth: 1
       - uses: actions/setup-python@v5
@@ -42,19 +42,10 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          python -u r28-bake-tools/production.py r28-architecture "$MODE" "r28-bake/$MODE" --threads 4 --spp 64 --points-reference r25-bake/day/points-receipt.json | tee "r28-bake/$MODE-trace.log"
-          python -u r28-bake-tools/contact_rebake.py r28-architecture "$MODE" "r28-bake/$MODE" "r28-bake/contact-$MODE" --threads 4 --spp 128 | tee "r28-bake/$MODE-contact.log"
+          python -u r28-bake-tools/production.py r28-architecture "$MODE" "r28-bake/$MODE" --threads 4 --spp 128 --points-reference r25-bake/day/points-receipt.json | tee "r28-bake/$MODE-trace.log"
+          python -u r28-bake-tools/contact_rebake.py r28-architecture "$MODE" "r28-bake/$MODE" "r28-bake/contact-$MODE" --threads 4 --spp 256 | tee "r28-bake/$MODE-contact.log"
           python r28-bake-tools/install_manifest.py r28-architecture "$MODE" "r28-bake/$MODE" "r28-bake/contact-$MODE" "r28-bake/$MODE-install.json"
           python frontage-r28/install-gi.py "$MODE"
-      - name: Verify sky display metadata for night
-        if: matrix.mode == 'night'
-        shell: bash
-        run: |
-          set -euo pipefail
-          mkdir -p r25-meadow/night
-          p=https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/c9b91696458b7a91a01a6283a5f51f06c8e575a3/night
-          for f in lighting-profile.json sky-angular.bin.gz sky-display.bin.gz night-sky-cube.bin.gz sky-radiance.json; do curl -fLsS "$p/$f" -o "r25-meadow/night/$f"; done
-          python frontage-r28/rebind-night.py
       - name: Save physical results to unique recovery branch only
         shell: bash
         run: |
@@ -64,16 +55,14 @@ jobs:
           from pathlib import Path
           m=os.environ['MODE'];r=Path('r28-architecture');d=Path('r28-bake');root=r/(''if m=='day'else m)
           installed=json.load(open(d/(m+'-installed.json')));p=json.load(open(d/m/'capture-input.json'));q=json.load(open(d/m/'points-receipt.json'));c=json.load(open(root/'imports/contact-atlas.json'));i=json.load(open(root/'imports/irradiance.json'))
-          assert p['triangles']==4467831 and len(q['positions'])==236 and not q['relocations']
+          assert p['triangles']==4475223 and len(q['positions'])==236 and not q['relocations']
           assert p['inputDigest']==installed['newPhysicalInputDigest']==i['inputDigest']==c['inputDigest']
-          if m=='day':assert p['canonicalGeometry']=='59140a7c484f1df7d9ee322add3e220d7eeb3e790de27d2e98c362cf988454e9'
+          if m=='day':assert p['canonicalGeometry']=='1ff7f3d8c359adaedbe7c7366fda34ef1ef92193374566fd7065b116af09a0aa'
           assert c['validTexels']>(1000 if m=='day' else 10000)
           names=['imports/irradiance.json','imports/district-specular.bin.gz','imports/contact-atlas.json','imports/contact-atlas.bin.gz','imports/placements.json','render.js','imports-render.mjs','contact-atlas.mjs','town-field.mjs']
-          if m=='night':names+=['night-sky-cube.json','night-sky-cube.mjs','optical-module.js']
-          out=r/'recovery-proof'/('r28-'+m);out.mkdir(parents=True,exist_ok=True)
+          out=r/'recovery-proof'/('r34-'+m);out.mkdir(parents=True,exist_ok=True)
           for f in [d/(m+'-installed.json'),d/(m+'-install.json'),d/m/'capture-input.json',d/m/'capture-report.json',d/m/'points-receipt.json',d/m/'probe-install-manifest.json',d/('contact-'+m)/'chart-reconstruction-receipt.json',d/('contact-'+m)/'independent-evidence.json',d/('contact-'+m)/'seam-receipt.json']:
             shutil.copyfile(f,out/f.name)
-          if m=='night':shutil.copyfile(d/'night-sky-rebind.json',out/'night-sky-rebind.json')
           files=[]
           for n in names:
             f=root/n;b=f.read_bytes();files.append({'path':str(f.relative_to(r)),'sha256':hashlib.sha256(b).hexdigest(),'bytes':len(b)})
@@ -86,22 +75,22 @@ jobs:
           PY
           git -C r28-architecture config user.name 'Yomichi physical QA'
           git -C r28-architecture config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git -C r28-architecture commit -m "R28 actual $MODE source transport and contact witnesses, not deployed"
-          git -C r28-architecture push origin "HEAD:refs/heads/recovery/r28-physical-$MODE-$GITHUB_RUN_ID"
+          git -C r28-architecture commit -m "R34 actual $MODE source transport and contact witnesses, not deployed"
+          git -C r28-architecture push origin "HEAD:refs/heads/recovery/r34-physical-$MODE-$GITHUB_RUN_ID"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: r28-physical-${{ matrix.mode }}
+          name: r34-physical-${{ matrix.mode }}
           path: r28-output/
           if-no-files-found: warn
   direct:
     name: Finite direct day and evening solar source
     runs-on: ubuntu-24.04
-    timeout-minutes: 35
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: cd5950a95268c269bfa25776fed371cac3ecbacd
+          ref: 4ea28b9c38a76ccc3008835aa05220f56a45d4b0
           path: r28-architecture
           fetch-depth: 1
       - uses: actions/setup-python@v5
@@ -136,7 +125,7 @@ jobs:
           python - <<'PY'
           import os,json,hashlib,shutil,subprocess
           from pathlib import Path
-          r=Path('r28-architecture');out=r/'recovery-proof'/'r28-direct';out.mkdir(parents=True,exist_ok=True);files=[]
+          r=Path('r28-architecture');out=r/'recovery-proof'/'r34-direct';out.mkdir(parents=True,exist_ok=True);files=[]
           for m in ['day','evening']:
             p=Path('r28-bake/direct-'+m);root=r/(''if m=='day'else m)/'imports';d=json.load(open(p/'mixed-ground-report.json'))
             assert d['productionABI'] and d['lightingProfile']['kind']==m and hashlib.sha256((p/'ground-receivers.bin.gz').read_bytes()).hexdigest()==d['installedAtlasSHA256']
@@ -152,11 +141,11 @@ jobs:
           PY
           git -C r28-architecture config user.name 'Yomichi physical QA'
           git -C r28-architecture config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git -C r28-architecture commit -m "R28 actual source finite solar day and evening, not deployed"
-          git -C r28-architecture push origin "HEAD:refs/heads/recovery/r28-direct-$GITHUB_RUN_ID"
+          git -C r28-architecture commit -m "R34 actual source finite solar day and evening, not deployed"
+          git -C r28-architecture push origin "HEAD:refs/heads/recovery/r34-direct-$GITHUB_RUN_ID"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: r28-direct
+          name: r34-direct
           path: r28-output/
           if-no-files-found: warn
