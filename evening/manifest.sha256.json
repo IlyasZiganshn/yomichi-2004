@@ -1,5 +1,5 @@
 {
-  "build": "Yomichi 2004 R62 exact all-mode source draft, source rooted foliage and coherent garden frontages; physical fields deliberately stale",
+  "build": "Yomichi 2004 R63 exact all-mode source draft, source mature grouped ferns plus coherent garden frontages; physical fields deliberately stale",
   "entry": "index.html",
   "files": {
     ".nojekyll": {
@@ -7,8 +7,8 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "CREDITS.txt": {
-      "bytes": 20481,
-      "sha256": "ab0a719b86f02964a567f05aeef626c03e72ec88d52bf173c448426c930a3022"
+      "bytes": 21104,
+      "sha256": "2d494ddacc8876e7e3f41ec85452ca332e01f4465d955f647a1835c951dd7332"
     },
     "R61-SOURCE-DIAGNOSTIC.txt": {
       "bytes": 249,
@@ -17,6 +17,10 @@
     "R62-SOURCE-DIAGNOSTIC.txt": {
       "bytes": 278,
       "sha256": "39d6b5fa23ce472232de2560b49b18c32485f1272079d68ce36d9b86b5a61a21"
+    },
+    "R63-SOURCE-DIAGNOSTIC.txt": {
+      "bytes": 285,
+      "sha256": "bf17e7a7525fe4433cb57810068101961ff1e11efa13b7561746f8bc0994d294"
     },
     "SKY-SOURCES.md": {
       "bytes": 5679,
@@ -1199,8 +1203,8 @@
       "sha256": "7e1cd7c3254bd2d40c89db37c2e923089ff272879f6d3ceffabf4bfaf1eb3490"
     },
     "imports/placements.json": {
-      "bytes": 393282,
-      "sha256": "68ed367ebbd6a6d49628eb42b1824316f8687ab47b319c689810f36e5773937a"
+      "bytes": 408798,
+      "sha256": "807b9fc997367fa02297607aaddf43be603baa27fae8f8b163fbfebd93522466"
     },
     "imports/texture-fallback/03579cbecf3f11b1b2050d109301e64345d5dc3c71caebe22e71698ea152cc05.bin": {
       "bytes": 4181085,
@@ -2633,6 +2637,10 @@
       "imports/nature/r62-authentic-frontage-shrubs.glb.gz": {
         "bytes": 5377459,
         "sha256": "bacbbae0b34974547d7e860fb5c474c9c20faf0ff6688ac50e411e23e572bcce"
+      },
+      "imports/nature/r63-real-fern-source.glb.gz": {
+        "bytes": 2893217,
+        "sha256": "8f74dc6e9f8378d4754aee35f9b2fedb1f4c93f0811933bce5a6c8314d4b931c"
       },
       "imports/r24-ground-maps/186f1fc11441e70f498073697d57480ad1dabc13f8bddf924bf25dc636daead6.png": {
         "bytes": 1339397,
