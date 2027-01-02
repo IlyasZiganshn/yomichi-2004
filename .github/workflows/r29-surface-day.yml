@@ -1,4 +1,4 @@
-name: R29 physical facade irradiance production evening and night
+name: R29 nighttime independent variance estimators
 on:
   push:
     branches: [qa/r29-surface-day]
@@ -6,16 +6,11 @@ on:
 permissions:
   contents: write
 jobs:
-  source-atlas:
-    strategy:
-      fail-fast: false
-      matrix:
-        mode: [evening, night]
+  source-variance:
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     env:
       OPENBLAS_NUM_THREADS: '1'
-      MODE: ${{ matrix.mode }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -25,7 +20,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Exact source and receiver proof
+      - name: Exact night source and receiver proof
         shell: bash
         run: |
           set -euo pipefail
@@ -36,35 +31,48 @@ jobs:
           curl -fLsS "$base/surface-r29/R29-exact-day-jobs.tar.gz" -o jobs.tar.gz
           echo '2dd177006dfdde3a4d4ae3fe5279c323a8253fb555ec6257f837d3c18047abe9  jobs.tar.gz' | sha256sum -c -
           tar xzf jobs.tar.gz
-          curl -fLsS "https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/$GITHUB_SHA/recovered/surface-r29/render-production-modes.py" -o surface-r29/render-production-modes.py
-          echo '125a152f7339eefce8ea8d7ea9a2c584ad73734709face44359e617829ba6b35  surface-r29/render-production-modes.py' | sha256sum -c -
           python -m pip install numpy scipy pillow
           g++ -O3 -std=c++17 -pthread r28-bake-tools/src/authoring/kitahashi/contact-atlas/chart_samples.cpp -o r28-bake-tools/chart-samples
-          python -u r28-bake-tools/production.py r28-architecture "$MODE" "r28-bake/$MODE" --threads 4 --spp 64 --pack-only
+          python -u r28-bake-tools/production.py r28-architecture night r28-bake/night --threads 4 --spp 64 --pack-only
           python - <<'PY'
-          import json
-          import os
-          q=json.load(open('r28-bake/'+os.environ['MODE']+'/capture-input.json'));p=json.load(open('surface-r29/DAY-RECEIVER-PROOF.json'))
-          assert q['triangles']==4467831
-          assert p['receiverCount']==136239
+          import json,hashlib
+          q=json.load(open('r28-bake/night/capture-input.json'))
+          assert q['triangles']==4467831 and q['inputDigest']=='12537a1266db03166acf92b89eec1145cd22cff73ed0bf59c0a0f12d46916462'
+          assert hashlib.sha256(open('surface-r29/day-front.jobs','rb').read()).hexdigest()=='3af442f71ca4cdf8f498f25cd86b7c20769eebc080152d688c42a658868022d8'
           PY
-      - name: Actual higher-sample physical irradiance and independent witnesses
-        shell: bash
-        run: python -u surface-r29/render-production-modes.py 4 "$MODE"
-      - name: Save separate atlas and proof only
+      - name: Independent physical estimators (not a filtered image)
         shell: bash
         run: |
           set -euo pipefail
-          mkdir -p r28-architecture/recovery-proof/r29-$MODE
-          cp surface-r29/production-$MODE/* r28-architecture/recovery-proof/r29-$MODE/
+          mkdir -p surface-r29/night-variance
+          for salt in 771233 771241; do
+            r28-bake-tools/chart-samples ray r28-bake/night surface-r29/day-front.jobs "surface-r29/night-variance/$salt.raw" 128 4 "$salt" r28-bake/night/moving-native-triangles.txt
+          done
+          python - <<'PY'
+          import json,hashlib,gzip,numpy as np
+          from pathlib import Path
+          p=Path('surface-r29/night-variance');rows=[]
+          for s in [771233,771241]:
+           f=p/(str(s)+'.raw');b=f.read_bytes();a=np.frombuffer(b,'<f4').reshape(-1,4)
+           assert len(a)==136239 and np.isfinite(a).all() and (a>=0).all() and (a[:,3]==1).all()
+           z=gzip.compress(b,6,mtime=0);(p/(str(s)+'.raw.gz')).write_bytes(z);f.unlink()
+           rows.append({'salt':s,'spp':128,'receivers':len(a),'rawHash':hashlib.sha256(b).hexdigest(),'sha256':hashlib.sha256(z).hexdigest()})
+          (p/'proof.json').write_text(json.dumps({'scope':'Independent exact source physical irradiance estimators; not installed and no filtering applied.','sourceInputDigest':'12537a1266db03166acf92b89eec1145cd22cff73ed0bf59c0a0f12d46916462','rows':rows},indent=2))
+          PY
+      - name: Preserve independent estimators
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p r28-architecture/recovery-proof/r29-night-variance
+          cp surface-r29/night-variance/* r28-architecture/recovery-proof/r29-night-variance/
           git -C r28-architecture config user.name 'Yomichi physical QA'
           git -C r28-architecture config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git -C r28-architecture add -- recovery-proof/r29-$MODE
-          git -C r28-architecture commit -m "R29 independent physical exterior atlas $MODE, not installed"
-          git -C r28-architecture push origin "HEAD:refs/heads/recovery/r29-$MODE-surface-$GITHUB_RUN_ID"
+          git -C r28-architecture add -- recovery-proof/r29-night-variance
+          git -C r28-architecture commit -m 'R29 independent physical night variance estimators, not installed'
+          git -C r28-architecture push origin "HEAD:refs/heads/recovery/r29-night-variance-$GITHUB_RUN_ID"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: r29-${{ matrix.mode }}-surface
-          path: surface-r29/production-${{ matrix.mode }}/
+          name: r29-night-variance
+          path: surface-r29/night-variance/
           if-no-files-found: warn
