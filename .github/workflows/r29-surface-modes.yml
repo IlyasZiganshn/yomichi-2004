@@ -1,4 +1,4 @@
-name: R34 exact new source facade irradiance and adaptive outlier validation
+name: R39 exact expanded source daylight and evening facade adaptive irradiance
 on:
   push:
     branches: [qa/r29-surface-modes]
@@ -10,7 +10,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        mode: [day, evening, night]
+        mode: [day, evening]
     runs-on: ubuntu-24.04
     timeout-minutes: 120
     env:
@@ -19,72 +19,58 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 4ea28b9c38a76ccc3008835aa05220f56a45d4b0
-          path: r34-diagnostic
+          ref: f9f78dc7e425dbc2f39d18fd8b75f06f5cc2d70a
+          path: r39-diagnostic
           fetch-depth: 1
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Restore source-exact tracing and R34 receiver jobs
+      - name: Restore source-exact tracing and R39 receiver jobs
         run: |
           set -euo pipefail
           curl -fLsS https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/7ae528de4eafa95537f8b8fc007102d706e15cdb/recovered/frontage-r28/R28-reproducible-bake-tools-v2.tar.gz -o tools.tar.gz
           echo 'bce549c76d5b20fa857d2c4f6532e9c2f49921d9369a578158c1e9ca684e6b27  tools.tar.gz' | sha256sum -c -
           tar xzf tools.tar.gz
-          base=https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/b197ca9aa91c031dd640a473453b410120574645/recovered/surface-r34
-          curl -fLsS "$base/R34-chart-exact-jobs-and-uv-source.tar.gz" -o jobs.tar.gz
-          echo '5daba4b14d2e8576c06d9e0d2f35914bf81401fdd3807ea0bb4f29f27360a7ba  jobs.tar.gz' | sha256sum -c -
-          tar xzf jobs.tar.gz
-          curl -fLsS "$base/R34-chart-production-and-targeted-refinement.tar.gz" -o adaptive.tar.gz
-          echo 'ba9d31648cf5efcba0f06caa784eb31957a9a5b4a6a323256c41fdea1b58cd0c  adaptive.tar.gz' | sha256sum -c -
-          tar xzf adaptive.tar.gz
+          mkdir -p r39-patch surface-r39
+          base=https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/61b55d46e21c52064fecfe7e0cc4d011dbed0ea0/authoring/kitahashi/lighting-v6/r18-visual-work/recovered/perimeter-r39
+          curl -fLsS "$base/R39-physical-source-tools-and-probes.tar.gz" -o patch.tar.gz
+          echo '270eb0cd6fbf92e83fe8c11755f35419411b47d50a71310627b905f52b5298f7  patch.tar.gz' | sha256sum -c -
+          tar xzf patch.tar.gz -C r39-patch
+          cp r39-patch/mixed_bsdf.inc r28-bake-tools/src/authoring/kitahashi/native/mixed_bsdf.inc
+          cp r39-patch/production-r39.py r28-bake-tools/production.py
+          base=https://raw.githubusercontent.com/IlyasZiganshn/yomichi-2004/efdd0b61ad7fe9ce9a962c6acbcc78c2e46601d3/authoring/kitahashi/lighting-v6/r18-visual-work/recovered/perimeter-r39
+          curl -fLsS "$base/R39-chart-jobs-and-adaptive-tools.tar.gz" -o jobs.tar.gz
+          echo '876cf0aefd178de471692aa38e2c82b4c93565ccc23fbf1397f36f5832ad6524  jobs.tar.gz' | sha256sum -c -
+          tar xzf jobs.tar.gz -C surface-r39
           python -m pip install numpy scipy pillow
           g++ -O3 -std=c++17 -pthread r28-bake-tools/src/authoring/kitahashi/contact-atlas/chart_samples.cpp -o r28-bake-tools/chart-samples
-          python -u r28-bake-tools/production.py r34-diagnostic "$MODE" "r34-bake/$MODE" --threads 4 --spp 64 --pack-only
+          python -u r28-bake-tools/production.py r39-diagnostic "$MODE" "r39-bake/$MODE" --threads 4 --spp 64 --pack-only
       - name: Initial high-sample source physical facade atlas
-        run: python -u surface-r34/render-production.py 4 "$MODE"
+        run: python -u surface-r39/render-production.py 4 "$MODE"
       - name: Independent targeted physically bright and high variance witnesses
-        run: python -u surface-r34/outlier-witness.py "$MODE"
+        run: python -u surface-r39/outlier-witness.py "$MODE"
       - name: Day and sunset physical adaptive re-trace (not a spatial filter)
         if: matrix.mode != 'night'
-        run: python -u surface-r34/refine-targeted.py "$MODE"
-      - name: Night independent variance measurements on every source receiver plus heldout
-        if: matrix.mode == 'night'
-        run: |
-          set -euo pipefail
-          mkdir -p surface-r34/night-variance
-          cap=r34-bake/night;exe=r28-bake-tools/chart-samples
-          for salt in 771233 771241; do "$exe" ray "$cap" surface-r34/day-front.jobs "surface-r34/night-variance/$salt.raw" 128 4 "$salt" "$cap/moving-native-triangles.txt"; done
-          for salt in 993173 993181; do "$exe" ray "$cap" surface-r34/day-holdout-ray.jobs "surface-r34/night-variance/independent496-$salt.raw" 1024 4 "$salt" "$cap/moving-native-triangles.txt"; done
-          python - <<'PY'
-          from pathlib import Path
-          import json,gzip,hashlib,numpy as np
-          p=Path('surface-r34/night-variance');rows=[]
-          for s in [771233,771241]:
-           f=p/(str(s)+'.raw');b=f.read_bytes();a=np.frombuffer(b,'<f4').reshape(-1,4);assert len(a)==136239 and np.isfinite(a).all() and np.all(a>=0) and np.all(a[:,3]==1)
-           z=gzip.compress(b,6,mtime=0);(p/(str(s)+'.raw.gz')).write_bytes(z);f.unlink();rows.append({'salt':s,'spp':128,'receivers':len(a),'rawHash':hashlib.sha256(b).hexdigest(),'sha256':hashlib.sha256(z).hexdigest()})
-          q=json.load(open('r34-bake/night/capture-input.json'));(p/'proof.json').write_text(json.dumps({'sourceInputDigest':q['inputDigest'],'canonicalGeometry':q['canonicalGeometry'],'rows':rows,'scope':'Independent actual source estimators; no nighttime release acceptance yet.'},indent=2))
-          PY
+        run: python -u surface-r39/refine-targeted.py "$MODE"
       - name: Preserve physical outputs and independent proof only
         if: always()
         run: |
           set -euo pipefail
-          p="surface-r34/production-$MODE"
+          p="surface-r39/production-$MODE"
           if [[ ! -f "$p/new-front-atlas.json" ]]; then exit 0; fi
-          o="r34-diagnostic/recovery-proof/r34-chart-$MODE";mkdir -p "$o"
+          o="r39-diagnostic/recovery-proof/r39-chart-$MODE";mkdir -p "$o"
           cp "$p/"new-front-atlas* "$o/"
-          if [[ -f "surface-r34/R34-${MODE^^}-OUTLIER-WITNESSES.json" ]]; then cp "surface-r34/R34-${MODE^^}-OUTLIER-WITNESSES.json" "$o/"; fi
-          if [[ -f "surface-r34/production-$MODE-refined/new-front-atlas.json" ]]; then mkdir -p "$o/refined";cp "surface-r34/production-$MODE-refined/"new-front-atlas* "surface-r34/production-$MODE-refined/R34-ADAPTIVE-PROOF.json" "$o/refined/";fi
-          if [[ "$MODE" = night ]] && [[ -f surface-r34/night-variance/proof.json ]];then cp -r surface-r34/night-variance "$o/variance";fi
-          cp "r34-bake/$MODE/capture-input.json" "$o/"
-          git -C r34-diagnostic config user.name 'Yomichi physical QA'
-          git -C r34-diagnostic config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git -C r34-diagnostic add -- "recovery-proof/r34-chart-$MODE"
-          git -C r34-diagnostic commit -m "R34 actual $MODE new facade source irradiance and adaptive evidence, not deployed"
-          git -C r34-diagnostic push origin "HEAD:refs/heads/recovery/r34-chart-$MODE-$GITHUB_RUN_ID"
+          if [[ -f "surface-r39/R39-${MODE^^}-OUTLIER-WITNESSES.json" ]]; then cp "surface-r39/R39-${MODE^^}-OUTLIER-WITNESSES.json" "$o/"; fi
+          if [[ -f "surface-r39/production-$MODE-refined/new-front-atlas.json" ]]; then mkdir -p "$o/refined";cp "surface-r39/production-$MODE-refined/"new-front-atlas* "surface-r39/production-$MODE-refined/R39-ADAPTIVE-PROOF.json" "$o/refined/";fi
+          cp "r39-bake/$MODE/capture-input.json" "$o/"
+          git -C r39-diagnostic config user.name 'Yomichi physical QA'
+          git -C r39-diagnostic config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git -C r39-diagnostic add -- "recovery-proof/r39-chart-$MODE"
+          git -C r39-diagnostic commit -m "R39 actual $MODE new facade source irradiance and adaptive evidence, not deployed"
+          git -C r39-diagnostic push origin "HEAD:refs/heads/recovery/r39-chart-$MODE-$GITHUB_RUN_ID"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: r34-chart-${{ matrix.mode }}
-          path: r34-diagnostic/recovery-proof/r34-chart-${{ matrix.mode }}/
+          name: r39-chart-${{ matrix.mode }}
+          path: r39-diagnostic/recovery-proof/r39-chart-${{ matrix.mode }}/
           if-no-files-found: warn
