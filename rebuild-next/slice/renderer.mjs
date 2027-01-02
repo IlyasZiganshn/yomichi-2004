@@ -78,7 +78,7 @@ export async function openSlice(canvas,notify){
  if(expectWest){
   req(query.get('qa')==='1'&&contextMode===2&&!expectCandidate&&!expectNeighborhood&&query.get('pilot')!=='1'&&!expectArt&&!expectRoom&&!expectLived&&!expectRoof,'New west extension requires its own direct-only full-context diagnostic');
   west=json(await wire(new URL('art/west-lane.json',gen)));
-  req(west.schema==='yomichi/west-lane-original/1'&&west.sourceManifestSHA256===sourceIdentity&&west.sourceCollisionSHA256===manifest.files['world.json'].sha256&&placements.models.find(m=>m.id==='r24-native-soil-replacement').sourceSha256===west.sourceTerrainSHA256&&west.triangles===32326,'West exact source support identity');
+  req(west.schema==='yomichi/west-lane-original/1'&&west.sourceManifestSHA256===sourceIdentity&&west.sourceCollisionSHA256===manifest.files['world.json'].sha256&&placements.models.find(m=>m.id==='r24-native-soil-replacement').sourceSha256===west.sourceTerrainSHA256&&west.triangles===32342&&west.glbSHA256==='de986f371d4e73d6586ec7d75a0096d4264fa2216cefb303ed876ea33f00c06f','West exact source support identity');
   const z=await wire(new URL('art/west-lane.glb.gz',gen));req(z.length===west.packedBytes&&await sha(z)===west.packedSHA256,'West transfer identity');
   westPath=createWestPath(west);world.solids.push(...westPath.solids);cat.walkBoundsXZ[0]=-77;
  }
@@ -207,7 +207,7 @@ export async function openSlice(canvas,notify){
   const url=new URL(ref.catalog,gen),b=await wire(url);req(await sha(b)===ref.sha256,'Terrain catalog changed');const d=json(b),source=placements.models.find(m=>m.id===id);req(d.sourceModel.sourceSHA256===source.sourceSha256,'Wrong terrain model');
   const prims=new Map(table.get(id).nodes.map(n=>[n.primitiveIndex,n.geom.mat]));
   for(const [cell,r] of Object.entries(d.cells)){
-   if(id==='r24-native-soil-replacement'&&!overlaps(r.bounds,[-58,-86,58,62]))continue;
+   if(id==='r24-native-soil-replacement'&&contextMode!==2&&!overlaps(r.bounds,[-58,-86,58,62]))continue;
    const packet=await readTerrainCell({catalog:d,cell,packedBytes:await wire(new URL(r.path,url)),expectedModelSHA256:source.sourceSha256,expectedSourceManifestSHA256:sourceIdentity});terrain.push({gpu:uploadTerrainCell(gl,packet),box:packet.bounds,prims,triangles:packet.triangleCount});
   }
  }

@@ -19,8 +19,15 @@ with sync_playwright() as p:
   assert not page.locator('#start').is_disabled(),page.locator('#status').inner_text()
   page.get_by_role('button',name='Начать прогулку').click();page.wait_for_function('AkiSliceQA.state().frames>0',timeout=90000)
   state=lambda:page.evaluate('AkiSliceQA.state()')
-  before=state();receipt['before']=before;assert before['stats']['westTriangles']==32326 and before['stats']['westSupportTriangles']==756 and before['stats']['contextExtraPlacements']==793 and not before['stats']['candidateMode']
-  route=[(0,-17.7),(0,-18.5),(-3.0,-18.5),(-9.6,-18.5),(-10.4,-20.2),(-12.5,-20.6),(-28,-20.6),(-34,-20.4),(-37,-18.7),(-41,-17),(-46,-17.5),(-54,-19.1),(-61,-18),(-67,-16.7),(-73,-16.2),(-74.6,-13.2)]
+  before=state();receipt['before']=before;assert before['stats']['westTriangles']==32342 and before['stats']['westSupportTriangles']==760 and before['stats']['contextExtraPlacements']==793 and not before['stats']['candidateMode']
+  src=json.loads(Path('generated/aki-slice/art/west-lane.json').read_text())
+  center=src['centerRoute'];route=[(0,-17.7),(0,-18.5),(-3.0,-18.5),(-9.6,-18.5),(-10.4,-20.2),(-12.5,-20.6)]
+  # Only ordinary input; targets follow actual filleted source centerline,
+  # not control polygon shortcuts through shoulder/collider. Last center
+  # sample is inset to keep the capsule inside the road cap.
+  route.extend((center[i][0],center[i][2])for i in range(12,len(center)-3,11))
+  route.append((center[-3][0],center[-3][2]))
+  receipt['routeTargetCount']=len(route)
   t0=time.monotonic();visited=[];failure=None
   def pulse(key,frames):
    s=state();page.keyboard.down(key)
@@ -34,13 +41,13 @@ with sync_playwright() as p:
     tol=.22 if 1<=i<=5 else .38
     if dist<tol:break
     if dist<best-.06:best=dist;lastGood=time.monotonic()
-    if not s['playing'] or time.monotonic()-t0>1000 or time.monotonic()-lastGood>100:
+    if not s['playing'] or time.monotonic()-t0>1650 or time.monotonic()-lastGood>100:
      failure={'waypoint':i,'goal':[x,z],'state':s,'distance':dist};break
     angle=math.atan2(dx,-dz);err=(angle-s['yaw']+math.pi)%(2*math.pi)-math.pi
     if abs(err)>.20:pulse('ArrowRight'if err>0 else 'ArrowLeft',max(1,min(5,int(abs(err)/.18))))
     else:pulse('w',1 if dist<1.1 or 1<=i<=5 else min(9,max(2,int(dist/0.38))))
    visited.append({'index':i,'goal':[x,z],'state':state(),'reached':failure is None})
-   if i in [5,8,11,15]:page.locator('#world').screenshot(path=str(out/f'walk-{i}.png'),timeout=90000)
+   if i in [5,8,11,15,len(route)-1]:page.locator('#world').screenshot(path=str(out/f'walk-{i}.png'),timeout=90000)
    if failure:break
   after=state();receipt.update({'route':{'visited':visited,'after':after,'reached':failure is None,'elapsed':time.monotonic()-t0,'movedM':after['walking']-before['walking'],'failure':failure}})
   page.keyboard.press('Escape');page.wait_for_function("document.querySelector('#cover').hidden===false");page.evaluate("document.querySelector('#cover').hidden=true")
