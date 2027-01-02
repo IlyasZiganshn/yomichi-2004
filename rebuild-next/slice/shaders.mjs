@@ -3,7 +3,7 @@ const H='#version 300 es\nprecision highp float;precision highp int;\n';
 export const meshVertex=H+`layout(location=0)in vec3 pos;layout(location=1)in vec3 norm;layout(location=2)in vec2 u0;layout(location=3)in vec2 u1;layout(location=4)in vec4 color;uniform mat4 model,vp;uniform mat3 normalM;out vec3 P,N;out vec2 U0,U1;out vec4 C;void main(){vec4 p=model*vec4(pos,1.);P=p.xyz;N=normalize(normalM*norm);U0=u0;U1=u1;C=color;gl_Position=vp*p;}`;
 export const terrainVertex=H+`layout(location=0)in vec3 pos;layout(location=1)in vec3 norm;layout(location=2)in vec2 u0;uniform mat4 vp;out vec3 P,N;out vec2 U0,U1;out vec4 C;void main(){P=pos;N=norm;U0=u0;U1=u0;C=vec4(1.);gl_Position=vp*vec4(pos,1.);}`;
 const pbr=`
-uniform mat4 lightVP;uniform vec3 eye,sunDir,sunE,skySH[9];uniform sampler2D shadowMap;uniform float shadowRes,exposure;uniform int depthPass,shadowMode,pilotEnabled;uniform highp sampler3D pilotVolume;uniform vec3 pilotOrigin,pilotDim;uniform float pilotStep;
+uniform mat4 lightVP;uniform vec3 eye,sunDir,sunE,skySH[9];uniform sampler2D shadowMap;uniform float shadowRes,exposure;uniform int depthPass,shadowMode,pilotEnabled,leafOptics,coverageAA;uniform highp sampler3D pilotVolume;uniform vec3 pilotOrigin,pilotDim;uniform float pilotStep;
 const float PI=3.141592653589793;
 vec3 lin(vec3 c){return mix(c/12.92,pow(max((c+.055)/1.055,vec3(0.)),vec3(2.4)),step(vec3(.04045),c));}
 vec3 display(vec3 c){c=max(c*exposure,vec3(0.));c=c/(1.+c);return mix(12.92*c,1.055*pow(c,vec3(1./2.4))-.055,step(vec3(.0031308),c));}
@@ -45,21 +45,34 @@ vec3 materialLight(vec3 c,float rough,float metal,float f0,float specWeight,vec3
  // Unoccluded directional sky convolution only; AO is source material, not fabricated GI.
  return direct+surfaceIrradiance(p,n,geometricN,ao)*(1.-F0)*(1.-metal)*c/PI;
 }
+// Source-matched thin leaf transport: back hemisphere irradiance plus
+// direct sun on the opposite physical side; no extra ambient/tint.
+vec3 leafTransmission(vec3 tr,vec3 n,vec3 gn,vec3 p,float ao){
+ if(leafOptics==0)return vec3(0.);
+ return tr*(surfaceIrradiance(p,-n,-gn,ao)+sunE*max(0.,-dot(n,sunDir))*solarVisibility(p,-n,-gn))/PI;
+}
+float leafCoverage(float alpha,float cut){
+ float width=max(.012,fwidth(alpha)*.65);
+ return smoothstep(cut-width,cut+width,alpha);
+}
 vec3 bump(vec3 n,vec3 p,vec2 uv,vec3 nm){vec3 dx=dFdx(p),dy=dFdy(p);vec2 du=dFdx(uv),dv=dFdy(uv);float det=du.x*dv.y-du.y*dv.x;vec3 T=dx*dv.y-dy*du.y;T-=n*dot(n,T);if(abs(det)<1e-8||dot(T,T)<1e-10)return n;T=normalize(T)*sign(det);vec3 B=normalize(cross(n,T))*sign(det);return normalize(T*nm.x+B*nm.y+n*nm.z);}
 `;
 export const meshFragment=H+`in vec3 P,N;in vec2 U0,U1;in vec4 C;out vec4 outColor;
-uniform sampler2D baseTex,mrTex,normalTex,aoTex,emTex;uniform vec4 baseFactor;uniform vec4 material;uniform vec3 emission;uniform float f0,specWeight,alphaCut;uniform int alphaMode,hasNormal,unlit;uniform mat3 uvTx[5];uniform int uvSet[5];
+uniform sampler2D baseTex,mrTex,normalTex,aoTex,emTex;uniform vec4 baseFactor;uniform vec4 material;uniform vec3 emission;uniform float f0,specWeight,alphaCut;uniform int alphaMode,hasNormal,unlit,sourceLeaf;uniform mat3 uvTx[5];uniform int uvSet[5];
 `+pbr+`
 vec2 uvAt(int i){return (uvTx[i]*vec3(uvSet[i]==0?U0:U1,1.)).xy;}
-void main(){vec4 bc=texture(baseTex,uvAt(0))*baseFactor*C;if(alphaMode==1&&bc.a<alphaCut)discard;if(depthPass==1){if(alphaMode==2)discard;outColor=vec4(1.);return;}
+void main(){vec4 bc=texture(baseTex,uvAt(0))*baseFactor*C;float coverage=1.;
+ if(alphaMode==1){if(sourceLeaf==1&&coverageAA==1&&depthPass==0){coverage=leafCoverage(bc.a,alphaCut);if(coverage<=0.)discard;}else if(bc.a<alphaCut)discard;}
+ if(depthPass==1){if(alphaMode==2)discard;outColor=vec4(1.);return;}
  vec4 mr=texture(mrTex,uvAt(1));vec3 n=normalize(N);if(dot(n,eye-P)<0.)n=-n;vec3 gn=n;
  if(hasNormal==1){vec2 tc=uvAt(2);vec3 q=texture(normalTex,tc).rgb*2.-1.;q.xy*=material.z;n=bump(n,P,tc,normalize(q));}
  float rough=clamp(material.x*mr.g,.045,1.),metal=clamp(material.y*mr.b,0.,1.),ao=mix(1.,texture(aoTex,uvAt(3)).r,material.w),sw=specWeight<0.?mr.a:specWeight;
  vec3 E=emission*texture(emTex,uvAt(4)).rgb;vec3 L=unlit==1?bc.rgb+E:materialLight(bc.rgb,rough,metal,f0,sw,n,gn,P,ao)+E;
- outColor=vec4(display(L),alphaMode==2?bc.a:1.);
+ if(sourceLeaf==1&&unlit==0)L+=leafTransmission(bc.rgb*.08,n,gn,P,ao);
+ outColor=vec4(display(L),alphaMode==2?bc.a:coverage);
 }`;
 export const nativeVertex=H+`layout(location=0)in vec3 pos;layout(location=1)in vec4 normFlag;layout(location=2)in vec2 u0;layout(location=3)in vec4 rgbTile;uniform mat4 vp;out vec3 P,N,C;out vec2 U;flat out int kind,tile;void main(){P=pos;N=normalize(normFlag.xyz);C=rgbTile.rgb;U=u0;kind=int(round(normFlag.w*127.));tile=int(round(rgbTile.a*255.));gl_Position=vp*vec4(pos,1.);}`;
-export const nativeFragment=H+`in vec3 P,N,C;in vec2 U;flat in int kind,tile;out vec4 outColor;uniform highp sampler2DArray colorTex,surfaceTex;uniform vec3 averageColor[24];uniform int transparentPass;`+pbr+roadGLSL+`void main(){vec4 tx=texture(colorTex,vec3(U,float(tile)));if(kind==2&&tile>=8&&tx.a<.5)discard;if((transparentPass==0&&kind==1)||(transparentPass==1&&kind!=1))discard;if(depthPass==1){if(kind==1)discard;outColor=vec4(1.);return;}
+export const nativeFragment=H+`in vec3 P,N,C;in vec2 U;flat in int kind,tile;out vec4 outColor;uniform highp sampler2DArray colorTex,surfaceTex;uniform vec3 averageColor[24];uniform int transparentPass;`+pbr+roadGLSL+`void main(){vec4 tx=texture(colorTex,vec3(U,float(tile)));float coverage=1.;if(kind==2&&tile>=8){if(coverageAA==1&&depthPass==0){coverage=leafCoverage(tx.a,.5);if(coverage<=0.)discard;}else if(tx.a<.5)discard;}if((transparentPass==0&&kind==1)||(transparentPass==1&&kind!=1))discard;if(depthPass==1){if(kind==1)discard;outColor=vec4(1.);return;}
 vec3 q=texture(surfaceTex,vec3(U,float(tile))).rgb;vec3 c=lin(clamp(tile>=14&&tile<=19?tx.rgb:C*(tile==0?vec3(1.):tx.rgb/max(averageColor[tile],vec3(.1))),.008,1.));vec3 n=normalize(N);if(dot(n,eye-P)<0.)n=-n;vec3 gn=n;
 if(tile!=0){vec2 xy=(q.rg*2.-1.)*.64;n=bump(n,P,U,vec3(xy,sqrt(max(.02,1.-dot(xy,xy)))));}
 // Physical source asphalt and metric source sign atlas (no old irradiance).
@@ -67,6 +80,7 @@ if(tile>=14&&tile<=19)c=ySignPaint(U,tile,dFdx(U),dFdy(U));
 if(tile==1&&gn.y>.78&&P.y<.6){vec3 oldC=c,oldN=n;measurePavement(P,gn,C,oldC,oldN,c,n,q);}
 
 vec3 L=materialLight(c,kind==1?.10:(kind==4?.37:clamp(q.b,.32,.98)),kind==4?.8:0.,.038,1.,n,gn,P,1.);
-outColor=vec4(display(L),kind==1?.15:1.);}`;
+if(kind==2)L+=leafTransmission(min(vec3(.024,.084,.010),max(vec3(0.),1.-c)),n,gn,P,1.);
+outColor=vec4(display(L),kind==1?.15:coverage);}`;
 export const skyVertex=H+`out vec2 uv;void main(){vec2 p=vec2(float((gl_VertexID<<1)&2),float(gl_VertexID&2));uv=p;gl_Position=vec4(p*2.-1.,0.,1.);}`;
 export const skyFragment=H+`in vec2 uv;uniform sampler2D skyTex;uniform vec3 fw,rightDir,upDir;uniform float tanHalf,aspect,exposure;out vec4 c;void main(){vec2 k=uv*2.-1.;vec3 d=normalize(fw+rightDir*k.x*tanHalf*aspect+upDir*k.y*tanHalf);vec2 t=vec2(fract(atan(d.z,d.x)*.1591549431+1.),clamp(d.y,0.,1.));vec3 a=max(textureLod(skyTex,t,0.).rgb*exposure,vec3(0.));a=a/(1.+a);c=vec4(mix(12.92*a,1.055*pow(a,vec3(1./2.4))-.055,step(vec3(.0031308),a)),1.);}`;
