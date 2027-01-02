@@ -1,0 +1,21 @@
+{
+  "schema": "yomichi/fixture-photometry/1",
+  "sourceGLBSHA256": "9fca3e975b840e0c25207783fa7b0254296bb38a58d441f86d005e720ee24207",
+  "actualEmissiveTriangles": 256,
+  "actualLuminousAreaM2": 0.43761157062104517,
+  "emissionLinearRGB": [
+    1.8,
+    1.728,
+    1.494
+  ],
+  "sceneLuminanceUnitCdM2Approx": 9059.238363643211,
+  "luminanceCdM2Approx": 15639.981445549349,
+  "fluxLmApprox": 21501.804191274863,
+  "lumensPerTubeApprox": 5375.451047818716,
+  "manufacturerReference": "https://panasonic.jp/lamp/products/FL40SSEXN37/spec.html",
+  "referenceLmPerLamp": 3560,
+  "referenceNumberOfTubes": 4,
+  "referenceTotalLm": 14240,
+  "ratioToReference": 1.5099581594996392,
+  "scope": "Nominal bare lamp flux using Lambertian triangle emission and existing approximate scene unit; no reflector/age/IES measurement. Do not increase emissive output to brighten the room."
+}
