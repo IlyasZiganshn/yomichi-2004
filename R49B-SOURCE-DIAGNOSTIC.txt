@@ -1,0 +1,1 @@
+R49 PNG source transport fixed: new lossless ground ARM maps use existing hash-verified r24-ground-maps PNG loader path. No material, geometry, UV, raster or shader change. Actual WARP startup/review pending, not a release.

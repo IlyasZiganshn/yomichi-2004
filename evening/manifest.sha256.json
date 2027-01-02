@@ -1,5 +1,5 @@
 {
-  "build": "Yomichi 2004 R49 exact all-mode source draft, dry grass calibrated roughness and matching root beds; physical fields deliberately stale",
+  "build": "Yomichi 2004 R49b exact all-mode source draft, dry grass calibrated roughness and matching root beds; physical fields deliberately stale",
   "entry": "index.html",
   "files": {
     ".nojekyll": {
@@ -1191,8 +1191,8 @@
       "sha256": "7e1cd7c3254bd2d40c89db37c2e923089ff272879f6d3ceffabf4bfaf1eb3490"
     },
     "imports/placements.json": {
-      "bytes": 369049,
-      "sha256": "ddd9e582baa01c843af1a5750a2c8eec4bba529498ed6d1f1014a50a74fffae9"
+      "bytes": 369051,
+      "sha256": "a238b158c1330721a51df8cec901c2513efa9b07da42e4f22dcb989cbd03500d"
     },
     "imports/texture-fallback/03579cbecf3f11b1b2050d109301e64345d5dc3c71caebe22e71698ea152cc05.bin": {
       "bytes": 4181085,
@@ -2050,6 +2050,10 @@
         "bytes": 1135074,
         "sha256": "cdcb0c2dbf7069ec10ff0a6f691245b01df1568cac33dadcf83c8c3c6769a463"
       },
+      "imports/district/r49b-native-soil-dry-grass.glb.gz": {
+        "bytes": 1135060,
+        "sha256": "a2fac2e4642d68c53eb98693a84ef188b9548fc4e0f61408ea00c2a775cb08b6"
+      },
       "imports/district/vending.glb.gz": {
         "bytes": 1635353,
         "sha256": "60e3e792d18d5ec151e059e19f22f3c84ae21ec3f82d811247ac7087f3f842a5"
@@ -2554,6 +2558,10 @@
         "bytes": 262975,
         "sha256": "f08c85e72a6b714295cd799b503c5fa89db141482b68db645030402807d62a41"
       },
+      "imports/r24-ground-maps/186f1fc11441e70f498073697d57480ad1dabc13f8bddf924bf25dc636daead6.png": {
+        "bytes": 1339397,
+        "sha256": "186f1fc11441e70f498073697d57480ad1dabc13f8bddf924bf25dc636daead6"
+      },
       "imports/r24-ground-maps/28c9b9c881ee7aecf84b6d4ad70ac1b1e53d45fc54a9864b3114817353fc8831.png": {
         "bytes": 2679139,
         "sha256": "28c9b9c881ee7aecf84b6d4ad70ac1b1e53d45fc54a9864b3114817353fc8831"
@@ -2582,6 +2590,10 @@
         "bytes": 2261292,
         "sha256": "7799b935d201abab09c1d47107a0d63a460ff5912dc1e3898fc63df8bcbf91d8"
       },
+      "imports/r24-ground-maps/afca647993053684697e9390291d8f1244aaa193e34e5fd714532fb475ef28b5.png": {
+        "bytes": 1933295,
+        "sha256": "afca647993053684697e9390291d8f1244aaa193e34e5fd714532fb475ef28b5"
+      },
       "imports/r24-ground-maps/b56631417f4373676f41c0f8acc5de0916607acdb02c3ff5afe879aacdbd2940.png": {
         "bytes": 512172,
         "sha256": "b56631417f4373676f41c0f8acc5de0916607acdb02c3ff5afe879aacdbd2940"
@@ -2589,6 +2601,10 @@
       "imports/r24-ground-maps/bcb0f300f6492a67fe01bde7523c0697f73d0384e380d9f07efaf81520426aee.png": {
         "bytes": 2531302,
         "sha256": "bcb0f300f6492a67fe01bde7523c0697f73d0384e380d9f07efaf81520426aee"
+      },
+      "imports/r24-ground-maps/ea7ce72311940a47602fc80f057ddfa359271381b399236adc2b047646251594.png": {
+        "bytes": 1933979,
+        "sha256": "ea7ce72311940a47602fc80f057ddfa359271381b399236adc2b047646251594"
       },
       "imports/r24-ground-maps/ead9178cd90431bb00d80530c943a702fa04fc4f8f2386fa36d5acbf6cab9c0d.png": {
         "bytes": 1021907,
