@@ -1,4 +1,4 @@
-name: R25 physical residential reconstruction D3D11 startup
+name: R28 Japanese residential roofs and eaves D3D11 startup
 on:
   push:
     branches: ['qa/r16-d3d11']
@@ -14,13 +14,13 @@ jobs:
       matrix:
         include:
           - label: day
-            ref: c9b91696458b7a91a01a6283a5f51f06c8e575a3
+            ref: cebd4ae24a0d24343a5768915f26d430b4d7d028
             mode: ''
           - label: evening
-            ref: c9b91696458b7a91a01a6283a5f51f06c8e575a3
+            ref: cebd4ae24a0d24343a5768915f26d430b4d7d028
             mode: evening/
           - label: night
-            ref: c9b91696458b7a91a01a6283a5f51f06c8e575a3
+            ref: cebd4ae24a0d24343a5768915f26d430b4d7d028
             mode: night/
     steps:
       - name: Preserve exact published bytes on Windows

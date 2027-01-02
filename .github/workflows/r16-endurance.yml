@@ -1,4 +1,4 @@
-name: R25 southern district ordinary ten-minute walk
+name: R28 southern district ordinary ten-minute walk
 on:
   push:
     branches: ['qa/r16-d3d11']
@@ -14,7 +14,7 @@ jobs:
         run: git config --global core.autocrlf false
       - uses: actions/checkout@v4
         with:
-          ref: c9b91696458b7a91a01a6283a5f51f06c8e575a3
+          ref: cebd4ae24a0d24343a5768915f26d430b4d7d028
           fetch-depth: 1
           persist-credentials: false
       - uses: actions/setup-python@v5
