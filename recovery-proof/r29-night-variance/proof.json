@@ -1,0 +1,20 @@
+{
+  "scope": "Independent exact source physical irradiance estimators; not installed and no filtering applied.",
+  "sourceInputDigest": "12537a1266db03166acf92b89eec1145cd22cff73ed0bf59c0a0f12d46916462",
+  "rows": [
+    {
+      "salt": 771233,
+      "spp": 128,
+      "receivers": 136239,
+      "rawHash": "c90bdbacebe6bc19745c04e3a631011543e2e2f0c4bee3c40d14ef0a1d5714e3",
+      "sha256": "e7f09d04a5c3712022acef1dfaae5d67da6b5733e65059f07eb2b9d7a9ba1844"
+    },
+    {
+      "salt": 771241,
+      "spp": 128,
+      "receivers": 136239,
+      "rawHash": "3678e1e58ba300c84bf0e953ec7cd91d1bbc426177147378c38ff9a98f39065f",
+      "sha256": "3156c150a68025789cc672124de508aa303ec2e4271b87d631a8279875a14ec9"
+    }
+  ]
+}
