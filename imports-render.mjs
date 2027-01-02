@@ -2,7 +2,7 @@ import {constEdgeSky} from './edge-light-coeff.mjs';
 import {createFacadeSurfaces} from './facade-surfaces.mjs?v=r16';
 import {graphicsBudget,assertGraphics,drainGpu} from './gpu-budget.mjs?v=r11';
 import {PROFILE} from './lighting-profile.mjs';
-import {loadContactAtlas} from './contact-atlas.mjs?v=r28phys';
+import {loadContactAtlas} from './contact-atlas.mjs?v=r29adaptive';
 import {thinRT,dielectricGLSL} from './thin-dielectric.mjs';
 import {mixedSunGLSL} from './mixed-sun.mjs?v=r22south';
 // Integrated licensed-model forward pass. One WebGL2 context, camera and linear
@@ -11,7 +11,7 @@ import {mixedSunGLSL} from './mixed-sun.mjs?v=r22south';
 import {prepareGpuSurfaces} from './gpu-surfaces.mjs?v=r14';
 import {townGLSL,createTownField} from './town-field.mjs?v=r28phys';
 import {worldPolygons,preparedBounds,createVisibility,spans} from './visibility.mjs';
-import {loadGLTF,trs,nmatrix,corners,transform,I} from './imports-gltf.mjs?v=r28phys';
+import {loadGLTF,trs,nmatrix,corners,transform,I} from './imports-gltf.mjs?v=r25phys';
 import {mul,look,ortho,normalize} from './math.js';
 const head='#version 300 es\nprecision highp float;precision highp int;\n';
 import {cascadeShadowGLSL,shadowAtlasLayout,PLAYABLE_SHADOW_RECEIVERS} from './cascade-shadow.mjs?v=r22south';
@@ -43,7 +43,7 @@ vec4 baseColour(){return texture(baseTex,tx(0,uvSet.x))*baseFactor*col;}
 `;
 const shadow=head+sampling+dielectricGLSL+`uniform float thinLevel,iThinIOR,iThinTau;uniform vec3 sunDir;void main(){float a=baseColour().a;if(iThinIOR>1.)a=1.-iThinRT(dot(normalize(wn),sunDir),iThinIOR,iThinTau).y;if((alphaThreshold>=0.||thinLevel>0.)&&a<max(alphaThreshold,thinLevel))discard;}`;
 function makeFS(probeGLSL,skyGLSL,roughGLSL,dyn){return head+sampling+probeGLSL+skyGLSL+roughGLSL+dyn+importedShadowGLSL+townGLSL+mixedSunGLSL('mixedSunAtlas',true)+dielectricGLSL+`
-in vec2 iChartUV;flat in float iChartEnabled;uniform highp sampler2DArray iContactAtlas;uniform float iThinIOR,iThinTau;uniform int iThinPass,iContactOn,iClosedClear;uniform mat4 oldLM;uniform highp sampler2D oldShadow;uniform highp sampler2DArray diffuseSH;
+in vec2 iChartUV;flat in float iChartEnabled;uniform highp sampler2DArray iContactAtlas;uniform vec2 iChartLegacyScale,iChartLegacyClamp;uniform float iThinIOR,iThinTau;uniform int iThinPass,iContactOn,iClosedClear;uniform mat4 oldLM;uniform highp sampler2D oldShadow;uniform highp sampler2DArray diffuseSH;
 uniform vec4 clip;uniform vec3 eye,sunDir,sunRGB,emFactor;
 uniform vec4 material; // roughness factor, metalness factor, normal scale, occlusion strength
 uniform vec3 outerSky[9];uniform bool outerGround;
@@ -100,7 +100,7 @@ void main(){if(dot(clip,vec4(wp,1.))<0.)discard;
  if(outerGround||isFoliage!=0){outerMix=smoothstep(4.5,14.,townField.nearest);E=mix(E,outerDiffuse(N),outerMix);}
  // Perspective-correct irradiance evaluated at the authored smooth normal.
  // Exact two-sided surface selection. Only actual indirect diffuse changes.
- vec4 baked=vec4(0.);if(iContactOn!=0&&iChartEnabled>.5&&all(greaterThanEqual(iChartUV,vec2(0.))))baked=textureLod(iContactAtlas,vec3(iChartUV,gl_FrontFacing?0.:1.),0.);
+ vec4 baked=vec4(0.);if(iContactOn!=0&&iChartEnabled>.5&&all(greaterThanEqual(iChartUV,vec2(0.)))){vec2 chartCoord=iChartEnabled>1.5?iChartUV:clamp(iChartUV,iChartLegacyClamp,vec2(1.)-iChartLegacyClamp)*iChartLegacyScale;baked=textureLod(iContactAtlas,vec3(chartCoord,gl_FrontFacing?0.:1.),0.);}
  // The measured field uses the actual authored smooth normal; reject extreme mapped normal deviation.
  baked*=smoothstep(.5,.8660254,dot(N,Ng));float measured=clamp(baked.a,0.,1.);E=E*(1.-measured)+baked.rgb;
  float ao=mix(1.,texture(aoTex,tx(3,uvSet.w)).r,material.w);vec3 ambient=C.rgb*(1.-f0)*(1.-metal)*E;
@@ -148,7 +148,7 @@ function shTexture(g,doc){
  for(let [name,v]of [[g.TEXTURE_MIN_FILTER,g.LINEAR],[g.TEXTURE_MAG_FILTER,g.LINEAR],[g.TEXTURE_WRAP_S,g.REPEAT],[g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE]])g.texParameteri(g.TEXTURE_2D_ARRAY,name,v);return t;
 }
 export async function createImportsRenderer(g,{program,measuredSun,blockerField,probeGLSL,skyGLSL,roughGLSL,dynamicShadowGLSL,optics,dielectric,moving,SUN,WHITE,lm,sm,sRes}){
- const base=new URL('./imports/placements.json?v=r28phys',location.href);
+ const base=new URL('./imports/placements.json?v=r29adaptive',location.href);
  const json=async url=>{let r=await fetch(url);if(!r.ok)throw Error('Missing imported-model metadata '+url);return r.json();};
  const [doc,irr]=await Promise.all([json(base),json(new URL('./irradiance.json?v=r28phys',base))]);
  const glassRef=doc.glassRegistry,glassExpected='75ead80b8a9d3ad25780f4f91f767be2166fedeb438cca4c90fe879f7ad8fce0';

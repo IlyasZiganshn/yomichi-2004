@@ -1,5 +1,5 @@
 {
-  "build": "Yomichi 2004 R28 residential Japanese roofs, drainage and authentic summer eaves",
+  "build": "Yomichi 2004 R29 stable daylight and evening directional facade irradiance; night retains exact R28",
   "entry": "index.html",
   "files": {
     ".nojekyll": {
@@ -255,8 +255,8 @@
       "sha256": "4a1e7bff1faf7b3ab770ec2fafe72dba7f56991df6b0601644af64a5c8cc5140"
     },
     "contact-atlas.mjs": {
-      "bytes": 4427,
-      "sha256": "0f867df1261b888d7be217c60cd6a168b79701dc1b6c83ee8e741bed652cf5d2"
+      "bytes": 4931,
+      "sha256": "fe70ae4a2124094146bdd262fa83f91ae7b1e73d427a880dece03a8519185f50"
     },
     "crossing-render.js": {
       "bytes": 19050,
@@ -307,8 +307,8 @@
       "sha256": "021afa49a67490daa7f0cee262bd35562b4a9f59c7933b1637389def2e3b4208"
     },
     "imports-render.mjs": {
-      "bytes": 36367,
-      "sha256": "21631d2cb379d2edc5c5dd670d66cedee201d133a95d43b018e407a23909992f"
+      "bytes": 36550,
+      "sha256": "8e3048662e3ad2c39058fd6e3ed21621b33405f93b0c4e3636e2e5654d0da03a"
     },
     "imports/architecture/aki-arakawa.glb.gz": {
       "bytes": 1492501,
@@ -467,12 +467,12 @@
       "sha256": "fd87b01355ef49d2436d11c43a1355edb0c79beced6da2b59fadbceaefa7f4b2"
     },
     "imports/contact-atlas.bin.gz": {
-      "bytes": 86335,
-      "sha256": "f92bf1a93e6d6957bae62563f14baeb92135bb8666614db59d2976c3fd16e9e7"
+      "bytes": 913530,
+      "sha256": "2d2700bb9c2e35d14f71a71065ba64729071fd416626d376d56d05993a72c1d9"
     },
     "imports/contact-atlas.json": {
-      "bytes": 11793,
-      "sha256": "c802368709e396303d0f15447eda1804f9edd7f9cd01649bdd0433893053370c"
+      "bytes": 20665,
+      "sha256": "86e64f7db945ecaf6240f1c13fb8bc905f426c821c811339429c98e23238af74"
     },
     "imports/courtyard/bamboo-lattice.glb.gz": {
       "bytes": 65717,
@@ -1191,8 +1191,8 @@
       "sha256": "7e1cd7c3254bd2d40c89db37c2e923089ff272879f6d3ceffabf4bfaf1eb3490"
     },
     "imports/placements.json": {
-      "bytes": 156571,
-      "sha256": "442a0f16dc408fd5ebb5f37d92761c158707857a74721367b08d600e4075d967"
+      "bytes": 156597,
+      "sha256": "0d5edc0649d1e10ec8198aa488c788eadec3182b6074d9bcee3aa49ee72dc7a9"
     },
     "imports/texture-fallback/03579cbecf3f11b1b2050d109301e64345d5dc3c71caebe22e71698ea152cc05.bin": {
       "bytes": 4181085,
@@ -1231,8 +1231,8 @@
       "sha256": "c342deda5bccd10cc9e5f69e7a1dddb9963b82a92f0a6ef74009e875ba92992c"
     },
     "index.html": {
-      "bytes": 14519,
-      "sha256": "e000fba3db77979457cfb7442d87be77fe3c37eaaf6271b494be776db78efa17"
+      "bytes": 14523,
+      "sha256": "9fd385cf72355e41655beabd0ca34614a85243a025c288310974a6408444fcc1"
     },
     "kitahashi.css": {
       "bytes": 2714,
@@ -1267,8 +1267,8 @@
       "sha256": "3384f0f140ccdb761a067c4911dfbe992f946adb5a2a71ddc75eb2a60779b10d"
     },
     "main.js": {
-      "bytes": 20890,
-      "sha256": "a827f8dc733f45ebf3dca3935ef0c60cc1009c369c5bb5e89c08a12f471affda"
+      "bytes": 20894,
+      "sha256": "9357617a9a7883e3f3beb5b09dfd90597d775ada771c7cb4ecb6a7ea951912da"
     },
     "maps/0-c.webp": {
       "bytes": 528,
@@ -1551,8 +1551,8 @@
       "sha256": "061ed4ae7f8682ee7ff4fcf593f24da50f99afa6e665c7bef26a41cda6031d60"
     },
     "render.js": {
-      "bytes": 28119,
-      "sha256": "86150e55bfe3b25a760259924c2362bdb3849d34097ed47bd8f57098c5b1cd40"
+      "bytes": 28127,
+      "sha256": "7bb39165bbe7ad6a63c6527cd6b798e1dad23eaf8ad3749028a74d7639de7982"
     },
     "rolling/rail-field.bin.gz": {
       "bytes": 2809597,
@@ -1834,6 +1834,10 @@
         "bytes": 1915950,
         "sha256": "9bd35a21dae3c56ec333cac496d22550830491345b9017fea774c4963fa37528"
       },
+      "imports/architecture/horizon-southwest-r29-chart.glb.gz": {
+        "bytes": 1925890,
+        "sha256": "db4b5d848098e628d89c5329f7a76ca8c179aa2888a155fb78bab4f7669a2430"
+      },
       "imports/architecture/horizon-west-r16.glb.gz": {
         "bytes": 1215939,
         "sha256": "abc26ab00e7c9b04277957f922010a3c36bb2222b87865abe4443f4ac92d04a2"
@@ -1841,6 +1845,10 @@
       "imports/architecture/horizon-west-r28.glb.gz": {
         "bytes": 3686641,
         "sha256": "51cc22a4989a4b2b0815a1ae2adc91b1c8dd9f276e1d1d822cdc9304b5b4aa99"
+      },
+      "imports/architecture/horizon-west-r29-chart.glb.gz": {
+        "bytes": 3699067,
+        "sha256": "48853f63403ad487b4b89ead1fedf4bbde0ead6dc22627524faac20ecbcff01a"
       },
       "imports/architecture/house1-r16.glb.gz": {
         "bytes": 196288,
